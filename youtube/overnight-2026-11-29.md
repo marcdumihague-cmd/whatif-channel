@@ -14,15 +14,15 @@ Names and premises are filled in once picked (step 1).
 
 | # | Name | Premise | Status |
 |---|---|---|---|
-| 10 | | | not started |
-| 11 | | | not started |
-| 12 | | | not started |
+| 10 | `million` | $1,000,000 every morning, gone at midnight, and it turns to smoke if spent on yourself | voice running |
+| 11 | `fixit` (planned) | You can fix anything you touch | not started |
+| 12 | `memory` (planned) | You remember everything you ever saw | not started |
 
 ## Checklist per episode (copy of the skill's steps)
 
 Episode 10
-- [ ] idea picked + saturation saved in research/
-- [ ] script.json written, fact-checked (research/fact-checks.md)
+- [x] idea picked + saturation saved in research/ (`research/idea-checks-2026-11-29.md`)
+- [x] script.json written, fact-checked (research/fact-checks.md)
 - [ ] voice chain done (WARNING lines noted below)
 - [ ] sets + scenes + thumbnail written, tsc clean
 - [ ] mix + hf-check ok
@@ -33,7 +33,7 @@ Episode 10
 - [ ] episodes.md + lessons.md updated, committed, pushed, files sent
 
 Episode 11
-- [ ] idea picked + saturation saved in research/
+- [x] idea picked + saturation saved in research/
 - [ ] script.json written, fact-checked
 - [ ] voice chain done
 - [ ] sets + scenes + thumbnail written, tsc clean
@@ -45,7 +45,7 @@ Episode 11
 - [ ] episodes.md + lessons.md updated, committed, pushed, files sent
 
 Episode 12
-- [ ] idea picked + saturation saved in research/
+- [x] idea picked + saturation saved in research/
 - [ ] script.json written, fact-checked
 - [ ] voice chain done
 - [ ] sets + scenes + thumbnail written, tsc clean

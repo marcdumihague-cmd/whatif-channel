@@ -51,3 +51,11 @@ Each fact in `episodes/dreams/script.json`, checked before writing:
 | Octopus blood is blue, copper instead of iron; 3 hearts | True (hemocyanin; 2 branchial hearts + 1 systemic) | Scientific American (Octopus Chronicles); Live Science |
 | Venus has the longest day of any planet | True (one rotation is about 243 Earth days) | NASA |
 | "Lottery balls never bounce the same way twice" | Our reasoning from chaos, said as the story's rule, not as a study | - |
+
+## Episode 10: What If You Got $1,000,000 Every Day? (2026-11-29)
+
+| Claim in the script | Verdict | Source |
+|---|---|---|
+| 1 million dollars = 10,000 hundred-dollar bills | True (arithmetic); they weigh about 10 kg at ~1 g per note | Money-weight calculators citing the Bureau of Engraving and Printing's 1 g per note |
+| In 2008, researchers at Harvard and UBC: people who spent money on someone else were happier that night than those who spent it on themselves | True (randomized experiment within the paper; Dunn at UBC, Norton at Harvard Business School) | Dunn, Aknin & Norton, Science 319 (2008); Stanford GSB and National Geographic summaries |
+| YouTube pays creators 55 percent of the ad money on their videos | True for long-form watch-page ads (55% of net ad revenue) | YouTube Help, partner earnings overview |

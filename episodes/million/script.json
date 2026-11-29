@@ -1,0 +1,376 @@
+{
+ "title": "What If You Got $1,000,000 Every Day (But Couldn't Spend It on Yourself)?",
+ "pace": {
+  "gap": 0.25,
+  "scene_gap": 0.45
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "MOM": "mom",
+  "AVA": "roommate",
+  "KATHY": "grandma"
+ },
+ "facts": [
+  {
+   "claim": "$1 million in $100 bills is 10,000 notes (about 10 kg)",
+   "source": "Each US note weighs about 1 gram (Bureau of Engraving and Printing figure, via money-weight calculators); 1,000,000 / 100 = 10,000 notes"
+  },
+  {
+   "claim": "People given money to spend on others were happier that day than people who spent it on themselves (2008)",
+   "source": "Dunn, Aknin & Norton, 'Spending Money on Others Promotes Happiness', Science 319:1687-1688 (2008), Harvard Business School and University of British Columbia"
+  },
+  {
+   "claim": "YouTube pays partners 55% of net ad revenue on long-form watch-page videos",
+   "source": "YouTube Help, 'YouTube partner earnings overview' (support.google.com/youtube/answer/72902)"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "You just woke up next to 1 million dollars."
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Real cash. 10,000 hundred-dollar bills, stacked on your bed."
+  },
+  {
+   "scene": "cold_open",
+   "who": "THEO",
+   "text": "Bro. Is that... real?",
+   "act": "stunned whisper"
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "You grab one stack and buy yourself new sneakers."
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "The cash turns to smoke in the cashier's hand."
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Because this money has one rule. You can't spend a single dollar on yourself."
+  },
+  {
+   "scene": "promise",
+   "who": "NARRATOR",
+   "text": "Starting today, a million dollars appears every morning. You can only give it away. In 30 days you'll go viral, make more money than you've ever seen, and find out who's been sending it."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "The rules. 7 a.m., a million dollars. Midnight, whatever's left disappears."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "Spend it on yourself, it turns to smoke. Spend it on anyone else, it works."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "Under the first stack there's a note. Spend it on them. Signed, K."
+  },
+  {
+   "scene": "rules",
+   "who": "YOU",
+   "text": "Who's K?"
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "You don't know anyone named K. Remember the note."
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "Day 1. You do the obvious thing."
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "You pay off your mom's car. Then her credit card. Then the mortgage."
+  },
+  {
+   "scene": "day1",
+   "who": "MOM",
+   "text": "Where did you get this?",
+   "act": "shocked, suspicious"
+  },
+  {
+   "scene": "day1",
+   "who": "YOU",
+   "text": "Long story. Very legal."
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "Lunch for the whole school. A new laptop for Theo. Still 600,000 dollars left, and it's 9 p.m."
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "At midnight, it's gone."
+  },
+  {
+   "scene": "study",
+   "who": "NARRATOR",
+   "text": "In 2008, researchers at Harvard and the University of British Columbia gave people money to spend. The ones who spent it on someone else were happier that night than the ones who spent it on themselves."
+  },
+  {
+   "scene": "study",
+   "who": "NARRATOR",
+   "text": "You were the happiest kid in America. And completely broke."
+  },
+  {
+   "scene": "diner",
+   "who": "NARRATOR",
+   "text": "Day 3. You eat at the diner on Route 9. Your waitress is Kathy. She's been working doubles for 11 years."
+  },
+  {
+   "scene": "diner",
+   "who": "NARRATOR",
+   "text": "The bill is 14 dollars. You leave a tip of 10,000."
+  },
+  {
+   "scene": "diner",
+   "who": "KATHY",
+   "text": "Honey, I think you made a mistake."
+  },
+  {
+   "scene": "diner",
+   "who": "YOU",
+   "text": "No mistake."
+  },
+  {
+   "scene": "diner",
+   "who": "NARRATOR",
+   "text": "Theo filmed the whole thing."
+  },
+  {
+   "scene": "viral",
+   "who": "NARRATOR",
+   "text": "24 hours later: 4 million views."
+  },
+  {
+   "scene": "viral",
+   "who": "NARRATOR",
+   "text": "And here's the part nobody tells you. YouTube pays creators 55 percent of the ad money on their videos."
+  },
+  {
+   "scene": "viral",
+   "who": "NARRATOR",
+   "text": "That money is yours. Earned. It doesn't turn to smoke."
+  },
+  {
+   "scene": "viral",
+   "who": "NARRATOR",
+   "text": "So you give the million away on camera. Every single day."
+  },
+  {
+   "scene": "viral",
+   "who": "NARRATOR",
+   "text": "A car for a pizza driver. A year of rent for a nurse. A whole toy store for a children's hospital."
+  },
+  {
+   "scene": "viral",
+   "who": "THEO",
+   "text": "We hit 10 million subscribers! Ten! Million!",
+   "act": "ecstatic, shouting"
+  },
+  {
+   "scene": "viral",
+   "who": "NARRATOR",
+   "text": "Your first payout: 8,400 dollars. Then 61,000. Then a sponsor offers 240,000 for one video."
+  },
+  {
+   "scene": "loophole",
+   "who": "NARRATOR",
+   "text": "Then Theo has an idea."
+  },
+  {
+   "scene": "loophole",
+   "who": "THEO",
+   "text": "What if you give the money to me, and I buy you a car?"
+  },
+  {
+   "scene": "loophole",
+   "who": "NARRATOR",
+   "text": "He buys you a car. You sit in it. It turns to smoke around you."
+  },
+  {
+   "scene": "loophole",
+   "who": "NARRATOR",
+   "text": "So the money doesn't care whose hand it's in. It knows who it's really for."
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "But something changes. Everyone loves you now."
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "Kids you've never met save you a seat. Your phone has 400 messages a day. Every one of them asks for something."
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "You can't tell who actually likes you anymore."
+  },
+  {
+   "scene": "ava",
+   "who": "NARRATOR",
+   "text": "Except Ava. Ava is the only person who won't take a dollar."
+  },
+  {
+   "scene": "ava",
+   "who": "AVA",
+   "text": "I don't want your money. I want to know why you do it."
+  },
+  {
+   "scene": "ava",
+   "who": "YOU",
+   "text": "Because it disappears at midnight."
+  },
+  {
+   "scene": "ava",
+   "who": "AVA",
+   "text": "Everything disappears at midnight. That's not a reason."
+  },
+  {
+   "scene": "ava",
+   "who": "NARRATOR",
+   "text": "She's the first person in weeks who asked you a question that wasn't about money."
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "Day 29. The biggest sponsor in the world calls."
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "Tomorrow, live. Give away 1 million dollars to 100 families in 1 hour. They pay you 1 million dollars. Real money. Yours."
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "100 families are told. 100 families plan their lives around it."
+  },
+  {
+   "scene": "day30",
+   "who": "NARRATOR",
+   "text": "Day 30. 7 a.m."
+  },
+  {
+   "scene": "day30",
+   "who": "NARRATOR",
+   "text": "Your bed is empty."
+  },
+  {
+   "scene": "day30",
+   "who": "NARRATOR",
+   "text": "No cash. No note. Nothing. The money stopped."
+  },
+  {
+   "scene": "day30",
+   "who": "THEO",
+   "text": "Bro. The show is at 8. They already told the families!",
+   "act": "panicked"
+  },
+  {
+   "scene": "day30",
+   "who": "NARRATOR",
+   "text": "You check your bank account. Everything you earned in 30 days. 1 million dollars. Real. Yours."
+  },
+  {
+   "scene": "day30",
+   "who": "NARRATOR",
+   "text": "The money that never turned to smoke."
+  },
+  {
+   "scene": "live",
+   "who": "NARRATOR",
+   "text": "8 p.m. 30 million people watching live. 100 families on stage."
+  },
+  {
+   "scene": "live",
+   "who": "NARRATOR",
+   "text": "You walk out without a single magic dollar."
+  },
+  {
+   "scene": "live",
+   "who": "NARRATOR",
+   "text": "And you give away your own."
+  },
+  {
+   "scene": "live",
+   "who": "NARRATOR",
+   "text": "Every check is yours. Every dollar you'll never get back."
+  },
+  {
+   "scene": "live",
+   "who": "AVA",
+   "text": "You're giving away all of it?"
+  },
+  {
+   "scene": "live",
+   "who": "YOU",
+   "text": "Feels like the first day."
+  },
+  {
+   "scene": "live",
+   "who": "NARRATOR",
+   "text": "It's the most-watched live giveaway of the year. And for the first time, you're not sure the money will come back."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "After the show, you go to the diner. Kathy is waiting."
+  },
+  {
+   "scene": "twist",
+   "who": "KATHY",
+   "text": "Last year, a million dollars showed up on my bed every morning. For 30 days."
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Wait. You?",
+   "act": "stunned"
+  },
+  {
+   "scene": "twist",
+   "who": "KATHY",
+   "text": "On the last day, I got to pick who's next. I picked the kid who left 10,000 on a 14-dollar bill."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "She hands you a napkin. The handwriting matches the note. K."
+  },
+  {
+   "scene": "twist",
+   "who": "KATHY",
+   "text": "And tonight you gave away everything. You know what that means."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Tomorrow morning, someone wakes up next to a million dollars. And you're the one who chose them."
+  },
+  {
+   "scene": "endcard",
+   "who": "NARRATOR",
+   "text": "If you got 1 million dollars a day but couldn't spend a cent on yourself, who would you give it to first? Tell me in the comments."
+  }
+ ]
+}
