@@ -24,6 +24,12 @@ import { Teaser as TwiceTeaser, TEASER_DURATION as TW_TEASER } from "./tw/Teaser
 import { Episode as Million, DURATION as MI_DURATION } from "./mi/Episode";
 import { Episode as Fixit, DURATION as FX_DURATION } from "./fx/Episode";
 import { Episode as Memory, DURATION as ME_DURATION } from "./me/Episode";
+import { Thumb as MillionThumb } from "./mi/Thumb";
+import { Thumb as FixitThumb } from "./fx/Thumb";
+import { Thumb as MemoryThumb } from "./me/Thumb";
+import { Teaser as MillionTeaser, TEASER_DURATION as MI_TEASER } from "./mi/Teaser";
+import { Teaser as FixitTeaser, TEASER_DURATION as FX_TEASER } from "./fx/Teaser";
+import { Teaser as MemoryTeaser, TEASER_DURATION as ME_TEASER } from "./me/Teaser";
 import timeline from "../public/test-scene/timeline.json";
 
 export const FPS = 30;
@@ -57,5 +63,11 @@ export const Root = () => (
     <Composition id="Million" component={Million} durationInFrames={Math.ceil(MI_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="Fixit" component={Fixit} durationInFrames={Math.ceil(FX_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="Memory" component={Memory} durationInFrames={Math.ceil(ME_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="MillionThumb" component={MillionThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="FixitThumb" component={FixitThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="MemoryThumb" component={MemoryThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="MillionTeaser" component={MillionTeaser} durationInFrames={Math.ceil(MI_TEASER * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="FixitTeaser" component={FixitTeaser} durationInFrames={Math.ceil(FX_TEASER * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="MemoryTeaser" component={MemoryTeaser} durationInFrames={Math.ceil(ME_TEASER * FPS)} fps={FPS} width={1080} height={1920} />
   </>
 );

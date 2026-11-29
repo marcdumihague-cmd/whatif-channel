@@ -1,6 +1,6 @@
 """Mix an episode: voice + a generated ambient music bed + generated phone/knock sounds.
 
-    .venv-qwen/bin/python tts/mix.py one-minute|dreams|watched|except|secretly|stoptime|twice
+    .venv-qwen/bin/python tts/mix.py one-minute|dreams|watched|except|secretly|stoptime|twice|million|fixit|memory
 
 Reads video/public/<name>/voice.wav and timeline.json, writes video/public/<name>/mix.wav.
 Every sound is synthesised here (no third-party audio, nothing to license). Cue times mirror the
@@ -264,6 +264,35 @@ elif name == "twice":  # cues mirror video/src/tw/Episode.tsx; soft and low only
         x += 1.0 - 0.45 * (x - S(f2 + 6)) / max(1.0, S(f2 + 9) - S(f2 + 6))
     place(sfx, whoosh(3.0), S(f2 + 10) + 0.4, 0.3)  # the studio explodes
     quiets = [(S(f1 + 6), E(f1 + 6)), (S(f2 + 6), S(f2 + 10))]
+elif name in ("million", "fixit", "memory"):  # cues mirror video/src/{mi,fx,me}/Episode.tsx; soft and low only
+    D = lambda i: E(i) - S(i)
+    F = lambda i, f: S(i) + D(i) * f
+    find = lambda text: next(i for i, l in enumerate(L) if l["text"].startswith(text))
+    place(sfx, thump(), 0.05, 0.5)  # the hook lands
+    if name == "million":
+        for i, f in ((4, 0.15), (find("At midnight, it's gone"), 0.1), (find("He buys you a car"), 0.55)):
+            place(sfx, whoosh(1.6), F(i, f), 0.3)  # cash turns to smoke
+        for i in (find("The bill is 14"), find("24 hours later"), find("Your first payout")):
+            place(sfx, whoosh(0.9), S(i) + 0.3, 0.2)  # a win lands
+        place(sfx, thump(), S(find("Your bed is empty")), 0.5)
+        x = S(find("And you give away your own"))
+        place(sfx, whoosh(3.0), x, 0.25)
+        quiets = [(S(find("Your bed is empty")), E(find("No cash. No note"))), (S(find("She hands you a napkin")), E(find("She hands you a napkin")))]
+    elif name == "fixit":
+        for i, f in ((1, 0.25), (3, 0.45), (find("You touch it. Then you sleep"), 0.05), (find("1. 2. 3."), 0.05)):
+            place(sfx, whoosh(1.4), F(i, f), 0.25)  # the fix shimmer
+            for k in range(3):
+                place(sfx, knock() * 0.4, F(i, f) + k * 0.5, 0.25)  # 1-2-3
+        place(sfx, thump(), 0.55, 0.5)  # the phone hits the sidewalk
+        place(sfx, hum(D(find("Friday night")) + D(find("The bakery. The oven"))), S(find("Friday night")), 0.08)  # fire, low
+        quiets = [(S(find("You can fix one of them")), E(find("And whichever you pick"))), (S(find("He hands you the watch")), E(find("He hands you the watch")))]
+    else:
+        for text in ("The rules. Anything you see", "Every question, you can see", "You do it in 1 look", "You read every page", "She tells you everything"):
+            place(sfx, knock() * 0.5, S(find(text)) + 0.3, 0.25)  # the memory shutter
+        place(sfx, thump(), S(find("Your phone rings")), 0.5)
+        place(sfx, whoosh(2.0), S(find("You take off the microphone")) + 0.5, 0.3)
+        place(sfx, whoosh(1.4), S(find("And you remember. You were 5")), 0.3)  # into the flashback
+        quiets = [(S(find("On TV in the corner")), E(find("You don't look at it once"))), (S(find("The last page says")), E(find("She didn't lose her memory")))]
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
 music = pad(n)

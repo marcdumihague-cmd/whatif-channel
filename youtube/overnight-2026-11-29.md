@@ -27,7 +27,7 @@ Episode 10
 - [x] idea picked + saturation saved in research/ (`research/idea-checks-2026-11-29.md`)
 - [x] script.json written, fact-checked (research/fact-checks.md)
 - [ ] voice chain done (WARNING lines noted below)
-- [x] sets + scenes written, tsc clean (thumbnail still to do)
+- [x] sets + scenes + thumbnail written, tsc clean
 - [ ] mix + hf-check ok
 - [ ] stills checked on the real timeline (3 rounds)
 - [ ] rendered, final frames checked
@@ -39,7 +39,7 @@ Episode 11
 - [x] idea picked + saturation saved in research/
 - [x] script.json written, fact-checked
 - [ ] voice chain done
-- [x] sets + scenes written, tsc clean (thumbnail still to do)
+- [x] sets + scenes + thumbnail written, tsc clean
 - [ ] mix + hf-check ok
 - [ ] stills checked (3 rounds)
 - [ ] rendered, final frames checked
@@ -51,13 +51,22 @@ Episode 12
 - [x] idea picked + saturation saved in research/
 - [x] script.json written, fact-checked
 - [ ] voice chain done
-- [ ] sets + scenes + thumbnail written, tsc clean
+- [x] sets + scenes + thumbnail written, tsc clean
 - [ ] mix + hf-check ok
 - [ ] stills checked (3 rounds)
 - [ ] rendered, final frames checked
 - [ ] packaging.md
 - [ ] teaser + captions
 - [ ] episodes.md + lessons.md updated, committed, pushed, files sent
+
+## Titles (scored with title.py)
+
+- 10: What If You Got $1,000,000 Every Day? (100) · thumbnail NOT FOR YOU
+- 11: What If You Could Fix Anything You Touch? ($4M) (100) · thumbnail 3 SECONDS
+- 12: What If You Never Forgot Anything? ($1M) (100) · thumbnail BANNED
+
+Teasers: `video/src/{mi,fx,me}/Teaser.tsx` on the shared `video/src/v2/teaser.tsx`; their call-to-action lines are in
+`episodes/<name>-teaser/script.json` and must be voiced (`.venv-qwen/bin/python tts/voice.py episodes/<name>-teaser/script.json`).
 
 ## Notes for the user and the next session
 
