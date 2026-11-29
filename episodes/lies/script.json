@@ -1,0 +1,104 @@
+{
+ "title": "What If You Got $100 Every Time Someone Lied to You?",
+ "pace": {
+  "gap": 0.2,
+  "scene_gap": 0.35
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "AVA": "roommate",
+  "DAD": "dad"
+ },
+ "facts": [
+  {
+   "claim": "The average person tells 1-2 lies a day (mean 1.65, survey of 1,000 US adults)",
+   "source": "Serota, Levine & Boster (2010), Human Communication Research"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Your mom just said she loves your haircut. 100 dollars appears in your pocket."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Every lie anyone tells you pays 100 dollars. Cash. Instantly."
+  },
+  {
+   "scene": "day",
+   "who": "THEO",
+   "text": "Bro, I totally did my half of the project."
+  },
+  {
+   "scene": "day",
+   "who": "NARRATOR",
+   "text": "100 dollars."
+  },
+  {
+   "scene": "day",
+   "who": "NARRATOR",
+   "text": "Your teacher: this won't be on the test. 100 dollars."
+  },
+  {
+   "scene": "day",
+   "who": "DAD",
+   "text": "I'm not mad. I'm just disappointed. Also, I'm not mad.",
+   "act": "forced calm"
+  },
+  {
+   "scene": "day",
+   "who": "NARRATOR",
+   "text": "200 dollars."
+  },
+  {
+   "scene": "fact",
+   "who": "NARRATOR",
+   "text": "A 2010 study of 1,000 Americans found the average person tells 1 or 2 lies a day. You know more people than that."
+  },
+  {
+   "scene": "rich",
+   "who": "NARRATOR",
+   "text": "By Friday, you have 4,700 dollars. And you don't trust anyone."
+  },
+  {
+   "scene": "ava",
+   "who": "NARRATOR",
+   "text": "Then Ava walks up to you."
+  },
+  {
+   "scene": "ava",
+   "who": "AVA",
+   "text": "Just so you know, I don't like you. At all.",
+   "act": "trying to sound cold"
+  },
+  {
+   "scene": "ava",
+   "who": "NARRATOR",
+   "text": "Your pocket gets heavier. 200 dollars."
+  },
+  {
+   "scene": "ava",
+   "who": "YOU",
+   "text": "Wanna get pizza?"
+  },
+  {
+   "scene": "ava",
+   "who": "AVA",
+   "text": "I guess."
+  },
+  {
+   "scene": "ava",
+   "who": "NARRATOR",
+   "text": "0 dollars."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "If every lie paid you 100 dollars, who would make you rich first? Tell me in the comments."
+  }
+ ]
+}

@@ -75,3 +75,10 @@ Each fact in `episodes/dreams/script.json`, checked before writing:
 | Counting cards in your head is legal, but a casino can throw you out for it | True for Nevada (mental counting legal, casinos may refuse service or ban; devices are a felony). New Jersey bars casinos from barring counters, so "a casino can" not "every casino" | KNPR (2015), Las Vegas Advisor, Shouse Law, Rosenblum Law |
 | A Soviet psychologist studied Solomon Shereshevsky for 30 years; he could repeat lists heard years before | True (Luria, The Mind of a Mnemonist, 1968). A later diary suggests his recall was not literally perfect, so the script says "lists heard years before", not "everything" | Wikipedia "Solomon Shereshevsky"; History Today; Psychology Today |
 | The fastest person memorized a shuffled deck in 12.74 seconds | True as the memory-sport record (Shijir-Erdene Bat-Enkh, 2018); Guinness lists 13.96 s under its own format | Wikipedia "Memory sport"; arXiv 2504.06747; Guinness World Records |
+
+## Shorts after episode 12: lies and looks (2026-11-29)
+
+| Claim in the script | Verdict | Source |
+|---|---|---|
+| A 2010 study of 1,000 Americans: the average person tells 1 or 2 lies a day | True (mean 1.65; skewed, ~60% told none) | Serota, Levine & Boster (2010), Human Communication Research |
+| A 2016 study of almost 500 people: most like eye contact to last just over 3 seconds | True (498 Science Museum visitors; average just over 3 s, most 2-5 s). The popular "3.3 s" figure was not confirmed, so it's not used | Binetti et al. (2016), Royal Society Open Science 3:160086; BPS Research Digest |
