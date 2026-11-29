@@ -38,7 +38,7 @@ const ColdOpen: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1320} y={985} look={BOSS} mood="angry" t={t} p={pose(t >= S(2) ? "point" : "hips", { turn: -0.5, aR: 80 })} flip lookX={0.7} {...say(t, "BOSS")} seed={9} />
           <Person x={820} y={985} look={YOU} mood={at<Mood>(t, [[0, "smug"], [S(2), "nervous"], [S(5), "determined"]])} t={t} p={pose(t < S(2) ? "hold" : "shrug", { turn: 0.5 })} lookX={0.7} seed={1} />
           <Person x={560} y={985} look={THEO} mood="worried" t={t} p={pose("facepalm", { turn: 0.5 })} lookX={0.7} {...say(t, "THEO")} seed={2} />
-          {t >= S(1) && t < S(2) && <g transform="translate(960 380)">{Array.from({ length: 6 }, (_, k) => <g key={k} transform={`translate(${(k - 2.5) * 150} 0) scale(${pop(t, S(1) + 0.3 + k * 0.15)})`}><PlayingCard v={["10", "J", "Q", "K", "10", "J"][k]} suit={k % 4} s={1.3} glow /></g>)}<T x={0} y={150} s={44} w={900} c="#FFE14A">LEFT IN THE SHOE: 38 TENS</T></g>}
+          {t >= S(1) && t < S(2) && <g transform="translate(960 400)">{Array.from({ length: 6 }, (_, k) => <g key={k} transform={`translate(${(k - 2.5) * 150} 0) scale(${pop(t, S(1) + 0.3 + k * 0.15)})`}><PlayingCard v={["10", "J", "Q", "K", "10", "J"][k]} suit={k % 4} s={1.3} glow /></g>)}<T x={0} y={-150} s={44} w={900} c="#FFE14A">LEFT IN THE SHOE: 38 TENS</T></g>}
           {t >= S(3) && t < S(4) && <g transform={`translate(1500 250) scale(${pop(t, S(3) + 0.3)})`}><rect x={-150} y={-90} width={300} height={180} rx={10} fill="#FFFFFF" stroke="#0B0E1A" strokeWidth={5} /><rect x={-120} y={-66} width={110} height={120} fill="#2A3050" /><circle cx={-65} cy={-20} r={28} fill="#F0BE9C" /><T x={60} y={-20} s={24} w={900} c="#D9343C">BANNED</T><T x={60} y={20} s={20} w={800} c="#3A3F52">FOR LIFE</T></g>}
         </Casino>
       </Frame>
@@ -60,10 +60,10 @@ const Promise: React.FC<ShotProps> = ({ t }) => {
         <g transform="translate(960 680)"><CardFan t={t} at={S(a) + 0.6} n={13} s={2} speed={0.08} /></g>
       </g>
       {t > b1 && <g>
-        <g transform={`translate(960 620) scale(${pop(t, b1)})`}><rect x={-250} y={-60} width={500} height={110} rx={30} fill="#0B0E1A" stroke="#FFFFFF" strokeWidth={6} /><T x={0} y={18} s={64} w={900}>IN 30 DAYS</T></g>
-        <g transform={`translate(440 830) scale(${pop(t, b2)}) rotate(-4)`}><rect x={-230} y={-90} width={460} height={180} rx={28} fill="#0E3A22" stroke="#3BE07A" strokeWidth={8} /><T x={0} y={26} s={70} w={900} c="#6BFFA6">$$$$$$</T></g>
-        <g transform={`translate(960 850) scale(${pop(t, b3)})`}><rect x={-240} y={-90} width={480} height={180} rx={28} fill="#3A0E2A" stroke="#FF8AB0" strokeWidth={8} /><T x={0} y={-6} s={44} w={900}>SHE REMEMBERS</T><T x={0} y={50} s={44} w={900} c="#FF8AB0">YOUR NAME</T></g>
-        <g transform={`translate(1480 830) scale(${pop(t, b4)}) rotate(4)`}><rect x={-240} y={-90} width={480} height={180} rx={28} fill="#2A1E5E" stroke="#B79CFF" strokeWidth={8} /><T x={0} y={-6} s={44} w={900}>WHY GRANDMA</T><T x={0} y={50} s={44} w={900} c="#B79CFF">FORGETS</T></g>
+        <g transform={`translate(960 590) scale(${pop(t, b1)})`}><rect x={-250} y={-60} width={500} height={110} rx={30} fill="#0B0E1A" stroke="#FFFFFF" strokeWidth={6} /><T x={0} y={18} s={64} w={900}>IN 30 DAYS</T></g>
+        <g transform={`translate(440 770) scale(${pop(t, b2)}) rotate(-4)`}><rect x={-230} y={-90} width={460} height={180} rx={28} fill="#0E3A22" stroke="#3BE07A" strokeWidth={8} /><T x={0} y={26} s={70} w={900} c="#6BFFA6">$$$$$$</T></g>
+        <g transform={`translate(960 770) scale(${pop(t, b3)})`}><rect x={-240} y={-90} width={480} height={180} rx={28} fill="#3A0E2A" stroke="#FF8AB0" strokeWidth={8} /><T x={0} y={-6} s={44} w={900}>SHE REMEMBERS</T><T x={0} y={50} s={44} w={900} c="#FF8AB0">YOUR NAME</T></g>
+        <g transform={`translate(1480 770) scale(${pop(t, b4)}) rotate(4)`}><rect x={-240} y={-90} width={480} height={180} rx={28} fill="#2A1E5E" stroke="#B79CFF" strokeWidth={8} /><T x={0} y={-6} s={44} w={900}>WHY GRANDMA</T><T x={0} y={50} s={44} w={900} c="#B79CFF">FORGETS</T></g>
       </g>}
     </Dark>
   );
@@ -98,7 +98,7 @@ const Rules: React.FC<ShotProps> = ({ t, t1 }) => {
         <NursingRoom t={t}>
           <Person x={1000} y={1094} look={GRANDMA} mood={t >= S(gma + 1) ? "worried" : "neutral"} t={t} p={pose("sit", { turn: -0.4 })} flip lookX={0.6} {...say(t, "GRANDMA")} shadow={false} seed={6} />
           <Person x={700} y={985} look={YOU} mood={t >= S(gma + 2) ? "worried" : "sad"} t={t} p={pose({ turn: 0.5 })} lookX={0.7} seed={1} />
-          <Tag t={t} at={S(gma + 2) + 0.6} x={860} y={300} text="REMEMBER: RED NOTEBOOK" bg="#FF8A8A" size={40} />
+          <Tag t={t} at={S(gma + 2) + 0.6} x={760} y={385} text="REMEMBER: RED NOTEBOOK" bg="#FF8A8A" size={40} />
         </NursingRoom>
       </Frame>
       <Chip t={t} from={S(gma) + 0.2} to={S(gma + 1)} text="SUNNY OAKS · SUNDAY" />
@@ -129,7 +129,7 @@ const School: React.FC<ShotProps> = ({ t, t1 }) => {
           <Desk x={760} y={990}><g transform="translate(40 0)"><TestPaper grade="100" good t={t} at={S(a + 1) + 0.8} /></g></Desk>
           {t >= S(a + 2) - 0.1 && <Person x={1200} y={985} look={THEO} mood="shocked" t={t} p={pose("shrug", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />}
           {t < S(a + 2) && <Polaroid t={t} at={S(a + 1) + 0.3} x={760} y={500} tx={1300} ty={380} label="p. 412, fig. 6"><rect x={-70} y={-80} width={140} height={120} fill="#FFFDF2" /><circle cx={0} cy={-20} r={30} fill="#5FA86A" /></Polaroid>}
-          <Tag t={t} at={S(a + 2) + 0.6} x={1200} y={300} text="100 · 100 · 100 · 100 · 100" bg="#3BE07A" size={34} />
+          <Tag t={t} at={S(a + 2) + 0.6} x={1200} y={385} text="100 · 100 · 100" bg="#3BE07A" size={34} />
         </Classroom>
       </Frame>
       <Shutter t={t} at={S(a + 1) + 0.3} />
@@ -216,7 +216,7 @@ const Law: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1100} y={985} look={{ ...extra(8), outfit: "suit", top: "#2A3450" }} mood={t >= F(read, 0.65) ? "shocked" : "worried"} t={t} p={pose("hips", { turn: -0.5 })} flip lookX={0.7} seed={15} />
           {t >= S(theo) - 0.1 && <Person x={1300} y={985} look={THEO} mood="laugh" t={t} p={pose("cheer", { turn: -0.4 })} flip {...say(t, "THEO")} seed={2} />}
           <Tag t={t} at={S(a + 1) + 0.6} until={S(read)} x={420} y={430} text="40,000 PAGES · 3 DAYS" size={40} />
-          {t >= S(read) && t < S(pay) && <Tag t={t} at={S(read) + 0.2} x={760} y={340} text={`PAGE ${page.toLocaleString("en-US")}`} bg={page >= 31207 ? "#3BE07A" : "#FFFFFF"} size={44} />}
+          {t >= S(read) && t < S(pay) && <Tag t={t} at={S(read) + 0.2} x={760} y={385} text={`PAGE ${page.toLocaleString("en-US")}`} bg={page >= 31207 ? "#3BE07A" : "#FFFFFF"} size={44} />}
         </LawOffice>
       </Frame>
       {t >= F(read, 0.6) && t < S(pay) - 0.1 && <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}><Polaroid t={t} at={F(read, 0.6)} x={1300} y={480} label="p. 31,207"><rect x={-90} y={-90} width={180} height={140} fill="#FFFDF2" /><T x={0} y={-50} s={18} w={800} c="#3A3F52">From: CFO</T><rect x={-70} y={-30} width={140} height={10} fill="#FFE14A" /></Polaroid></svg>}
@@ -235,7 +235,7 @@ const Cost: React.FC<ShotProps> = ({ t, t1 }) => {
         <Frame t={t} cam={cuts(t, [[0, C(620, 640, 1.6), C(620, 640, 2.0)]], S(gma))} {...NIGHT}>
           <Bedroom t={t} clock="3:47" day="WEEK 3" night><Person x={620} y={1060} look={YOU} mood={t >= S(a + 1) ? "sad" : "worried"} t={t} p={pose("sit", { aR: 160, eR: 80, head: -10, turn: 0.2 })} shadow={false} seed={1} /></Bedroom>
         </Frame>
-        <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>{bad.map((l, i) => <Polaroid key={l} t={t} at={S(a) + 0.4 + i * 0.7} x={620} y={400} tx={1050 + (i % 2) * 380} ty={260 + Math.floor(i / 2) * 330} label={l} rot={(i - 1.5) * 9}><rect x={-102} y={-114} width={204} height={190} fill="#4A2030" /><T x={0} y={-10} s={44} w={900} c="#FF8A8A">✕</T></Polaroid>)}</svg>
+        <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>{bad.map((l, i) => <Polaroid key={l} t={t} at={S(a) + 0.4 + i * 0.7} x={620} y={400} tx={i % 2 ? 1620 : 300} ty={260 + Math.floor(i / 2) * 380} label={l} rot={(i - 1.5) * 9}><rect x={-102} y={-114} width={204} height={190} fill="#4A2030" /><T x={0} y={-10} s={44} w={900} c="#FF8A8A">✕</T></Polaroid>)}</svg>
       </AbsoluteFill>
     );
   }
@@ -298,7 +298,7 @@ const DriveIn: React.FC<{ t: number }> = ({ t }) => (
 const Grandma: React.FC<ShotProps> = ({ t, t1 }) => {
   const a = first("grandma"), story = a + 1, all = a + 2, ask = a + 3, tv = a + 4, look = a + 5;
   const screen = <g><rect width={332} height={192} fill="#1E1650" /><T x={166} y={90} s={30} w={900} c="#FFE14A">THE MEMORY MILLION</T><T x={166} y={150} s={40} w={900} c="#6BFFA6">WINNER!</T></g>;
-  const cam = cuts(t, [[0, C(960, 580, 1.2), C(980, 580, 1.35)], [S(story) - 0.1, C(1000, 540, 2.4), C(1000, 530, 2.8)], [S(all) - 0.1, C(860, 600, 1.6)], [S(ask) - 0.1, C(1000, 530, 2.7), C(1000, 520, 3.1)], [S(tv) - 0.1, C(1500, 260, 2.4)], [S(look) - 0.1, C(720, 520, 2.6), C(720, 510, 3.0)]], t1);
+  const cam = cuts(t, [[0, C(960, 580, 1.2), C(980, 580, 1.35)], [S(story) - 0.1, C(1000, 620, 2.4), C(1000, 610, 2.8)], [S(all) - 0.1, C(860, 600, 1.6)], [S(ask) - 0.1, C(1000, 625, 2.7), C(1000, 620, 3.1)], [S(tv) - 0.1, C(1500, 260, 2.4)], [S(look) - 0.1, C(720, 520, 2.6), C(720, 510, 3.0)]], t1);
   return (
     <AbsoluteFill>
       <Frame t={t} cam={cam} filter="saturate(1.05)" tint="#FFB86B" tintO={0.2}>
@@ -325,7 +325,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
     // the memory: you at 5, grandma holding your face (warm, soft-edged flashback)
     return (
       <AbsoluteFill>
-        <Frame t={t} cam={cuts(t, [[0, C(960, 600, 1.6), C(960, 580, 2.0)]], t1)} filter="saturate(0.9) sepia(0.25) brightness(1.05)" tint="#FFC27A" tintO={0.3}>
+        <Frame t={t} cam={cuts(t, [[0, C(940, 640, 1.5), C(940, 630, 1.75)]], t1)} filter="saturate(0.9) sepia(0.25) brightness(1.05)" tint="#FFC27A" tintO={0.3}>
           <Bedroom t={t} clock="8:00" day="2010">
             <Person x={1060} y={985} look={{ ...GRANDMA, hair: "#8A6A4C", tall: 1.04 }} mood="love" t={t} p={pose("hug", { turn: -0.4 })} flip lookX={0.8} lookY={0.5} seed={6} />
             <Person x={820} y={985} look={YOU} mood="happy" t={t} s={0.55} p={pose({ turn: 0.6 })} lookX={0.8} lookY={-0.6} seed={1} />
@@ -340,13 +340,13 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   const open = t >= S(p1) - 0.1;
   return (
     <AbsoluteFill>
-      <Frame t={t} cam={cuts(t, [[0, C(1340, 820, 2.0), C(1340, 820, 2.3)], [S(p1) - 0.1, C(960, 540, 1.1)]], S(mem))} {...NIGHT}>
+      <Frame t={t} cam={cuts(t, [[0, C(1300, 650, 2.0), C(1300, 650, 2.3)], [S(p1) - 0.1, C(960, 540, 1.1)]], S(mem))} {...NIGHT}>
         <NursingRoom t={t} night>
           <Person x={800} y={1094} look={GRANDMA} mood="sleepy" t={t} p={pose("sit", { head: -16, lean: 6, turn: -0.2 })} flip shadow={false} seed={6} />
           <Person x={1240} y={985} look={YOU} mood="shocked" t={t} p={pose("holdBoth", { turn: -0.3 })} flip lookX={0.4} lookY={0.5} seed={1} hold={!open ? <g transform="translate(0 -20) scale(0.5)"><RedNotebook /></g> : undefined} />
         </NursingRoom>
       </Frame>
-      {open && <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}><g transform={`translate(960 500) scale(${pop(t, S(p1)) * 1.4})`}><RedNotebook open lines={t >= S(p2) ? ["June 1966.", "Day 1. Today I can", "remember everything.", "I gave it to him.", "He was 5. He'll remember", "for both of us."] : ["June 1966.", "Day 1. Today I can", "remember everything."]} /></g></svg>}
+      {open && <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}><g transform={`translate(960 500) scale(${pop(t, S(p1)) * 1.4})`}><RedNotebook open lines={t >= S(p2) ? ["June 1966.", "Day 1. Today I", "can remember", "everything.", "I gave it to him.", "He was 5.", "He'll remember", "for both of us."] : ["June 1966.", "Day 1. Today I", "can remember", "everything."]} /></g></svg>}
     </AbsoluteFill>
   );
 };

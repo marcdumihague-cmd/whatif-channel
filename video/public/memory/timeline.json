@@ -1,419 +1,426 @@
 {
- "duration": 327.51,
- "estimated": true,
+ "duration": 284.18,
  "lines": [
   {
    "scene": "cold_open",
    "who": "NARRATOR",
    "text": "A casino just banned you for life. For remembering.",
    "start": 0.0,
-   "end": 3.76
+   "end": 3.12
   },
   {
    "scene": "cold_open",
    "who": "NARRATOR",
    "text": "You saw 6 decks of cards once. You know exactly what's left in the shoe.",
-   "start": 4.01,
-   "end": 10.08
+   "start": 3.37,
+   "end": 8.33
   },
   {
    "scene": "cold_open",
    "who": "BOSS",
    "text": "Cash out, kid. And don't come back.",
-   "start": 10.33,
-   "end": 13.32
+   "act": "gruff, threatening",
+   "start": 8.58,
+   "end": 11.38
   },
   {
    "scene": "cold_open",
    "who": "THEO",
    "text": "Bro. They took our picture. We're on a wall now.",
-   "start": 13.57,
-   "end": 17.72
+   "act": "panicked whisper",
+   "start": 11.63,
+   "end": 13.95
   },
   {
    "scene": "cold_open",
    "who": "NARRATOR",
    "text": "Counting cards in your head is legal. But a casino can still throw you out for it.",
-   "start": 17.97,
-   "end": 24.81
+   "start": 14.2,
+   "end": 18.84
   },
   {
    "scene": "cold_open",
    "who": "NARRATOR",
    "text": "Since Tuesday, you remember everything you've ever seen. And you can't forget a single thing.",
-   "start": 25.06,
-   "end": 31.13
+   "start": 19.09,
+   "end": 23.57
   },
   {
    "scene": "promise",
    "who": "NARRATOR",
    "text": "Starting today, you never forget. In 30 days you'll make more money than anyone you know, get the girl who doesn't know your name to remember yours, and find out why your grandma forgets everything.",
-   "start": 31.58,
-   "end": 45.34
+   "start": 24.02,
+   "end": 34.42
   },
   {
    "scene": "rules",
    "who": "NARRATOR",
    "text": "The rules. Anything you see, you keep. Every page, every face, every number. Like a photo.",
-   "start": 45.79,
-   "end": 52.24
+   "start": 34.87,
+   "end": 40.95
   },
   {
    "scene": "rules",
    "who": "NARRATOR",
    "text": "A Soviet psychologist studied a man like this for 30 years. Solomon Shereshevsky. He could repeat lists he'd heard years before.",
-   "start": 52.49,
-   "end": 60.87
+   "start": 41.2,
+   "end": 49.44
   },
   {
    "scene": "rules",
    "who": "NARRATOR",
    "text": "But you can't delete anything. The day you tripped on stage in 3rd grade? 4K. Every time.",
-   "start": 61.12,
-   "end": 67.96
+   "start": 49.69,
+   "end": 55.77
   },
   {
    "scene": "rules",
    "who": "NARRATOR",
    "text": "Your grandma has Alzheimer's. She forgets your name most days. But she always asks one thing.",
-   "start": 68.21,
-   "end": 74.66
+   "start": 56.02,
+   "end": 62.26
   },
   {
    "scene": "rules",
    "who": "GRANDMA",
    "text": "Did you find the red notebook, sweetheart?",
-   "start": 74.91,
-   "end": 77.9
+   "start": 62.51,
+   "end": 64.67
   },
   {
    "scene": "rules",
    "who": "NARRATOR",
    "text": "There is no red notebook. Remember it anyway.",
-   "start": 78.15,
-   "end": 81.53
+   "start": 64.92,
+   "end": 67.88
   },
   {
    "scene": "school",
    "who": "NARRATOR",
    "text": "Monday. Finals week. You read the whole biology textbook in one night. 800 pages.",
-   "start": 81.98,
-   "end": 87.67
+   "start": 68.33,
+   "end": 74.17
   },
   {
    "scene": "school",
    "who": "NARRATOR",
    "text": "Every question, you can see the page. The diagram. The page number.",
-   "start": 87.92,
-   "end": 92.83
+   "start": 74.42,
+   "end": 78.82
   },
   {
    "scene": "school",
    "who": "THEO",
    "text": "You got 100 on all 5 finals? You don't even go to class.",
-   "start": 93.08,
-   "end": 98.38
+   "start": 79.07,
+   "end": 83.39
   },
   {
    "scene": "school",
    "who": "YOU",
    "text": "I went once.",
-   "start": 98.63,
-   "end": 100.08
+   "start": 83.64,
+   "end": 84.76
   },
   {
    "scene": "ava",
    "who": "NARRATOR",
    "text": "Ava sits 2 rows in front of you. She has never said a word to you.",
-   "start": 100.53,
-   "end": 106.99
+   "start": 85.21,
+   "end": 89.45
   },
   {
    "scene": "ava",
    "who": "NARRATOR",
    "text": "But 3 months ago, you heard her say her favorite song, her coffee order, and that she wants to see the northern lights.",
-   "start": 107.24,
-   "end": 116.38
+   "start": 89.7,
+   "end": 95.7
   },
   {
    "scene": "ava",
    "who": "NARRATOR",
    "text": "You remember all of it.",
-   "start": 116.63,
-   "end": 118.86
+   "start": 95.95,
+   "end": 97.47
   },
   {
    "scene": "ava",
    "who": "YOU",
    "text": "Oat latte, extra hot? You said it in September.",
-   "start": 119.11,
-   "end": 122.87
+   "start": 97.72,
+   "end": 100.76
   },
   {
    "scene": "ava",
    "who": "AVA",
    "text": "That's either really sweet or really scary.",
-   "start": 123.12,
-   "end": 126.11
+   "act": "amused, suspicious",
+   "take": "episodes/memory/takes/021_1.wav",
+   "start": 101.01,
+   "end": 103.73
   },
   {
    "scene": "ava",
    "who": "NARRATOR",
    "text": "She takes the coffee.",
-   "start": 126.36,
-   "end": 128.2
+   "start": 103.98,
+   "end": 105.34
   },
   {
    "scene": "cards",
    "who": "NARRATOR",
    "text": "Then YouTube shows you memory champions. The fastest person ever memorized a shuffled deck of cards in 12.74 seconds.",
-   "start": 128.65,
-   "end": 136.26
+   "start": 105.79,
+   "end": 113.79
   },
   {
    "scene": "cards",
    "who": "NARRATOR",
    "text": "You do it in 1 look.",
-   "start": 136.51,
-   "end": 139.12
+   "start": 114.04,
+   "end": 115.32
   },
   {
    "scene": "cards",
    "who": "NARRATOR",
    "text": "So you do the obvious thing. You're 21. You go to a casino.",
-   "start": 139.37,
-   "end": 144.67
+   "start": 115.57,
+   "end": 119.89
   },
   {
    "scene": "cards",
    "who": "NARRATOR",
    "text": "6 decks. You watch every card. You bet big only when the shoe is full of tens.",
-   "start": 144.92,
-   "end": 151.75
+   "start": 120.14,
+   "end": 125.26
   },
   {
    "scene": "cards",
    "who": "NARRATOR",
    "text": "Friday: 9,000 dollars. Saturday: 31,000 dollars. Then the man in the suit.",
-   "start": 152.0,
-   "end": 156.92
+   "start": 125.51,
+   "end": 132.15
   },
   {
    "scene": "cards",
    "who": "BOSS",
    "text": "Cash out, kid. And don't come back.",
-   "start": 157.17,
-   "end": 160.16
+   "start": 132.4,
+   "end": 135.2
   },
   {
    "scene": "law",
    "who": "NARRATOR",
    "text": "So you find a job nobody else can do.",
-   "start": 160.61,
-   "end": 164.37
+   "start": 135.65,
+   "end": 137.81
   },
   {
    "scene": "law",
    "who": "NARRATOR",
    "text": "A law firm has 40,000 pages of documents and 3 days before a trial. They need one email hidden in all of it.",
-   "start": 164.62,
-   "end": 173.77
+   "start": 138.06,
+   "end": 145.02
   },
   {
    "scene": "law",
    "who": "NARRATOR",
    "text": "You read every page in a weekend. You find the email on page 31,207.",
-   "start": 174.02,
-   "end": 179.7
+   "start": 145.27,
+   "end": 151.27
   },
   {
    "scene": "law",
    "who": "NARRATOR",
    "text": "They pay you 250,000 dollars. Then 6 more firms call.",
-   "start": 179.95,
-   "end": 184.1
+   "start": 151.52,
+   "end": 155.92
   },
   {
    "scene": "law",
    "who": "THEO",
    "text": "We're rich. We're actually rich!",
-   "start": 184.35,
-   "end": 186.57
+   "act": "ecstatic",
+   "start": 156.17,
+   "end": 158.73
   },
   {
    "scene": "cost",
    "who": "NARRATOR",
    "text": "But you can't forget the bad stuff either. Every fight. Every mistake. Every time someone laughed at you. All of it, in perfect detail.",
-   "start": 187.02,
-   "end": 196.55
+   "start": 159.18,
+   "end": 167.26
   },
   {
    "scene": "cost",
    "who": "NARRATOR",
    "text": "You stop sleeping. Your head is too full.",
-   "start": 196.8,
-   "end": 200.18
+   "start": 167.51,
+   "end": 170.55
   },
   {
    "scene": "cost",
    "who": "NARRATOR",
    "text": "And every Sunday, at the nursing home, Grandma asks the same thing.",
-   "start": 200.43,
-   "end": 205.35
+   "start": 170.8,
+   "end": 174.56
   },
   {
    "scene": "cost",
    "who": "GRANDMA",
    "text": "Did you find the red notebook?",
-   "start": 205.6,
-   "end": 208.2
+   "start": 174.81,
+   "end": 176.57
   },
   {
    "scene": "offer",
    "who": "NARRATOR",
    "text": "Then the biggest offer yet. A TV show. The Memory Million.",
-   "start": 208.65,
-   "end": 213.18
+   "start": 177.02,
+   "end": 180.94
   },
   {
    "scene": "offer",
    "who": "NARRATOR",
    "text": "Memorize 10 shuffled decks in 1 hour. Live. Get every card right, and you win 1 million dollars.",
-   "start": 213.43,
-   "end": 220.66
+   "start": 181.19,
+   "end": 188.39
   },
   {
    "scene": "offer",
    "who": "NARRATOR",
    "text": "You'd win it in your sleep. If you could sleep.",
-   "start": 220.91,
-   "end": 225.05
+   "start": 188.64,
+   "end": 191.92
   },
   {
    "scene": "day",
    "who": "NARRATOR",
    "text": "Saturday. 7 p.m. The studio. You're on in 10 minutes.",
-   "start": 225.5,
-   "end": 229.65
+   "start": 192.37,
+   "end": 197.57
   },
   {
    "scene": "day",
    "who": "NARRATOR",
    "text": "Your phone rings. The nursing home.",
-   "start": 229.9,
-   "end": 232.51
+   "start": 197.82,
+   "end": 200.46
   },
   {
    "scene": "day",
    "who": "MOM",
    "text": "She's awake. Really awake. She knows who everyone is. She's asking for you.",
-   "start": 232.76,
-   "end": 238.06
+   "act": "crying, urgent",
+   "take": "episodes/memory/takes/043_1.wav",
+   "start": 200.71,
+   "end": 206.63
   },
   {
    "scene": "day",
    "who": "NARRATOR",
    "text": "The doctors say days like this don't last. Maybe an hour.",
-   "start": 238.31,
-   "end": 242.84
+   "start": 206.88,
+   "end": 210.32
   },
   {
    "scene": "day",
    "who": "THEO",
    "text": "Bro, you're on in 10 minutes! It's a million dollars!",
-   "start": 243.09,
-   "end": 247.23
+   "act": "panicked",
+   "start": 210.57,
+   "end": 214.01
   },
   {
    "scene": "day",
    "who": "NARRATOR",
    "text": "You take off the microphone. And you run.",
-   "start": 247.48,
-   "end": 250.86
+   "start": 214.26,
+   "end": 217.22
   },
   {
    "scene": "grandma",
    "who": "NARRATOR",
    "text": "She's sitting up in bed. She knows your name.",
-   "start": 251.31,
-   "end": 255.07
+   "start": 217.67,
+   "end": 220.79
   },
   {
    "scene": "grandma",
    "who": "GRANDMA",
    "text": "June 4th, 1966. The Starlight Drive-In. Your grandpa spilled cola all over my dress. I laughed so hard I cried.",
-   "start": 255.32,
-   "end": 263.32
+   "start": 221.04,
+   "end": 230.08
   },
   {
    "scene": "grandma",
    "who": "NARRATOR",
    "text": "She tells you everything. The song on the radio. The color of his car. What he said when he asked her to dance.",
-   "start": 263.57,
-   "end": 272.71
+   "start": 230.33,
+   "end": 237.13
   },
   {
    "scene": "grandma",
    "who": "GRANDMA",
    "text": "I won't remember this tomorrow. So you have to. For both of us.",
-   "start": 272.96,
-   "end": 278.26
+   "start": 237.38,
+   "end": 242.18
   },
   {
    "scene": "grandma",
    "who": "NARRATOR",
    "text": "On TV in the corner, someone else is winning your million dollars.",
-   "start": 278.51,
-   "end": 283.43
+   "start": 242.43,
+   "end": 246.43
   },
   {
    "scene": "grandma",
    "who": "NARRATOR",
    "text": "You don't look at it once.",
-   "start": 283.68,
-   "end": 286.28
+   "start": 246.68,
+   "end": 248.44
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "After she falls asleep, you open her drawer. Under her sweaters, there's a notebook. A red one.",
-   "start": 286.73,
-   "end": 293.57
+   "start": 248.89,
+   "end": 254.41
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "The first page is in her handwriting. June 1966. Day 1. Today I can remember everything.",
-   "start": 293.82,
-   "end": 300.28
+   "start": 254.66,
+   "end": 261.3
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "The last page says: I gave it to him. He was 5. He'll remember for both of us.",
-   "start": 300.53,
-   "end": 307.75
+   "start": 261.55,
+   "end": 266.99
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "And you remember. You were 5. She held your face and said those exact words.",
-   "start": 308.0,
-   "end": 314.07
+   "start": 267.24,
+   "end": 273.0
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "She didn't lose her memory. She gave it to you.",
-   "start": 314.32,
-   "end": 318.47
+   "start": 273.25,
+   "end": 276.45
   },
   {
    "scene": "endcard",
    "who": "NARRATOR",
    "text": "If you could remember everything you ever saw, what would you use it for first? Tell me in the comments.",
-   "start": 318.92,
-   "end": 326.91
+   "start": 276.9,
+   "end": 282.98
   }
  ]
 }

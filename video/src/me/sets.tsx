@@ -127,7 +127,7 @@ export const RedNotebook: React.FC<{ s?: number; open?: boolean; lines?: string[
     {open ? <g>
       <rect x={-300} y={-200} width={600} height={400} rx={12} fill="#B8343C" />
       <rect x={-288} y={-188} width={286} height={376} fill="#FFFBEA" /><rect x={2} y={-188} width={286} height={376} fill="#FFFBEA" />
-      {lines.map((l, i) => <text key={i} x={i < 3 ? -270 : 20} y={-130 + (i % 3) * 110} fontFamily="'Caveat', 'Comic Sans MS', cursive" fontSize={34} fill="#2A3A7A">{l}</text>)}
+      {lines.map((l, i) => <text key={i} x={i < 4 ? -270 : 20} y={-110 + (i % 4) * 85} fontFamily="'Caveat', 'Comic Sans MS', cursive" fontSize={32} fill="#2A3A7A">{l}</text>)}
     </g> : <g><rect x={-110} y={-150} width={220} height={300} rx={10} fill="#B8343C" stroke="#7A1E24" strokeWidth={6} /><rect x={-110} y={-150} width={26} height={300} fill="#7A1E24" /><rect x={-50} y={-100} width={120} height={50} rx={6} fill="#FFE9C2" /></g>}
   </g>
 );

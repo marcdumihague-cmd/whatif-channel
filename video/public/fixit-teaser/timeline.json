@@ -1,1 +1,12 @@
-{"duration": 5.9, "estimated": true, "lines": [{"scene": "cta", "who": "narrator", "text": "The mansion, or the bakery? Watch the full video on my YouTube channel.", "start": 0, "end": 5.3}]}
+{
+ "duration": 5.68,
+ "lines": [
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "The mansion, or the bakery? Watch the full video on my YouTube channel.",
+   "start": 0.0,
+   "end": 4.48
+  }
+ ]
+}
