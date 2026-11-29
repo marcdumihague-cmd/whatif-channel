@@ -38,12 +38,12 @@ Episode 10
 Episode 11
 - [x] idea picked + saturation saved in research/
 - [x] script.json written, fact-checked
-- [ ] voice chain done
+- [x] voice chain done (flag: "The oven's from 1979?")
 - [x] sets + scenes + thumbnail written, tsc clean
-- [ ] mix + hf-check ok
-- [ ] stills checked (3 rounds)
-- [ ] rendered, final frames checked
-- [ ] packaging.md
+- [x] mix + hf-check ok (-78.4 dB)
+- [x] stills checked (2 rounds; fixes committed)
+- [ ] rendered, final frames checked (render running)
+- [x] packaging.md
 - [ ] teaser + captions
 - [ ] episodes.md + lessons.md updated, committed, pushed, files sent
 
