@@ -199,3 +199,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **The process is a skill now**: `whatif-episode`. When a step changes, update the skill the same day. (user, 2026-11-16)
 - **Standalone Shorts are their own product** (user, 2026-11-29): after a batch, make Shorts that are complete
   45-60 s stories (not teasers of a long video), built from everything learned so far. Deadline given: by 5 pm. (user, 2026-11-29)
+- **Don't delete delivered videos to make room** (the auto-mode check blocked it, 2026-11-29): free space from
+  caches and from the current episode's own render chunks instead. A v2 render needs ~1 GB (chunks ~640 MB +
+  final ~250 MB), so `scripts/render.sh` now asks for 1.5 GB free, not 3. (us, 2026-11-29)

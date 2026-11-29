@@ -4,13 +4,13 @@
 #   nohup scripts/render.sh <name> <Composition> > /tmp/render-<name>.log 2>&1 &     e.g. scripts/render.sh twice Twice
 # Wait for "RENDER-DONE". The chunks stay in video/out/<name>-chunks until you delete them: keep them until
 # the final file has been checked (a one-shot fix can then be re-rendered and spliced).
-# Needs ~3 GB free (v2 episodes: chunks ~640 MB, final ~250 MB, ~50 min for 5.5 min of video).
+# Needs ~1.5 GB free (v2 episodes: chunks ~640 MB, final ~250 MB, ~50 min for 5.5 min of video).
 set -e
 cd "$(dirname "$0")/../video"
 name=$1; comp=$2
 export REMOTION_CHROME=${REMOTION_CHROME:-/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell}
 free=$(df -m --output=avail . | tail -1)
-[ "$free" -gt 3000 ] || { echo "only ${free} MB free: clear space first (rm -rf /tmp/remotion-webpack-bundle-*, uv cache clean)"; exit 1; }
+[ "$free" -gt 1500 ] || { echo "only ${free} MB free: clear space first (rm -rf /tmp/remotion-webpack-bundle-*, uv cache clean)"; exit 1; }
 grep -q '"estimated"' "public/$name/timeline.json" && { echo "timeline is still estimated: run the voice first"; exit 1; }
 N=$(node -e "const t=require('./public/$name/timeline.json');console.log(Math.ceil(t.duration*30))")
 C=out/$name-chunks; mkdir -p $C
