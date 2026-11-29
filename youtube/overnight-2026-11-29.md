@@ -59,6 +59,17 @@ Episode 12
 - [ ] teaser + captions
 - [ ] episodes.md + lessons.md updated, committed, pushed, files sent
 
+## After the three episodes: 2 standalone Shorts (user, 2026-11-29)
+
+"When you are done, I want you to learn from everything and make another 2 shorts before 5 pm tomorrow, no
+long form video." Deadline: 2026-11-30, 5 pm (the user's time). These are NOT teasers of a long video: each is
+a complete vertical (1080x1920) "what if" story of 45-60 s with its own hook, payoff and question, built from
+the lessons of every episode so far (2-second hook, one twist, money/crush, no recap).
+
+- [ ] lessons reviewed (youtube/lessons.md, retention-hook research, teaser patterns) and 2 premises picked
+- [ ] short 1: script, voice, vertical scenes, render, captions per platform
+- [ ] short 2: script, voice, vertical scenes, render, captions per platform
+
 ## Titles (scored with title.py)
 
 - 10: What If You Got $1,000,000 Every Day? (100) · thumbnail NOT FOR YOU
