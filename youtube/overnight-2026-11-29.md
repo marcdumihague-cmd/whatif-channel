@@ -17,7 +17,7 @@ Names and premises are filled in once picked (step 1).
 
 | # | Name | Premise | Status |
 |---|---|---|---|
-| 10 | `million` | $1,000,000 every morning, gone at midnight, and it turns to smoke if spent on yourself | voice running |
+| 10 | `million` | $1,000,000 every morning, gone at midnight, and it turns to smoke if spent on yourself | rendered + sent; teaser waits for its voice |
 | 11 | `fixit` | You can fix anything you touch; every fix costs sleep | script + scenes written, waiting for voice |
 | 12 | `memory` | You remember everything you ever saw | script written, waiting for voice |
 
@@ -30,7 +30,7 @@ Episode 10
 - [x] sets + scenes + thumbnail written, tsc clean
 - [x] mix + hf-check ok (-77.6 dB)
 - [x] stills checked on the real timeline (2 rounds; fixes committed)
-- [ ] rendered, final frames checked (render started: `scripts/render.sh million Million`)
+- [x] rendered, final frames checked (`video/out/million.mp4`, 5:03; sent)
 - [x] packaging.md (title scored, description, chapters, tags)
 - [ ] teaser rendered + Shorts/TikTok/Instagram captions in packaging.md
 - [ ] episodes.md + lessons.md updated, committed, pushed, files sent

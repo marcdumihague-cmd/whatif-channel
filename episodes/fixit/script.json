@@ -122,7 +122,8 @@
    "scene": "phones",
    "who": "THEO",
    "text": "I'm quitting school. I'm your manager now.",
-   "act": "excited, fast"
+   "act": "excited, fast",
+   "take": "episodes/fixit/takes/018_0.wav"
   },
   {
    "scene": "phones",
@@ -148,7 +149,8 @@
    "scene": "cars",
    "who": "MOM",
    "text": "He's been asleep since yesterday! Is he sick?",
-   "act": "worried, frantic"
+   "act": "worried, frantic",
+   "take": "episodes/fixit/takes/023_0.wav"
   },
   {
    "scene": "cars",
@@ -245,7 +247,8 @@
    "scene": "fire",
    "who": "THEO",
    "text": "Bro. The cameras are set. The buyer comes Saturday.",
-   "act": "panicked"
+   "act": "panicked",
+   "take": "episodes/fixit/takes/042_1.wav"
   },
   {
    "scene": "fire",
