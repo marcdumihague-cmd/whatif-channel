@@ -1,0 +1,322 @@
+{
+ "title": "What If You Could Fix Anything You Touch?",
+ "pace": {
+  "gap": 0.25,
+  "scene_gap": 0.45
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "MOM": "mom",
+  "AVA": "roommate",
+  "GRANDPA": "grandpa"
+ },
+ "facts": [
+  {
+   "claim": "Americans throw away about 150 million phones a year (estimate)",
+   "source": "Widely cited EPA-based estimate (~151 million, 2014 data; earlier EPA releases ~130 million); Wikipedia 'Mobile phone recycling' (~150 million)"
+  },
+  {
+   "claim": "One salvage auction company sells more than 4 million wrecked vehicles a year",
+   "source": "Copart, Fourth Quarter Fiscal 2024 results release ('sold more than 4 million units in the last year')"
+  },
+  {
+   "claim": "Kintsugi: the Japanese art of repairing broken pottery with lacquer and gold so the crack is highlighted",
+   "source": "Wikipedia 'Kintsugi'; Japan Up Close (Government of Japan), 2024"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Your phone just hit the sidewalk. Screen first."
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "You pick it up, and the cracks crawl backwards. Like a video in reverse."
+  },
+  {
+   "scene": "cold_open",
+   "who": "THEO",
+   "text": "Bro. Do that again.",
+   "act": "stunned whisper"
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Theo's skateboard. Snapped in half. You touch it. Brand new."
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Anything you touch, you can fix."
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "But every fix costs you something. And the bigger the fix, the bigger the cost."
+  },
+  {
+   "scene": "promise",
+   "who": "NARRATOR",
+   "text": "Starting today, you can fix anything in 3 seconds. In 30 days you'll make more money than your parents ever have, rebuild something that burned to the ground, and find out who else can do this."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "The rules. Touch it. Count to 3. It's like new."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "It only works on things. You try it on your grandpa's bad knee. Nothing."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "And every fix makes you sleep. A phone, 10 minutes. A car, a whole night."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "Your grandpa has a pocket watch that stopped 20 years ago. He's never let anyone fix it."
+  },
+  {
+   "scene": "rules",
+   "who": "GRANDPA",
+   "text": "Some things stay broken for a reason."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "Strange thing to say. Remember the watch."
+  },
+  {
+   "scene": "phones",
+   "who": "NARRATOR",
+   "text": "Then YouTube shows you a guy who buys broken iPhones and sells them fixed. 300 dollars profit each."
+  },
+  {
+   "scene": "phones",
+   "who": "NARRATOR",
+   "text": "Studies estimate Americans throw away about 150 million phones a year."
+  },
+  {
+   "scene": "phones",
+   "who": "NARRATOR",
+   "text": "Day 2. You buy 40 broken phones online, 20 dollars each."
+  },
+  {
+   "scene": "phones",
+   "who": "NARRATOR",
+   "text": "Touch. 3 seconds. Next. You fall asleep on your desk for 7 hours."
+  },
+  {
+   "scene": "phones",
+   "who": "NARRATOR",
+   "text": "You wake up next to 40 perfect phones. You sell them for 400 dollars each. 16,000 dollars in a weekend."
+  },
+  {
+   "scene": "phones",
+   "who": "THEO",
+   "text": "I'm quitting school. I'm your manager now.",
+   "act": "excited, fast"
+  },
+  {
+   "scene": "phones",
+   "who": "YOU",
+   "text": "You're 16."
+  },
+  {
+   "scene": "cars",
+   "who": "NARRATOR",
+   "text": "So you go bigger. One salvage auction company sells more than 4 million wrecked cars a year."
+  },
+  {
+   "scene": "cars",
+   "who": "NARRATOR",
+   "text": "You buy a crashed Porsche for 9,000 dollars. The whole front is gone."
+  },
+  {
+   "scene": "cars",
+   "who": "NARRATOR",
+   "text": "You touch it. Then you sleep for 19 hours."
+  },
+  {
+   "scene": "cars",
+   "who": "MOM",
+   "text": "He's been asleep since yesterday! Is he sick?",
+   "act": "worried, frantic"
+  },
+  {
+   "scene": "cars",
+   "who": "NARRATOR",
+   "text": "The Porsche sells for 98,000 dollars. Theo's video, Teen fixes wrecked Porsche with his bare hands: 12 million views."
+  },
+  {
+   "scene": "cars",
+   "who": "NARRATOR",
+   "text": "By week 3: 410,000 dollars."
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "But now you sleep more than you're awake. You miss Theo's birthday. You miss whole weekends."
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "Your mom checks if you're breathing."
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "And every time you wake up, Grandpa is sitting by your bed. He never once asks how you fixed the car."
+  },
+  {
+   "scene": "bakery",
+   "who": "NARRATOR",
+   "text": "Ava's family runs the only bakery on Main Street. She works there every morning at 5."
+  },
+  {
+   "scene": "bakery",
+   "who": "AVA",
+   "text": "My grandma opened it in 1979. Same oven. Same sign."
+  },
+  {
+   "scene": "bakery",
+   "who": "YOU",
+   "text": "The oven's from 1979?"
+  },
+  {
+   "scene": "bakery",
+   "who": "AVA",
+   "text": "It's held together with tape and hope."
+  },
+  {
+   "scene": "bakery",
+   "who": "NARRATOR",
+   "text": "You don't touch it. You don't want her to know."
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "Then the biggest flip of your life. A mansion on the hill burned down. The owner sells what's left for 1 dollar."
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "Fixed, it's worth 4 million dollars. But a fix that big? You'd sleep for a week."
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "You buy it. Saturday, you'll touch it. Theo sets up 6 cameras."
+  },
+  {
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "Friday night, 11:40 p.m. Your phone buzzes. Main Street is on fire."
+  },
+  {
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "The bakery. The oven. The sign. All of it."
+  },
+  {
+   "scene": "fire",
+   "who": "AVA",
+   "text": "It's gone. 45 years, and it's just gone.",
+   "act": "crying, broken"
+  },
+  {
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "You can fix one of them. The mansion: 4 million dollars. Or the bakery: nothing for you."
+  },
+  {
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "And whichever you pick, you sleep for a week."
+  },
+  {
+   "scene": "fire",
+   "who": "THEO",
+   "text": "Bro. The cameras are set. The buyer comes Saturday.",
+   "act": "panicked"
+  },
+  {
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "You walk into the smoke and put both hands on the bakery wall."
+  },
+  {
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "1. 2. 3."
+  },
+  {
+   "scene": "wake",
+   "who": "NARRATOR",
+   "text": "You wake up 8 days later."
+  },
+  {
+   "scene": "wake",
+   "who": "NARRATOR",
+   "text": "The buyer is gone. The deal is gone. 4 million dollars, gone."
+  },
+  {
+   "scene": "wake",
+   "who": "NARRATOR",
+   "text": "But the bakery is open. Same oven. Same sign. Every brick like new. The line goes down the whole street."
+  },
+  {
+   "scene": "wake",
+   "who": "NARRATOR",
+   "text": "Theo filmed you walking into the smoke. 31 million views. The sponsors pay more than the mansion ever would."
+  },
+  {
+   "scene": "wake",
+   "who": "AVA",
+   "text": "I don't know how you did it. But you fixed it."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "That night, Grandpa is waiting by your bed. Holding his pocket watch."
+  },
+  {
+   "scene": "twist",
+   "who": "GRANDPA",
+   "text": "I could do it too, you know. Since I was your age."
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Then why didn't you fix the watch?",
+   "act": "stunned"
+  },
+  {
+   "scene": "twist",
+   "who": "GRANDPA",
+   "text": "It stopped the night your grandma died. Some things you keep broken, so you remember."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "He hands you the watch. He didn't fix it like new. He fixed it like kintsugi, the old Japanese art: the crack filled with gold. And it's ticking."
+  },
+  {
+   "scene": "twist",
+   "who": "GRANDPA",
+   "text": "Your turn now. You decide what stays broken."
+  },
+  {
+   "scene": "endcard",
+   "who": "NARRATOR",
+   "text": "If you could fix anything you touched, what's the first thing you'd fix? Tell me in the comments."
+  }
+ ]
+}

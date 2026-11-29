@@ -59,3 +59,11 @@ Each fact in `episodes/dreams/script.json`, checked before writing:
 | 1 million dollars = 10,000 hundred-dollar bills | True (arithmetic); they weigh about 10 kg at ~1 g per note | Money-weight calculators citing the Bureau of Engraving and Printing's 1 g per note |
 | In 2008, researchers at Harvard and UBC: people who spent money on someone else were happier that night than those who spent it on themselves | True (randomized experiment within the paper; Dunn at UBC, Norton at Harvard Business School) | Dunn, Aknin & Norton, Science 319 (2008); Stanford GSB and National Geographic summaries |
 | YouTube pays creators 55 percent of the ad money on their videos | True for long-form watch-page ads (55% of net ad revenue) | YouTube Help, partner earnings overview |
+
+## Episode 11: What If You Could Fix Anything You Touch? (2026-11-29)
+
+| Claim in the script | Verdict | Source |
+|---|---|---|
+| Studies estimate Americans throw away about 150 million phones a year | Estimate: ~151 million is the common EPA-based figure (2014 data); earlier EPA releases said ~130 million. Said as an estimate | Audacy/NPR reports of the EPA figure; Wikipedia "Mobile phone recycling" |
+| One salvage auction company sells more than 4 million wrecked cars a year | True per Copart's own FY2024 results release (more than 4 million units; its IR page says 3M+) | Copart Q4 FY2024 press release |
+| Kintsugi: repairing broken pottery with gold so the crack shows | True (lacquer with powdered gold on the seams; origin not firmly documented) | Wikipedia "Kintsugi"; Japan Up Close (web-japan.org) |
