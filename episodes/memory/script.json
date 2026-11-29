@@ -139,7 +139,8 @@
    "scene": "ava",
    "who": "AVA",
    "text": "That's either really sweet or really scary.",
-   "act": "amused, suspicious"
+   "act": "amused, suspicious",
+   "take": "episodes/memory/takes/021_1.wav"
   },
   {
    "scene": "ava",
@@ -251,7 +252,8 @@
    "scene": "day",
    "who": "MOM",
    "text": "She's awake. Really awake. She knows who everyone is. She's asking for you.",
-   "act": "crying, urgent"
+   "act": "crying, urgent",
+   "take": "episodes/memory/takes/043_1.wav"
   },
   {
    "scene": "day",
