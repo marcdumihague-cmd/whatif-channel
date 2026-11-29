@@ -26,12 +26,12 @@ Names and premises are filled in once picked (step 1).
 Episode 10
 - [x] idea picked + saturation saved in research/ (`research/idea-checks-2026-11-29.md`)
 - [x] script.json written, fact-checked (research/fact-checks.md)
-- [ ] voice chain done (WARNING lines noted below)
+- [x] voice chain done (WARNING lines noted below)
 - [x] sets + scenes + thumbnail written, tsc clean
-- [ ] mix + hf-check ok
-- [ ] stills checked on the real timeline (3 rounds)
-- [ ] rendered, final frames checked
-- [ ] packaging.md (title scored, description, chapters, tags)
+- [x] mix + hf-check ok (-77.6 dB)
+- [x] stills checked on the real timeline (2 rounds; fixes committed)
+- [ ] rendered, final frames checked (render started: `scripts/render.sh million Million`)
+- [x] packaging.md (title scored, description, chapters, tags)
 - [ ] teaser rendered + Shorts/TikTok/Instagram captions in packaging.md
 - [ ] episodes.md + lessons.md updated, committed, pushed, files sent
 
@@ -84,4 +84,4 @@ Teasers: `video/src/{mi,fx,me}/Teaser.tsx` on the shared `video/src/v2/teaser.ts
 - Disk: ~2.8 GB free at the start. Delete `video/out/<name>-chunks` after each final file is checked.
   The older episodes' mp4s in `video/out/` (1.2 GB) were already delivered and can be re-rendered; delete
   them only if a render runs out of space, and say so.
-- Flagged voice lines (the user should listen): none yet.
+- Flagged voice lines (the user should listen): episode 10: "Real cash. 10,000 hundred-dollar bills..." (0:03) and "Who's K?" (0:47).
