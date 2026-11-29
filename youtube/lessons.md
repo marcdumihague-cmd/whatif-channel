@@ -202,3 +202,9 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **Don't delete delivered videos to make room** (the auto-mode check blocked it, 2026-11-29): free space from
   caches and from the current episode's own render chunks instead. A v2 render needs ~1 GB (chunks ~640 MB +
   final ~250 MB), so `scripts/render.sh` now asks for 1.5 GB free, not 3. (us, 2026-11-29)
+- **Seated close-ups need their own camera y**: a sitting person's head is at seatGround + 114*s - 452*s
+  (y ~ 640 for y = 1094), not ~520; episode 11's grandpa close-ups showed only the top of his head. (us, 2026-11-29)
+- **Text held by a flipped Person is mirrored**: wrap the held prop in `scale(-1 1)` when `flip` is set
+  (a $98,000 check read backwards). (us, 2026-11-29)
+- **A split before/after thumbnail needs touching clip rects** (no gap between the halves) and a glow that
+  doesn't wash out the subject. (us, 2026-11-29)

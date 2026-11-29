@@ -44,7 +44,7 @@ const ColdOpen: React.FC<ShotProps> = ({ t, t1 }) => {
           {t < S(1) && <g transform={`translate(${900} ${lerp(700, 960, fall)}) rotate(${fall * 200})`}><Phone broken={t > 0.5 ? 1 : 0} s={1.1} /></g>}
           <Person x={1200} y={985} look={THEO} mood={t > fix1 ? "shocked" : "neutral"} t={t} p={pose(t >= S(3) ? "hold" : "facepalm", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
           <g transform="translate(1000 975)"><Skateboard snapped={t < S(3) ? 1 : 1 - ease(t, fix2, fix2 + 1.4)} s={1.2} /></g>
-          <FixGlow t={t} at={fix1} x={820} y={590} w={120} h={180} d={1.4} />
+          <FixGlow t={t} at={fix1} x={900} y={480} w={120} h={170} d={1.4} />
           <FixGlow t={t} at={fix2} x={1000} y={950} w={460} h={120} d={1.4} />
         </Street>
       </Frame>
@@ -102,7 +102,7 @@ const Rules: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={820} y={985} look={YOU} mood={t >= S(knee) && t < S(sleep) ? "worried" : t >= S(sleep) && t < S(watch) ? "sleepy" : "neutral"} t={t} p={t < S(sleep) ? pose("reach", { turn: 0.5, aR: 40, eR: 30 }) : pose({ turn: 0.5 })} lookX={0.7} seed={1} />
           {t < S(sleep) && <Tag t={t} at={S(knee) + 0.8} x={1100} y={330} text="PEOPLE: NOTHING" bg="#FF8A8A" size={40} />}
           {t >= S(sleep) && t < S(watch) && <Zzz t={t} x={860} y={420} s={1.4} />}
-          <Tag t={t} at={S(a + 5) + 0.3} x={1180} y={330} text="REMEMBER THE WATCH" bg="#B79CFF" size={40} />
+          <Tag t={t} at={S(a + 5) + 0.3} x={1180} y={420} text="REMEMBER THE WATCH" bg="#B79CFF" size={40} />
         </Kitchen>
       </Frame>
       {t >= S(sleep) && t < S(watch) - 0.1 && <Card t={t} from={S(sleep) + 0.2} to={S(watch) - 0.1} x={1400} y={380} w={600} h={360} bg="#11131E">
@@ -185,7 +185,7 @@ const Cars: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <Frame t={t} cam={cuts(t, [[0, C(960, 640, 1.2), C(1000, 640, 1.35)]], t1)} {...DAY}>
-        <Street t={t} light="green"><SportsCar x={1050} y={985} damage={0} t={t} /><Person x={560} y={985} look={YOU} mood="smug" t={t} p={pose("hips", { turn: 0.5 })} lookX={0.7} seed={1} /><Person x={1600} y={985} look={{ ...extra(9), outfit: "suit", top: "#2A2D3C" }} mood="happy" t={t} p={pose("holdUp", { turn: -0.5 })} flip seed={10} hold={<g transform="translate(0 -20)"><rect x={-60} y={-30} width={120} height={50} rx={6} fill="#FFFDF2" stroke="#2F7A4A" strokeWidth={4} /><T x={0} y={4} s={20} w={900} c="#1F5A34">$98,000</T></g>} /></Street>
+        <Street t={t} light="green"><SportsCar x={1050} y={985} damage={0} t={t} /><Person x={560} y={985} look={YOU} mood="smug" t={t} p={pose("hips", { turn: 0.5 })} lookX={0.7} seed={1} /><Person x={1600} y={985} look={{ ...extra(9), outfit: "suit", top: "#2A2D3C" }} mood="happy" t={t} p={pose("holdUp", { turn: -0.5 })} flip seed={10} hold={<g transform="translate(0 -20) scale(-1 1)"><rect x={-60} y={-30} width={120} height={50} rx={6} fill="#FFFDF2" stroke="#2F7A4A" strokeWidth={4} /><T x={0} y={4} s={20} w={900} c="#1F5A34">$98,000</T></g>} /></Street>
       </Frame>
       <VideoCard t={t} from={F(sell, 0.45)} to={S(week) - 0.1} x={1300} y={420} s={0.8} title="TEEN FIXES WRECKED PORSCHE" views="12M views"><g transform="translate(0 60) scale(0.6)"><SportsCar x={0} y={0} damage={0} t={t} /></g></VideoCard>
       <Chip t={t} from={S(week)} text="WEEK 3" />
@@ -196,7 +196,7 @@ const Cars: React.FC<ShotProps> = ({ t, t1 }) => {
 // ---------- 6. cost ----------
 const Cost: React.FC<ShotProps> = ({ t, t1 }) => {
   const a = first("cost"), gp = a + 2;
-  const cam = cuts(t, [[0, C(640, 640, 1.4), C(640, 640, 1.6)], [S(a + 1) - 0.1, C(1300, 520, 2.4)], [S(gp) - 0.1, C(900, 620, 1.5), C(900, 610, 1.8)], [F(gp, 0.55), C(1250, 520, 2.6), C(1250, 510, 3.0)]], t1);
+  const cam = cuts(t, [[0, C(640, 640, 1.4), C(640, 640, 1.6)], [S(a + 1) - 0.1, C(1300, 520, 2.4)], [S(gp) - 0.1, C(900, 620, 1.5), C(900, 610, 1.8)], [F(gp, 0.55), C(1250, 630, 2.4), C(1250, 620, 2.8)]], t1);
   return (
     <AbsoluteFill>
       <Frame t={t} cam={cam} {...NIGHT}>
@@ -206,7 +206,7 @@ const Cost: React.FC<ShotProps> = ({ t, t1 }) => {
           {t >= S(a + 1) - 0.1 && t < S(gp) && <Person x={1300} y={985} look={MOM} mood="worried" t={t} p={pose("reach", { turn: -0.5, aR: 70, eR: 20 })} flip lookX={0.6} lookY={0.4} seed={4} />}
           {t >= S(gp) && <Person x={1250} y={1094} look={GRANDPA} mood="sad" t={t} p={pose("sit", { turn: -0.5 })} flip lookX={0.8} lookY={0.3} shadow={false} seed={7} />}
           {t >= S(gp) && <g transform="translate(1250 990)"><rect x={-90} y={-110} width={180} height={20} rx={6} fill="#8A6A4C" /><rect x={-80} y={-90} width={14} height={90} fill="#8A6A4C" /><rect x={66} y={-90} width={14} height={90} fill="#8A6A4C" /></g>}
-          {t >= F(gp, 0.55) && <Tag t={t} at={F(gp, 0.55)} x={1250} y={330} text="NEVER ASKS" bg="#B79CFF" size={40} />}
+          {t >= F(gp, 0.55) && <Tag t={t} at={F(gp, 0.55)} x={1250} y={430} text="NEVER ASKS" bg="#B79CFF" size={40} />}
         </Bedroom>
       </Frame>
       {t < S(a + 1) && <Card t={t} from={S(a) + 0.4} to={S(a + 1) - 0.1} x={1400} y={420} w={560} h={300} bg="#11131E"><T x={0} y={-60} s={34} w={900} c="#DCE6FF">MISSED</T><T x={0} y={10} s={40} w={900} c="#FF8A8A">THEO'S BIRTHDAY</T><T x={0} y={70} s={40} w={900} c="#FF8A8A">2 WEEKENDS</T></Card>}
@@ -313,7 +313,7 @@ const Wake: React.FC<ShotProps> = ({ t, t1 }) => {
 // ---------- 11. the twist ----------
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   const a = first("twist"), watch = a + 4;
-  const cam = cuts(t, [[0, C(960, 600, 1.2), C(980, 600, 1.35)], [S(a + 1) - 0.1, C(1250, 520, 2.6)], [S(a + 2) - 0.1, C(700, 600, 2.2)], [S(a + 3) - 0.1, C(1250, 510, 2.7), C(1250, 500, 3.1)], [S(watch) - 0.1, C(960, 600, 1.6)], [S(a + 5) - 0.1, C(1250, 520, 2.5), C(1250, 510, 2.9)]], t1);
+  const cam = cuts(t, [[0, C(960, 600, 1.2), C(980, 600, 1.35)], [S(a + 1) - 0.1, C(1250, 630, 2.4)], [S(a + 2) - 0.1, C(700, 630, 2.3)], [S(a + 3) - 0.1, C(1250, 630, 2.5), C(1250, 620, 2.9)], [S(watch) - 0.1, C(960, 600, 1.6)], [S(a + 5) - 0.1, C(1250, 630, 2.4), C(1250, 620, 2.8)]], t1);
   return (
     <AbsoluteFill>
       <Frame t={t} cam={cam} {...NIGHT}>
@@ -324,7 +324,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
           <g transform="translate(1250 990)"><rect x={-90} y={-110} width={180} height={20} rx={6} fill="#8A6A4C" /><rect x={-80} y={-90} width={14} height={90} fill="#8A6A4C" /><rect x={66} y={-90} width={14} height={90} fill="#8A6A4C" /></g>
         </Bedroom>
       </Frame>
-      {t >= S(watch) + 0.6 && t < S(a + 5) - 0.1 && <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}><g transform={`translate(960 470) scale(${pop(t, S(watch) + 0.6) * 2.2})`}><PocketWatch t={t} ticking gold /></g><g transform={`translate(960 840) scale(${pop(t, S(watch) + 1.4)})`}><rect x={-260} y={-50} width={520} height={100} rx={26} fill="#FFD24A" stroke="#0B0E1A" strokeWidth={6} /><T x={0} y={16} s={48} w={900} c="#0B0E1A">KINTSUGI · GOLD</T></g></svg>}
+      {t >= S(watch) + 0.6 && t < S(a + 5) - 0.1 && <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}><g transform={`translate(960 470) scale(${pop(t, S(watch) + 0.6) * 2.2})`}><PocketWatch t={t} ticking gold /></g><g transform={`translate(960 760) scale(${pop(t, S(watch) + 1.4)})`}><rect x={-260} y={-50} width={520} height={100} rx={26} fill="#FFD24A" stroke="#0B0E1A" strokeWidth={6} /><T x={0} y={16} s={48} w={900} c="#0B0E1A">KINTSUGI · GOLD</T></g></svg>}
       <Slam t={t} at={F(a + 1, 0.5)} until={S(a + 2) - 0.1} text="HIM TOO" color="#B79CFF" size={170} y={50} />
     </AbsoluteFill>
   );
@@ -333,8 +333,8 @@ const EndCard: React.FC<ShotProps> = ({ t, t0 }) => {
   const rows = [["WHAT", "WOULD", "YOU", "FIX"], ["FIRST?"]];
   return (
     <Dark t={t} c="#4A3A0E">
-      <g transform="translate(960 420) scale(2)"><PocketWatch t={t} ticking gold /></g>
-      {rows.map((row, r) => { let x = 0; const ws = row.map((w) => { const o = x; x += w.length * 74 + 56; return [w, o] as [string, number]; }); return ws.map(([w, o], k) => <g key={w + r} transform={`translate(${960 - x / 2 + o + (w.length * 74) / 2} ${790 + r * 120}) scale(${pop(t, t0 + 0.6 + (r * 4 + k) * 0.12)})`}><T x={0} y={0} s={100} w={900} c={w === "FIRST?" ? "#FFD24A" : "#FFFFFF"}>{w}</T></g>); })}
+      <g transform="translate(960 340) scale(1.6)"><PocketWatch t={t} ticking gold /></g>
+      {rows.map((row, r) => { let x = 0; const ws = row.map((w) => { const o = x; x += w.length * 74 + 56; return [w, o] as [string, number]; }); return ws.map(([w, o], k) => <g key={w + r} transform={`translate(${960 - x / 2 + o + (w.length * 74) / 2} ${660 + r * 120}) scale(${pop(t, t0 + 0.6 + (r * 4 + k) * 0.12)})`}><T x={0} y={0} s={100} w={900} c={w === "FIRST?" ? "#FFD24A" : "#FFFFFF"}>{w}</T></g>); })}
     </Dark>
   );
 };
