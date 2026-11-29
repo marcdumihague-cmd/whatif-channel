@@ -57,3 +57,10 @@ what if you never forgot anything, what if you remembered everything, photograph
 
 - The voice check flagged no lines; a full listen is still worth it (Claude can't hear the mix).
 - Analytics to watch: 0:00-0:34 (the hook), 2:57-3:37 (the offer and show day), 4:08-4:36 (the twist).
+
+## Vertical teaser (`video/out/memory-teaser.mp4`, one file for all platforms)
+
+Ends on "A million dollars, or one last hour with Grandma? Watch the full video on my YouTube channel"; the link goes in each caption.
+- YouTube Shorts title: **You Never Forget Anything... So the Casino Banned You** / set the long video as the Short's related video. #whatif #shorts
+- TikTok: You remember everything you've ever seen 🧠 A million dollars, or one last hour with Grandma? Full video: link in bio #whatif #animation #storytime
+- Instagram Reels: You never forget anything. $1,000,000 live on TV, or one hour with Grandma? Full video on YouTube, link in bio 👆 #whatif #animation #animatedstory

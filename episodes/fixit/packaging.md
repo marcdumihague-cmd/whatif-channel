@@ -55,3 +55,10 @@ what if you could fix anything you touch, what if you could fix anything, fix an
 
 - Listen to the line the voice check flagged: "The oven's from 1979?" (about 2:24).
 - Analytics to watch: 0:00-0:30 (the hook), 2:54-3:28 (the choice), 3:52-4:22 (the twist).
+
+## Vertical teaser (`video/out/fixit-teaser.mp4`, one file for all platforms)
+
+Ends on "The mansion, or the bakery? Watch the full video on my YouTube channel"; the link goes in each caption.
+- YouTube Shorts title: **Fix Anything in 3 Seconds: The $4M Choice** / set the long video as the Short's related video. #whatif #shorts
+- TikTok: You can fix anything you touch in 3 seconds... then the bakery burns down 🔥 Mansion or bakery? Full video: link in bio #whatif #animation #storytime
+- Instagram Reels: Fix anything in 3 seconds. $4,000,000 mansion or the bakery? Full video on YouTube, link in bio 👆 #whatif #animation #animatedstory

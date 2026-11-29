@@ -59,3 +59,10 @@ two episodes of this batch.
 
 - Listen to 2 lines the voice check flagged: "Real cash. 10,000 hundred-dollar bills..." (0:03) and "Who's K?" (0:47).
 - Analytics to watch: 0:00-0:30 (the hook), 3:31-4:19 (day 30 and the live show), 4:19-4:54 (the twist).
+
+## Vertical teaser (`video/out/million-teaser.mp4`, one file for all platforms)
+
+Ends on "Watch the full video on my YouTube channel"; the link goes in each caption.
+- YouTube Shorts title: **$1,000,000 Every Day, But You Can't Keep It** / description: Full video on my channel 👉 (link the long video as the Short's related video) #whatif #shorts
+- TikTok: You get $1,000,000 every morning... but you can't spend a cent on yourself 💸 Full video: link in bio #whatif #animation #money #storytime
+- Instagram Reels: $1,000,000 on your bed every morning. One rule. Full video on YouTube, link in bio 👆 #whatif #animation #animatedstory
