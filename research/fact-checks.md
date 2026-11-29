@@ -67,3 +67,11 @@ Each fact in `episodes/dreams/script.json`, checked before writing:
 | Studies estimate Americans throw away about 150 million phones a year | Estimate: ~151 million is the common EPA-based figure (2014 data); earlier EPA releases said ~130 million. Said as an estimate | Audacy/NPR reports of the EPA figure; Wikipedia "Mobile phone recycling" |
 | One salvage auction company sells more than 4 million wrecked cars a year | True per Copart's own FY2024 results release (more than 4 million units; its IR page says 3M+) | Copart Q4 FY2024 press release |
 | Kintsugi: repairing broken pottery with gold so the crack shows | True (lacquer with powdered gold on the seams; origin not firmly documented) | Wikipedia "Kintsugi"; Japan Up Close (web-japan.org) |
+
+## Episode 12: What If You Remembered Everything You Ever Saw? (2026-11-29)
+
+| Claim in the script | Verdict | Source |
+|---|---|---|
+| Counting cards in your head is legal, but a casino can throw you out for it | True for Nevada (mental counting legal, casinos may refuse service or ban; devices are a felony). New Jersey bars casinos from barring counters, so "a casino can" not "every casino" | KNPR (2015), Las Vegas Advisor, Shouse Law, Rosenblum Law |
+| A Soviet psychologist studied Solomon Shereshevsky for 30 years; he could repeat lists heard years before | True (Luria, The Mind of a Mnemonist, 1968). A later diary suggests his recall was not literally perfect, so the script says "lists heard years before", not "everything" | Wikipedia "Solomon Shereshevsky"; History Today; Psychology Today |
+| The fastest person memorized a shuffled deck in 12.74 seconds | True as the memory-sport record (Shijir-Erdene Bat-Enkh, 2018); Guinness lists 13.96 s under its own format | Wikipedia "Memory sport"; arXiv 2504.06747; Guinness World Records |

@@ -102,7 +102,8 @@
    "scene": "day1",
    "who": "MOM",
    "text": "Where did you get this?",
-   "act": "shocked, suspicious"
+   "act": "shocked, suspicious",
+   "take": "episodes/million/takes/014_1.wav"
   },
   {
    "scene": "day1",
@@ -183,7 +184,8 @@
    "scene": "viral",
    "who": "THEO",
    "text": "We hit 10 million subscribers! Ten! Million!",
-   "act": "ecstatic, shouting"
+   "act": "ecstatic, shouting",
+   "take": "episodes/million/takes/030_2.wav"
   },
   {
    "scene": "viral",
@@ -284,7 +286,8 @@
    "scene": "day30",
    "who": "THEO",
    "text": "Bro. The show is at 8. They already told the families!",
-   "act": "panicked"
+   "act": "panicked",
+   "take": "episodes/million/takes/050_2.wav"
   },
   {
    "scene": "day30",

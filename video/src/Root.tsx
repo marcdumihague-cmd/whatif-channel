@@ -22,6 +22,7 @@ import { Episode as Twice, DURATION as TW_DURATION } from "./tw/Episode";
 import { Thumb as TwiceThumb } from "./tw/Thumb";
 import { Teaser as TwiceTeaser, TEASER_DURATION as TW_TEASER } from "./tw/Teaser";
 import { Episode as Million, DURATION as MI_DURATION } from "./mi/Episode";
+import { Episode as Fixit, DURATION as FX_DURATION } from "./fx/Episode";
 import timeline from "../public/test-scene/timeline.json";
 
 export const FPS = 30;
@@ -53,5 +54,6 @@ export const Root = () => (
     <Composition id="TwiceThumb" component={TwiceThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="TwiceTeaser" component={TwiceTeaser} durationInFrames={Math.ceil(TW_TEASER * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Million" component={Million} durationInFrames={Math.ceil(MI_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
+    <Composition id="Fixit" component={Fixit} durationInFrames={Math.ceil(FX_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
   </>
 );

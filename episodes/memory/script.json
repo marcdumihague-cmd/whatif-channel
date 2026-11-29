@@ -1,0 +1,333 @@
+{
+ "title": "What If You Remembered Everything You Ever Saw?",
+ "pace": {
+  "gap": 0.25,
+  "scene_gap": 0.45
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "MOM": "mom",
+  "AVA": "roommate",
+  "GRANDMA": "grandma",
+  "BOSS": "older"
+ },
+ "facts": [
+  {
+   "claim": "Counting cards in your head is legal (Nevada), but casinos can ban or remove suspected counters",
+   "source": "KNPR 2015; Las Vegas Advisor; Nevada attorneys (Shouse Law, Rosenblum Law): mental counting not illegal, casinos may refuse service; devices are a felony"
+  },
+  {
+   "claim": "Alexander Luria studied Solomon Shereshevsky for about 30 years; he could recall lists/material heard years earlier",
+   "source": "A. R. Luria, 'The Mind of a Mnemonist' (1968); Wikipedia 'Solomon Shereshevsky'"
+  },
+  {
+   "claim": "Fastest memorization of a shuffled deck: 12.74 seconds (Shijir-Erdene Bat-Enkh, Mongolia)",
+   "source": "Wikipedia 'Memory sport'; Art of Memory forum; arXiv 2504.06747 (memory competitions). Guinness lists 13.96 s (Zou Lujian, 2017) under its own rules"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "A casino just banned you for life. For remembering."
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "You saw 6 decks of cards once. You know exactly what's left in the shoe."
+  },
+  {
+   "scene": "cold_open",
+   "who": "BOSS",
+   "text": "Cash out, kid. And don't come back.",
+   "act": "gruff, threatening"
+  },
+  {
+   "scene": "cold_open",
+   "who": "THEO",
+   "text": "Bro. They took our picture. We're on a wall now.",
+   "act": "panicked whisper"
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Counting cards in your head is legal. But a casino can still throw you out for it."
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Since Tuesday, you remember everything you've ever seen. And you can't forget a single thing."
+  },
+  {
+   "scene": "promise",
+   "who": "NARRATOR",
+   "text": "Starting today, you never forget. In 30 days you'll make more money than anyone you know, get the girl who doesn't know your name to remember yours, and find out why your grandma forgets everything."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "The rules. Anything you see, you keep. Every page, every face, every number. Like a photo."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "A Soviet psychologist studied a man like this for 30 years. Solomon Shereshevsky. He could repeat lists he'd heard years before."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "But you can't delete anything. The day you tripped on stage in 3rd grade? 4K. Every time."
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "Your grandma has Alzheimer's. She forgets your name most days. But she always asks one thing."
+  },
+  {
+   "scene": "rules",
+   "who": "GRANDMA",
+   "text": "Did you find the red notebook, sweetheart?"
+  },
+  {
+   "scene": "rules",
+   "who": "NARRATOR",
+   "text": "There is no red notebook. Remember it anyway."
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "Monday. Finals week. You read the whole biology textbook in one night. 800 pages."
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "Every question, you can see the page. The diagram. The page number."
+  },
+  {
+   "scene": "school",
+   "who": "THEO",
+   "text": "You got 100 on all 5 finals? You don't even go to class."
+  },
+  {
+   "scene": "school",
+   "who": "YOU",
+   "text": "I went once."
+  },
+  {
+   "scene": "ava",
+   "who": "NARRATOR",
+   "text": "Ava sits 2 rows in front of you. She has never said a word to you."
+  },
+  {
+   "scene": "ava",
+   "who": "NARRATOR",
+   "text": "But 3 months ago, you heard her say her favorite song, her coffee order, and that she wants to see the northern lights."
+  },
+  {
+   "scene": "ava",
+   "who": "NARRATOR",
+   "text": "You remember all of it."
+  },
+  {
+   "scene": "ava",
+   "who": "YOU",
+   "text": "Oat latte, extra hot? You said it in September."
+  },
+  {
+   "scene": "ava",
+   "who": "AVA",
+   "text": "That's either really sweet or really scary.",
+   "act": "amused, suspicious"
+  },
+  {
+   "scene": "ava",
+   "who": "NARRATOR",
+   "text": "She takes the coffee."
+  },
+  {
+   "scene": "cards",
+   "who": "NARRATOR",
+   "text": "Then YouTube shows you memory champions. The fastest person ever memorized a shuffled deck of cards in 12.74 seconds."
+  },
+  {
+   "scene": "cards",
+   "who": "NARRATOR",
+   "text": "You do it in 1 look."
+  },
+  {
+   "scene": "cards",
+   "who": "NARRATOR",
+   "text": "So you do the obvious thing. You're 21. You go to a casino."
+  },
+  {
+   "scene": "cards",
+   "who": "NARRATOR",
+   "text": "6 decks. You watch every card. You bet big only when the shoe is full of tens."
+  },
+  {
+   "scene": "cards",
+   "who": "NARRATOR",
+   "text": "Friday: 9,000 dollars. Saturday: 31,000 dollars. Then the man in the suit."
+  },
+  {
+   "scene": "cards",
+   "who": "BOSS",
+   "text": "Cash out, kid. And don't come back."
+  },
+  {
+   "scene": "law",
+   "who": "NARRATOR",
+   "text": "So you find a job nobody else can do."
+  },
+  {
+   "scene": "law",
+   "who": "NARRATOR",
+   "text": "A law firm has 40,000 pages of documents and 3 days before a trial. They need one email hidden in all of it."
+  },
+  {
+   "scene": "law",
+   "who": "NARRATOR",
+   "text": "You read every page in a weekend. You find the email on page 31,207."
+  },
+  {
+   "scene": "law",
+   "who": "NARRATOR",
+   "text": "They pay you 250,000 dollars. Then 6 more firms call."
+  },
+  {
+   "scene": "law",
+   "who": "THEO",
+   "text": "We're rich. We're actually rich!",
+   "act": "ecstatic"
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "But you can't forget the bad stuff either. Every fight. Every mistake. Every time someone laughed at you. All of it, in perfect detail."
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "You stop sleeping. Your head is too full."
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "And every Sunday, at the nursing home, Grandma asks the same thing."
+  },
+  {
+   "scene": "cost",
+   "who": "GRANDMA",
+   "text": "Did you find the red notebook?"
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "Then the biggest offer yet. A TV show. The Memory Million."
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "Memorize 10 shuffled decks in 1 hour. Live. Get every card right, and you win 1 million dollars."
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "You'd win it in your sleep. If you could sleep."
+  },
+  {
+   "scene": "day",
+   "who": "NARRATOR",
+   "text": "Saturday. 7 p.m. The studio. You're on in 10 minutes."
+  },
+  {
+   "scene": "day",
+   "who": "NARRATOR",
+   "text": "Your phone rings. The nursing home."
+  },
+  {
+   "scene": "day",
+   "who": "MOM",
+   "text": "She's awake. Really awake. She knows who everyone is. She's asking for you.",
+   "act": "crying, urgent"
+  },
+  {
+   "scene": "day",
+   "who": "NARRATOR",
+   "text": "The doctors say days like this don't last. Maybe an hour."
+  },
+  {
+   "scene": "day",
+   "who": "THEO",
+   "text": "Bro, you're on in 10 minutes! It's a million dollars!",
+   "act": "panicked"
+  },
+  {
+   "scene": "day",
+   "who": "NARRATOR",
+   "text": "You take off the microphone. And you run."
+  },
+  {
+   "scene": "grandma",
+   "who": "NARRATOR",
+   "text": "She's sitting up in bed. She knows your name."
+  },
+  {
+   "scene": "grandma",
+   "who": "GRANDMA",
+   "text": "June 4th, 1966. The Starlight Drive-In. Your grandpa spilled cola all over my dress. I laughed so hard I cried."
+  },
+  {
+   "scene": "grandma",
+   "who": "NARRATOR",
+   "text": "She tells you everything. The song on the radio. The color of his car. What he said when he asked her to dance."
+  },
+  {
+   "scene": "grandma",
+   "who": "GRANDMA",
+   "text": "I won't remember this tomorrow. So you have to. For both of us."
+  },
+  {
+   "scene": "grandma",
+   "who": "NARRATOR",
+   "text": "On TV in the corner, someone else is winning your million dollars."
+  },
+  {
+   "scene": "grandma",
+   "who": "NARRATOR",
+   "text": "You don't look at it once."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "After she falls asleep, you open her drawer. Under her sweaters, there's a notebook. A red one."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "The first page is in her handwriting. June 1966. Day 1. Today I can remember everything."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "The last page says: I gave it to him. He was 5. He'll remember for both of us."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "And you remember. You were 5. She held your face and said those exact words."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "She didn't lose her memory. She gave it to you."
+  },
+  {
+   "scene": "endcard",
+   "who": "NARRATOR",
+   "text": "If you could remember everything you ever saw, what would you use it for first? Tell me in the comments."
+  }
+ ]
+}
