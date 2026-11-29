@@ -355,7 +355,7 @@ const EndCard: React.FC<ShotProps> = ({ t, t0 }) => {
   return (
     <Dark t={t} c="#2A1E5E">
       <g transform="translate(960 400) scale(1.4)"><RedNotebook /></g>
-      {rows.map((row, r) => { let x = 0; const ws = row.map((w) => { const o = x; x += w.length * 62 + 46; return [w, o] as [string, number]; }); return ws.map(([w, o], k) => <g key={w + r} transform={`translate(${960 - x / 2 + o + (w.length * 62) / 2} ${790 + r * 120}) scale(${pop(t, t0 + 0.6 + (r * 4 + k) * 0.12)})`}><T x={0} y={0} s={96} w={900} c={w === "FIRST?" ? "#B79CFF" : "#FFFFFF"}>{w}</T></g>); })}
+      {rows.map((row, r) => { let x = 0; const ws = row.map((w) => { const o = x; x += w.length * 74 + 56; return [w, o] as [string, number]; }); return ws.map(([w, o], k) => <g key={w + r} transform={`translate(${960 - x / 2 + o + (w.length * 74) / 2} ${790 + r * 120}) scale(${pop(t, t0 + 0.6 + (r * 4 + k) * 0.12)})`}><T x={0} y={0} s={96} w={900} c={w === "FIRST?" ? "#B79CFF" : "#FFFFFF"}>{w}</T></g>); })}
     </Dark>
   );
 };

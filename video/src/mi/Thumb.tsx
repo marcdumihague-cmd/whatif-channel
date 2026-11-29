@@ -11,7 +11,7 @@ export const Thumb: React.FC = () => (
     <Bedroom t={2} clock="7:00" day="MONDAY">
       <BedCash n={54} t={2} />
       <CashPile x={560} y={830} n={14} s={1} glow />
-      <Person x={1280} y={1000} look={YOU} mood="shocked" t={2.5} s={1.25} p={pose("holdUp", { turn: -0.4, aR: 120 })} flip lookX={0.7} lookY={-0.3} blink={false} sweat seed={1} hold={<g opacity={0.5}><Strap s={1.6} /></g>} />
+      <Person x={1280} y={1000} look={YOU} mood="shocked" t={2.5} s={1.25} p={pose("holdUp", { turn: -0.4, aR: 120 })} flip lookX={0.7} lookY={-0.3} blink={false} sweat seed={1} hold={<g opacity={0.5} transform="scale(-1 1)"><Strap s={1.6} /></g>} />
       <Smoke t={1.1} at={0} x={1120} y={420} s={1.6} d={2.2} />
     </Bedroom>
   </ThumbFrame>

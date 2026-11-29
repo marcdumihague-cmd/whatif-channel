@@ -334,7 +334,7 @@ const EndCard: React.FC<ShotProps> = ({ t, t0 }) => {
   return (
     <Dark t={t} c="#4A3A0E">
       <g transform="translate(960 420) scale(2)"><PocketWatch t={t} ticking gold /></g>
-      {rows.map((row, r) => { let x = 0; const ws = row.map((w) => { const o = x; x += w.length * 66 + 46; return [w, o] as [string, number]; }); return ws.map(([w, o], k) => <g key={w + r} transform={`translate(${960 - x / 2 + o + (w.length * 66) / 2} ${790 + r * 120}) scale(${pop(t, t0 + 0.6 + (r * 4 + k) * 0.12)})`}><T x={0} y={0} s={100} w={900} c={w === "FIRST?" ? "#FFD24A" : "#FFFFFF"}>{w}</T></g>); })}
+      {rows.map((row, r) => { let x = 0; const ws = row.map((w) => { const o = x; x += w.length * 74 + 56; return [w, o] as [string, number]; }); return ws.map(([w, o], k) => <g key={w + r} transform={`translate(${960 - x / 2 + o + (w.length * 74) / 2} ${790 + r * 120}) scale(${pop(t, t0 + 0.6 + (r * 4 + k) * 0.12)})`}><T x={0} y={0} s={100} w={900} c={w === "FIRST?" ? "#FFD24A" : "#FFFFFF"}>{w}</T></g>); })}
     </Dark>
   );
 };

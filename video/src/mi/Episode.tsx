@@ -147,7 +147,7 @@ const Rules: React.FC<ShotProps> = ({ t, t1 }) => {
           <CashPile x={640} y={830} n={10} s={0.9} />
           <g transform={`translate(700 560) scale(${pop(t, S(a + 2) + 0.2) * 0.9})`}><Note /></g>
           <Person x={1180} y={985} look={YOU} mood={t >= S(a + 4) ? "worried" : "shocked"} t={t} p={pose("think", { turn: -0.5 })} flip lookX={0.7} lookY={0.3} {...say(t, "YOU")} seed={1} />
-          <Tag t={t} at={S(a + 4) + 0.8} x={1180} y={260} text="WHO IS K?" bg="#B79CFF" size={44} />
+          <Tag t={t} at={S(a + 4) + 0.8} x={1180} y={340} text="WHO IS K?" bg="#B79CFF" size={44} />
         </Bedroom>
       </Frame>
     </AbsoluteFill>
@@ -194,7 +194,7 @@ const Day1: React.FC<ShotProps> = ({ t, t1 }) => {
             {Array.from({ length: 8 }, (_, k) => <g key={k} transform={`translate(${120 + k * 100} ${700 - (k % 3) * 24}) scale(${pop(t, S(i) + 0.3 + k * 0.08)})`}><rect x={-44} y={-12} width={88} height={14} rx={3} fill="#E9C27A" /><rect x={-40} y={-24} width={80} height={14} rx={3} fill="#D9A84E" /><T x={0} y={-12} s={10} w={900} c="#7A4A00">PIZZA</T></g>)}
             <Person x={1260} y={985} look={THEO} mood="laugh" t={t} p={pose("holdUp", { turn: -0.4 })} flip seed={2} hold={<g transform="translate(-10 -20)"><rect x={-60} y={-44} width={120} height={80} rx={6} fill="#C9CED8" /><rect x={-52} y={-38} width={104} height={62} rx={4} fill="#5BC8F0" /></g>} />
             <Person x={1600} y={985} look={YOU} mood="happy" t={t} p={pose("wave", { turn: -0.4 })} flip seed={1} />
-            <Tag t={t} at={S(i) + 0.4} x={500} y={330} text="LUNCH FOR 1,200 KIDS" size={44} />
+            <Tag t={t} at={S(i) + 0.4} x={500} y={330} text="LUNCH FOR 1,200 KIDS" size={60} />
             <Tag t={t} at={F(i, 0.4)} x={1260} y={330} text="NEW LAPTOP" bg="#F08A3C" fg="#FFFFFF" size={40} />
           </Cafeteria>
         </Frame>
@@ -272,7 +272,7 @@ const DinerShot: React.FC<ShotProps> = ({ t, t1 }) => {
         </DinerCounter>
         <Person x={820} y={985} look={YOU} mood={t > S(a + 3) ? "smug" : "neutral"} t={t} p={t > tip - 0.4 && t < tip + 0.8 ? pose("reach", { turn: 0.5, aR: 80, eR: 20 }) : pose({ turn: 0.6 })} lookX={0.8} {...say(t, "YOU")} seed={1} />
         <Person x={500} y={985} look={THEO} mood="shocked" t={t} p={pose("phone", { turn: 0.5, aR: 110, eR: 100 })} lookX={0.8} seed={2} hold={<g transform="rotate(80)"><PhoneUp /></g>} />
-        <Tag t={t} at={F(a, 0.35)} x={1240} y={300} text="KATHY · 11 YEARS OF DOUBLES" bg="#E9A3B4" size={34} />
+        <Tag t={t} at={F(a, 0.3)} until={F(a, 0.5)} x={1240} y={300} text="KATHY · 11 YEARS OF DOUBLES" bg="#E9A3B4" size={34} />
         {t >= S(a + 4) && <Tag t={t} at={S(a + 4) + 0.2} x={500} y={360} text="● REC" bg="#FF3B3B" fg="#FFFFFF" size={40} />}
       </DinerScene>
       <Chip t={t} from={S(a) + 0.2} to={F(a, 0.6)} text="DAY 3 · ROUTE 9 DINER" />
@@ -341,7 +341,7 @@ const Loophole: React.FC<ShotProps> = ({ t, t1 }) => {
           <Smoke t={t} at={burn} x={980} y={900} s={2.4} d={2.6} />
           <Person x={1240} y={985} look={THEO} mood={t > burn ? "shocked" : "smug"} t={t} p={pose(t < S(a + 2) ? "holdUp" : "shrug", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} hold={t < S(a + 2) ? <g transform="translate(0 -20)"><circle r={14} fill="none" stroke="#C9CED8" strokeWidth={5} /><rect x={-4} y={12} width={8} height={36} rx={3} fill="#C9CED8" /></g> : undefined} />
           <Person x={760} y={985} look={YOU} mood={t > burn ? "deadpan" : "happy"} t={t} p={pose(t > burn ? "shrug" : "stand", { turn: 0.5 })} lookX={0.7} seed={1} />
-          <Tag t={t} at={S(a + 1) + 0.6} until={burn} x={980} y={560} text="BOUGHT WITH THE MILLION" bg="#FFE14A" size={36} />
+          <Tag t={t} at={S(a + 2) + 0.2} until={burn} x={980} y={560} text="BOUGHT WITH THE MILLION" bg="#FFE14A" size={36} />
         </Street>
       </Frame>
       <Slam t={t} at={F(a + 3, 0.4)} until={t1} text="IT KNOWS" color="#FF8A8A" size={160} y={60} />
@@ -440,7 +440,7 @@ const Live: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={820} y={985} look={YOU} mood={at<Mood>(t, [[0, "nervous"], [S(give), "determined"], [S(give + 3), "happy"]])} t={t} p={t >= S(give) ? pose("reach", { turn: 0.6, aR: 82, eR: 10 }) : pose(walk(t), { turn: 0.6 })} lookX={0.7} {...say(t, "YOU")} seed={1}
             hold={t >= S(give) ? <g transform="translate(10 -20) rotate(-6)"><rect x={-70} y={-36} width={140} height={60} rx={6} fill="#FFFDF2" stroke="#2F7A4A" strokeWidth={4} /><T x={0} y={4} s={22} w={900} c="#1F5A34">$10,000</T></g> : undefined} />
           <Person x={1560} y={985} look={AVA} mood={t >= S(give + 3) ? "love" : "shocked"} t={t} p={pose("holdBoth", { turn: -0.5 })} flip lookX={0.8} {...say(t, "AVA")} seed={3} />
-          {t >= S(give) && <Tag t={t} at={S(give) + 0.4} x={820} y={300} text="HIS OWN MONEY" bg="#3BE07A" size={44} />}
+          {t >= S(give) && <Tag t={t} at={S(give) + 0.4} x={820} y={370} text="HIS OWN MONEY" bg="#3BE07A" size={44} />}
         </Studio>
       </Frame>
       <Chip t={t} from={S(a) + 0.2} to={S(give)} text="8:00 PM · LIVE" />
@@ -471,7 +471,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <DinerScene t={t} t1={t1} a={a} night cam={cam}>
-        <Person x={1240} y={985} look={KATHY} mood={at<Mood>(t, [[0, "happy"], [S(a + 3), "smug"], [S(a + 5), "love"]])} t={t} p={pose(t >= nap && t < S(a + 5) ? "reach" : "hold", { turn: -0.5, aR: 80, eR: 10 })} flip lookX={0.7} {...say(t, "KATHY")} seed={5} cut={-262} />
+        <Person x={1240} y={985} look={KATHY} mood={at<Mood>(t, [[0, "happy"], [S(a + 3), "smug"], [S(a + 5), "love"]])} t={t} p={t >= nap && t < S(a + 5) ? pose("reach", { turn: -0.5, aR: 80, eR: 10 }) : pose({ turn: -0.5 })} flip lookX={0.7} {...say(t, "KATHY")} seed={5} cut={-262} />
         <DinerCounter x={1050} y={990} w={900} />
         <Person x={820} y={985} look={YOU} mood={at<Mood>(t, [[0, "neutral"], [S(a + 1) + 0.6, "shocked"], [S(a + 5), "love"]])} t={t} p={pose({ turn: 0.6 })} lookX={0.8} {...say(t, "YOU")} seed={1} />
       </DinerScene>
@@ -488,7 +488,7 @@ const EndCard: React.FC<ShotProps> = ({ t, t0 }) => {
   return (
     <Dark t={t} c="#0E3A22">
       <CashPile x={960} y={520} n={16} s={1.3} glow />
-      {rows.map((row, r) => { let x = 0; const ws = row.map((w) => { const o = x; x += w.length * 66 + 46; return [w, o] as [string, number]; }); return ws.map(([w, o], k) => <g key={w + r} transform={`translate(${960 - x / 2 + o + (w.length * 66) / 2} ${720 + r * 120}) scale(${pop(t, t0 + 0.6 + (r * 5 + k) * 0.12)})`}><T x={0} y={0} s={100} w={900} c={w === "FIRST?" ? "#6BFFA6" : "#FFFFFF"}>{w}</T></g>); })}
+      {rows.map((row, r) => { let x = 0; const ws = row.map((w) => { const o = x; x += w.length * 74 + 56; return [w, o] as [string, number]; }); return ws.map(([w, o], k) => <g key={w + r} transform={`translate(${960 - x / 2 + o + (w.length * 74) / 2} ${720 + r * 120}) scale(${pop(t, t0 + 0.6 + (r * 5 + k) * 0.12)})`}><T x={0} y={0} s={100} w={900} c={w === "FIRST?" ? "#6BFFA6" : "#FFFFFF"}>{w}</T></g>); })}
     </Dark>
   );
 };
