@@ -208,3 +208,13 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   (a $98,000 check read backwards). (us, 2026-11-29)
 - **A split before/after thumbnail needs touching clip rects** (no gap between the halves) and a glow that
   doesn't wash out the subject. (us, 2026-11-29)
+- **Overlay `<svg>` props (polaroids, notebooks) are in screen coordinates**, not world: after a camera zoom, a
+  target that looked empty in the wide shot can land on a face (episode 12's "bad memories" covered your face). Put
+  them at the screen edges (x ~300 / ~1620) and check the close-up frame. (us, 2026-11-29)
+- **Handwriting fonts aren't loaded, so text falls back to a wider serif**: keep notebook/page lines under ~16
+  characters at 32 px, or it runs off the page. (us, 2026-11-29)
+- **A tag's y must sit inside the close-up's visible band** (cam y +- 540/zoom): tags at y 300 in a zoom-2.5 shot
+  are cut off; a tag about 800 px wide is cut off sideways too. Check every Tag against the camera it appears under.
+  (us, 2026-11-29)
+- **Bottom-row chips must clear the captions** (caption top ~880 in 16:9): end the promise board's chips by y ~860.
+  (us, 2026-11-29)
