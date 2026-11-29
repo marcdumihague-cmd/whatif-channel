@@ -1,1 +1,12 @@
-{"duration": 7.44, "estimated": true, "lines": [{"scene": "cta", "who": "narrator", "text": "A million dollars, or one last hour with Grandma? Watch the full video on my YouTube channel.", "start": 0, "end": 6.84}]}
+{
+ "duration": 7.68,
+ "lines": [
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "A million dollars, or one last hour with Grandma? Watch the full video on my YouTube channel.",
+   "start": 0.0,
+   "end": 6.48
+  }
+ ]
+}

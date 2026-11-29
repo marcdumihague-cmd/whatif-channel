@@ -81,6 +81,6 @@ export const Short: React.FC = () => (
     hud={(t, scene) => <>
       {scene !== "end" && <TopCounter t={t} label="$100 PER LIE" value={total(t)} moving={Math.abs(total(t + 0.05) - total(t)) > 1} />}
       {pops(t)}
-      <BigWord t={t} at={S(find("0 dollars."))} text="$0" c="#FF8AB0" top={820} size={260} />
+      {scene !== "end" && <BigWord t={t} at={S(find("0 dollars."))} text="$0" c="#FF8AB0" top={1180} size={260} />}
     </>} />
 );
