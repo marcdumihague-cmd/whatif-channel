@@ -42,7 +42,7 @@ Episode 11
 - [x] sets + scenes + thumbnail written, tsc clean
 - [x] mix + hf-check ok (-78.4 dB)
 - [x] stills checked (2 rounds; fixes committed)
-- [ ] rendered, final frames checked (render running)
+- [x] rendered, final frames checked (video/out/fixit.mp4, 4:29)
 - [x] packaging.md
 - [ ] teaser + captions
 - [ ] episodes.md + lessons.md updated, committed, pushed, files sent
