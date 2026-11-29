@@ -30,6 +30,8 @@ import { Thumb as MemoryThumb } from "./me/Thumb";
 import { Teaser as MillionTeaser, TEASER_DURATION as MI_TEASER } from "./mi/Teaser";
 import { Teaser as FixitTeaser, TEASER_DURATION as FX_TEASER } from "./fx/Teaser";
 import { Teaser as MemoryTeaser, TEASER_DURATION as ME_TEASER } from "./me/Teaser";
+import { Short as LiesShort, DURATION as LI_DURATION } from "./li/Short";
+import { Short as LooksShort, DURATION as LK_DURATION } from "./lk/Short";
 import timeline from "../public/test-scene/timeline.json";
 
 export const FPS = 30;
@@ -69,5 +71,7 @@ export const Root = () => (
     <Composition id="MillionTeaser" component={MillionTeaser} durationInFrames={Math.ceil(MI_TEASER * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="FixitTeaser" component={FixitTeaser} durationInFrames={Math.ceil(FX_TEASER * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="MemoryTeaser" component={MemoryTeaser} durationInFrames={Math.ceil(ME_TEASER * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="LiesShort" component={LiesShort} durationInFrames={Math.ceil(LI_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="LooksShort" component={LooksShort} durationInFrames={Math.ceil(LK_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
   </>
 );

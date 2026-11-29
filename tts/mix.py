@@ -1,6 +1,6 @@
 """Mix an episode: voice + a generated ambient music bed + generated phone/knock sounds.
 
-    .venv-qwen/bin/python tts/mix.py one-minute|dreams|watched|except|secretly|stoptime|twice|million|fixit|memory
+    .venv-qwen/bin/python tts/mix.py one-minute|dreams|watched|except|secretly|stoptime|twice|million|fixit|memory|lies|looks
 
 Reads video/public/<name>/voice.wav and timeline.json, writes video/public/<name>/mix.wav.
 Every sound is synthesised here (no third-party audio, nothing to license). Cue times mirror the
@@ -293,6 +293,13 @@ elif name in ("million", "fixit", "memory"):  # cues mirror video/src/{mi,fx,me}
         place(sfx, whoosh(2.0), S(find("You take off the microphone")) + 0.5, 0.3)
         place(sfx, whoosh(1.4), S(find("And you remember. You were 5")), 0.3)  # into the flashback
         quiets = [(S(find("On TV in the corner")), E(find("You don't look at it once"))), (S(find("The last page says")), E(find("She didn't lose her memory")))]
+elif name in ("lies", "looks"):  # standalone Shorts: a soft knock on every payout, a swell at the twist
+    place(sfx, thump(), 0.05, 0.5)
+    for l in L:
+        if "dollars" in l["text"] or l["text"].startswith(("Monday", "Wednesday", "10 seconds")):
+            place(sfx, knock() * 0.5, l["start"] + 0.2, 0.25)
+    place(sfx, whoosh(2.0), L[-2]["start"], 0.25)
+    quiets = [(L[-3]["start"], L[-3]["end"])]
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
 music = pad(n)
