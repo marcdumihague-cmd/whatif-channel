@@ -22,6 +22,7 @@ Everything gathered for the channel. Conclusions live in `youtube/viral-notes.md
 | `retention-hook-2026-11-16.md` | Why viewers leave near the payoff, the 2-second hook, rules from episode 9 on, and the episode 9 idea check |
 | `packaging-2026-11-16-twice.md` | Title tests and saturation notes for episode 9 |
 | `idea-checks-2026-11-29.md` | Saturation checks and picks for episodes 10-12 |
+| `packaging-2026-11-29-batch.md` | Title scores and thumbnail choices for episodes 10-12 |
 | `voice-takes-dreams.md` | Acted-take results: speaker similarity and word match for every take, which were kept |
 
 
