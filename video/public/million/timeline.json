@@ -1,482 +1,489 @@
 {
- "duration": 341.7,
- "estimated": true,
+ "duration": 303.47,
  "lines": [
   {
    "scene": "cold_open",
    "who": "NARRATOR",
    "text": "You just woke up next to 1 million dollars.",
    "start": 0.0,
-   "end": 3.76
+   "end": 2.96
   },
   {
    "scene": "cold_open",
    "who": "NARRATOR",
    "text": "Real cash. 10,000 hundred-dollar bills, stacked on your bed.",
-   "start": 4.01,
-   "end": 7.77
+   "start": 3.21,
+   "end": 7.69
   },
   {
    "scene": "cold_open",
    "who": "THEO",
    "text": "Bro. Is that... real?",
-   "start": 8.02,
-   "end": 9.86
+   "act": "stunned whisper",
+   "start": 7.94,
+   "end": 9.14
   },
   {
    "scene": "cold_open",
    "who": "NARRATOR",
    "text": "You grab one stack and buy yourself new sneakers.",
-   "start": 10.11,
-   "end": 13.87
+   "start": 9.39,
+   "end": 12.11
   },
   {
    "scene": "cold_open",
    "who": "NARRATOR",
    "text": "The cash turns to smoke in the cashier's hand.",
-   "start": 14.12,
-   "end": 17.88
+   "start": 12.36,
+   "end": 14.76
   },
   {
    "scene": "cold_open",
    "who": "NARRATOR",
    "text": "Because this money has one rule. You can't spend a single dollar on yourself.",
-   "start": 18.13,
-   "end": 23.82
+   "start": 15.01,
+   "end": 19.65
   },
   {
    "scene": "promise",
    "who": "NARRATOR",
    "text": "Starting today, a million dollars appears every morning. You can only give it away. In 30 days you'll go viral, make more money than you've ever seen, and find out who's been sending it.",
-   "start": 24.27,
-   "end": 37.65
+   "start": 20.1,
+   "end": 30.98
   },
   {
    "scene": "rules",
    "who": "NARRATOR",
    "text": "The rules. 7 a.m., a million dollars. Midnight, whatever's left disappears.",
-   "start": 38.1,
-   "end": 42.63
+   "start": 31.43,
+   "end": 37.43
   },
   {
    "scene": "rules",
    "who": "NARRATOR",
    "text": "Spend it on yourself, it turns to smoke. Spend it on anyone else, it works.",
-   "start": 42.88,
-   "end": 48.95
+   "start": 37.68,
+   "end": 42.56
   },
   {
    "scene": "rules",
    "who": "NARRATOR",
    "text": "Under the first stack there's a note. Spend it on them. Signed, K.",
-   "start": 49.2,
-   "end": 54.5
+   "start": 42.81,
+   "end": 47.69
   },
   {
    "scene": "rules",
    "who": "YOU",
    "text": "Who's K?",
-   "start": 54.75,
-   "end": 55.82
+   "start": 47.94,
+   "end": 48.98
   },
   {
    "scene": "rules",
    "who": "NARRATOR",
    "text": "You don't know anyone named K. Remember the note.",
-   "start": 56.07,
-   "end": 59.83
+   "start": 49.23,
+   "end": 52.19
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "Day 1. You do the obvious thing.",
-   "start": 60.28,
-   "end": 63.27
+   "start": 52.64,
+   "end": 54.96
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "You pay off your mom's car. Then her credit card. Then the mortgage.",
-   "start": 63.52,
-   "end": 68.82
+   "start": 55.21,
+   "end": 60.17
   },
   {
    "scene": "day1",
    "who": "MOM",
    "text": "Where did you get this?",
-   "start": 69.07,
-   "end": 71.29
+   "act": "shocked, suspicious",
+   "take": "episodes/million/takes/014_1.wav",
+   "start": 60.42,
+   "end": 62.42
   },
   {
    "scene": "day1",
    "who": "YOU",
    "text": "Long story. Very legal.",
-   "start": 71.54,
-   "end": 73.38
+   "start": 62.67,
+   "end": 64.67
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "Lunch for the whole school. A new laptop for Theo. Still 600,000 dollars left, and it's 9 p.m.",
-   "start": 73.63,
-   "end": 80.85
+   "start": 64.92,
+   "end": 71.96
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "At midnight, it's gone.",
-   "start": 81.1,
-   "end": 82.94
+   "start": 72.21,
+   "end": 74.21
   },
   {
    "scene": "study",
    "who": "NARRATOR",
    "text": "In 2008, researchers at Harvard and the University of British Columbia gave people money to spend. The ones who spent it on someone else were happier that night than the ones who spent it on themselves.",
-   "start": 83.39,
-   "end": 97.54
+   "start": 74.66,
+   "end": 85.94
   },
   {
    "scene": "study",
    "who": "NARRATOR",
    "text": "You were the happiest kid in America. And completely broke.",
-   "start": 97.79,
-   "end": 101.93
+   "start": 86.19,
+   "end": 90.27
   },
   {
    "scene": "diner",
    "who": "NARRATOR",
    "text": "Day 3. You eat at the diner on Route 9. Your waitress is Kathy. She's been working doubles for 11 years.",
-   "start": 102.38,
-   "end": 110.76
+   "start": 90.72,
+   "end": 98.08
   },
   {
    "scene": "diner",
    "who": "NARRATOR",
    "text": "The bill is 14 dollars. You leave a tip of 10,000.",
-   "start": 111.01,
-   "end": 115.54
+   "start": 98.33,
+   "end": 102.25
   },
   {
    "scene": "diner",
    "who": "KATHY",
    "text": "Honey, I think you made a mistake.",
-   "start": 115.79,
-   "end": 118.78
+   "start": 102.5,
+   "end": 105.14
   },
   {
    "scene": "diner",
    "who": "YOU",
    "text": "No mistake.",
-   "start": 119.03,
-   "end": 120.1
+   "start": 105.39,
+   "end": 106.43
   },
   {
    "scene": "diner",
    "who": "NARRATOR",
    "text": "Theo filmed the whole thing.",
-   "start": 120.35,
-   "end": 122.58
+   "start": 106.68,
+   "end": 108.2
   },
   {
    "scene": "viral",
    "who": "NARRATOR",
    "text": "24 hours later: 4 million views.",
-   "start": 123.03,
-   "end": 125.63
+   "start": 108.65,
+   "end": 112.09
   },
   {
    "scene": "viral",
    "who": "NARRATOR",
    "text": "And here's the part nobody tells you. YouTube pays creators 55 percent of the ad money on their videos.",
-   "start": 125.88,
-   "end": 133.49
+   "start": 112.34,
+   "end": 118.74
   },
   {
    "scene": "viral",
    "who": "NARRATOR",
    "text": "That money is yours. Earned. It doesn't turn to smoke.",
-   "start": 133.74,
-   "end": 137.89
+   "start": 118.99,
+   "end": 122.59
   },
   {
    "scene": "viral",
    "who": "NARRATOR",
    "text": "So you give the million away on camera. Every single day.",
-   "start": 138.14,
-   "end": 142.67
+   "start": 122.84,
+   "end": 126.12
   },
   {
    "scene": "viral",
    "who": "NARRATOR",
    "text": "A car for a pizza driver. A year of rent for a nurse. A whole toy store for a children's hospital.",
-   "start": 142.92,
-   "end": 151.3
+   "start": 126.37,
+   "end": 131.89
   },
   {
    "scene": "viral",
    "who": "THEO",
    "text": "We hit 10 million subscribers! Ten! Million!",
-   "start": 151.55,
-   "end": 154.54
+   "act": "ecstatic, shouting",
+   "take": "episodes/million/takes/030_2.wav",
+   "start": 132.14,
+   "end": 136.38
   },
   {
    "scene": "viral",
    "who": "NARRATOR",
    "text": "Your first payout: 8,400 dollars. Then 61,000. Then a sponsor offers 240,000 for one video.",
-   "start": 154.79,
-   "end": 160.86
+   "start": 136.63,
+   "end": 146.87
   },
   {
    "scene": "loophole",
    "who": "NARRATOR",
    "text": "Then Theo has an idea.",
-   "start": 161.31,
-   "end": 163.53
+   "start": 147.32,
+   "end": 148.84
   },
   {
    "scene": "loophole",
    "who": "THEO",
    "text": "What if you give the money to me, and I buy you a car?",
-   "start": 163.78,
-   "end": 169.47
+   "start": 149.09,
+   "end": 152.61
   },
   {
    "scene": "loophole",
    "who": "NARRATOR",
    "text": "He buys you a car. You sit in it. It turns to smoke around you.",
-   "start": 169.72,
-   "end": 175.78
+   "start": 152.86,
+   "end": 157.34
   },
   {
    "scene": "loophole",
    "who": "NARRATOR",
    "text": "So the money doesn't care whose hand it's in. It knows who it's really for.",
-   "start": 176.03,
-   "end": 182.1
+   "start": 157.59,
+   "end": 161.67
   },
   {
    "scene": "cost",
    "who": "NARRATOR",
    "text": "But something changes. Everyone loves you now.",
-   "start": 182.55,
-   "end": 185.55
+   "start": 162.12,
+   "end": 165.08
   },
   {
    "scene": "cost",
    "who": "NARRATOR",
    "text": "Kids you've never met save you a seat. Your phone has 400 messages a day. Every one of them asks for something.",
-   "start": 185.8,
-   "end": 194.56
+   "start": 165.33,
+   "end": 172.13
   },
   {
    "scene": "cost",
    "who": "NARRATOR",
    "text": "You can't tell who actually likes you anymore.",
-   "start": 194.81,
-   "end": 198.18
+   "start": 172.38,
+   "end": 174.78
   },
   {
    "scene": "ava",
    "who": "NARRATOR",
    "text": "Except Ava. Ava is the only person who won't take a dollar.",
-   "start": 198.63,
-   "end": 203.55
+   "start": 175.23,
+   "end": 179.07
   },
   {
    "scene": "ava",
    "who": "AVA",
    "text": "I don't want your money. I want to know why you do it.",
-   "start": 203.8,
-   "end": 209.1
+   "start": 179.32,
+   "end": 182.52
   },
   {
    "scene": "ava",
    "who": "YOU",
    "text": "Because it disappears at midnight.",
-   "start": 209.35,
-   "end": 211.57
+   "start": 182.77,
+   "end": 184.45
   },
   {
    "scene": "ava",
    "who": "AVA",
    "text": "Everything disappears at midnight. That's not a reason.",
-   "start": 211.82,
-   "end": 215.2
+   "start": 184.7,
+   "end": 187.66
   },
   {
    "scene": "ava",
    "who": "NARRATOR",
    "text": "She's the first person in weeks who asked you a question that wasn't about money.",
-   "start": 215.45,
-   "end": 221.52
+   "start": 187.91,
+   "end": 192.39
   },
   {
    "scene": "offer",
    "who": "NARRATOR",
    "text": "Day 29. The biggest sponsor in the world calls.",
-   "start": 221.97,
-   "end": 225.73
+   "start": 192.84,
+   "end": 195.96
   },
   {
    "scene": "offer",
    "who": "NARRATOR",
    "text": "Tomorrow, live. Give away 1 million dollars to 100 families in 1 hour. They pay you 1 million dollars. Real money. Yours.",
-   "start": 225.98,
-   "end": 234.74
+   "start": 196.21,
+   "end": 205.81
   },
   {
    "scene": "offer",
    "who": "NARRATOR",
    "text": "100 families are told. 100 families plan their lives around it.",
-   "start": 234.99,
-   "end": 239.52
+   "start": 206.06,
+   "end": 211.26
   },
   {
    "scene": "day30",
    "who": "NARRATOR",
    "text": "Day 30. 7 a.m.",
-   "start": 239.97,
-   "end": 241.81
+   "start": 211.71,
+   "end": 213.71
   },
   {
    "scene": "day30",
    "who": "NARRATOR",
    "text": "Your bed is empty.",
-   "start": 242.06,
-   "end": 243.9
+   "start": 213.96,
+   "end": 215.24
   },
   {
    "scene": "day30",
    "who": "NARRATOR",
    "text": "No cash. No note. Nothing. The money stopped.",
-   "start": 244.15,
-   "end": 247.53
+   "start": 215.49,
+   "end": 219.57
   },
   {
    "scene": "day30",
    "who": "THEO",
    "text": "Bro. The show is at 8. They already told the families!",
-   "start": 247.78,
-   "end": 252.31
+   "act": "panicked",
+   "take": "episodes/million/takes/050_2.wav",
+   "start": 219.82,
+   "end": 224.22
   },
   {
    "scene": "day30",
    "who": "NARRATOR",
    "text": "You check your bank account. Everything you earned in 30 days. 1 million dollars. Real. Yours.",
-   "start": 252.56,
-   "end": 259.01
+   "start": 224.47,
+   "end": 231.91
   },
   {
    "scene": "day30",
    "who": "NARRATOR",
    "text": "The money that never turned to smoke.",
-   "start": 259.26,
-   "end": 262.25
+   "start": 232.16,
+   "end": 233.92
   },
   {
    "scene": "live",
    "who": "NARRATOR",
    "text": "8 p.m. 30 million people watching live. 100 families on stage.",
-   "start": 262.7,
-   "end": 267.23
+   "start": 234.37,
+   "end": 239.41
   },
   {
    "scene": "live",
    "who": "NARRATOR",
    "text": "You walk out without a single magic dollar.",
-   "start": 267.48,
-   "end": 270.86
+   "start": 239.66,
+   "end": 242.46
   },
   {
    "scene": "live",
    "who": "NARRATOR",
    "text": "And you give away your own.",
-   "start": 271.11,
-   "end": 273.72
+   "start": 242.71,
+   "end": 244.15
   },
   {
    "scene": "live",
    "who": "NARRATOR",
    "text": "Every check is yours. Every dollar you'll never get back.",
-   "start": 273.97,
-   "end": 278.12
+   "start": 244.4,
+   "end": 248.24
   },
   {
    "scene": "live",
    "who": "AVA",
    "text": "You're giving away all of it?",
-   "start": 278.37,
-   "end": 280.97
+   "start": 248.49,
+   "end": 250.25
   },
   {
    "scene": "live",
    "who": "YOU",
    "text": "Feels like the first day.",
-   "start": 281.22,
-   "end": 283.45
+   "start": 250.5,
+   "end": 252.26
   },
   {
    "scene": "live",
    "who": "NARRATOR",
    "text": "It's the most-watched live giveaway of the year. And for the first time, you're not sure the money will come back.",
-   "start": 283.7,
-   "end": 292.07
+   "start": 252.51,
+   "end": 259.15
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "After the show, you go to the diner. Kathy is waiting.",
-   "start": 292.52,
-   "end": 297.05
+   "start": 259.6,
+   "end": 263.44
   },
   {
    "scene": "twist",
    "who": "KATHY",
    "text": "Last year, a million dollars showed up on my bed every morning. For 30 days.",
-   "start": 297.3,
-   "end": 303.37
+   "start": 263.69,
+   "end": 269.69
   },
   {
    "scene": "twist",
    "who": "YOU",
    "text": "Wait. You?",
-   "start": 303.62,
-   "end": 304.69
+   "act": "stunned",
+   "start": 269.94,
+   "end": 271.46
   },
   {
    "scene": "twist",
    "who": "KATHY",
    "text": "On the last day, I got to pick who's next. I picked the kid who left 10,000 on a 14-dollar bill.",
-   "start": 304.94,
-   "end": 313.32
+   "start": 271.71,
+   "end": 280.19
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "She hands you a napkin. The handwriting matches the note. K.",
-   "start": 313.57,
-   "end": 318.1
+   "start": 280.44,
+   "end": 284.92
   },
   {
    "scene": "twist",
    "who": "KATHY",
    "text": "And tonight you gave away everything. You know what that means.",
-   "start": 318.35,
-   "end": 322.88
+   "start": 285.17,
+   "end": 289.25
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Tomorrow morning, someone wakes up next to a million dollars. And you're the one who chose them.",
-   "start": 323.13,
-   "end": 329.97
+   "start": 289.5,
+   "end": 294.3
   },
   {
    "scene": "endcard",
    "who": "NARRATOR",
    "text": "If you got 1 million dollars a day but couldn't spend a cent on yourself, who would you give it to first? Tell me in the comments.",
-   "start": 330.42,
-   "end": 341.1
+   "start": 294.75,
+   "end": 302.27
   }
  ]
 }
