@@ -77,6 +77,9 @@ File: `episodes/<name>/script.json` (`<name>` = one short lowercase word). Shape
  "lines": [{"scene": "cold_open", "who": "NARRATOR", "text": "...", "say": "optional spelling", "act": "optional emotion"}]}
 ```
 
+`pace.speed` (default 1.1 in `tts/voice.py`) speeds every line up without changing pitch: the user wants the
+talking a little faster than the raw voice, never rushed (~180 words a minute). Leave it at the default.
+
 Voices available: see `voices/voices.json` (narrator, you, theo, roommate = Ava, mom, dad, man, older,
 woman2, grandpa, grandma, max). Numbers as digits. `say` spells out anything the voice would misread
 ("0.506127" -> "zero point five oh six one two seven").
@@ -250,7 +253,8 @@ says in one line that the full video is on the channel. (The old "cold open + pr
    self-contained slice, written for the Short. Models: `episodes/lies/`, `episodes/looks/` (`video/src/li|lk/Short.tsx`).
 2. **Pick it like an episode**: `scripts/saturation.sh` on the Shorts version of the idea, prefer formats with
    proven Shorts views, save the check in `research/` the same day.
-3. **Vertical-native**: `VShell`/`VFrame` from `video/src/v2/vertical.tsx`, `shortkit.tsx` (top counter, big
+3. **Vertical 9:16, made for the phone** (user rule 2026-11-30): 1080x1920, the picture fills the frame, never a
+   16:9 window inside a vertical frame (the retired teasers did that). `VShell`/`VFrame` from `video/src/v2/vertical.tsx`, `shortkit.tsx` (top counter, big
    numbers, cards). One number climbing on screen, a new picture every 1-2 s, captions word by word.
 4. **It ends by saying the full video is on the channel** (user rule, 2026-11-30): after the payoff and the
    question, a short spoken line + end card, "Full video on my YouTube channel." Say only that it exists, never

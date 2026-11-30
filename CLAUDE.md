@@ -71,7 +71,12 @@ Music: generated ambient pad from `tts/mix.py` (first used on episode 3; the use
 **Shorts are a main attraction (user rule, 2026-11-30):** every Short is its own hooked, content-packed story
 made to get views on its own; it never describes the long video, and ends with one line saying the full video
 is on the channel.
-See step 10 of the `whatif-episode` skill.
+Every Short is a native vertical video, 9:16 (1080x1920): the picture is composed for the phone and fills the
+frame, never a 16:9 picture placed inside a vertical one (user rule, 2026-11-30). See step 10 of the `whatif-episode` skill.
+
+**Talking pace (user rule, 2026-11-30):** a little faster than the raw voice, never rushed: `tts/voice.py` speeds
+every line up 1.1x without changing pitch (about 165 -> 180 words a minute; `"pace": {"speed": ...}` in
+`script.json` overrides it). Too slow is boring and tiring; don't go above ~1.15.
 
 Nothing is ever uploaded by Claude. The user publishes.
 

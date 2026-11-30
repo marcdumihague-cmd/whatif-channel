@@ -17,7 +17,7 @@ t, out = 0.0, []
 for i, l in enumerate(script["lines"]):
     if i:
         t += scene_gap if l["scene"] != script["lines"][i - 1]["scene"] else gap
-    d = len(l["text"].split()) / 2.6 + 0.3
+    d = (len(l["text"].split()) / 2.6 + 0.3) / script.get("pace", {}).get("speed", 1.1)  # voice.py speeds lines up 1.1x
     out.append({"scene": l["scene"], "who": l["who"], "text": l["text"], "start": round(t, 2), "end": round(t + d, 2)})
     t += d
 pub = root / f"video/public/{name}"

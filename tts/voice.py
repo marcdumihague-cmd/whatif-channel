@@ -14,7 +14,7 @@ words don't match the script, since nobody listens to the lines one by one.
 
 Writes video/public/<name>/voice.wav and video/public/<name>/timeline.json.
 """
-import difflib, hashlib, json, re, sys
+import difflib, hashlib, json, re, subprocess, sys
 from pathlib import Path
 
 import librosa
@@ -33,6 +33,7 @@ script_path = Path(sys.argv[1])
 script = json.loads(script_path.read_text())
 GAP = script.get("pace", {}).get("gap", GAP)  # an episode can tighten the pauses
 SCENE_GAP = script.get("pace", {}).get("scene_gap", SCENE_GAP)
+SPEED = script.get("pace", {}).get("speed", 1.1)  # user rule 2026-11-30: a little faster than the raw voice (~165 -> ~180 wpm), never rushed
 out = ROOT / "video" / "public" / script_path.parent.name
 out.mkdir(parents=True, exist_ok=True)
 
@@ -90,6 +91,16 @@ cache = script_path.parent / "lines"  # each finished line, so a restart resumes
 cache.mkdir(exist_ok=True)
 
 
+def faster(audio: np.ndarray, speed: float = None) -> np.ndarray:
+    """Speed speech up without changing its pitch (ffmpeg atempo)."""
+    speed = SPEED if speed is None else speed
+    if abs(speed - 1) < 1e-3:
+        return audio
+    out = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "pipe:", "-filter:a", f"atempo={speed}", "-f", "f32le", "pipe:"],
+                         input=audio.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+    return np.frombuffer(out, dtype=np.float32).copy()
+
+
 def cached(line: dict) -> np.ndarray:
     key = hashlib.sha1(json.dumps([voice_of(line["who"]), line.get("say", line["text"]), line.get("lang"), line.get("take")]).encode()).hexdigest()[:12]
     path = cache / f"{key}.wav"
@@ -131,7 +142,7 @@ for i, line in enumerate(script["lines"]):
         gap = SCENE_GAP if line["scene"] != script["lines"][i - 1]["scene"] else GAP
         chunks.append(np.zeros(int(gap * SR), dtype=np.float32))
         t += gap
-    audio = cached(line)
+    audio = faster(cached(line))
     chunks.append(audio)
     timeline.append({**line, "start": round(t, 3), "end": round(t + len(audio) / SR, 3)})
     t += len(audio) / SR

@@ -230,3 +230,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **Pick the Short's angle by what pulls as a Short**, not by the episode's premise word: "photographic memory"
   what-ifs get <100 views, casino card-counting bans get 2.6M/454K, so the episode 12 Short leads with the casino.
   (us, 2026-11-30)
+- **Every Short is a vertical 9:16 video made for the phone** (1080x1920, picture fills the frame, no 16:9 window
+  inside it). (user, 2026-11-30)
+- **Talk a little faster**: too slow gets boring and tiring, but don't go crazy. Measured: our voices ran ~165
+  words a minute; `tts/voice.py` now speeds every line up 1.1x (~180 wpm) with pitch kept. (user, 2026-11-30)
