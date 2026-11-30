@@ -18,5 +18,9 @@ Link: the YouTube channel.
 Posting: Reels go out through vidIQ (`vidiq_instagram_publish_reel`) only after the user approves the exact
 video and caption each time. Needs the account switched to a Professional (Creator) account and connected
 through vidIQ's Instagram sign-in. Claude never handles the password.
+Or by hand on instagram.com in the user's Chrome (Claude in Chrome): only from a session running on the
+user's computer, not a cloud session (no Chrome tools there). Stop before Share for the user's yes.
 
 Posting order: the standalone Shorts first (they stand on their own): lies, looks, memory-short.
+
+Posted: none yet (2026-11-30: the Chrome attempt was blocked in a cloud session).

@@ -234,3 +234,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   inside it). (user, 2026-11-30)
 - **Talk a little faster**: too slow gets boring and tiring, but don't go crazy. Measured: our voices ran ~165
   words a minute; `tts/voice.py` now speeds every line up 1.1x (~180 wpm) with pitch kept. (user, 2026-11-30)
+- **Posting through the user's Chrome needs a session on their computer**: a cloud session has no Claude in Chrome
+  tools, and the user's PC (DESKTOP-FJIK94U) doesn't offer a folder to cloud sessions, so the 3 Reels couldn't be
+  posted from here. Start Chrome posting from the Claude desktop app (or Claude Code) on that PC. Captions were
+  checked against the packaging files first and matched. (us, 2026-11-30)
