@@ -234,3 +234,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   inside it). (user, 2026-11-30)
 - **Talk a little faster**: too slow gets boring and tiring, but don't go crazy. Measured: our voices ran ~165
   words a minute; `tts/voice.py` now speeds every line up 1.1x (~180 wpm) with pitch kept. (user, 2026-11-30)
+- **Posting through Claude in Chrome needs a session on the user's own computer** (the Claude desktop app with the
+  Chrome extension connected). A cloud session has no Chrome tools and can't see the Downloads folder, and this
+  computer's Remote Control folder isn't offered to cloud sessions. Start Instagram posting from the desktop app.
+  (us, 2026-11-30)
