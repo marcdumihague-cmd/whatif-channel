@@ -73,7 +73,8 @@
    "scene": "ava",
    "who": "AVA",
    "text": "Just so you know, I don't like you. At all.",
-   "act": "trying to sound cold"
+   "act": "trying to sound cold",
+   "take": "episodes/lies/takes/010_0.wav"
   },
   {
    "scene": "ava",
