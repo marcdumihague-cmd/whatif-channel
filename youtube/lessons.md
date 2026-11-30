@@ -224,3 +224,9 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **Shorts still end with "the full video is on my channel"** (user correction, same day): after the Short's own
   payoff, one spoken line + end card saying the full video is on the channel. It says only that it exists, never
   what it is about. (user, 2026-11-30)
+- **A Short's counter starts at its starting value on frame 0** (the chips counter showed $0 for half a second
+  while the first line said "with 100 dollars"). Check that every number on screen matches the narration's math
+  too: all-in on $200 at blackjack pays 3 to 2 = $500, not $1,000. (us, 2026-11-30)
+- **Pick the Short's angle by what pulls as a Short**, not by the episode's premise word: "photographic memory"
+  what-ifs get <100 views, casino card-counting bans get 2.6M/454K, so the episode 12 Short leads with the casino.
+  (us, 2026-11-30)

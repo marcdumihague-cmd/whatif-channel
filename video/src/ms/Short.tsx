@@ -22,8 +22,8 @@ const WARM = { filter: "saturate(1.1)", tint: "#FF9A5A", tintO: 0.18 };
 const win1 = find("Hand 1"), hot = find("Then you notice"), bj = find("Blackjack."), theo = find("Bro. Slow down");
 const lose = find("So you lose 1 hand"), big = find("41,000 dollars."), boss = find("Sir. Cash out"), pic = find("They take your picture");
 const lean = find("On your way out"), dealer = find("Next time, sit"), too = find("She remembers too");
-const pays: [number, number][] = [[0.3, 100], [F(win1, 0.8), 200], [F(bj, 0.75), 500], [F(lose, 0.3), 400], [F(big, 0.1), 41000]];
-const total = (t: number) => keys(t, pays.flatMap(([x, v], i) => [[x - 0.01, i ? pays[i - 1][1] : 0], [x + 0.5, v]] as [number, number][]));
+const pays: [number, number][] = [[0, 100], [F(win1, 0.8), 200], [F(bj, 0.75), 500], [F(lose, 0.3), 400], [F(big, 0.1), 41000]];
+const total = (t: number) => keys(t, pays.flatMap(([x, v], i) => [[x - 0.01, i ? pays[i - 1][1] : 100], [x + 0.5, v]] as [number, number][]));
 const pops = (t: number) => <>
   <PlusMoney t={t} at={pays[1][0]} text="+$100" />
   <PlusMoney t={t} at={pays[2][0]} text="+$300" />
@@ -56,17 +56,16 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => (
   </AbsoluteFill>
 );
 const Play: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 760, 1.6), C(960, 760, 1.8)], [S(hot) - 0.1, C(900, 620, 1.3)], [S(bj) - 0.1, C(960, 760, 1.9)], [S(theo) - 0.1, C(560, 560, 1.7), C(560, 550, 1.9)]], t1);
+  const cam = cuts(t, [[0, C(910, 700, 1.5), C(910, 700, 1.65)], [S(hot) - 0.1, C(900, 620, 1.3)], [S(bj) - 0.1, C(960, 760, 1.9)], [S(theo) - 0.1, C(560, 560, 1.7), C(560, 550, 1.9)]], t1);
   const cards = t < S(bj) - 0.1 ? ["9", "Q", "10", "7"] : ["A", "K"];
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...WARM}>
         <Table t={t} cards={cards} chips={Math.round(keys(t, [[S(win1), 3], [E(win1), 5], [S(bj), 5], [E(bj), 12]]))} you={at<Mood>(t, [[0, "smug"], [S(hot), "determined"], [S(bj), "laugh"], [S(theo), "smug"]])} theo={t >= S(theo) - 0.1}>
           {t >= S(hot) && t < S(bj) && <Tag t={t} at={S(hot) + 0.4} x={900} y={400} text="TENS LEFT: 40 → BET IT ALL" bg="#FFE14A" size={36} />}
-          {t >= S(theo) && <Tag t={t} at={S(theo) + 0.8} x={1300} y={330} text="THE GUY IN THE SUIT" bg="#FF8A8A" size={30} />}
         </Table>
       </VFrame>
-      {t >= S(bj) && t < S(theo) - 0.1 && <BigWord t={t} at={S(bj) + 0.05} text="BLACKJACK" c="#FFE14A" top={560} size={150} />}
+      {t >= S(bj) && t < S(theo) - 0.1 && <BigWord t={t} at={S(bj) + 0.05} text="BLACKJACK" c="#FFE14A" top={330} size={150} />}
     </AbsoluteFill>
   );
 };
@@ -88,7 +87,7 @@ const Rich: React.FC<ShotProps> = ({ t, t1 }) => {
           {t >= S(big) && <g transform="translate(560 900)"><Chips n={30} c="#1F1F1F" /><g transform="translate(70 0)"><Chips n={26} c="#B8343C" /></g></g>}
         </Table>
       </VFrame>
-      {t >= S(big) && <BigWord t={t} at={S(big) + 0.05} text="$41,000" c="#6BFFA6" top={600} size={190} />}
+      {t >= S(big) && <BigWord t={t} at={S(big) + 0.05} text="$41,000" c="#6BFFA6" top={1180} size={190} />}
     </AbsoluteFill>
   );
 };
@@ -101,21 +100,21 @@ const Boss: React.FC<ShotProps> = ({ t, t1 }) => (
       </Casino>
     </VFrame>
     {t >= S(pic) && <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
-      <Polaroid t={t} at={S(pic) + 0.2} x={540} y={900} tx={540} ty={560} label="BANNED FOR LIFE" rot={-5}><rect x={-90} y={-100} width={180} height={160} fill="#2A3050" /><circle cx={0} cy={-30} r={40} fill="#F0BE9C" /><path d="M -40 -50 q 40 -45 80 0" fill="#4A2E1F" /></Polaroid>
+      <g transform="translate(540 560) scale(1.9) translate(-540 -560)"><Polaroid t={t} at={S(pic) + 0.2} x={540} y={900} tx={540} ty={560} label="BANNED" rot={-5}><rect x={-90} y={-100} width={180} height={160} fill="#2A3050" /><circle cx={0} cy={-30} r={40} fill="#F0BE9C" /><path d="M -40 -50 q 40 -45 80 0" fill="#4A2E1F" /></Polaroid></g>
     </svg>}
     <Shutter t={t} at={S(pic) + 0.15} />
   </AbsoluteFill>
 );
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
-    <VFrame t={t} cam={cuts(t, [[0, C(960, 580, 1.3)], [S(dealer) - 0.1, C(1000, 520, 2.4), C(1000, 510, 2.8)], [S(too) - 0.1, C(820, 520, 2.3), C(820, 510, 2.6)]], t1)} filter="saturate(0.95)" tint="#3A5FC8" tintO={0.2}>
+    <VFrame t={t} cam={cuts(t, [[0, C(960, 580, 1.3)], [S(dealer) - 0.1, C(1000, 500, 2.0), C(1000, 495, 2.2)], [S(too) - 0.1, C(820, 520, 2.3), C(820, 510, 2.6)]], t1)} filter="saturate(0.95)" tint="#3A5FC8" tintO={0.2}>
       <Casino t={t}>
         <Person x={1000} y={985} look={DEALER} mood={t < S(dealer) ? "neutral" : "smug"} t={t} p={pose(t < S(dealer) ? "stand" : "point", { turn: -0.5, aR: 160, eR: -120 })} flip lookX={0.7} {...say(t, "DEALER")} seed={14} />
         <Person x={760} y={985} look={YOU} mood={t < S(too) ? "nervous" : "shocked"} t={t} p={pose({ turn: 0.5 })} lookX={0.7} seed={1} />
-        {t >= F(dealer, 0.5) && <g transform={`translate(1000 330) scale(${pop(t, F(dealer, 0.5))})`}><PlayingCard v="10" suit={0} s={1.4} glow /></g>}
+        {t >= F(dealer, 0.5) && t < S(too) - 0.1 && <g transform={`translate(1000 340) scale(${pop(t, F(dealer, 0.5))})`}><PlayingCard v="10" suit={0} s={1.1} glow /></g>}
       </Casino>
     </VFrame>
-    {t >= S(too) && <BigWord t={t} at={S(too) + 0.05} text="SHE REMEMBERS TOO" c="#B79CFF" top={1150} size={86} />}
+    {t >= S(too) && <BigWord t={t} at={S(too) + 0.05} text="SHE REMEMBERS TOO" c="#B79CFF" top={1480} size={86} />}
   </AbsoluteFill>
 );
 const End: React.FC<ShotProps> = ({ t, t0 }) => (

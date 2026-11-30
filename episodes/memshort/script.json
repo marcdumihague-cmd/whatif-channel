@@ -51,7 +51,8 @@
    "scene": "play",
    "who": "THEO",
    "text": "Bro. Slow down. The guy in the suit is staring at you.",
-   "act": "nervous whisper"
+   "act": "nervous whisper",
+   "take": "episodes/memshort/takes/005_1.wav"
   },
   {
    "scene": "fact",
