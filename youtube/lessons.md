@@ -221,3 +221,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **Shorts are a main attraction, not trailers** (user feedback): give them more actual content and make them
   to get lots of views on their own. Hook people into the Short itself; don't tell them what the long video is
   about or send them to it. Teasers (cold open + "full video on my channel") are retired. (user, 2026-11-30)
+- **Shorts still end with "the full video is on my channel"** (user correction, same day): after the Short's own
+  payoff, one spoken line + end card saying the full video is on the channel. It says only that it exists, never
+  what it is about. (user, 2026-11-30)

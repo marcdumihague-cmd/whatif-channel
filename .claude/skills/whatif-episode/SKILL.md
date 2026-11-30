@@ -240,8 +240,8 @@ until grep -qE "RENDER-DONE|rror" $SCRATCH/render-<name>.log; do sleep 30; done
 ## 10. The Short (a main attraction, not an ad for the episode)
 
 User rule (2026-11-30): Shorts are made to get views on their own, with as much care as the long video. A Short
-never tells people what the long video is about and never asks them to go watch it. It hooks them and pays off
-inside the Short. (The old "cold open + promise + call to action" teaser is retired.)
+never tells people what the long video is about; it hooks them and pays off inside the Short, then
+says in one line that the full video is on the channel. (The old "cold open + promise + call to action" teaser is retired.)
 
 1. **Its own story, complete in 45-75 s**: a premise with money, a crush, views or survival; the stake in the
    first sentence and the first frame (moving, never a title card); 3-5 escalating beats with real content
@@ -252,13 +252,15 @@ inside the Short. (The old "cold open + promise + call to action" teaser is reti
    proven Shorts views, save the check in `research/` the same day.
 3. **Vertical-native**: `VShell`/`VFrame` from `video/src/v2/vertical.tsx`, `shortkit.tsx` (top counter, big
    numbers, cards). One number climbing on screen, a new picture every 1-2 s, captions word by word.
-4. **No call to action, no "full video", no "link in bio"** in the video or the captions. One file for
-   Shorts, TikTok and Reels.
+4. **It ends by saying the full video is on the channel** (user rule, 2026-11-30): after the payoff and the
+   question, a short spoken line + end card, "Full video on my YouTube channel." Say only that it exists, never
+   what it is about or what happens in it. "Link in bio" goes in the TikTok/Instagram captions, not the video,
+   so one file serves Shorts, TikTok and Reels. A Short with no long version (e.g. lies, looks) has no such line.
 5. Voice with `scripts/voice-chain.sh <name>`, mix with `tts/mix.py <name>` (add a branch), `hf-check`, check a
    contact sheet, render `npx remotion render src/index.ts <Comp> out/<name>-short.mp4 --concurrency 4`.
 6. Packaging (`episodes/<name>/packaging.md`): a Shorts title scored with `title.py` that matches how the format
    is searched, a description with the hook and the fact source, tags, a TikTok caption and an Instagram caption
-   (hook + question + 4-5 hashtags). Setting the episode as "Related video" is optional, never the point.
+   (hook + question + 4-5 hashtags). Set the episode as the Short's "Related video".
 
 ## 11. Finish
 
