@@ -32,8 +32,8 @@ Episode 10
 - [x] stills checked on the real timeline (2 rounds; fixes committed)
 - [x] rendered, final frames checked (`video/out/million.mp4`, 5:03; sent)
 - [x] packaging.md (title scored, description, chapters, tags)
-- [ ] teaser rendered + Shorts/TikTok/Instagram captions in packaging.md
-- [ ] episodes.md + lessons.md updated, committed, pushed, files sent
+- [x] teaser rendered + Shorts/TikTok/Instagram captions in packaging.md
+- [x] episodes.md + lessons.md updated, committed, pushed, files sent
 
 Episode 11
 - [x] idea picked + saturation saved in research/
@@ -44,8 +44,8 @@ Episode 11
 - [x] stills checked (2 rounds; fixes committed)
 - [x] rendered, final frames checked (video/out/fixit.mp4, 4:29)
 - [x] packaging.md
-- [ ] teaser + captions
-- [ ] episodes.md + lessons.md updated, committed, pushed, files sent
+- [x] teaser + captions
+- [x] episodes.md + lessons.md updated, committed, pushed, files sent
 
 Episode 12
 - [x] idea picked + saturation saved in research/
@@ -66,9 +66,9 @@ long form video." Deadline: 2026-11-30, 5 pm (the user's time). These are NOT te
 a complete vertical (1080x1920) "what if" story of 45-60 s with its own hook, payoff and question, built from
 the lessons of every episode so far (2-second hook, one twist, money/crush, no recap).
 
-- [ ] lessons reviewed (youtube/lessons.md, retention-hook research, teaser patterns) and 2 premises picked
-- [ ] short 1: script, voice, vertical scenes, render, captions per platform
-- [ ] short 2: script, voice, vertical scenes, render, captions per platform
+- [x] lessons reviewed (youtube/lessons.md, retention-hook research, teaser patterns) and 2 premises picked
+- [x] short 1: script, voice, vertical scenes, render, captions per platform
+- [x] short 2: script, voice, vertical scenes, render, captions per platform
 
 ## Titles (scored with title.py)
 

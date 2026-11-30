@@ -74,3 +74,5 @@ $100 per good deed, seeing everyone's future, feeling what others feel, parents'
 only one who sees colour, paid per step, everyone's search history / salary / bank balance / screen time, real price of everything, rating everyone, texts from tomorrow, a body battery percentage, excuses coming true, grandma is a spy, buying back time, seeing who comes to your funeral, $1 when
 someone says your name, your dog texting you, best friend is a time traveller, meeting your parents as
 kids, a house that talks, waking up in the future, a parent aging backwards or getting younger daily.
+
+Standalone Shorts (2026-11-30): `episodes/lies/` "$100 Every Time Someone Lies to You" (0:56, `video/out/lies-short.mp4`) and `episodes/looks/` "What If Every Look From Your Crush Paid $1,000?" (1:09, `video/out/looks-short.mp4`); vertical teasers for episodes 10-12 in `video/out/<name>-teaser.mp4`. All rendered, not posted. Packaging in each `packaging.md`.
