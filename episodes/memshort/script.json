@@ -1,0 +1,104 @@
+{
+ "title": "What If You Remembered Every Card?",
+ "pace": {
+  "gap": 0.2,
+  "scene_gap": 0.35
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "BOSS": "older",
+  "DEALER": "woman2"
+ },
+ "facts": [
+  {
+   "text": "Counting cards in your head is legal in Nevada, but casinos can refuse service or ban counters",
+   "source": "research/fact-checks.md (episode 12): Las Vegas Advisor, Shouse Law, KNPR"
+  },
+  {
+   "text": "A blackjack shoe of 6 decks has 312 cards, 96 of them worth 10 (tens and face cards)",
+   "source": "arithmetic: 6 x 52; 16 ten-value cards per deck"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You remember every card you've ever seen. So you sit down at a blackjack table with 100 dollars."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "6 decks. 312 cards. You see every single one."
+  },
+  {
+   "scene": "play",
+   "who": "NARRATOR",
+   "text": "Hand 1. You bet small. You win. 200 dollars."
+  },
+  {
+   "scene": "play",
+   "who": "NARRATOR",
+   "text": "Then you notice: 40 tens are still in the shoe. The deck is hot. You bet everything."
+  },
+  {
+   "scene": "play",
+   "who": "NARRATOR",
+   "text": "Blackjack. It pays 3 to 2. 500 dollars."
+  },
+  {
+   "scene": "play",
+   "who": "THEO",
+   "text": "Bro. Slow down. The guy in the suit is staring at you.",
+   "act": "nervous whisper"
+  },
+  {
+   "scene": "fact",
+   "who": "NARRATOR",
+   "text": "Counting cards in your head is legal in Nevada. But a casino can still throw you out."
+  },
+  {
+   "scene": "rich",
+   "who": "NARRATOR",
+   "text": "So you lose 1 hand on purpose. Then you bet bigger, and win 9 in a row."
+  },
+  {
+   "scene": "rich",
+   "who": "NARRATOR",
+   "text": "41,000 dollars."
+  },
+  {
+   "scene": "boss",
+   "who": "BOSS",
+   "text": "Sir. Cash out. You're done here.",
+   "act": "cold and final"
+  },
+  {
+   "scene": "boss",
+   "who": "NARRATOR",
+   "text": "They take your picture. It goes on the wall. Banned for life."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "On your way out, the dealer leans in."
+  },
+  {
+   "scene": "twist",
+   "who": "DEALER",
+   "text": "Next time, sit at my table. The next card was a 10.",
+   "act": "quiet, amused whisper"
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "She remembers too."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "How much would you win before they caught you? Full video on my YouTube channel."
+  }
+ ]
+}

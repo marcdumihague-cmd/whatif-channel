@@ -1,0 +1,111 @@
+{
+ "duration": 72.26,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You remember every card you've ever seen. So you sit down at a blackjack table with 100 dollars.",
+   "start": 0.0,
+   "end": 7.22
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "6 decks. 312 cards. You see every single one.",
+   "start": 7.42,
+   "end": 11.18
+  },
+  {
+   "scene": "play",
+   "who": "NARRATOR",
+   "text": "Hand 1. You bet small. You win. 200 dollars.",
+   "start": 11.53,
+   "end": 15.3
+  },
+  {
+   "scene": "play",
+   "who": "NARRATOR",
+   "text": "Then you notice: 40 tens are still in the shoe. The deck is hot. You bet everything.",
+   "start": 15.5,
+   "end": 22.33
+  },
+  {
+   "scene": "play",
+   "who": "NARRATOR",
+   "text": "Blackjack. It pays 3 to 2. 500 dollars.",
+   "start": 22.53,
+   "end": 25.91
+  },
+  {
+   "scene": "play",
+   "who": "THEO",
+   "text": "Bro. Slow down. The guy in the suit is staring at you.",
+   "start": 26.11,
+   "end": 31.03
+  },
+  {
+   "scene": "fact",
+   "who": "NARRATOR",
+   "text": "Counting cards in your head is legal in Nevada. But a casino can still throw you out.",
+   "start": 31.38,
+   "end": 38.22
+  },
+  {
+   "scene": "rich",
+   "who": "NARRATOR",
+   "text": "So you lose 1 hand on purpose. Then you bet bigger, and win 9 in a row.",
+   "start": 38.57,
+   "end": 45.4
+  },
+  {
+   "scene": "rich",
+   "who": "NARRATOR",
+   "text": "41,000 dollars.",
+   "start": 45.6,
+   "end": 46.67
+  },
+  {
+   "scene": "boss",
+   "who": "BOSS",
+   "text": "Sir. Cash out. You're done here.",
+   "start": 47.02,
+   "end": 49.63
+  },
+  {
+   "scene": "boss",
+   "who": "NARRATOR",
+   "text": "They take your picture. It goes on the wall. Banned for life.",
+   "start": 49.83,
+   "end": 54.75
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "On your way out, the dealer leans in.",
+   "start": 55.1,
+   "end": 58.47
+  },
+  {
+   "scene": "twist",
+   "who": "DEALER",
+   "text": "Next time, sit at my table. The next card was a 10.",
+   "start": 58.67,
+   "end": 63.59
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "She remembers too.",
+   "start": 63.79,
+   "end": 65.24
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "How much would you win before they caught you? Full video on my YouTube channel.",
+   "start": 65.59,
+   "end": 71.66
+  }
+ ]
+}
