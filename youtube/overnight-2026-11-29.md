@@ -50,14 +50,14 @@ Episode 11
 Episode 12
 - [x] idea picked + saturation saved in research/
 - [x] script.json written, fact-checked
-- [ ] voice chain done
+- [x] voice chain done
 - [x] sets + scenes + thumbnail written, tsc clean
-- [ ] mix + hf-check ok
-- [ ] stills checked (3 rounds)
-- [ ] rendered, final frames checked
-- [ ] packaging.md
-- [ ] teaser + captions
-- [ ] episodes.md + lessons.md updated, committed, pushed, files sent
+- [x] mix + hf-check ok
+- [x] stills checked (3 rounds)
+- [x] rendered, final frames checked
+- [x] packaging.md
+- [x] teaser + captions
+- [x] episodes.md + lessons.md updated, committed, pushed, files sent
 
 ## After the three episodes: 2 standalone Shorts (user, 2026-11-29)
 
