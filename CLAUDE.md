@@ -68,6 +68,10 @@ Every video: the first 2 seconds carry the stake (striking moving image + the st
 
 Music: generated ambient pad from `tts/mix.py` (first used on episode 3; the user hasn't heard it yet).
 
+**Shorts are a main attraction (user rule, 2026-11-30):** every Short is its own hooked, content-packed story
+made to get views on its own; it never describes or promotes the long video (no "full video" call to action).
+See step 10 of the `whatif-episode` skill.
+
 Nothing is ever uploaded by Claude. The user publishes.
 
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,

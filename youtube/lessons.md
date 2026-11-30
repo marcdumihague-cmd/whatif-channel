@@ -218,3 +218,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   (us, 2026-11-29)
 - **Bottom-row chips must clear the captions** (caption top ~880 in 16:9): end the promise board's chips by y ~860.
   (us, 2026-11-29)
+- **Shorts are a main attraction, not trailers** (user feedback): give them more actual content and make them
+  to get lots of views on their own. Hook people into the Short itself; don't tell them what the long video is
+  about or send them to it. Teasers (cold open + "full video on my channel") are retired. (user, 2026-11-30)

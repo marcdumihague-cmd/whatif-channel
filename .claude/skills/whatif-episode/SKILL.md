@@ -5,8 +5,8 @@ description: >-
   ("What If You Lived Every Day Twice?") was made: pick the idea, write and
   fact-check the script, voice it, build the animation on the v2 graphics
   kit, mix, check stills, render, make the thumbnail, the packaging and the
-  vertical teaser, log lessons, commit and deliver. Use for "make a video",
-  "create another video", "start a new episode", "make a teaser", or "give
+  vertical Short, log lessons, commit and deliver. Use for "make a video",
+  "create another video", "start a new episode", "make a Short", or "give
   me everything to upload".
 ---
 
@@ -237,24 +237,28 @@ until grep -qE "RENDER-DONE|rror" $SCRATCH/render-<name>.log; do sleep 30; done
 6. **What to watch in the analytics**: the first 30 s, the payoff window, the twist window, with timestamps.
 7. Say plainly what research was not possible (e.g. no vidIQ credits, so no search-volume number).
 
-## 10. Teaser (vertical, one file for Shorts, TikTok and Reels)
+## 10. The Short (a main attraction, not an ad for the episode)
 
-Copy `video/src/tw/Teaser.tsx`. Structure: the episode's own cold open + the promise (it was written to hook
-in 2 seconds), a jump to the hardest question of the climax, cut **before the answer**, then an end card with a
-spoken call to action.
+User rule (2026-11-30): Shorts are made to get views on their own, with as much care as the long video. A Short
+never tells people what the long video is about and never asks them to go watch it. It hooks them and pays off
+inside the Short. (The old "cold open + promise + call to action" teaser is retired.)
 
-1. `episodes/<name>-teaser/script.json`: one narrator line, e.g. "30 seconds. 1 million dollars. And no
-   second try. Watch the full video on my YouTube channel." Then
-   `.venv-qwen/bin/python tts/voice.py episodes/<name>-teaser/script.json`.
-2. No "link below" / "link in bio" inside the video (that wording goes in each platform's caption), so one
-   file works everywhere. Under 60 seconds. The title question stays on screen at the top; `Captions` under
-   the picture; first piece cropped in (scale 0.7), later pieces full width (0.5625).
-3. Render: `npx remotion render src/index.ts <Comp>Teaser out/<name>-teaser.mp4 --concurrency 4 --crf 20`,
-   cover: `npx remotion still ... out/<name>-teaser-cover.png --frame=24`. Check 8-9 frames across it.
-4. Packaging section: Shorts title scored with `title.py` (under ~40 characters, different from the long
-   title, the teaser's first line works: "My Crush Said No (Take 1) #shorts"), Shorts description, TikTok
-   caption, Instagram caption (hook line + "link in bio" + the question + 4-5 hashtags). Remind the user to set
-   "Related video" on the Short and to post the long video first.
+1. **Its own story, complete in 45-75 s**: a premise with money, a crush, views or survival; the stake in the
+   first sentence and the first frame (moving, never a title card); 3-5 escalating beats with real content
+   (things happening, not a summary); a twist with a payoff in the last 10 s; it ends on a question or a line
+   that makes people comment or rewatch. It can share the episode's premise and cast, but tells a different or
+   self-contained slice, written for the Short. Models: `episodes/lies/`, `episodes/looks/` (`video/src/li|lk/Short.tsx`).
+2. **Pick it like an episode**: `scripts/saturation.sh` on the Shorts version of the idea, prefer formats with
+   proven Shorts views, save the check in `research/` the same day.
+3. **Vertical-native**: `VShell`/`VFrame` from `video/src/v2/vertical.tsx`, `shortkit.tsx` (top counter, big
+   numbers, cards). One number climbing on screen, a new picture every 1-2 s, captions word by word.
+4. **No call to action, no "full video", no "link in bio"** in the video or the captions. One file for
+   Shorts, TikTok and Reels.
+5. Voice with `scripts/voice-chain.sh <name>`, mix with `tts/mix.py <name>` (add a branch), `hf-check`, check a
+   contact sheet, render `npx remotion render src/index.ts <Comp> out/<name>-short.mp4 --concurrency 4`.
+6. Packaging (`episodes/<name>/packaging.md`): a Shorts title scored with `title.py` that matches how the format
+   is searched, a description with the hook and the fact source, tags, a TikTok caption and an Instagram caption
+   (hook + question + 4-5 hashtags). Setting the episode as "Related video" is optional, never the point.
 
 ## 11. Finish
 
