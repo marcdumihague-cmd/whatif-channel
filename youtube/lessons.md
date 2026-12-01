@@ -234,3 +234,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   inside it). (user, 2026-11-30)
 - **Talk a little faster**: too slow gets boring and tiring, but don't go crazy. Measured: our voices ran ~165
   words a minute; `tts/voice.py` now speeds every line up 1.1x (~180 wpm) with pitch kept. (user, 2026-11-30)
+- **Shorts need their own vertical cover** (1080x1920), not the 16:9 thumbnail: big words in the top strip and the
+  bottom strip, the scene in the middle band (`video/src/v2/cover.tsx`, `<Name>Cover` compositions). Shifting the
+  scene's objects moves them in frame more reliably than changing the cover's camera. (user ask, 2026-12-01)

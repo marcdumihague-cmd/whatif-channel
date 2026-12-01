@@ -27,6 +27,8 @@ import { Episode as Memory, DURATION as ME_DURATION } from "./me/Episode";
 import { Thumb as MillionThumb } from "./mi/Thumb";
 import { Thumb as FixitThumb } from "./fx/Thumb";
 import { Thumb as MemoryThumb } from "./me/Thumb";
+import { Cover as MillionCover } from "./mi/Cover";
+import { Cover as FixitCover } from "./fx/Cover";
 import { Avatar } from "./brand/Avatar";
 import { Teaser as MillionTeaser, TEASER_DURATION as MI_TEASER } from "./mi/Teaser";
 import { Teaser as FixitTeaser, TEASER_DURATION as FX_TEASER } from "./fx/Teaser";
@@ -70,6 +72,8 @@ export const Root = () => (
     <Composition id="MillionThumb" component={MillionThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="FixitThumb" component={FixitThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="MemoryThumb" component={MemoryThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="MillionCover" component={MillionCover} durationInFrames={1} fps={FPS} width={1080} height={1920} />
+    <Composition id="FixitCover" component={FixitCover} durationInFrames={1} fps={FPS} width={1080} height={1920} />
     <Composition id="Avatar" component={Avatar} durationInFrames={1} fps={FPS} width={1080} height={1080} />
     <Composition id="MillionTeaser" component={MillionTeaser} durationInFrames={Math.ceil(MI_TEASER * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="FixitTeaser" component={FixitTeaser} durationInFrames={Math.ceil(FX_TEASER * FPS)} fps={FPS} width={1080} height={1920} />
