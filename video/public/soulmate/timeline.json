@@ -1,118 +1,125 @@
 {
- "duration": 55.77,
- "estimated": true,
+ "duration": 54.543,
  "lines": [
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "You just found out your soulmate has 3 dollars.",
+   "hit": true,
    "start": 0.0,
-   "end": 3.42
+   "end": 3.129
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "On your 16th birthday, their bank balance appears on your wrist. Live.",
-   "start": 3.62,
-   "end": 8.09
+   "start": 3.329,
+   "end": 7.918
   },
   {
    "scene": "hook",
    "who": "THEO",
    "text": "Bro. Unlucky. My dad just gave me 2 million.",
-   "start": 8.29,
-   "end": 11.71
+   "act": "smug, showing off",
+   "take": "episodes/soulmate/takes/002_0.wav",
+   "start": 8.118,
+   "end": 12.555
   },
   {
    "scene": "payday",
    "who": "NARRATOR",
    "text": "That night, it jumps. 53 dollars. Payday.",
-   "start": 12.01,
-   "end": 14.73
+   "start": 12.855,
+   "end": 17.009
   },
   {
    "scene": "lunch",
    "who": "NARRATOR",
    "text": "Next day, lunch. 48 dollars 50.",
-   "start": 15.03,
-   "end": 17.4
+   "start": 17.309,
+   "end": 20.01
   },
   {
    "scene": "lunch",
    "who": "NARRATOR",
    "text": "200 kids just bought pizza. It's one of them.",
-   "start": 17.6,
-   "end": 21.02
+   "start": 20.21,
+   "end": 23.123
   },
   {
    "scene": "trap",
    "who": "NARRATOR",
    "text": "So you set a trap.",
-   "start": 21.32,
-   "end": 23.34
+   "start": 23.423,
+   "end": 24.518
   },
   {
    "scene": "trap",
    "who": "NARRATOR",
    "text": "You pay the barista 20 dollars to sell one drink at exactly 4 dollars 17.",
-   "start": 23.54,
-   "end": 29.06
+   "start": 24.718,
+   "end": 29.453
   },
   {
    "scene": "trap",
    "who": "NARRATOR",
    "text": "Every cup goes out. Then your wrist moves. 44 dollars 33.",
-   "start": 29.26,
-   "end": 33.38
+   "hit": true,
+   "start": 29.653,
+   "end": 34.816
   },
   {
    "scene": "found",
    "who": "NARRATOR",
    "text": "It's Ava.",
-   "start": 33.68,
-   "end": 34.65
+   "start": 35.116,
+   "end": 35.993
   },
   {
    "scene": "found",
    "who": "AVA",
    "text": "Why are you staring at my wrist?",
-   "start": 34.85,
-   "end": 37.57
+   "act": "suspicious, half smiling",
+   "start": 36.193,
+   "end": 37.739
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Her wrist shows her soulmate's money. It says 2 million.",
-   "start": 37.87,
-   "end": 41.64
+   "hit": true,
+   "start": 38.039,
+   "end": 41.745
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "That's not you. You have 80 cents.",
-   "start": 41.84,
-   "end": 44.56
+   "start": 41.945,
+   "end": 44.129
   },
   {
    "scene": "twist",
    "who": "THEO",
    "text": "Bro. Why is she looking at me?",
-   "start": 44.76,
-   "end": 47.48
+   "act": "confused, nervous",
+   "start": 44.329,
+   "end": 46.438
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Your soulmate is Ava. Ava's soulmate is your best friend.",
-   "start": 47.68,
-   "end": 51.45
+   "hit": true,
+   "start": 46.638,
+   "end": 50.279
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "Would you tell Theo? Tell me in the comments.",
-   "start": 51.75,
-   "end": 55.17
+   "start": 50.579,
+   "end": 53.343
   }
  ]
 }

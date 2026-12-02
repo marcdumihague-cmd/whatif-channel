@@ -1,0 +1,111 @@
+{
+ "duration": 49.5,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Max just bet you can't turn 100 dollars into 10,000 by prom.",
+   "start": 0.0,
+   "end": 4.47
+  },
+  {
+   "scene": "hook",
+   "who": "MAX",
+   "text": "Do it, and you get my car. Don't, and you're my butler.",
+   "start": 4.67,
+   "end": 9.14
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "And Ava heard every word.",
+   "start": 9.34,
+   "end": 11.36
+  },
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "Prove him wrong.",
+   "start": 11.56,
+   "end": 12.88
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "Day 1. You spend all 100 dollars at a garage sale.",
+   "start": 13.18,
+   "end": 17.3
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "40 old video games. 2 dollars 50 each.",
+   "start": 17.5,
+   "end": 20.57
+  },
+  {
+   "scene": "day1",
+   "who": "THEO",
+   "text": "Bro. You just bought trash.",
+   "start": 20.77,
+   "end": 22.79
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "One of them was never opened.",
+   "start": 22.99,
+   "end": 25.36
+  },
+  {
+   "scene": "sold",
+   "who": "NARRATOR",
+   "text": "It sells online for 640 dollars.",
+   "start": 25.66,
+   "end": 28.03
+  },
+  {
+   "scene": "sold",
+   "who": "NARRATOR",
+   "text": "The other 39 go for 3 dollars each. 757 dollars.",
+   "start": 28.23,
+   "end": 32.0
+  },
+  {
+   "scene": "day2",
+   "who": "NARRATOR",
+   "text": "Day 2. Max posts your picture. Garage sale kid. 2,000 likes.",
+   "start": 32.3,
+   "end": 36.42
+  },
+  {
+   "scene": "day2",
+   "who": "MAX",
+   "text": "Enjoy your yard sale, butler.",
+   "start": 36.62,
+   "end": 38.64
+  },
+  {
+   "scene": "day2",
+   "who": "AVA",
+   "text": "For the record? I think it's smart.",
+   "start": 38.84,
+   "end": 41.56
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "29 days. 757 dollars. 9,243 to go.",
+   "start": 41.86,
+   "end": 44.58
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "So what do you do next? The most liked comment decides.",
+   "start": 44.78,
+   "end": 48.9
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "title": "Turning $100 Into $10,000 to Prove Him Wrong (Part 1)",
+ "series": "hundred",
+ "part": 1,
+ "pace": {
+  "gap": 0.2,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "AVA": "roommate",
+  "MAX": "max"
+ },
+ "facts": [
+  {
+   "claim": "A sealed Super Mario 64 sold for $1.56 million at Heritage Auctions in July 2021 (record at the time)",
+   "source": "research/fact-checks.md"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Max just bet you can't turn 100 dollars into 10,000 by prom.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "MAX",
+   "text": "Do it, and you get my car. Don't, and you're my butler.",
+   "act": "smug, showing off"
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "And Ava heard every word."
+  },
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "Prove him wrong.",
+   "act": "quiet and serious"
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "Day 1. You spend all 100 dollars at a garage sale."
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "40 old video games. 2 dollars 50 each."
+  },
+  {
+   "scene": "day1",
+   "who": "THEO",
+   "text": "Bro. You just bought trash.",
+   "act": "laughing"
+  },
+  {
+   "scene": "day1",
+   "who": "NARRATOR",
+   "text": "One of them was never opened."
+  },
+  {
+   "scene": "sold",
+   "who": "NARRATOR",
+   "text": "It sells online for 640 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "sold",
+   "who": "NARRATOR",
+   "text": "The other 39 go for 3 dollars each. 757 dollars."
+  },
+  {
+   "scene": "day2",
+   "who": "NARRATOR",
+   "text": "Day 2. Max posts your picture. Garage sale kid. 2,000 likes."
+  },
+  {
+   "scene": "day2",
+   "who": "MAX",
+   "text": "Enjoy your yard sale, butler.",
+   "act": "mocking"
+  },
+  {
+   "scene": "day2",
+   "who": "AVA",
+   "text": "For the record? I think it's smart.",
+   "act": "shy, smiling"
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "29 days. 757 dollars. 9,243 to go.",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "So what do you do next? The most liked comment decides."
+  }
+ ]
+}

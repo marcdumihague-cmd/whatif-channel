@@ -88,3 +88,9 @@ Each fact in `episodes/dreams/script.json`, checked before writing:
 | Claim | Verdict | Source |
 |---|---|---|
 | 73% of Americans believe in soul mates | True for the February 2011 Marist Poll (73% yes, 27% no); old, so it is dated on screen. Other polls: 56-69% (YouGov) | [Marist Poll, 2/10/2011](https://maristpoll.marist.edu/polls/210-its-destiny-most-americans-believe-in-soul-mates/), [YouGov](https://yougov.com/en-us/articles/20397-most-say-dont-settle-wait-love) |
+
+## $100 series, Part 1 (2026-12-02)
+
+| Claim | Verdict | Source |
+|---|---|---|
+| A sealed Super Mario 64 sold for $1.56 million (Heritage Auctions, July 2021), a record at the time | True (9.8 A++ Wata grade; beat a Zelda copy sold 2 days earlier for ~$870K) | [NPR](https://www.npr.org/2021/07/14/1016037499/super-mario-64-video-game-auction-million-dollars), [Rolling Stone](https://www.rollingstone.com/culture/rs-gaming/super-mario-64-auction-record-1195538/), [Guinness](https://guinnessworldrecords.com/news/2021/7/super-mario-64-game-fetches-1-5m-at-auction-breaking-record-667309) |
