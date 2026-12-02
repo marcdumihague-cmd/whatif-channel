@@ -4,7 +4,7 @@ Research: `research/series-hundred-2026-12-02.md` ("$X into $Y" flip challenges 
 series with "(Part 1)" in the title), `research/short-soulmate-2026-12-02.md` (multi-part POV stories).
 No vidIQ credits (0 until 2026-12-12): no search-volume number.
 
-File: `video/out/hundred1-short.mp4` (1080x1920, 0:52). The voice check flagged no lines. Series plan and vote log: `youtube/crush-series.md`.
+File: `video/out/hundred1-short.mp4` (1080x1920, 1:33). The voice check flagged no lines. Max's voice is the new `rich` voice: listen to his lines. Series plan and vote log: `youtube/crush-series.md`.
 
 ## YouTube Shorts
 
@@ -14,7 +14,7 @@ Others scored: "Turning $100 Into $10,000 to Prove Him Wrong (Part 1)" 94 (cut o
 $100 Into $10,000 (Part 1)" 94, "He Said I'd Stay Broke. $100 → $10,000 (Part 1)" 94.
 
 Description:
-> Max bet I can't turn $100 into $10,000 by prom. If I win, I get his car. If I lose, I'm his butler. And Ava heard every word.
+> I told the richest kid in school to shut up. In front of everyone. So he bet me $100 I can't make $10,000 by prom. If I win, I get his car. If I lose, his dad gets me fired.
 > The most liked comment decides what I do next. 👇
 > A sealed Super Mario 64 sold for $1.56 million at Heritage Auctions in 2021.
 > #shorts #whatif #money #animation
@@ -28,9 +28,9 @@ Tags: 100 to 10000, turning 100 into 10000, flipping, garage sale flip, prove hi
 
 ## TikTok
 
-Caption: Max bet I can't turn $100 into $10,000 by prom 😤 The most liked comment decides what I do next 👇 #money #challenge #whatif #animation #fyp
+Caption: I stood up to the richest kid in school. Now I have 30 days to turn his $100 into $10,000, or I'm fired 😤 The most liked comment decides what I do next 👇 #money #challenge #whatif #animation #fyp
 
 ## Instagram Reels
 
-Caption: $100 to $10,000 by prom, or I'm his butler. Part 1. The most liked comment decides Part 2 👇
+Caption: $100 to $10,000 by prom, or his dad gets me fired. Part 1. The most liked comment decides Part 2 👇
 #money #challenge #whatif #animation #reels

@@ -46,9 +46,9 @@ const Src: React.FC<{ t: number; at: number; text: string }> = ({ t, at, text })
 const WAITRESS: Look = { skin: "#C98B62", hair: "#2A1D17", hairStyle: "pony", top: "#C2464E", outfit: "tee", pants: "#2A2D3C", shoes: "#2A2D3C", iris: "#4A3A2A", lashes: true, tall: 0.98 };
 const CUST1: Look = { ...extra(2), tall: 1.0 }, CUST2: Look = { ...extra(7), tall: 0.98 };
 // the burger place, full of people: you behind the counter, Max in front, the new waitress, Ava and a friend in the booth
-const Restaurant: React.FC<{ t: number; you: Mood; max: Mood; ava: Mood; crowd: Mood; waitress?: Mood; maxPose?: string; youPose?: string; bill?: boolean }> = ({ t, you, max, ava, crowd, waitress = "sad", maxPose = "hips", youPose = "stand", bill }) => (
+const Restaurant: React.FC<{ t: number; you: Mood; max: Mood; ava: Mood; crowd: Mood; waitress?: Mood; maxPose?: string; youPose?: string; bill?: boolean; sign?: boolean }> = ({ t, you, max, ava, crowd, waitress = "sad", maxPose = "hips", youPose = "stand", bill, sign }) => (
   <Diner t={t}>
-    <Tag t={t} at={-1} x={960} y={270} text="BIG BUN BURGERS" bg="#FFE14A" size={44} />
+    {sign && <Tag t={t} at={-1} x={960} y={270} text="BIG BUN BURGERS" bg="#FFE14A" size={44} />}
     <Person x={560} y={985} look={CUST1} mood={crowd} t={t} p={pose("stand", { turn: 0.4 })} lookX={0.8} seed={21} s={0.9} />
     <Person x={1470} y={985} look={FRIEND} mood={crowd === "laugh" ? "laugh" : "shocked"} t={t} p={pose("hips", { turn: -0.5 })} flip lookX={0.7} seed={16} />
     <Person x={1330} y={985} look={AVA} mood={ava} t={t} p={pose("hold", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} />
@@ -66,7 +66,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)" tint="#FFC27A" tintO={0.15}>
-        <Restaurant t={t} you={at<Mood>(t, [[0, "angry"], [S(1), "angry"], [S(4), "determined"], [S(7), "smug"]])} max={at<Mood>(t, [[0, "shocked"], [S(1), "smug"], [S(2), "angry"], [S(6), "smug"]])}
+        <Restaurant sign t={t} you={at<Mood>(t, [[0, "angry"], [S(1), "angry"], [S(4), "determined"], [S(7), "smug"]])} max={at<Mood>(t, [[0, "shocked"], [S(1), "smug"], [S(2), "angry"], [S(6), "smug"]])}
           ava={t < S(5) ? "neutral" : "shocked"} crowd={t >= S(5) ? "shocked" : "neutral"} waitress={t < S(4) ? "sad" : "shocked"} maxPose={t >= S(2) && t < S(3) ? "point" : "hips"} youPose={t < S(1) || (t >= S(4) && t < S(5)) ? "point" : "stand"} />
       </VFrame>
       {t >= S(1) && t < S(2) && <BigWord t={t} at={F(1, 0.05)} text="MAX" c="#FF8AB0" top={330} size={140} />}
