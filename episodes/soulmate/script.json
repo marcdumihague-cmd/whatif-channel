@@ -32,7 +32,8 @@
    "scene": "hook",
    "who": "THEO",
    "text": "Bro. Unlucky. My dad just gave me 2 million.",
-   "act": "smug, showing off"
+   "act": "smug, showing off",
+   "take": "episodes/soulmate/takes/002_0.wav"
   },
   {
    "scene": "payday",

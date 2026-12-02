@@ -251,3 +251,5 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   for it (the hype kit was applied to the 3 finished Shorts and the user stopped it). (user, 2026-12-02)
 - **Series with comment votes** (user, 2026-12-02): a crush Shorts series; every part ends with 2 choices for the
   comments to vote on, and the next part follows the winner. Plan in `youtube/crush-series.md`.
+- **The series premise** (user, same day): one main character, $100, proving someone wrong by making money, a crush
+  involved; Part 1 ends "the most liked comment decides", later parts end on a 2-option vote in the comments.
