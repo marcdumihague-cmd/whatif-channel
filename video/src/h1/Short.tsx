@@ -48,7 +48,7 @@ const CUST1: Look = { ...extra(2), tall: 1.0 }, CUST2: Look = { ...extra(7), tal
 // the burger place, full of people: you behind the counter, Max in front, the new waitress, Ava and a friend in the booth
 const Restaurant: React.FC<{ t: number; you: Mood; max: Mood; ava: Mood; crowd: Mood; waitress?: Mood; maxPose?: string; youPose?: string; bill?: boolean }> = ({ t, you, max, ava, crowd, waitress = "sad", maxPose = "hips", youPose = "stand", bill }) => (
   <Diner t={t}>
-    <Tag t={t} at={-1} x={960} y={150} text="BIG BUN BURGERS" bg="#FFE14A" size={44} />
+    <Tag t={t} at={-1} x={960} y={270} text="BIG BUN BURGERS" bg="#FFE14A" size={44} />
     <Person x={560} y={985} look={CUST1} mood={crowd} t={t} p={pose("stand", { turn: 0.4 })} lookX={0.8} seed={21} s={0.9} />
     <Person x={1470} y={985} look={FRIEND} mood={crowd === "laugh" ? "laugh" : "shocked"} t={t} p={pose("hips", { turn: -0.5 })} flip lookX={0.7} seed={16} />
     <Person x={1330} y={985} look={AVA} mood={ava} t={t} p={pose("hold", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} />
@@ -171,5 +171,5 @@ const Part: React.FC = () => (
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, bet: Bet, day1: Day1, sold: Sold, monday: Monday, end: End };
 export const Short: React.FC = () => (
   <VShell titles={{ bet: "THE BET", day1: "SATURDAY", sold: "SOLD", monday: "MONDAY" }} timeline={TL} name="hundred1" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#C9B0FF", MAX: "#FF8AB0" }} bg="#1E3A2A"
-    hud={(t, scene) => <>{scene !== "end" && <TopCounter t={t} label="GOAL: $10,000 BY PROM" value={money(t)} moving={Math.abs(money(t + 0.05) - money(t)) > 1} />}<Part /></>} />
+    hud={(t, scene) => <>{scene !== "end" && t >= F(10, 0.4) && <TopCounter t={t} label="GOAL: $10,000 BY PROM" value={money(t)} moving={Math.abs(money(t + 0.05) - money(t)) > 1} />}<Part /></>} />
 );
