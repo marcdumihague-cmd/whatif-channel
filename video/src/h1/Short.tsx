@@ -16,7 +16,7 @@ const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
 export const MAX: Look = { skin: "#F3CDB0", hair: "#E8C25A", hairStyle: "slick", top: "#F2F2F2", outfit: "tee", under: "#FF8AB0", pants: "#3A4868", shoes: "#FFFFFF", iris: "#4A7AB0", tall: 1.08 };
-const SELLER: Look = { ...extra(9), tall: 1.0 };
+const SELLER: Look = { skin: "#E8B48E", hair: "#CFCFD6", hairStyle: "bald", beard: "#CFCFD6", top: "#6A5A8A", outfit: "tee", pants: "#4A4A5A", shoes: "#2A2D3C", iris: "#5A4A3A", tall: 1.02 };
 const money = (t: number) => keys(t, [[F(4, 0.55), 100], [F(4, 0.8), 0], [F(8, 0.5), 0], [F(8, 0.8), 640], [F(9, 0.6), 640], [F(9, 0.9), 757]]);
 
 // one boxed game: colored cover; `sealed` adds shrink-wrap shine
@@ -119,20 +119,41 @@ const Day2: React.FC<ShotProps> = ({ t, t1 }) => {
 const SaleTableMini: React.FC = () => (
   <g><rect x={120} y={380} width={320} height={16} fill="#C99A62" />{Array.from({ length: 6 }, (_, i) => <rect key={i} x={135 + i * 50} y={330} width={40} height={50} rx={4} fill={COLORS[i]} stroke="#0B0E1A" strokeWidth={3} />)}</g>
 );
-const End: React.FC<ShotProps> = ({ t, t0 }) => (
-  <BandCard t={t} at={t0 + 0.1} bg="#11131E">
-    <div style={{ fontSize: 60, color: "#DCE6FF" }}>29 DAYS LEFT</div>
-    <div style={{ fontSize: 110, color: "#6BFFA6", lineHeight: 1 }}>$9,243</div>
-    <div style={{ fontSize: 60, color: "#DCE6FF" }}>TO GO</div>
-    <div style={{ fontSize: 66, color: "#FFFFFF", lineHeight: 1.1, marginTop: 40, opacity: t > S(14) ? 1 : 0 }}>THE MOST LIKED<br /><span style={{ color: "#FFE14A" }}>COMMENT DECIDES</span><br />WHAT I DO NEXT 👇</div>
-  </BandCard>
-);
+// line 13: you, Max laughing, Ava watching, a progress bar filling to 7.6%; line 14: the vote card with a bouncing arrow
+const End: React.FC<ShotProps> = ({ t, t0 }) => {
+  if (t < S(14) - 0.1) {
+    const fill = 0.0757 * Math.min(1, pop(t, F(13, 0.45)));
+    return (
+      <AbsoluteFill>
+        <VFrame t={t} cam={cuts(t, [[0, C(960, 560, 1.42), C(960, 560, 1.7)]], S(14))} filter="saturate(1.08)">
+          <Hallway t={t}>
+            <Person x={1150} y={985} look={MAX} mood="laugh" t={t} p={pose("point", { turn: -0.5, aR: 80 })} flip lookX={0.7} seed={12} />
+            <Person x={790} y={985} look={AVA} mood="love" t={t} p={pose("hold", { turn: 0.5 })} lookX={0.7} seed={3} />
+            <Person x={960} y={985} look={YOU} mood="determined" t={t} p={pose("hips", { turn: 0 })} seed={1} />
+          </Hallway>
+        </VFrame>
+        <BigWord t={t} at={t0 + 0.1} text="29 DAYS LEFT" c="#FFFFFF" top={300} size={110} />
+        <div style={{ position: "absolute", left: 90, right: 90, top: 1380, height: 70, borderRadius: 35, background: "#0B0E1A", border: "6px solid #FFFFFF", overflow: "hidden" }}>
+          <div style={{ width: `${fill * 100}%`, height: "100%", background: "#6BFFA6" }} />
+        </div>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 1280, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 64, color: "#6BFFA6", WebkitTextStroke: "10px #0B0E1A", paintOrder: "stroke fill" }}>$757 / $10,000</div>
+        {t > F(13, 0.7) && <BigWord t={t} at={F(13, 0.7)} text="$9,243 TO GO" c="#FF8A8A" top={440} size={96} />}
+      </AbsoluteFill>
+    );
+  }
+  return (
+    <BandCard t={t} at={S(14)} bg="#11131E">
+      <div style={{ fontSize: 76, color: "#FFFFFF", lineHeight: 1.1 }}>THE MOST LIKED<br /><span style={{ color: "#FFE14A" }}>COMMENT DECIDES</span><br />WHAT I DO NEXT</div>
+      <div style={{ fontSize: 140, transform: `translateY(${Math.abs(Math.sin(t * 5)) * 40}px)` }}>👇</div>
+    </BandCard>
+  );
+};
 const Part: React.FC = () => (
   <div style={{ position: "absolute", top: 70, left: 40, padding: "8px 22px", borderRadius: 16, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
 );
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, day1: Day1, sold: Sold, day2: Day2, end: End };
 export const Short: React.FC = () => (
-  <VShell titles={{ day1: "DAY 1", sold: "SOLD", day2: "DAY 2", end: "PART 2?" }} timeline={TL} name="hundred1" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#C9B0FF", MAX: "#FF8AB0" }} bg="#1E3A2A"
+  <VShell titles={{ day1: "DAY 1", sold: "SOLD", day2: "DAY 2" }} timeline={TL} name="hundred1" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#C9B0FF", MAX: "#FF8AB0" }} bg="#1E3A2A"
     hud={(t, scene) => <>{scene !== "end" && <TopCounter t={t} label="GOAL: $10,000 BY PROM" value={money(t)} moving={Math.abs(money(t + 0.05) - money(t)) > 1} />}<Part /></>} />
 );

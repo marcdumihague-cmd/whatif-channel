@@ -1,111 +1,120 @@
 {
- "duration": 49.5,
- "estimated": true,
+ "duration": 51.988,
  "lines": [
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "Max just bet you can't turn 100 dollars into 10,000 by prom.",
+   "hit": true,
    "start": 0.0,
-   "end": 4.47
+   "end": 3.635
   },
   {
    "scene": "hook",
    "who": "MAX",
    "text": "Do it, and you get my car. Don't, and you're my butler.",
-   "start": 4.67,
-   "end": 9.14
+   "act": "smug, showing off",
+   "take": "episodes/hundred1/takes/001_1.wav",
+   "start": 3.835,
+   "end": 7.469
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "And Ava heard every word.",
-   "start": 9.34,
-   "end": 11.36
+   "start": 7.669,
+   "end": 9.269
   },
   {
    "scene": "hook",
    "who": "AVA",
    "text": "Prove him wrong.",
-   "start": 11.56,
-   "end": 12.88
+   "act": "quiet and serious",
+   "start": 9.469,
+   "end": 10.34
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "Day 1. You spend all 100 dollars at a garage sale.",
-   "start": 13.18,
-   "end": 17.3
+   "start": 10.64,
+   "end": 14.203
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "40 old video games. 2 dollars 50 each.",
-   "start": 17.5,
-   "end": 20.57
+   "start": 14.403,
+   "end": 17.375
   },
   {
    "scene": "day1",
    "who": "THEO",
    "text": "Bro. You just bought trash.",
-   "start": 20.77,
-   "end": 22.79
+   "act": "laughing",
+   "start": 17.575,
+   "end": 19.549
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "One of them was never opened.",
-   "start": 22.99,
-   "end": 25.36
+   "start": 19.749,
+   "end": 21.204
   },
   {
    "scene": "sold",
    "who": "NARRATOR",
    "text": "It sells online for 640 dollars.",
-   "start": 25.66,
-   "end": 28.03
+   "hit": true,
+   "start": 21.504,
+   "end": 23.748
   },
   {
    "scene": "sold",
    "who": "NARRATOR",
    "text": "The other 39 go for 3 dollars each. 757 dollars.",
-   "start": 28.23,
-   "end": 32.0
+   "start": 23.948,
+   "end": 28.752
   },
   {
    "scene": "day2",
    "who": "NARRATOR",
    "text": "Day 2. Max posts your picture. Garage sale kid. 2,000 likes.",
-   "start": 32.3,
-   "end": 36.42
+   "start": 29.052,
+   "end": 33.608
   },
   {
    "scene": "day2",
    "who": "MAX",
    "text": "Enjoy your yard sale, butler.",
-   "start": 36.62,
-   "end": 38.64
+   "act": "mocking",
+   "start": 33.808,
+   "end": 36.282
   },
   {
    "scene": "day2",
    "who": "AVA",
    "text": "For the record? I think it's smart.",
-   "start": 38.84,
-   "end": 41.56
+   "act": "shy, smiling",
+   "take": "episodes/hundred1/takes/012_0.wav",
+   "start": 36.482,
+   "end": 40.535
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "29 days. 757 dollars. 9,243 to go.",
-   "start": 41.86,
-   "end": 44.58
+   "hit": true,
+   "start": 40.835,
+   "end": 46.87
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "So what do you do next? The most liked comment decides.",
-   "start": 44.78,
-   "end": 48.9
+   "start": 47.071,
+   "end": 50.788
   }
  ]
 }

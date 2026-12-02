@@ -30,7 +30,8 @@
    "scene": "hook",
    "who": "MAX",
    "text": "Do it, and you get my car. Don't, and you're my butler.",
-   "act": "smug, showing off"
+   "act": "smug, showing off",
+   "take": "episodes/hundred1/takes/001_1.wav"
   },
   {
    "scene": "hook",
@@ -90,7 +91,8 @@
    "scene": "day2",
    "who": "AVA",
    "text": "For the record? I think it's smart.",
-   "act": "shy, smiling"
+   "act": "shy, smiling",
+   "take": "episodes/hundred1/takes/012_0.wav"
   },
   {
    "scene": "end",

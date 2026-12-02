@@ -253,3 +253,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   comments to vote on, and the next part follows the winner. Plan in `youtube/crush-series.md`.
 - **The series premise** (user, same day): one main character, $100, proving someone wrong by making money, a crush
   involved; Part 1 ends "the most liked comment decides", later parts end on a 2-option vote in the comments.
+- **No long static end card**: an end scene that is a card for ~10 s gets boring. The first end line plays over a
+  moving scene (characters + a progress bar filling); only the final line is a card, with something moving (a
+  bouncing arrow). (us, 2026-12-02, $100 Part 1)
+- **Extras must not look like the crush**: a red-haired seller read as Ava. Give background people a clearly
+  different look (grey hair, beard). (us, 2026-12-02)
