@@ -110,3 +110,9 @@ is right.
 - **The climax goes wrong first**, so the payoff can't be predicted.
 - **No recap or explaining in the last third**; lines get shorter and cuts faster toward the end.
 - **A small payoff every 30-45 seconds.** Nothing after the last reveal except the question.
+
+## Our first hit Short (2026-12-02): "What If Every Look From Your Crush Paid $1,000?"
+
+The user reported it as a hit. Pattern to repeat: crush + money as the premise (title and first sentence, with a
+number); one rule then all action at school; a climbing on-screen number with big jumps; a middle reversal; a
+mutual-crush payoff in the last 10 s; ~1 minute; an answerable question at the end. Details: `youtube/lessons.md`.

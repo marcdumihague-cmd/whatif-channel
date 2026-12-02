@@ -29,18 +29,38 @@ decide what he does next.
 - "PART N" on the first frame and in the title: "<series title> (Part N)".
 - Real money ideas the viewer can believe (flips, small hustles), a real fact when it fits.
 
-## Canon so far (keep it consistent)
+## Series bible (rewritten 2026-12-02 after the user's notes; keep every part consistent)
 
-- You work at a burger place (red uniform). **Max** (rich, blond, white tee, pink under; voice `rich`, designed
-  2026-12-02 as a cocky rich kid) threw $100 at you as a tip: "That's more than you'll ever make." You bet him you'd
-  turn it into $10,000 in 30 days. Win: Max's car. Lose: you work prom in your uniform.
-- **Ava** is introduced IN the story, never assumed: a girl in Max's group you've never talked to. Part 1: she
-  thinks Max is being mean, nothing more; on Monday she asks if the money thing is true, says "Huh. Okay.", walks
-  away, looks back. **Her support grows slowly over the parts** (user rule): curiosity -> small talk -> a real
-  conversation -> she helps once -> she takes your side against Max. Never full support early.
-- **Theo**: your best friend, skeptical but loyal. Money after Part 1: **$757**, 29 days left.
-- Every part is dialogue-led: characters talk to each other; the narrator only bridges.
-- Code: `video/src/h1/Short.tsx` (MAX and the uniform look are exported there), script `episodes/hundred1/`.
+**You** (17, unnamed, POV). You work after school at the burger place in the mall, because your mom works double
+shifts and you help with rent. Relatable, broke, not a loser: you have a spine.
+
+**Max**: the richest kid at school. His dad owns the mall, so his dad is your boss's landlord: Max can get you
+fired with one call. He's never been told no.
+
+**Why the challenge happens (Part 1, in front of the whole restaurant)**: Max humiliates a new waitress on her first
+day ("Make it again. And smile this time."). You tell him to leave her alone. The restaurant goes quiet. He sneers
+that you make $9 an hour; you answer "At least I earned mine," and people laugh at HIM. To win his ego back in public,
+he slaps $100 on the counter: turn it into $10,000 by prom.
+- **Win**: Max's car, in front of everyone.
+- **Lose**: his dad gets you fired, and you serve drinks at prom in your uniform.
+- You need that job. That's the tension: you're betting your mom's rent help on yourself.
+- **The crowd**: Max posts the bet ("Burger Boy has 29 days"); the views and comments become a running number that
+  grows every part. Prom is the finale, in front of the whole school.
+
+**Ava**: the crush, in Max's popular group; you've never really talked. Her own reason, revealed slowly: her parents
+push her toward Max's world and call her own plan (selling the jewelry she makes) a waste of time; she sees herself
+in you. Arc, part by part (adjust to the votes, never skip a step):
+1. Calls Max a jerk (about Max, not for you). Monday: asks if the $657 is true. "Max says you got lucky."
+2-3. Curious: shows up where you're selling, small talk, one honest moment. Still with Max's group.
+4-5. A real conversation; she tells you about her jewelry and her parents. She helps once, quietly.
+~6 (halfway). Together: she picks your side in front of Max's group. From then on she helps you hustle.
+Finale (prom): she's beside you when the last number lands.
+
+**Theo**: your best friend, skeptical but loyal, the comic voice.
+
+**Money so far**: Part 1 ends at **$757**, 29 days left.
+
+Code: `video/src/h1/Short.tsx` (MAX, UNIFORM looks exported there), scripts `episodes/hundred<N>/`, Max's voice `rich`.
 
 ## Vote log
 

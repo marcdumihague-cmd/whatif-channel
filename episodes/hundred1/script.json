@@ -11,7 +11,8 @@
   "YOU": "you",
   "THEO": "theo",
   "AVA": "roommate",
-  "MAX": "rich"
+  "MAX": "rich",
+  "WAITRESS": "woman2"
  },
  "facts": [
   {
@@ -23,105 +24,152 @@
   {
    "scene": "hook",
    "who": "NARRATOR",
-   "text": "Max just threw 100 dollars at you. As a tip.",
+   "text": "You just told the richest kid in school to shut up. In front of everyone.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "That's Max. His dad owns the whole mall. Including the burger place you work at."
+  },
+  {
+   "scene": "hook",
+   "who": "MAX",
+   "text": "It's cold. Make it again. And smile this time."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "It's the new waitress's first day."
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Leave her alone, Max."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "The whole restaurant goes quiet.",
    "hit": true
   },
   {
    "scene": "hook",
    "who": "MAX",
-   "text": "Keep the change, burger boy. That's more than you'll ever make."
+   "text": "Or what? You make 9 dollars an hour, burger boy."
   },
   {
    "scene": "hook",
    "who": "YOU",
-   "text": "Give me 30 days. I'll turn it into 10,000."
+   "text": "At least I earned mine."
   },
   {
-   "scene": "hook",
-   "who": "MAX",
-   "text": "Deal. You win, you get my car. You lose, you work prom. In that uniform."
-  },
-  {
-   "scene": "hook",
+   "scene": "bet",
    "who": "NARRATOR",
-   "text": "Behind him, a girl you've never talked to stops laughing. Ava."
+   "text": "Somebody laughs. At him."
   },
   {
-   "scene": "hook",
+   "scene": "bet",
+   "who": "MAX",
+   "text": "Okay. Let's see you earn 10,000. By prom."
+  },
+  {
+   "scene": "bet",
+   "who": "NARRATOR",
+   "text": "He slaps 100 dollars on the counter."
+  },
+  {
+   "scene": "bet",
+   "who": "MAX",
+   "text": "Win, and you get my car. Lose, and my dad gets you fired. And you serve drinks at prom."
+  },
+  {
+   "scene": "bet",
+   "who": "NARRATOR",
+   "text": "You need this job. Your mom works double shifts."
+  },
+  {
+   "scene": "bet",
+   "who": "YOU",
+   "text": "Deal.",
+   "hit": true
+  },
+  {
+   "scene": "bet",
+   "who": "NARRATOR",
+   "text": "In Max's booth, a girl you've never really talked to is staring at you. Ava."
+  },
+  {
+   "scene": "bet",
    "who": "AVA",
-   "text": "Max. That's kind of mean."
+   "text": "Max. You're being a jerk."
   },
   {
-   "scene": "hook",
+   "scene": "bet",
    "who": "MAX",
    "text": "Relax. He'll quit by Friday."
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
-   "text": "Saturday. A garage sale. 40 old video games, 2 dollars 50 each."
+   "text": "Saturday. You spend all 100 dollars at a garage sale. 40 old video games."
   },
   {
    "scene": "day1",
    "who": "THEO",
-   "text": "Bro. You spent the bet money on junk?"
+   "text": "Bro. You bet your job on yard sale junk?"
   },
   {
    "scene": "day1",
    "who": "YOU",
-   "text": "Look at this one. It's never been opened."
+   "text": "This one's never been opened."
   },
   {
    "scene": "sold",
    "who": "NARRATOR",
-   "text": "It sells online for 640 dollars.",
+   "text": "It sells for 640 dollars. The rest bring you to 757.",
    "hit": true
   },
   {
-   "scene": "sold",
-   "who": "THEO",
-   "text": "No way. Sell the rest!"
-  },
-  {
-   "scene": "sold",
-   "who": "NARRATOR",
-   "text": "The other 39 go for 3 dollars each. 757."
-  },
-  {
    "scene": "monday",
    "who": "NARRATOR",
-   "text": "Monday. Someone taps your shoulder. It's Ava."
+   "text": "Monday. Someone stops at your locker. Ava."
   },
   {
    "scene": "monday",
    "who": "AVA",
-   "text": "Max says you're selling junk online. Is that true?"
+   "text": "Is it true you made 600 dollars in a weekend?"
   },
   {
    "scene": "monday",
    "who": "YOU",
-   "text": "I made 657 dollars this weekend."
+   "text": "657."
   },
   {
    "scene": "monday",
    "who": "AVA",
-   "text": "Huh. Okay."
+   "text": "Max says you got lucky."
+  },
+  {
+   "scene": "monday",
+   "who": "YOU",
+   "text": "Then I'll get lucky 15 more times."
   },
   {
    "scene": "monday",
    "who": "NARRATOR",
-   "text": "She walks away. Then she looks back.",
+   "text": "She almost smiles. Almost."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Then Max posts the bet. Burger Boy has 29 days. 40,000 views by lunch.",
    "hit": true
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "757 dollars. 29 days to go."
-  },
-  {
-   "scene": "end",
-   "who": "NARRATOR",
-   "text": "What do I do next? The most liked comment decides."
+   "text": "757 dollars. What do I do next? The most liked comment decides."
   }
  ]
 }

@@ -268,3 +268,19 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **Never introduce a character as if the viewer knows them** ("And Ava heard every word"): introduce them on screen
   in the story ("a girl you've never talked to... Ava"). A crush's support is earned slowly across a series, not given
   in her first line. (user, 2026-12-02)
+- **The crush-looks Short is a hit (user, 2026-12-02): learn from it.** What it did:
+  1. The premise IS the crush + money, in the title ("What If Every Look From Your Crush Paid $1,000?") and in the
+     first sentence, with a number ("Your crush just looked at you for 3 seconds. You just made 3,000 dollars.").
+  2. One rule, said once; the rest is things happening at school (relatable: class, hallway, your best friend).
+  3. A number that climbs on screen the whole time, with jumps the viewer can feel (3,000 -> 41,000 -> 214,000).
+  4. A middle reversal that changes the question (you try everything, $0; then the bank app: she's been looking all
+     along, just never when you look back).
+  5. A mutual-crush payoff in the last 10 s (she holds up her phone: her balance is going up too): wish
+     fulfilment, warm, and it re-frames everything.
+  6. ~1 minute, ends on a "how rich would you be?" question people can answer.
+  Use these in every Short, and in the $100 series: the crush and the money in the hook, a climbing number, a
+  reversal, and crush moments that pay off.
+- **A series needs real setup** (user, 2026-12-02): the challenge can't come out of nowhere. Show who the rival is
+  and why he challenges you (a public moment that hurts his ego), make the stakes relatable (you need the job), put
+  it in front of a crowd, make it tense. Characters are developed across parts so viewers feel they're steering it.
+  The crush gets closer gradually for her own reasons; together around halfway, helping you to the end.
