@@ -7,7 +7,7 @@ import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { useT } from "../ll/kit";
 import { World, Vignette, Grain, Cam, Captions } from "./kit";
-import { ShotProps, Timeline } from "./episode";
+import { ShotProps, Timeline, sceneTitles } from "./episode";
 
 export const K = 1920 / 1080, TOP = 0, Z0 = K / 1.25;
 const fit = (c: Cam): Cam => { const z = Math.max(1, c.z / Z0), h = 540 / z, w = 540 / K / z; return { x: Math.min(1920 + 200 - w, Math.max(-200 + w, c.x)), y: Math.min(1080 - h, Math.max(h, c.y)), z }; };
@@ -19,7 +19,7 @@ export const VFrame: React.FC<{ t: number; cam: Cam; filter?: string; tint?: str
   </div>
 );
 // the Short: picks the scene by time; background, HUD (top strip), captions under the world band, audio
-export const VShell: React.FC<{ timeline: Timeline; name: string; shots: Record<string, React.FC<ShotProps>>; colors: Record<string, string>; bg: string; hud?: (t: number, scene: string) => React.ReactNode }> = ({ timeline, name, shots, colors, bg, hud }) => {
+export const VShell: React.FC<{ timeline: Timeline; name: string; shots: Record<string, React.FC<ShotProps>>; colors: Record<string, string>; bg: string; hud?: (t: number, scene: string) => React.ReactNode; titles?: Record<string, string> }> = ({ timeline, name, shots, colors, bg, hud, titles }) => {
   const { t } = useT();
   const L = timeline.lines;
   const SH: { name: string; a: number; b: number }[] = [];
@@ -33,6 +33,7 @@ export const VShell: React.FC<{ timeline: Timeline; name: string; shots: Record<
     <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 40%, ${bg} 0%, #090B1C 80%)` }}>
       <Shot t={t} t0={start(k)} t1={k + 1 < SH.length ? start(k + 1) : timeline.duration} />
       {hud?.(t, SH[k].name)}
+      {sceneTitles(L, titles, t, 330, 90)}
       <Captions t={t} lines={L} colors={colors} y={1560} />
       {!("estimated" in timeline) && <Audio src={staticFile(`${name}/mix.wav`)} />}
     </AbsoluteFill>

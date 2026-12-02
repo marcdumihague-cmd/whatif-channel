@@ -126,7 +126,7 @@ const End: React.FC<ShotProps> = ({ t, t0 }) => (
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, play: Play, fact: Fact, rich: Rich, boss: Boss, twist: Twist, end: End };
 export const Short: React.FC = () => (
-  <VShell timeline={TL} name="memshort" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", BOSS: "#FF8A8A", DEALER: "#C9B0FF" }} bg="#4A1A2A"
+  <VShell titles={{ play: "HAND 1", rich: "9 IN A ROW", boss: "BUSTED", twist: "THE DEALER" }} timeline={TL} name="memshort" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", BOSS: "#FF8A8A", DEALER: "#C9B0FF" }} bg="#4A1A2A"
     hud={(t, scene) => <>
       {scene !== "end" && <TopCounter t={t} label="YOUR CHIPS" value={total(t)} moving={Math.abs(total(t + 0.05) - total(t)) > 1} />}
       {pops(t)}

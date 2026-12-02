@@ -72,7 +72,8 @@
   {
    "scene": "bank",
    "who": "NARRATOR",
-   "text": "Wednesday, you don't look at her once. 214,000 dollars."
+   "text": "Wednesday, you don't look at her once. 214,000 dollars.",
+   "hit": true
   },
   {
    "scene": "turn",
@@ -94,7 +95,8 @@
   {
    "scene": "turn",
    "who": "NARRATOR",
-   "text": "She holds up her phone. Her bank app. Her balance is going up too."
+   "text": "She holds up her phone. Her bank app. Her balance is going up too.",
+   "hit": true
   },
   {
    "scene": "end",

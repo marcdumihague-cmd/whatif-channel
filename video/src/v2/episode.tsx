@@ -111,7 +111,17 @@ export const Counter: React.FC<{ t: number; value: (t: number) => number; show: 
 };
 
 // the episode: picks the scene component by time, adds the HUD, captions and audio
-export const Shell: React.FC<{ timeline: Timeline; name: string; shots: Record<string, React.FC<ShotProps>>; colors: Record<string, string>; hud?: (t: number, scene: string) => React.ReactNode; captions?: boolean }> = ({ timeline, name, shots, colors, hud, captions = true }) => {
+// title card (user tip 2026-12-02): a slammed ribbon with the scene's name, 1.4 s at the scene change (the mix puts
+// an airy swoosh there). Over the picture, never a still screen.
+export const TitleCard: React.FC<{ t: number; at: number; text: string; top: number; size?: number }> = ({ t, at, text, top, size = 84 }) => {
+  if (t < at || t > at + 1.4) return null;
+  const k = pop(t, at), out = ease(t, at + 1.1, at + 1.4);
+  return <div style={{ position: "absolute", top, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: 1 - out, transform: `translateX(${out * 400}px) rotate(-3deg) scale(${1.6 - 0.6 * Math.min(1, k)})` }}>
+    <div style={{ background: "#FFE14A", border: "8px solid #0B0E1A", borderRadius: 18, padding: "6px 34px", fontFamily: font, fontWeight: 900, fontSize: size, color: "#0B0E1A", letterSpacing: 2, boxShadow: "0 12px 0 rgba(0,0,0,0.35)" }}>{text}</div>
+  </div>;
+};
+export const sceneTitles = (L: TLine[], titles: Record<string, string> | undefined, t: number, top: number, size?: number) => titles ? L.map((l, i) => i > 0 && l.scene !== L[i - 1].scene && titles[l.scene] ? <TitleCard key={i} t={t} at={(L[i - 1].end + l.start) / 2} text={titles[l.scene]} top={top} size={size} /> : null) : null;
+export const Shell: React.FC<{ timeline: Timeline; name: string; shots: Record<string, React.FC<ShotProps>>; colors: Record<string, string>; hud?: (t: number, scene: string) => React.ReactNode; captions?: boolean; titles?: Record<string, string> }> = ({ timeline, name, shots, colors, hud, titles, captions = true }) => {
   const { t } = useT();
   const L = timeline.lines;
   const SHOTS: { name: string; a: number; b: number }[] = [];
@@ -126,6 +136,7 @@ export const Shell: React.FC<{ timeline: Timeline; name: string; shots: Record<s
     <AbsoluteFill style={{ background: "#000" }}>
       <Shot t={t} t0={t0} t1={t1} />
       {hud?.(t, SHOTS[k].name)}
+      {sceneTitles(L, titles, t, 150)}
       {captions && <Captions t={t} lines={L} colors={colors} />}
       {!("estimated" in timeline) && <Audio src={staticFile(`${name}/mix.wav`)} />}
     </AbsoluteFill>

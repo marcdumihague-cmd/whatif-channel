@@ -78,7 +78,8 @@
    "who": "NARRATOR",
    "text": "Wednesday, you don't look at her once. 214,000 dollars.",
    "start": 37.63,
-   "end": 41.478
+   "end": 41.478,
+   "hit": true
   },
   {
    "scene": "turn",
@@ -108,7 +109,8 @@
    "who": "NARRATOR",
    "text": "She holds up her phone. Her bank app. Her balance is going up too.",
    "start": 50.824,
-   "end": 54.931
+   "end": 54.931,
+   "hit": true
   },
   {
    "scene": "end",

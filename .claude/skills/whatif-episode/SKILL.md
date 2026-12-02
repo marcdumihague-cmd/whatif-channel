@@ -107,6 +107,9 @@ woman2, grandpa, grandma, max). Numbers as digits. `say` spells out anything the
 - No gag more than 2-3 times, and it must change each time.
 - A real fact about every minute, said flat, source named in the sentence or on a card.
 - "You" is never named. Dialogue lines are 2-8 words.
+- **Hype kit (user tip 2026-12-02):** mark the dramatic lines `"hit": true` (a riser builds into them, an impact
+  hits on them; 3-6 in a Short, one every ~40-60 s in a long video) and give scenes title cards (`titles={{ scene:
+  "DAY 1" }}` on `Shell`/`VShell`, 1-3 words; every scene change gets an airy swoosh automatically).
 - Mark 3-5 lines with `"act"` (e.g. "panicked whisper", "excited, shouting"). Expect about 1 in 4 to be
   kept; a line of 2 words often fails the check ("Your what?" scored 0.40): prefer acting lines of 4+ words.
 

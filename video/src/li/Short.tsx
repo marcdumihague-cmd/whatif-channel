@@ -77,7 +77,7 @@ const End: React.FC<ShotProps> = ({ t, t0 }) => (
 );
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, day: Day, fact: Fact, rich: Rich, ava: Ava, end: End };
 export const Short: React.FC = () => (
-  <VShell timeline={TL} name="lies" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#C9B0FF", DAD: "#9FC8FF" }} bg="#0E3A22"
+  <VShell titles={{ day: "MONDAY", rich: "FRIDAY", ava: "THEN AVA..." }} timeline={TL} name="lies" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#C9B0FF", DAD: "#9FC8FF" }} bg="#0E3A22"
     hud={(t, scene) => <>
       {scene !== "end" && <TopCounter t={t} label="$100 PER LIE" value={total(t)} moving={Math.abs(total(t + 0.05) - total(t)) > 1} />}
       {pops(t)}

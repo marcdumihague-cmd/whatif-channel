@@ -45,7 +45,8 @@
   {
    "scene": "play",
    "who": "NARRATOR",
-   "text": "Blackjack. It pays 3 to 2. 500 dollars."
+   "text": "Blackjack. It pays 3 to 2. 500 dollars.",
+   "hit": true
   },
   {
    "scene": "play",
@@ -67,13 +68,15 @@
   {
    "scene": "rich",
    "who": "NARRATOR",
-   "text": "41,000 dollars."
+   "text": "41,000 dollars.",
+   "hit": true
   },
   {
    "scene": "boss",
    "who": "BOSS",
    "text": "Sir. Cash out. You're done here.",
-   "act": "cold and final"
+   "act": "cold and final",
+   "hit": true
   },
   {
    "scene": "boss",
@@ -94,7 +97,8 @@
   {
    "scene": "twist",
    "who": "NARRATOR",
-   "text": "She remembers too."
+   "text": "She remembers too.",
+   "hit": true
   },
   {
    "scene": "end",

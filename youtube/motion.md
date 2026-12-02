@@ -48,6 +48,13 @@ high chimes or sparkles, no beeps or "ka-ching" bells. The user found them distu
 soft and low: filtered whooshes, low thumps, gentle low hums, low-passed noise for planes and wind.
 Everything above ~2 kHz in an effect is cut (`tts/mix.py` low-passes every effect).
 
+**Hype kit (user tip, 2026-12-02), in every video and Short, never loud:**
+- **Title cards**: a yellow slammed ribbon with the scene's name (1-3 words: "DAY 1", "BUSTED") for 1.4 s at the
+  scene change, over the moving picture. `titles` prop on `Shell` (16:9) and `VShell` (Shorts).
+- **Airy swoosh** on every scene change (automatic in `tts/mix.py`).
+- **Metallic riser** building for 1.6 s into a dramatic line, and an **impact hit** (deep boom) on it: mark the
+  line `"hit": true` in `script.json`.
+
 ## Detail level (the user's rule, 2026-11-13)
 
 Graphics should be "a little more detailed" than the first episodes, and every episode from now on

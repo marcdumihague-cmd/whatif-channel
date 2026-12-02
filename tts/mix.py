@@ -85,6 +85,34 @@ def hum(d):  # a low engine drone: two sines with a slow wobble
 def flyby(d):  # a plane passing: low-passed noise that swells and fades
     return whoosh(d)
 
+# ---------- the hype kit (user tip 2026-12-02): soft, low, never high-pitched ----------
+def riser(d=1.6):  # metallic riser: inharmonic partials sweeping up with a crescendo, cut dead at the end
+    t = sec(d); f = 110 * 3 ** (t / d)  # 110 -> 330 Hz
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.5 * np.sin(2.76 * ph) + 0.25 * np.sin(5.4 * ph) + 0.15 * rng.normal(0, 1, len(t))
+    return x * (t / d) ** 2
+
+def impact():  # impact hit: a deep boom that drops in pitch, plus a short low thud
+    t = sec(1.2); f = 35 + 25 * np.exp(-t / 0.08)
+    boom = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.35)
+    thud = np.convolve(rng.normal(0, 1, len(t)), np.ones(60) / 60, mode="same") * np.exp(-t / 0.04)
+    return np.minimum(1, t / 0.003) * (boom + 0.6 * thud)
+
+def swoosh(d=0.6):  # airy swoosh: band-limited noise that swells and fades, for scene changes
+    t = sec(d); x = rng.normal(0, 1, len(t))
+    x = np.convolve(x, np.ones(6) / 6, mode="same") - np.convolve(x, np.ones(60) / 60, mode="same")  # ~400-4000 Hz band; the 2 kHz low-pass below trims it
+    return x * np.sin(np.pi * t / d) ** 3
+
+def hype_kit():  # swoosh on every scene change; riser into and impact on every line marked "hit"
+    for i in range(1, len(L)):
+        if L[i]["scene"] != L[i - 1]["scene"]:
+            place(sfx, swoosh(), (E(i - 1) + S(i)) / 2 - 0.3, 0.12)
+    for i, l in enumerate(L):
+        if l.get("hit"):
+            place(sfx, riser(), S(i) - 1.6, 0.14)
+            place(sfx, impact(), S(i), 0.3)
+
+
 # ---------- music bed: slow warm chords (Am F C G), sine pads with a gentle swell ----------
 def pad(total):
     chords = [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [261.63, 329.63, 392.0], [196.0, 246.94, 293.66]]
@@ -300,6 +328,8 @@ elif name in ("lies", "looks", "memshort"):  # standalone Shorts: a soft knock o
             place(sfx, knock() * 0.5, l["start"] + 0.2, 0.25)
     place(sfx, whoosh(2.0), L[-2]["start"], 0.25)
     quiets = [(L[-3]["start"], L[-3]["end"])]
+if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
+    hype_kit()
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
 music = pad(n)

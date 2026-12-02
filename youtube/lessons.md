@@ -243,3 +243,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **No "in the next 30 days you'll..." promise, and the least possible context and rules**: as much action as
   possible, Shorts most of all. Rules are shown in action, at most 1-2 short lines said over something happening.
   (user, 2026-12-02)
+- **Hype kit from the user's "how to go viral" video (tip 1 dropped by the user):** title cards between scenes, and
+  sound effects that keep it from getting boring without being loud: metallic risers to build hype, impact hits on
+  dramatic lines, airy swooshes between scenes. Built into `tts/mix.py` (`hype_kit`, from `"hit": true` lines and
+  scene changes) and `Shell`/`VShell` (`titles`). All synthesised and low-passed (hf-check -69 dB). (user, 2026-12-02)
