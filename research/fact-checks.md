@@ -82,3 +82,9 @@ Each fact in `episodes/dreams/script.json`, checked before writing:
 |---|---|---|
 | A 2010 study of 1,000 Americans: the average person tells 1 or 2 lies a day | True (mean 1.65; skewed, ~60% told none) | Serota, Levine & Boster (2010), Human Communication Research |
 | A 2016 study of almost 500 people: most like eye contact to last just over 3 seconds | True (498 Science Museum visitors; average just over 3 s, most 2-5 s). The popular "3.3 s" figure was not confirmed, so it's not used | Binetti et al. (2016), Royal Society Open Science 3:160086; BPS Research Digest |
+
+## Short: soulmate balance (2026-12-02)
+
+| Claim | Verdict | Source |
+|---|---|---|
+| 73% of Americans believe in soul mates | True for the February 2011 Marist Poll (73% yes, 27% no); old, so it is dated on screen. Other polls: 56-69% (YouGov) | [Marist Poll, 2/10/2011](https://maristpoll.marist.edu/polls/210-its-destiny-most-americans-believe-in-soul-mates/), [YouGov](https://yougov.com/en-us/articles/20397-most-say-dont-settle-wait-love) |

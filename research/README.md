@@ -25,6 +25,7 @@ Everything gathered for the channel. Conclusions live in `youtube/viral-notes.md
 | `packaging-2026-11-29-batch.md` | Title scores and thumbnail choices for episodes 10-12 |
 | `shorts-ideas-2026-11-29.md` | Idea checks for the 2 standalone Shorts (lies, looks) |
 | `short-memory-2026-11-30.md` | Angle check for episode 12's Short (the casino ban pulls; "photographic memory" what-ifs don't) |
+| `short-soulmate-2026-12-02.md` | What works in story Shorts now (POV one-rule series, soulmate POVs) and the soulmate-balance pick |
 | `voice-takes-dreams.md` | Acted-take results: speaker similarity and word match for every take, which were kept |
 
 
