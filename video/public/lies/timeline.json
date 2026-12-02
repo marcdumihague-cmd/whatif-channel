@@ -86,8 +86,7 @@
    "who": "NARRATOR",
    "text": "Your pocket gets heavier. 200 dollars.",
    "start": 37.242,
-   "end": 40.886,
-   "hit": true
+   "end": 40.886
   },
   {
    "scene": "ava",
@@ -108,8 +107,7 @@
    "who": "NARRATOR",
    "text": "0 dollars.",
    "start": 43.157,
-   "end": 44.43,
-   "hit": true
+   "end": 44.43
   },
   {
    "scene": "end",

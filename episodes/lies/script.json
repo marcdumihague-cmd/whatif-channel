@@ -79,8 +79,7 @@
   {
    "scene": "ava",
    "who": "NARRATOR",
-   "text": "Your pocket gets heavier. 200 dollars.",
-   "hit": true
+   "text": "Your pocket gets heavier. 200 dollars."
   },
   {
    "scene": "ava",
@@ -95,8 +94,7 @@
   {
    "scene": "ava",
    "who": "NARRATOR",
-   "text": "0 dollars.",
-   "hit": true
+   "text": "0 dollars."
   },
   {
    "scene": "end",

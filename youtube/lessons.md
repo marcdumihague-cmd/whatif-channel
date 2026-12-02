@@ -247,3 +247,5 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   sound effects that keep it from getting boring without being loud: metallic risers to build hype, impact hits on
   dramatic lines, airy swooshes between scenes. Built into `tts/mix.py` (`hype_kit`, from `"hit": true` lines and
   scene changes) and `Shell`/`VShell` (`titles`). All synthesised and low-passed (hf-check -69 dB). (user, 2026-12-02)
+- **A new tip or rule is for future videos only.** Don't re-edit videos that are already made unless the user asks
+  for it (the hype kit was applied to the 3 finished Shorts and the user stopped it). (user, 2026-12-02)

@@ -97,6 +97,6 @@ const End: React.FC<ShotProps> = ({ t, t0 }) => (
 );
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, try: Try, fact: Fact, bank: Bank, turn: Turn, end: End };
 export const Short: React.FC = () => (
-  <VShell titles={{ try: "PLAN A", bank: "THAT NIGHT", turn: "THURSDAY" }} timeline={TL} name="looks" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#FF9EDB" }} bg="#3A0E2A"
+  <VShell timeline={TL} name="looks" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#FF9EDB" }} bg="#3A0E2A"
     hud={(t, scene) => <>{scene !== "end" && <TopCounter t={t} label="$1,000 PER SECOND SHE LOOKS" value={total(t)} moving={Math.abs(total(t + 0.05) - total(t)) > 1} c="#FF9EDB" />}<PlusMoney t={t} at={F(0, 0.4)} text="+$3,000" c="#FF9EDB" /></>} />
 );
