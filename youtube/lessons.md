@@ -258,3 +258,13 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   bouncing arrow). (us, 2026-12-02, $100 Part 1)
 - **Extras must not look like the crush**: a red-haired seller read as Ava. Give background people a clearly
   different look (grey hair, beard). (us, 2026-12-02)
+- **Acted takes change a character's voice**: Max's first line used a Chatterbox acted take, his second a clone,
+  and the user heard two different people. No `act` on recurring characters; every line of a character is cloned
+  from the same reference. (user, 2026-12-02)
+- **Design a voice that fits the character**: the `max` voice is "calm, flat, unsettling", wrong for a cocky rich
+  kid; designed `rich` with `tts/design_voice.py`. Check a voice's description before casting it. (user, 2026-12-02)
+- **Stories need dialogue between people**, not a narrator summary with one-liners: a narrated Short "is not
+  entertaining". Most lines are characters talking to each other; the narrator only bridges. (user, 2026-12-02)
+- **Never introduce a character as if the viewer knows them** ("And Ava heard every word"): introduce them on screen
+  in the story ("a girl you've never talked to... Ava"). A crush's support is earned slowly across a series, not given
+  in her first line. (user, 2026-12-02)

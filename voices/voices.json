@@ -47,5 +47,9 @@
  "max": {
   "text": "Nobody ever asks what my power is. That's fine. I don't need anyone to ask. I just need everyone to listen.",
   "design": "A seventeen year old boy with a quiet, flat, slightly nasal voice, calm and a little unsettling, speaking slowly and clearly. Emotion: calm, detached."
+ },
+ "rich": {
+  "text": "Honestly, I have no idea what's going on today, but everyone I talk to is acting completely different.",
+  "design": "A seventeen year old boy from a rich family, cocky and smug, a smooth, confident voice with a smirk in it, speaking a little slowly to show he doesn't care. Emotion: smug, amused, condescending."
  }
 }

@@ -110,7 +110,10 @@ woman2, grandpa, grandma, max). Numbers as digits. `say` spells out anything the
 - **Hype kit (user tip 2026-12-02):** mark the dramatic lines `"hit": true` (a riser builds into them, an impact
   hits on them; 3-6 in a Short, one every ~40-60 s in a long video) and give scenes title cards (`titles={{ scene:
   "DAY 1" }}` on `Shell`/`VShell`, 1-3 words; every scene change gets an airy swoosh automatically).
-- Mark 3-5 lines with `"act"` (e.g. "panicked whisper", "excited, shouting"). Expect about 1 in 4 to be
+- **Dialogue first** (user rule 2026-12-02): most lines are characters talking to each other; the narrator only
+  bridges. Introduce every character in the story the first time (never "And Ava heard" as if known).
+- Never put `"act"` on a recurring character's lines: acted takes come from another engine and change the voice.
+- Otherwise mark 3-5 one-off lines with `"act"` (e.g. "panicked whisper", "excited, shouting"). Expect about 1 in 4 to be
   kept; a line of 2 words often fails the check ("Your what?" scored 0.40): prefer acting lines of 4+ words.
 
 ### Fact-check (before the voice)

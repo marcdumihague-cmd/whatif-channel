@@ -1,9 +1,9 @@
 {
- "title": "Turning $100 Into $10,000 to Prove Him Wrong (Part 1)",
+ "title": "$100 to $10,000 by Prom (Part 1)",
  "series": "hundred",
  "part": 1,
  "pace": {
-  "gap": 0.2,
+  "gap": 0.18,
   "scene_gap": 0.3
  },
  "cast": {
@@ -11,7 +11,7 @@
   "YOU": "you",
   "THEO": "theo",
   "AVA": "roommate",
-  "MAX": "max"
+  "MAX": "rich"
  },
  "facts": [
   {
@@ -23,47 +23,53 @@
   {
    "scene": "hook",
    "who": "NARRATOR",
-   "text": "Max just bet you can't turn 100 dollars into 10,000 by prom.",
+   "text": "Max just threw 100 dollars at you. As a tip.",
    "hit": true
   },
   {
    "scene": "hook",
    "who": "MAX",
-   "text": "Do it, and you get my car. Don't, and you're my butler.",
-   "act": "smug, showing off",
-   "take": "episodes/hundred1/takes/001_1.wav"
+   "text": "Keep the change, burger boy. That's more than you'll ever make."
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Give me 30 days. I'll turn it into 10,000."
+  },
+  {
+   "scene": "hook",
+   "who": "MAX",
+   "text": "Deal. You win, you get my car. You lose, you work prom. In that uniform."
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
-   "text": "And Ava heard every word."
+   "text": "Behind him, a girl you've never talked to stops laughing. Ava."
   },
   {
    "scene": "hook",
    "who": "AVA",
-   "text": "Prove him wrong.",
-   "act": "quiet and serious"
+   "text": "Max. That's kind of mean."
+  },
+  {
+   "scene": "hook",
+   "who": "MAX",
+   "text": "Relax. He'll quit by Friday."
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
-   "text": "Day 1. You spend all 100 dollars at a garage sale."
-  },
-  {
-   "scene": "day1",
-   "who": "NARRATOR",
-   "text": "40 old video games. 2 dollars 50 each."
+   "text": "Saturday. A garage sale. 40 old video games, 2 dollars 50 each."
   },
   {
    "scene": "day1",
    "who": "THEO",
-   "text": "Bro. You just bought trash.",
-   "act": "laughing"
+   "text": "Bro. You spent the bet money on junk?"
   },
   {
    "scene": "day1",
-   "who": "NARRATOR",
-   "text": "One of them was never opened."
+   "who": "YOU",
+   "text": "Look at this one. It's never been opened."
   },
   {
    "scene": "sold",
@@ -73,37 +79,49 @@
   },
   {
    "scene": "sold",
+   "who": "THEO",
+   "text": "No way. Sell the rest!"
+  },
+  {
+   "scene": "sold",
    "who": "NARRATOR",
-   "text": "The other 39 go for 3 dollars each. 757 dollars."
+   "text": "The other 39 go for 3 dollars each. 757."
   },
   {
-   "scene": "day2",
+   "scene": "monday",
    "who": "NARRATOR",
-   "text": "Day 2. Max posts your picture. Garage sale kid. 2,000 likes."
+   "text": "Monday. Someone taps your shoulder. It's Ava."
   },
   {
-   "scene": "day2",
-   "who": "MAX",
-   "text": "Enjoy your yard sale, butler.",
-   "act": "mocking"
-  },
-  {
-   "scene": "day2",
+   "scene": "monday",
    "who": "AVA",
-   "text": "For the record? I think it's smart.",
-   "act": "shy, smiling",
-   "take": "episodes/hundred1/takes/012_0.wav"
+   "text": "Max says you're selling junk online. Is that true?"
   },
   {
-   "scene": "end",
+   "scene": "monday",
+   "who": "YOU",
+   "text": "I made 657 dollars this weekend."
+  },
+  {
+   "scene": "monday",
+   "who": "AVA",
+   "text": "Huh. Okay."
+  },
+  {
+   "scene": "monday",
    "who": "NARRATOR",
-   "text": "29 days. 757 dollars. 9,243 to go.",
+   "text": "She walks away. Then she looks back.",
    "hit": true
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "So what do you do next? The most liked comment decides."
+   "text": "757 dollars. 29 days to go."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "What do I do next? The most liked comment decides."
   }
  ]
 }

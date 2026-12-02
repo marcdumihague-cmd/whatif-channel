@@ -31,11 +31,16 @@ decide what he does next.
 
 ## Canon so far (keep it consistent)
 
-- Rival: **Max** (rich, blond, white tee, pink under; voice `max`). The bet: $100 to $10,000 by prom (30 days).
-  Win: Max's car. Lose: you're his butler.
-- Crush: **Ava** (voice `roommate`). She heard the bet; told you "Prove him wrong" and "I think it's smart".
-- Friend: **Theo**. Money after Part 1: **$757**, 29 days left, $9,243 to go.
-- Code: `video/src/h1/Short.tsx` (MAX look exported there), script `episodes/hundred1/`.
+- You work at a burger place (red uniform). **Max** (rich, blond, white tee, pink under; voice `rich`, designed
+  2026-12-02 as a cocky rich kid) threw $100 at you as a tip: "That's more than you'll ever make." You bet him you'd
+  turn it into $10,000 in 30 days. Win: Max's car. Lose: you work prom in your uniform.
+- **Ava** is introduced IN the story, never assumed: a girl in Max's group you've never talked to. Part 1: she
+  thinks Max is being mean, nothing more; on Monday she asks if the money thing is true, says "Huh. Okay.", walks
+  away, looks back. **Her support grows slowly over the parts** (user rule): curiosity -> small talk -> a real
+  conversation -> she helps once -> she takes your side against Max. Never full support early.
+- **Theo**: your best friend, skeptical but loyal. Money after Part 1: **$757**, 29 days left.
+- Every part is dialogue-led: characters talk to each other; the narrator only bridges.
+- Code: `video/src/h1/Short.tsx` (MAX and the uniform look are exported there), script `episodes/hundred1/`.
 
 ## Vote log
 
