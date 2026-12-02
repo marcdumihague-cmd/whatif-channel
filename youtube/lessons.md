@@ -249,3 +249,5 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   scene changes) and `Shell`/`VShell` (`titles`). All synthesised and low-passed (hf-check -69 dB). (user, 2026-12-02)
 - **A new tip or rule is for future videos only.** Don't re-edit videos that are already made unless the user asks
   for it (the hype kit was applied to the 3 finished Shorts and the user stopped it). (user, 2026-12-02)
+- **Series with comment votes** (user, 2026-12-02): a crush Shorts series; every part ends with 2 choices for the
+  comments to vote on, and the next part follows the winner. Plan in `youtube/crush-series.md`.

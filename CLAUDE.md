@@ -79,6 +79,11 @@ bands above or below (user rule, 2026-11-30). See step 10 of the `whatif-episode
 every line up 1.1x without changing pitch (about 165 -> 180 words a minute; `"pace": {"speed": ...}` in
 `script.json` overrides it). Too slow is boring and tiring; don't go above ~1.15.
 
+**Crush series (user request, 2026-12-02, next after the soulmate Short):** a vertical Shorts series about one crush,
+starting with Part 1. Every part ends on a choice between 2 decisions and asks the comments to vote ("Comment A or
+B"); the next part follows the side that won, which the user reports from the comments. Same cast and look in every part,
+"PART N" on the first frame, each part still a complete hooked story. Plan and vote log: `youtube/crush-series.md`.
+
 Nothing is ever uploaded by Claude. The user publishes.
 
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,
