@@ -76,4 +76,4 @@ someone says your name, your dog texting you, best friend is a time traveller, m
 kids, a house that talks, waking up in the future, a parent aging backwards or getting younger daily.
 
 Standalone Shorts (2026-11-30): `episodes/lies/` "$100 Every Time Someone Lies to You" (0:56, `video/out/lies-short.mp4`) and `episodes/looks/` "What If Every Look From Your Crush Paid $1,000?" (1:09, `video/out/looks-short.mp4`); vertical teasers for episodes 10-12 in `video/out/<name>-teaser.mp4`. All rendered, not posted. Packaging in each `packaging.md`.
-Short for episode 12 (2026-11-30): `episodes/memshort/` "What If You Remembered Every Card? ($41,000)" (1:05, `video/out/memory-short.mp4`, re-render `MemoryShort`). Its own story, ends "Full video on my YouTube channel". Rendered, not posted.
+Short for episode 12 (2026-11-30): `episodes/memshort/` "What If You Remembered Every Card? ($41,000)" (1:00, `video/out/memory-short.mp4`, re-render `MemoryShort`). Its own story, ends "Full video on my YouTube channel". Rendered, not posted.

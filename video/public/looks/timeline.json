@@ -1,68 +1,68 @@
 {
- "duration": 68.47,
+ "duration": 62.679,
  "lines": [
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "Your crush just looked at you for 3 seconds. You just made 3,000 dollars.",
    "start": 0.0,
-   "end": 5.2
+   "end": 4.728
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "Every second she looks at you, 1,000 dollars hits your bank account.",
-   "start": 5.4,
-   "end": 9.4
+   "start": 4.928,
+   "end": 8.575
   },
   {
    "scene": "try",
    "who": "THEO",
    "text": "Bro. Do something. Anything.",
-   "start": 9.75,
-   "end": 11.99
+   "start": 8.925,
+   "end": 10.927
   },
   {
    "scene": "try",
    "who": "NARRATOR",
    "text": "So you try everything. New haircut. Cologne. You trip on purpose in front of her.",
-   "start": 12.19,
-   "end": 17.63
+   "start": 11.127,
+   "end": 16.08
   },
   {
    "scene": "try",
    "who": "NARRATOR",
    "text": "She doesn't look once. 0 dollars.",
-   "start": 17.83,
-   "end": 20.55
+   "start": 16.28,
+   "end": 18.76
   },
   {
    "scene": "fact",
    "who": "NARRATOR",
    "text": "A 2016 study of almost 500 people found most of us like eye contact to last just over 3 seconds. You're not getting 1.",
-   "start": 20.9,
-   "end": 28.82
+   "start": 19.11,
+   "end": 26.321
   },
   {
    "scene": "bank",
    "who": "NARRATOR",
    "text": "Then you check your bank app that night.",
-   "start": 29.17,
-   "end": 30.85
+   "start": 26.671,
+   "end": 28.191
   },
   {
    "scene": "bank",
    "who": "NARRATOR",
    "text": "Monday: 41,000 dollars. Tuesday: 67,000.",
-   "start": 31.05,
-   "end": 35.45
+   "start": 28.391,
+   "end": 32.405
   },
   {
    "scene": "bank",
    "who": "NARRATOR",
    "text": "She's been looking at you. Just never when you look back.",
-   "start": 35.65,
-   "end": 39.01
+   "start": 32.605,
+   "end": 35.669
   },
   {
    "scene": "bank",
@@ -70,29 +70,29 @@
    "text": "So stop looking at her!",
    "act": "excited, fast",
    "take": "episodes/looks/takes/009_0.wav",
-   "start": 39.21,
-   "end": 40.97
+   "start": 35.869,
+   "end": 37.43
   },
   {
    "scene": "bank",
    "who": "NARRATOR",
    "text": "Wednesday, you don't look at her once. 214,000 dollars.",
-   "start": 41.17,
-   "end": 45.41
+   "start": 37.63,
+   "end": 41.478
   },
   {
    "scene": "turn",
    "who": "NARRATOR",
    "text": "Thursday, you turn around. She's already looking. And she doesn't look away.",
-   "start": 45.76,
-   "end": 49.84
+   "start": 41.828,
+   "end": 45.552
   },
   {
    "scene": "turn",
    "who": "NARRATOR",
    "text": "10 seconds. 20. 30.",
-   "start": 50.04,
-   "end": 52.36
+   "start": 45.752,
+   "end": 47.865
   },
   {
    "scene": "turn",
@@ -100,22 +100,22 @@
    "text": "Are you going to say something, or just keep getting rich?",
    "act": "playful, teasing",
    "take": "episodes/looks/takes/013_2.wav",
-   "start": 52.56,
-   "end": 55.36
+   "start": 48.065,
+   "end": 50.624
   },
   {
    "scene": "turn",
    "who": "NARRATOR",
    "text": "She holds up her phone. Her bank app. Her balance is going up too.",
-   "start": 55.56,
-   "end": 60.12
+   "start": 50.824,
+   "end": 54.931
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "If you got 1,000 dollars every second your crush looked at you, how rich would you be? Tell me in the comments.",
-   "start": 60.47,
-   "end": 67.27
+   "start": 55.281,
+   "end": 61.479
   }
  ]
 }

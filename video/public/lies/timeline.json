@@ -1,76 +1,76 @@
 {
- "duration": 55.75,
+ "duration": 50.994,
  "lines": [
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "Your mom just said she loves your haircut. 100 dollars appears in your pocket.",
    "start": 0.0,
-   "end": 4.88
+   "end": 4.407
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "Every lie anyone tells you pays 100 dollars. Cash. Instantly.",
-   "start": 5.08,
-   "end": 9.96
+   "start": 4.607,
+   "end": 9.053
   },
   {
    "scene": "day",
    "who": "THEO",
    "text": "Bro, I totally did my half of the project.",
-   "start": 10.31,
-   "end": 12.79
+   "start": 9.403,
+   "end": 11.637
   },
   {
    "scene": "day",
    "who": "NARRATOR",
    "text": "100 dollars.",
-   "start": 12.99,
-   "end": 14.91
+   "start": 11.837,
+   "end": 13.589
   },
   {
    "scene": "day",
    "who": "NARRATOR",
    "text": "Your teacher: this won't be on the test. 100 dollars.",
-   "start": 15.11,
-   "end": 19.11
+   "start": 13.789,
+   "end": 17.423
   },
   {
    "scene": "day",
    "who": "DAD",
    "text": "I'm not mad. I'm just disappointed. Also, I'm not mad.",
    "act": "forced calm",
-   "start": 19.31,
-   "end": 22.91
+   "start": 17.623,
+   "end": 20.908
   },
   {
    "scene": "day",
    "who": "NARRATOR",
    "text": "200 dollars.",
-   "start": 23.11,
-   "end": 23.99
+   "start": 21.108,
+   "end": 21.901
   },
   {
    "scene": "fact",
    "who": "NARRATOR",
    "text": "A 2010 study of 1,000 Americans found the average person tells 1 or 2 lies a day. You know more people than that.",
-   "start": 24.34,
-   "end": 31.38
+   "start": 22.251,
+   "end": 28.61
   },
   {
    "scene": "rich",
    "who": "NARRATOR",
    "text": "By Friday, you have 4,700 dollars. And you don't trust anyone.",
-   "start": 31.73,
-   "end": 35.97
+   "start": 28.96,
+   "end": 32.778
   },
   {
    "scene": "ava",
    "who": "NARRATOR",
    "text": "Then Ava walks up to you.",
-   "start": 36.32,
-   "end": 37.76
+   "start": 33.128,
+   "end": 34.436
   },
   {
    "scene": "ava",
@@ -78,43 +78,43 @@
    "text": "Just so you know, I don't like you. At all.",
    "act": "trying to sound cold",
    "take": "episodes/lies/takes/010_0.wav",
-   "start": 37.96,
-   "end": 40.6
+   "start": 34.636,
+   "end": 37.042
   },
   {
    "scene": "ava",
    "who": "NARRATOR",
    "text": "Your pocket gets heavier. 200 dollars.",
-   "start": 40.8,
-   "end": 44.8
+   "start": 37.242,
+   "end": 40.886
   },
   {
    "scene": "ava",
    "who": "YOU",
    "text": "Wanna get pizza?",
-   "start": 45.0,
-   "end": 46.04
+   "start": 41.086,
+   "end": 42.024
   },
   {
    "scene": "ava",
    "who": "AVA",
    "text": "I guess.",
-   "start": 46.24,
-   "end": 47.04
+   "start": 42.224,
+   "end": 42.957
   },
   {
    "scene": "ava",
    "who": "NARRATOR",
    "text": "0 dollars.",
-   "start": 47.24,
-   "end": 48.68
+   "start": 43.157,
+   "end": 44.43
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "If every lie paid you 100 dollars, who would make you rich first? Tell me in the comments.",
-   "start": 49.03,
-   "end": 54.55
+   "start": 44.78,
+   "end": 49.794
   }
  ]
 }

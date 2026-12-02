@@ -1,40 +1,40 @@
 {
- "duration": 65.14,
+ "duration": 59.635,
  "lines": [
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "You remember every card you've ever seen. So you sit down at a blackjack table with 100 dollars.",
    "start": 0.0,
-   "end": 5.84
+   "end": 5.315
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "6 decks. 312 cards. You see every single one.",
-   "start": 6.04,
-   "end": 10.92
+   "start": 5.515,
+   "end": 9.932
   },
   {
    "scene": "play",
    "who": "NARRATOR",
    "text": "Hand 1. You bet small. You win. 200 dollars.",
-   "start": 11.27,
-   "end": 16.47
+   "start": 10.282,
+   "end": 15.007
   },
   {
    "scene": "play",
    "who": "NARRATOR",
    "text": "Then you notice: 40 tens are still in the shoe. The deck is hot. You bet everything.",
-   "start": 16.67,
-   "end": 21.95
+   "start": 15.207,
+   "end": 20.01
   },
   {
    "scene": "play",
    "who": "NARRATOR",
    "text": "Blackjack. It pays 3 to 2. 500 dollars.",
-   "start": 22.15,
-   "end": 26.15
+   "start": 20.21,
+   "end": 23.852
   },
   {
    "scene": "play",
@@ -42,73 +42,73 @@
    "text": "Bro. Slow down. The guy in the suit is staring at you.",
    "act": "nervous whisper",
    "take": "episodes/memshort/takes/005_1.wav",
-   "start": 26.35,
-   "end": 29.55
+   "start": 24.052,
+   "end": 26.971
   },
   {
    "scene": "fact",
    "who": "NARRATOR",
    "text": "Counting cards in your head is legal in Nevada. But a casino can still throw you out.",
-   "start": 29.9,
-   "end": 35.1
+   "start": 27.321,
+   "end": 32.054
   },
   {
    "scene": "rich",
    "who": "NARRATOR",
    "text": "So you lose 1 hand on purpose. Then you bet bigger, and win 9 in a row.",
-   "start": 35.45,
-   "end": 40.65
+   "start": 32.404,
+   "end": 37.123
   },
   {
    "scene": "rich",
    "who": "NARRATOR",
    "text": "41,000 dollars.",
-   "start": 40.85,
-   "end": 42.69
+   "start": 37.323,
+   "end": 38.975
   },
   {
    "scene": "boss",
    "who": "BOSS",
    "text": "Sir. Cash out. You're done here.",
    "act": "cold and final",
-   "start": 43.04,
-   "end": 45.44
+   "start": 39.325,
+   "end": 41.488
   },
   {
    "scene": "boss",
    "who": "NARRATOR",
    "text": "They take your picture. It goes on the wall. Banned for life.",
-   "start": 45.64,
-   "end": 49.96
+   "start": 41.688,
+   "end": 45.628
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "On your way out, the dealer leans in.",
-   "start": 50.31,
-   "end": 52.79
+   "start": 45.978,
+   "end": 48.215
   },
   {
    "scene": "twist",
    "who": "DEALER",
    "text": "Next time, sit at my table. The next card was a 10.",
    "act": "quiet, amused whisper",
-   "start": 52.99,
-   "end": 57.07
+   "start": 48.415,
+   "end": 52.132
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "She remembers too.",
-   "start": 57.27,
-   "end": 58.71
+   "start": 52.332,
+   "end": 53.636
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "How much would you win before they caught you? Full video on my YouTube channel.",
-   "start": 59.06,
-   "end": 63.94
+   "start": 53.986,
+   "end": 58.435
   }
  ]
 }
