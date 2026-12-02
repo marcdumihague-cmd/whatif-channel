@@ -237,3 +237,9 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **Shorts need their own vertical cover** (1080x1920), not the 16:9 thumbnail: big words in the top strip and the
   bottom strip, the scene in the middle band (`video/src/v2/cover.tsx`, `<Name>Cover` compositions). Shifting the
   scene's objects moves them in frame more reliably than changing the cover's camera. (user ask, 2026-12-01)
+- **Shorts fill the whole 9:16 screen**: no dark/blank/blurred strip at the top or bottom (our VShell left a 300 px
+  top strip and a 270 px caption strip). The picture runs edge to edge; counter and captions sit on top of it.
+  (user, 2026-12-02)
+- **No "in the next 30 days you'll..." promise, and the least possible context and rules**: as much action as
+  possible, Shorts most of all. Rules are shown in action, at most 1-2 short lines said over something happening.
+  (user, 2026-12-02)

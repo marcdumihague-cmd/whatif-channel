@@ -89,8 +89,8 @@ woman2, grandpa, grandma, max). Numbers as digits. `say` spells out anything the
 | Scene | What it must do |
 |---|---|
 | `cold_open` (0:00-0:25) | **Line 1 is the stake, under 2 seconds**: "Your crush just said no." Never a time or place. Line 2-4: the striking situation, one short character line, then the contradiction ("And you're smiling. Because today doesn't count."). Show the premise working. Plant nothing here except the image the twist will reuse. |
-| `promise` (1 line) | "Starting today, you ... In 30 days you'll [money], [views], and face [the one thing]." Says **what**, never **how**. |
-| `rules` | 1-2 lines of rules, then show them. **Open loop 2 starts here**: one odd line from a side character that makes no sense yet, flagged once by the narrator ("Strange thing to say. Remember it."). |
+| ~~`promise`~~ | **Removed (user rule 2026-12-02)**: no "In 30 days you'll..." line, no telling what is going to happen. Go straight from the cold open into action. |
+| `rules` | **At most 1-2 short lines, said while something happens on screen** (never a rules card over a still); every other rule is shown in action the first time it matters (user rule 2026-12-02). **Open loop 2 starts here**: one odd line from a side character that makes no sense yet, flagged once by the narrator ("Strange thing to say. Remember it."). |
 | fun scenes (2-3) | Wish fulfilment using the premise. A small payoff every 30-45 s. |
 | money ladder (2-3 scenes) | "You" exploit the premise with real, checkable details and YouTube-culture references (pack openings, storage-unit auctions). An amount on screen climbs: e.g. $2,800 -> $11,800 -> $41,000. One attempt **fails**, and a real fact explains why (this becomes the story's rule, needed by the climax). |
 | `cost` (~55%) | The premise costs you something with a person. 3 lines. End with a reminder of open loop 2 ("That's what you think."). |
@@ -118,8 +118,8 @@ reply that used a web search ends with a Sources list of markdown links.
 
 ### Self-check before moving on
 
-Read the lines against this list: first sentence under 2 s and is the stake; premise clear by ~0:20; promise
-spoils nothing; open loop 2 is planted, reminded twice, closed in the last 25 s; the money amount climbs at
+Read the lines against this list: first sentence under 2 s and is the stake; premise clear by ~0:20 without explaining it;
+no promise line, rules in at most 2 lines over action; open loop 2 is planted, reminded twice, closed in the last 25 s; the money amount climbs at
 least 3 times; the climax plan fails first; the planted fact is said on screen at least once before it is
 needed; ends on the question.
 
@@ -230,7 +230,7 @@ until grep -qE "RENDER-DONE|rror" $SCRATCH/render-<name>.log; do sleep 30; done
    (the checker prints `x duplicate` when they do). Save the table in `research/packaging-<date>-<name>.md`.
 2. **Thumbnail** (1280x720): big faces, a red arrow, 1-2 huge words with one in yellow, the motif, a
    before/after when the premise has one.
-3. **Description**: 2 hook lines (the premise, then the promise), `CHAPTERS` from the real timeline (first
+3. **Description**: 2 hook lines (the premise, then the stake; no "in 30 days" summary), `CHAPTERS` from the real timeline (first
    line of each scene minus 0.2 s, first chapter 0:00, titles of 2-5 words that tease), `REAL NUMBERS IN THIS
    VIDEO` with sources, the end question, "This story is fiction. Every character is made up."
    Chapter times: `python3 -c "import json;t=json.load(open('video/public/<name>/timeline.json'));s=set()` ...
@@ -253,8 +253,8 @@ says in one line that the full video is on the channel. (The old "cold open + pr
    self-contained slice, written for the Short. Models: `episodes/lies/`, `episodes/looks/` (`video/src/li|lk/Short.tsx`).
 2. **Pick it like an episode**: `scripts/saturation.sh` on the Shorts version of the idea, prefer formats with
    proven Shorts views, save the check in `research/` the same day.
-3. **Vertical 9:16, made for the phone** (user rule 2026-11-30): 1080x1920, the picture fills the frame, never a
-   16:9 window inside a vertical frame (the retired teasers did that). `VShell`/`VFrame` from `video/src/v2/vertical.tsx`, `shortkit.tsx` (top counter, big
+3. **Vertical 9:16, full screen** (user rules 2026-11-30, 2026-12-02): 1080x1920, the picture fills the WHOLE screen
+   top to bottom, counter and captions laid over it; no blank, dark or blurred bands; never a 16:9 window. `VShell`/`VFrame` from `video/src/v2/vertical.tsx`, `shortkit.tsx` (top counter, big
    numbers, cards). One number climbing on screen, a new picture every 1-2 s, captions word by word.
 4. **It ends by saying the full video is on the channel** (user rule, 2026-11-30): after the payoff and the
    question, a short spoken line + end card, "Full video on my YouTube channel." Say only that it exists, never

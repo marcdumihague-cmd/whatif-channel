@@ -64,15 +64,16 @@ Rejected: Kokoro (flat, user found it not entertaining), Chatterbox (word slips)
 (default OmniVoice weights are non-commercial, needs a desktop/GPU). ElevenLabs: the user's API key
 was rejected (401); untested. Comparison scripts: `tts/compare/`.
 
-Every video: the first 2 seconds carry the stake (striking moving image + the stake as the first sentence); a second open loop runs through the main payoff and closes with a twist in the last 20 seconds; no recap in the last third (user feedback 2026-11-16, `youtube/viral-notes.md`); ends on a "what would you do?" question; the promise teases without spoiling (what, not how); no gag repeated more than 2-3 times; less explaining, more action; wish-fulfilment situations; money, girls, views or survival in it, ideally as the premise; most videos show "you" exploiting the situation to make large amounts of money, even when the premise isn't about money (user rules, `youtube/voice.md`). Scripts weave in things the average viewer has seen on YouTube (money-making videos, famous creators); graphics keep episode 5's detail level with one premise motif (user rules, see `youtube/voice.md` and `youtube/motion.md`). Every shot must be impossible to misunderstand (defining objects, establishing views, labels; see `youtube/motion.md`). Sound effects: soft and low only, never high-pitched (user rule, see `youtube/motion.md`). Facts: never say "That's real"; name the study instead (see `youtube/voice.md`).
+Every video: the first 2 seconds carry the stake (striking moving image + the stake as the first sentence); a second open loop runs through the main payoff and closes with a twist in the last 20 seconds; no recap in the last third (user feedback 2026-11-16, `youtube/viral-notes.md`); ends on a "what would you do?" question; no promise line ("in the next 30 days you'll...") and the fewest possible words on context and rules: as much action as possible, Shorts most of all (user rule 2026-12-02); no gag repeated more than 2-3 times; less explaining, more action; wish-fulfilment situations; money, girls, views or survival in it, ideally as the premise; most videos show "you" exploiting the situation to make large amounts of money, even when the premise isn't about money (user rules, `youtube/voice.md`). Scripts weave in things the average viewer has seen on YouTube (money-making videos, famous creators); graphics keep episode 5's detail level with one premise motif (user rules, see `youtube/voice.md` and `youtube/motion.md`). Every shot must be impossible to misunderstand (defining objects, establishing views, labels; see `youtube/motion.md`). Sound effects: soft and low only, never high-pitched (user rule, see `youtube/motion.md`). Facts: never say "That's real"; name the study instead (see `youtube/voice.md`).
 
 Music: generated ambient pad from `tts/mix.py` (first used on episode 3; the user hasn't heard it yet).
 
 **Shorts are a main attraction (user rule, 2026-11-30):** every Short is its own hooked, content-packed story
 made to get views on its own; it never describes the long video, and ends with one line saying the full video
 is on the channel.
-Every Short is a native vertical video, 9:16 (1080x1920): the picture is composed for the phone and fills the
-frame, never a 16:9 picture placed inside a vertical one (user rule, 2026-11-30). See step 10 of the `whatif-episode` skill.
+Every Short is a native vertical video, 9:16 (1080x1920): the picture fills the WHOLE screen, top to bottom, with
+the counter and captions laid over it; never a 16:9 picture inside a vertical one and never blank, dark or blurred
+bands above or below (user rule, 2026-11-30). See step 10 of the `whatif-episode` skill.
 
 **Talking pace (user rule, 2026-11-30):** a little faster than the raw voice, never rushed: `tts/voice.py` speeds
 every line up 1.1x without changing pitch (about 165 -> 180 words a minute; `"pace": {"speed": ...}` in

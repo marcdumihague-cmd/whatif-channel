@@ -114,7 +114,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => (
         {t >= F(dealer, 0.5) && t < S(too) - 0.1 && <g transform={`translate(1000 340) scale(${pop(t, F(dealer, 0.5))})`}><PlayingCard v="10" suit={0} s={1.1} glow /></g>}
       </Casino>
     </VFrame>
-    {t >= S(too) && <BigWord t={t} at={S(too) + 0.05} text="SHE REMEMBERS TOO" c="#B79CFF" top={1480} size={86} />}
+    {t >= S(too) && <BigWord t={t} at={S(too) + 0.05} text="SHE REMEMBERS TOO" c="#B79CFF" top={380} size={86} />}
   </AbsoluteFill>
 );
 const End: React.FC<ShotProps> = ({ t, t0 }) => (

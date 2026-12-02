@@ -50,7 +50,8 @@ video happens to "you".
 
 - **End every video with a "what would you do?" question**, worded so the viewer pictures
   themselves in it ("If you woke up with this, what would you do first?").
-- **The promise teases, it never spoils.** Say *what* will happen, never *how*: "you'll save a whole
+- **No promise line at all (user rule 2026-12-02)**: never "in the next 30 days you'll..." or any preview of what
+  will happen; start the action instead. (Older rule, kept for the description only:) **The promise teases, it never spoils.** Say *what* will happen, never *how*: "you'll save a whole
   city", not "you'll stop a kid who controls every mind except yours". No mechanism, no twist, no
   villain's power in the first minute.
 - **No repeating the same thing.** A running gag appears at most 2-3 times, and each time it must

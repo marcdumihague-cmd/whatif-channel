@@ -68,7 +68,8 @@ B. **Never a saturated premise.** Search it first; if a big version exists, skip
 1. **Something happens in the first 5 seconds**, never a summary or "imagine...": a demonstration of
    the power (catch a fly), an in-medias-res moment (dangled over a stairwell), or an emotional moment
    with a mystery ("one call in particular"). The premise is clear by ~0:45. Keep "you" unnamed.
-1b. **A flash-forward promise in the first minute**: "By the end of the year... and one day you'll
+1b. ~~A flash-forward promise in the first minute~~ **dropped by the user (2026-12-02): no promise line; action
+   instead.** Old note: "By the end of the year... and one day you'll
    have to choose." (2 of the 3 most recent hits.)
 2. **One big open loop that stays open until the climax.** A secret ("line three") the viewer is
    reminded of every couple of minutes and only gets at ~80% of the runtime.
