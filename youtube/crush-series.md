@@ -29,8 +29,16 @@ decide what he does next.
 - "PART N" on the first frame and in the title: "<series title> (Part N)".
 - Real money ideas the viewer can believe (flips, small hustles), a real fact when it fits.
 
+## Canon so far (keep it consistent)
+
+- Rival: **Max** (rich, blond, white tee, pink under; voice `max`). The bet: $100 to $10,000 by prom (30 days).
+  Win: Max's car. Lose: you're his butler.
+- Crush: **Ava** (voice `roommate`). She heard the bet; told you "Prove him wrong" and "I think it's smart".
+- Friend: **Theo**. Money after Part 1: **$757**, 29 days left, $9,243 to go.
+- Code: `video/src/h1/Short.tsx` (MAX look exported there), script `episodes/hundred1/`.
+
 ## Vote log
 
 | Part | Ends with | Winner (from the user) |
 |---|---|---|
-| 1 | "The most liked comment decides what I do next" | |
+| 1 | Max's bet ($100 to $10,000 by prom; win his car, lose = his butler); garage-sale games, one sealed: $757. Ends "The most liked comment decides what I do next" | |
