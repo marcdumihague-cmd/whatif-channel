@@ -16,18 +16,18 @@ const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
 const KYLE: Look = { ...extra(7) };
-const cash = (t: number) => keys(t, [[0.3, 0], [0.9, 100], [F(2, 0.3), 100], [F(2, 0.7), 200], [S(4), 200], [E(5), 2300], [S(7), 2300], [E(8), 9600], [E(14) + 0.2, 9600], [F(14, 0.6), 9700]]);
+const cash = (t: number) => keys(t, [[0.3, 0], [0.9, 100], [F(2, 0.3), 100], [F(2, 0.7), 200], [S(4), 200], [E(5), 2300], [S(7), 2300], [E(8), 9600], [F(14, 0.5), 9600], [F(14, 0.75), 9700]]);
 
-// a thought bubble over a head: grows in, text inside, little trailing circles
-const Thought: React.FC<{ t: number; at: number; until?: number; x: number; y: number; text: string; w?: number; c?: string }> = ({ t, at, until = 1e9, x, y, text, w = 560, c = "#FFFFFF" }) => {
+// a thought bubble in screen space (it never zooms with the camera, so it always fits): pops in above the head
+const Thought: React.FC<{ t: number; at: number; until?: number; x?: number; y?: number; text: string; w?: number; c?: string }> = ({ t, at, until = 1e9, text, c = "#FFFFFF" }) => {
   if (t < at || t > until) return null;
   const k = Math.min(1, pop(t, at));
   return (
-    <g transform={`translate(${x} ${y}) scale(${k})`}>
-      <circle cx={-40} cy={150} r={16} fill={c} stroke="#0B0E1A" strokeWidth={5} /><circle cx={-70} cy={190} r={10} fill={c} stroke="#0B0E1A" strokeWidth={5} />
-      <rect x={-w / 2} y={-90} width={w} height={200} rx={100} fill={c} stroke="#0B0E1A" strokeWidth={7} />
-      <foreignObject x={-w / 2 + 30} y={-80} width={w - 60} height={180}><div style={{ height: "100%", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 40, lineHeight: 1.1, color: "#0B0E1A" }}>{text}</div></foreignObject>
-    </g>
+    <div style={{ position: "absolute", top: 640, left: 80, right: 80, transform: `scale(${k})`, transformOrigin: "50% 100%" }}>
+      <div style={{ padding: "26px 30px", borderRadius: 90, background: c, border: "7px solid #0B0E1A", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 58, lineHeight: 1.1, color: "#0B0E1A", boxShadow: "0 14px 0 rgba(0,0,0,0.25)" }}>{text}</div>
+      <div style={{ position: "absolute", left: "58%", top: "100%", marginTop: 10, width: 34, height: 34, borderRadius: 17, background: c, border: "6px solid #0B0E1A" }} />
+      <div style={{ position: "absolute", left: "63%", top: "100%", marginTop: 54, width: 20, height: 20, borderRadius: 10, background: c, border: "5px solid #0B0E1A" }} />
+    </div>
   );
 };
 const Library: React.FC<{ t: number; children: React.ReactNode }> = ({ t, children }) => (
@@ -48,7 +48,7 @@ const Library: React.FC<{ t: number; children: React.ReactNode }> = ({ t, childr
 );
 const Book: React.FC = () => <g transform="translate(0 -10)"><rect x={-40} y={-30} width={80} height={56} rx={4} fill="#2F5DD0" /><rect x={-2} y={-30} width={4} height={56} fill="#1B3A8A" /></g>;
 const Text: React.FC<{ t: number }> = ({ t }) => t > 3 ? null : (
-  <div style={{ position: "absolute", top: 380, left: 50, right: 50, padding: "24px 10px 28px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > 2.7 ? (3 - t) / 0.3 : 1 }}>
+  <div style={{ position: "absolute", top: 300, left: 50, right: 50, padding: "24px 10px 28px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > 2.7 ? (3 - t) / 0.3 : 1 }}>
     <div style={{ fontSize: 88, color: "#FFFFFF", WebkitTextStroke: "14px #0B0E1A", paintOrder: "stroke fill" }}>HER THOUGHTS</div>
     <div style={{ fontSize: 96, color: "#6BFFA6", WebkitTextStroke: "14px #0B0E1A", paintOrder: "stroke fill", marginTop: 8 }}>= $100 EACH</div>
   </div>
@@ -64,10 +64,10 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1150} y={985} look={AVA} mood={t < S(2) ? "happy" : "deadpan"} t={t} p={pose("hold", { turn: -0.5 })} flip lookX={0.7} lookY={t >= S(1) && t < S(2) ? 0.8 : 0} {...say(t, "AVA")} seed={3} />
           <Person x={800} y={985} look={YOU} mood={at<Mood>(t, [[0, "shocked"], [S(1), "happy"], [S(2), "shocked"], [S(3), "smug"]])} t={t} p={pose(t >= S(3) ? "holdUp" : "stand", { turn: 0.5, aR: 120 })} lookX={0.7} seed={1} hold={t >= S(3) ? <g transform="rotate(-14)"><rect x={-46} y={-62} width={92} height={42} rx={4} fill="#7BC98A" stroke="#2F7A4A" strokeWidth={4} /></g> : undefined} />
           {t >= S(3) && <Person x={600} y={985} look={THEO} mood="shocked" t={t} p={pose("point", { turn: 0.5 })} lookX={0.7} {...say(t, "THEO")} seed={2} />}
-          <Thought t={t} at={0} until={S(1)} x={1160} y={330} text="He's... okay I guess" />
-          <Thought t={t} at={S(2)} until={S(3)} x={1160} y={330} text="Those shoes are HIDEOUS." />
         </Hallway>
       </VFrame>
+          <Thought t={t} at={0} until={S(1)} x={1160} y={330} text="He's... okay I guess" />
+          <Thought t={t} at={S(2)} until={S(3)} x={1160} y={330} text="Those shoes are HIDEOUS." />
       <Text t={t} />
       <PlusMoney t={t} at={0.3} text="+$100" y={860} />
       <PlusMoney t={t} at={F(2, 0.3)} text="+$100" y={860} />
@@ -86,9 +86,9 @@ const Lunch: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1060} y={1094} look={AVA} mood={at<Mood>(t, [[0, "deadpan"], [S(4) + seg * 2, "angry"]])} t={t} p={pose("sit", { turn: -0.4, aR: 40, eR: -90 })} flip shadow={false} seed={3} />
           <LunchTable x={1000} y={985} />
           <Person x={760} y={985} look={YOU} mood="smug" t={t} p={pose("hold", { turn: 0.5 })} lookX={0.7} seed={1} />
-          {parts.map((p, i) => <Thought key={i} t={t} at={S(4) + i * seg} until={S(4) + (i + 1) * seg} x={1060 + (i - 1) * 90} y={360} text={p} w={480} />)}
         </Cafeteria>
       </VFrame>
+          {parts.map((p, i) => <Thought key={i} t={t} at={S(4) + i * seg} until={S(4) + (i + 1) * seg} x={1060 + (i - 1) * 90} y={360} text={p} w={480} />)}
       {parts.map((_, i) => <PlusMoney key={i} t={t} at={S(4) + i * seg + 0.2} text="+$100" y={880} />)}
       {t >= S(5) && <BigWord t={t} at={F(5, 0.5)} text="$2,300" c="#6BFFA6" top={360} size={150} />}
     </AbsoluteFill>
@@ -104,9 +104,9 @@ const Lib: React.FC<ShotProps> = ({ t, t1 }) => (
         <Person x={800} y={1094} look={YOU} mood={t >= S(8) ? "laugh" : "smug"} t={t} p={pose(t >= S(8) ? "cheer" : "sit", { turn: 0.4, aR: 40, eR: -100 })} shadow={false} seed={1} hold={t < S(8) ? <Book /> : undefined} />
         <rect x={660} y={860} width={300} height={22} rx={8} fill="#8A5A3A" />
         {t < S(8) && Array.from({ length: 8 }, (_, i) => { const ph = ((t - S(6)) * 0.7 + i / 8) % 1; return <g key={i} transform={`translate(${1120 + Math.sin(i * 2.3) * 120} ${520 - ph * 380}) scale(${0.5 + 0.3 * Math.sin(i)})`} opacity={1 - ph}><ellipse rx={60} ry={34} fill="#FFFFFF" stroke="#0B0E1A" strokeWidth={5} /><text x={0} y={12} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={34} fill="#3BA55C">+$100</text></g>; })}
-        {t >= S(7) && t < S(8) && <Thought t={t} at={S(7) + 0.1} x={1120} y={360} text="Chapter 4. Why is it SO long?" w={520} />}
       </Library>
     </VFrame>
+        {t >= S(7) && t < S(8) && <Thought t={t} at={S(7) + 0.1} x={1120} y={360} text="Chapter 4. Why is it SO long?" w={520} />}
     {t >= S(8) && <BigWord t={t} at={F(8, 0.4)} text="FRIDAY: $9,600" c="#6BFFA6" top={360} size={110} />}
   </AbsoluteFill>
 );
@@ -121,9 +121,9 @@ const Freeze: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1150} y={985} look={AVA} mood={t < S(10) ? "neutral" : "shocked"} t={t} p={pose("hold", { turn: -0.5 })} flip lookX={0.7} seed={3} />
           <Person x={620 + walkK * 280} y={985} look={YOU} mood={at<Mood>(t, [[0, "determined"], [S(10), "shocked"], [S(12), "worried"], [S(13), "love"]])} t={t} p={walkK > 0 && walkK < 1 ? pose(walk(t), { turn: 0.5 }) : pose({ turn: t >= S(11) ? -0.5 : 0.5 })} flip={t >= S(11)} lookX={0.7} {...say(t, "YOU")} seed={1} />
           {t >= S(11) && <Person x={700} y={985} look={THEO} mood={t >= S(13) ? "laugh" : "smug"} t={t} p={pose(t >= S(13) ? "cheer" : "point", { turn: 0.5 })} lookX={0.7} {...say(t, "THEO")} seed={2} />}
-          <Thought t={t} at={S(10) + 0.1} until={S(11)} x={1150} y={330} text="..." w={300} />
         </Street>
       </VFrame>
+          <Thought t={t} at={S(10) + 0.1} until={S(11)} x={1150} y={330} text="..." w={300} />
       {t >= S(10) && t < S(11) && <BigWord t={t} at={F(10, 0.55)} text="$0" c="#FF8A8A" top={360} size={200} />}
     </AbsoluteFill>
   );
@@ -137,10 +137,10 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         <Street t={t} light="green">
           <Person x={1150} y={985} look={AVA} mood={t < S(15) ? "love" : "shocked"} t={t} p={pose(t < S(15) ? "hold" : "point", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} />
           <Person x={900} y={985} look={YOU} mood={t < F(14, 0.6) ? "shocked" : t < S(15) ? "laugh" : "nervous"} t={t} p={pose({ turn: 0.5 })} lookX={0.7} seed={1} />
-          <Thought t={t} at={S(14)} until={S(15)} x={1150} y={330} text="He's cute. Don't stare." c="#FFE3EC" />
           {t >= F(14, 0.5) && [0, 1, 2].map((i) => <path key={i} transform={`translate(${1000 + Math.sin(t * 2 + i * 2) * 120} ${560 - ((t * 60 + i * 70) % 210)}) scale(1.4)`} d="M 0 8 C -14 -4 -8 -16 0 -9 C 8 -16 14 -4 0 8 Z" fill="#FF6B9A" opacity={0.85} />)}
         </Street>
       </VFrame>
+          <Thought t={t} at={S(14)} until={S(15)} x={1150} y={330} text="He's cute. Don't stare." c="#FFE3EC" />
       <PlusMoney t={t} at={F(14, 0.6)} text="+$100" y={860} />
       {t >= S(16) - 0.1 && <div style={{ position: "absolute", left: 50, right: 50, top: 360, display: "flex", gap: 30, fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, pop(t, S(16)))})` }}>
         {[["A", "TELL HER", "#FFB3C8"], ["B", "KEEP THE $", "#6BFFA6"]].map(([k, l, c]) => <div key={k} style={{ flex: 1, padding: "20px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: `6px solid ${c}`, textAlign: "center" }}><div style={{ fontSize: 70, color: c }}>{k}</div><div style={{ fontSize: 46, color: "#FFFFFF" }}>{l}</div></div>)}
