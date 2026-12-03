@@ -212,7 +212,7 @@ const End: React.FC<ShotProps> = ({ t, t0 }) => {
   );
 };
 const Part: React.FC = () => (
-  <div style={{ position: "absolute", top: 60, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
+  <div style={{ position: "absolute", top: 60, right: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(4deg)" }}>PART 1</div>
 );
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, bet: Bet, day1: Day1, sold: Sold, monday: Monday, end: End };
