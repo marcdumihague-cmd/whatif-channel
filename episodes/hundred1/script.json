@@ -12,7 +12,7 @@
   "THEO": "theo",
   "AVA": "roommate",
   "MAX": "rich",
-  "WAITRESS": "woman2"
+  "WAITRESS": "waitress"
  },
  "facts": [
   {
@@ -23,70 +23,56 @@
  "lines": [
   {
    "scene": "hook",
-   "who": "NARRATOR",
-   "text": "You just told the richest kid in school to shut up. In front of everyone.",
+   "who": "MAX",
+   "text": "You call this a burger? It's cold.",
    "hit": true
   },
   {
    "scene": "hook",
-   "who": "NARRATOR",
-   "text": "That's Max. His dad owns the whole mall. Including the burger place you work at."
+   "who": "WAITRESS",
+   "text": "I'm so sorry. It's my first day."
   },
   {
    "scene": "hook",
    "who": "MAX",
-   "text": "It's cold. Make it again. And smile this time."
-  },
-  {
-   "scene": "hook",
-   "who": "NARRATOR",
-   "text": "It's the new waitress's first day."
+   "text": "Then smile. Or is that too hard too?"
   },
   {
    "scene": "hook",
    "who": "YOU",
-   "text": "Leave her alone, Max."
-  },
-  {
-   "scene": "hook",
-   "who": "NARRATOR",
-   "text": "The whole restaurant goes quiet.",
+   "text": "Leave her alone, Max.",
    "hit": true
   },
   {
    "scene": "hook",
    "who": "MAX",
-   "text": "Or what? You make 9 dollars an hour, burger boy."
+   "text": "Excuse me? My dad owns this mall, burger boy. That includes your job."
+  },
+  {
+   "scene": "hook",
+   "who": "MAX",
+   "text": "You make 9 dollars an hour."
   },
   {
    "scene": "hook",
    "who": "YOU",
-   "text": "At least I earned mine."
-  },
-  {
-   "scene": "bet",
-   "who": "NARRATOR",
-   "text": "Somebody laughs. At him."
+   "text": "At least I earned mine.",
+   "hit": true
   },
   {
    "scene": "bet",
    "who": "MAX",
-   "text": "Okay. Let's see you earn 10,000. By prom."
-  },
-  {
-   "scene": "bet",
-   "who": "NARRATOR",
-   "text": "He slaps 100 dollars on the counter."
+   "text": "Okay, funny guy. Let's see you earn 10,000. By prom."
   },
   {
    "scene": "bet",
    "who": "MAX",
-   "text": "Win, and you get my car. Lose, and my dad gets you fired. And you serve drinks at prom."
+   "text": "Win, and you get my car. Lose, and my dad fires you. You serve drinks at prom."
   },
   {
    "scene": "bet",
-   "who": "NARRATOR",
-   "text": "You need this job. Your mom works double shifts."
+   "who": "WAITRESS",
+   "text": "Don't. You need this job."
   },
   {
    "scene": "bet",
@@ -96,18 +82,13 @@
   },
   {
    "scene": "bet",
-   "who": "NARRATOR",
-   "text": "In Max's booth, a girl you've never really talked to is staring at you. Ava."
-  },
-  {
-   "scene": "bet",
    "who": "AVA",
    "text": "Max. You're being a jerk."
   },
   {
    "scene": "bet",
    "who": "MAX",
-   "text": "Relax. He'll quit by Friday."
+   "text": "Relax, Ava. He'll quit by Friday."
   },
   {
    "scene": "day1",
@@ -117,7 +98,12 @@
   {
    "scene": "day1",
    "who": "THEO",
-   "text": "Bro. You bet your job on yard sale junk?"
+   "text": "Bro. You bet your job? Your mom needs that paycheck."
+  },
+  {
+   "scene": "day1",
+   "who": "YOU",
+   "text": "Then I can't lose."
   },
   {
    "scene": "day1",

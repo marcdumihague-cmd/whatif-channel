@@ -87,9 +87,9 @@ def flyby(d):  # a plane passing: low-passed noise that swells and fades
 
 # ---------- the hype kit (user tip 2026-12-02): soft, low, never high-pitched ----------
 def riser(d=1.6):  # metallic riser: inharmonic partials sweeping up with a crescendo, cut dead at the end
-    t = sec(d); f = 110 * 3 ** (t / d)  # 110 -> 330 Hz
+    t = sec(d); f = 65 * 2.5 ** (t / d)  # 65 -> 160 Hz (user 2026-12-03: lower and softer than the first 110 -> 330 Hz version)
     ph = 2 * np.pi * np.cumsum(f) / SR
-    x = np.sin(ph) + 0.5 * np.sin(2.76 * ph) + 0.25 * np.sin(5.4 * ph) + 0.15 * rng.normal(0, 1, len(t))
+    x = np.sin(ph) + 0.35 * np.sin(2.76 * ph) + 0.08 * np.sin(5.4 * ph) + 0.08 * rng.normal(0, 1, len(t))
     return x * (t / d) ** 2
 
 def impact():  # impact hit: a deep boom that drops in pitch, plus a short low thud
@@ -109,7 +109,7 @@ def hype_kit():  # swoosh on every scene change; riser into and impact on every 
             place(sfx, swoosh(), (E(i - 1) + S(i)) / 2 - 0.3, 0.12)
     for i, l in enumerate(L):
         if l.get("hit"):
-            place(sfx, riser(), S(i) - 1.6, 0.14)
+            place(sfx, riser(), S(i) - 1.6, 0.08)
             place(sfx, impact(), S(i), 0.3)
 
 

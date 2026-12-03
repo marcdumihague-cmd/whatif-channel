@@ -1,213 +1,188 @@
 {
- "duration": 93.238,
+ "duration": 82.02,
+ "estimated": true,
  "lines": [
   {
    "scene": "hook",
-   "who": "NARRATOR",
-   "text": "You just told the richest kid in school to shut up. In front of everyone.",
-   "hit": true,
+   "who": "MAX",
+   "text": "You call this a burger? It's cold.",
    "start": 0.0,
-   "end": 3.712
+   "end": 2.72
   },
   {
    "scene": "hook",
-   "who": "NARRATOR",
-   "text": "That's Max. His dad owns the whole mall. Including the burger place you work at.",
-   "start": 3.892,
-   "end": 8.482
+   "who": "WAITRESS",
+   "text": "I'm so sorry. It's my first day.",
+   "start": 2.9,
+   "end": 5.62
   },
   {
    "scene": "hook",
    "who": "MAX",
-   "text": "It's cold. Make it again. And smile this time.",
-   "start": 8.662,
-   "end": 12.665
-  },
-  {
-   "scene": "hook",
-   "who": "NARRATOR",
-   "text": "It's the new waitress's first day.",
-   "start": 12.845,
-   "end": 14.957
+   "text": "Then smile. Or is that too hard too?",
+   "start": 5.8,
+   "end": 8.87
   },
   {
    "scene": "hook",
    "who": "YOU",
    "text": "Leave her alone, Max.",
-   "start": 15.137,
-   "end": 16.523
-  },
-  {
-   "scene": "hook",
-   "who": "NARRATOR",
-   "text": "The whole restaurant goes quiet.",
-   "hit": true,
-   "start": 16.703,
-   "end": 18.313
+   "start": 9.05,
+   "end": 10.72
   },
   {
    "scene": "hook",
    "who": "MAX",
-   "text": "Or what? You make 9 dollars an hour, burger boy.",
-   "start": 18.493,
-   "end": 21.988
+   "text": "Excuse me? My dad owns this mall, burger boy. That includes your job.",
+   "start": 10.9,
+   "end": 15.72
+  },
+  {
+   "scene": "hook",
+   "who": "MAX",
+   "text": "You make 9 dollars an hour.",
+   "start": 15.9,
+   "end": 18.27
   },
   {
    "scene": "hook",
    "who": "YOU",
    "text": "At least I earned mine.",
-   "start": 22.168,
-   "end": 23.618
-  },
-  {
-   "scene": "bet",
-   "who": "NARRATOR",
-   "text": "Somebody laughs. At him.",
-   "start": 23.918,
-   "end": 25.873
+   "start": 18.45,
+   "end": 20.47
   },
   {
    "scene": "bet",
    "who": "MAX",
-   "text": "Okay. Let's see you earn 10,000. By prom.",
-   "start": 26.053,
-   "end": 29.616
-  },
-  {
-   "scene": "bet",
-   "who": "NARRATOR",
-   "text": "He slaps 100 dollars on the counter.",
-   "start": 29.796,
-   "end": 32.495
+   "text": "Okay, funny guy. Let's see you earn 10,000. By prom.",
+   "start": 20.77,
+   "end": 24.54
   },
   {
    "scene": "bet",
    "who": "MAX",
-   "text": "Win, and you get my car. Lose, and my dad gets you fired. And you serve drinks at prom.",
-   "start": 32.675,
-   "end": 37.911
+   "text": "Win, and you get my car. Lose, and my dad fires you. You serve drinks at prom.",
+   "start": 24.72,
+   "end": 30.94
   },
   {
    "scene": "bet",
-   "who": "NARRATOR",
-   "text": "You need this job. Your mom works double shifts.",
-   "start": 38.091,
-   "end": 41.667
+   "who": "WAITRESS",
+   "text": "Don't. You need this job.",
+   "start": 31.12,
+   "end": 33.14
   },
   {
    "scene": "bet",
    "who": "YOU",
    "text": "Deal.",
-   "hit": true,
-   "start": 41.847,
-   "end": 42.359
-  },
-  {
-   "scene": "bet",
-   "who": "NARRATOR",
-   "text": "In Max's booth, a girl you've never really talked to is staring at you. Ava.",
-   "start": 42.539,
-   "end": 47.269
+   "start": 33.32,
+   "end": 33.94
   },
   {
    "scene": "bet",
    "who": "AVA",
    "text": "Max. You're being a jerk.",
-   "start": 47.449,
-   "end": 49.557
+   "start": 34.12,
+   "end": 36.14
   },
   {
    "scene": "bet",
    "who": "MAX",
-   "text": "Relax. He'll quit by Friday.",
-   "start": 49.737,
-   "end": 52.082
+   "text": "Relax, Ava. He'll quit by Friday.",
+   "start": 36.32,
+   "end": 38.69
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "Saturday. You spend all 100 dollars at a garage sale. 40 old video games.",
-   "start": 52.382,
-   "end": 57.409
+   "start": 38.99,
+   "end": 44.16
   },
   {
    "scene": "day1",
    "who": "THEO",
-   "text": "Bro. You bet your job on yard sale junk?",
-   "start": 57.589,
-   "end": 59.844
+   "text": "Bro. You bet your job? Your mom needs that paycheck.",
+   "start": 44.34,
+   "end": 48.11
+  },
+  {
+   "scene": "day1",
+   "who": "YOU",
+   "text": "Then I can't lose.",
+   "start": 48.29,
+   "end": 49.96
   },
   {
    "scene": "day1",
    "who": "YOU",
    "text": "This one's never been opened.",
-   "start": 60.024,
-   "end": 61.267
+   "start": 50.14,
+   "end": 52.16
   },
   {
    "scene": "sold",
    "who": "NARRATOR",
    "text": "It sells for 640 dollars. The rest bring you to 757.",
-   "hit": true,
-   "start": 61.567,
-   "end": 65.922
+   "start": 52.46,
+   "end": 56.58
   },
   {
    "scene": "monday",
    "who": "NARRATOR",
    "text": "Monday. Someone stops at your locker. Ava.",
-   "start": 66.222,
-   "end": 69.27
+   "start": 56.88,
+   "end": 59.6
   },
   {
    "scene": "monday",
    "who": "AVA",
    "text": "Is it true you made 600 dollars in a weekend?",
-   "start": 69.45,
-   "end": 72.075
+   "start": 59.78,
+   "end": 63.55
   },
   {
    "scene": "monday",
    "who": "YOU",
    "text": "657.",
-   "start": 72.255,
-   "end": 73.477
+   "start": 63.73,
+   "end": 64.35
   },
   {
    "scene": "monday",
    "who": "AVA",
    "text": "Max says you got lucky.",
-   "start": 73.657,
-   "end": 75.469
+   "start": 64.53,
+   "end": 66.55
   },
   {
    "scene": "monday",
    "who": "YOU",
    "text": "Then I'll get lucky 15 more times.",
-   "start": 75.649,
-   "end": 78.052
+   "start": 66.73,
+   "end": 69.45
   },
   {
    "scene": "monday",
    "who": "NARRATOR",
    "text": "She almost smiles. Almost.",
-   "start": 78.232,
-   "end": 80.927
+   "start": 69.63,
+   "end": 71.31
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "Then Max posts the bet. Burger Boy has 29 days. 40,000 views by lunch.",
-   "hit": true,
-   "start": 81.227,
-   "end": 86.611
+   "start": 71.61,
+   "end": 76.77
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "757 dollars. What do I do next? The most liked comment decides.",
-   "start": 86.791,
-   "end": 92.038
+   "start": 76.95,
+   "end": 81.42
   }
  ]
 }
