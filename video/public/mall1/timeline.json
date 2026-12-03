@@ -1,0 +1,125 @@
+{
+ "duration": 45.78,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "KAI",
+   "text": "The mall closed 10 minutes ago. And I'm locked inside with my crush.",
+   "start": 0.0,
+   "end": 4.82
+  },
+  {
+   "scene": "hook",
+   "who": "LILY",
+   "text": "Please tell me you have a phone.",
+   "start": 5.0,
+   "end": 7.72
+  },
+  {
+   "scene": "hook",
+   "who": "KAI",
+   "text": "3 percent.",
+   "start": 7.9,
+   "end": 8.87
+  },
+  {
+   "scene": "hook",
+   "who": "LILY",
+   "text": "Amazing. Just amazing.",
+   "start": 9.05,
+   "end": 10.37
+  },
+  {
+   "scene": "food",
+   "who": "KAI",
+   "text": "But every store in here is open. And nobody's watching.",
+   "start": 10.67,
+   "end": 14.44
+  },
+  {
+   "scene": "food",
+   "who": "LILY",
+   "text": "Wait. Free pizza?",
+   "start": 14.62,
+   "end": 15.94
+  },
+  {
+   "scene": "food",
+   "who": "KAI",
+   "text": "Free everything.",
+   "start": 16.12,
+   "end": 17.1
+  },
+  {
+   "scene": "fountain",
+   "who": "LILY",
+   "text": "Look at the fountain. That's like 500 dollars in coins.",
+   "start": 17.4,
+   "end": 21.16
+  },
+  {
+   "scene": "fountain",
+   "who": "KAI",
+   "text": "Finders keepers?",
+   "start": 21.34,
+   "end": 22.32
+  },
+  {
+   "scene": "fountain",
+   "who": "LILY",
+   "text": "Those are people's wishes! Okay. One wish.",
+   "start": 22.5,
+   "end": 25.22
+  },
+  {
+   "scene": "fountain",
+   "who": "KAI",
+   "text": "What did you wish for?",
+   "start": 25.4,
+   "end": 27.42
+  },
+  {
+   "scene": "fountain",
+   "who": "LILY",
+   "text": "Not telling.",
+   "start": 27.6,
+   "end": 28.57
+  },
+  {
+   "scene": "guard",
+   "who": "GUARD",
+   "text": "Who's down there?!",
+   "start": 28.87,
+   "end": 30.19
+  },
+  {
+   "scene": "guard",
+   "who": "KAI",
+   "text": "And then she grabbed my hand.",
+   "start": 30.37,
+   "end": 32.74
+  },
+  {
+   "scene": "twist",
+   "who": "GUARD",
+   "text": "Camera 4. Two kids by the fountain. And someone right behind them.",
+   "start": 33.04,
+   "end": 37.51
+  },
+  {
+   "scene": "twist",
+   "who": "LILY",
+   "text": "Behind us?",
+   "start": 37.69,
+   "end": 38.66
+  },
+  {
+   "scene": "end",
+   "who": "KAI",
+   "text": "Hide in a store, or run for the exit? Most liked comment decides. Vote in the comments.",
+   "start": 38.96,
+   "end": 45.18
+  }
+ ]
+}
