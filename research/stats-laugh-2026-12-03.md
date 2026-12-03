@@ -32,3 +32,17 @@ Our own channel's numbers (screenshots stay out of the repo; only our reading is
   on a frame that loops into frame 1.
 - The comment question is a two-option, one-word answer, on screen during the twist ("Ava or the $47,000?").
 - Pick a cover frame with the crush + the money for each platform.
+
+## "$100 Every Time Someone Lies to You" on YouTube (user screenshot, 3 days, original 0:56 version)
+
+1.2K views; average view duration 0:27 (49%). Curve mapped onto the script:
+- 0-3 s: at or above 100% (people rewatch the opening): **the hook works** (mom's lie, $100 in your pocket).
+- **3-8 s: the steepest drop (~100% -> ~62%) = the rule line** "Every lie anyone tells you pays 100 dollars. Cash.
+  Instantly." Explaining the rule right after the hook costs more viewers than anything else.
+- 20-30 s: a second slide (~55% -> ~35%) over the Dad line and the **narrated fact** ("A 2010 study of 1,000
+  Americans..."), a talking line with no action.
+- 31-48 s: nearly flat (~33%): **the Ava twist holds everyone who reached it.**
+- 49 s on: drops to ~12% on the **end-card question**.
+
+Same three lessons as the laugh Short: the first seconds after the hook must keep showing action (no rule line),
+facts go on screen as tags while something happens (not narrated over a still), and no separate end card.

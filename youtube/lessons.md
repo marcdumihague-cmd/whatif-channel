@@ -308,3 +308,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   cliff at the end card; 0 comments on both. Do: payoff image in frame 1; no separate end card (the question plays
   over the last story image, short, looping to frame 1); a two-option one-word question during the twist; a cover
   frame showing the crush + the money. (user data, 2026-12-03)
+- **The rule line right after the hook is where viewers leave** (user's YouTube stats for the lies Short, 2026-12-03):
+  0-3 s held at 100%+, then 100% -> 62% during "Every lie anyone tells you pays 100 dollars. Cash. Instantly.";
+  a second slide over the narrated fact; flat through the twist; a drop at the end card. Show the rule happening
+  instead of saying it (a second example in action), put facts as on-screen tags over action, no end card.
