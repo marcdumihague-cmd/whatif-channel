@@ -179,7 +179,7 @@ const FountainShot: React.FC<ShotProps> = ({ t, t1 }) => {
           {t >= S(11) && [0, 1, 2].map((i) => <path key={i} transform={`translate(${960 + Math.sin(t * 2 + i * 2) * 120} ${560 - ((t * 60 + i * 70) % 210)}) scale(1.4)`} d="M 0 8 C -14 -4 -8 -16 0 -9 C 8 -16 14 -4 0 8 Z" fill="#FF6B9A" opacity={0.85} />)}
         </Mall>
       </VFrame>
-      <BigWord t={t} at={F(7, 0.55)} text="$500?" c="#FFE14A" top={360} size={170} />
+      {t < S(8) && <BigWord t={t} at={F(7, 0.55)} text="$500?" c="#FFE14A" top={360} size={170} />}
     </AbsoluteFill>
   );
 };

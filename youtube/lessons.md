@@ -368,3 +368,10 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **No duplicates across accounts** (user, 2026-12-03): the lion account is a separate channel with its own series;
   never post a video there that is on misterwhatif. The laugh Reel posted there by mistake must come down (the API
   cannot delete media; the user deletes it in the app).
+
+## 2026-12-03 (Locked in the Mall, Part 1)
+- Do: when disk is low, render with `--public-dir=<scratch dir>` holding only `v2/` and the episode's own folder: the bundle then copies a few MB instead of all of `video/public` (~380 MB).
+- Don't: place action far from x=960 in a vertical Short's wide shot. The World camera clamps x to [960/z, 1920-960/z], so at low zoom the frame always sits on the middle of the set; slide the set (e.g. the store row) instead of moving the camera.
+- Don't: put people of the far layer (a balcony) in a close-up: parallax pushes them out of frame. For the close-up, draw them on the subject plane behind a railing; show the far-layer version only in the wide shot.
+- Do: give a BigWord an end (`t < S(next)`): it has no `until` and otherwise stays on for the whole shot.
+- Whisper writes "3 percent" as "3%": that WARNING is a spelling difference, not a voice slip.
