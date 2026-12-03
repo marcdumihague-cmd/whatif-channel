@@ -7,11 +7,11 @@ import { AbsoluteFill } from "remotion";
 import timeline from "../../public/hundred1/timeline.json";
 import lips from "../../public/hundred1/lips.json";
 import { pop, ease } from "../ll/kit";
-import { keys, Person, pose, walk, Mood, Tag, YOU, THEO, AVA, extra, Look, font } from "../v2/kit";
+import { keys, Person, pose, walk, Mood, Tag, YOU, THEO, AVA, MOM, extra, Look, font } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
 import { VFrame, VShell } from "../v2/vertical";
 import { PlusMoney, TopCounter, BandCard, BigWord } from "../v2/shortkit";
-import { Hallway, Bedroom, Street, PhoneUp, T } from "../tw/sets";
+import { Hallway, Bedroom, Street, Kitchen, PhoneUp, T } from "../tw/sets";
 import { Diner, DinerCounter, BillUp } from "../mi/sets";
 
 const TL = timeline as Timeline;
@@ -21,7 +21,7 @@ export const MAX: Look = { skin: "#F3CDB0", hair: "#E8C25A", hairStyle: "slick",
 export const UNIFORM: Look = { ...YOU, top: "#C2464E", outfit: "tee" };
 const FRIEND: Look = { ...extra(6), tall: 1.04 };
 const SELLER: Look = { skin: "#E8B48E", hair: "#CFCFD6", hairStyle: "bald", beard: "#CFCFD6", top: "#6A5A8A", outfit: "tee", pants: "#4A4A5A", shoes: "#2A2D3C", iris: "#5A4A3A", tall: 1.02 };
-const money = (t: number) => keys(t, [[F(7, 0.55), 0], [F(7, 0.8), 100], [F(12, 0.5), 100], [F(12, 0.8), 0], [F(16, 0.25), 0], [F(16, 0.45), 640], [F(16, 0.75), 640], [F(16, 0.95), 757]]);
+const money = (t: number) => keys(t, [[F(7, 0.55), 0], [F(7, 0.8), 100], [F(19, 0.5), 100], [F(19, 0.8), 0], [F(23, 0.25), 0], [F(23, 0.45), 640], [F(23, 0.75), 640], [F(23, 0.95), 757]]);
 
 const Game: React.FC<{ x: number; y: number; c: string; s?: number; sealed?: boolean; t?: number }> = ({ x, y, c, s = 1, sealed, t = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -126,22 +126,49 @@ const Bet: React.FC<ShotProps> = ({ t, t1 }) => {
     </AbsoluteFill>
   );
 };
+// the stakes: home at night. Mom asleep at the kitchen table in her uniform; the rent notice on the fridge; you lie
+// that work was good; you stare at Max's $100.
+const NOTICE = (t: number, at: number) => <g transform={`translate(1240 470) scale(${Math.min(1, pop(t, at))})`}><rect x={-80} y={-100} width={160} height={200} rx={6} fill="#FFFDF2" stroke="#C2464E" strokeWidth={6} /><text x={0} y={-50} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#C2464E">RENT DUE</text><text x={0} y={10} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={40} fill="#0B0E1A">$1,400</text><text x={0} y={60} textAnchor="middle" fontFamily={font} fontWeight={800} fontSize={24} fill="#5A6070">FRIDAY</text><circle cx={0} cy={-92} r={10} fill="#3B7BE0" /></g>;
+const MOMW: Look = { ...MOM, top: "#5B8FD8", outfit: "tee" };
+const Home: React.FC<ShotProps> = ({ t, t1 }) => {
+  const inK = ease(t, S(12), S(12) + 1.4);
+  const awake = t >= S(13) - 0.3;
+  const cam = cuts(t, [[0, C(960, 600, 1.42), C(980, 600, 1.55)], [S(13) - 0.1, C(820, 660, 2.6), C(820, 650, 2.9)], [S(14) - 0.1, C(1120, 520, 3.0)], [S(15) - 0.1, C(1240, 480, 3.2), C(1240, 470, 3.6)],
+    [S(16) - 0.1, C(820, 660, 2.6), C(820, 650, 2.9)], [S(17) - 0.1, C(1120, 520, 3.2), C(1120, 510, 3.5)], [S(18) - 0.1, C(1120, 560, 2.4), C(1120, 550, 3.2)]], t1);
+  return (
+    <AbsoluteFill>
+      <VFrame t={t} cam={cam} filter="saturate(0.8) brightness(0.9)" tint="#3A5FC8" tintO={0.3}>
+        <Kitchen t={t} night>
+          {/* fridge with the rent notice */}
+          <g transform="translate(1240 985)"><rect x={-130} y={-640} width={260} height={640} rx={20} fill="#DDE3EE" stroke="#9AA4B8" strokeWidth={6} /><rect x={-130} y={-430} width={260} height={8} fill="#9AA4B8" /><rect x={90} y={-600} width={14} height={120} rx={6} fill="#9AA4B8" /></g>
+          {NOTICE(t, S(15))}
+          {/* the table, mom slumped on it, then sitting up */}
+          <Person x={820} y={1094} look={MOMW} mood={awake ? (t >= S(16) ? "worried" : "happy") : "sleepy"} t={t} p={awake ? pose("sit", { turn: 0.4 }) : pose("sit", { lean: 28, head: 20, aL: 60, aR: 60, eL: -90, eR: -90 })} shadow={false} lookX={0.6} {...say(t, "MOM")} seed={4} />
+          <rect x={640} y={860} width={380} height={24} rx={8} fill="#8A5A3A" /><rect x={660} y={884} width={18} height={180} fill="#6A4A2A" /><rect x={980} y={884} width={18} height={180} fill="#6A4A2A" />
+          <g transform="translate(900 850)"><rect x={-26} y={-34} width={52} height={34} rx={6} fill="#FFFFFF" stroke="#C9C9D6" strokeWidth={3} /><path d="M 26 -26 q 16 6 0 18" stroke="#C9C9D6" strokeWidth={4} fill="none" /></g>
+          <Person x={1500 - inK * 380} y={985} look={UNIFORM} mood={at<Mood>(t, [[0, "sad"], [S(14), "happy"], [F(14, 0.8), "sad"], [S(18), "determined"]])} t={t} p={inK < 1 ? pose(walk(t), { turn: -0.6 }) : t >= S(18) ? pose("holdUp", { turn: -0.4, aR: 110 }) : pose({ turn: -0.5 })} flip lookX={0.6} {...say(t, "YOU")} seed={1} hold={t >= S(18) ? <g transform="scale(-1 1)"><BillUp s={1.4} /></g> : undefined} />
+        </Kitchen>
+      </VFrame>
+      {t >= F(15, 0.4) && t < S(16) && <BigWord t={t} at={F(15, 0.4)} text="PAYCHECK = HALF" c="#FF8A8A" top={1180} size={84} />}
+    </AbsoluteFill>
+  );
+};
 const Day1: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 560, 1.42), C(980, 560, 1.55)], [S(13) - 0.1, C(1140, 520, 3.0)], [S(14) - 0.1, C(720, 520, 3.0)], [S(15) - 0.1, C(760, 560, 2.2)]], t1);
+  const cam = cuts(t, [[0, C(960, 560, 1.42), C(980, 560, 1.55)], [S(20) - 0.1, C(1140, 520, 3.0)], [S(21) - 0.1, C(720, 520, 3.0)], [S(22) - 0.1, C(760, 560, 2.2)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.12)" tint="#FFC27A" tintO={0.15}>
         <Street t={t} light="green">
-          <Person x={1100} y={985} look={SELLER} mood="happy" t={t} p={pose("reach", { turn: -0.5 })} flip lookX={0.7} seed={9} hold={t >= F(12, 0.5) && t < S(13) ? <BillUp s={1.3} /> : undefined} />
+          <Person x={1100} y={985} look={SELLER} mood="happy" t={t} p={pose("reach", { turn: -0.5 })} flip lookX={0.7} seed={9} hold={t >= F(19, 0.5) && t < S(20) ? <BillUp s={1.3} /> : undefined} />
           <SaleTable x={900} y={985} n={24} />
-          <Person x={1140} y={985} look={THEO} mood={t < S(15) ? "laugh" : "shocked"} t={t} p={pose(t >= S(13) && t < S(15) ? "point" : "stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
-          <Person x={720} y={985} look={YOU} mood={t < S(15) ? "determined" : "smug"} t={t} p={t >= S(15) ? pose("holdUp", { turn: 0.5, aR: 120 }) : t >= S(12) && t < F(12, 0.5) ? pose("reach", { turn: 0.5 }) : pose("hold", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={t >= S(15) ? <Game x={0} y={-50} c="#C2464E" s={0.7} sealed t={t} /> : t >= S(12) && t < F(12, 0.5) ? <BillUp s={1.3} /> : undefined} />
-          {t < S(13) && <Tag t={t} at={F(12, 0.55)} x={900} y={560} text="40 GAMES × $2.50" bg="#FFE14A" size={36} />}
+          <Person x={1140} y={985} look={THEO} mood={t < S(22) ? "laugh" : "shocked"} t={t} p={pose(t >= S(20) && t < S(22) ? "point" : "stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
+          <Person x={720} y={985} look={YOU} mood={t < S(22) ? "determined" : "smug"} t={t} p={t >= S(22) ? pose("holdUp", { turn: 0.5, aR: 120 }) : t >= S(19) && t < F(19, 0.5) ? pose("reach", { turn: 0.5 }) : pose("hold", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={t >= S(22) ? <Game x={0} y={-50} c="#C2464E" s={0.7} sealed t={t} /> : t >= S(19) && t < F(19, 0.5) ? <BillUp s={1.3} /> : undefined} />
+          {t < S(20) && <Tag t={t} at={F(19, 0.55)} x={900} y={560} text="40 GAMES × $2.50" bg="#FFE14A" size={36} />}
         </Street>
       </VFrame>
-      {t >= F(15, 0.4) && <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
-        <g transform={`translate(780 700) scale(${pop(t, F(15, 0.4)) * 3.2}) rotate(8)`}><Game x={0} y={0} c="#C2464E" sealed t={t} /></g>
-        <g transform={`translate(780 920) scale(${pop(t, F(15, 0.6))})`}><rect x={-170} y={-50} width={340} height={90} rx={24} fill="#FFE14A" stroke="#0B0E1A" strokeWidth={6} /><T x={0} y={16} s={52} w={900} c="#0B0E1A">SEALED</T></g>
+      {t >= F(22, 0.4) && <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+        <g transform={`translate(780 700) scale(${pop(t, F(22, 0.4)) * 3.2}) rotate(8)`}><Game x={0} y={0} c="#C2464E" sealed t={t} /></g>
+        <g transform={`translate(780 920) scale(${pop(t, F(22, 0.6))})`}><rect x={-170} y={-50} width={340} height={90} rx={24} fill="#FFE14A" stroke="#0B0E1A" strokeWidth={6} /><T x={0} y={16} s={52} w={900} c="#0B0E1A">SEALED</T></g>
       </svg>}
     </AbsoluteFill>
   );
@@ -150,31 +177,31 @@ const Sold: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
     <VFrame t={t} cam={cuts(t, [[0, C(900, 640, 1.6), C(900, 640, 1.8)]], t1)} filter="saturate(0.95)" tint="#3A5FC8" tintO={0.18}>
       <Bedroom t={t} clock="9:41" day="SUNDAY" night>
-        <Person x={900} y={1094} look={YOU} mood={t < F(16, 0.3) ? "nervous" : "laugh"} t={t} p={pose(t < F(16, 0.3) ? "sit" : "cheer", { hL: 74, kL: -74, hR: 62, kR: -62 })} shadow={false} lookY={0.3} seed={1} hold={t < F(16, 0.3) ? <PhoneUp /> : undefined} />
-        {t >= F(16, 0.6) && Array.from({ length: 8 }, (_, i) => <g key={i} transform={`translate(${620 + (i % 4) * 70} ${1000 - Math.floor(i / 4) * 60}) scale(${pop(t, F(16, 0.6) + i * 0.1)})`}><rect x={-30} y={-26} width={60} height={52} fill="#C99A62" stroke="#8A6A3C" strokeWidth={3} /><rect x={-30} y={-6} width={60} height={10} fill="#E8C99C" /></g>)}
+        <Person x={900} y={1094} look={YOU} mood={t < F(23, 0.3) ? "nervous" : "laugh"} t={t} p={pose(t < F(23, 0.3) ? "sit" : "cheer", { hL: 74, kL: -74, hR: 62, kR: -62 })} shadow={false} lookY={0.3} seed={1} hold={t < F(23, 0.3) ? <PhoneUp /> : undefined} />
+        {t >= F(23, 0.6) && Array.from({ length: 8 }, (_, i) => <g key={i} transform={`translate(${620 + (i % 4) * 70} ${1000 - Math.floor(i / 4) * 60}) scale(${pop(t, F(23, 0.6) + i * 0.1)})`}><rect x={-30} y={-26} width={60} height={52} fill="#C99A62" stroke="#8A6A3C" strokeWidth={3} /><rect x={-30} y={-6} width={60} height={10} fill="#E8C99C" /></g>)}
       </Bedroom>
     </VFrame>
-    {t < F(16, 0.7) && <BigWord t={t} at={F(16, 0.25)} text="SOLD: $640" c="#6BFFA6" top={340} size={130} />}
-    <Src t={t} at={F(16, 0.3)} text="Sealed Mario 64 sold for $1.56M (Heritage Auctions, 2021)" />
-    <PlusMoney t={t} at={F(16, 0.75)} text="+$117" y={880} />
+    {t < F(23, 0.7) && <BigWord t={t} at={F(23, 0.25)} text="SOLD: $640" c="#6BFFA6" top={340} size={130} />}
+    <Src t={t} at={F(23, 0.3)} text="Sealed Mario 64 sold for $1.56M (Heritage Auctions, 2021)" />
+    <PlusMoney t={t} at={F(23, 0.75)} text="+$117" y={880} />
   </AbsoluteFill>
 );
 // Monday: Ava (never really talked to you) stops at your locker, holding up Jake's video on her phone
 const Monday: React.FC<ShotProps> = ({ t, t1 }) => {
-  const inK = Math.min(1, Math.max(0, (t - S(17)) / 0.9));
-  const cam = cuts(t, [[0, C(960, 560, 1.42)], [S(18) - 0.1, C(1100, 520, 3.0), C(1100, 510, 3.3)], [S(19) - 0.1, C(820, 520, 3.0)], [S(20) - 0.1, C(1100, 520, 3.0)], [S(21) - 0.1, C(820, 520, 3.0), C(820, 510, 3.3)],
-    [S(22) - 0.1, C(1100, 520, 3.0)], [S(23) - 0.1, C(820, 520, 3.0), C(820, 510, 3.3)], [S(24) - 0.1, C(1100, 520, 3.4), C(1100, 510, 3.8)]], t1);
-  const phone = t >= S(18) && t < S(19);
+  const inK = Math.min(1, Math.max(0, (t - S(24)) / 0.9));
+  const cam = cuts(t, [[0, C(960, 560, 1.42)], [S(25) - 0.1, C(1100, 520, 3.0), C(1100, 510, 3.3)], [S(26) - 0.1, C(820, 520, 3.0)], [S(27) - 0.1, C(1100, 520, 3.0)], [S(28) - 0.1, C(820, 520, 3.0), C(820, 510, 3.3)],
+    [S(29) - 0.1, C(1100, 520, 3.0)], [S(30) - 0.1, C(820, 520, 3.0), C(820, 510, 3.3)], [S(31) - 0.1, C(1100, 520, 3.4), C(1100, 510, 3.8)]], t1);
+  const phone = t >= S(25) && t < S(26);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.08)">
         <Hallway t={t}>
-          <Person x={1100 + (1 - inK) * 400} y={985} look={AVA} mood={at<Mood>(t, [[0, "neutral"], [S(18), "smug"], [S(21), "shocked"], [S(22), "deadpan"], [S(24), "happy"]])} t={t} p={inK < 1 ? pose(walk(t), { turn: -0.6 }) : phone ? pose("holdUp", { turn: -0.5, aR: 120 }) : pose("hold", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} hold={phone ? <g transform="scale(-1 1)"><PhoneUp /></g> : undefined} />
-          <Person x={820} y={985} look={YOU} mood={at<Mood>(t, [[0, "neutral"], [S(18), "shocked"], [S(19), "smug"], [S(23), "determined"]])} t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+          <Person x={1100 + (1 - inK) * 400} y={985} look={AVA} mood={at<Mood>(t, [[0, "neutral"], [S(25), "smug"], [S(28), "shocked"], [S(29), "deadpan"], [S(31), "happy"]])} t={t} p={inK < 1 ? pose(walk(t), { turn: -0.6 }) : phone ? pose("holdUp", { turn: -0.5, aR: 120 }) : pose("hold", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} hold={phone ? <g transform="scale(-1 1)"><PhoneUp /></g> : undefined} />
+          <Person x={820} y={985} look={YOU} mood={at<Mood>(t, [[0, "neutral"], [S(25), "shocked"], [S(26), "smug"], [S(30), "determined"]])} t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
         </Hallway>
       </VFrame>
-      {t >= S(17) && t < S(18) && <BigWord t={t} at={F(17, 0.7)} text="AVA" c="#C9B0FF" top={330} size={130} />}
-      {phone && <div style={{ position: "absolute", left: 640, top: 250, width: 320, height: 460, borderRadius: 40, background: "#0B0E1A", border: "8px solid #3A3F52", transform: `scale(${Math.min(1, pop(t, S(18) + 0.1))}) rotate(4deg)`, overflow: "hidden", fontFamily: font, fontWeight: 900 }}>
+      {t >= S(24) && t < S(25) && <BigWord t={t} at={F(24, 0.7)} text="AVA" c="#C9B0FF" top={330} size={130} />}
+      {phone && <div style={{ position: "absolute", left: 640, top: 250, width: 320, height: 460, borderRadius: 40, background: "#0B0E1A", border: "8px solid #3A3F52", transform: `scale(${Math.min(1, pop(t, S(25) + 0.1))}) rotate(4deg)`, overflow: "hidden", fontFamily: font, fontWeight: 900 }}>
         <div style={{ position: "absolute", inset: 20, borderRadius: 24, background: "#FFC27A" }} />
         <div style={{ position: "absolute", left: 40, top: 40, color: "#FF4B4B", fontSize: 30 }}>● @jake</div>
         <div style={{ position: "absolute", left: 30, right: 30, bottom: 60, color: "#0B0E1A", fontSize: 38, textAlign: "center" }}>BURGER BOY vs MAX 😂</div>
@@ -185,8 +212,8 @@ const Monday: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // line 25: Max posts the bet, views race to 40,000; line 26: $757 bar + the vote
 const End: React.FC<ShotProps> = ({ t, t0 }) => {
-  if (t < S(26) - 0.1) {
-    const views = Math.round(keys(t, [[S(25) + 0.4, 120], [E(25), 40000]]));
+  if (t < S(33) - 0.1) {
+    const views = Math.round(keys(t, [[S(32) + 0.4, 120], [E(32), 40000]]));
     return (
       <AbsoluteFill>
         <VFrame t={t} cam={C(960, 560, 1.6)} filter="saturate(1.05)">
@@ -201,9 +228,9 @@ const End: React.FC<ShotProps> = ({ t, t0 }) => {
     );
   }
   return (
-    <BandCard t={t} at={S(26) - 0.12} bg="#11131E">
+    <BandCard t={t} at={S(33) - 0.12} bg="#11131E">
       <div style={{ fontSize: 60, color: "#6BFFA6" }}>$757 / $10,000</div>
-      <div style={{ width: 760, height: 56, borderRadius: 28, background: "#0B0E1A", border: "6px solid #FFFFFF", overflow: "hidden" }}><div style={{ width: `${7.57 * Math.min(1, pop(t, S(26) + 0.2))}%`, height: "100%", background: "#6BFFA6" }} /></div>
+      <div style={{ width: 760, height: 56, borderRadius: 28, background: "#0B0E1A", border: "6px solid #FFFFFF", overflow: "hidden" }}><div style={{ width: `${7.57 * Math.min(1, pop(t, S(33) + 0.2))}%`, height: "100%", background: "#6BFFA6" }} /></div>
       <div style={{ fontSize: 72, color: "#FFFFFF", lineHeight: 1.1, marginTop: 30 }}>THE MOST LIKED<br /><span style={{ color: "#FFE14A" }}>COMMENT DECIDES</span><br />WHAT I DO NEXT</div>
       <div style={{ fontSize: 130, transform: `translateY(${Math.abs(Math.sin(t * 5)) * 40}px)` }}>👇</div>
     </BandCard>
@@ -213,8 +240,8 @@ const Part: React.FC = () => (
   <div style={{ position: "absolute", top: 225, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
 );
 
-const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, bet: Bet, day1: Day1, sold: Sold, monday: Monday, end: End };
+const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, bet: Bet, home: Home, day1: Day1, sold: Sold, monday: Monday, end: End };
 export const Short: React.FC = () => (
-  <VShell titles={{ day1: "SATURDAY", sold: "SOLD", monday: "MONDAY" }} timeline={TL} name="hundred1" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#C9B0FF", MAX: "#FF8AB0", WAITRESS: "#FFD9A0" }} bg="#1E3A2A"
+  <VShell titles={{ home: "THAT NIGHT", day1: "SATURDAY", sold: "SOLD", monday: "MONDAY" }} timeline={TL} name="hundred1" shots={shots} colors={{ MOM: "#FFB3C8", THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#C9B0FF", MAX: "#FF8AB0", WAITRESS: "#FFD9A0" }} bg="#1E3A2A"
     hud={(t, scene) => <>{scene !== "end" && t >= F(7, 0.55) && <TopCounter t={t} label="GOAL: $10,000 BY PROM" value={money(t)} moving={Math.abs(money(t + 0.05) - money(t)) > 1} />}<Part /></>} />
 );

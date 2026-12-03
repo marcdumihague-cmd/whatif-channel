@@ -56,6 +56,7 @@ in you. Arc, part by part (adjust to the votes, never skip a step):
 ~6 (halfway). Together: she picks your side in front of Max's group. From then on she helps you hustle.
 Finale (prom): she's beside you when the last number lands.
 
+**Mom**: works double shifts (blue work uniform); rent $1,400, your paycheck covers half (Part 1, "That night").
 **Theo**: your best friend, skeptical but loyal, the comic voice.
 
 **Money so far**: Part 1 ends at **$757**, 29 days left.

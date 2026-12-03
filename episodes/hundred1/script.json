@@ -93,6 +93,43 @@
    "say": "Keep filming, Jake! He'll quit by Friday!"
   },
   {
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "That night. Your mom fell asleep at the kitchen table. Still in her work uniform."
+  },
+  {
+   "scene": "home",
+   "who": "MOM",
+   "text": "Hey, sweetie. How was work?"
+  },
+  {
+   "scene": "home",
+   "who": "YOU",
+   "text": "Good, Mom. Really good."
+  },
+  {
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "On the fridge: rent. 1,400 dollars. Your paycheck covers half.",
+   "hit": true
+  },
+  {
+   "scene": "home",
+   "who": "MOM",
+   "text": "Whatever happens, we'll figure it out. Okay?"
+  },
+  {
+   "scene": "home",
+   "who": "YOU",
+   "text": "Okay."
+  },
+  {
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "You look at Max's 100 dollars. Losing is not an option.",
+   "hit": true
+  },
+  {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "Saturday. You spend all 100 dollars at a garage sale. 40 old video games."

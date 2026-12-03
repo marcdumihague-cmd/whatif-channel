@@ -339,3 +339,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   plucked major-key stabs, soft clap; low-passed at 2.5 kHz so still no high sounds) at a higher level (0.16, ducked to
   0.09 under speech). Big on-screen phrases over dialogue ("HIS DAD OWNS THE MALL", "OHHHH") distract: keep big text
   for the hook, money and stakes only. (user, 2026-12-03)
+- **A series needs a stakes scene before the action** (user, 2026-12-03): Part 1 jumped from the bet straight into
+  making money, so the "$10,000 or else" didn't land. Added "That night": mom asleep at the kitchen table in her work
+  uniform, the rent notice on the fridge ($1,400, your paycheck covers half), you lie that work was good, mom says
+  "we'll figure it out", you stare at Max's $100. Show what losing would cost a person we care about.
