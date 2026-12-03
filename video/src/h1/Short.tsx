@@ -12,7 +12,7 @@ import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
 import { VFrame, VShell } from "../v2/vertical";
 import { PlusMoney, TopCounter, BandCard, BigWord } from "../v2/shortkit";
 import { Hallway, Bedroom, Street, PhoneUp, T } from "../tw/sets";
-import { Diner, DinerCounter, BillUp, Booth } from "../mi/sets";
+import { Diner, DinerCounter, BillUp } from "../mi/sets";
 
 const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
@@ -47,9 +47,9 @@ const WAITRESS: Look = { skin: "#C98B62", hair: "#2A1D17", hairStyle: "pony", to
 const CUST1: Look = { ...extra(2), tall: 1.0 }, CUST2: Look = { ...extra(7), tall: 0.98 }, CUST3: Look = { ...extra(10), tall: 1.0 }, CUST4: Look = { ...extra(13), tall: 0.96 };
 const Burger: React.FC = () => <g transform="translate(0 -14)"><ellipse rx={20} ry={9} fill="#E0A04A" /><rect x={-20} y={0} width={40} height={6} fill="#5A3A22" /><ellipse cy={9} rx={20} ry={6} fill="#E0A04A" /></g>;
 // a background diner who eats, chats, and turns to stare when something happens (never just stands blinking)
-const Diner1: React.FC<{ t: number; x: number; look: Look; seed: number; flip?: boolean; react: number; mood: Mood; film?: boolean }> = ({ t, x, look, seed, flip, react, mood, film }) => {
+const Diner1: React.FC<{ t: number; x: number; look: Look; seed: number; flip?: boolean; react: number; mood: Mood; film?: boolean; y?: number; s?: number }> = ({ t, x, look, seed, flip, react, mood, film, y = 858, s = 0.66 }) => {
   const eating = t < react ? 30 + 40 * Math.max(0, Math.sin(t * 2 + seed)) : 0;
-  return <Person x={x} y={1000} s={0.74} look={look} mood={t < react ? (Math.sin(t + seed) > 0 ? "happy" : "neutral") : mood} t={t} talk={t < react && Math.sin(t * 0.7 + seed) > 0.3}
+  return <Person x={x} y={y} s={s} look={look} mood={t < react ? (Math.sin(t + seed) > 0 ? "happy" : "neutral") : mood} t={t} talk={t < react && Math.sin(t * 0.7 + seed) > 0.3}
     p={film && t >= react ? pose("holdUp", { turn: flip ? -0.4 : 0.4, aR: 130 }) : pose("sit", { aR: eating, eR: -60 - eating, turn: flip ? -0.4 : 0.4 })} flip={flip} lookX={t >= react ? (flip ? 0.8 : 0.8) : Math.sin(t * 0.5 + seed) * 0.4} seed={seed} shadow={false}
     hold={film && t >= react ? <g transform="scale(-1 1)"><PhoneUp /></g> : t < react ? <Burger /> : undefined} />;
 };
@@ -58,19 +58,19 @@ const Restaurant: React.FC<{ t: number; react: number; you: Mood; max: Mood; ava
   const fly = plate >= 0 ? Math.min(1, Math.max(0, (t - plate) / 0.5)) : 1;
   return (
     <Diner t={t}>
-      {sign && <Tag t={t} at={-1} x={960} y={250} text="BIG BUN BURGERS" bg="#FFE14A" size={44} />}
-      <Booth x={520} y={1000} /><Booth x={1420} y={1000} flip />
-      <Diner1 t={t} x={470} look={CUST1} seed={21} react={react} mood={crowd} />
-      <Diner1 t={t} x={600} look={CUST2} seed={23} flip react={react + 0.2} mood={crowd} />
-      <Diner1 t={t} x={1370} look={CUST3} seed={24} react={react + 0.1} mood={crowd} />
-      <Diner1 t={t} x={1500} look={FRIEND} seed={16} flip react={react + 0.3} mood={crowd === "laugh" ? "laugh" : "shocked"} film />
-      <Person x={1290} y={avaUp ? 985 : 1060} look={AVA} mood={ava} t={t} p={avaUp ? pose("hips", { turn: -0.5 }) : pose("sit", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} shadow={avaUp} />
+      <rect x={560} y={712} width={820} height={18} rx={6} fill="#8A5A3A" />
+      <Diner1 t={t} x={640} look={CUST1} seed={21} react={react} mood={crowd} />
+      <Diner1 t={t} x={860} look={CUST2} seed={23} flip react={react + 0.2} mood={crowd} />
+      <Diner1 t={t} x={1000} look={CUST4} seed={25} react={react + 0.15} mood={crowd} />
+      <Diner1 t={t} x={1180} look={FRIEND} seed={16} flip react={react + 0.3} mood={crowd === "laugh" ? "laugh" : "shocked"} film />
+      <Diner1 t={t} x={1340} look={CUST3} seed={24} flip react={react + 0.1} mood={crowd} />
+      <Person x={1250} y={avaUp ? 985 : 1060} look={AVA} mood={ava} t={t} p={avaUp ? pose("hips", { turn: -0.5 }) : pose("sit", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} shadow={avaUp} />
       <Person x={760} y={985} look={UNIFORM} mood={you} t={t} p={pose(youPose, { turn: 0.5, lean: youPose === "holdBoth" ? 14 : 0 })} lookX={0.7} {...say(t, "YOU")} seed={1} cut={-220} />
       <DinerCounter x={760} y={985} w={460} />
       {bill && <g transform="translate(860 752)"><BillUp s={1.4} /></g>}
       {/* the cold burger, slammed on the counter; fries fly */}
-      {plate >= 0 && <g transform={`translate(${940 - fly * 60} ${752 - Math.sin(fly * Math.PI) * 30})`}><ellipse rx={46} ry={12} fill="#FFFFFF" stroke="#C9C9D6" strokeWidth={3} /><Burger /></g>}
-      {plate >= 0 && fly < 1 && Array.from({ length: 9 }, (_, i) => <rect key={i} x={900 + (i - 4) * 18 * fly * 6} y={740 - Math.sin(fly * Math.PI) * (60 + i * 12) + fly * 40} width={8} height={30} rx={3} fill="#F2C14E" transform={`rotate(${i * 40 + fly * 300} ${900 + (i - 4) * 18 * fly * 6} ${740})`} />)}
+      {plate >= 0 && <g transform={`translate(${840 - fly * 30} ${752 - Math.sin(fly * Math.PI) * 30})`}><g transform="scale(1.8)"><ellipse rx={46} ry={12} fill="#FFFFFF" stroke="#C9C9D6" strokeWidth={3} /><Burger /></g></g>}
+      {plate >= 0 && fly < 1 && Array.from({ length: 9 }, (_, i) => <rect key={i} x={830 + (i - 4) * 18 * fly * 6} y={740 - Math.sin(fly * Math.PI) * (60 + i * 12) + fly * 40} width={8} height={30} rx={3} fill="#F2C14E" transform={`rotate(${i * 40 + fly * 300} ${830 + (i - 4) * 18 * fly * 6} ${740})`} />)}
       <Person x={920} y={985} look={WAITRESS} mood={waitress} t={t} p={pose("holdBoth", { turn: 0.3 })} lookX={0.6} {...say(t, "WAITRESS")} seed={22} tear={waitress === "cry"} />
       <Person x={1090} y={985} look={MAX} mood={max} t={t} p={pose(maxPose, { turn: -0.5, aR: 80, lean: maxPose === "reach" ? 12 : 0 })} flip lookX={0.7} {...say(t, "MAX")} seed={12} />
     </Diner>
@@ -81,7 +81,7 @@ const REC: React.FC<{ t: number; at: number }> = ({ t, at }) => t < at ? null : 
 );
 // hook: pure dialogue. Line 0 opens on the slammed plate (shake, fries, every head turns)
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1010, 640, 2.4), C(1010, 620, 2.0)], [S(1) - 0.1, C(920, 520, 3.2), C(920, 510, 3.5)], [S(2) - 0.1, C(1090, 520, 3.0), C(1090, 510, 3.4)], [S(3) - 0.1, C(760, 520, 2.8), C(760, 510, 3.2)],
+  const cam = cuts(t, [[0, C(860, 720, 2.6), C(860, 710, 2.9)], [0.75, C(1060, 560, 1.42), C(1060, 560, 1.55)], [S(1) - 0.1, C(920, 520, 3.2), C(920, 510, 3.5)], [S(2) - 0.1, C(1090, 520, 3.0), C(1090, 510, 3.4)], [S(3) - 0.1, C(760, 520, 2.8), C(760, 510, 3.2)],
     [S(4) - 0.1, C(1000, 560, 1.42), C(1000, 560, 1.55)], [S(5) - 0.1, C(1090, 520, 3.2)], [S(6) - 0.1, C(760, 520, 3.0), C(760, 510, 3.4)]], t1);
   const shake = Math.max(0, 1 - t / 0.5) * 14 + (t >= S(3) && t < S(3) + 0.35 ? 8 : 0);
   return (
@@ -99,7 +99,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 const Bet: React.FC<ShotProps> = ({ t, t1 }) => {
   const cam = cuts(t, [[0, C(1090, 520, 3.0), C(1090, 510, 3.4)], [F(7, 0.5), C(900, 760, 2.4)], [S(8) - 0.1, C(1090, 520, 2.6), C(1090, 510, 2.9)], [S(9) - 0.1, C(920, 520, 3.2)],
-    [S(10) - 0.1, C(760, 520, 3.0), C(760, 510, 3.4)], [S(11) - 0.1, C(1290, 520, 2.6), C(1290, 510, 2.9)], [S(12) - 0.1, C(1090, 520, 3.0)]], t1);
+    [S(10) - 0.1, C(760, 520, 3.0), C(760, 510, 3.4)], [S(11) - 0.1, C(1250, 520, 2.6), C(1250, 510, 2.9)], [S(12) - 0.1, C(1090, 520, 3.0)]], t1);
   const slap = F(7, 0.55);
   return (
     <AbsoluteFill>
