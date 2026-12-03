@@ -25,6 +25,9 @@ decide what he does next.
 
 ## Every part
 
+- **Says the vote result in the video** (user, 2026-12-03): early in each part, a line like "You guys voted for ___" (on screen too), so viewers see their vote steered the story.
+- **Ends with "Vote in the comments"** (user, 2026-12-03): two options, said aloud and on screen.
+
 - Full 9:16, hype kit (title cards, swooshes, risers, impacts), the 1.1x voice pace, as much action as possible.
 - "PART N" on the first frame and in the title: "<series title> (Part N)".
 - Real money ideas the viewer can believe (flips, small hustles), a real fact when it fits.

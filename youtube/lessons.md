@@ -364,3 +364,4 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   comments, 3 follows. What it had: text hook in frame 1, pure-dialogue confrontation, real stakes (mom, rent), a
   crush introduced slowly, a public bet, a running money number, and "the most liked comment decides". Keep this
   recipe for every part.
+- **Series parts say "You guys voted for ___" and end with "Vote in the comments"** (user, 2026-12-03).
