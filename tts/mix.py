@@ -113,6 +113,35 @@ def hype_kit():  # swoosh on every scene change; riser into and impact on every 
             place(sfx, impact(), S(i), 0.3)
 
 
+# ---------- upbeat bed (user 2026-12-03: the slow pad made videos "sleepy"): 116 bpm, four-on-the-floor kick,
+# bouncing bass, plucked major-key chord stabs on the off-beats, a soft clap on 2 and 4. All low-passed (no highs).
+def beat(total, bpm=116):
+    from scipy.signal import butter, sosfilt
+    out = np.zeros(total, dtype=np.float32)
+    b = 60 / bpm
+    prog = [[261.63, 329.63, 392.0], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63]]  # C G Am F
+    def put(clip, at):
+        i = int(at * SR)
+        if i < total:
+            j = min(total, i + len(clip)); out[i:j] += clip[:j - i]
+    t = sec(0.18); kick = np.sin(2 * np.pi * np.cumsum(45 + 75 * np.exp(-t / 0.03)) / SR) * np.exp(-t / 0.09)
+    tc = sec(0.12); clap = np.convolve(rng.normal(0, 1, len(tc)), np.ones(8) / 8, mode="same") * np.exp(-tc / 0.03) * 0.35
+    k = 0
+    while k * b < total / SR:
+        at, bar = k * b, (k // 4) % 4
+        chord = prog[bar]
+        put(kick * 0.9, at)
+        if k % 2 == 1: put(clap, at)
+        tb = sec(b / 2)  # bass: root an octave down, eighth notes, octave jump on the off-beat
+        for h, f in enumerate([chord[0] / 2, chord[0]]):
+            put(0.35 * np.sign(np.sin(2 * np.pi * f / 2 * tb)) * np.exp(-tb / 0.12), at + h * b / 2)
+        ts = sec(0.25)  # chord stab on the off-beat
+        put(sum(np.sin(2 * np.pi * f * ts) + 0.3 * np.sin(4 * np.pi * f * ts) for f in chord) / 3 * 0.45 * np.exp(-ts / 0.08), at + b / 2)
+        k += 1
+    out = sosfilt(butter(4, 2500, fs=SR, output="sos"), out).astype(np.float32)
+    return out / (np.max(np.abs(out)) or 1)
+
+
 # ---------- music bed: slow warm chords (Am F C G), sine pads with a gentle swell ----------
 def pad(total):
     chords = [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [261.63, 329.63, 392.0], [196.0, 246.94, 293.66]]
@@ -332,14 +361,14 @@ if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their 
     hype_kit()
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
-music = pad(n)
+music = beat(n)
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)
 for l in L:
     speech[int(l["start"] * SR):int(l["end"] * SR)] = 1
 kernel = np.ones(int(0.25 * SR)) / int(0.25 * SR)
 speech = np.convolve(speech, kernel, mode="same")
-level = 0.10 - 0.05 * speech
+level = 0.16 - 0.07 * speech  # louder, livelier bed (was 0.10 - 0.05 under the pad)
 for quiet in quiets:
     a, b = int(quiet[0] * SR), int(quiet[1] * SR)
     level[a:b] *= 0.35

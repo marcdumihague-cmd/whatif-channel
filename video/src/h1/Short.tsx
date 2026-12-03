@@ -84,7 +84,7 @@ const REC: React.FC<{ t: number; at: number }> = ({ t, at }) => t < at ? null : 
 );
 // the text hook: readable in frame 1, before the voice lands (TikTok viewers read first)
 const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t >= until ? null : (
-  <div style={{ position: "absolute", top: 250, left: 50, right: 50, padding: "26px 10px 30px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
+  <div style={{ position: "absolute", top: 380, left: 50, right: 50, padding: "26px 10px 30px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
     <div style={{ fontSize: 96, color: "#FFFFFF", WebkitTextStroke: "16px #0B0E1A", paintOrder: "stroke fill" }}>$100 → $10,000</div>
     <div style={{ fontSize: 84, color: "#FF5C5C", WebkitTextStroke: "14px #0B0E1A", paintOrder: "stroke fill", marginTop: 10 }}>OR I'M FIRED</div>
   </div>
@@ -104,8 +104,6 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
       </VFrame>
       <HookText t={t} until={S(1) + 0.2} />
       <REC t={t} at={F(3, 0.6)} />
-      {t >= S(4) && t < S(5) && <BigWord t={t} at={F(4, 0.2)} text="HIS DAD OWNS THE MALL" c="#FFFFFF" top={1180} size={68} />}
-      {t >= S(6) && <BigWord t={t} at={F(6, 0.6)} text="OHHHH" c="#FFE14A" top={1180} size={130} />}
     </AbsoluteFill>
   );
 };
@@ -212,7 +210,7 @@ const End: React.FC<ShotProps> = ({ t, t0 }) => {
   );
 };
 const Part: React.FC = () => (
-  <div style={{ position: "absolute", top: 60, right: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(4deg)" }}>PART 1</div>
+  <div style={{ position: "absolute", top: 225, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
 );
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, bet: Bet, day1: Day1, sold: Sold, monday: Monday, end: End };

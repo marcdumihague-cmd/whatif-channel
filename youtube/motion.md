@@ -57,6 +57,7 @@ the camera to reveal who steps in. Background characters move or change expressi
 No high-pitched, piercing or buzzy sounds: no alarms or sirens, no square-wave engines, no glassy
 high chimes or sparkles, no beeps or "ka-ching" bells. The user found them disturbing. Keep effects
 soft and low: filtered whooshes, low thumps, gentle low hums, low-passed noise for planes and wind.
+Music (2026-12-03): an upbeat 116 bpm bed (`beat()` in `tts/mix.py`), not the old slow pad, which the user found sleepy.
 Everything above ~2 kHz in an effect is cut (`tts/mix.py` low-passes every effect).
 
 **Hype kit (user tip, 2026-12-02), in every video and Short, never loud:**

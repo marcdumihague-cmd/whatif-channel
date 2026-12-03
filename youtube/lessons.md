@@ -334,3 +334,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   excited line in the character's style (`DESIGN_TEXT=...` for `tts/design_voice.py`), and give emotional lines a
   `say` with exclamation marks / CAPS. Check candidates' pitch (a teen boy ~100-220 Hz; "bright, big pitch swings"
   in the description gave 275-325 Hz voices).
+- **The slow ambient pad made videos sleepy** (user, 2026-12-03): "not very loud, doesn't stimulate, makes me
+  sleepy". Replaced by an upbeat 116 bpm bed in `tts/mix.py` (`beat()`: four-on-the-floor kick, bouncing bass,
+  plucked major-key stabs, soft clap; low-passed at 2.5 kHz so still no high sounds) at a higher level (0.16, ducked to
+  0.09 under speech). Big on-screen phrases over dialogue ("HIS DAD OWNS THE MALL", "OHHHH") distract: keep big text
+  for the hook, money and stakes only. (user, 2026-12-03)
