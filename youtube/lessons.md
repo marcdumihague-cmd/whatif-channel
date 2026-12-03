@@ -288,3 +288,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   narrator explains.** Every narrated line plays over an action you can see (someone doing, chasing, building,
   failing, reacting), background people do things (eat, film, talk, turn), props move, the camera moves. If a line
   has no action to show, cut the line or turn it into dialogue. (user, 2026-12-03)
+- **Make the place obvious and don't cram people in** (user, 2026-12-03, $100 Part 1): the restaurant had a row of
+  diners swinging their arms, a crowd in front, and a burger slapped "onto I don't know where". Now: a menu board
+  ("BIG BUN BURGERS" + prices) over the counter, staff in uniform behind it, the customer in front, one booth, and
+  the burger slammed on the counter in front of the waitress. No idle arm swinging: background people only move
+  with a reason (turn to look, film). Fewer people, each one readable. (user, 2026-12-03)
