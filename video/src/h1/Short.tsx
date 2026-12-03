@@ -181,7 +181,7 @@ const End: React.FC<ShotProps> = ({ t, t0 }) => {
     );
   }
   return (
-    <BandCard t={t} at={S(25)} bg="#11131E">
+    <BandCard t={t} at={S(25) - 0.12} bg="#11131E">
       <div style={{ fontSize: 60, color: "#6BFFA6" }}>$757 / $10,000</div>
       <div style={{ width: 760, height: 56, borderRadius: 28, background: "#0B0E1A", border: "6px solid #FFFFFF", overflow: "hidden" }}><div style={{ width: `${7.57 * Math.min(1, pop(t, S(25) + 0.2))}%`, height: "100%", background: "#6BFFA6" }} /></div>
       <div style={{ fontSize: 72, color: "#FFFFFF", lineHeight: 1.1, marginTop: 30 }}>THE MOST LIKED<br /><span style={{ color: "#FFE14A" }}>COMMENT DECIDES</span><br />WHAT I DO NEXT</div>

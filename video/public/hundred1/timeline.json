@@ -1,188 +1,193 @@
 {
- "duration": 82.02,
- "estimated": true,
+ "duration": 81.505,
  "lines": [
   {
    "scene": "hook",
    "who": "MAX",
    "text": "You call this a burger? It's cold.",
+   "hit": true,
    "start": 0.0,
-   "end": 2.72
+   "end": 3.272
   },
   {
    "scene": "hook",
    "who": "WAITRESS",
    "text": "I'm so sorry. It's my first day.",
-   "start": 2.9,
-   "end": 5.62
+   "start": 3.452,
+   "end": 5.856
   },
   {
    "scene": "hook",
    "who": "MAX",
    "text": "Then smile. Or is that too hard too?",
-   "start": 5.8,
-   "end": 8.87
+   "start": 6.036,
+   "end": 8.879
   },
   {
    "scene": "hook",
    "who": "YOU",
    "text": "Leave her alone, Max.",
-   "start": 9.05,
-   "end": 10.72
+   "hit": true,
+   "start": 9.059,
+   "end": 10.424
   },
   {
    "scene": "hook",
    "who": "MAX",
    "text": "Excuse me? My dad owns this mall, burger boy. That includes your job.",
-   "start": 10.9,
-   "end": 15.72
+   "start": 10.604,
+   "end": 15.923
   },
   {
    "scene": "hook",
    "who": "MAX",
    "text": "You make 9 dollars an hour.",
-   "start": 15.9,
-   "end": 18.27
+   "start": 16.103,
+   "end": 18.218
   },
   {
    "scene": "hook",
    "who": "YOU",
    "text": "At least I earned mine.",
-   "start": 18.45,
-   "end": 20.47
+   "hit": true,
+   "start": 18.398,
+   "end": 19.855
   },
   {
    "scene": "bet",
    "who": "MAX",
    "text": "Okay, funny guy. Let's see you earn 10,000. By prom.",
-   "start": 20.77,
-   "end": 24.54
+   "start": 20.155,
+   "end": 24.084
   },
   {
    "scene": "bet",
    "who": "MAX",
    "text": "Win, and you get my car. Lose, and my dad fires you. You serve drinks at prom.",
-   "start": 24.72,
-   "end": 30.94
+   "start": 24.264,
+   "end": 29.79
   },
   {
    "scene": "bet",
    "who": "WAITRESS",
    "text": "Don't. You need this job.",
-   "start": 31.12,
-   "end": 33.14
+   "start": 29.97,
+   "end": 31.864
   },
   {
    "scene": "bet",
    "who": "YOU",
    "text": "Deal.",
-   "start": 33.32,
-   "end": 33.94
+   "hit": true,
+   "start": 32.044,
+   "end": 32.539
   },
   {
    "scene": "bet",
    "who": "AVA",
    "text": "Max. You're being a jerk.",
-   "start": 34.12,
-   "end": 36.14
+   "start": 32.719,
+   "end": 34.791
   },
   {
    "scene": "bet",
    "who": "MAX",
    "text": "Relax, Ava. He'll quit by Friday.",
-   "start": 36.32,
-   "end": 38.69
+   "start": 34.971,
+   "end": 38.391
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "Saturday. You spend all 100 dollars at a garage sale. 40 old video games.",
-   "start": 38.99,
-   "end": 44.16
+   "start": 38.691,
+   "end": 43.718
   },
   {
    "scene": "day1",
    "who": "THEO",
    "text": "Bro. You bet your job? Your mom needs that paycheck.",
-   "start": 44.34,
-   "end": 48.11
+   "start": 43.898,
+   "end": 46.879
   },
   {
    "scene": "day1",
    "who": "YOU",
    "text": "Then I can't lose.",
-   "start": 48.29,
-   "end": 49.96
+   "start": 47.059,
+   "end": 48.161
   },
   {
    "scene": "day1",
    "who": "YOU",
    "text": "This one's never been opened.",
-   "start": 50.14,
-   "end": 52.16
+   "start": 48.341,
+   "end": 49.564
   },
   {
    "scene": "sold",
    "who": "NARRATOR",
    "text": "It sells for 640 dollars. The rest bring you to 757.",
-   "start": 52.46,
-   "end": 56.58
+   "hit": true,
+   "start": 49.864,
+   "end": 54.22
   },
   {
    "scene": "monday",
    "who": "NARRATOR",
    "text": "Monday. Someone stops at your locker. Ava.",
-   "start": 56.88,
-   "end": 59.6
+   "start": 54.52,
+   "end": 57.572
   },
   {
    "scene": "monday",
    "who": "AVA",
    "text": "Is it true you made 600 dollars in a weekend?",
-   "start": 59.78,
-   "end": 63.55
+   "start": 57.752,
+   "end": 60.361
   },
   {
    "scene": "monday",
    "who": "YOU",
    "text": "657.",
-   "start": 63.73,
-   "end": 64.35
+   "start": 60.541,
+   "end": 61.769
   },
   {
    "scene": "monday",
    "who": "AVA",
    "text": "Max says you got lucky.",
-   "start": 64.53,
-   "end": 66.55
+   "start": 61.949,
+   "end": 63.761
   },
   {
    "scene": "monday",
    "who": "YOU",
    "text": "Then I'll get lucky 15 more times.",
-   "start": 66.73,
-   "end": 69.45
+   "start": 63.941,
+   "end": 66.321
   },
   {
    "scene": "monday",
    "who": "NARRATOR",
    "text": "She almost smiles. Almost.",
-   "start": 69.63,
-   "end": 71.31
+   "start": 66.501,
+   "end": 69.185
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "Then Max posts the bet. Burger Boy has 29 days. 40,000 views by lunch.",
-   "start": 71.61,
-   "end": 76.77
+   "hit": true,
+   "start": 69.485,
+   "end": 74.876
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "757 dollars. What do I do next? The most liked comment decides.",
-   "start": 76.95,
-   "end": 81.42
+   "start": 75.056,
+   "end": 80.305
   }
  ]
 }
