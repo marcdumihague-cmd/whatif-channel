@@ -1,0 +1,21 @@
+# Packaging: Locked in the Mall Overnight With My Crush (Part 1), Instagram Reel on lion.42875907
+
+Posted by Claude through the Meta API (the lion account's own series; not on misterwhatif).
+File: `video/out/mall1.mp4` (1080x1920). Re-render: `Mall1`.
+
+Research behind it (`research/what-wins-2026-12-03.md`, yt-dlp "this month, sorted by views"; vidIQ has no credits
+until 2026-12-12, so no keyword volumes this time):
+- Title pattern "Trapped/Locked in <place> ... (Part N)": "Trapped In Walmart After Closing 1 Year" 4.78M,
+  "Trapped in a Mall ... (Part 1-25)" 1.30M.
+- "With My Crush" stuck-together stories: "Stuck in a Bunker With Your Crush" 1.34M, "Snowed In With Only ONE BED" 665K.
+- Our own numbers: the series video ($100 Part 1) is our best IG Reel by far (1,517 views in 3 h, 21.4% skip,
+  7 comments): parts + a comment vote work on IG (`research/stats-channel-2026-12-03.md`).
+
+## Caption
+Locked in the mall overnight with my crush 😳🔒 Part 1
+A: hide in a store or B: run for the exit? Most liked comment decides 👇
+#lockedin #crush #animation #storytime #pov #mall #animatedstory #reels
+
+Why: the opening words repeat the hook text (search + the first line shows in the feed), "Part 1" signals a series
+(our $100 result), the A/B line drives comments (the vote), 8 hashtags: niche (#crush #animation #storytime #pov)
+plus the premise (#lockedin #mall).

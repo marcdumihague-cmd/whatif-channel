@@ -1,0 +1,25 @@
+{
+ "title": "Locked in the Mall Overnight With My Crush (Part 1)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"KAI": "kai", "LILY": "lily", "GUARD": "older"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "KAI", "text": "The mall closed 10 minutes ago. And I'm locked inside with my crush.", "say": "The mall closed ten minutes ago. And I'm locked inside... with my crush.", "hit": true},
+  {"scene": "hook", "who": "LILY", "text": "Please tell me you have a phone."},
+  {"scene": "hook", "who": "KAI", "text": "3 percent.", "say": "Three percent."},
+  {"scene": "hook", "who": "LILY", "text": "Amazing. Just amazing."},
+  {"scene": "food", "who": "KAI", "text": "But every store in here is open. And nobody's watching."},
+  {"scene": "food", "who": "LILY", "text": "Wait. Free pizza?"},
+  {"scene": "food", "who": "KAI", "text": "Free everything."},
+  {"scene": "fountain", "who": "LILY", "text": "Look at the fountain. That's like 500 dollars in coins.", "say": "Look at the fountain. That's like five hundred dollars in coins.", "hit": true},
+  {"scene": "fountain", "who": "KAI", "text": "Finders keepers?"},
+  {"scene": "fountain", "who": "LILY", "text": "Those are people's wishes! Okay. One wish."},
+  {"scene": "fountain", "who": "KAI", "text": "What did you wish for?"},
+  {"scene": "fountain", "who": "LILY", "text": "Not telling."},
+  {"scene": "guard", "who": "GUARD", "text": "Who's down there?!", "hit": true},
+  {"scene": "guard", "who": "KAI", "text": "And then she grabbed my hand."},
+  {"scene": "twist", "who": "GUARD", "text": "Camera 4. Two kids by the fountain. And someone right behind them.", "say": "Camera four. Two kids by the fountain. And someone... right behind them.", "hit": true},
+  {"scene": "twist", "who": "LILY", "text": "Behind us?"},
+  {"scene": "end", "who": "KAI", "text": "Hide in a store, or run for the exit? Most liked comment decides. Vote in the comments."}
+ ]
+}

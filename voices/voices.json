@@ -59,5 +59,13 @@
  "rich3": {
   "text": "Oh, come on! You call this a burger? Ha! My dad could buy this whole place tomorrow, and everybody here knows it!",
   "design": "A seventeen year old boy with a confident, loud male voice in a normal teenage male pitch, punchy and energetic, smirking and laughing between words, mocking and dramatic, clearly showing off to a crowd. Emotion: arrogant, amused, loud."
+ },
+ "kai": {
+  "text": "Okay. Okay, don't panic. We are locked inside a giant mall, at night, and honestly? This might be the best night of my life.",
+  "design": "A sixteen year old boy with a natural teenage male voice in a normal pitch, quick and funny, a little nervous but excited, joking under pressure. Emotion: excited, playful, slightly nervous."
+ },
+ "lily": {
+  "text": "Are you serious right now? Three percent? Oh my gosh. Fine. But if we're stuck here, I'm getting free pizza.",
+  "design": "A sixteen year old girl with a clear, warm teenage voice, witty and sarcastic but secretly amused, quick comebacks, a little breathless. Emotion: teasing, sarcastic, playful."
  }
 }

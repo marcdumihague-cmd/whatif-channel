@@ -1,4 +1,4 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { TestScene } from "./TestScene";
 import { Episode, DURATION } from "./ll/Episode";
 import { Episode as OneMinute, DURATION as OM_DURATION } from "./om/Episode";
@@ -40,6 +40,7 @@ import { Short as SoulmateShort, DURATION as SM_DURATION } from "./sm/Short";
 import { Short as Hundred1, DURATION as H1_DURATION } from "./h1/Short";
 import { Short as LaughShort, DURATION as LF_DURATION } from "./lf/Short";
 import { Short as ThoughtsShort, DURATION as TH_DURATION } from "./th/Short";
+import { Short as Mall1Short, DURATION as ML_DURATION, Avatar as LockedAvatar } from "./ml/Short";
 import timeline from "../public/test-scene/timeline.json";
 
 export const FPS = 30;
@@ -89,5 +90,7 @@ export const Root = () => (
     <Composition id="Hundred1" component={Hundred1} durationInFrames={Math.ceil(H1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="LaughShort" component={LaughShort} durationInFrames={Math.ceil(LF_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="ThoughtsShort" component={ThoughtsShort} durationInFrames={Math.ceil(TH_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Mall1" component={Mall1Short} durationInFrames={Math.ceil(ML_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Still id="LockedAvatar" component={LockedAvatar} width={1080} height={1080} />
   </>
 );
