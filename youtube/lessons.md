@@ -349,3 +349,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   for any number the listener must hear exactly. (user, 2026-12-03)
 - **Posting rule changed** (user, 2026-12-03): Claude may post Trial Reels on the experiment Instagram account
   (lion.42875907) by itself and report back; all other posting stays with the user.
+- **Trial Reels need followers**: the API refused a Trial Reel on the 0-follower lion account ("does not meet the
+  trial reel follower requirement"). User OK'd normal Reels there until it qualifies. Meta's upload host
+  (rupload.facebook.com) wants "Authorization: OAuth <token>"; a Bearer token there fails with
+  "ProcessingFailedError". (2026-12-03)
