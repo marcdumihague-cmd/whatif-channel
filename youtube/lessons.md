@@ -357,3 +357,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   and features" list: instagram_manage_insights only appeared after it was added to the configuration and a new
   token was generated. These tokens start with EAA and work on graph.facebook.com (not graph.instagram.com).
   (2026-12-03)
+- **Instagram posting works through a public video URL**: a ~10 MB copy (crf 26) pushed to the repo's `media`
+  branch, raw.githubusercontent.com link as `video_url`; Instagram accepted it even with an octet-stream type.
+  First Reel posted 2026-12-03 (laugh). `scripts/ig-post.sh` does it end to end.

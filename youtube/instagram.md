@@ -30,4 +30,4 @@ Token permissions: instagram_basic, instagram_content_publish, instagram_manage_
 + instagram_manage_insights (added 2026-12-03 via the Unified-login configuration; stats work). Publishing limit: 100 posts / 24 h. Token lasts ~60 days
 (made 2026-12-03, renew by ~2027-01-30).
 Check: `curl -s "https://graph.facebook.com/v23.0/17841432027796042?fields=username,media_count,followers_count"`
-Posting a Reel needs the video at a public URL (video_url) or a resumable upload to rupload.facebook.com.
+Posting: `scripts/ig-post.sh <video> <name> "<caption>"` (public copy on the `media` branch, then video_url). Log: `youtube/instagram-posts.md`.

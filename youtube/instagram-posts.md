@@ -1,0 +1,7 @@
+# Reels posted by Claude to lion.42875907 (experiment account)
+
+Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=views,reach,ig_reels_avg_watch_time,ig_reels_video_view_total_time,likes,comments,shares,saved"`
+
+| Date (UTC) | Name | Media id | Link |
+|---|---|---|---|
+| 2026-12-03 | laugh | 18226301944351990 | https://www.instagram.com/reel/Dgf6Wvrtsp3/ |
