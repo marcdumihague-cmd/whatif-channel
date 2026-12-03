@@ -1,5 +1,5 @@
 {
- "duration": 104.563,
+ "duration": 104.94,
  "lines": [
   {
    "scene": "hook",
@@ -115,144 +115,147 @@
    "who": "YOU",
    "text": "Good, Mom. Really good.",
    "start": 40.759,
-   "end": 42.425
+   "end": 42.424
   },
   {
    "scene": "home",
    "who": "NARRATOR",
    "text": "On the fridge: rent. 1,400 dollars. Your paycheck covers half.",
    "hit": true,
-   "start": 42.605,
-   "end": 47.192
+   "start": 42.604,
+   "end": 47.172
   },
   {
    "scene": "home",
    "who": "MOM",
    "text": "Whatever happens, we'll figure it out. Okay?",
-   "start": 47.372,
-   "end": 50.28
+   "start": 47.352,
+   "end": 50.243
   },
   {
    "scene": "home",
    "who": "YOU",
    "text": "Okay.",
-   "start": 50.46,
-   "end": 51.112
+   "start": 50.423,
+   "end": 51.071
   },
   {
    "scene": "home",
    "who": "NARRATOR",
    "text": "You look at Max's 100 dollars. Losing is not an option.",
    "hit": true,
-   "start": 51.292,
-   "end": 55.438
+   "start": 51.251,
+   "end": 55.359
   },
   {
    "scene": "day1",
    "who": "NARRATOR",
    "text": "Saturday. You spend all 100 dollars at a garage sale. 40 old video games.",
-   "start": 55.738,
-   "end": 60.765
+   "start": 55.659,
+   "end": 60.687
   },
   {
    "scene": "day1",
    "who": "THEO",
    "text": "Bro. You bet your job? Your mom needs that paycheck.",
-   "start": 60.945,
-   "end": 63.889
+   "start": 60.867,
+   "end": 63.811
   },
   {
    "scene": "day1",
    "who": "YOU",
    "text": "Then I can't lose.",
-   "start": 64.069,
-   "end": 65.172
+   "start": 63.991,
+   "end": 65.093
   },
   {
    "scene": "day1",
    "who": "YOU",
    "text": "This one's never been opened.",
-   "start": 65.352,
-   "end": 66.575
+   "start": 65.273,
+   "end": 66.496
   },
   {
    "scene": "sold",
    "who": "NARRATOR",
    "text": "It sells for 640 dollars. The rest bring you to 757.",
    "hit": true,
-   "start": 66.875,
-   "end": 71.231
+   "say": "It sells for 640 dollars. The rest bring you to seven hundred fifty-seven.",
+   "start": 66.796,
+   "end": 71.373
   },
   {
    "scene": "monday",
    "who": "NARRATOR",
    "text": "Monday. A girl you've never really talked to stops at your locker. Ava.",
-   "start": 71.531,
-   "end": 76.22
+   "start": 71.673,
+   "end": 76.362
   },
   {
    "scene": "monday",
    "who": "AVA",
    "text": "I saw the video. You stood up to Max?",
-   "start": 76.4,
-   "end": 78.814
+   "start": 76.542,
+   "end": 78.956
   },
   {
    "scene": "monday",
    "who": "YOU",
-   "text": "Somebody had to.",
-   "start": 78.994,
-   "end": 79.976
+   "text": "Somebody had to do it.",
+   "say": "Somebody had to do it.",
+   "start": 79.136,
+   "end": 80.589
   },
   {
    "scene": "monday",
    "who": "AVA",
    "text": "And now you're selling junk online?",
-   "start": 80.156,
-   "end": 82.112
+   "start": 80.769,
+   "end": 82.724
   },
   {
    "scene": "monday",
    "who": "YOU",
    "text": "657 dollars this weekend.",
-   "start": 82.292,
-   "end": 84.828
+   "start": 82.904,
+   "end": 85.44
   },
   {
    "scene": "monday",
    "who": "AVA",
    "text": "Max says you got lucky.",
-   "start": 85.008,
-   "end": 86.819
+   "start": 85.62,
+   "end": 87.431
   },
   {
    "scene": "monday",
    "who": "YOU",
    "text": "Then I'll get lucky 15 more times.",
-   "start": 86.999,
-   "end": 89.379
+   "start": 87.611,
+   "end": 89.991
   },
   {
    "scene": "monday",
    "who": "NARRATOR",
    "text": "She almost smiles. Almost.",
-   "start": 89.559,
-   "end": 92.243
+   "start": 90.171,
+   "end": 92.855
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "Then Max posts the bet. Burger Boy has 29 days. 40,000 views by lunch.",
    "hit": true,
-   "start": 92.543,
-   "end": 97.935
+   "start": 93.155,
+   "end": 98.547
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "757 dollars. What do I do next? The most liked comment decides.",
-   "start": 98.115,
-   "end": 103.363
+   "say": "Seven hundred fifty-seven dollars. What do I do next? The most liked comment decides.",
+   "start": 98.727,
+   "end": 103.74
   }
  ]
 }

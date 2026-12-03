@@ -40,3 +40,4 @@ Screenshots stay out of the repo; this is our reading of them.
 **Update (user, later on 2026-12-03):** the laugh Short reached ~800 views on YouTube and 230 on TikTok (still
 growing on both). With Instagram at 1.4K it is on track to be our best overall. TikTok keeps growing slowly after a
 weak first hours: judge TikTok after a few days too.
+**Update 2:** laugh Short at 1.1K on YouTube and 260 on TikTok (+ ~1.4K Instagram) = ~2.8K total, our best Short so far.
