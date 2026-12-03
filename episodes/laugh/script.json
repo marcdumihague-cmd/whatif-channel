@@ -1,0 +1,131 @@
+{
+ "title": "What If You Made $1,000 Every Time Your Crush Laughed?",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "AVA": "roommate"
+ },
+ "facts": [
+  {
+   "claim": "People laugh about 30 times more with others than alone (Robert Provine)",
+   "source": "research/fact-checks.md"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Your crush just laughed at you. You just made 1,000 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "THEO",
+   "text": "Bro. Your phone."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Every time Ava laughs, 1,000 dollars hits your account."
+  },
+  {
+   "scene": "hook",
+   "who": "THEO",
+   "text": "Then make her laugh again!"
+  },
+  {
+   "scene": "try",
+   "who": "YOU",
+   "text": "Hey Ava. Knock knock."
+  },
+  {
+   "scene": "try",
+   "who": "AVA",
+   "text": "No."
+  },
+  {
+   "scene": "try",
+   "who": "NARRATOR",
+   "text": "You juggle. You do voices. You wear a fake mustache to chemistry."
+  },
+  {
+   "scene": "try",
+   "who": "AVA",
+   "text": "Are you okay?"
+  },
+  {
+   "scene": "try",
+   "who": "NARRATOR",
+   "text": "Zero dollars."
+  },
+  {
+   "scene": "fail",
+   "who": "NARRATOR",
+   "text": "Then you walk into a door."
+  },
+  {
+   "scene": "fail",
+   "who": "NARRATOR",
+   "text": "1,000 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "fail",
+   "who": "THEO",
+   "text": "Bro. She only laughs when you fail."
+  },
+  {
+   "scene": "week",
+   "who": "NARRATOR",
+   "text": "So you fail on purpose. Every day."
+  },
+  {
+   "scene": "week",
+   "who": "NARRATOR",
+   "text": "Banana peel. Wet floor. Lunch tray. 47,000 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "week",
+   "who": "THEO",
+   "text": "Everyone thinks you're a clown now."
+  },
+  {
+   "scene": "week",
+   "who": "YOU",
+   "text": "A rich clown."
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "You know you don't have to fall for me to laugh, right?"
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Then why do you laugh?"
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "Because you're cute. Idiot.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Her phone buzzes. Every time you smile, she gets 1,000 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Would you fall on purpose for 1,000 dollars? Tell me in the comments."
+  }
+ ]
+}

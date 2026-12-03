@@ -1,0 +1,153 @@
+{
+ "duration": 57.38,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Your crush just laughed at you. You just made 1,000 dollars.",
+   "start": 0.0,
+   "end": 4.12
+  },
+  {
+   "scene": "hook",
+   "who": "THEO",
+   "text": "Bro. Your phone.",
+   "start": 4.3,
+   "end": 5.62
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Every time Ava laughs, 1,000 dollars hits your account.",
+   "start": 5.8,
+   "end": 9.22
+  },
+  {
+   "scene": "hook",
+   "who": "THEO",
+   "text": "Then make her laugh again!",
+   "start": 9.4,
+   "end": 11.42
+  },
+  {
+   "scene": "try",
+   "who": "YOU",
+   "text": "Hey Ava. Knock knock.",
+   "start": 11.72,
+   "end": 13.39
+  },
+  {
+   "scene": "try",
+   "who": "AVA",
+   "text": "No.",
+   "start": 13.57,
+   "end": 14.19
+  },
+  {
+   "scene": "try",
+   "who": "NARRATOR",
+   "text": "You juggle. You do voices. You wear a fake mustache to chemistry.",
+   "start": 14.37,
+   "end": 18.84
+  },
+  {
+   "scene": "try",
+   "who": "AVA",
+   "text": "Are you okay?",
+   "start": 19.02,
+   "end": 20.35
+  },
+  {
+   "scene": "try",
+   "who": "NARRATOR",
+   "text": "Zero dollars.",
+   "start": 20.53,
+   "end": 21.5
+  },
+  {
+   "scene": "fail",
+   "who": "NARRATOR",
+   "text": "Then you walk into a door.",
+   "start": 21.8,
+   "end": 24.17
+  },
+  {
+   "scene": "fail",
+   "who": "NARRATOR",
+   "text": "1,000 dollars.",
+   "start": 24.35,
+   "end": 25.32
+  },
+  {
+   "scene": "fail",
+   "who": "THEO",
+   "text": "Bro. She only laughs when you fail.",
+   "start": 25.5,
+   "end": 28.22
+  },
+  {
+   "scene": "week",
+   "who": "NARRATOR",
+   "text": "So you fail on purpose. Every day.",
+   "start": 28.52,
+   "end": 31.24
+  },
+  {
+   "scene": "week",
+   "who": "NARRATOR",
+   "text": "Banana peel. Wet floor. Lunch tray. 47,000 dollars.",
+   "start": 31.42,
+   "end": 34.49
+  },
+  {
+   "scene": "week",
+   "who": "THEO",
+   "text": "Everyone thinks you're a clown now.",
+   "start": 34.67,
+   "end": 37.04
+  },
+  {
+   "scene": "week",
+   "who": "YOU",
+   "text": "A rich clown.",
+   "start": 37.22,
+   "end": 38.54
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "You know you don't have to fall for me to laugh, right?",
+   "start": 38.84,
+   "end": 43.31
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Then why do you laugh?",
+   "start": 43.49,
+   "end": 45.51
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "Because you're cute. Idiot.",
+   "start": 45.69,
+   "end": 47.36
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Her phone buzzes. Every time you smile, she gets 1,000 dollars.",
+   "start": 47.54,
+   "end": 51.66
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Would you fall on purpose for 1,000 dollars? Tell me in the comments.",
+   "start": 51.96,
+   "end": 56.78
+  }
+ ]
+}

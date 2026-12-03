@@ -94,3 +94,9 @@ Each fact in `episodes/dreams/script.json`, checked before writing:
 | Claim | Verdict | Source |
 |---|---|---|
 | A sealed Super Mario 64 sold for $1.56 million (Heritage Auctions, July 2021), a record at the time | True (9.8 A++ Wata grade; beat a Zelda copy sold 2 days earlier for ~$870K) | [NPR](https://www.npr.org/2021/07/14/1016037499/super-mario-64-video-game-auction-million-dollars), [Rolling Stone](https://www.rollingstone.com/culture/rs-gaming/super-mario-64-auction-record-1195538/), [Guinness](https://guinnessworldrecords.com/news/2021/7/super-mario-64-game-fetches-1-5m-at-auction-breaking-record-667309) |
+
+## Short: crush laugh (2026-12-03)
+
+| Claim | Verdict | Source |
+|---|---|---|
+| People laugh about 30 times more with others than alone | True (Robert Provine; excludes media/laugh tracks) | [Psychology Today (Provine)](https://www.psychologytoday.com/us/articles/200011/the-science-of-laughter), [APA Monitor](https://www.apa.org/monitor/jun06/laughing), [Discover](https://discovermagazine.com/mind/whats-so-friggin-funny) |
