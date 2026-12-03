@@ -301,3 +301,5 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **Give a Short 2-3 days before judging it on YouTube** (user, 2026-12-03): the crush-laugh Short looked weak on
   YouTube at first, then started taking off. YouTube Shorts often tests a video in small batches before pushing it.
   Judge each platform after ~48-72 h, not on day one. The first-frame and scene-change rules still stand.
+- **Compare skip rates at the same age** (user data, 2026-12-03): the laugh Short's Instagram skip rate went 19% -> 31%
+  as it reached colder viewers. Record each video's numbers at ~24 h and ~72 h; colder audiences judge frame 1 hardest.

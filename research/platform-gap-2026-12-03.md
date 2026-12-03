@@ -42,3 +42,9 @@ metricool.com/short-video-report, dev.to/stklen/reels-vs-tiktok-vs-shorts-comple
 
 **Update (same day):** the user reports the YouTube version started taking off after a slow start. The
 YouTube gap was partly timing; judge Shorts after ~48-72 h. The rules above are still kept as improvements.
+
+**Data point (user, 2026-12-03):** Instagram skip rate for the laugh Short rose from 19% to 31% as it spread.
+Likely read: the first viewers are the most interested (followers, people Instagram is surest about); as a Reel
+reaches colder audiences, more of them swipe in the first 3 s. Colder audiences decide on the first picture, which
+is exactly the weak spot (the premise not visible in frame 1). Track skip rate per video at the same age (e.g. 24 h
+and 72 h) so videos are compared fairly.
