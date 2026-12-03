@@ -4,7 +4,7 @@ Research: `research/series-hundred-2026-12-02.md` ("$X into $Y" flip challenges 
 series with "(Part 1)" in the title), `research/short-soulmate-2026-12-02.md` (multi-part POV stories).
 No vidIQ credits (0 until 2026-12-12): no search-volume number.
 
-File: `video/out/hundred1-new.mp4` (clearer restaurant; replaces `hundred1-short.mp4`) (1080x1920, 1:21). Pure-dialogue opening. The voice check flagged no lines. Max's voice is the new `rich` voice: listen to his lines. Series plan and vote log: `youtube/crush-series.md`.
+File: `video/out/hundred1-new.mp4` (clearer restaurant; replaces `hundred1-short.mp4`) (1080x1920, 1:23). Text hook, Max+waitress then you step in, Ava sees the video, new Max voice (rich3). The voice check flagged no lines. Max's voice is the new `rich` voice: listen to his lines. Series plan and vote log: `youtube/crush-series.md`.
 
 ## YouTube Shorts
 
