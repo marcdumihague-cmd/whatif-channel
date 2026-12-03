@@ -31,6 +31,7 @@ Everything gathered for the channel. Conclusions live in `youtube/viral-notes.md
 | `platform-gap-2026-12-03.md` | Why the laugh Short works on Instagram but not TikTok/YouTube; first-frame and scene-change rules |
 | `stats-laugh-2026-12-03.md` | Our own IG/TikTok/YouTube numbers for the laugh Short: TikTok loses at 0:01, IG cliff at the end card, 0 comments |
 | `stats-channel-2026-12-03.md` | All our numbers so far: standalone Shorts beat teasers 5-15x; TikTok loses at 0:01; IG end-card cliff; long video 1 view |
+| `what-wins-2026-12-03.md` | What wins now ("What Would You Do?" POV series, "My Crush" Shorts), hook patterns, 5 fresh hooks |
 | `voice-takes-dreams.md` | Acted-take results: speaker similarity and word match for every take, which were kept |
 
 
