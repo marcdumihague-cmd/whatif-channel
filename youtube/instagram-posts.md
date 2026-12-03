@@ -4,4 +4,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 
 | Date (UTC) | Name | Media id | Link |
 |---|---|---|---|
-| 2026-12-03 | laugh | 18226301944351990 | https://www.instagram.com/reel/Dgf6Wvrtsp3/ |
+| 2026-12-03 | laugh (DUPLICATE of misterwhatif, to be deleted by the user) | 18226301944351990 | https://www.instagram.com/reel/Dgf6Wvrtsp3/ |

@@ -365,3 +365,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   crush introduced slowly, a public bet, a running money number, and "the most liked comment decides". Keep this
   recipe for every part.
 - **Series parts say "You guys voted for ___" and end with "Vote in the comments"** (user, 2026-12-03).
+- **No duplicates across accounts** (user, 2026-12-03): the lion account is a separate channel with its own series;
+  never post a video there that is on misterwhatif. The laugh Reel posted there by mistake must come down (the API
+  cannot delete media; the user deletes it in the app).
