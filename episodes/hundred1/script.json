@@ -154,7 +154,8 @@
    "scene": "sold",
    "who": "NARRATOR",
    "text": "It sells for 640 dollars. The rest bring you to 757.",
-   "hit": true
+   "hit": true,
+   "say": "It sells for 640 dollars. The rest bring you to seven hundred fifty-seven."
   },
   {
    "scene": "monday",
@@ -169,7 +170,8 @@
   {
    "scene": "monday",
    "who": "YOU",
-   "text": "Somebody had to."
+   "text": "Somebody had to do it.",
+   "say": "Somebody had to do it."
   },
   {
    "scene": "monday",
@@ -205,7 +207,8 @@
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "757 dollars. What do I do next? The most liked comment decides."
+   "text": "757 dollars. What do I do next? The most liked comment decides.",
+   "say": "Seven hundred fifty-seven dollars. What do I do next? The most liked comment decides."
   }
  ]
 }

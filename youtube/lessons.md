@@ -343,3 +343,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   making money, so the "$10,000 or else" didn't land. Added "That night": mom asleep at the kitchen table in her work
   uniform, the rent notice on the fridge ($1,400, your paycheck covers half), you lie that work was good, mom says
   "we'll figure it out", you stare at Max's $100. Show what losing would cost a person we care about.
+- **Don't end a voiced line on a weak short word** ("Somebody had to." lost its last "to"): the voice model can clip
+  the final word. End lines on a strong word ("Somebody had to do it."). (user, 2026-12-03)
+- **Big numbers need a spelled-out `say`**: the voice read "757" oddly; use `say` with "seven hundred fifty-seven"
+  for any number the listener must hear exactly. (user, 2026-12-03)
