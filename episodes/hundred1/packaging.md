@@ -14,7 +14,7 @@ Others scored: "Turning $100 Into $10,000 to Prove Him Wrong (Part 1)" 94 (cut o
 $100 Into $10,000 (Part 1)" 94, "He Said I'd Stay Broke. $100 → $10,000 (Part 1)" 94.
 
 Description:
-> I told the richest kid in school to shut up. In front of everyone. So he bet me $100 I can't make $10,000 by prom. If I win, I get his car. If I lose, his dad gets me fired.
+> The richest kid in school yelled at a waitress on her first day. I told him to leave her alone. So he bet me $100 I can't make $10,000 by prom. If I win, I get his car. If I lose, his dad gets me fired. And my mom needs that paycheck.
 > The most liked comment decides what I do next. 👇
 > A sealed Super Mario 64 sold for $1.56 million at Heritage Auctions in 2021.
 > #shorts #whatif #money #animation
