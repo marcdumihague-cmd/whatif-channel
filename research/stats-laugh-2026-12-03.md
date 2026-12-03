@@ -1,0 +1,34 @@
+# Stats: "What If Every Laugh From Your Crush Paid $1,000?" (user screenshots, ~2 h after posting, 2026-12-03)
+
+Our own channel's numbers (screenshots stay out of the repo; only our reading is kept).
+
+| | Instagram | TikTok | YouTube Shorts |
+|---|---|---|---|
+| Views | 1,401 (1,180 viewers), far above "your typical reel" | 151 | 545 (took off ~1 h in) |
+| Avg watch | 21 s of 54 s (~39%) | 11.7 s (22%) | retention not processed yet (up to 2 days) |
+| Early loss | skip rate 31.6% (marked "Lower" = better than our usual) | "most viewers stopped watching at 0:01"; curve falls to ~35% within ~3 s | - |
+| Full watch | - | 5.26% | - |
+| Engagement | 14 likes, 0 comments, 0 shares, 1 save, 1 repost (save/repost "Higher", likes "Lower") | 3 likes, 0 comments, 0 shares | - |
+| Source | Reels tab 94% | For You 94% | - |
+
+## Reading
+
+1. **The first second loses TikTok.** TikTok shows it to For You viewers (94%), and most leave at 0:01, before the
+   premise is visible. The first frame is two boys standing (Ava at the edge, counter at $0). Confirms the
+   frame-1 rule in `platform-gap-2026-12-03.md`.
+2. **The middle works.** On Instagram the curve falls to ~55% in the first ~6 s, then stays almost flat at ~40-45%
+   for ~40 seconds: people who get past the hook watch the whole story.
+3. **The end card throws viewers away.** Instagram's curve drops off a cliff at ~0:50, exactly when the story ends and
+   the 3-4 s question card starts. Viewers leave before the question; it also kills any loop.
+4. **No comments anywhere** (0 / 0). The question "Would you fall on purpose for $1,000?" is on a dead end card
+   after the story, so few people see it, and it isn't an easy one-word answer.
+5. **Cover**: Instagram's cover is the opening frame (two boys, $0). A cover with Ava laughing + "+$1,000" would show
+   the premise in the grid and in Explore.
+
+## Changes for every Short from now on
+
+- Frame 1 = the payoff image already happening (crush + money + big text + motion). Test it in a 1-second still.
+- No separate end card: the last line (the question) plays over the final story image, 1-1.5 s, then the video ends
+  on a frame that loops into frame 1.
+- The comment question is a two-option, one-word answer, on screen during the twist ("Ava or the $47,000?").
+- Pick a cover frame with the crush + the money for each platform.

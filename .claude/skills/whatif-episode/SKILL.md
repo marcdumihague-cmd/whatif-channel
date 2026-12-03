@@ -265,6 +265,10 @@ says in one line that the full video is on the channel. (The old "cold open + pr
 3. **Vertical 9:16, full screen** (user rules 2026-11-30, 2026-12-02): 1080x1920, the picture fills the WHOLE screen
    top to bottom, counter and captions laid over it; no blank, dark or blurred bands; never a 16:9 window. `VShell`/`VFrame` from `video/src/v2/vertical.tsx`, `shortkit.tsx` (top counter, big
    numbers, cards). One number climbing on screen, a new picture every 1-2 s, captions word by word.
+3b. **No separate end card** (user stats 2026-12-03): Instagram lost viewers in a cliff the moment the end card
+   started. The closing question plays over the last story image for 1-1.5 s and the last frame loops into frame 1.
+   The comment question is two options with one-word answers, shown during the twist. Pick a cover frame with the
+   crush + the money.
 4. **It ends by saying the full video is on the channel** (user rule, 2026-11-30): after the payoff and the
    question, a short spoken line + end card, "Full video on my YouTube channel." Say only that it exists, never
    what it is about or what happens in it. "Link in bio" goes in the TikTok/Instagram captions, not the video,

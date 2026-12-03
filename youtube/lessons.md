@@ -303,3 +303,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   Judge each platform after ~48-72 h, not on day one. The first-frame and scene-change rules still stand.
 - **Compare skip rates at the same age** (user data, 2026-12-03): the laugh Short's Instagram skip rate went 19% -> 31%
   as it reached colder viewers. Record each video's numbers at ~24 h and ~72 h; colder audiences judge frame 1 hardest.
+- **Stats of the laugh Short** (user screenshots, 2026-12-03, `research/stats-laugh-2026-12-03.md`): TikTok viewers
+  mostly left at 0:01 (22% avg watched, 5% full); Instagram held ~40-45% flat through the story, then fell off a
+  cliff at the end card; 0 comments on both. Do: payoff image in frame 1; no separate end card (the question plays
+  over the last story image, short, looping to frame 1); a two-option one-word question during the twist; a cover
+  frame showing the crush + the money. (user data, 2026-12-03)
