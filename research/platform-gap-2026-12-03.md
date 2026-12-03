@@ -39,3 +39,6 @@ first second, before the sentence lands. Our first frame has to be the payoff im
 Sources: socialinsider.io/blog/tiktok-vs-reels-vs-shorts, measure.studio/blog/tiktok-vs-reels-vs-shorts,
 kapwing.com/resources/short-form-video-statistics-tiktok-reels-and-shorts-by-the-numbers-in-2026,
 metricool.com/short-video-report, dev.to/stklen/reels-vs-tiktok-vs-shorts-complete-algorithm-comparison-2234
+
+**Update (same day):** the user reports the YouTube version started taking off after a slow start. The
+YouTube gap was partly timing; judge Shorts after ~48-72 h. The rules above are still kept as improvements.

@@ -298,3 +298,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   one hallway. From now on: frame 1 is the payoff image already happening (crush + money + big text + motion), a new
   location every ~6-8 s (never one set for more than ~10 s), and each beat a different visual idea. Details:
   `research/platform-gap-2026-12-03.md`. (user + us, 2026-12-03)
+- **Give a Short 2-3 days before judging it on YouTube** (user, 2026-12-03): the crush-laugh Short looked weak on
+  YouTube at first, then started taking off. YouTube Shorts often tests a video in small batches before pushing it.
+  Judge each platform after ~48-72 h, not on day one. The first-frame and scene-change rules still stand.
