@@ -1,0 +1,125 @@
+{
+ "duration": 52.77,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You can hear your crush's thoughts. Every thought pays you 100 dollars.",
+   "start": 0.0,
+   "end": 4.47
+  },
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "Nice shoes.",
+   "start": 4.65,
+   "end": 5.62
+  },
+  {
+   "scene": "hook",
+   "who": "AVATHINK",
+   "text": "Those shoes are hideous.",
+   "start": 5.8,
+   "end": 7.47
+  },
+  {
+   "scene": "hook",
+   "who": "THEO",
+   "text": "Bro. Why do you keep getting money?",
+   "start": 7.65,
+   "end": 10.37
+  },
+  {
+   "scene": "lunch",
+   "who": "AVATHINK",
+   "text": "Is this cheese? I should text my mom. Why is Kyle so loud?",
+   "start": 10.67,
+   "end": 15.49
+  },
+  {
+   "scene": "lunch",
+   "who": "NARRATOR",
+   "text": "She thinks a lot. By lunch, 2,300 dollars.",
+   "start": 15.67,
+   "end": 18.74
+  },
+  {
+   "scene": "library",
+   "who": "NARRATOR",
+   "text": "So you follow her to the library. 40 thoughts an hour.",
+   "start": 19.04,
+   "end": 23.16
+  },
+  {
+   "scene": "library",
+   "who": "AVATHINK",
+   "text": "Chapter 4. Chapter 4. Why is it so long?",
+   "start": 23.34,
+   "end": 26.76
+  },
+  {
+   "scene": "library",
+   "who": "NARRATOR",
+   "text": "By Friday, 9,600 dollars.",
+   "start": 26.94,
+   "end": 28.61
+  },
+  {
+   "scene": "freeze",
+   "who": "NARRATOR",
+   "text": "Then you finally walk up to talk to her.",
+   "start": 28.91,
+   "end": 32.33
+  },
+  {
+   "scene": "freeze",
+   "who": "NARRATOR",
+   "text": "Her thoughts stop. Silence. 0 dollars.",
+   "start": 32.51,
+   "end": 34.88
+  },
+  {
+   "scene": "freeze",
+   "who": "THEO",
+   "text": "Bro. Her brain freezes when she sees you.",
+   "start": 35.06,
+   "end": 38.13
+  },
+  {
+   "scene": "freeze",
+   "who": "YOU",
+   "text": "Is that bad?",
+   "start": 38.31,
+   "end": 39.63
+  },
+  {
+   "scene": "freeze",
+   "who": "THEO",
+   "text": "That's the best news you've ever had.",
+   "start": 39.81,
+   "end": 42.53
+  },
+  {
+   "scene": "twist",
+   "who": "AVATHINK",
+   "text": "Okay. He's cute. Don't stare.",
+   "start": 42.83,
+   "end": 44.85
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "Wait. Did you just hear that?",
+   "start": 45.03,
+   "end": 47.4
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Tell her the truth, or keep the money? Vote in the comments.",
+   "start": 47.7,
+   "end": 52.17
+  }
+ ]
+}

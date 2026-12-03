@@ -1,0 +1,107 @@
+{
+ "title": "What If Your Crush's Thoughts Paid You $100?",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "AVA": "roommate",
+  "AVATHINK": "roommate"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You can hear your crush's thoughts. Every thought pays you 100 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "Nice shoes."
+  },
+  {
+   "scene": "hook",
+   "who": "AVATHINK",
+   "text": "Those shoes are hideous."
+  },
+  {
+   "scene": "hook",
+   "who": "THEO",
+   "text": "Bro. Why do you keep getting money?"
+  },
+  {
+   "scene": "lunch",
+   "who": "AVATHINK",
+   "text": "Is this cheese? I should text my mom. Why is Kyle so loud?"
+  },
+  {
+   "scene": "lunch",
+   "who": "NARRATOR",
+   "text": "She thinks a lot. By lunch, 2,300 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "library",
+   "who": "NARRATOR",
+   "text": "So you follow her to the library. 40 thoughts an hour."
+  },
+  {
+   "scene": "library",
+   "who": "AVATHINK",
+   "text": "Chapter 4. Chapter 4. Why is it so long?"
+  },
+  {
+   "scene": "library",
+   "who": "NARRATOR",
+   "text": "By Friday, 9,600 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "freeze",
+   "who": "NARRATOR",
+   "text": "Then you finally walk up to talk to her."
+  },
+  {
+   "scene": "freeze",
+   "who": "NARRATOR",
+   "text": "Her thoughts stop. Silence. 0 dollars."
+  },
+  {
+   "scene": "freeze",
+   "who": "THEO",
+   "text": "Bro. Her brain freezes when she sees you."
+  },
+  {
+   "scene": "freeze",
+   "who": "YOU",
+   "text": "Is that bad?"
+  },
+  {
+   "scene": "freeze",
+   "who": "THEO",
+   "text": "That's the best news you've ever had."
+  },
+  {
+   "scene": "twist",
+   "who": "AVATHINK",
+   "text": "Okay. He's cute. Don't stare.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "Wait. Did you just hear that?",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Tell her the truth, or keep the money? Vote in the comments."
+  }
+ ]
+}
