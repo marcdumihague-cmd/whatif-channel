@@ -353,3 +353,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   trial reel follower requirement"). User OK'd normal Reels there until it qualifies. Meta's upload host
   (rupload.facebook.com) wants "Authorization: OAuth <token>"; a Bearer token there fails with
   "ProcessingFailedError". (2026-12-03)
+- **Meta Unified-login tokens take their permissions from the login configuration**, not from the "Permissions
+  and features" list: instagram_manage_insights only appeared after it was added to the configuration and a new
+  token was generated. These tokens start with EAA and work on graph.facebook.com (not graph.instagram.com).
+  (2026-12-03)

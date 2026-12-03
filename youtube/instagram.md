@@ -27,7 +27,7 @@ Meta app "What If Poster" (Instagram API, Unified login, business portfolio "cie
 Facebook-login token) is a network secret for graph.facebook.com on the whatif-channel environment; never in
 the repo or chat. Instagram account: lion.42875907, IG user id 17841432027796042 (0 followers, 0 posts at connect).
 Token permissions: instagram_basic, instagram_content_publish, instagram_manage_comments, instagram_manage_messages
-(no instagram_manage_insights yet: stats need it). Publishing limit: 100 posts / 24 h. Token lasts ~60 days
++ instagram_manage_insights (added 2026-12-03 via the Unified-login configuration; stats work). Publishing limit: 100 posts / 24 h. Token lasts ~60 days
 (made 2026-12-03, renew by ~2027-01-30).
 Check: `curl -s "https://graph.facebook.com/v23.0/17841432027796042?fields=username,media_count,followers_count"`
 Posting a Reel needs the video at a public URL (video_url) or a resumable upload to rupload.facebook.com.
