@@ -41,6 +41,12 @@ Art style: the test scene uses "cartoon with outlines" (the user's earlier pick)
 use a softer flat look (muted palette, no outlines, glows, bokeh). Ask the user before the first
 episode which to keep; the motion rules above apply to both.
 
+## Every line plays over action (the user's rule, 2026-12-03)
+
+Never characters standing and blinking while the narrator talks. Each narrated line is shown as something happening
+(a chase, a build, a fail, a reaction); background characters act (eat, film, whisper, turn); props move. No action
+to show = cut the line or make it dialogue.
+
 ## Sound effects (the user's rule, 2026-11-12)
 
 No high-pitched, piercing or buzzy sounds: no alarms or sirens, no square-wave engines, no glassy

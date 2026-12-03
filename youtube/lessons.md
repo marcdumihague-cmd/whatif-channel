@@ -284,3 +284,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   and why he challenges you (a public moment that hurts his ego), make the stakes relatable (you need the job), put
   it in front of a crowd, make it tense. Characters are developed across parts so viewers feel they're steering it.
   The crush gets closer gradually for her own reasons; together around halfway, helping you to the end.
+- **The graphics themselves must entertain (user rule, 2026-12-03): characters never stand there blinking while the
+  narrator explains.** Every narrated line plays over an action you can see (someone doing, chasing, building,
+  failing, reacting), background people do things (eat, film, talk, turn), props move, the camera moves. If a line
+  has no action to show, cut the line or turn it into dialogue. (user, 2026-12-03)
