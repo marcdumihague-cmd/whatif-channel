@@ -41,3 +41,11 @@ Screenshots stay out of the repo; this is our reading of them.
 growing on both). With Instagram at 1.4K it is on track to be our best overall. TikTok keeps growing slowly after a
 weak first hours: judge TikTok after a few days too.
 **Update 2:** laugh Short at 1.1K on YouTube and 260 on TikTok (+ ~1.4K Instagram) = ~2.8K total, our best Short so far.
+
+## $100 series Part 1 on Instagram (main account, user screenshots, ~3 h after posting, 2026-12-03)
+
+1,517 views (1,122 viewers) in ~3 h, far above "your typical reel"; avg watch 35 s of 1:44; skip rate 21.4% (lower =
+better than usual); 38 likes (3.2%, higher), 7 comments (0.6%, higher; our first real comments, from the vote ask),
+2 saves, 3 follows. Retention: falls to ~50% by ~15 s, then a long flat ~35-40% line to the end, small drop on the
+final card. Read: the text hook + pure-dialogue opening + stakes scene work; the comment-vote ending gets comments.
+The first ~15 s is still where half the viewers go.

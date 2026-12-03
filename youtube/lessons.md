@@ -360,3 +360,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **Instagram posting works through a public video URL**: a ~10 MB copy (crf 26) pushed to the repo's `media`
   branch, raw.githubusercontent.com link as `video_url`; Instagram accepted it even with an octet-stream type.
   First Reel posted 2026-12-03 (laugh). `scripts/ig-post.sh` does it end to end.
+- **$100 Part 1 is our best video** (user, 2026-12-03): 1,517 IG views in 3 h, 21.4% skip, 35 s avg of 1:44, 7
+  comments, 3 follows. What it had: text hook in frame 1, pure-dialogue confrontation, real stakes (mom, rent), a
+  crush introduced slowly, a public bet, a running money number, and "the most liked comment decides". Keep this
+  recipe for every part.
