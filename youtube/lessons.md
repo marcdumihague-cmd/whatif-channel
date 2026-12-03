@@ -293,3 +293,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   ("BIG BUN BURGERS" + prices) over the counter, staff in uniform behind it, the customer in front, one booth, and
   the burger slammed on the counter in front of the waitress. No idle arm swinging: background people only move
   with a reason (turn to look, film). Fewer people, each one readable. (user, 2026-12-03)
+- **Instagram 19% skip rate, but weak on TikTok/YouTube** (user, 2026-12-03, crush-laugh Short): the first picture
+  didn't show the premise (two boys standing, Ava at the edge, $0 counter for 2 s), and two thirds of the video was
+  one hallway. From now on: frame 1 is the payoff image already happening (crush + money + big text + motion), a new
+  location every ~6-8 s (never one set for more than ~10 s), and each beat a different visual idea. Details:
+  `research/platform-gap-2026-12-03.md`. (user + us, 2026-12-03)

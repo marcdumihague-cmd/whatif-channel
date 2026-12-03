@@ -28,6 +28,7 @@ Everything gathered for the channel. Conclusions live in `youtube/viral-notes.md
 | `short-soulmate-2026-12-02.md` | What works in story Shorts now (POV one-rule series, soulmate POVs) and the soulmate-balance pick |
 | `series-hundred-2026-12-02.md` | Demand check for the $100 series ("$X into $Y" flips, Part-1 series, rich-kid POVs) |
 | `short-laugh-2026-12-03.md` | Idea check for the crush-laugh Short ("Make Us Laugh, Win $1000" 7-14M; open framing) |
+| `platform-gap-2026-12-03.md` | Why the laugh Short works on Instagram but not TikTok/YouTube; first-frame and scene-change rules |
 | `voice-takes-dreams.md` | Acted-take results: speaker similarity and word match for every take, which were kept |
 
 

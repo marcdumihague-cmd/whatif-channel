@@ -259,6 +259,9 @@ says in one line that the full video is on the channel. (The old "cold open + pr
    self-contained slice, written for the Short. Models: `episodes/lies/`, `episodes/looks/` (`video/src/li|lk/Short.tsx`).
 2. **Pick it like an episode**: `scripts/saturation.sh` on the Shorts version of the idea, prefer formats with
    proven Shorts views, save the check in `research/` the same day.
+2b. **Frame 1 and scene changes** (user, 2026-12-03; `research/platform-gap-2026-12-03.md`): the first frame is the
+   premise's payoff image already happening (the crush + the money + big text + motion), never a walk-in or setup.
+   A new location every ~6-8 s, never one set for more than ~10 s, each beat a different visual idea.
 3. **Vertical 9:16, full screen** (user rules 2026-11-30, 2026-12-02): 1080x1920, the picture fills the WHOLE screen
    top to bottom, counter and captions laid over it; no blank, dark or blurred bands; never a 16:9 window. `VShell`/`VFrame` from `video/src/v2/vertical.tsx`, `shortkit.tsx` (top counter, big
    numbers, cards). One number climbing on screen, a new picture every 1-2 s, captions word by word.
