@@ -320,3 +320,17 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - **Keep reviewing our own work against real numbers** (user, 2026-12-03: "the feedback you are giving yourself is
   what I have been trying to tell you"). After every batch of stats: map the retention curve onto the script line by
   line, name what lost viewers, turn it into a rule, and apply it to the next video.
+- **No camera shake** (user, 2026-12-03): it is distracting and hides what's going on, worst in the opening. Show
+  impact with a cut, a flash or a reaction instead.
+- **Don't line up four people in one frame; reveal them** (user, 2026-12-03): start on two characters (Max and the
+  waitress), then move the camera to reveal the next one stepping in. A character can learn about a scene later
+  (Ava sees Jake's video) instead of standing in it.
+- **No background people frozen with their mouths open**: background characters change expression and move a
+  little (wipe a tear, film, laugh), or they aren't in the shot. (user, 2026-12-03)
+- **A text hook in frame 1, on a solid box** (user, 2026-12-03): TikTok viewers read before the voice lands. 3-5 big
+  words ("$100 -> $10,000 OR I'M FIRED") on a dark box so busy backgrounds can't swallow it. Part badges big (68 px).
+- **Flat-sounding character = flat reference clip + plain punctuation** (user: Max's voice dull, 2026-12-03): the
+  designed clip had range, but it read a calm sentence and the lines had no emphasis. Design the voice reading an
+  excited line in the character's style (`DESIGN_TEXT=...` for `tts/design_voice.py`), and give emotional lines a
+  `say` with exclamation marks / CAPS. Check candidates' pitch (a teen boy ~100-220 Hz; "bright, big pitch swings"
+  in the description gave 275-325 Hz voices).

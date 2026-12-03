@@ -47,6 +47,11 @@ Never characters standing and blinking while the narrator talks. Each narrated l
 (a chase, a build, a fail, a reaction); background characters act (eat, film, whisper, turn); props move. No action
 to show = cut the line or make it dialogue.
 
+## No camera shake; reveal, don't crowd (the user's rules, 2026-12-03)
+
+No camera shake (distracting, hides the action). Don't line up 3-4 characters in one frame: start on two and move
+the camera to reveal who steps in. Background characters move or change expression; nobody frozen with an open mouth.
+
 ## Sound effects (the user's rule, 2026-11-12)
 
 No high-pitched, piercing or buzzy sounds: no alarms or sirens, no square-wave engines, no glassy

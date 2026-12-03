@@ -11,7 +11,7 @@
   "YOU": "you",
   "THEO": "theo",
   "AVA": "roommate",
-  "MAX": "rich",
+  "MAX": "rich3",
   "WAITRESS": "waitress"
  },
  "facts": [
@@ -25,7 +25,8 @@
    "scene": "hook",
    "who": "MAX",
    "text": "You call this a burger? It's cold.",
-   "hit": true
+   "hit": true,
+   "say": "You call THIS a burger?! It's COLD!"
   },
   {
    "scene": "hook",
@@ -35,7 +36,8 @@
   {
    "scene": "hook",
    "who": "MAX",
-   "text": "Then smile. Or is that too hard too?"
+   "text": "Then smile. Or is that too hard too?",
+   "say": "Then SMILE! Or is that too hard, too?!"
   },
   {
    "scene": "hook",
@@ -46,12 +48,14 @@
   {
    "scene": "hook",
    "who": "MAX",
-   "text": "Excuse me? My dad owns this mall, burger boy. That includes your job."
+   "text": "Excuse me? My dad owns this mall, burger boy. That includes your job.",
+   "say": "Excuse me?! My dad owns this WHOLE mall, burger boy! That includes YOUR job!"
   },
   {
    "scene": "hook",
    "who": "MAX",
-   "text": "You make 9 dollars an hour."
+   "text": "You make 9 dollars an hour.",
+   "say": "Ha! You make 9 dollars an hour!"
   },
   {
    "scene": "hook",
@@ -62,12 +66,14 @@
   {
    "scene": "bet",
    "who": "MAX",
-   "text": "Okay, funny guy. Let's see you earn 10,000. By prom."
+   "text": "Okay, funny guy. Let's see you earn 10,000. By prom.",
+   "say": "Okay, funny guy! Let's see you earn 10,000! By prom!"
   },
   {
    "scene": "bet",
    "who": "MAX",
-   "text": "Win, and you get my car. Lose, and my dad fires you. You serve drinks at prom."
+   "text": "Win, and you get my car. Lose, and my dad fires you. You serve drinks at prom.",
+   "say": "Win, and you get my car! Lose, and my dad fires you! You serve drinks at prom!"
   },
   {
    "scene": "bet",
@@ -82,13 +88,9 @@
   },
   {
    "scene": "bet",
-   "who": "AVA",
-   "text": "Max. You're being a jerk."
-  },
-  {
-   "scene": "bet",
    "who": "MAX",
-   "text": "Relax, Ava. He'll quit by Friday."
+   "text": "Keep filming, Jake. He'll quit by Friday.",
+   "say": "Keep filming, Jake! He'll quit by Friday!"
   },
   {
    "scene": "day1",
@@ -119,17 +121,27 @@
   {
    "scene": "monday",
    "who": "NARRATOR",
-   "text": "Monday. Someone stops at your locker. Ava."
+   "text": "Monday. A girl you've never really talked to stops at your locker. Ava."
   },
   {
    "scene": "monday",
    "who": "AVA",
-   "text": "Is it true you made 600 dollars in a weekend?"
+   "text": "I saw the video. You stood up to Max?"
   },
   {
    "scene": "monday",
    "who": "YOU",
-   "text": "657."
+   "text": "Somebody had to."
+  },
+  {
+   "scene": "monday",
+   "who": "AVA",
+   "text": "And now you're selling junk online?"
+  },
+  {
+   "scene": "monday",
+   "who": "YOU",
+   "text": "657 dollars this weekend."
   },
   {
    "scene": "monday",

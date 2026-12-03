@@ -60,10 +60,12 @@ Finale (prom): she's beside you when the last number lands.
 
 **Money so far**: Part 1 ends at **$757**, 29 days left.
 
-Code: `video/src/h1/Short.tsx` (MAX, UNIFORM looks exported there), scripts `episodes/hundred<N>/`, Max's voice `rich`.
+Code: `video/src/h1/Short.tsx` (MAX, UNIFORM looks exported there), scripts `episodes/hundred<N>/`, Max's voice `rich3` (designed 2026-12-03, energetic; `rich` was too flat).
 
 ## Vote log
 
 | Part | Ends with | Winner (from the user) |
 |---|---|---|
 | 1 | Max's bet ($100 to $10,000 by prom; win his car, lose = his butler); garage-sale games, one sealed: $757. Ends "The most liked comment decides what I do next" | |
+
+- Jake: Max's friend who films (his video goes viral). Max's voice: `rich3` (energetic, 2026-12-03).

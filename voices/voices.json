@@ -55,5 +55,9 @@
  "waitress": {
   "text": "Honestly, I have no idea what's going on today, but everyone I talk to is acting completely different.",
   "design": "A sixteen year old girl on her first day at a job, a soft, young, slightly shaky voice, nervous and polite. Emotion: nervous, close to tears."
+ },
+ "rich3": {
+  "text": "Oh, come on! You call this a burger? Ha! My dad could buy this whole place tomorrow, and everybody here knows it!",
+  "design": "A seventeen year old boy with a confident, loud male voice in a normal teenage male pitch, punchy and energetic, smirking and laughing between words, mocking and dramatic, clearly showing off to a crowd. Emotion: arrogant, amused, loud."
  }
 }

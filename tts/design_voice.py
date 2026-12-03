@@ -5,7 +5,7 @@
 With several seeds it writes voices/<role>_<seed>.wav candidates and keeps the first as <role>.wav; listen and
 swap if another sounds better. Every line is later cloned from voices/<role>.wav by tts/voice.py.
 """
-import json, sys
+import json, os, sys
 from pathlib import Path
 
 import numpy as np
@@ -16,7 +16,7 @@ from qwen_tts import Qwen3TTSModel
 ROOT = Path(__file__).resolve().parent.parent
 role, desc = sys.argv[1], sys.argv[2]
 seeds = [int(s) for s in sys.argv[3:]] or [7]
-TEXT = "Honestly, I have no idea what's going on today, but everyone I talk to is acting completely different."
+TEXT = os.environ.get("DESIGN_TEXT") or "Honestly, I have no idea what's going on today, but everyone I talk to is acting completely different."  # an expressive line gives an expressive clone
 model = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cpu", dtype=torch.float32)
 for k, seed in enumerate(seeds):
     torch.manual_seed(seed)

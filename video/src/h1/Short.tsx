@@ -21,7 +21,7 @@ export const MAX: Look = { skin: "#F3CDB0", hair: "#E8C25A", hairStyle: "slick",
 export const UNIFORM: Look = { ...YOU, top: "#C2464E", outfit: "tee" };
 const FRIEND: Look = { ...extra(6), tall: 1.04 };
 const SELLER: Look = { skin: "#E8B48E", hair: "#CFCFD6", hairStyle: "bald", beard: "#CFCFD6", top: "#6A5A8A", outfit: "tee", pants: "#4A4A5A", shoes: "#2A2D3C", iris: "#5A4A3A", tall: 1.02 };
-const money = (t: number) => keys(t, [[F(7, 0.55), 0], [F(7, 0.8), 100], [F(13, 0.5), 100], [F(13, 0.8), 0], [F(17, 0.25), 0], [F(17, 0.45), 640], [F(17, 0.75), 640], [F(17, 0.95), 757]]);
+const money = (t: number) => keys(t, [[F(7, 0.55), 0], [F(7, 0.8), 100], [F(12, 0.5), 100], [F(12, 0.8), 0], [F(16, 0.25), 0], [F(16, 0.45), 640], [F(16, 0.75), 640], [F(16, 0.95), 757]]);
 
 const Game: React.FC<{ x: number; y: number; c: string; s?: number; sealed?: boolean; t?: number }> = ({ x, y, c, s = 1, sealed, t = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -48,7 +48,7 @@ const CUST1: Look = { ...extra(2), tall: 1.0 }, CUST2: Look = { ...extra(7), tal
 const Burger: React.FC = () => <g transform="translate(0 -14)"><ellipse rx={20} ry={9} fill="#E0A04A" /><rect x={-20} y={0} width={40} height={6} fill="#5A3A22" /><ellipse cy={9} rx={20} ry={6} fill="#E0A04A" /></g>;
 // the menu board over the counter: says "burger place" at a glance
 const MenuBoard: React.FC = () => (
-  <g transform="translate(880 300)">
+  <g transform="translate(560 290) scale(0.82)">
     <rect x={-260} y={-110} width={520} height={230} rx={14} fill="#1B1E2B" stroke="#C99A62" strokeWidth={10} />
     <text x={0} y={-58} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={44} fill="#FFE14A">BIG BUN BURGERS</text>
     {[["CLASSIC BURGER", "$6.99"], ["FRIES", "$2.99"], ["SHAKE", "$3.99"]].map(([n, p], i) => <g key={n} transform={`translate(0 ${-6 + i * 40})`}>
@@ -57,86 +57,93 @@ const MenuBoard: React.FC = () => (
       <text x={225} y={0} textAnchor="end" fontFamily={font} fontWeight={800} fontSize={28} fill="#6BFFA6">{p}</text></g>)}
   </g>
 );
-// the burger place, kept simple so it reads: menu board, the counter with you and the waitress behind it (both in
-// uniform), Max in front of it, one booth with Ava and Max's friend (who films). Nobody moves without a reason.
-const Restaurant: React.FC<{ t: number; react: number; you: Mood; max: Mood; ava: Mood; crowd: Mood; waitress?: Mood; maxPose?: string; youPose?: string; bill?: boolean; sign?: boolean; avaUp?: boolean; plate?: number }> = ({ t, react, you, max, ava, crowd, waitress = "sad", maxPose = "hips", youPose = "stand", bill, avaUp, plate = -1 }) => {
+// the burger place: menu board, the kitchen door, the counter with the waitress (and you, once you step in) behind
+// it, Max in front, and Max's friend Jake in the booth filming. Ava is NOT here: she sees Jake's video later.
+const Restaurant: React.FC<{ t: number; youX: number; youWalk?: boolean; you: Mood; max: Mood; jake: Mood; waitress?: Mood; maxPose?: string; youPose?: string; bill?: boolean; plate?: number; filming?: boolean; maxTurn?: number }> = ({ t, youX, youWalk, you, max, jake, waitress = "sad", maxPose = "hips", youPose = "stand", bill, plate = -1, filming, maxTurn = -0.5 }) => {
   const drop = plate >= 0 ? Math.min(1, Math.max(0, (t - plate) / 0.35)) : 1;
-  const filming = t >= react;
   return (
     <Diner t={t}>
       <MenuBoard />
-      <Person x={640} y={985} look={UNIFORM} mood={you} t={t} p={pose(youPose, { turn: 0.5, lean: youPose === "holdBoth" ? 14 : 0 })} lookX={0.7} {...say(t, "YOU")} seed={1} cut={-220} />
-      <Person x={850} y={985} look={WAITRESS} mood={waitress} t={t} p={pose("hold", { turn: 0.4 })} lookX={0.6} {...say(t, "WAITRESS")} seed={22} tear={waitress === "cry"} cut={-220} />
+      {/* kitchen door behind the counter: you come out of here */}
+      <g transform="translate(440 985)"><rect x={-80} y={-420} width={160} height={420} fill="#8A5A3A" stroke="#5A3A22" strokeWidth={6} /><rect x={-50} y={-380} width={100} height={70} rx={8} fill="#BFE0FF" /><text x={0} y={-430} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#5A3A22">KITCHEN</text></g>
+      <Person x={youX} y={985} look={UNIFORM} mood={you} t={t} p={youWalk ? pose(walk(t), { turn: 0.6 }) : pose(youPose, { turn: 0.5, lean: youPose === "holdBoth" ? 14 : 0 })} lookX={0.7} {...say(t, "YOU")} seed={1} cut={-220} />
+      <Person x={850} y={985} look={WAITRESS} mood={waitress} t={t} p={pose(waitress === "cry" ? "think" : "hold", { turn: 0.4 })} lookX={0.6} {...say(t, "WAITRESS")} seed={22} tear={waitress === "cry"} cut={-220} />
       <DinerCounter x={740} y={985} w={460} />
       <g transform="translate(560 752)"><rect x={-40} y={-60} width={80} height={60} rx={6} fill="#3A3F52" /><rect x={-30} y={-52} width={60} height={22} fill="#6BFFA6" opacity={0.7} /></g>
       {bill && <g transform="translate(900 752)"><BillUp s={1.4} /></g>}
-      {/* Max's cold burger, slammed down on the counter in front of the waitress */}
-      {plate >= 0 && <g transform={`translate(${890} ${690 + drop * 62 - (drop >= 1 ? 0 : 0)})`}><g transform="scale(1.6)"><ellipse rx={46} ry={12} fill="#FFFFFF" stroke="#C9C9D6" strokeWidth={3} /><g transform={`translate(0 ${drop >= 1 ? -Math.max(0, Math.sin((t - plate - 0.35) * 14)) * 8 * Math.max(0, 1 - (t - plate - 0.35) * 2) : 0})`}><Burger /></g></g></g>}
-      {/* the booth: Ava, and Max's friend filming */}
-      <rect x={1130} y={760} width={280} height={24} rx={8} fill="#8A5A3A" />
-      <Person x={1300} y={1060} look={FRIEND} mood={crowd === "laugh" ? "laugh" : filming ? "smug" : "neutral"} t={t} p={filming ? pose("holdUp", { turn: -0.4, aR: 130 }) : pose("sit", { turn: -0.4 })} flip lookX={0.8} seed={16} shadow={false} hold={filming ? <g transform="scale(-1 1)"><PhoneUp /></g> : undefined} />
-      <Person x={1190} y={avaUp ? 985 : 1060} look={AVA} mood={ava} t={t} p={avaUp ? pose("hips", { turn: -0.5 }) : pose("sit", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} shadow={avaUp} />
-      <Person x={1050} y={985} look={MAX} mood={max} t={t} p={pose(maxPose, { turn: -0.5, aR: 80, lean: maxPose === "holdBoth" ? 12 : 0 })} flip lookX={0.7} {...say(t, "MAX")} seed={12} />
+      {plate >= 0 && <g transform={`translate(890 ${690 + drop * 62})`}><g transform="scale(1.6)"><ellipse rx={46} ry={12} fill="#FFFFFF" stroke="#C9C9D6" strokeWidth={3} /><g transform={`translate(0 ${drop >= 1 ? -Math.max(0, Math.sin((t - plate - 0.35) * 14)) * 8 * Math.max(0, 1 - (t - plate - 0.35) * 2) : 0})`}><Burger /></g></g></g>}
+      {/* the booth: Max's friend Jake, filming on his phone */}
+      <rect x={1150} y={760} width={240} height={24} rx={8} fill="#8A5A3A" />
+      <Person x={1260} y={1060} look={FRIEND} mood={jake} t={t} p={filming ? pose("holdUp", { turn: -0.4, aR: 130 + Math.sin(t * 1.3) * 6 }) : pose("sit", { turn: -0.4 })} flip lookX={0.8} seed={16} shadow={false} hold={filming ? <g transform="scale(-1 1)"><PhoneUp /></g> : undefined} />
+      <Person x={1050} y={985} look={MAX} mood={max} t={t} p={pose(maxPose, { turn: maxTurn, aR: 80, lean: maxPose === "holdBoth" ? 12 : 0 })} flip={maxTurn < 0} lookX={0.7} {...say(t, "MAX")} seed={12} />
     </Diner>
   );
 };
 const REC: React.FC<{ t: number; at: number }> = ({ t, at }) => t < at ? null : (
-  <div style={{ position: "absolute", top: 210, right: 40, padding: "6px 18px", borderRadius: 14, background: "rgba(11,14,26,0.85)", border: "4px solid #FF4B4B", fontFamily: font, fontWeight: 900, fontSize: 34, color: "#FFFFFF" }}><span style={{ color: "#FF4B4B", opacity: Math.sin(t * 6) > 0 ? 1 : 0.3 }}>●</span> REC · Max's friend</div>
+  <div style={{ position: "absolute", top: 250, right: 40, padding: "6px 18px", borderRadius: 14, background: "rgba(11,14,26,0.85)", border: "4px solid #FF4B4B", fontFamily: font, fontWeight: 900, fontSize: 34, color: "#FFFFFF" }}><span style={{ color: "#FF4B4B", opacity: Math.sin(t * 6) > 0 ? 1 : 0.3 }}>●</span> REC · Jake</div>
 );
-// hook: pure dialogue. Line 0 opens on the slammed plate (shake, fries, every head turns)
+// the text hook: readable in frame 1, before the voice lands (TikTok viewers read first)
+const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t >= until ? null : (
+  <div style={{ position: "absolute", top: 250, left: 50, right: 50, padding: "26px 10px 30px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
+    <div style={{ fontSize: 96, color: "#FFFFFF", WebkitTextStroke: "16px #0B0E1A", paintOrder: "stroke fill" }}>$100 → $10,000</div>
+    <div style={{ fontSize: 84, color: "#FF5C5C", WebkitTextStroke: "14px #0B0E1A", paintOrder: "stroke fill", marginTop: 10 }}>OR I'M FIRED</div>
+  </div>
+);
+// hook: Max and the waitress alone in frame; on "Leave her alone" the camera turns and you step out of the kitchen
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(900, 600, 1.42), C(900, 600, 1.52)], [S(1) - 0.1, C(850, 520, 3.2), C(850, 510, 3.5)], [S(2) - 0.1, C(1050, 520, 3.0), C(1050, 510, 3.4)], [S(3) - 0.1, C(640, 520, 2.8), C(640, 510, 3.2)],
-    [S(4) - 0.1, C(960, 580, 1.42), C(960, 580, 1.55)], [S(5) - 0.1, C(1050, 520, 3.2)], [S(6) - 0.1, C(640, 520, 3.0), C(640, 510, 3.4)]], t1);
-  const shake = (t >= 0.35 && t < 0.6 ? 12 : 0) + (t >= S(3) && t < S(3) + 0.35 ? 8 : 0);
+  const enterA = S(3) - 0.4, enterB = S(3) + 0.9;
+  const youX = keys(t, [[enterA, 420], [enterB, 640]]);
+  const cam = cuts(t, [[0, C(950, 580, 2.0), C(950, 570, 2.15)], [S(1) - 0.1, C(850, 520, 3.2), C(850, 510, 3.5)], [S(2) - 0.1, C(1050, 520, 3.0), C(1050, 510, 3.4)],
+    [enterA, C(960, 580, 2.0), C(700, 580, 2.0)], [S(4) - 0.1, C(1050, 520, 3.0), C(1050, 510, 3.3)], [S(5) - 0.1, C(1050, 520, 3.4)], [S(6) - 0.1, C(640, 520, 3.0), C(640, 510, 3.4)]], t1);
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cam} shake={shake} filter="saturate(1.12)" tint="#FFC27A" tintO={0.15}>
-        <Restaurant t={t} react={S(3)} plate={0} you={at<Mood>(t, [[0, "shocked"], [S(3), "angry"], [S(5), "determined"], [S(6), "smug"]])} max={at<Mood>(t, [[0, "angry"], [S(2), "smug"], [S(4), "smug"], [S(6), "shocked"]])}
-          ava={at<Mood>(t, [[0, "neutral"], [S(3), "shocked"], [S(6), "laugh"]])} crowd={t >= S(6) ? "laugh" : "shocked"} waitress={t < S(3) ? "cry" : "shocked"}
-          maxPose={t < 0.7 ? "holdBoth" : t >= S(2) && t < S(3) ? "point" : "hips"} youPose={t >= S(3) && t < S(4) ? "holdBoth" : "stand"} />
+      <VFrame t={t} cam={cam} filter="saturate(1.12)" tint="#FFC27A" tintO={0.15}>
+        <Restaurant t={t} plate={0} youX={t < enterA ? 420 : youX} youWalk={t >= enterA && t < enterB} you={at<Mood>(t, [[0, "angry"], [S(5), "determined"], [S(6), "smug"]])}
+          max={at<Mood>(t, [[0, "angry"], [S(2), "smug"], [S(3), "shocked"], [S(4), "smug"], [S(6), "angry"]])} jake={t >= S(6) ? "laugh" : t >= S(3) ? "smug" : "happy"} filming={t >= F(3, 0.5)}
+          waitress={t < S(3) ? "cry" : t < S(6) ? "worried" : "happy"} maxPose={t < 0.7 ? "holdBoth" : t >= S(2) && t < S(3) ? "point" : "hips"} />
       </VFrame>
-      <REC t={t} at={S(3) + 0.3} />
-      {t >= S(4) && t < S(5) && <BigWord t={t} at={F(4, 0.2)} text="HIS DAD OWNS THE MALL" c="#FFFFFF" top={330} size={68} />}
-      {t >= S(6) && <BigWord t={t} at={F(6, 0.6)} text="OHHHH" c="#FFE14A" top={330} size={130} />}
+      <HookText t={t} until={S(1) + 0.2} />
+      <REC t={t} at={F(3, 0.6)} />
+      {t >= S(4) && t < S(5) && <BigWord t={t} at={F(4, 0.2)} text="HIS DAD OWNS THE MALL" c="#FFFFFF" top={1180} size={68} />}
+      {t >= S(6) && <BigWord t={t} at={F(6, 0.6)} text="OHHHH" c="#FFE14A" top={1180} size={130} />}
     </AbsoluteFill>
   );
 };
 const Bet: React.FC<ShotProps> = ({ t, t1 }) => {
   const cam = cuts(t, [[0, C(1050, 520, 3.0), C(1050, 510, 3.4)], [F(7, 0.5), C(920, 740, 2.4)], [S(8) - 0.1, C(1050, 520, 2.6), C(1050, 510, 2.9)], [S(9) - 0.1, C(850, 520, 3.2)],
-    [S(10) - 0.1, C(640, 520, 3.0), C(640, 510, 3.4)], [S(11) - 0.1, C(1190, 520, 2.6), C(1190, 510, 2.9)], [S(12) - 0.1, C(1050, 520, 3.0)]], t1);
+    [S(10) - 0.1, C(640, 520, 3.0), C(640, 510, 3.4)], [S(11) - 0.1, C(1150, 560, 2.2), C(1150, 550, 2.4)]], t1);
   const slap = F(7, 0.55);
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cam} shake={t >= slap && t < slap + 0.3 ? 10 : 0} filter="saturate(1.12)" tint="#FFC27A" tintO={0.15}>
-        <Restaurant t={t} react={-1} you={at<Mood>(t, [[0, "smug"], [S(8), "nervous"], [S(9), "worried"], [S(10), "determined"]])} max={at<Mood>(t, [[0, "angry"], [S(8), "smug"], [S(12), "laugh"]])}
-          ava={at<Mood>(t, [[0, "neutral"], [S(10), "shocked"], [S(11), "angry"], [S(12), "deadpan"]])} crowd="shocked" waitress={t >= S(9) && t < S(10) ? "worried" : "shocked"}
-          maxPose={t >= F(7, 0.3) && t < S(8) ? "holdBoth" : t >= S(8) && t < S(9) ? "point" : "hips"} bill={t >= slap} avaUp={t >= S(11)} />
+      <VFrame t={t} cam={cam} filter="saturate(1.12)" tint="#FFC27A" tintO={0.15}>
+        <Restaurant t={t} youX={640} filming you={at<Mood>(t, [[0, "smug"], [S(8), "nervous"], [S(9), "worried"], [S(10), "determined"]])} max={at<Mood>(t, [[0, "angry"], [S(8), "smug"], [S(11), "laugh"]])}
+          jake={t >= S(11) ? "laugh" : "smug"} waitress={t >= S(9) && t < S(10) ? "worried" : "neutral"}
+          maxPose={t >= F(7, 0.3) && t < S(8) ? "holdBoth" : t >= S(8) && t < S(9) ? "point" : t >= S(11) ? "point" : "hips"} maxTurn={t >= S(11) ? 0.5 : -0.5} bill={t >= slap} />
       </VFrame>
       <REC t={t} at={0} />
-      {t >= slap && t < slap + 0.15 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: 0.6 }} />}
+      {t >= slap && t < slap + 0.12 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: 0.5 }} />}
       {t >= S(8) && t < S(9) - 0.1 && <BigWord t={t} at={F(8, 0.15)} text="WIN: HIS CAR" c="#6BFFA6" top={330} size={96} />}
       {t >= S(8) && t < S(9) - 0.1 && <BigWord t={t} at={F(8, 0.45)} text="LOSE: FIRED" c="#FF8A8A" top={450} size={90} />}
       {t >= S(10) && t < S(11) && <BigWord t={t} at={S(10) + 0.05} text="DEAL." c="#FFE14A" top={330} size={160} />}
-      {t >= S(12) && <BigWord t={t} at={F(12, 0.15)} text="AVA" c="#C9B0FF" top={330} size={130} />}
     </AbsoluteFill>
   );
 };
 const Day1: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 560, 1.42), C(980, 560, 1.55)], [S(14) - 0.1, C(1140, 520, 3.0)], [S(15) - 0.1, C(720, 520, 3.0)], [S(16) - 0.1, C(760, 560, 2.2)]], t1);
+  const cam = cuts(t, [[0, C(960, 560, 1.42), C(980, 560, 1.55)], [S(13) - 0.1, C(1140, 520, 3.0)], [S(14) - 0.1, C(720, 520, 3.0)], [S(15) - 0.1, C(760, 560, 2.2)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.12)" tint="#FFC27A" tintO={0.15}>
         <Street t={t} light="green">
-          <Person x={1100} y={985} look={SELLER} mood="happy" t={t} p={pose("reach", { turn: -0.5 })} flip lookX={0.7} seed={9} hold={t >= F(13, 0.5) && t < S(14) ? <BillUp s={1.3} /> : undefined} />
+          <Person x={1100} y={985} look={SELLER} mood="happy" t={t} p={pose("reach", { turn: -0.5 })} flip lookX={0.7} seed={9} hold={t >= F(12, 0.5) && t < S(13) ? <BillUp s={1.3} /> : undefined} />
           <SaleTable x={900} y={985} n={24} />
-          <Person x={1140} y={985} look={THEO} mood={t < S(16) ? "laugh" : "shocked"} t={t} p={pose(t >= S(14) && t < S(16) ? "point" : "stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
-          <Person x={720} y={985} look={YOU} mood={t < S(16) ? "determined" : "smug"} t={t} p={t >= S(16) ? pose("holdUp", { turn: 0.5, aR: 120 }) : t >= S(13) && t < F(13, 0.5) ? pose("reach", { turn: 0.5 }) : pose("hold", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={t >= S(16) ? <Game x={0} y={-50} c="#C2464E" s={0.7} sealed t={t} /> : t >= S(13) && t < F(13, 0.5) ? <BillUp s={1.3} /> : undefined} />
-          {t < S(14) && <Tag t={t} at={F(13, 0.55)} x={900} y={560} text="40 GAMES × $2.50" bg="#FFE14A" size={36} />}
+          <Person x={1140} y={985} look={THEO} mood={t < S(15) ? "laugh" : "shocked"} t={t} p={pose(t >= S(13) && t < S(15) ? "point" : "stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
+          <Person x={720} y={985} look={YOU} mood={t < S(15) ? "determined" : "smug"} t={t} p={t >= S(15) ? pose("holdUp", { turn: 0.5, aR: 120 }) : t >= S(12) && t < F(12, 0.5) ? pose("reach", { turn: 0.5 }) : pose("hold", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={t >= S(15) ? <Game x={0} y={-50} c="#C2464E" s={0.7} sealed t={t} /> : t >= S(12) && t < F(12, 0.5) ? <BillUp s={1.3} /> : undefined} />
+          {t < S(13) && <Tag t={t} at={F(12, 0.55)} x={900} y={560} text="40 GAMES × $2.50" bg="#FFE14A" size={36} />}
         </Street>
       </VFrame>
-      {t >= F(16, 0.4) && <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
-        <g transform={`translate(780 700) scale(${pop(t, F(16, 0.4)) * 3.2}) rotate(8)`}><Game x={0} y={0} c="#C2464E" sealed t={t} /></g>
-        <g transform={`translate(780 920) scale(${pop(t, F(16, 0.6))})`}><rect x={-170} y={-50} width={340} height={90} rx={24} fill="#FFE14A" stroke="#0B0E1A" strokeWidth={6} /><T x={0} y={16} s={52} w={900} c="#0B0E1A">SEALED</T></g>
+      {t >= F(15, 0.4) && <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+        <g transform={`translate(780 700) scale(${pop(t, F(15, 0.4)) * 3.2}) rotate(8)`}><Game x={0} y={0} c="#C2464E" sealed t={t} /></g>
+        <g transform={`translate(780 920) scale(${pop(t, F(15, 0.6))})`}><rect x={-170} y={-50} width={340} height={90} rx={24} fill="#FFE14A" stroke="#0B0E1A" strokeWidth={6} /><T x={0} y={16} s={52} w={900} c="#0B0E1A">SEALED</T></g>
       </svg>}
     </AbsoluteFill>
   );
@@ -145,32 +152,43 @@ const Sold: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
     <VFrame t={t} cam={cuts(t, [[0, C(900, 640, 1.6), C(900, 640, 1.8)]], t1)} filter="saturate(0.95)" tint="#3A5FC8" tintO={0.18}>
       <Bedroom t={t} clock="9:41" day="SUNDAY" night>
-        <Person x={900} y={1094} look={YOU} mood={t < F(17, 0.3) ? "nervous" : "laugh"} t={t} p={pose(t < F(17, 0.3) ? "sit" : "cheer", { hL: 74, kL: -74, hR: 62, kR: -62 })} shadow={false} lookY={0.3} seed={1} hold={t < F(17, 0.3) ? <PhoneUp /> : undefined} />
-        {t >= F(17, 0.6) && Array.from({ length: 8 }, (_, i) => <g key={i} transform={`translate(${620 + (i % 4) * 70} ${1000 - Math.floor(i / 4) * 60}) scale(${pop(t, F(17, 0.6) + i * 0.1)})`}><rect x={-30} y={-26} width={60} height={52} fill="#C99A62" stroke="#8A6A3C" strokeWidth={3} /><rect x={-30} y={-6} width={60} height={10} fill="#E8C99C" /></g>)}
+        <Person x={900} y={1094} look={YOU} mood={t < F(16, 0.3) ? "nervous" : "laugh"} t={t} p={pose(t < F(16, 0.3) ? "sit" : "cheer", { hL: 74, kL: -74, hR: 62, kR: -62 })} shadow={false} lookY={0.3} seed={1} hold={t < F(16, 0.3) ? <PhoneUp /> : undefined} />
+        {t >= F(16, 0.6) && Array.from({ length: 8 }, (_, i) => <g key={i} transform={`translate(${620 + (i % 4) * 70} ${1000 - Math.floor(i / 4) * 60}) scale(${pop(t, F(16, 0.6) + i * 0.1)})`}><rect x={-30} y={-26} width={60} height={52} fill="#C99A62" stroke="#8A6A3C" strokeWidth={3} /><rect x={-30} y={-6} width={60} height={10} fill="#E8C99C" /></g>)}
       </Bedroom>
     </VFrame>
-    {t < F(17, 0.7) && <BigWord t={t} at={F(17, 0.25)} text="SOLD: $640" c="#6BFFA6" top={340} size={130} />}
-    <Src t={t} at={F(17, 0.3)} text="Sealed Mario 64 sold for $1.56M (Heritage Auctions, 2021)" />
-    <PlusMoney t={t} at={F(17, 0.75)} text="+$117" y={880} />
+    {t < F(16, 0.7) && <BigWord t={t} at={F(16, 0.25)} text="SOLD: $640" c="#6BFFA6" top={340} size={130} />}
+    <Src t={t} at={F(16, 0.3)} text="Sealed Mario 64 sold for $1.56M (Heritage Auctions, 2021)" />
+    <PlusMoney t={t} at={F(16, 0.75)} text="+$117" y={880} />
   </AbsoluteFill>
 );
-// Monday: Ava stops at your locker; close-ups back and forth; she almost smiles
+// Monday: Ava (never really talked to you) stops at your locker, holding up Jake's video on her phone
 const Monday: React.FC<ShotProps> = ({ t, t1 }) => {
-  const inK = Math.min(1, Math.max(0, (t - S(18)) / 0.9));
-  const cam = cuts(t, [[0, C(960, 560, 1.42)], [S(19) - 0.1, C(1100, 520, 3.0), C(1100, 510, 3.3)], [S(20) - 0.1, C(820, 520, 3.0)], [S(21) - 0.1, C(1100, 520, 3.0)], [S(22) - 0.1, C(820, 520, 3.0), C(820, 510, 3.3)], [S(23) - 0.1, C(1100, 520, 3.4), C(1100, 510, 3.8)]], t1);
+  const inK = Math.min(1, Math.max(0, (t - S(17)) / 0.9));
+  const cam = cuts(t, [[0, C(960, 560, 1.42)], [S(18) - 0.1, C(1100, 520, 3.0), C(1100, 510, 3.3)], [S(19) - 0.1, C(820, 520, 3.0)], [S(20) - 0.1, C(1100, 520, 3.0)], [S(21) - 0.1, C(820, 520, 3.0), C(820, 510, 3.3)],
+    [S(22) - 0.1, C(1100, 520, 3.0)], [S(23) - 0.1, C(820, 520, 3.0), C(820, 510, 3.3)], [S(24) - 0.1, C(1100, 520, 3.4), C(1100, 510, 3.8)]], t1);
+  const phone = t >= S(18) && t < S(19);
   return (
-    <VFrame t={t} cam={cam} filter="saturate(1.08)">
-      <Hallway t={t}>
-        <Person x={1100 + (1 - inK) * 400} y={985} look={AVA} mood={at<Mood>(t, [[0, "neutral"], [S(20), "shocked"], [S(21), "deadpan"], [S(23), "happy"]])} t={t} p={inK < 1 ? pose(walk(t), { turn: -0.6 }) : pose("hold", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} />
-        <Person x={820} y={985} look={YOU} mood={at<Mood>(t, [[0, "neutral"], [S(19), "shocked"], [S(20), "smug"], [S(22), "determined"]])} t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
-      </Hallway>
-    </VFrame>
+    <AbsoluteFill>
+      <VFrame t={t} cam={cam} filter="saturate(1.08)">
+        <Hallway t={t}>
+          <Person x={1100 + (1 - inK) * 400} y={985} look={AVA} mood={at<Mood>(t, [[0, "neutral"], [S(18), "smug"], [S(21), "shocked"], [S(22), "deadpan"], [S(24), "happy"]])} t={t} p={inK < 1 ? pose(walk(t), { turn: -0.6 }) : phone ? pose("holdUp", { turn: -0.5, aR: 120 }) : pose("hold", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} hold={phone ? <g transform="scale(-1 1)"><PhoneUp /></g> : undefined} />
+          <Person x={820} y={985} look={YOU} mood={at<Mood>(t, [[0, "neutral"], [S(18), "shocked"], [S(19), "smug"], [S(23), "determined"]])} t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+        </Hallway>
+      </VFrame>
+      {t >= S(17) && t < S(18) && <BigWord t={t} at={F(17, 0.7)} text="AVA" c="#C9B0FF" top={330} size={130} />}
+      {phone && <div style={{ position: "absolute", left: 640, top: 250, width: 320, height: 460, borderRadius: 40, background: "#0B0E1A", border: "8px solid #3A3F52", transform: `scale(${Math.min(1, pop(t, S(18) + 0.1))}) rotate(4deg)`, overflow: "hidden", fontFamily: font, fontWeight: 900 }}>
+        <div style={{ position: "absolute", inset: 20, borderRadius: 24, background: "#FFC27A" }} />
+        <div style={{ position: "absolute", left: 40, top: 40, color: "#FF4B4B", fontSize: 30 }}>● @jake</div>
+        <div style={{ position: "absolute", left: 30, right: 30, bottom: 60, color: "#0B0E1A", fontSize: 38, textAlign: "center" }}>BURGER BOY vs MAX 😂</div>
+        <div style={{ position: "absolute", left: 30, right: 30, bottom: 24, color: "#5A3A22", fontSize: 26, textAlign: "center" }}>👁 31K</div>
+      </div>}
+    </AbsoluteFill>
   );
 };
-// line 27: Max's post, the views racing to 40,000 over the hallway; line 28: $757 bar + the vote
+// line 25: Max posts the bet, views race to 40,000; line 26: $757 bar + the vote
 const End: React.FC<ShotProps> = ({ t, t0 }) => {
-  if (t < S(25) - 0.1) {
-    const views = Math.round(keys(t, [[S(24) + 0.4, 120], [E(24), 40000]]));
+  if (t < S(26) - 0.1) {
+    const views = Math.round(keys(t, [[S(25) + 0.4, 120], [E(25), 40000]]));
     return (
       <AbsoluteFill>
         <VFrame t={t} cam={C(960, 560, 1.6)} filter="saturate(1.05)">
@@ -185,16 +203,16 @@ const End: React.FC<ShotProps> = ({ t, t0 }) => {
     );
   }
   return (
-    <BandCard t={t} at={S(25) - 0.12} bg="#11131E">
+    <BandCard t={t} at={S(26) - 0.12} bg="#11131E">
       <div style={{ fontSize: 60, color: "#6BFFA6" }}>$757 / $10,000</div>
-      <div style={{ width: 760, height: 56, borderRadius: 28, background: "#0B0E1A", border: "6px solid #FFFFFF", overflow: "hidden" }}><div style={{ width: `${7.57 * Math.min(1, pop(t, S(25) + 0.2))}%`, height: "100%", background: "#6BFFA6" }} /></div>
+      <div style={{ width: 760, height: 56, borderRadius: 28, background: "#0B0E1A", border: "6px solid #FFFFFF", overflow: "hidden" }}><div style={{ width: `${7.57 * Math.min(1, pop(t, S(26) + 0.2))}%`, height: "100%", background: "#6BFFA6" }} /></div>
       <div style={{ fontSize: 72, color: "#FFFFFF", lineHeight: 1.1, marginTop: 30 }}>THE MOST LIKED<br /><span style={{ color: "#FFE14A" }}>COMMENT DECIDES</span><br />WHAT I DO NEXT</div>
       <div style={{ fontSize: 130, transform: `translateY(${Math.abs(Math.sin(t * 5)) * 40}px)` }}>👇</div>
     </BandCard>
   );
 };
 const Part: React.FC = () => (
-  <div style={{ position: "absolute", top: 70, left: 40, padding: "8px 22px", borderRadius: 16, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
+  <div style={{ position: "absolute", top: 60, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
 );
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, bet: Bet, day1: Day1, sold: Sold, monday: Monday, end: End };
