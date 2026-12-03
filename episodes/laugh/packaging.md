@@ -5,7 +5,7 @@ crush-laugh-pays story). Built on our hit "What If Every Look From Your Crush Pa
 title pattern, same story shape (crush + money, climbing number, reversal, mutual payoff).
 No vidIQ credits (0 until 2026-12-12): no search-volume number.
 
-File: `video/out/laugh-short.mp4` (1080x1920, full screen). Standalone: no long version, so no "full video" line.
+File: `video/out/laugh-short.mp4` (1080x1920, full screen, 0:54). The voice check flagged no lines. Standalone: no long version, so no "full video" line.
 
 ## YouTube Shorts
 
