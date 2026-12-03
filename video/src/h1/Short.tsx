@@ -134,10 +134,10 @@ const Home: React.FC<ShotProps> = ({ t, t1 }) => {
   const inK = ease(t, S(12), S(12) + 1.4);
   const awake = t >= S(13) - 0.3;
   const cam = cuts(t, [[0, C(960, 600, 1.42), C(980, 600, 1.55)], [S(13) - 0.1, C(820, 660, 2.6), C(820, 650, 2.9)], [S(14) - 0.1, C(1120, 520, 3.0)], [S(15) - 0.1, C(1240, 480, 3.2), C(1240, 470, 3.6)],
-    [S(16) - 0.1, C(820, 660, 2.6), C(820, 650, 2.9)], [S(17) - 0.1, C(1120, 520, 3.2), C(1120, 510, 3.5)], [S(18) - 0.1, C(1120, 560, 2.4), C(1120, 550, 3.2)]], t1);
+    [S(16) - 0.1, C(820, 660, 2.6), C(820, 650, 2.9)], [S(17) - 0.1, C(1120, 520, 3.2), C(1120, 510, 3.5)], [S(18) - 0.1, C(1060, 560, 2.2), C(1060, 550, 2.6)]], t1);
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cam} filter="saturate(0.8) brightness(0.9)" tint="#3A5FC8" tintO={0.3}>
+      <VFrame t={t} cam={cam} filter="saturate(0.7) brightness(0.72)" tint="#2A3F8A" tintO={0.45}>
         <Kitchen t={t} night>
           {/* fridge with the rent notice */}
           <g transform="translate(1240 985)"><rect x={-130} y={-640} width={260} height={640} rx={20} fill="#DDE3EE" stroke="#9AA4B8" strokeWidth={6} /><rect x={-130} y={-430} width={260} height={8} fill="#9AA4B8" /><rect x={90} y={-600} width={14} height={120} rx={6} fill="#9AA4B8" /></g>
