@@ -84,7 +84,9 @@ starts with $100 to prove someone wrong by making money, with a crush involved. 
 decides what I do next"; from Part 2 on, every part ends on 2 options voted on in the comments (two pinned option
 comments, most likes wins). Plan and vote log: `youtube/crush-series.md`.
 
-Nothing is ever uploaded by Claude. The user publishes.
+Nothing is ever uploaded by Claude, with ONE exception (user OK, 2026-12-03): Claude may post Trial Reels to the
+experiment Instagram account lion.42875907 through Meta's API on its own and report what it posted and the numbers
+(`youtube/instagram.md`). Everything else (YouTube, TikTok, other accounts) the user publishes.
 
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,
 TikTok, Instagram), give them the title, thumbnail, description and tags (or caption and hashtags)

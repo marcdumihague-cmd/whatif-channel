@@ -347,3 +347,5 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   the final word. End lines on a strong word ("Somebody had to do it."). (user, 2026-12-03)
 - **Big numbers need a spelled-out `say`**: the voice read "757" oddly; use `say` with "seven hundred fifty-seven"
   for any number the listener must hear exactly. (user, 2026-12-03)
+- **Posting rule changed** (user, 2026-12-03): Claude may post Trial Reels on the experiment Instagram account
+  (lion.42875907) by itself and report back; all other posting stays with the user.
