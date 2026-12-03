@@ -38,6 +38,7 @@ import { Short as LooksShort, DURATION as LK_DURATION } from "./lk/Short";
 import { Short as MemoryShort, DURATION as MS_DURATION } from "./ms/Short";
 import { Short as SoulmateShort, DURATION as SM_DURATION } from "./sm/Short";
 import { Short as Hundred1, DURATION as H1_DURATION } from "./h1/Short";
+import { Short as LaughShort, DURATION as LF_DURATION } from "./lf/Short";
 import timeline from "../public/test-scene/timeline.json";
 
 export const FPS = 30;
@@ -85,5 +86,6 @@ export const Root = () => (
     <Composition id="MemoryShort" component={MemoryShort} durationInFrames={Math.ceil(MS_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="SoulmateShort" component={SoulmateShort} durationInFrames={Math.ceil(SM_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred1" component={Hundred1} durationInFrames={Math.ceil(H1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="LaughShort" component={LaughShort} durationInFrames={Math.ceil(LF_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
   </>
 );
