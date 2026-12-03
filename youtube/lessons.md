@@ -312,3 +312,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   0-3 s held at 100%+, then 100% -> 62% during "Every lie anyone tells you pays 100 dollars. Cash. Instantly.";
   a second slide over the narrated fact; flat through the twist; a drop at the end card. Show the rule happening
   instead of saying it (a second example in action), put facts as on-screen tags over action, no end card.
+- **Our numbers so far** (user screenshots, 2026-12-03, `research/stats-channel-2026-12-03.md`): standalone story
+  Shorts get 5-15x the views of the old teasers; the lies Short is the best (1.2K, 49% watched); every TikTok loses
+  most viewers at 0:01; every Instagram Reel drops off at the end card; the long video got 1 view in 2 days. Do:
+  standalone Shorts in proven "$X every time ___"/crush formats; frame 1 = payoff + a 3-5 word text hook; no rule
+  line after the hook (show a second example); no end card. (user data, 2026-12-03)

@@ -30,6 +30,7 @@ Everything gathered for the channel. Conclusions live in `youtube/viral-notes.md
 | `short-laugh-2026-12-03.md` | Idea check for the crush-laugh Short ("Make Us Laugh, Win $1000" 7-14M; open framing) |
 | `platform-gap-2026-12-03.md` | Why the laugh Short works on Instagram but not TikTok/YouTube; first-frame and scene-change rules |
 | `stats-laugh-2026-12-03.md` | Our own IG/TikTok/YouTube numbers for the laugh Short: TikTok loses at 0:01, IG cliff at the end card, 0 comments |
+| `stats-channel-2026-12-03.md` | All our numbers so far: standalone Shorts beat teasers 5-15x; TikTok loses at 0:01; IG end-card cliff; long video 1 view |
 | `voice-takes-dreams.md` | Acted-take results: speaker similarity and word match for every take, which were kept |
 
 
