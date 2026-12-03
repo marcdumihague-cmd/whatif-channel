@@ -317,3 +317,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   most viewers at 0:01; every Instagram Reel drops off at the end card; the long video got 1 view in 2 days. Do:
   standalone Shorts in proven "$X every time ___"/crush formats; frame 1 = payoff + a 3-5 word text hook; no rule
   line after the hook (show a second example); no end card. (user data, 2026-12-03)
+- **Keep reviewing our own work against real numbers** (user, 2026-12-03: "the feedback you are giving yourself is
+  what I have been trying to tell you"). After every batch of stats: map the retention curve onto the script line by
+  line, name what lost viewers, turn it into a rule, and apply it to the next video.
