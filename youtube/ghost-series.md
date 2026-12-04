@@ -37,3 +37,5 @@ mix, hf-check, contact sheet (test the new mask look first), render, deliver.
 0 s insult (70) · 9 s "standing right next to her" (contrast, 90) · 13 s you, masked, on camera · 17 s mom at the
 door while you're masked (near miss) · 20 s rent: release · 25 s "$38,214" (specific number) · 28 s Zoe "I'm marrying
 him" · 32 s Jace in YOUR mask · 35 s "I'm GHOST" · 41-44 s the threat (biggest peak) · 48 s the open question.
+
+**Vote options (user rule, 2026-12-05):** both options must lead to more parts; neither may end the story early. Test each with "if this wins, what are the next 2-3 parts?". Only the last 1-2 parts may offer an ending.

@@ -35,3 +35,5 @@ the two biggest story engines this month; few vertical series of it).
 - Profile picture: `video/out/locked-avatar.png` (comp `LockedAvatar`).
 - Category: Digital creator. Account stays Professional (needed for the API).
 - Link: none for now (keep viewers on the series).
+
+**Vote options (user rule, 2026-12-05):** both options must lead to more parts; neither may end the story early. Test each with "if this wins, what are the next 2-3 parts?". Only the last 1-2 parts may offer an ending.
