@@ -85,9 +85,9 @@ decides what I do next"; from Part 2 on, every part ends on 2 options voted on i
 comments, most likes wins). Plan and vote log: `youtube/crush-series.md`.
 
 Nothing is ever uploaded by Claude, with ONE exception (user OK, 2026-12-03): Claude may post Reels (Trial Reels once the account has enough followers;
-normal Reels until then) to the experiment Instagram account lockein.animatedstories (formerly lion.42875907) through Meta's API on its own and report what it posted and the numbers
+normal Reels until then) to the experiment Instagram account lockedin.animatedstories (formerly lion.42875907) through Meta's API on its own and report what it posted and the numbers
 (`youtube/instagram.md`). Everything else (YouTube, TikTok, other accounts) the user publishes.
-The lion account (now lockein.animatedstories) is its OWN channel with its OWN series (user rule, 2026-12-03): never post videos that are already on
+The lion account (now lockedin.animatedstories) is its OWN channel with its OWN series (user rule, 2026-12-03): never post videos that are already on
 misterwhatif (duplicates count as unoriginal content).
 
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,

@@ -25,7 +25,7 @@ Posting order: the standalone Shorts first (they stand on their own): lies, look
 
 Meta app "What If Poster" (Instagram API, Unified login, business portfolio "ciencia.util"). The token (an EAA
 Facebook-login token) is a network secret for graph.facebook.com on the whatif-channel environment; never in
-the repo or chat. Instagram account: lockein.animatedstories (formerly lion.42875907; renamed by the user 2026-12-04, the API account id is unchanged), IG user id 17841432027796042 (0 followers, 0 posts at connect).
+the repo or chat. Instagram account: lockedin.animatedstories (formerly lion.42875907; renamed by the user 2026-12-04, the API account id is unchanged), IG user id 17841432027796042 (0 followers, 0 posts at connect).
 Token permissions: instagram_basic, instagram_content_publish, instagram_manage_comments, instagram_manage_messages
 + instagram_manage_insights (added 2026-12-03 via the Unified-login configuration; stats work). Publishing limit: 100 posts / 24 h. Token lasts ~60 days
 (made 2026-12-03, renew by ~2027-01-30).

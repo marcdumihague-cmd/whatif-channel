@@ -1,4 +1,4 @@
-# Series: "Locked in the Mall Overnight With My Crush" (lockein.animatedstories, formerly lion.42875907)
+# Series: "Locked in the Mall Overnight With My Crush" (lockedin.animatedstories, formerly lion.42875907)
 
 The lion account's OWN series (user rule 2026-12-03: never post misterwhatif videos there). Claude makes and
 posts every part through the Meta API (`scripts/ig-post.sh`), then reads the numbers and the comments.
@@ -29,7 +29,7 @@ the two biggest story engines this month; few vertical series of it).
 
 ## Account profile (proposed 2026-12-04; the user sets it, the API can't)
 - Name (searchable on Instagram): **Locked In | Animated Stories**
-- Username: **@lockein.animatedstories** (set by the user 2026-12-04). The API account id is unchanged.
+- Username: **@lockedin.animatedstories** (set by the user 2026-12-04). The API account id is unchanged.
 - Bio: "Animated POV stories 🔒 / Locked in the mall overnight with my crush / New parts often · YOU vote what happens next 👇"
 - Profile picture: `video/out/locked-avatar.png` (comp `LockedAvatar`).
 - Category: Digital creator. Account stays Professional (needed for the API).
