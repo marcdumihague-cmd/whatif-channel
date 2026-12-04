@@ -55,4 +55,5 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
   Getting around that check is off limits; use vidIQ or `scripts/get_transcripts.py` on the user's
   own computer.
 - `ig-monetization-2026-12-04.md`: what Instagram pays and the follower thresholds (no open per-view program).
+- `money-plan-2026-12-04.md`: THE money goal (YouTube Partner Program + Full Story long videos), what each platform pays from Spain, milestones.
 - `stats-thoughts-tiktok-2026-12-05.md`: thoughts Short on TikTok at 3 h; the 0:01 cliff mapped to the narrator premise line.

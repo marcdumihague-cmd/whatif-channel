@@ -102,6 +102,13 @@ misterwhatif (duplicates count as unoriginal content).
 new third account**, so they can post Trial Reels. Every packaging and posting choice serves follows: a follow
 nudge in every video and caption, series parts that make people want the next one, and a steady posting rhythm.
 
+**Money goal (set in stone, user 2026-12-04):** Instagram pays nothing per view, so the money engine is the YouTube
+Partner Program on ONE YouTube channel: every vertical part also goes up there as a Short, and after every 4-6 parts a
+long "The Full Story (All Parts)" video (8+ min) earns the long-form ads (10-30x Shorts per view). Milestones: 1,000
+subs -> YPP (4,000 watch hours or 10M Shorts views/90 days) -> first €100 month -> €1,000/month. Extras: Facebook Page
+cross-posts, IG Gifts/brand deals. TikTok Creator Rewards isn't open in Spain: growth only. Plan + sources:
+`research/money-plan-2026-12-04.md`.
+
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,
 TikTok, Instagram), give them the title, thumbnail, description and tags (or caption and hashtags)
 for that platform, each backed by research done for that video: keyword search volume and
