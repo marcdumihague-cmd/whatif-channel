@@ -1,4 +1,4 @@
-# Reels posted by Claude to lion.42875907 (experiment account)
+# Reels posted by Claude to @lockein.animatedstories (formerly lion.42875907, experiment account)
 
 Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=views,reach,ig_reels_avg_watch_time,ig_reels_video_view_total_time,likes,comments,shares,saved"`
 

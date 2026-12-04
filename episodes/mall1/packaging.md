@@ -1,4 +1,4 @@
-# Packaging: Locked in the Mall Overnight With My Crush (Part 1), Instagram Reel on lion.42875907
+# Packaging: Locked in the Mall Overnight With My Crush (Part 1), Instagram Reel on @lockein.animatedstories
 
 Posted by Claude through the Meta API (the lion account's own series; not on misterwhatif).
 File: `video/out/mall1.mp4` (1080x1920). Re-render: `Mall1`.
