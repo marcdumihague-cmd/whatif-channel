@@ -1,104 +1,110 @@
 {
- "duration": 44.54,
- "estimated": true,
+ "duration": 44.143,
  "lines": [
   {
    "scene": "hook",
    "who": "YOU",
    "text": "You guys voted for roulette. All 757 dollars on red.",
+   "say": "You guys voted for roulette. All seven hundred fifty-seven dollars... on red.",
+   "hit": true,
    "start": 0.0,
-   "end": 3.77
+   "end": 4.438
   },
   {
    "scene": "hook",
    "who": "MAX",
    "text": "Everything? Jake, film this! Burger boy is going broke!",
-   "start": 3.95,
-   "end": 7.37
+   "say": "Everything?! Jake, film this! Burger boy is going broke!",
+   "start": 4.618,
+   "end": 9.058
   },
   {
    "scene": "table",
    "who": "THEO",
    "text": "Bro. If you lose, the bet's over. Tonight.",
-   "start": 7.67,
-   "end": 10.74
+   "start": 9.358,
+   "end": 12.341
   },
   {
    "scene": "table",
    "who": "YOU",
    "text": "Then it better hit.",
-   "start": 10.92,
-   "end": 12.59
+   "start": 12.521,
+   "end": 13.684
   },
   {
    "scene": "ava",
    "who": "AVA",
    "text": "You're actually doing this?",
-   "start": 12.89,
-   "end": 14.56
+   "start": 13.984,
+   "end": 15.526
   },
   {
    "scene": "ava",
    "who": "YOU",
    "text": "You said I got lucky. Let's find out.",
-   "start": 14.74,
-   "end": 17.81
+   "start": 15.706,
+   "end": 17.814
   },
   {
    "scene": "spin",
    "who": "NARRATOR",
    "text": "Max spins. 18 red slots out of 38. Worse than a coin flip.",
-   "start": 18.11,
-   "end": 22.93
+   "start": 18.114,
+   "end": 22.916
   },
   {
    "scene": "spin",
    "who": "NARRATOR",
    "text": "Black. Black. Red.",
-   "start": 23.11,
-   "end": 24.43
+   "start": 23.096,
+   "end": 24.986
   },
   {
    "scene": "win",
    "who": "THEO",
    "text": "Red! It's red!",
-   "start": 24.73,
-   "end": 26.05
+   "hit": true,
+   "start": 25.286,
+   "end": 26.752
   },
   {
    "scene": "win",
    "who": "NARRATOR",
    "text": "1,514 dollars. In 10 seconds.",
-   "start": 26.23,
-   "end": 28.25
+   "say": "Fifteen hundred and fourteen dollars. In ten seconds.",
+   "start": 26.932,
+   "end": 30.205
   },
   {
    "scene": "win",
    "who": "MAX",
    "text": "Double or nothing. Right now.",
-   "start": 28.43,
-   "end": 30.45
+   "say": "Double or nothing! Right now!",
+   "start": 30.385,
+   "end": 32.056
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Then you see it. Under the table, by Max's knee. A little button.",
-   "start": 30.75,
-   "end": 35.57
+   "hit": true,
+   "start": 32.356,
+   "end": 36.21
   },
   {
    "scene": "twist",
    "who": "AVA",
    "text": "He does this every party.",
-   "start": 35.75,
-   "end": 37.77
+   "start": 36.39,
+   "end": 37.918
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "Walk away with the money, or expose Max in front of everyone? Vote in the comments.",
-   "start": 38.07,
-   "end": 43.94
+   "start": 38.218,
+   "end": 42.943
   }
  ]
 }
