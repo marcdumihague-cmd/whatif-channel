@@ -106,3 +106,8 @@ Each fact in `episodes/dreams/script.json`, checked before writing:
   earnings overview, [support.google.com/youtube/answer/72902](https://support.google.com/youtube/answer/72902);
   [YouTube creator economy page](https://www.youtube.com/howyoutubeworks/creator-economy/)). Shown as an on-screen
   label, not spoken.
+
+## doubt (trial long video, 2026-12-04)
+- Golem effect, Babad, Inbar & Rosenthal 1982 (J. Educ. Psych. 74(4), 459): low-expectancy students of high-bias teachers did worse. TRUE (en.wikipedia.org/wiki/Golem_effect, cris.huji.ac.il).
+- Pygmalion, Rosenthal & Jacobson 1968: "bloomers" gained more IQ points (12.2 vs 8.4, Time 1968). REPORTED, disputed (Thorndike; failed replications, Jussim/Rutgers): the script says "reported".
+- Asch: ~75% conformed at least once on 12 critical trials (74-76% by source; ~1/3 of trials overall). TRUE (simplypsychology.org/asch-conformity.html, Wikipedia).
