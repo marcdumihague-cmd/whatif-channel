@@ -462,6 +462,20 @@ elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft a
     for k in range(7):
         place(sfx, beat_, S(12) + k * 0.7, 0.3)  # a heartbeat under the threat and the question
     quiets = [(S(12) - 0.2, E(12) + 0.3)]
+elif name == "doubt":  # cues mirror video/src/dt/Episode.tsx: a soft phone buzz on every ding; earshot foley, low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    find = lambda s: next(i for i, l in enumerate(L) if l["text"].startswith(s))
+    buzz = es("phone/vibrate")
+    dings = [S(1), S(3), S(7), S(10), S(17), S(20), S(23)] + [F(find("The whole showroom"), f) for f in (0.2, 0.44, 0.68)]
+    dings += [F(find("Ding, ding, ding"), f) for f in (0, 0.3, 0.6, 0.9)]
+    for d in dings:
+        place(sfx, buzz, d, 0.22)
+    g = find("Ding. Ding. Ding. Ding.")
+    for k in range(8):
+        place(sfx, buzz, F(g, k / 8), 0.18)  # the gala: dings pile up
+    place(sfx, es("crowd/cheer"), F(find("Then 10 more"), 0.3), 0.22)  # the ovation
+    place(sfx, buzz, S(find("Ding. But not your phone")), 0.3)  # Theo's phone
+    quiets = [(S(find("Asch.")) - 0.6, E(find("Asch."))), (S(find("Ding. But not your phone")) - 0.4, S(find("Ding. But not your phone")))]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
