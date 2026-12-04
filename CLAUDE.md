@@ -107,7 +107,10 @@ Partner Program on ONE YouTube channel: every vertical part also goes up there a
 long "The Full Story (All Parts)" video (8+ min) earns the long-form ads (10-30x Shorts per view). Milestones: 1,000
 subs -> YPP (4,000 watch hours or 10M Shorts views/90 days) -> first €100 month -> €1,000/month. Extras: Facebook Page
 cross-posts, IG Gifts/brand deals. TikTok Creator Rewards isn't open in Spain: growth only. Plan + sources:
-`research/money-plan-2026-12-04.md`.
+`research/money-plan-2026-12-04.md`. The GHOST series gets its own new YouTube channel (user, 2026-12-04; the user uploads).
+**YouTube cuts (user rule, 2026-12-04):** votes happen only in Instagram comments, so the YouTube version of a series
+part never asks to vote or says "you voted": its own end line ("Which one would you pick?") and no comment card.
+GHOST: comps `Ghost1YT`, `Ghost2YT` (episodes `ghost1yt`, `ghost2yt`; only the changed lines are re-voiced).
 
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,
 TikTok, Instagram), give them the title, thumbnail, description and tags (or caption and hashtags)

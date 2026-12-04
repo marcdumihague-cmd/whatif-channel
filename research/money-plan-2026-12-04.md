@@ -17,6 +17,9 @@ content, judged across the channel (YouTube clarification, July 2026). Our serie
 continuity: keep every part a different story beat, never templated copies.
 
 ## The goal (set 2026-12-04)
+Update (user, same day): the GHOST series goes on its OWN new YouTube channel (not misterwhatif); each part as a
+YouTube cut without the comment vote (votes live on Instagram).
+
 **One YouTube channel gets into the YouTube Partner Program, then earns from long "Full Story" videos.**
 Shorts alone pay almost nothing (1,000,000 Shorts views ≈ $50); long-form pays 10-30x more per view.
 

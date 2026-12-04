@@ -1,0 +1,117 @@
+{
+ "title": "My Crush Doesn't Know I'm Her Favorite YouTuber (Part 1) [YouTube]",
+ "series": "ghost",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "roommate",
+  "JACE": "rich",
+  "DEV": "theo",
+  "MOM": "mom"
+ },
+ "facts": [
+  {
+   "claim": "YouTube pays partners 55% of the net ad revenue from ads on their videos' watch pages",
+   "source": "https://support.google.com/youtube/answer/72902"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "ZOE",
+   "text": "Ew. Don't sit there. That seat's for people who matter.",
+   "say": "Ew! Don't sit THERE. That seat's for people who matter.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "ZOE",
+   "text": "Shh! GHOST just posted!"
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "GHOST. 4 million subscribers. Her favorite YouTuber.",
+   "say": "Ghost. 4 million subscribers. Her favorite YouTuber."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "And he's standing right next to her. Holding a tray.",
+   "hit": true
+  },
+  {
+   "scene": "night",
+   "who": "YOU",
+   "text": "What's up, ghosts! Today I'm spending 10,000 dollars in 10 minutes!",
+   "say": "What's up, GHOSTS! Today I'm spending ten thousand dollars in ten minutes!"
+  },
+  {
+   "scene": "night",
+   "who": "MOM",
+   "text": "Lights off, baby. School tomorrow."
+  },
+  {
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "Mom thinks you fix laptops. She has no idea who paid her rent this month."
+  },
+  {
+   "scene": "school",
+   "who": "DEV",
+   "text": "Bro. YouTube just paid you 38,000 dollars.",
+   "say": "Bro. YouTube just paid you thirty-eight thousand dollars."
+  },
+  {
+   "scene": "school",
+   "who": "ZOE",
+   "text": "If I ever meet GHOST, I'm marrying him. Literally.",
+   "say": "If I EVER meet Ghost, I'm marrying him. Literally."
+  },
+  {
+   "scene": "school",
+   "who": "YOU",
+   "text": "Bold plan, Zoe."
+  },
+  {
+   "scene": "jace",
+   "who": "NARRATOR",
+   "text": "Then Jace walks in. Wearing your mask.",
+   "hit": true
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "Yeah. It's true. I'm GHOST.",
+   "say": "Yeah... it's true. I'M Ghost."
+  },
+  {
+   "scene": "jace",
+   "who": "ZOE",
+   "text": "Oh my gosh! I knew it!",
+   "say": "Oh my GOSH! I KNEW it!"
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then your phone buzzes. A text from Jace."
+  },
+  {
+   "scene": "twist",
+   "who": "JACE",
+   "text": "I know it's you. Play along, or everyone sees your face.",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "What would you do? Part 2 shows what happens."
+  }
+ ],
+ "note": "YouTube cut: no comment vote (votes happen on Instagram)"
+}
