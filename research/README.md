@@ -33,6 +33,7 @@ Everything gathered for the channel. Conclusions live in `youtube/viral-notes.md
 | `stats-channel-2026-12-03.md` | All our numbers so far: standalone Shorts beat teasers 5-15x; TikTok loses at 0:01; IG end-card cliff; long video 1 view |
 | `what-wins-2026-12-03.md` | What wins now ("What Would You Do?" POV series, "My Crush" Shorts), hook patterns, 5 fresh hooks |
 - `hashtags-crush-stories-2026-12-04.md`: which hashtags the most-viewed crush/trapped animated stories use (pick: #animation #crush #storytime #whatif #lovestory).
+- `hashtag-count-2026-12-04.md`: how many hashtags (183-video sample + studies): Instagram 5, TikTok 5 (no #fyp), YouTube Shorts 3-4; count matters less than relevance.
 | `voice-takes-dreams.md` | Acted-take results: speaker similarity and word match for every take, which were kept |
 
 

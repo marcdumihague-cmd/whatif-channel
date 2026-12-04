@@ -27,7 +27,7 @@ Pin these two comments (the poll; most likes wins Part 3):
 - "B = expose Max in front of everyone 🔥"
 
 ## TikTok
-Caption: You voted. All $757 on red at Max's party 🎰 Then I saw the button under his table... A: walk away or B: expose Max? 👇 #animation #storytime #whatif #crush #fyp
+Caption: You voted. All $757 on red at Max's party 🎰 Then I saw the button under his table... A: walk away or B: expose Max? 👇 #animation #storytime #whatif #crush #money
 
 ## Instagram Reels
 Caption: You voted: all $757 on red 🎰 Part 2
