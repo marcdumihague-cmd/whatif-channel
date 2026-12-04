@@ -26,3 +26,11 @@ the two biggest story engines this month; few vertical series of it).
 | Part | Choice offered | Winner (most liked) |
 |---|---|---|
 | 1 | A hide in a store / B run for the exit | (pending) |
+
+## Account profile (proposed 2026-12-04; the user sets it, the API can't)
+- Name (searchable on Instagram): **Locked In | Animated Stories**
+- Username: suggest **@lockedin.stories** (or @lockedin.pov / @lockedin.animated if taken). Changing it does not break posting: the API uses the account id.
+- Bio: "Animated POV stories 🔒 / Locked in the mall overnight with my crush / New parts often · YOU vote what happens next 👇"
+- Profile picture: `video/out/locked-avatar.png` (comp `LockedAvatar`).
+- Category: Digital creator. Account stays Professional (needed for the API).
+- Link: none for now (keep viewers on the series).
