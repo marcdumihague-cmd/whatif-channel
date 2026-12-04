@@ -394,3 +394,4 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-04 (user): "the plot twist at the end is boring" ($100 Part 2: a rigged button + walk away / expose). A twist must flip what the viewer believed and raise the stakes in one move (the win was bait); the two options must both be tempting and risky, never one obvious "safe" choice.
 - 2026-12-04: the Meta API answered "API access blocked" (OAuthException code 200, subcode 5258005) to every call, even reads; the user has to check the app dashboard. Don't retry in a loop.
 - 2026-12-04 (user): goal = 200 followers on misterwhatif12, lockedin.animatedstories and the new third account (Trial Reels unlock). Follow nudges everywhere, series hooks, steady rhythm.
+- 2026-12-04 (user): when a part shows the vote, use the REAL top commenter's username from the previous part (Part 2: @mehmettahirpaker). Ask the user for it if they haven't given it.

@@ -70,7 +70,7 @@ Code: `video/src/h1/Short.tsx` (MAX, UNIFORM looks exported there), scripts `epi
 
 | Part | Ends with | Winner (from the user) |
 |---|---|---|
-| 1 | Max's bet ($100 to $10,000 by prom; win his car, lose = his butler); garage-sale games, one sealed: $757. Ends "The most liked comment decides what I do next" | roulette, everything on red (user, 2026-12-04) |
+| 1 | Max's bet ($100 to $10,000 by prom; win his car, lose = his butler); garage-sale games, one sealed: $757. Ends "The most liked comment decides what I do next" | roulette, everything on red (top comment by @mehmettahirpaker, user 2026-12-04; shown by name in Part 2) |
 | 2 | Roulette at Max's party, all $757 on red: red, $1,514. Max slams down his car keys (his car vs your $1,514, one spin); the button under the table; Ava: "He let you win the first one." Ends A: take the bet, Ava cuts his button / B: go live and expose Max. "Vote in the comments" | |
 
 - Jake: Max's friend who films (his video goes viral). Max's voice: `rich3` (energetic, 2026-12-03).

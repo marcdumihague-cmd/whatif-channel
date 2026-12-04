@@ -175,7 +175,7 @@ const SaleFlash: React.FC<ShotProps> = ({ t, t0, t1 }) => (
 );
 // 4: your Part 1 video's comments: the top one, ROULETTE, lights up
 const Comments: React.FC<ShotProps> = ({ t, t0, t1 }) => {
-  const rows: [string, string, string][] = [["@kayla.j", "ROULETTE. ALL ON RED", "12.4K"], ["@deshawn22", "sneaker flips bro", "3.1K"], ["@mia_reads", "ask Ava for help", "2.7K"], ["@tobyyy", "buy more games", "901"]];
+  const rows: [string, string, string][] = [["@mehmettahirpaker", "ROULETTE. ALL ON RED", "12.4K"], ["@deshawn22", "sneaker flips bro", "3.1K"], ["@mia_reads", "ask Ava for help", "2.7K"], ["@tobyyy", "buy more games", "901"]];
   const hi = t >= F(4, 0.45);
   return (
     <AbsoluteFill>
