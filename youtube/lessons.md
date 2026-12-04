@@ -380,3 +380,4 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 
 ## 2026-12-04
 - Don't (user: "those are not good"): pick hashtags by feel. Count the hashtags on the most-viewed videos in the niche this month, weighted by views, and use the top 3-5 (`research/hashtags-crush-stories-2026-12-04.md`). Max 5 on Instagram (reported cap since Dec 2025).
+- Do (user 2026-12-04): ask for the follow without drawing attention away: no spoken line; a faint handle under the HUD all video, a small Instagram-blue "+ Follow for Part 2" button that pops in ~1 s after the end box, and one caption line "Follow so you don't miss Part 2".

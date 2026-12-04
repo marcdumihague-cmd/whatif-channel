@@ -30,6 +30,7 @@ const Clock: React.FC<{ t: number }> = ({ t }) => {
       <div style={{ padding: "12px 34px", borderRadius: 26, background: "rgba(11,14,26,0.85)", border: "5px solid #8FB7FF", fontFamily: font, fontWeight: 900, fontSize: 52, color: "#FFFFFF" }}>
         <span style={{ color: "#FF6B6B" }}>●</span> LOCKED IN · {hh}:{String(mm).padStart(2, "0")} PM
       </div>
+      <div style={{ position: "absolute", top: 92, fontFamily: font, fontWeight: 700, fontSize: 28, color: "#FFFFFF", opacity: 0.55 }}>@lockedin.animatedstories</div>
     </div>
   );
 };
@@ -242,6 +243,10 @@ const Twist: React.FC<ShotProps> = ({ t, t0, t1 }) => {
       </VFrame>
       {t >= S(16) - 0.1 && <div style={{ position: "absolute", left: 50, right: 50, top: 360, padding: "22px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 64, lineHeight: 1.05, color: "#FFFFFF", transform: `scale(${Math.min(1, pop(t, S(16)))})` }}>
         TOP COMMENT<br /><span style={{ color: "#FFE14A" }}>DECIDES WHAT'S NEXT</span>
+      </div>}
+      {/* a small Instagram-style follow button under the vote box: one quiet nudge, at the moment viewers decide */}
+      {t >= S(16) + 0.9 && <div style={{ position: "absolute", left: 0, right: 0, top: 560, display: "flex", justifyContent: "center", transform: `translateY(${Math.sin(t * 3) * 6}px) scale(${Math.min(1, pop(t, S(16) + 0.9))})` }}>
+        <div style={{ padding: "12px 34px", borderRadius: 18, background: "#0095F6", fontFamily: font, fontWeight: 800, fontSize: 40, color: "#FFFFFF", boxShadow: "0 6px 0 rgba(0,0,0,0.3)" }}>+ Follow for Part 2</div>
       </div>}
     </AbsoluteFill>
   );

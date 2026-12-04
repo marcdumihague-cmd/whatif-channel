@@ -19,6 +19,7 @@ the two biggest story engines this month; few vertical series of it).
 ## Rules for every part
 - Part 1 ends with no options: "So what do we do now? The top comment decides what we do next." (user 2026-12-04). Every later part says "You guys voted for ___"
   early and ends with an A/B choice + "Vote in the comments" (user rule).
+- Follow nudge (user 2026-12-04), never a spoken line: a faint @lockedin.animatedstories under the clock all video, a small blue "+ Follow for Part 2" button under the end box, and "Follow so you don't miss Part N+1" in the caption.
 - Frame 1: payoff image + PART badge + 3-5 word text hook. A new place every 6-8 s. No end card.
 - After 4-6 parts: "The Full Story (All Parts)".
 
