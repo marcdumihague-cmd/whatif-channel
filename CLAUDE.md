@@ -90,6 +90,10 @@ normal Reels until then) to the experiment Instagram account lockedin.animatedst
 The lion account (now lockedin.animatedstories) is its OWN channel with its OWN series (user rule, 2026-12-03): never post videos that are already on
 misterwhatif (duplicates count as unoriginal content).
 
+**Current goal (user, 2026-12-04): 200 followers on each of misterwhatif12, lockedin.animatedstories and the user's
+new third account**, so they can post Trial Reels. Every packaging and posting choice serves follows: a follow
+nudge in every video and caption, series parts that make people want the next one, and a steady posting rhythm.
+
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,
 TikTok, Instagram), give them the title, thumbnail, description and tags (or caption and hashtags)
 for that platform, each backed by research done for that video: keyword search volume and

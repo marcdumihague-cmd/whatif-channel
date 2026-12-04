@@ -23,9 +23,16 @@ Tags: pov your soulmate, soulmate pov, soulmate on your wrist, 16th birthday sou
 
 ## TikTok
 
-Caption: POV: your soulmate's bank balance shows up on your wrist... and it says $3 💸 Would you tell Theo? #pov #soulmate #whatif #animation #fyp
+Caption: POV: your soulmate's bank balance shows up on your wrist... and it says $3 💸 Would you tell Theo? #pov #soulmate #animation #storytime #whatif
 
 ## Instagram Reels
 
-Caption: On your 16th birthday, your soulmate's bank balance appears on your wrist. Yours says $3. So you set a trap... 👀 Would you tell Theo? 👇
-#pov #soulmate #whatif #animation #reels
+Caption: On your 16th birthday, your soulmate's bank balance appears on your wrist. Yours says $3 💸
+So you set a trap... Would you tell Theo? 👇
+Follow for more 🔥
+#pov #soulmate #animation #storytime #whatif
+
+Hashtags updated 2026-12-04: #pov #soulmate (this format's own tags, `research/short-soulmate-2026-12-02.md`) +
+#animation #storytime #whatif (the most-used tags of this month's winning story videos,
+`research/hashtags-crush-stories-2026-12-04.md`); 5 per `research/hashtag-count-2026-12-04.md`, no #fyp / #reels.
+ig-caption lint: READY.
