@@ -1,0 +1,24 @@
+{
+ "title": "$100 to $10,000 by Prom (Part 2)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "THEO": "theo", "AVA": "roommate", "MAX": "rich3"},
+ "facts": [
+  {"fact": "An American roulette wheel has 38 pockets: 18 red, 18 black, 0 and 00, so a bet on red wins 18 times in 38 (47.4%).", "source": "https://en.wikipedia.org/wiki/Roulette"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "YOU", "text": "You guys voted for roulette. All 757 dollars on red.", "say": "You guys voted for roulette. All seven hundred fifty-seven dollars... on red.", "hit": true},
+  {"scene": "hook", "who": "MAX", "text": "Everything? Jake, film this! Burger boy is going broke!", "say": "Everything?! Jake, film this! Burger boy is going broke!"},
+  {"scene": "table", "who": "THEO", "text": "Bro. If you lose, the bet's over. Tonight."},
+  {"scene": "table", "who": "YOU", "text": "Then it better hit."},
+  {"scene": "ava", "who": "AVA", "text": "You're actually doing this?"},
+  {"scene": "ava", "who": "YOU", "text": "You said I got lucky. Let's find out."},
+  {"scene": "spin", "who": "NARRATOR", "text": "Max spins. 18 red slots out of 38. Worse than a coin flip."},
+  {"scene": "spin", "who": "NARRATOR", "text": "Black. Black. Red."},
+  {"scene": "win", "who": "THEO", "text": "Red! It's red!", "hit": true},
+  {"scene": "win", "who": "NARRATOR", "text": "1,514 dollars. In 10 seconds.", "say": "Fifteen hundred and fourteen dollars. In ten seconds."},
+  {"scene": "win", "who": "MAX", "text": "Double or nothing. Right now.", "say": "Double or nothing! Right now!"},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then you see it. Under the table, by Max's knee. A little button.", "hit": true},
+  {"scene": "twist", "who": "AVA", "text": "He does this every party."},
+  {"scene": "end", "who": "NARRATOR", "text": "Walk away with the money, or expose Max in front of everyone? Vote in the comments."}
+ ]
+}
