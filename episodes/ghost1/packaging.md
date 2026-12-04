@@ -11,13 +11,15 @@ Doesn't Know I'm Her Favorite..." still carries the premise). Copies the winning
 but she DOESN'T KNOW it's ME") in plain words. Scored: "My Crush Is My Biggest Fan (Part 1)" 100 (vaguer),
 "My Crush Doesn't Know I'm GHOST (Part 1)" 100 (GHOST means nothing to a new viewer), "...I Have 4M Subscribers (Part 1)" 98.
 
-## YouTube Shorts
+## YouTube Shorts (new GHOST channel; upload the YouTube cut `video/out/ghost1yt.mp4`, no comment vote)
+Title: **My Crush Doesn't Know I'm Her Favorite YouTuber (Part 1)**
 Description:
 > My crush thinks I'm a nobody. She doesn't know I'm GHOST, her favorite YouTuber, 4 million subscribers.
-> Then Jace told everyone HE was GHOST... and texted me a photo of my face. What do I do? The top comment decides 👇
-> #shorts #animation #crush #storytime
+> Then Jace told everyone HE was GHOST... and texted me a photo of my face. What would you do?
+> Subscribe for Part 2 👻
+> #shorts #animation #crush
 
-Tags: my crush doesn't know it's me, secret youtuber, faceless youtuber, crush, animated story, pov, part 1, shorts
+Tags: my crush doesn't know it's me, secret youtuber, faceless youtuber, crush story, animated story, pov, part 1
 
 ## TikTok
 Caption: My crush doesn't know I'm her favorite YouTuber 👻 Then the captain said HE was me... and texted me THIS. What do I do? Top comment decides 👇 Part 1 #animation #crush #storytime #whatif #lovestory

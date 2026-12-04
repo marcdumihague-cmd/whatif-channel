@@ -22,3 +22,15 @@ Which one? A or B, the most liked decides Part 3 👇 Follow so you don't miss P
 ```
 Cover: the first frame (PART 2 + "I SHOWED MY FACE", Jace in the mask, Zoe, you).
 After posting: pin two comments "A: tell Mom everything" and "B: hide at Zoe's"; reply to early comments.
+
+## YouTube Shorts (new GHOST channel; upload the YouTube cut `video/out/ghost2yt.mp4`, no comment vote)
+Title: **My Crush Doesn't Know I'm Her Favorite YouTuber (Part 2)** (same series title, numbered: viewers search the
+next part by it)
+Description:
+> I showed my face in front of the whole school. 9 million views, a million new subscribers, and my crush finally
+> noticed me... then 200 fans showed up at my house. Tell Mom, or hide at her place? Which one would you pick?
+> Subscribe for Part 3 👻
+> #shorts #animation #crush
+
+Tags: my crush doesn't know it's me, secret youtuber, face reveal, crush story, animated story, pov, part 2
+YouTube's first 3 hashtags show above the title: 3 tags (`research/hashtag-count-2026-12-04.md`).
