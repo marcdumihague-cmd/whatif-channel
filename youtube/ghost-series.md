@@ -45,7 +45,8 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 ## Vote log
 | Part | Ending | Winner (most liked) |
 |---|---|---|
-| 1 | Jace texts: "I know it's you. Play along, or everyone sees your face." Open: the top comment decides | (pending) |
+| 1 | Jace texts: "I know it's you. Play along, or everyone sees your face." Open: the top comment decides | @jakemurphyyea "show ur face" (25 likes at 2.5 h) |
+| 2 | You unmask in front of the school, +1M subs, Zoe flirts; Jace posts your address, 200 fans on the lawn, Mom at the door. A: tell Mom everything (even the money) / B: hide at Zoe's tonight | (pending) |
 
 ## Beat map, Part 1 (stacked mini peaks; estimated times)
 0 s insult (70) · 9 s "standing right next to her" (contrast, 90) · 13 s you, masked, on camera · 17 s mom at the

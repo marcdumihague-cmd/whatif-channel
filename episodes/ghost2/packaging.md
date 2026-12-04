@@ -1,0 +1,24 @@
+# Packaging: My Crush Doesn't Know I'm Her Favorite YouTuber (Part 2)
+
+Account: @ghost.animatedstories (Claude posts). File: `video/out/ghost2.mp4` (1080x1920).
+Series title kept from Part 1 (title.py 98; a numbered series keeps one title so viewers find the next part, see
+`research/series-ghost-2026-12-04.md`). Hashtags: the same 5 as Part 1 (`research/hashtags-crush-stories-2026-12-04.md`,
+`research/hashtag-count-2026-12-04.md`); Part 1 with them reached 1,688 accounts in 2.5 h from 0 followers.
+
+## The vote it answers
+Part 1's top comment: @jakemurphyyea "show ur face" (25 likes, 2026-12-04 22:30 UTC; next: "flex bands" 7, "show your
+face" 3). Credited on screen at ~16 s.
+
+## Ending (keeps the series going, rule 2026-12-05)
+A: tell Mom everything, even the money -> Mom's reaction, she wants to manage/quit the channel, Jace escalates.
+B: hide at Zoe's tonight -> a night at the crush's house, Mom panics, Jace finds out, Zoe's own secret.
+
+## Instagram Reels caption (caption.py: READY)
+```
+My crush found out I'm her favorite YouTuber 👻 Part 2
+You voted: show my face. So I did. Then 200 fans showed up at my house...
+Which one? A or B, the most liked decides Part 3 👇 Follow so you don't miss Part 3 🔥
+#animation #crush #storytime #whatif #lovestory
+```
+Cover: the first frame (PART 2 + "I SHOWED MY FACE", Jace in the mask, Zoe, you).
+After posting: pin two comments "A: tell Mom everything" and "B: hide at Zoe's"; reply to early comments.

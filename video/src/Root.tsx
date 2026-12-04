@@ -44,6 +44,7 @@ import { Short as ChoiceShort, DURATION as CH_DURATION } from "./ch/Short";
 import { Short as BalanceShort, DURATION as BA_DURATION } from "./ba/Short";
 import { Short as CringeShort, DURATION as CR_DURATION } from "./cr/Short";
 import { Short as Ghost1, DURATION as GH1_DURATION, Avatar as GhostAvatar } from "./gh/Short";
+import { Short as Ghost2, DURATION as GH2_DURATION } from "./g2/Short";
 import { Short as Mall1Short, DURATION as ML_DURATION, Avatar as LockedAvatar } from "./ml/Short";
 import { Short as Hundred2Short, DURATION as H2_DURATION } from "./h2/Short";
 import timeline from "../public/test-scene/timeline.json";
@@ -99,6 +100,7 @@ export const Root = () => (
     <Composition id="BalanceShort" component={BalanceShort} durationInFrames={Math.ceil(BA_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="CringeShort" component={CringeShort} durationInFrames={Math.ceil(CR_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost1" component={Ghost1} durationInFrames={Math.ceil(GH1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Ghost2" component={Ghost2} durationInFrames={Math.ceil(GH2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Still id="GhostAvatar" component={GhostAvatar} width={1080} height={1080} />
     <Composition id="Mall1" component={Mall1Short} durationInFrames={Math.ceil(ML_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred2" component={Hundred2Short} durationInFrames={Math.ceil(H2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />

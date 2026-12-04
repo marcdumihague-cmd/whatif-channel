@@ -424,6 +424,20 @@ elif name == "ghost1":  # cues mirror video/src/gh/Short.tsx; earshot foley, sof
     for k in range(6):
         place(sfx, beat_, S(14) + k * 0.7, 0.3)  # a heartbeat under the threat and the question
     quiets = [(S(14), E(14) + 0.3)]
+elif name == "ghost2":  # cues mirror video/src/g2/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("crowd/cheer"), 0.1, 0.12)  # the cafeteria hypes Jace
+    place(sfx, es("phone/vibrate"), S(4) + 0.1, 0.3)  # the threat, in the catch-up
+    steps = [es("step/concrete", seed=k, events=1) for k in range(3)]
+    for k in range(3):
+        place(sfx, steps[k % 3], S(6) + 0.1 + k * 0.4, 0.22)  # you walk up to Jace
+    place(sfx, es("crowd/cheer"), F(9, 0.6), 0.2)  # the unmasking
+    place(sfx, es("crowd/cheer"), S(14) + 0.3, 0.18)  # fans on the lawn
+    place(sfx, es("door/opening"), S(16) - 0.5, 0.22)  # Mom opens the door
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(17) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(16) - 0.4, S(16))]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt

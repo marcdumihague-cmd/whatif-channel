@@ -16,14 +16,14 @@ const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
 
-const ME: Look = { ...YOU, top: "#2E3F73" };
-const ZOE: Look = { ...extra(2), hair: "#E9C46A", hairStyle: "pony", top: "#F27BA8", outfit: "jacket", under: "#FFF1F6", lashes: true, skin: "#F2C4A4", iris: "#4F86C6", pants: "#2B2F45", shoes: "#F2F4F8" };
-const JACE: Look = { ...extra(4), hair: "#3A2418", hairStyle: "slick", top: "#C8343F", outfit: "jacket", under: "#F2F4F8", skin: "#D9A07A", tall: 1.07, pants: "#2E3550", iris: "#6B4A2E" };
-const DEV: Look = { ...extra(1), hair: "#1D1614", hairStyle: "buzz", top: "#3BA55C", outfit: "hoodie", skin: "#8A5A40", glasses: true, iris: "#6B4A2E" };
+export const ME: Look = { ...YOU, top: "#2E3F73" };
+export const ZOE: Look = { ...extra(2), hair: "#E9C46A", hairStyle: "pony", top: "#F27BA8", outfit: "jacket", under: "#FFF1F6", lashes: true, skin: "#F2C4A4", iris: "#4F86C6", pants: "#2B2F45", shoes: "#F2F4F8" };
+export const JACE: Look = { ...extra(4), hair: "#3A2418", hairStyle: "slick", top: "#C8343F", outfit: "jacket", under: "#F2F4F8", skin: "#D9A07A", tall: 1.07, pants: "#2E3550", iris: "#6B4A2E" };
+export const DEV: Look = { ...extra(1), hair: "#1D1614", hairStyle: "buzz", top: "#3BA55C", outfit: "hoodie", skin: "#8A5A40", glasses: true, iris: "#6B4A2E" };
 const subs = (t: number) => Math.round(4012000 + t * 420);
 
 // GHOST's mask: white, two black slits; drawn over the head (Person `face`)
-const Mask: React.FC = () => (
+export const Mask: React.FC = () => (
   <g>
     <path d="M -70 -8 C -100 -8 -100 4 -112 10 M 70 -8 C 100 -8 100 4 112 10" stroke="#1B1E2B" strokeWidth={6} fill="none" />
     <ellipse cx={0} cy={6} rx={66} ry={76} fill="#F4F6FA" stroke="#B9C0CE" strokeWidth={4} />
@@ -31,7 +31,7 @@ const Mask: React.FC = () => (
     <path d="M -12 44 Q 0 50 12 44" stroke="#B9C0CE" strokeWidth={5} fill="none" strokeLinecap="round" />
   </g>
 );
-const MaskHeld: React.FC = () => <g transform="translate(0 -40) scale(0.55)"><Mask /></g>;
+export const MaskHeld: React.FC = () => <g transform="translate(0 -40) scale(0.55)"><Mask /></g>;
 const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
 );
