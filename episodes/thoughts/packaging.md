@@ -24,9 +24,15 @@ Pin this comment: "A = tell her, B = keep the money 👇"
 
 ## TikTok
 
-Caption: Every thought my crush has = $100 💭💸 Then I walked up to her... A: tell her or B: keep the money? #whatif #crush #animation #storytime #fyp
+Caption: Every thought my crush has = $100 💭💸 Then I walked up to her... A: tell her or B: keep the money? #animation #crush #storytime #whatif #lovestory
 
 ## Instagram Reels
 
-Caption: I can hear my crush's thoughts. Every one pays $100. Then her brain froze... A or B? 👇
-#whatif #crush #animation #animatedstory #reels
+Caption: I can hear my crush's thoughts. Every one pays $100 💭
+Then her brain froze... Tell her, or keep the money? Comment A or B 👇
+Follow for more 🔥
+#animation #crush #storytime #whatif #lovestory
+
+Hashtags updated 2026-12-04 to the research (`research/hashtags-crush-stories-2026-12-04.md`, `research/hashtag-count-2026-12-04.md`):
+the 5 tags winning crush stories use this month, 5 on Instagram and TikTok, no #fyp / #reels / #animatedstory (no winner uses them).
+ig-caption lint: READY.

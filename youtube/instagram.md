@@ -38,3 +38,8 @@ Posting: `scripts/ig-post.sh <video> <name> "<caption>"` (public copy on the `me
 - Its PUBLIC numbers work with the saved token via business discovery (likes, comments, followers, posts; no views):
   `curl -sg "https://graph.facebook.com/v23.0/17841432027796042?fields=business_discovery.username(misterwhatif12){followers_count,media_count,media.limit(10){caption,like_count,comments_count,timestamp,permalink}}"`
 - Never post to misterwhatif (user rule). Note: curl needs `-g` for these `{...}` field queries (brace globbing).
+
+## Posting frequency (user rule, 2026-12-04)
+Post as many Reels as wanted on lockedin.animatedstories, but only once the previous Reel has stopped getting views
+for a few hours (insights `views` flat across checks hours apart) and it is clear it won't get much more. If it is
+still climbing, or it's unclear, ask the user first. Log each check's numbers in `youtube/instagram-posts.md`.
