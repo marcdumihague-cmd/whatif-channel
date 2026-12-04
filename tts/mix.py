@@ -424,7 +424,7 @@ elif name == "cringe":  # cues mirror video/src/cr/Short.tsx
     place(sfx, es("laugh/crowd"), F(4, 0.5), 0.15)  # the class laughs at "Mom"
     place(sfx, es("laugh/crowd", seed=2), F(7, 0.7), 0.15)  # the lunch line
     quiets = [(S(10), E(10))]
-elif name == "ghost1":  # cues mirror video/src/gh/Short.tsx; earshot foley, soft and low
+elif name in ("ghost1", "ghost1yt"):  # cues mirror video/src/gh/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("plate/ceramic"), 0.15, 0.2)  # the tray in frame 1
     place(sfx, es("switch/lamp"), S(4) - 0.25, 0.25)  # the ring light clicks on as the mask goes on
@@ -438,7 +438,7 @@ elif name == "ghost1":  # cues mirror video/src/gh/Short.tsx; earshot foley, sof
     for k in range(6):
         place(sfx, beat_, S(14) + k * 0.7, 0.3)  # a heartbeat under the threat and the question
     quiets = [(S(14), E(14) + 0.3)]
-elif name == "ghost2":  # cues mirror video/src/g2/Short.tsx; earshot foley, soft and low
+elif name in ("ghost2", "ghost2yt"):  # cues mirror video/src/g2/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("crowd/cheer"), 0.1, 0.12)  # the cafeteria hypes Jace
     place(sfx, es("phone/vibrate"), S(4) + 0.1, 0.3)  # the threat, in the catch-up

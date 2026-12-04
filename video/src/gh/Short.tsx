@@ -5,6 +5,8 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import timeline from "../../public/ghost1/timeline.json";
 import lips from "../../public/ghost1/lips.json";
+import timelineYT from "../../public/ghost1yt/timeline.json";
+import lipsYT from "../../public/ghost1yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, Mood, Look, YOU, MOM, extra, font, World, Layer } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
@@ -12,15 +14,11 @@ import { VFrame, VShell } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
 import { Cafeteria, LunchTable, Bedroom, Hallway, Street } from "../tw/sets";
 
-const TL = timeline as Timeline;
-const { S, E, F, say } = lines(TL, lips);
-export const DURATION = TL.duration;
 
 export const ME: Look = { ...YOU, top: "#2E3F73" };
 export const ZOE: Look = { ...extra(2), hair: "#E9C46A", hairStyle: "pony", top: "#F27BA8", outfit: "jacket", under: "#FFF1F6", lashes: true, skin: "#F2C4A4", iris: "#4F86C6", pants: "#2B2F45", shoes: "#F2F4F8" };
 export const JACE: Look = { ...extra(4), hair: "#3A2418", hairStyle: "slick", top: "#C8343F", outfit: "jacket", under: "#F2F4F8", skin: "#D9A07A", tall: 1.07, pants: "#2E3550", iris: "#6B4A2E" };
 export const DEV: Look = { ...extra(1), hair: "#1D1614", hairStyle: "buzz", top: "#3BA55C", outfit: "hoodie", skin: "#8A5A40", glasses: true, iris: "#6B4A2E" };
-const subs = (t: number) => Math.round(4012000 + t * 420);
 
 // GHOST's mask: white, two black slits; drawn over the head (Person `face`)
 export const Mask: React.FC = () => (
@@ -32,6 +30,10 @@ export const Mask: React.FC = () => (
   </g>
 );
 export const MaskHeld: React.FC = () => <g transform="translate(0 -40) scale(0.55)"><Mask /></g>;
+// yt = the YouTube cut: no comment vote (votes live on Instagram)
+const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean) => {
+const { S, E, F, say } = lines(TL, lp);
+const subs = (t: number) => Math.round(4012000 + t * 420);
 const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
 );
@@ -148,17 +150,23 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         <Bubble t={t} at={S(14)}>I know it's you.</Bubble>
         <Bubble t={t} at={F(14, 0.4)}>Play along, or everyone sees your face.</Bubble>
       </PhoneCard>}
-      {t >= S(15) - 0.1 && <div style={{ position: "absolute", top: 380, left: 60, right: 60, padding: "22px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 60, color: "#FFFFFF", lineHeight: 1.1 }}>WHAT DO I DO?<div style={{ fontSize: 40, color: "#FFE14A", marginTop: 8 }}>TOP COMMENT DECIDES</div></div>}
-      <Follow t={t} at={S(15) + 0.6} text="+ Follow for Part 2" />
+      {t >= S(15) - 0.1 && <div style={{ position: "absolute", top: 380, left: 60, right: 60, padding: "22px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 60, color: "#FFFFFF", lineHeight: 1.1 }}>{yt ? "WHAT WOULD YOU DO?" : "WHAT DO I DO?"}<div style={{ fontSize: 40, color: "#FFE14A", marginTop: 8 }}>{yt ? "PART 2 IS NEXT" : "TOP COMMENT DECIDES"}</div></div>}
+      <Follow t={t} at={S(15) + 0.6} text={yt ? "Subscribe for Part 2" : "+ Follow for Part 2"} />
     </AbsoluteFill>
   );
 };
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, night: Night, school: School, jace: Jace, twist: Twist, end: Twist };
-export const Short: React.FC = () => (
-  <VShell titles={{ night: "EVERY NIGHT", school: "NEXT DAY", jace: "THEN..." }} timeline={TL} name="ghost1" shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", DEV: "#8EE59B", MOM: "#FF9DB0" }} bg="#1E2A4A"
+const Short: React.FC = () => (
+  <VShell titles={{ night: "EVERY NIGHT", school: "NEXT DAY", jace: "THEN..." }} timeline={TL} name={yt ? "ghost1yt" : "ghost1"} shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", DEV: "#8EE59B", MOM: "#FF9DB0" }} bg="#1E2A4A"
     hud={(t) => <TopCounter t={t} label="GHOST · SUBSCRIBERS" value={subs(t)} moving={false} unit="" />} />
 );
+return Short;
+};
+export const Short = make(timeline as Timeline, lips, false);
+export const DURATION = (timeline as Timeline).duration;
+export const ShortYT = make(timelineYT as Timeline, lipsYT, true);
+export const DURATION_YT = (timelineYT as Timeline).duration;
 
 // profile picture (1080x1080, shown as a small circle): you, smug, holding GHOST's mask up next to your face
 export const Avatar: React.FC = () => (

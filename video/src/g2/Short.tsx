@@ -6,6 +6,8 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import timeline from "../../public/ghost2/timeline.json";
 import lips from "../../public/ghost2/lips.json";
+import timelineYT from "../../public/ghost2yt/timeline.json";
+import lipsYT from "../../public/ghost2yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, Mood, MOM, extra, font, Layer, Grad, Bloom, Dust, rnd } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
@@ -14,13 +16,13 @@ import { PlusMoney, TopCounter, BigWord, HookCard, Follow, PhoneCard, Bubble, La
 import { Cafeteria, LunchTable, Bedroom, Hallway, Street } from "../tw/sets";
 import { ME, ZOE, JACE, DEV, Mask, MaskHeld } from "../gh/Short";
 
-const TL = timeline as Timeline;
-const { S, E, F, say } = lines(TL, lips);
-export const DURATION = TL.duration;
 
+
+// yt = the YouTube cut: no comment vote (votes live on Instagram)
+const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean) => {
+const { S, E, F, say } = lines(TL, lp);
 // subscribers: 4.03M creeping up, +1M during the viral lines, then still climbing
 const subs = (t: number) => Math.round(4030000 + t * 380 + 1000000 * ease(t, S(11), E(12)));
-
 const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 2</div>
 );
@@ -94,14 +96,15 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={900} y={985} look={ME} mood={hi ? "determined" : "nervous"} t={t} p={pose("phone", { turn: 0.3 })} lookY={0.4} seed={1} />
         </Bedroom>
       </VFrame>
+      {yt ? <BigWord t={t} at={S(5) + 0.2} text="SHOW YOUR FACE" c="#FFE14A" top={420} size={110} /> :
       <div style={{ position: "absolute", left: 90, right: 90, top: 380, borderRadius: 40, background: "#FFFFFF", border: "10px solid #0B0E1A", transform: `scale(${Math.min(1, ease(t, S(5), S(5) + 0.3))}) rotate(-2deg)`, fontFamily: font, fontWeight: 900, overflow: "hidden" }}>
         <div style={{ padding: "18px 28px", fontSize: 36, color: "#0B0E1A", borderBottom: "4px solid #E8E8F0" }}>Top comment · Part 1</div>
         <div style={{ display: "flex", alignItems: "center", padding: "22px 28px", background: hi ? "#FFF0A8" : "transparent" }}>
           <div style={{ flex: 1 }}><div style={{ fontSize: 30, color: "#8A90A8" }}>@jakemurphyyea</div><div style={{ fontSize: 64, color: "#D9434F" }}>show ur face</div></div>
           <div style={{ fontSize: 40, color: "#E0245E" }}>♥ 25</div>
         </div>
-      </div>
-      {hi && <BigWord t={t} at={F(5, 0.4)} text="YOU VOTED" c="#FFE14A" top={1000} size={120} />}
+      </div>}
+      {hi && !yt && <BigWord t={t} at={F(5, 0.4)} text="YOU VOTED" c="#FFE14A" top={1000} size={120} />}
     </AbsoluteFill>
   );
 };
@@ -219,12 +222,18 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
       </Lawn>
     </VFrame>
     <Vote t={t} at={S(17) + 0.2} a={["TELL MOM", "even the money"]} b={["HIDE AT ZOE'S", "tonight"]} top={360} />
-    <Follow t={t} at={F(17, 0.85)} text="+ Follow for Part 3" />
+    <Follow t={t} at={F(17, 0.85)} text={yt ? "Subscribe for Part 3" : "+ Follow for Part 3"} />
   </AbsoluteFill>
 );
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, reveal: Reveal, viral: Viral, home: Home, end: End };
-export const Short: React.FC = () => (
-  <VShell titles={{ recap: "PREVIOUSLY", viral: "6TH PERIOD", home: "THAT NIGHT" }} timeline={TL} name="ghost2" shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", DEV: "#8EE59B", MOM: "#FF9DB0" }} bg="#1E2A4A"
+const Short: React.FC = () => (
+  <VShell titles={{ recap: "PREVIOUSLY", viral: "6TH PERIOD", home: "THAT NIGHT" }} timeline={TL} name={yt ? "ghost2yt" : "ghost2"} shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", DEV: "#8EE59B", MOM: "#FF9DB0" }} bg="#1E2A4A"
     hud={(t) => <TopCounter t={t} label="GHOST · SUBSCRIBERS" value={subs(t)} moving={t > S(11) && t < E(12)} unit="" />} />
 );
+return Short;
+};
+export const Short = make(timeline as Timeline, lips, false);
+export const DURATION = (timeline as Timeline).duration;
+export const ShortYT = make(timelineYT as Timeline, lipsYT, true);
+export const DURATION_YT = (timelineYT as Timeline).duration;
