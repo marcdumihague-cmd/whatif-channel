@@ -54,3 +54,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
 - YouTube still blocks transcript downloads from the cloud machine ("confirm you're not a bot").
   Getting around that check is off limits; use vidIQ or `scripts/get_transcripts.py` on the user's
   own computer.
+- `ig-monetization-2026-12-04.md`: what Instagram pays and the follower thresholds (no open per-view program).
