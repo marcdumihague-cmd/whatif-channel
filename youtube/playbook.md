@@ -12,7 +12,9 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Saturation: a proven family with an open exact framing is ideal (`research/series-*`, `shorts-batch-*`).
 
 ## B. Script
-- [ ] Line 1 = the stake, under 2 s, ideally a dialogue line with conflict (our best opening: $100 Part 1).
+- [ ] Line 1 = the stake, under 2 s, ideally a dialogue line with conflict (our best opening: $100 Part 1). Never a
+      narrator line explaining the premise: second 0 is the premise's best example happening; the text hook carries
+      the rule (thoughts Short: ~40% left at 0:01 on TikTok).
 - [ ] No rule line after the hook: show a second example in action (the rule line cost ~40%, lies Short).
 - [ ] No promise line, no recap in the last third, fewest words on context.
 - [ ] Dialogue first; introduce every character the first time; dialogue lines 2-8 words.
@@ -26,6 +28,8 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Twist flips what the viewer believed AND raises the stakes; no boring twist.
 - [ ] Ending: Part 1 = "the top comment decides" (no options); Part 2+ = two tempting, risky options, "Vote in the
       comments", and "You guys voted for ___" early; standalone = A/B one-word question.
+- [ ] Vote options keep the series going (user 2026-12-05): neither option may end the story early; each one opens
+      a new problem or raises the stakes; for each, write down the next 2-3 parts. Only the last 1-2 parts may end it.
 - [ ] Series Part N stands alone: stake first, then a ~4-line catch-up over action (Part 2 v1 lost new viewers).
 - [ ] Length: Shorts 45-65 s; series parts 50-75 s (82M "Seed" series parts are 42-49 s).
 - [ ] Never "That's real"; name the source. Numbers the ear must catch get a spelled-out `say`.

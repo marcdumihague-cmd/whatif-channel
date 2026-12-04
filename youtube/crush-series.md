@@ -74,3 +74,5 @@ Code: `video/src/h1/Short.tsx` (MAX, UNIFORM looks exported there), scripts `epi
 | 2 | Roulette at Max's party, all $757 on red: red, $1,514. Max slams down his car keys (his car vs your $1,514, one spin); the button under the table; Ava: "He let you win the first one." Ends A: take the bet, Ava cuts his button / B: go live and expose Max. "Vote in the comments" | |
 
 - Jake: Max's friend who films (his video goes viral). Max's voice: `rich3` (energetic, 2026-12-03).
+
+**Vote options (user rule, 2026-12-05):** both options must lead to more parts; neither may end the story early. Test each with "if this wins, what are the next 2-3 parts?". Only the last 1-2 parts may offer an ending.

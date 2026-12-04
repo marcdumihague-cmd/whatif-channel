@@ -90,10 +90,11 @@ user's new third account, run by session 2. Bible and vote log: `youtube/ghost-s
 starts with $100 to prove someone wrong by making money, with a crush involved. Part 1 ends: "the most liked comment
 decides what I do next"; from Part 2 on, every part ends on 2 options voted on in the comments (two pinned option
 comments, most likes wins). Plan and vote log: `youtube/crush-series.md`.
+**Vote options keep the series going (user rule, 2026-12-05):** every option at the end of a series part must lead to more parts. No option may let the story wrap up early (win the bet, expose the villain, confess and get the girl) before the planned end. Each choice opens a new problem, raises the stakes or brings in a new obstacle. Only the last 1-2 parts of a series may offer options that end it. Check both options before writing them: "if this wins, what are the next 2-3 parts?" If one has no answer, change it.
 
 Nothing is ever uploaded by Claude, with ONE exception (user OK, 2026-12-03): Claude may post Reels (Trial Reels once the account has enough followers;
 normal Reels until then) to the experiment Instagram account lockedin.animatedstories (formerly lion.42875907) through Meta's API on its own and report what it posted and the numbers
-(`youtube/instagram.md`). **How often (user rule, 2026-12-04):** Claude may post as many videos there as it wants, as long as the previous one has stopped getting views for a few hours (its insights show views flat for hours) and Claude is sure it won't get much more; otherwise ask the user first. Everything else (YouTube, TikTok, other accounts) the user publishes.
+(`youtube/instagram.md`). Since 2026-12-04 session 3 may also post Reels to Instagram misterwhatif12 with that account's own token (on `whatif-main`), same rules; YouTube and TikTok stay with the user. **How often (user rule, 2026-12-04):** Claude may post as many videos there as it wants, as long as the previous one has stopped getting views for a few hours (its insights show views flat for hours) and Claude is sure it won't get much more; otherwise ask the user first. Everything else (YouTube, TikTok, other accounts) the user publishes.
 The lion account (now lockedin.animatedstories) is its OWN channel with its OWN series (user rule, 2026-12-03): never post videos that are already on
 misterwhatif (duplicates count as unoriginal content).
 
@@ -138,7 +139,8 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
     saved on `whatif-channel`; series `youtube/locked-series.md`).
   - **Session 2** = the user's new third account (handle: ask the user) and the GHOST series (`youtube/ghost-series.md`),
     environment `whatif-ghost` with that account's own token. Hand-over: `youtube/handoff-session2.md`.
-  - **Session 3** = misterwhatif (YouTube, TikTok, Instagram misterwhatif12; the user posts everything, so no token):
+  - **Session 3** = misterwhatif (YouTube, TikTok, Instagram misterwhatif12; the user posts YouTube/TikTok; since 2026-12-04
+    session 3 has misterwhatif12's Instagram token on `whatif-main` and may post Reels + read insights there):
     the $100 series (`youtube/crush-series.md`) and the standalone Shorts. Environment `whatif-main`. Hand-over:
     `youtube/handoff-session3.md`.
   - No session can reach another's account. Sessions 1 and 2 may post Reels to their own account only once the

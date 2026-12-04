@@ -34,10 +34,22 @@ Posting: `scripts/ig-post.sh <video> <name> "<caption>"` (public copy on the `me
 
 ## misterwhatif (2026-12-04)
 - Username **misterwhatif12**, IG user id 17841449535215632; added as Instagram Tester on "What If Poster" (Unified-login setup page lists both accounts).
-- Tokens from that page are per account: the saved token (graph.facebook.com) is lockedin.animatedstories' (posting + its insights). One network secret per host, so misterwhatif's private insights (views, skip rate) still come from the user's screenshots.
+- Tokens from that page are per account: the token on `whatif-channel` is lockedin.animatedstories'. **Since 2026-12-04 misterwhatif12 has its own token, a network secret for graph.facebook.com on session 3's `whatif-main` environment** (insights + posting). The API gives views, reach, avg watch time, likes, comments, saves, shares; NOT skip rate or the retention curve (user screenshots), and no follow counts under 100 followers.
 - Its PUBLIC numbers work with the saved token via business discovery (likes, comments, followers, posts; no views):
   `curl -sg "https://graph.facebook.com/v23.0/17841432027796042?fields=business_discovery.username(misterwhatif12){followers_count,media_count,media.limit(10){caption,like_count,comments_count,timestamp,permalink}}"`
-- Never post to misterwhatif (user rule). Note: curl needs `-g` for these `{...}` field queries (brace globbing).
+- Posting to misterwhatif12: **allowed for session 3 since 2026-12-04 (user gave the token "so that you can post and view insights")**, same frequency rule as below; log in `youtube/misterwhatif-posts.md`. Sessions 1 and 2 never post there. Note: curl needs `-g` for these `{...}` field queries (brace globbing).
+
+## Profile, misterwhatif12 (2026-12-04, session 3)
+API check: bio was EMPTY, name field "misterwhatif", link = the YouTube channel. Visitors arrive from a $100 series
+part (the only Reels getting comments), so the bio sells the series + the vote, with searched words up front.
+- Name field (30 max, searchable): **What If | Animated Stories** (26). "animated" + "stories" are the niche words
+  (`research/hashtags-crush-stories-2026-12-04.md`: #animation, #storytime lead).
+- Bio (120/150):
+  > Animated POV stories 💸 money, crushes, bad bets
+  > Now: $100 to $10,000 by prom (or I'm fired)
+  > YOU vote what happens next 👇
+- Pin: $100 Part 1, Part 2, then the best standalone (laugh, most views). Update line 2 when a new series starts.
+- Link: keep the YouTube channel. The older bio at the top of this file is superseded.
 
 ## Posting frequency (user rule, 2026-12-04)
 Post as many Reels as wanted on lockedin.animatedstories, but only once the previous Reel has stopped getting views
