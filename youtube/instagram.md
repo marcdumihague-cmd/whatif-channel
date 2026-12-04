@@ -51,6 +51,9 @@ part (the only Reels getting comments), so the bio sells the series + the vote, 
 - Pin: $100 Part 1, Part 2, then the best standalone (laugh, most views). Update line 2 when a new series starts.
 - Link: keep the YouTube channel. The older bio at the top of this file is superseded.
 
+## Posting time, misterwhatif12 (user, 2026-12-05)
+About **17:00 Spain time** (16:00 UTC in winter). Vote check + final render ~2 h before.
+
 ## Posting frequency (user rule, 2026-12-04)
 Post as many Reels as wanted on lockedin.animatedstories, but only once the previous Reel has stopped getting views
 for a few hours (insights `views` flat across checks hours apart) and it is clear it won't get much more. If it is
