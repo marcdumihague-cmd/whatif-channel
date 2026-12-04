@@ -84,7 +84,7 @@ similar reels. Before each video: an outlier scan of what's winning now and one 
 stats: map the curve to the script, write the lesson, update `youtube/playbook.md` (section F) the same day.
 
 **The GHOST series (2026-12-04):** "My Crush Doesn't Know I'm Her Favorite YouTuber (Part N)", vertical, on the
-user's new third account, run by session 2. Bible and vote log: `youtube/ghost-series.md`.
+user's new third account, run by session 2. Bible and vote log: `youtube/ghost-series.md`; hand-over: `youtube/handoff-session2.md`.
 
 **The $100 series (user request, 2026-12-02, next after the soulmate Short):** vertical Shorts. One main character
 starts with $100 to prove someone wrong by making money, with a crush involved. Part 1 ends: "the most liked comment
