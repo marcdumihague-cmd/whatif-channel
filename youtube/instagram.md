@@ -51,8 +51,13 @@ part (the only Reels getting comments), so the bio sells the series + the vote, 
 - Pin: $100 Part 1, Part 2, then the best standalone (laugh, most views). Update line 2 when a new series starts.
 - Link: keep the YouTube channel. The older bio at the top of this file is superseded.
 
-## Posting time, misterwhatif12 (user, 2026-12-05)
-About **17:00 Spain time** (16:00 UTC in winter). Vote check + final render ~2 h before.
+## Posting time, misterwhatif12 (Claude's call, user delegated it 2026-12-04)
+**~18:30 UTC (19:30 Spain in winter), every series part.** Why: (1) both series parts went up ~18:30 UTC and they are
+our best Reels (Part 1 1,620 views in 25 h; Part 2 2,217 in its first 5 h); (2) the same slot every day trains
+returning viewers (series rhythm); (3) a 24 h vote window, so the pinned A/B comments settle before the next part;
+(4) it lands in the European evening and the US afternoon/after-school window (timing studies:
+`research/upload-timing-2026-11-13.md`, weekday afternoons ET). Re-check once the account has 100 followers: the
+`online_followers` insight then shows when OUR followers are on. Vote check + final render ~2 h before.
 
 ## Posting frequency (user rule, 2026-12-04)
 Post as many Reels as wanted on lockedin.animatedstories, but only once the previous Reel has stopped getting views

@@ -17,6 +17,7 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | When (UTC) | Reel | Views | Reach | Avg watch s | Likes | Comments |
 |---|---|---|---|---|---|---|
 | 12-04 19:52 | hundred2 (1.5 h) | 748 | 300 | 34.6 | 22 | 7 |
+| 12-04 23:19 | hundred2 (5 h) | 2,217 | 1,560 | 37.6 | - | - |
 
 ## Posts by Claude
 | Date | Name | Media id | Link |
