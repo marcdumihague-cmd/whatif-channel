@@ -1,0 +1,755 @@
+{
+ "duration": 369.37,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "cold_open",
+   "who": "MAX",
+   "text": "You? Sing? At my dad's gala? You can't even talk to girls.",
+   "start": 0.0,
+   "end": 4.47
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Ding. 1,000 dollars.",
+   "start": 4.72,
+   "end": 6.04
+  },
+  {
+   "scene": "cold_open",
+   "who": "RICH",
+   "text": "Is that the kid? He's going to bomb.",
+   "start": 6.29,
+   "end": 9.36
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Ding. Another 1,000.",
+   "start": 9.61,
+   "end": 10.93
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "Every time someone underestimates you, you get 1,000 dollars.",
+   "start": 11.18,
+   "end": 14.6
+  },
+  {
+   "scene": "cold_open",
+   "who": "NARRATOR",
+   "text": "And in 5 minutes, 300 millionaires are going to laugh at you.",
+   "start": 14.85,
+   "end": 19.32
+  },
+  {
+   "scene": "monday",
+   "who": "MOM",
+   "text": "You? An A in chemistry? Sweetie. No.",
+   "start": 19.77,
+   "end": 22.49
+  },
+  {
+   "scene": "monday",
+   "who": "NARRATOR",
+   "text": "Ding.",
+   "start": 22.74,
+   "end": 23.36
+  },
+  {
+   "scene": "monday",
+   "who": "YOU",
+   "text": "Mom. My phone just said plus 1,000 dollars.",
+   "start": 23.61,
+   "end": 26.68
+  },
+  {
+   "scene": "monday",
+   "who": "MOM",
+   "text": "Then your phone is wrong too.",
+   "start": 26.93,
+   "end": 29.3
+  },
+  {
+   "scene": "monday",
+   "who": "NARRATOR",
+   "text": "Ding. 2,000.",
+   "start": 29.55,
+   "end": 30.53
+  },
+  {
+   "scene": "monday",
+   "who": "THEO",
+   "text": "Bro. Free money always comes from somebody.",
+   "start": 30.78,
+   "end": 33.5
+  },
+  {
+   "scene": "monday",
+   "who": "YOU",
+   "text": "Where'd you get those shoes, Theo?",
+   "start": 33.75,
+   "end": 36.12
+  },
+  {
+   "scene": "monday",
+   "who": "THEO",
+   "text": "Saved up.",
+   "start": 36.37,
+   "end": 37.34
+  },
+  {
+   "scene": "monday",
+   "who": "NARRATOR",
+   "text": "Theo has never saved a dollar in his life. Remember that.",
+   "start": 37.59,
+   "end": 41.71
+  },
+  {
+   "scene": "school",
+   "who": "YOU",
+   "text": "Coach, I'll run the mile under 6 minutes.",
+   "start": 42.16,
+   "end": 45.23
+  },
+  {
+   "scene": "school",
+   "who": "COACH",
+   "text": "You? I'll eat my whistle.",
+   "start": 45.48,
+   "end": 47.5
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "Ding.",
+   "start": 47.75,
+   "end": 48.37
+  },
+  {
+   "scene": "school",
+   "who": "YOU",
+   "text": "I can solve that one, Ms. Park.",
+   "start": 48.62,
+   "end": 51.34
+  },
+  {
+   "scene": "school",
+   "who": "TEACHER",
+   "text": "Honey, nobody in this class can solve that one.",
+   "start": 51.59,
+   "end": 55.01
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "Ding. By lunch, you have 7,000 dollars.",
+   "start": 55.26,
+   "end": 57.98
+  },
+  {
+   "scene": "school",
+   "who": "YOU",
+   "text": "Ava. Want to get pizza Friday?",
+   "start": 58.23,
+   "end": 60.6
+  },
+  {
+   "scene": "school",
+   "who": "AVA",
+   "text": "With you? That's cute.",
+   "start": 60.85,
+   "end": 62.52
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "Ding. The worst 1,000 dollars you've ever made.",
+   "start": 62.77,
+   "end": 65.84
+  },
+  {
+   "scene": "school",
+   "who": "THEO",
+   "text": "Bro. You just got paid to get rejected.",
+   "start": 66.09,
+   "end": 69.16
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "Psychologists have a name for what doubt does to you. The Golem effect.",
+   "start": 69.41,
+   "end": 74.23
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "In a 1982 study by Babad, Inbar and Rosenthal, students their teachers expected little from did worse.",
+   "start": 74.48,
+   "end": 80.7
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "You're the first person in history getting paid for it.",
+   "start": 80.95,
+   "end": 84.72
+  },
+  {
+   "scene": "stream",
+   "who": "YOU",
+   "text": "Hey chat! I'm going to beat the hardest chess bot on the internet. Tell me I can't!",
+   "start": 85.17,
+   "end": 91.38
+  },
+  {
+   "scene": "stream",
+   "who": "NARRATOR",
+   "text": "4,000 people type no chance. Your phone stays silent.",
+   "start": 91.63,
+   "end": 95.05
+  },
+  {
+   "scene": "stream",
+   "who": "YOU",
+   "text": "Come on! Say it! Say I can't!",
+   "start": 95.3,
+   "end": 98.02
+  },
+  {
+   "scene": "stream",
+   "who": "NARRATOR",
+   "text": "The chat fills with the letter L. 11,000 of them. Zero dollars.",
+   "start": 98.27,
+   "end": 102.74
+  },
+  {
+   "scene": "stream",
+   "who": "THEO",
+   "text": "Zero dollars. It has to be out loud. To your face.",
+   "start": 102.99,
+   "end": 107.11
+  },
+  {
+   "scene": "ladder",
+   "who": "NARRATOR",
+   "text": "So you go where people will say it to your face.",
+   "start": 107.56,
+   "end": 111.68
+  },
+  {
+   "scene": "ladder",
+   "who": "NARRATOR",
+   "text": "You've seen those videos. Someone walks into a car dealership in a hoodie, and nobody takes them seriously.",
+   "start": 111.93,
+   "end": 118.5
+  },
+  {
+   "scene": "ladder",
+   "who": "SALES",
+   "text": "Kid, the bathroom is for customers.",
+   "start": 118.75,
+   "end": 121.12
+  },
+  {
+   "scene": "ladder",
+   "who": "YOU",
+   "text": "How much is the yellow one?",
+   "start": 121.37,
+   "end": 123.74
+  },
+  {
+   "scene": "ladder",
+   "who": "SALES",
+   "text": "More than your family makes in 10 years.",
+   "start": 123.99,
+   "end": 127.06
+  },
+  {
+   "scene": "ladder",
+   "who": "NARRATOR",
+   "text": "The whole showroom laughs. 6 dings. 6,000 dollars.",
+   "start": 127.31,
+   "end": 130.38
+  },
+  {
+   "scene": "ladder",
+   "who": "YOU",
+   "text": "I'll take a keychain. Cash.",
+   "start": 130.63,
+   "end": 132.65
+  },
+  {
+   "scene": "ladder",
+   "who": "MAX",
+   "text": "Big Dom, arm wrestle this guy. Everybody watch him cry.",
+   "start": 132.9,
+   "end": 136.67
+  },
+  {
+   "scene": "ladder",
+   "who": "NARRATOR",
+   "text": "40 people in the cafeteria laugh at once.",
+   "start": 136.92,
+   "end": 139.99
+  },
+  {
+   "scene": "ladder",
+   "who": "NARRATOR",
+   "text": "Ding, ding, ding, ding. 40,000 dollars.",
+   "start": 140.24,
+   "end": 142.61
+  },
+  {
+   "scene": "ladder",
+   "who": "YOU",
+   "text": "I lost. And I just made 40,000 dollars.",
+   "start": 142.86,
+   "end": 145.93
+  },
+  {
+   "scene": "ladder",
+   "who": "NARRATOR",
+   "text": "By Thursday, you have 59,000 dollars.",
+   "start": 146.18,
+   "end": 148.55
+  },
+  {
+   "scene": "ladder",
+   "who": "NARRATOR",
+   "text": "In 1968, Rosenthal and Jacobson reported that kids their teachers expected to bloom gained more IQ points.",
+   "start": 148.8,
+   "end": 155.02
+  },
+  {
+   "scene": "ladder",
+   "who": "NARRATOR",
+   "text": "Belief makes people better. Doubt makes you rich.",
+   "start": 155.27,
+   "end": 158.33
+  },
+  {
+   "scene": "cost",
+   "who": "MOM",
+   "text": "That's strange. 1,000 dollars is missing from my account.",
+   "start": 158.78,
+   "end": 162.2
+  },
+  {
+   "scene": "cost",
+   "who": "MOM",
+   "text": "Monday. 8:14 in the morning.",
+   "start": 162.45,
+   "end": 164.48
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "The exact minute she said: sweetie, no.",
+   "start": 164.73,
+   "end": 167.45
+  },
+  {
+   "scene": "cost",
+   "who": "YOU",
+   "text": "Theo. The money comes out of their account.",
+   "start": 167.7,
+   "end": 170.77
+  },
+  {
+   "scene": "cost",
+   "who": "THEO",
+   "text": "Told you. Free money always comes from somebody.",
+   "start": 171.02,
+   "end": 174.09
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "You check every ding. Tuesday, 12:31.",
+   "start": 174.34,
+   "end": 176.71
+  },
+  {
+   "scene": "cost",
+   "who": "YOU",
+   "text": "Ava. I took 1,000 dollars from Ava.",
+   "start": 176.96,
+   "end": 179.68
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "So you pay Mom back. Plus 5,000 for the fridge she's wanted for years.",
+   "start": 179.93,
+   "end": 185.09
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "And from now on, you only take money from people who can afford it.",
+   "start": 185.34,
+   "end": 190.51
+  },
+  {
+   "scene": "cost",
+   "who": "NARRATOR",
+   "text": "Max's dad has 40 million dollars.",
+   "start": 190.76,
+   "end": 193.13
+  },
+  {
+   "scene": "bakery",
+   "who": "AVA",
+   "text": "Don't buy anything. We're closing Friday.",
+   "start": 193.58,
+   "end": 195.95
+  },
+  {
+   "scene": "bakery",
+   "who": "NARRATOR",
+   "text": "This is Ava. You've liked her since 7th grade.",
+   "start": 196.2,
+   "end": 199.62
+  },
+  {
+   "scene": "bakery",
+   "who": "AVA",
+   "text": "We owe 8,000 dollars rent. The landlord won't wait.",
+   "start": 199.87,
+   "end": 203.29
+  },
+  {
+   "scene": "bakery",
+   "who": "YOU",
+   "text": "Here. 1,000 dollars. I think it was yours anyway.",
+   "start": 203.54,
+   "end": 206.96
+  },
+  {
+   "scene": "bakery",
+   "who": "AVA",
+   "text": "Fun fact. People copy crowds. In Asch's experiment, 75 percent went along with a wrong answer at least once.",
+   "start": 207.21,
+   "end": 214.13
+  },
+  {
+   "scene": "bakery",
+   "who": "YOU",
+   "text": "That's a weird fun fact.",
+   "start": 214.38,
+   "end": 216.4
+  },
+  {
+   "scene": "bakery",
+   "who": "AVA",
+   "text": "My dad says it about customers. One person buys, everyone buys.",
+   "start": 216.65,
+   "end": 220.77
+  },
+  {
+   "scene": "bakery",
+   "who": "AVA",
+   "text": "Why are you giving me 1,000 dollars?",
+   "start": 221.02,
+   "end": 223.74
+  },
+  {
+   "scene": "bakery",
+   "who": "YOU",
+   "text": "Long story. Can I still get that pizza?",
+   "start": 223.99,
+   "end": 227.06
+  },
+  {
+   "scene": "bakery",
+   "who": "AVA",
+   "text": "Ask me again when we're not closing.",
+   "start": 227.31,
+   "end": 230.03
+  },
+  {
+   "scene": "offer",
+   "who": "MAX",
+   "text": "Friday. My dad's gala. 300 millionaires. Sing one song, if you dare.",
+   "start": 230.48,
+   "end": 234.95
+  },
+  {
+   "scene": "offer",
+   "who": "YOU",
+   "text": "Deal.",
+   "start": 235.2,
+   "end": 235.82
+  },
+  {
+   "scene": "offer",
+   "who": "NARRATOR",
+   "text": "300 rich people doubting you. That's 300,000 dollars. Ava's rent, paid 37 times over.",
+   "start": 236.07,
+   "end": 241.24
+  },
+  {
+   "scene": "prep",
+   "who": "MOM",
+   "text": "You're singing? In front of rich people?",
+   "start": 241.69,
+   "end": 244.41
+  },
+  {
+   "scene": "prep",
+   "who": "YOU",
+   "text": "Go on. Say I can't.",
+   "start": 244.66,
+   "end": 246.68
+  },
+  {
+   "scene": "prep",
+   "who": "MOM",
+   "text": "No. I think you'll be amazing.",
+   "start": 246.93,
+   "end": 249.3
+  },
+  {
+   "scene": "prep",
+   "who": "NARRATOR",
+   "text": "No ding. For the first time all week, someone didn't doubt you. It felt better than money.",
+   "start": 249.55,
+   "end": 255.77
+  },
+  {
+   "scene": "arrive",
+   "who": "VALET",
+   "text": "Staff entrance is around the back, kid.",
+   "start": 256.22,
+   "end": 258.94
+  },
+  {
+   "scene": "arrive",
+   "who": "NARRATOR",
+   "text": "Ding.",
+   "start": 259.19,
+   "end": 259.81
+  },
+  {
+   "scene": "arrive",
+   "who": "RICH",
+   "text": "Whose child is this? Is he the waiter?",
+   "start": 260.06,
+   "end": 263.13
+  },
+  {
+   "scene": "arrive",
+   "who": "NARRATOR",
+   "text": "Ding. You haven't even walked in yet.",
+   "start": 263.38,
+   "end": 266.1
+  },
+  {
+   "scene": "arrive",
+   "who": "THEO",
+   "text": "Bro. You're making money on the stairs.",
+   "start": 266.35,
+   "end": 269.07
+  },
+  {
+   "scene": "gala",
+   "who": "RICH",
+   "text": "Who let a child on stage?",
+   "start": 269.52,
+   "end": 271.89
+  },
+  {
+   "scene": "gala",
+   "who": "NARRATOR",
+   "text": "Ding. Ding. Ding. Ding. The room is laughing. 359,000 dollars.",
+   "start": 272.14,
+   "end": 275.91
+  },
+  {
+   "scene": "gala",
+   "who": "MAX",
+   "text": "And there's his girlfriend. Her bakery closes tomorrow.",
+   "start": 276.16,
+   "end": 279.23
+  },
+  {
+   "scene": "gala",
+   "who": "DAD",
+   "text": "I know. I own the building.",
+   "start": 279.48,
+   "end": 281.85
+  },
+  {
+   "scene": "gala",
+   "who": "NARRATOR",
+   "text": "Max's dad is Ava's landlord.",
+   "start": 282.1,
+   "end": 284.12
+  },
+  {
+   "scene": "gala",
+   "who": "DAD",
+   "text": "Tell you what, kid. Sing it right, I cancel her rent. Miss one note, they're out tonight.",
+   "start": 284.37,
+   "end": 290.59
+  },
+  {
+   "scene": "gala",
+   "who": "NARRATOR",
+   "text": "Sing badly, and the money keeps coming. Sing well, and the money stops.",
+   "start": 290.84,
+   "end": 295.66
+  },
+  {
+   "scene": "gala",
+   "who": "NARRATOR",
+   "text": "The band counts you in. 3. 2. 1.",
+   "start": 295.91,
+   "end": 298.98
+  },
+  {
+   "scene": "song",
+   "who": "NARRATOR",
+   "text": "You sing. For real. And your voice cracks on the first note.",
+   "start": 299.43,
+   "end": 303.89
+  },
+  {
+   "scene": "song",
+   "who": "NARRATOR",
+   "text": "300 millionaires start laughing. Then one person stands up.",
+   "start": 304.14,
+   "end": 307.56
+  },
+  {
+   "scene": "song",
+   "who": "AVA",
+   "text": "Go on! Keep going!",
+   "start": 307.81,
+   "end": 309.48
+  },
+  {
+   "scene": "song",
+   "who": "NARRATOR",
+   "text": "Then 10 more. Then 100. Then the whole room is on its feet.",
+   "start": 309.73,
+   "end": 314.55
+  },
+  {
+   "scene": "song",
+   "who": "NARRATOR",
+   "text": "Why would 300 millionaires stand up for a kid who can't sing?",
+   "start": 314.8,
+   "end": 319.27
+  },
+  {
+   "scene": "song",
+   "who": "NARRATOR",
+   "text": "Asch.",
+   "start": 319.52,
+   "end": 320.14
+  },
+  {
+   "scene": "song",
+   "who": "DAD",
+   "text": "Fine. Her rent is cancelled.",
+   "start": 320.39,
+   "end": 322.42
+  },
+  {
+   "scene": "song",
+   "who": "MAX",
+   "text": "Dad, why was my card just declined?",
+   "start": 322.67,
+   "end": 325.39
+  },
+  {
+   "scene": "song",
+   "who": "DAD",
+   "text": "Because 300 of my friends doubted that boy tonight. And so did you. 41 times.",
+   "start": 325.64,
+   "end": 331.15
+  },
+  {
+   "scene": "song",
+   "who": "AVA",
+   "text": "You sang for us. That's the worst singing I've ever heard.",
+   "start": 331.4,
+   "end": 335.52
+  },
+  {
+   "scene": "song",
+   "who": "NARRATOR",
+   "text": "Your phone stays silent all night. You don't care.",
+   "start": 335.77,
+   "end": 339.19
+  },
+  {
+   "scene": "twist",
+   "who": "THEO",
+   "text": "Bro. Admit it. You thought you'd fail.",
+   "start": 339.64,
+   "end": 342.36
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Honestly? I was sure I'd fail.",
+   "start": 342.61,
+   "end": 344.98
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Ding. But not your phone. Theo's.",
+   "start": 345.23,
+   "end": 347.6
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Theo. Why did YOUR phone ding?",
+   "start": 347.85,
+   "end": 350.22
+  },
+  {
+   "scene": "twist",
+   "who": "THEO",
+   "text": "Every time you doubt yourself, I get 1,000 dollars.",
+   "start": 350.47,
+   "end": 353.89
+  },
+  {
+   "scene": "twist",
+   "who": "THEO",
+   "text": "For a year. That's how I got the shoes. And the car.",
+   "start": 354.14,
+   "end": 358.61
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "How much have I paid you?",
+   "start": 358.86,
+   "end": 361.23
+  },
+  {
+   "scene": "twist",
+   "who": "THEO",
+   "text": "2.4 million.",
+   "start": 361.48,
+   "end": 362.45
+  },
+  {
+   "scene": "endcard",
+   "who": "NARRATOR",
+   "text": "If you got 1,000 dollars every time someone underestimated you, who would you go find first?",
+   "start": 362.9,
+   "end": 368.77
+  }
+ ]
+}
