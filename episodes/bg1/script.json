@@ -1,0 +1,25 @@
+{
+ "title": "Her Dad Pays Me $1,000 a Day to Secretly Protect My Crush (Part 1)",
+ "series": "bodyguard",
+ "part": 1,
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "MIA": "lily", "DAD": "older", "BRAD": "rich", "UNKNOWN": "man"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "MIA", "text": "Why are you ALWAYS following me?!", "say": "Why are you ALWAYS following me?!", "hit": true},
+  {"scene": "hook", "who": "YOU", "text": "Following? Me? I just really love this hallway."},
+  {"scene": "deal", "who": "DAD", "text": "1,000 dollars a day. Keep my daughter safe.", "say": "One thousand dollars a day. Keep my daughter safe."},
+  {"scene": "deal", "who": "YOU", "text": "Sir, I'm 16. I can't even open a jar."},
+  {"scene": "deal", "who": "DAD", "text": "Exactly. Nobody will ever suspect you. And she can never know.", "hit": true},
+  {"scene": "lunch", "who": "BRAD", "text": "Hey Mia! Think fast!", "say": "Hey Mia! THINK FAST!"},
+  {"scene": "lunch", "who": "MIA", "text": "Did you just take that to the face... for me?"},
+  {"scene": "lunch", "who": "YOU", "text": "I like pain."},
+  {"scene": "lunch", "who": "NARRATOR", "text": "Day 9. 9,000 dollars. Mom's rent: paid. Your face: not so much.", "say": "Day nine. Nine thousand dollars. Mom's rent: paid. Your face: not so much."},
+  {"scene": "walk", "who": "MIA", "text": "My dad pays someone to follow me. When I find him, he's done.", "hit": true},
+  {"scene": "walk", "who": "YOU", "text": "Wow. What a creep. Crazy. Anyway."},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then your phone buzzes. Unknown number."},
+  {"scene": "twist", "who": "UNKNOWN", "text": "Stop protecting her. Or you're next.", "hit": true},
+  {"scene": "twist", "who": "NARRATOR", "text": "The ball. The falling sign. None of it was an accident."},
+  {"scene": "twist", "who": "YOU", "text": "What do I do? The top comment decides."}
+ ]
+}
