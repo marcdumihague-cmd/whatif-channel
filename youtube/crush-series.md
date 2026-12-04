@@ -20,7 +20,7 @@ decide what he does next.
   The poll in the comments: the user pins two comments ("1: ..." / "2: ...") and the one with more likes wins.
   YouTube Shorts has no built-in comment poll, so pinned option comments are the poll; on TikTok/Instagram the
   caption says "comment 1 or 2".
-- The next part continues from the winner, opening with one line over action ("You chose ..."), never a recap.
+- The next part opens on the stake, then a fast catch-up over action for new viewers (the bet, its stakes, the money so far, the vote: about 4 lines), then the build-up (user, 2026-12-04: Part 2 v1 lost new viewers). Aim ~60-75 s.
 - The user reports the winner; it goes in the log below.
 
 ## Every part

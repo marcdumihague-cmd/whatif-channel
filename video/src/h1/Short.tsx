@@ -23,7 +23,7 @@ const FRIEND: Look = { ...extra(6), tall: 1.04 };
 const SELLER: Look = { skin: "#E8B48E", hair: "#CFCFD6", hairStyle: "bald", beard: "#CFCFD6", top: "#6A5A8A", outfit: "tee", pants: "#4A4A5A", shoes: "#2A2D3C", iris: "#5A4A3A", tall: 1.02 };
 const money = (t: number) => keys(t, [[F(7, 0.55), 0], [F(7, 0.8), 100], [F(19, 0.5), 100], [F(19, 0.8), 0], [F(23, 0.25), 0], [F(23, 0.45), 640], [F(23, 0.75), 640], [F(23, 0.95), 757]]);
 
-const Game: React.FC<{ x: number; y: number; c: string; s?: number; sealed?: boolean; t?: number }> = ({ x, y, c, s = 1, sealed, t = 0 }) => (
+export const Game: React.FC<{ x: number; y: number; c: string; s?: number; sealed?: boolean; t?: number }> = ({ x, y, c, s = 1, sealed, t = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-34} y={-46} width={68} height={92} rx={6} fill={c} stroke="#0B0E1A" strokeWidth={4} />
     <rect x={-24} y={-36} width={48} height={30} rx={4} fill="#FFFFFF" opacity={0.85} /><circle cx={0} cy={18} r={12} fill="#FFE14A" />
@@ -31,7 +31,7 @@ const Game: React.FC<{ x: number; y: number; c: string; s?: number; sealed?: boo
   </g>
 );
 const COLORS = ["#C2464E", "#2F5DD0", "#3BA55C", "#8A4FD0", "#F08A3C", "#1F8A8A"];
-const SaleTable: React.FC<{ x: number; y: number; n: number }> = ({ x, y, n }) => (
+export const SaleTable: React.FC<{ x: number; y: number; n: number }> = ({ x, y, n }) => (
   <g>
     <rect x={x - 300} y={y - 190} width={600} height={24} rx={6} fill="#C99A62" />
     <rect x={x - 280} y={y - 166} width={14} height={166} fill="#8A6A3C" /><rect x={x + 266} y={y - 166} width={14} height={166} fill="#8A6A3C" />
@@ -47,7 +47,7 @@ const WAITRESS: Look = { skin: "#C98B62", hair: "#2A1D17", hairStyle: "pony", to
 const CUST1: Look = { ...extra(2), tall: 1.0 }, CUST2: Look = { ...extra(7), tall: 0.98 }, CUST3: Look = { ...extra(10), tall: 1.0 }, CUST4: Look = { ...extra(13), tall: 0.96 };
 const Burger: React.FC = () => <g transform="translate(0 -14)"><ellipse rx={20} ry={9} fill="#E0A04A" /><rect x={-20} y={0} width={40} height={6} fill="#5A3A22" /><ellipse cy={9} rx={20} ry={6} fill="#E0A04A" /></g>;
 // the menu board over the counter: says "burger place" at a glance
-const MenuBoard: React.FC = () => (
+export const MenuBoard: React.FC = () => (
   <g transform="translate(560 290) scale(0.82)">
     <rect x={-260} y={-110} width={520} height={230} rx={14} fill="#1B1E2B" stroke="#C99A62" strokeWidth={10} />
     <text x={0} y={-58} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={44} fill="#FFE14A">BIG BUN BURGERS</text>

@@ -3,7 +3,7 @@
     .venv-qwen/bin/python tts/mix.py one-minute|dreams|watched|except|secretly|stoptime|twice|million|fixit|memory|lies|looks|memshort
 
 Reads video/public/<name>/voice.wav and timeline.json, writes video/public/<name>/mix.wav.
-Every sound is synthesised here (no third-party audio, nothing to license). Cue times mirror the
+Every sound is synthesised here or rendered by earshot's code (`es()`; MIT, no audio files: nothing to license). Cue times mirror the
 animation (video/src/om, video/src/dr), so change both together.
 """
 import json, sys
@@ -23,6 +23,20 @@ first = lambda scene: next(i for i, l in enumerate(L) if l["scene"] == scene)
 S = lambda i: L[i]["start"]
 E = lambda i: L[i]["end"]
 sec = lambda d: np.arange(int(d * SR)) / SR
+
+
+
+def es(sound, seed=1, **kw):  # one sound from earshot (rendered by code, MIT); everything is low-passed at 2 kHz below
+    import subprocess, tempfile
+    out = Path(tempfile.mkdtemp()) / "s.wav"
+    args = [str(ROOT / ".venv-qwen/bin/earshot"), "make", sound.split("/")[0], "--sound", sound, "--seed", str(seed), "-o", str(out)]
+    for k, v in kw.items():
+        args += [f"--{k}", str(v)]
+    subprocess.run(args, check=True, capture_output=True)
+    x, sr = sf.read(out, dtype="float32")
+    x = x.mean(1) if x.ndim > 1 else x
+    from scipy.signal import resample_poly
+    return resample_poly(x, SR, sr).astype(np.float32) if sr != SR else x
 
 
 def env(x, attack=0.005, release=0.1):
@@ -357,6 +371,21 @@ elif name in ("lies", "looks", "memshort"):  # standalone Shorts: a soft knock o
             place(sfx, knock() * 0.5, l["start"] + 0.2, 0.25)
     place(sfx, whoosh(2.0), L[-2]["start"], 0.25)
     quiets = [(L[-3]["start"], L[-3]["end"])]
+elif name == "hundred2":  # cues mirror video/src/h2/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    steps = [es("step/floorboard", seed=k, events=1) for k in range(3)]
+    for k in range(6):
+        place(sfx, steps[k % 3], S(5) + 0.2 + k * 0.42, 0.25)  # you and Theo walk in
+    place(sfx, es("crowd/cheer"), S(6), 0.12)  # the party sees Burger Boy
+    place(sfx, es("chips/stack"), F(12, 0.25), 0.4)  # the stack slides onto red
+    land = S(16) - 0.15
+    balls, tt, k = [es("ball/bounce", seed=j) * 0.5 for j in range(4)], S(13) - 0.3, 0
+    while tt < land:  # the ball rattling: ticks that slow down until it drops
+        gap = 0.07 + 0.5 * ((tt - S(13)) / (land - S(13))) ** 2
+        place(sfx, balls[k % 4], tt, 0.18)
+        tt, k = tt + gap, k + 1
+    place(sfx, es("crowd/cheer", seed=2), S(16) + 0.3, 0.3)  # red
+    quiets = [(S(15), land)]  # the music drops out while the ball slows
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt

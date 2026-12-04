@@ -1,24 +1,148 @@
 {
  "title": "$100 to $10,000 by Prom (Part 2)",
- "pace": {"gap": 0.18, "scene_gap": 0.3},
- "cast": {"NARRATOR": "narrator", "YOU": "you", "THEO": "theo", "AVA": "roommate", "MAX": "rich3"},
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "AVA": "roommate",
+  "MAX": "rich3"
+ },
  "facts": [
-  {"fact": "An American roulette wheel has 38 pockets: 18 red, 18 black, 0 and 00, so a bet on red wins 18 times in 38 (47.4%).", "source": "https://en.wikipedia.org/wiki/Roulette"}
+  {
+   "fact": "An American roulette wheel has 38 pockets: 18 red, 18 black, 0 and 00, so a bet on red wins 18 times in 38 (47.4%).",
+   "source": "https://en.wikipedia.org/wiki/Roulette"
+  },
+  {
+   "fact": "Recap of Part 1: Max's bet ($100 to $10,000 by prom, win his car, lose = fired); garage-sale games took $100 to $757.",
+   "source": "youtube/crush-series.md (our own series)"
+  }
  ],
  "lines": [
-  {"scene": "hook", "who": "YOU", "text": "You guys voted for roulette. All 757 dollars on red.", "say": "You guys voted for roulette. All seven hundred fifty-seven dollars... on red.", "hit": true},
-  {"scene": "hook", "who": "MAX", "text": "Everything? Jake, film this! Burger boy is going broke!", "say": "Everything?! Jake, film this! Burger boy is going broke!"},
-  {"scene": "table", "who": "THEO", "text": "Bro. If you lose, the bet's over. Tonight."},
-  {"scene": "table", "who": "YOU", "text": "Then it better hit."},
-  {"scene": "ava", "who": "AVA", "text": "You're actually doing this?"},
-  {"scene": "ava", "who": "YOU", "text": "You said I got lucky. Let's find out."},
-  {"scene": "spin", "who": "NARRATOR", "text": "Max spins. 18 red slots out of 38. Worse than a coin flip."},
-  {"scene": "spin", "who": "NARRATOR", "text": "Black. Black. Red."},
-  {"scene": "win", "who": "THEO", "text": "Red! It's red!", "hit": true},
-  {"scene": "win", "who": "NARRATOR", "text": "1,514 dollars. In 10 seconds.", "say": "Fifteen hundred and fourteen dollars. In ten seconds."},
-  {"scene": "win", "who": "MAX", "text": "Double or nothing. Right now.", "say": "Double or nothing! Right now!"},
-  {"scene": "twist", "who": "NARRATOR", "text": "Then you see it. Under the table, by Max's knee. A little button.", "hit": true},
-  {"scene": "twist", "who": "AVA", "text": "He does this every party."},
-  {"scene": "end", "who": "NARRATOR", "text": "Walk away with the money, or expose Max in front of everyone? Vote in the comments."}
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "757 dollars. Every dollar I have. On one spin.",
+   "say": "Seven hundred fifty-seven dollars. Every dollar I have... on one spin.",
+   "hit": true
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "29 days ago, Max, the richest kid at school, bet you 100 dollars you can't turn it into 10,000 by prom.",
+   "say": "Twenty-nine days ago, Max, the richest kid at school, bet you a hundred dollars you can't turn it into ten thousand by prom."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Win, and you get his car. Lose, and his dad gets you fired."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You flipped old video games, and 100 dollars became 757.",
+   "say": "You flipped old video games, and a hundred dollars became seven hundred fifty-seven."
+  },
+  {
+   "scene": "recap",
+   "who": "YOU",
+   "text": "Then I asked what to do next. And you guys voted for roulette. Everything on red.",
+   "hit": true
+  },
+  {
+   "scene": "arrive",
+   "who": "NARRATOR",
+   "text": "So Saturday night, you walk into Max's party. His basement has a real roulette table."
+  },
+  {
+   "scene": "arrive",
+   "who": "MAX",
+   "text": "Burger boy actually showed up! Jake, film this!",
+   "say": "Burger boy actually showed up! Jake, film this!"
+  },
+  {
+   "scene": "arrive",
+   "who": "THEO",
+   "text": "Bro. 200 people are watching. If you lose, the bet's over. Tonight.",
+   "say": "Bro. Two hundred people are watching. If you lose, the bet's over. Tonight."
+  },
+  {
+   "scene": "arrive",
+   "who": "YOU",
+   "text": "Then it better hit."
+  },
+  {
+   "scene": "ava",
+   "who": "AVA",
+   "text": "You're actually doing this?"
+  },
+  {
+   "scene": "ava",
+   "who": "YOU",
+   "text": "You said I got lucky. Let's find out."
+  },
+  {
+   "scene": "bet",
+   "who": "MAX",
+   "text": "Everything? All 757?",
+   "say": "Everything?! All seven fifty-seven?"
+  },
+  {
+   "scene": "bet",
+   "who": "YOU",
+   "text": "All of it. On red."
+  },
+  {
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "Max spins. 18 red slots out of 38. Worse than a coin flip."
+  },
+  {
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "The ball slows down. Black. Red. Black..."
+  },
+  {
+   "scene": "spin",
+   "who": "THEO",
+   "text": "Come on, come on, come on..."
+  },
+  {
+   "scene": "win",
+   "who": "THEO",
+   "text": "Red! It's red!",
+   "hit": true
+  },
+  {
+   "scene": "win",
+   "who": "NARRATOR",
+   "text": "1,514 dollars. In 10 seconds.",
+   "say": "Fifteen hundred and fourteen dollars. In ten seconds."
+  },
+  {
+   "scene": "win",
+   "who": "MAX",
+   "text": "Double or nothing. Right now.",
+   "say": "Double or nothing! Right now!"
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then you see it. Under the table, by Max's knee. A little button.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "He does this every party."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Walk away with the money, or expose Max in front of everyone? Vote in the comments."
+  }
  ]
 }
