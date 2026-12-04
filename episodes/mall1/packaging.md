@@ -13,9 +13,9 @@ until 2026-12-12, so no keyword volumes this time):
 
 ## Caption
 Locked in the mall overnight with my crush 😳🔒 Part 1
-A: hide in a store or B: run for the exit? Most liked comment decides 👇
+What do we do next? The top comment decides 👇
 #lockedin #crush #animation #storytime #pov #mall #animatedstory #reels
 
 Why: the opening words repeat the hook text (search + the first line shows in the feed), "Part 1" signals a series
-(our $100 result), the A/B line drives comments (the vote), 8 hashtags: niche (#crush #animation #storytime #pov)
+(our $100 result), the open question drives comments (the top comment decides Part 2; user choice 2026-12-04: no options in Part 1), 8 hashtags: niche (#crush #animation #storytime #pov)
 plus the premise (#lockedin #mall).

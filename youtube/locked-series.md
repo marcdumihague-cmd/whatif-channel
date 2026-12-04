@@ -17,7 +17,7 @@ the two biggest story engines this month; few vertical series of it).
 - Look: dark blue night mall, neon signs, own profile picture `video/out/locked-avatar.png` (comp `LockedAvatar`).
 
 ## Rules for every part
-- Part 1 ends "Most liked comment decides. Vote in the comments." Every later part says "You guys voted for ___"
+- Part 1 ends with no options: "So what do we do now? The top comment decides what we do next." (user 2026-12-04). Every later part says "You guys voted for ___"
   early and ends with an A/B choice + "Vote in the comments" (user rule).
 - Frame 1: payoff image + PART badge + 3-5 word text hook. A new place every 6-8 s. No end card.
 - After 4-6 parts: "The Full Story (All Parts)".
@@ -25,7 +25,7 @@ the two biggest story engines this month; few vertical series of it).
 ## Vote log
 | Part | Choice offered | Winner (most liked) |
 |---|---|---|
-| 1 | A hide in a store / B run for the exit | (pending) |
+| 1 | open: the top comment decides | (pending) |
 
 ## Account profile (proposed 2026-12-04; the user sets it, the API can't)
 - Name (searchable on Instagram): **Locked In | Animated Stories**

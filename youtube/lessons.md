@@ -375,3 +375,5 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - Don't: put people of the far layer (a balcony) in a close-up: parallax pushes them out of frame. For the close-up, draw them on the subject plane behind a railing; show the far-layer version only in the wide shot.
 - Do: give a BigWord an end (`t < S(next)`): it has no `until` and otherwise stays on for the whole shot.
 - Whisper writes "3 percent" as "3%": that WARNING is a spelling difference, not a voice slip.
+- Do (user 2026-12-04): a series' Part 1 ends with NO options, just "The top comment decides what we do next" (an open question gets more and freer comments); A/B options start from Part 2.
+- Don't: put emoji in on-screen text: the render browser has no emoji font.

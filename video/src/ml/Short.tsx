@@ -238,12 +238,10 @@ const Twist: React.FC<ShotProps> = ({ t, t0, t1 }) => {
         <Mall t={t} fountain lit={0.15} far={<g opacity={0.5 + 0.3 * Math.sin(t * 2)}><circle cx={1200} cy={640} r={6} fill="#FFFFFF" /><circle cx={1222} cy={640} r={6} fill="#FFFFFF" /></g>}>
           <Person x={900} y={985} look={KAI} mood={t >= S(16) ? "determined" : "shocked"} t={t} p={pose({ turn: 0.5 - turn })} lookX={0.7} {...say(t, "KAI")} seed={1} />
           <Person x={1060} y={985} look={LILY} mood="shocked" t={t} p={pose("holdBoth", { turn: -0.5 + turn })} flip={turn < 0.5} lookX={0.7} {...say(t, "LILY")} seed={4} />
-          {t >= S(16) && <Tag t={t} at={S(16) + 0.2} x={400} y={560} text="HIDE?" bg="#FF5FA8" size={44} />}
-          {t >= S(16) && <Tag t={t} at={S(16) + 0.6} x={1560} y={560} text="EXIT →" bg="#6BFFA6" size={44} />}
         </Mall>
       </VFrame>
-      {t >= S(16) - 0.1 && <div style={{ position: "absolute", left: 50, right: 50, top: 360, display: "flex", gap: 30, fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, pop(t, S(16)))})` }}>
-        {[["A", "HIDE IN A STORE", "#FF8AB8"], ["B", "RUN FOR THE EXIT", "#6BFFA6"]].map(([k, l, c]) => <div key={k} style={{ flex: 1, padding: "20px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: `6px solid ${c}`, textAlign: "center" }}><div style={{ fontSize: 70, color: c }}>{k}</div><div style={{ fontSize: 44, color: "#FFFFFF" }}>{l}</div></div>)}
+      {t >= S(16) - 0.1 && <div style={{ position: "absolute", left: 50, right: 50, top: 360, padding: "22px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 64, lineHeight: 1.05, color: "#FFFFFF", transform: `scale(${Math.min(1, pop(t, S(16)))})` }}>
+        TOP COMMENT<br /><span style={{ color: "#FFE14A" }}>DECIDES WHAT'S NEXT</span>
       </div>}
     </AbsoluteFill>
   );

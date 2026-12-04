@@ -1,5 +1,5 @@
 {
- "duration": 42.092,
+ "duration": 40.736,
  "lines": [
   {
    "scene": "hook",
@@ -8,50 +8,50 @@
    "say": "The mall closed ten minutes ago. And I'm locked inside... with my crush.",
    "hit": true,
    "start": 0.0,
-   "end": 3.213
+   "end": 3.217
   },
   {
    "scene": "hook",
    "who": "LILY",
    "text": "Please tell me you have a phone.",
-   "start": 3.393,
-   "end": 4.922
+   "start": 3.397,
+   "end": 4.904
   },
   {
    "scene": "hook",
    "who": "KAI",
    "text": "3 percent.",
    "say": "Three percent.",
-   "start": 5.102,
-   "end": 5.904
+   "start": 5.084,
+   "end": 5.848
   },
   {
    "scene": "hook",
    "who": "LILY",
    "text": "Amazing. Just amazing.",
-   "start": 6.084,
-   "end": 8.888
+   "start": 6.028,
+   "end": 8.824
   },
   {
    "scene": "food",
    "who": "KAI",
    "text": "But every store in here is open. And nobody's watching.",
-   "start": 9.188,
-   "end": 12.106
+   "start": 9.124,
+   "end": 12.039
   },
   {
    "scene": "food",
    "who": "LILY",
    "text": "Wait. Free pizza?",
-   "start": 12.286,
-   "end": 14.991
+   "start": 12.219,
+   "end": 14.919
   },
   {
    "scene": "food",
    "who": "KAI",
    "text": "Free everything.",
-   "start": 15.171,
-   "end": 16.404
+   "start": 15.099,
+   "end": 16.297
   },
   {
    "scene": "fountain",
@@ -59,51 +59,51 @@
    "text": "Look at the fountain. That's like 500 dollars in coins.",
    "say": "Look at the fountain. That's like five hundred dollars in coins.",
    "hit": true,
-   "start": 16.704,
-   "end": 20.279
+   "start": 16.597,
+   "end": 20.151
   },
   {
    "scene": "fountain",
    "who": "KAI",
    "text": "Finders keepers?",
-   "start": 20.459,
-   "end": 21.475
+   "start": 20.331,
+   "end": 21.332
   },
   {
    "scene": "fountain",
    "who": "LILY",
    "text": "Those are people's wishes! Okay. One wish.",
-   "start": 21.655,
-   "end": 25.219
+   "start": 21.512,
+   "end": 25.039
   },
   {
    "scene": "fountain",
    "who": "KAI",
    "text": "What did you wish for?",
-   "start": 25.399,
-   "end": 26.565
+   "start": 25.219,
+   "end": 26.38
   },
   {
    "scene": "fountain",
    "who": "LILY",
    "text": "Not telling.",
-   "start": 26.745,
-   "end": 27.9
+   "start": 26.56,
+   "end": 27.714
   },
   {
    "scene": "guard",
    "who": "GUARD",
    "text": "Who's down there?!",
    "hit": true,
-   "start": 28.2,
-   "end": 29.001
+   "start": 28.014,
+   "end": 28.821
   },
   {
    "scene": "guard",
    "who": "KAI",
    "text": "And then she grabbed my hand.",
-   "start": 29.181,
-   "end": 30.504
+   "start": 29.001,
+   "end": 30.321
   },
   {
    "scene": "twist",
@@ -111,22 +111,22 @@
    "text": "Camera 4. Two kids by the fountain. And someone right behind them.",
    "say": "Camera four. Two kids by the fountain. And someone... right behind them.",
    "hit": true,
-   "start": 30.804,
-   "end": 35.014
+   "start": 30.621,
+   "end": 34.824
   },
   {
    "scene": "twist",
    "who": "LILY",
    "text": "Behind us?",
-   "start": 35.194,
-   "end": 36.006
+   "start": 35.004,
+   "end": 35.815
   },
   {
    "scene": "end",
    "who": "KAI",
-   "text": "Hide in a store, or run for the exit? Most liked comment decides. Vote in the comments.",
-   "start": 36.306,
-   "end": 40.892
+   "text": "So what do we do now? The top comment decides what we do next.",
+   "start": 36.115,
+   "end": 39.536
   }
  ]
 }
