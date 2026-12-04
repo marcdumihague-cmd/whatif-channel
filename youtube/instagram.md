@@ -31,3 +31,10 @@ Token permissions: instagram_basic, instagram_content_publish, instagram_manage_
 (made 2026-12-03, renew by ~2027-01-30).
 Check: `curl -s "https://graph.facebook.com/v23.0/17841432027796042?fields=username,media_count,followers_count"`
 Posting: `scripts/ig-post.sh <video> <name> "<caption>"` (public copy on the `media` branch, then video_url). Log: `youtube/instagram-posts.md`.
+
+## misterwhatif (2026-12-04)
+- Username **misterwhatif12**, IG user id 17841449535215632; added as Instagram Tester on "What If Poster" (Unified-login setup page lists both accounts).
+- Tokens from that page are per account: the saved token (graph.facebook.com) is lockedin.animatedstories' (posting + its insights). One network secret per host, so misterwhatif's private insights (views, skip rate) still come from the user's screenshots.
+- Its PUBLIC numbers work with the saved token via business discovery (likes, comments, followers, posts; no views):
+  `curl -sg "https://graph.facebook.com/v23.0/17841432027796042?fields=business_discovery.username(misterwhatif12){followers_count,media_count,media.limit(10){caption,like_count,comments_count,timestamp,permalink}}"`
+- Never post to misterwhatif (user rule). Note: curl needs `-g` for these `{...}` field queries (brace globbing).

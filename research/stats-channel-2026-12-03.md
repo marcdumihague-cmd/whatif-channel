@@ -49,3 +49,8 @@ better than usual); 38 likes (3.2%, higher), 7 comments (0.6%, higher; our first
 2 saves, 3 follows. Retention: falls to ~50% by ~15 s, then a long flat ~35-40% line to the end, small drop on the
 final card. Read: the text hook + pure-dialogue opening + stakes scene work; the comment-vote ending gets comments.
 The first ~15 s is still where half the viewers go.
+
+## misterwhatif12 on Instagram, public numbers via the API (2026-12-04, 15:05)
+3 followers, 8 Reels. Likes / comments: $100 Part 1 (12-03) 39 / 12; laugh (12-03) 14 / 0; looks (12-02) 18 / 0;
+million-on-bed (12-01) 1 / 0; lies (11-30) 7 / 0; older posts 0-1 / 0. The series part has 2x the likes of any
+other Reel and the only real comment count: the comment vote works.
