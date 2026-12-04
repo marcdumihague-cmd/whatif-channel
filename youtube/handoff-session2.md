@@ -68,8 +68,8 @@ nothing from session 1's machine carries over (rendered videos and voice recordi
 - Token: ask the user with the secure credential form (host `graph.facebook.com`, Authorization header), saved on
   `whatif-ghost`. Never in chat or the repo. The user also needs to give you the account's Instagram user id (or find
   it: `curl -s "https://graph.facebook.com/v23.0/me/accounts?fields=instagram_business_account{id,username}"`).
-- **Known blocker**: on 2026-12-04 the Meta app answered every call with "API access blocked" (code 200, subcode
-  5258005). If you see it, tell the user to check the app dashboard on developers.facebook.com; don't retry in a loop.
+- **Possible blocker**: earlier on 2026-12-04 the Meta app answered every call with "API access blocked" (code 200, subcode
+  5258005); it cleared by itself a few hours later. If you see it, wait a few hours, and if it stays, tell the user to check the app dashboard on developers.facebook.com; don't retry in a loop.
 - Post: `IG_ID=<id> LOG=youtube/ghost-posts.md scripts/ig-post.sh video/out/ghost1.mp4 ghost1 "<caption from packaging.md>"`
   (create `youtube/ghost-posts.md` with a header row first). Trial Reels need 200 followers; normal Reels until then.
 - Instagram notes: `youtube/instagram.md` (API details, insights metrics, how the media branch upload works).
