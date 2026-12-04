@@ -7,7 +7,7 @@ Account: the user's new third account, run by session 2 (environment `whatif-gho
 Status at hand-over (2026-12-04): script, animation (`video/src/gh/Short.tsx`, comp `Ghost1`), mix cues (`tts/mix.py`
 ghost1 branch) and packaging done; NOT voiced yet (session 1 stopped its voice run at the hand-over). Session 2 (2026-12-04): voiced (no warnings), mixed 50.3 s,
 hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), rendered `video/out/ghost1.mp4`. Token saved on
-`whatif-ghost`; waiting for the account handle + IG user id to post.
+`whatif-ghost`; handle @ghost.animatedstories, waiting for its IG user id to post.
 
 ## Canon
 - **You** (POV, unnamed, 16; voice `you`): navy hoodie, quiet at school. Secretly **GHOST**: a masked, faceless
@@ -33,6 +33,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 - Name (the field Instagram search matches): **GHOST | Animated Crush Story** (28/30). Same pattern as
   "Locked In | Animated Stories": series name + searched words ("animated", "crush", "story" are the top terms in
   `research/hashtags-crush-stories-2026-12-04.md`).
+- Username: **@ghost.animatedstories** (set by the user 2026-12-04). IG user id: (ask the user).
 - Bio (132/150):
   Animated POV stories 👻
   My crush doesn't know I'm her favorite YouTuber
