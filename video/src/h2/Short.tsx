@@ -269,14 +269,14 @@ const Spin: React.FC<ShotProps> = ({ t, t1 }) => {
 // 16-18: the room explodes; +$757; Max slams the table: double or nothing
 const Win: React.FC<ShotProps> = ({ t, t1 }) => {
   if (t < S(16) + 0.5) return <WheelTop t={t} t0={t0spin()} land={land()} />;
-  const cam = cuts(t, [[0, C(960, 600, 1.42), C(960, 600, 1.6)], [S(18) - 0.1, C(1200, 540, 2.6), C(1200, 530, 3.0)]], t1);
+  const cam = cuts(t, [[0, C(960, 600, 1.42), C(960, 600, 1.6)], [S(18) - 0.1, C(1200, 540, 2.6), C(1200, 530, 3.0)], [F(18, 0.27), C(1060, 760, 2.4), C(1060, 750, 2.6)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
         <Basement t={t} cheer={t < S(18)}>
           <People t={t} ava={1010} avaMood="happy" theo="laugh" theoP={pose("cheer")} you={t >= S(18) ? "smug" : "laugh"} youP={t < S(18) ? pose("cheer") : undefined} max="angry" maxP={t >= S(18) ? pose("point", { turn: -0.5, lean: 6 }) : pose("facepalm", { turn: -0.5 })} />
           <Table t={t} chips={1} keys={F(18, 0.3)} />
-          {t >= F(18, 0.3) && <Tag t={t} at={F(18, 0.4)} x={1130} y={700} text="HIS CAR" bg="#6BFFA6" size={40} />}
+          {t >= F(18, 0.3) && <Tag t={t} at={F(18, 0.4)} x={1060} y={690} text="HIS CAR" bg="#6BFFA6" size={40} />}
           {t < S(18) && Array.from({ length: 24 }, (_, i) => <rect key={i} x={660 + rnd(i) * 600} y={((t - S(16)) * (260 + rnd(i + 7) * 200) + rnd(i + 3) * 300) % 700 + 300} width={14} height={8} fill={["#FFE14A", "#FF6B9A", "#6BFFA6"][i % 3]} transform={`rotate(${t * 200 + i * 40} ${660 + rnd(i) * 600} 500)`} />)}
         </Basement>
       </VFrame>
@@ -312,7 +312,7 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
       </Basement>
     </VFrame>
     <div style={{ position: "absolute", left: 50, right: 50, top: 380, display: "flex", gap: 30, fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, pop(t, S(21) + 0.3))})` }}>
-      {[["A", "TAKE THE BET: AVA CUTS HIS BUTTON", "#6BFFA6"], ["B", "GO LIVE: EXPOSE MAX", "#FF6B6B"]].map(([k, l, c]) => <div key={k} style={{ flex: 1, padding: "20px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: `6px solid ${c}`, textAlign: "center" }}><div style={{ fontSize: 70, color: c }}>{k}</div><div style={{ fontSize: 44, color: "#FFFFFF" }}>{l}</div></div>)}
+      {[["A", "TAKE THE BET", "Ava cuts his button", "#6BFFA6"], ["B", "EXPOSE MAX", "live, in front of 200", "#FF6B6B"]].map(([k, l, sub, c]) => <div key={k} style={{ flex: 1, padding: "18px 10px 22px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: `6px solid ${c}`, textAlign: "center" }}><div style={{ fontSize: 70, color: c }}>{k}</div><div style={{ fontSize: 58, color: "#FFFFFF", lineHeight: 1.0 }}>{l}</div><div style={{ fontSize: 32, color: "#C9CFE0", marginTop: 8 }}>{sub}</div></div>)}
     </div>
   </AbsoluteFill>
 );

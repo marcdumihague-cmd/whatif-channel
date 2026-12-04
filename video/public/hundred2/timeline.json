@@ -1,5 +1,5 @@
 {
- "duration": 76.805,
+ "duration": 86.064,
  "lines": [
   {
    "scene": "hook",
@@ -8,164 +8,165 @@
    "say": "Seven hundred fifty-seven dollars. Every dollar I have... on one spin.",
    "hit": true,
    "start": 0.0,
-   "end": 4.143
+   "end": 4.145
   },
   {
    "scene": "recap",
    "who": "NARRATOR",
    "text": "29 days ago, Max, the richest kid at school, bet you 100 dollars you can't turn it into 10,000 by prom.",
    "say": "Twenty-nine days ago, Max, the richest kid at school, bet you a hundred dollars you can't turn it into ten thousand by prom.",
-   "start": 4.443,
-   "end": 10.262
+   "start": 4.445,
+   "end": 10.243
   },
   {
    "scene": "recap",
    "who": "NARRATOR",
    "text": "Win, and you get his car. Lose, and his dad gets you fired.",
-   "start": 10.442,
-   "end": 14.813
+   "start": 10.423,
+   "end": 14.796
   },
   {
    "scene": "recap",
    "who": "NARRATOR",
    "text": "You flipped old video games, and 100 dollars became 757.",
    "say": "You flipped old video games, and a hundred dollars became seven hundred fifty-seven.",
-   "start": 14.993,
-   "end": 19.575
+   "start": 14.976,
+   "end": 19.555
   },
   {
    "scene": "recap",
    "who": "YOU",
    "text": "Then I asked what to do next. And you guys voted for roulette. Everything on red.",
    "hit": true,
-   "start": 19.755,
-   "end": 23.825
+   "start": 19.735,
+   "end": 23.792
   },
   {
    "scene": "arrive",
    "who": "NARRATOR",
    "text": "So Saturday night, you walk into Max's party. His basement has a real roulette table.",
-   "start": 24.125,
-   "end": 28.855
+   "start": 24.092,
+   "end": 28.792
   },
   {
    "scene": "arrive",
    "who": "MAX",
    "text": "Burger boy actually showed up! Jake, film this!",
    "say": "Burger boy actually showed up! Jake, film this!",
-   "start": 29.035,
-   "end": 31.876
+   "start": 28.972,
+   "end": 31.811
   },
   {
    "scene": "arrive",
    "who": "THEO",
    "text": "Bro. 200 people are watching. If you lose, the bet's over. Tonight.",
    "say": "Bro. Two hundred people are watching. If you lose, the bet's over. Tonight.",
-   "start": 32.056,
-   "end": 36.216
+   "start": 31.991,
+   "end": 36.143
   },
   {
    "scene": "arrive",
    "who": "YOU",
    "text": "Then it better hit.",
-   "start": 36.396,
-   "end": 37.544
+   "start": 36.323,
+   "end": 37.471
   },
   {
    "scene": "ava",
    "who": "AVA",
    "text": "You're actually doing this?",
-   "start": 37.844,
-   "end": 39.385
+   "start": 37.771,
+   "end": 39.313
   },
   {
    "scene": "ava",
    "who": "YOU",
    "text": "You said I got lucky. Let's find out.",
-   "start": 39.565,
-   "end": 41.655
+   "start": 39.493,
+   "end": 41.582
   },
   {
    "scene": "bet",
    "who": "MAX",
    "text": "Everything? All 757?",
    "say": "Everything?! All seven fifty-seven?",
-   "start": 41.955,
-   "end": 45.018
+   "start": 41.882,
+   "end": 44.945
   },
   {
    "scene": "bet",
    "who": "YOU",
    "text": "All of it. On red.",
-   "start": 45.198,
-   "end": 46.658
+   "start": 45.125,
+   "end": 46.586
   },
   {
    "scene": "spin",
    "who": "NARRATOR",
    "text": "Max spins. 18 red slots out of 38. Worse than a coin flip.",
-   "start": 46.958,
-   "end": 51.761
+   "start": 46.886,
+   "end": 51.689
   },
   {
    "scene": "spin",
    "who": "NARRATOR",
    "text": "The ball slows down. Black. Red. Black...",
-   "start": 51.941,
-   "end": 55.569
+   "start": 51.869,
+   "end": 55.497
   },
   {
    "scene": "spin",
    "who": "THEO",
    "text": "Come on, come on, come on...",
-   "start": 55.749,
-   "end": 57.715
+   "start": 55.677,
+   "end": 57.614
   },
   {
    "scene": "win",
    "who": "THEO",
    "text": "Red! It's red!",
    "hit": true,
-   "start": 58.015,
-   "end": 59.484
+   "start": 57.914,
+   "end": 59.382
   },
   {
    "scene": "win",
    "who": "NARRATOR",
    "text": "1,514 dollars. In 10 seconds.",
    "say": "Fifteen hundred and fourteen dollars. In ten seconds.",
-   "start": 59.664,
-   "end": 62.901
+   "start": 59.562,
+   "end": 62.8
   },
   {
    "scene": "win",
    "who": "MAX",
-   "text": "Double or nothing. Right now.",
-   "say": "Double or nothing! Right now!",
-   "start": 63.081,
-   "end": 64.738
+   "text": "Fine. My car keys. Against your 1,514. One spin.",
+   "say": "Fine. My car keys. Against your fifteen fourteen. One spin.",
+   "start": 62.98,
+   "end": 67.133
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
-   "text": "Then you see it. Under the table, by Max's knee. A little button.",
+   "text": "His car. The whole bet, won in one spin. Then you see it. Under the table, by his knee. A red button.",
    "hit": true,
-   "start": 65.038,
-   "end": 68.894
+   "start": 67.433,
+   "end": 74.127
   },
   {
    "scene": "twist",
    "who": "AVA",
-   "text": "He does this every party.",
-   "start": 69.074,
-   "end": 70.563
+   "text": "He let you win the first one. So you'd bet everything.",
+   "start": 74.307,
+   "end": 77.128
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "Walk away with the money, or expose Max in front of everyone? Vote in the comments.",
-   "start": 70.863,
-   "end": 75.605
+   "text": "Take the bet, and let Ava pull the plug on his button? Or go live and expose Max in front of 200 people? Vote in the comments.",
+   "say": "Take the bet, and let Ava pull the plug on his button? Or go live and expose Max in front of two hundred people? Vote in the comments.",
+   "start": 77.428,
+   "end": 84.864
   }
  ]
 }
