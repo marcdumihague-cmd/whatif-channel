@@ -134,7 +134,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
 // 1-2: 29 days ago at the burger place: Max slaps $100 on the counter; win his car / lose: fired
 const BetFlash: React.FC<ShotProps> = ({ t, t1 }) => {
   const slap = F(1, 0.5);
-  const cam = cuts(t, [[0, C(860, 600, 1.8), C(860, 600, 2.0)], [slap - 0.1, C(900, 700, 2.6), C(900, 690, 2.8)], [S(2) - 0.1, C(1050, 520, 2.8), C(1050, 510, 3.1)]], t1);
+  const cam = cuts(t, [[0, C(860, 600, 1.8), C(860, 600, 2.0)], [slap - 0.1, C(850, 680, 2.0), C(850, 670, 2.15)], [S(2) - 0.1, C(1050, 520, 2.8), C(1050, 510, 3.1)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...past}>
@@ -144,8 +144,8 @@ const BetFlash: React.FC<ShotProps> = ({ t, t1 }) => {
           <DinerCounter x={740} y={985} w={460} />
           {t >= slap && <g transform="translate(900 752)"><BillUp s={1.4} /></g>}
           <Person x={1050} y={985} look={MAX} mood={t >= S(2) ? "laugh" : "smug"} t={t} p={pose(t >= slap - 0.3 && t < slap + 0.4 ? "holdBoth" : t >= S(2) ? "point" : "hips", { turn: -0.5, aR: 80, lean: 10 })} flip lookX={0.7} seed={12} />
-          <Tag t={t} at={0.3} until={slap} x={1050} y={520} text="MAX" bg="#FF8AB0" size={44} />
-          <Tag t={t} at={0.7} until={slap} x={640} y={560} text="YOU" bg="#7FE3DD" size={44} />
+          <Tag t={t} at={0.3} until={slap} x={990} y={520} text="MAX" bg="#FF8AB0" size={44} />
+          <Tag t={t} at={0.7} until={slap} x={700} y={560} text="YOU" bg="#7FE3DD" size={44} />
         </Diner>
       </VFrame>
       <Ago text="29 DAYS AGO" />
@@ -159,11 +159,10 @@ const BetFlash: React.FC<ShotProps> = ({ t, t1 }) => {
 // 3: the garage sale: you buy the box of games, hold up the sealed one; the counter climbs 100 -> 757
 const SaleFlash: React.FC<ShotProps> = ({ t, t0, t1 }) => (
   <AbsoluteFill>
-    <VFrame t={t} cam={cuts(t, [[0, C(900, 600, 1.6), C(900, 600, 1.8)], [F(3, 0.55), C(780, 560, 2.6), C(780, 550, 2.9)]], t1)} {...past}>
+    <VFrame t={t} cam={cuts(t, [[0, C(960, 600, 1.6), C(960, 600, 1.75)], [F(3, 0.55), C(780, 560, 2.6), C(780, 550, 2.9)]], t1)} {...past}>
       <Street t={t} light="green">
-        <SaleTable x={980} y={985} n={Math.max(0, 24 - Math.floor((t - t0) * 8))} />
+        <SaleTable x={880} y={985} n={Math.max(0, 24 - Math.floor((t - t0) * 8))} />
         <Person x={780} y={985} look={YOU} mood={t >= F(3, 0.55) ? "laugh" : "determined"} t={t} p={t >= F(3, 0.55) ? pose("holdUp", { turn: 0.5, aR: 120 }) : pose("hold", { turn: 0.5 })} lookX={0.7} seed={1} hold={t >= F(3, 0.55) ? <Game x={0} y={-50} c="#C2464E" s={0.7} sealed t={t} /> : undefined} />
-        <Tag t={t} at={t0 + 0.3} until={F(3, 0.55)} x={980} y={560} text="OLD GAMES $2.50" bg="#FFE14A" size={36} />
       </Street>
     </VFrame>
     <Ago text="LAST WEEK" />
