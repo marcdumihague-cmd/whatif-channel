@@ -37,7 +37,7 @@ const Ball: React.FC<{ x: number; y: number; r?: number }> = ({ x, y, r = 0 }) =
 const Sign: React.FC<{ x: number; y: number; rot?: number; cut?: boolean }> = ({ x, y, rot = 0, cut }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot})`}>
     <rect x={-170} y={-50} width={340} height={100} rx={12} fill="#F5C431" stroke="#0B0E1A" strokeWidth={6} />
-    <text x={0} y={18} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={54} fill="#0B0E1A">GO TIGERS!</text>
+    <text x={0} y={18} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={54} fill="#0B0E1A">GO WOLVES!</text>
     {cut && <><path d="M -150 -50 L -150 -90 M 150 -50 L 150 -82" stroke="#8A6A3A" strokeWidth={6} /><path d="M -160 -95 L -140 -85 M 140 -87 L 160 -77" stroke="#D9434F" strokeWidth={5} /></>}
   </g>
 );
@@ -58,7 +58,7 @@ const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
 // 0-1: hallway. The sign drops toward Mia, you catch it over your head. "Why are you ALWAYS following me?!"
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   const fall = ease(t, 0, 0.35);
-  const cam = cuts(t, [[0, C(980, 600, 1.5), C(980, 590, 1.6)], [S(1) - 0.1, C(880, 520, 2.4), C(880, 510, 2.6)]], t1);
+  const cam = cuts(t, [[0, C(980, 480, 1.5), C(980, 470, 1.6)], [S(1) - 0.1, C(880, 520, 2.4), C(880, 510, 2.6)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
@@ -70,7 +70,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
       </VFrame>
       <Part t={t} />
       <HookCard t={t} l1="PAID $1,000 A DAY" l2="TO PROTECT HER" until={S(1) - 0.1} top={380} />
-      <PlusMoney t={t} at={0.45} text="+$1,000" y={1150} />
+      <PlusMoney t={t} at={0.45} text="+$1,000" y={1320} />
     </AbsoluteFill>
   );
 };
@@ -122,8 +122,8 @@ const Lunch: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 9-10: walking home. "My dad pays someone to follow me. When I find him, he's done."
 const Walk: React.FC<ShotProps> = ({ t, t1 }) => {
-  const w = ease(t, S(9) - 0.3, E(10)), dx = -260 * w, moving = w > 0 && w < 1;
-  const cam = cuts(t, [[0, C(1050 + dx, 590, 1.5), C(1000 + dx, 580, 1.6)], [S(10) - 0.1, C(850 + dx, 520, 2.4), C(830 + dx, 510, 2.6)]], t1);
+  const w = ease(t, S(9) - 0.3, E(10)), dx = -140 * w, moving = w > 0 && w < 1;
+  const cam = cuts(t, [[0, C(1050 + dx, 590, 1.5), C(1000 + dx, 580, 1.6)], [S(10) - 0.1, C(980 + dx, 520, 2.4), C(970 + dx, 510, 2.6)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)" tint="#FF9E6B" tintO={0.14}>
@@ -140,11 +140,11 @@ const Walk: React.FC<ShotProps> = ({ t, t1 }) => {
 // 11-14: your room at night. Unknown: "Stop protecting her. Or you're next." The sign's rope was cut. Top comment decides.
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   const flash = t >= S(13) - 0.05 && t < S(14) - 0.1;
-  const cam = flash ? C(900, 560, 1.9) : cuts(t, [[0, C(960, 590, 1.6), C(960, 580, 1.8)], [S(14) - 0.1, C(940, 520, 2.4), C(940, 510, 2.7)]], t1);
+  const cam = flash ? C(900, 760, 2.2) : cuts(t, [[0, C(960, 590, 1.6), C(960, 580, 1.8)], [S(14) - 0.1, C(940, 520, 2.4), C(940, 510, 2.7)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter={flash ? "saturate(0.4)" : "saturate(0.95)"} tint={flash ? "#FF4A4A" : "#7FA0FF"} tintO={flash ? 0.2 : 0.12}>
-        {flash ? <Hallway t={t}><Sign x={900} y={960} rot={80} cut /></Hallway> : (
+        {flash ? <Hallway t={t}><Sign x={900} y={900} rot={6} cut /></Hallway> : (
           <Bedroom t={t} clock="11:48" day="DAY 9" night>
             <Person x={940} y={985} look={ME} mood={at<Mood>(t, [[0, "neutral"], [S(12), "shocked"], [S(14), "determined"]])} t={t} p={pose(t < S(14) ? "phone" : "stand", { turn: 0.3 })} lookX={0.4} lookY={0.6} {...say(t, "YOU")} seed={1} sweat={t >= S(12)} />
           </Bedroom>
@@ -154,7 +154,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         <Bubble t={t} at={S(12)}>Stop protecting her.</Bubble>
         <Bubble t={t} at={F(12, 0.5)}>Or you're next.</Bubble>
       </PhoneCard>}
-      {flash && <Label t={t} at={S(13)} y={1300} text="THE ROPE WAS CUT" bg="#FF8A8A" />}
+      {flash && <Label t={t} at={S(13)} y={1000} text="THE ROPE WAS CUT" bg="#FF8A8A" />}
       {t >= S(14) - 0.1 && <div style={{ position: "absolute", top: 380, left: 60, right: 60, padding: "22px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.05 }}>
         <div style={{ fontSize: 80, color: "#FFFFFF" }}>WHAT DO I DO?</div>
         <div style={{ fontSize: 52, color: "#FFE14A", marginTop: 8 }}>TOP COMMENT DECIDES</div>
@@ -168,5 +168,5 @@ const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, deal: Deal, lun
 export const Short: React.FC = () => (
   <VShell titles={{ deal: "THAT MORNING", lunch: "DAY 9", walk: "AFTER SCHOOL", twist: "THAT NIGHT" }} timeline={TL} name="bg1" shots={shots} colors={{ MIA: "#7FE8C8", YOU: "#FF9D8A", DAD: "#C9CED8", BRAD: "#8FB7FF", UNKNOWN: "#FF8A8A" }} bg="#1E2A4A"
     hud={(t) => <><TopCounter t={t} label="PAID TO PROTECT HER" value={money(t)} moving={Math.abs(money(t + 0.05) - money(t)) > 1} />
-      <div style={{ position: "absolute", top: 205, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 700, fontSize: 28, color: "#FFFFFF", opacity: 0.55 }}>@lockedin.animatedstories</div></>} />
+      <div style={{ position: "absolute", top: 290, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 700, fontSize: 28, color: "#FFFFFF", opacity: 0.55 }}>@lockedin.animatedstories</div></>} />
 );
