@@ -14,8 +14,10 @@ until 2026-12-12, so no keyword volumes this time):
 ## Caption
 Locked in the mall overnight with my crush 😳🔒 Part 1
 What do we do next? The top comment decides 👇
-#lockedin #crush #animation #storytime #pov #mall #animatedstory #reels
+#animation #crush #storytime #whatif #lovestory
 
-Why: the opening words repeat the hook text (search + the first line shows in the feed), "Part 1" signals a series
-(our $100 result), the open question drives comments (the top comment decides Part 2; user choice 2026-12-04: no options in Part 1), 8 hashtags: niche (#crush #animation #storytime #pov)
-plus the premise (#lockedin #mall).
+Why: the opening words repeat the hook text (the first line shows in the feed), "Part 1" signals a series (our $100
+result), the open question drives comments (the top comment decides Part 2). Hashtags: the 5 that the most winning
+crush-story videos and channels use this month (`research/hashtags-crush-stories-2026-12-04.md`: #animation 15.1M views
+over 22 videos, #storytime 10.4M, #whatif 8.8M, #crush 6.6M, #lovestory 1.1M); 5 = Instagram's reported cap. Dropped the
+first draft's #lockedin #mall #pov #reels #animatedstory: no winner uses them (user: "those are not good").

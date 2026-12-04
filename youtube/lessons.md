@@ -377,3 +377,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - Whisper writes "3 percent" as "3%": that WARNING is a spelling difference, not a voice slip.
 - Do (user 2026-12-04): a series' Part 1 ends with NO options, just "The top comment decides what we do next" (an open question gets more and freer comments); A/B options start from Part 2.
 - Don't: put emoji in on-screen text: the render browser has no emoji font.
+
+## 2026-12-04
+- Don't (user: "those are not good"): pick hashtags by feel. Count the hashtags on the most-viewed videos in the niche this month, weighted by views, and use the top 3-5 (`research/hashtags-crush-stories-2026-12-04.md`). Max 5 on Instagram (reported cap since Dec 2025).
