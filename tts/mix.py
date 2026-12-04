@@ -424,6 +424,16 @@ elif name == "ghost1":  # cues mirror video/src/gh/Short.tsx; earshot foley, sof
     for k in range(6):
         place(sfx, beat_, S(14) + k * 0.7, 0.3)  # a heartbeat under the threat and the question
     quiets = [(S(14), E(14) + 0.3)]
+elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign
+    place(sfx, es("car_engine/start"), S(2) - 0.4, 0.15)  # the black car
+    place(sfx, es("bag/drop", seed=2), F(5, 0.75) + 0.35, 0.3)  # ball to the face
+    place(sfx, es("phone/vibrate"), S(11) + 0.2, 0.35)  # unknown number
+    beat_ = es("heart/beat")
+    for k in range(7):
+        place(sfx, beat_, S(12) + k * 0.7, 0.3)  # a heartbeat under the threat and the question
+    quiets = [(S(12) - 0.2, E(12) + 0.3)]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
