@@ -1,5 +1,5 @@
 {
- "duration": 56.97,
+ "duration": 54.07,
  "estimated": true,
  "lines": [
   {
@@ -32,94 +32,87 @@
   },
   {
    "scene": "night",
-   "who": "NARRATOR",
-   "text": "Every night, you put on the mask.",
-   "start": 12.77,
-   "end": 15.49
-  },
-  {
-   "scene": "night",
    "who": "YOU",
    "text": "What's up, ghosts! Today I'm spending 10,000 dollars in 10 minutes!",
-   "start": 15.67,
-   "end": 19.79
+   "start": 12.77,
+   "end": 16.89
   },
   {
    "scene": "night",
    "who": "MOM",
    "text": "Lights off, baby. School tomorrow.",
-   "start": 19.97,
-   "end": 21.99
+   "start": 17.07,
+   "end": 19.09
   },
   {
    "scene": "night",
    "who": "NARRATOR",
    "text": "Mom thinks you fix laptops. She has no idea who paid her rent this month.",
-   "start": 22.17,
-   "end": 27.69
+   "start": 19.27,
+   "end": 24.79
   },
   {
    "scene": "school",
    "who": "DEV",
    "text": "Bro. YouTube just paid you 38,000 dollars.",
-   "start": 27.99,
-   "end": 30.71
+   "start": 25.09,
+   "end": 27.81
   },
   {
    "scene": "school",
    "who": "ZOE",
    "text": "If I ever meet GHOST, I'm marrying him. Literally.",
-   "start": 30.89,
-   "end": 34.31
+   "start": 27.99,
+   "end": 31.41
   },
   {
    "scene": "school",
    "who": "YOU",
    "text": "Bold plan, Zoe.",
-   "start": 34.49,
-   "end": 35.81
+   "start": 31.59,
+   "end": 32.91
   },
   {
    "scene": "jace",
    "who": "NARRATOR",
    "text": "Then Jace walks in. Wearing your mask.",
-   "start": 36.11,
-   "end": 38.83
+   "start": 33.21,
+   "end": 35.93
   },
   {
    "scene": "jace",
    "who": "JACE",
    "text": "Yeah. It's true. I'm GHOST.",
-   "start": 39.01,
-   "end": 41.03
+   "start": 36.11,
+   "end": 38.13
   },
   {
    "scene": "jace",
    "who": "ZOE",
    "text": "Oh my gosh! I knew it!",
-   "start": 41.21,
-   "end": 43.58
+   "start": 38.31,
+   "end": 40.68
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Then your phone buzzes. A text from Jace.",
-   "start": 43.88,
-   "end": 46.95
+   "start": 40.98,
+   "end": 44.05
   },
   {
    "scene": "twist",
    "who": "JACE",
    "text": "I know it's you. Play along, or everyone sees your face.",
-   "start": 47.13,
-   "end": 51.25
+   "start": 44.23,
+   "end": 48.35
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "What do you do now? The most liked comment decides what happens next.",
-   "start": 51.55,
-   "end": 56.37
+   "start": 48.65,
+   "end": 53.47
   }
  ]
 }

@@ -29,3 +29,8 @@ lockedin.animatedstories). The user posts it.
 | Part | Ending | Winner (most liked) |
 |---|---|---|
 | 1 | Jace texts: "I know it's you. Play along, or everyone sees your face." Open: the top comment decides | (pending) |
+
+## Beat map, Part 1 (stacked mini peaks; estimated times)
+0 s insult (70) · 9 s "standing right next to her" (contrast, 90) · 13 s you, masked, on camera · 17 s mom at the
+door while you're masked (near miss) · 20 s rent: release · 25 s "$38,214" (specific number) · 28 s Zoe "I'm marrying
+him" · 32 s Jace in YOUR mask · 35 s "I'm GHOST" · 41-44 s the threat (biggest peak) · 48 s the open question.

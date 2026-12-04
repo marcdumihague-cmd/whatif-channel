@@ -17,6 +17,11 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] No promise line, no recap in the last third, fewest words on context.
 - [ ] Dialogue first; introduce every character the first time; dialogue lines 2-8 words.
 - [ ] A stakes scene: what losing costs a person we care about (series especially).
+- [ ] **Stacked mini peaks** (user tip 2026-12-04, `short-form-story-arc` skill): open at ~70/100 (mid-story, never at
+      zero), spike to ~90 within 5-10 s (a contrast, a contrarian take or a specific shocking number), a short release,
+      then the next peak. Write the beat map with timestamps (from `estimate-timeline.py`) and flag any stretch over
+      ~8 s with no new peak, and any setup line ("Every night, you...") that only explains. Valleys stay: they make
+      peaks land; every peak must pay off. Check the real retention curve: put re-hooks just before the drops.
 - [ ] One number climbs on screen at least 3 times.
 - [ ] Twist flips what the viewer believed AND raises the stakes; no boring twist.
 - [ ] Ending: Part 1 = "the top comment decides" (no options); Part 2+ = two tempting, risky options, "Vote in the

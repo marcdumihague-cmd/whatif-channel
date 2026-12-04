@@ -47,11 +47,6 @@
   },
   {
    "scene": "night",
-   "who": "NARRATOR",
-   "text": "Every night, you put on the mask."
-  },
-  {
-   "scene": "night",
    "who": "YOU",
    "text": "What's up, ghosts! Today I'm spending 10,000 dollars in 10 minutes!",
    "say": "What's up, GHOSTS! Today I'm spending ten thousand dollars in ten minutes!"

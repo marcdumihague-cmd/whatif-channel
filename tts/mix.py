@@ -413,17 +413,17 @@ elif name == "cringe":  # cues mirror video/src/cr/Short.tsx
 elif name == "ghost1":  # cues mirror video/src/gh/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("plate/ceramic"), 0.15, 0.2)  # the tray in frame 1
-    place(sfx, es("switch/lamp"), F(4, 0.4), 0.25)  # the ring light clicks on as the mask goes on
-    place(sfx, es("door/opening"), S(6) - 0.5, 0.2)  # mom at the door
+    place(sfx, es("switch/lamp"), S(4) - 0.25, 0.25)  # the ring light clicks on as the mask goes on
+    place(sfx, es("door/opening"), S(5) - 0.5, 0.2)  # mom at the door
     steps = [es("step/concrete", seed=k, events=1) for k in range(3)]
     for k in range(5):
-        place(sfx, steps[k % 3], S(11) + 0.1 + k * 0.4, 0.22)  # Jace walks in
-    place(sfx, es("crowd/cheer"), F(12, 0.6), 0.15)  # "I'm GHOST"
-    place(sfx, es("phone/vibrate"), S(14) + 0.1, 0.35)  # Jace's text
+        place(sfx, steps[k % 3], S(10) + 0.1 + k * 0.4, 0.22)  # Jace walks in
+    place(sfx, es("crowd/cheer"), F(11, 0.6), 0.15)  # "I'm GHOST"
+    place(sfx, es("phone/vibrate"), S(13) + 0.1, 0.35)  # Jace's text
     beat_ = es("heart/beat")
     for k in range(6):
-        place(sfx, beat_, S(15) + k * 0.7, 0.3)  # a heartbeat under the threat and the question
-    quiets = [(S(15), E(15) + 0.3)]
+        place(sfx, beat_, S(14) + k * 0.7, 0.3)  # a heartbeat under the threat and the question
+    quiets = [(S(14), E(14) + 0.3)]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
