@@ -118,6 +118,19 @@ Save every new result in `research/` the same day.
 creators' transcripts, screenshots or thumbnails; store only our own analysis of them. Never commit
 the user's personal details.
 
+## Several sessions at once (user, 2026-12-04)
+
+The user may run several Claude Code sessions on this repo at the same time, each owning one lane (e.g. misterwhatif
+Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
+- Work only in your lane's files (`episodes/<name>/`, `video/src/<xx>/`, its series doc). Shared files (`CLAUDE.md`,
+  `youtube/lessons.md`, `youtube/playbook.md`, `youtube/episodes.md`, `research/README.md`, `video/src/Root.tsx`,
+  `tts/mix.py`, `video/src/v2/*`): small edits only.
+- Before every commit: `git pull --rebase origin main`. On a conflict in an appended file (lessons, episodes, README),
+  keep both sides. Never force-push.
+- At the start of each task, pull and re-read `youtube/lessons.md` and `youtube/playbook.md`: other sessions' lessons
+  only reach you through the repo.
+- Only the session that owns lockedin.animatedstories posts there (never two sessions posting).
+
 ## Voice profile
 
 The yt-* skills look for `~/.claude/youtube/voice.md`. In this repo, use `youtube/voice.md`
