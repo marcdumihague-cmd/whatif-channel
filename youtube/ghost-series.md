@@ -2,8 +2,11 @@
 
 Why: `research/series-ghost-2026-12-04.md` (secret-identity crush stories 2.4M this month; 82M/45M short numbered
 series; no vertical animated series of this framing). Built on `youtube/playbook.md` from Part 1 on.
-Account: proposed for the user's new third account (its own series; never duplicated on misterwhatif or
-lockedin.animatedstories). The user posts it.
+Account: the user's new third account, run by session 2 (environment `whatif-ghost`, its own token; see CLAUDE.md
+"Several sessions at once"). Never duplicated on misterwhatif or lockedin.animatedstories.
+Status at hand-over (2026-12-04): script, animation (`video/src/gh/Short.tsx`, comp `Ghost1`), mix cues (`tts/mix.py`
+ghost1 branch) and packaging done; NOT voiced yet (session 1 stopped its voice run at the hand-over). Next: voice-chain,
+mix, hf-check, contact sheet (test the new mask look first), render, deliver.
 
 ## Canon
 - **You** (POV, unnamed, 16; voice `you`): navy hoodie, quiet at school. Secretly **GHOST**: a masked, faceless

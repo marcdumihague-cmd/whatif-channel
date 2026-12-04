@@ -83,8 +83,8 @@ every line up 1.1x without changing pitch (about 165 -> 180 words a minute; `"pa
 similar reels. Before each video: an outlier scan of what's winning now and one borrowed element; after each video's
 stats: map the curve to the script, write the lesson, update `youtube/playbook.md` (section F) the same day.
 
-**The GHOST series (2026-12-04):** "My Crush Doesn't Know I'm Her Favorite YouTuber (Part N)", vertical, for the
-user's new third account (proposed). Bible and vote log: `youtube/ghost-series.md`.
+**The GHOST series (2026-12-04):** "My Crush Doesn't Know I'm Her Favorite YouTuber (Part N)", vertical, on the
+user's new third account, run by session 2. Bible and vote log: `youtube/ghost-series.md`.
 
 **The $100 series (user request, 2026-12-02, next after the soulmate Short):** vertical Shorts. One main character
 starts with $100 to prove someone wrong by making money, with a crush involved. Part 1 ends: "the most liked comment
@@ -130,6 +130,12 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
 - At the start of each task, pull and re-read `youtube/lessons.md` and `youtube/playbook.md`: other sessions' lessons
   only reach you through the repo.
 - Only the session that owns lockedin.animatedstories posts there (never two sessions posting).
+- **Lanes decided (user, 2026-12-04):** session 1 (the original session, environment `whatif-channel`) = misterwhatif
+  (the user posts) + lockedin.animatedstories (Claude posts, token saved on `whatif-channel`). **Session 2 runs the
+  user's new third account** (handle: ask the user) and the GHOST series (`youtube/ghost-series.md`), in its own
+  environment `whatif-ghost` with that account's own token, so neither session can reach the other's account. Session 2
+  may post Reels to that account itself under the same rule as lockedin (only once the previous Reel's views have been
+  flat for a few hours; otherwise ask the user) and reports what it posted and the numbers.
 
 ## Voice profile
 
