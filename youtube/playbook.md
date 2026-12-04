@@ -12,7 +12,9 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Saturation: a proven family with an open exact framing is ideal (`research/series-*`, `shorts-batch-*`).
 
 ## B. Script
-- [ ] Line 1 = the stake, under 2 s, ideally a dialogue line with conflict (our best opening: $100 Part 1).
+- [ ] Line 1 = the stake, under 2 s, ideally a dialogue line with conflict (our best opening: $100 Part 1). Never a
+      narrator line explaining the premise: second 0 is the premise's best example happening; the text hook carries
+      the rule (thoughts Short: ~40% left at 0:01 on TikTok).
 - [ ] No rule line after the hook: show a second example in action (the rule line cost ~40%, lies Short).
 - [ ] No promise line, no recap in the last third, fewest words on context.
 - [ ] Dialogue first; introduce every character the first time; dialogue lines 2-8 words.
