@@ -1,111 +1,120 @@
 {
- "duration": 45.1,
- "estimated": true,
+ "duration": 42.951,
  "lines": [
   {
    "scene": "hook",
    "who": "YOU",
    "text": "I just sent my crush my bank balance. 80 cents.",
+   "say": "I just sent my crush my bank balance. Eighty cents.",
+   "hit": true,
    "start": 0.0,
-   "end": 3.77
+   "end": 2.992
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "It was meant for Theo. Delivered. Seen.",
-   "start": 3.95,
-   "end": 6.67
+   "start": 3.172,
+   "end": 5.873
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "She's typing.",
-   "start": 6.85,
-   "end": 7.82
+   "start": 6.053,
+   "end": 6.989
   },
   {
    "scene": "hook",
    "who": "THEO",
    "text": "Bro. Throw your phone in the ocean.",
-   "start": 8.0,
-   "end": 10.72
+   "start": 7.169,
+   "end": 9.147
   },
   {
    "scene": "reply",
    "who": "AVA",
    "text": "Same. Mine says 12 cents.",
-   "start": 11.02,
-   "end": 13.04
+   "say": "Same. Mine says twelve cents.",
+   "start": 9.447,
+   "end": 11.555
   },
   {
    "scene": "reply",
    "who": "YOU",
    "text": "Wanna fix that? Together?",
-   "start": 13.22,
-   "end": 14.89
+   "start": 11.735,
+   "end": 13.404
   },
   {
    "scene": "hustle",
    "who": "NARRATOR",
    "text": "Saturday. You flip her old sneakers online. 80 dollars.",
-   "start": 15.19,
-   "end": 18.61
+   "say": "Saturday. You flip her old sneakers online. Eighty dollars.",
+   "start": 13.704,
+   "end": 17.63
   },
   {
    "scene": "hustle",
    "who": "NARRATOR",
    "text": "Sunday. She draws stickers, you sell them at the game. 640 dollars.",
-   "start": 18.79,
-   "end": 23.26
+   "say": "Sunday. She draws stickers, you sell them at the game. Six hundred forty dollars.",
+   "start": 17.81,
+   "end": 22.91
   },
   {
    "scene": "hustle",
    "who": "AVA",
    "text": "Okay. We're actually good at this.",
-   "start": 23.44,
-   "end": 25.81
+   "start": 23.09,
+   "end": 24.917
   },
   {
    "scene": "hustle",
    "who": "NARRATOR",
    "text": "2 weeks later, your shared account says 5,200 dollars.",
-   "start": 25.99,
-   "end": 29.41
+   "say": "Two weeks later, your shared account says fifty-two hundred dollars.",
+   "hit": true,
+   "start": 25.097,
+   "end": 28.368
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Then her phone lights up on the table. Her real bank app.",
-   "start": 29.71,
-   "end": 34.18
+   "start": 28.668,
+   "end": 31.809
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "84,000 dollars.",
-   "start": 34.36,
-   "end": 35.33
+   "say": "Eighty-four thousand dollars.",
+   "hit": true,
+   "start": 31.989,
+   "end": 33.588
   },
   {
    "scene": "twist",
    "who": "YOU",
    "text": "You said 12 cents!",
-   "start": 35.51,
-   "end": 37.18
+   "say": "You said twelve cents!",
+   "start": 33.768,
+   "end": 35.377
   },
   {
    "scene": "twist",
    "who": "AVA",
    "text": "I needed an excuse to talk to you.",
-   "start": 37.36,
-   "end": 40.43
+   "start": 35.557,
+   "end": 37.373
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "Would you be mad, or flattered? Comment A or B.",
-   "start": 40.73,
-   "end": 44.5
+   "start": 37.673,
+   "end": 41.751
   }
  ]
 }

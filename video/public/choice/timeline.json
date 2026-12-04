@@ -1,125 +1,133 @@
 {
- "duration": 54.28,
- "estimated": true,
+ "duration": 46.259,
  "lines": [
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "1 million dollars, or your crush. You have 10 seconds.",
+   "say": "One million dollars, or your crush. You have ten seconds.",
+   "hit": true,
    "start": 0.0,
-   "end": 3.77
+   "end": 3.716
   },
   {
    "scene": "hook",
    "who": "MAN",
    "text": "Take the money, and she never talks to you again.",
-   "start": 3.95,
-   "end": 7.72
+   "start": 3.896,
+   "end": 5.998
   },
   {
    "scene": "hook",
    "who": "MAN",
    "text": "Pick her, and you walk away with nothing.",
-   "start": 7.9,
-   "end": 10.97
+   "start": 6.178,
+   "end": 8.073
   },
   {
    "scene": "hook",
    "who": "THEO",
    "text": "Bro. It's a million dollars!",
-   "start": 11.15,
-   "end": 13.17
+   "say": "Bro. It's a MILLION dollars!",
+   "start": 8.253,
+   "end": 10.077
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "Ava is right there, by her locker. She has no idea.",
-   "start": 13.35,
-   "end": 17.47
+   "start": 10.257,
+   "end": 14.119
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "3 seconds.",
-   "start": 17.65,
-   "end": 18.62
+   "say": "Three seconds.",
+   "start": 14.299,
+   "end": 15.334
   },
   {
    "scene": "hook",
    "who": "YOU",
    "text": "The money.",
-   "start": 18.8,
-   "end": 19.77
+   "hit": true,
+   "start": 15.514,
+   "end": 16.175
   },
   {
    "scene": "rich",
    "who": "NARRATOR",
    "text": "1 million dollars, in cash. You pay your mom's rent for the next 4 years.",
-   "start": 20.07,
-   "end": 25.59
+   "say": "One million dollars, in cash. You pay your mom's rent for the next four years.",
+   "start": 16.475,
+   "end": 21.061
   },
   {
    "scene": "rich",
    "who": "MOM",
    "text": "Where did you get this?!",
-   "start": 25.77,
-   "end": 27.79
+   "start": 21.241,
+   "end": 22.781
   },
   {
    "scene": "rich",
    "who": "NARRATOR",
    "text": "You buy Theo the car he's been drawing since 6th grade.",
-   "start": 27.97,
-   "end": 32.09
+   "say": "You buy Theo the car he's been drawing since sixth grade.",
+   "start": 22.961,
+   "end": 26.455
   },
   {
    "scene": "rich",
    "who": "THEO",
    "text": "I love you, man.",
-   "start": 32.27,
-   "end": 33.94
+   "start": 26.635,
+   "end": 27.943
   },
   {
    "scene": "rich",
    "who": "NARRATOR",
    "text": "And Ava walks past you like you don't exist.",
-   "start": 34.12,
-   "end": 37.54
+   "start": 28.123,
+   "end": 30.529
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "A week later, the man in the suit is back. At Ava's locker.",
-   "start": 37.84,
-   "end": 42.66
+   "start": 30.829,
+   "end": 34.113
   },
   {
    "scene": "twist",
    "who": "MAN",
    "text": "Same deal. 1 million dollars, or him.",
-   "start": 42.84,
-   "end": 45.56
+   "say": "Same deal. One million dollars, or him.",
+   "start": 34.293,
+   "end": 37.116
   },
   {
    "scene": "twist",
    "who": "AVA",
    "text": "Easy. Him.",
-   "start": 45.74,
-   "end": 46.71
+   "hit": true,
+   "start": 37.296,
+   "end": 38.897
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "She picked you. For nothing.",
-   "start": 46.89,
-   "end": 48.91
+   "start": 39.077,
+   "end": 41.04
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "Would you take the money, or your crush? Comment A or B.",
-   "start": 49.21,
-   "end": 53.68
+   "start": 41.34,
+   "end": 45.059
   }
  ]
 }

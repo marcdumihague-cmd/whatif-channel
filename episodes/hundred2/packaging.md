@@ -42,3 +42,7 @@ Why: hashtags = the most-used tags of this month's winning story videos (#animat
 #storytime 10.4M, #whatif 8.8M, #crush 6.6M) + the series' own topic (#money; YouTube adds #shorts, used by 8 winners
 with 6.7M views). 5 on Instagram (its reported cap). The caption opens with the vote result, the strongest reason a
 Part 1 viewer stops.
+
+Instagram cover (2026-12-04): the frame at 0:00.5 ("PART 2" + "ALL $757 ON ONE SPIN" + the chip stack); the stake
+and the part number read in the grid. Not the keys frame (69.5 s): faces are cut off there. Trial Reel: off
+(misterwhatif12 is under the follower bar). Pin the A and B comments right after posting.
