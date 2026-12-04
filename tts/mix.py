@@ -386,6 +386,30 @@ elif name == "hundred2":  # cues mirror video/src/h2/Short.tsx; earshot foley, s
         tt, k = tt + gap, k + 1
     place(sfx, es("crowd/cheer", seed=2), S(16) + 0.3, 0.3)  # red
     quiets = [(S(15), land)]  # the music drops out while the ball slows
+elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    tt = 0.3
+    while tt < S(6):  # a heartbeat under the 10-second timer that speeds up
+        place(sfx, beat_, tt, 0.35)
+        tt += 0.9 - 0.5 * tt / S(6)
+    place(sfx, es("bag/drop"), F(6, 0.4), 0.4)  # the case lands in your hands
+    place(sfx, es("car_engine/start"), F(10, 0.2), 0.25)  # Theo's car
+    place(sfx, es("crowd/gasp"), F(14, 0.3), 0.12)
+    quiets = [(S(5), S(6)), (S(15), E(15))]
+elif name == "balance":  # cues mirror video/src/ba/Short.tsx
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("phone/vibrate"), F(4, 0.15), 0.3)  # her reply lands
+    place(sfx, es("phone/vibrate", seed=2), S(10), 0.35)  # her phone lights up on the table
+    place(sfx, es("crowd/cheer"), F(7, 0.8), 0.12)  # the game crowd
+    quiets = [(S(2), F(4, 0.2)), (S(11), E(11))]
+elif name == "cringe":  # cues mirror video/src/cr/Short.tsx
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("person/fall"), 0.0, 0.45)  # frame 1: you hit the floor
+    place(sfx, es("book/place"), 0.25, 0.3)
+    place(sfx, es("laugh/crowd"), F(4, 0.5), 0.15)  # the class laughs at "Mom"
+    place(sfx, es("laugh/crowd", seed=2), F(7, 0.7), 0.15)  # the lunch line
+    quiets = [(S(10), E(10))]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt

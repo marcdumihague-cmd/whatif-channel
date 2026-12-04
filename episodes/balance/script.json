@@ -1,0 +1,101 @@
+{
+ "title": "I Sent My Crush My Bank Balance by Accident",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "facts": [],
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "AVA": "roommate"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "I just sent my crush my bank balance. 80 cents.",
+   "say": "I just sent my crush my bank balance. Eighty cents.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "It was meant for Theo. Delivered. Seen."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "She's typing."
+  },
+  {
+   "scene": "hook",
+   "who": "THEO",
+   "text": "Bro. Throw your phone in the ocean."
+  },
+  {
+   "scene": "reply",
+   "who": "AVA",
+   "text": "Same. Mine says 12 cents.",
+   "say": "Same. Mine says twelve cents."
+  },
+  {
+   "scene": "reply",
+   "who": "YOU",
+   "text": "Wanna fix that? Together?"
+  },
+  {
+   "scene": "hustle",
+   "who": "NARRATOR",
+   "text": "Saturday. You flip her old sneakers online. 80 dollars.",
+   "say": "Saturday. You flip her old sneakers online. Eighty dollars."
+  },
+  {
+   "scene": "hustle",
+   "who": "NARRATOR",
+   "text": "Sunday. She draws stickers, you sell them at the game. 640 dollars.",
+   "say": "Sunday. She draws stickers, you sell them at the game. Six hundred forty dollars."
+  },
+  {
+   "scene": "hustle",
+   "who": "AVA",
+   "text": "Okay. We're actually good at this."
+  },
+  {
+   "scene": "hustle",
+   "who": "NARRATOR",
+   "text": "2 weeks later, your shared account says 5,200 dollars.",
+   "say": "Two weeks later, your shared account says fifty-two hundred dollars.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then her phone lights up on the table. Her real bank app."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "84,000 dollars.",
+   "say": "Eighty-four thousand dollars.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "You said 12 cents!",
+   "say": "You said twelve cents!"
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "I needed an excuse to talk to you."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Would you be mad, or flattered? Comment A or B."
+  }
+ ]
+}

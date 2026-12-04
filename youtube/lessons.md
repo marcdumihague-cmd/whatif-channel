@@ -395,3 +395,5 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-04: the Meta API answered "API access blocked" (OAuthException code 200, subcode 5258005) to every call, even reads; the user has to check the app dashboard. Don't retry in a loop.
 - 2026-12-04 (user): goal = 200 followers on misterwhatif12, lockedin.animatedstories and the new third account (Trial Reels unlock). Follow nudges everywhere, series hooks, steady rhythm.
 - 2026-12-04 (user): when a part shows the vote, use the REAL top commenter's username from the previous part (Part 2: @mehmettahirpaker). Ask the user for it if they haven't given it.
+- 2026-12-04: no emoji inside rendered on-screen UI (phone chats, names): the headless renderer's emoji font is not guaranteed; keep emoji to captions and descriptions.
+- 2026-12-04: running a full render and the voice chain at the same time slows both a lot (4 cores); queue them when nothing is urgent.

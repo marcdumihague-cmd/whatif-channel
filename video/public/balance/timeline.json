@@ -1,0 +1,111 @@
+{
+ "duration": 45.1,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "I just sent my crush my bank balance. 80 cents.",
+   "start": 0.0,
+   "end": 3.77
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "It was meant for Theo. Delivered. Seen.",
+   "start": 3.95,
+   "end": 6.67
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "She's typing.",
+   "start": 6.85,
+   "end": 7.82
+  },
+  {
+   "scene": "hook",
+   "who": "THEO",
+   "text": "Bro. Throw your phone in the ocean.",
+   "start": 8.0,
+   "end": 10.72
+  },
+  {
+   "scene": "reply",
+   "who": "AVA",
+   "text": "Same. Mine says 12 cents.",
+   "start": 11.02,
+   "end": 13.04
+  },
+  {
+   "scene": "reply",
+   "who": "YOU",
+   "text": "Wanna fix that? Together?",
+   "start": 13.22,
+   "end": 14.89
+  },
+  {
+   "scene": "hustle",
+   "who": "NARRATOR",
+   "text": "Saturday. You flip her old sneakers online. 80 dollars.",
+   "start": 15.19,
+   "end": 18.61
+  },
+  {
+   "scene": "hustle",
+   "who": "NARRATOR",
+   "text": "Sunday. She draws stickers, you sell them at the game. 640 dollars.",
+   "start": 18.79,
+   "end": 23.26
+  },
+  {
+   "scene": "hustle",
+   "who": "AVA",
+   "text": "Okay. We're actually good at this.",
+   "start": 23.44,
+   "end": 25.81
+  },
+  {
+   "scene": "hustle",
+   "who": "NARRATOR",
+   "text": "2 weeks later, your shared account says 5,200 dollars.",
+   "start": 25.99,
+   "end": 29.41
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then her phone lights up on the table. Her real bank app.",
+   "start": 29.71,
+   "end": 34.18
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "84,000 dollars.",
+   "start": 34.36,
+   "end": 35.33
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "You said 12 cents!",
+   "start": 35.51,
+   "end": 37.18
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "I needed an excuse to talk to you.",
+   "start": 37.36,
+   "end": 40.43
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Would you be mad, or flattered? Comment A or B.",
+   "start": 40.73,
+   "end": 44.5
+  }
+ ]
+}

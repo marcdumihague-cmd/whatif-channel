@@ -1,0 +1,112 @@
+{
+ "title": "$1,000,000 or Your Crush? (10 Seconds)",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "facts": [],
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "AVA": "roommate",
+  "MAN": "man",
+  "MOM": "mom"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "1 million dollars, or your crush. You have 10 seconds.",
+   "say": "One million dollars, or your crush. You have ten seconds.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "MAN",
+   "text": "Take the money, and she never talks to you again."
+  },
+  {
+   "scene": "hook",
+   "who": "MAN",
+   "text": "Pick her, and you walk away with nothing."
+  },
+  {
+   "scene": "hook",
+   "who": "THEO",
+   "text": "Bro. It's a million dollars!",
+   "say": "Bro. It's a MILLION dollars!"
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Ava is right there, by her locker. She has no idea."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "3 seconds.",
+   "say": "Three seconds."
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "The money.",
+   "hit": true
+  },
+  {
+   "scene": "rich",
+   "who": "NARRATOR",
+   "text": "1 million dollars, in cash. You pay your mom's rent for the next 4 years.",
+   "say": "One million dollars, in cash. You pay your mom's rent for the next four years."
+  },
+  {
+   "scene": "rich",
+   "who": "MOM",
+   "text": "Where did you get this?!"
+  },
+  {
+   "scene": "rich",
+   "who": "NARRATOR",
+   "text": "You buy Theo the car he's been drawing since 6th grade.",
+   "say": "You buy Theo the car he's been drawing since sixth grade."
+  },
+  {
+   "scene": "rich",
+   "who": "THEO",
+   "text": "I love you, man."
+  },
+  {
+   "scene": "rich",
+   "who": "NARRATOR",
+   "text": "And Ava walks past you like you don't exist."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "A week later, the man in the suit is back. At Ava's locker."
+  },
+  {
+   "scene": "twist",
+   "who": "MAN",
+   "text": "Same deal. 1 million dollars, or him.",
+   "say": "Same deal. One million dollars, or him."
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "Easy. Him.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "She picked you. For nothing."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Would you take the money, or your crush? Comment A or B."
+  }
+ ]
+}

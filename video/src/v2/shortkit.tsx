@@ -26,3 +26,38 @@ export const BigWord: React.FC<{ t: number; at: number; text: string; c?: string
   const k = pop(t, at);
   return <div style={{ position: "absolute", top, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: size, color: c, WebkitTextStroke: `${size * 0.12}px #0B0E1A`, paintOrder: "stroke fill", transform: `scale(${2.2 - 1.2 * Math.min(1, k)}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5) }}>{text}</div>;
 };
+// the A/B comment vote: two cards that pop in at `at` (a big letter, a 1-3 word answer, an optional small line)
+export const Vote: React.FC<{ t: number; at: number; a: [string, string?]; b: [string, string?]; top?: number; ca?: string; cb?: string }> = ({ t, at, a, b, top = 360, ca = "#6BFFA6", cb = "#FF6B6B" }) => t < at ? null : (
+  <div style={{ position: "absolute", left: 50, right: 50, top, display: "flex", gap: 30, fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, pop(t, at))})` }}>
+    {([["A", a, ca], ["B", b, cb]] as const).map(([k, [l, sub], c]) => <div key={k} style={{ flex: 1, padding: "18px 10px 22px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: `6px solid ${c}`, textAlign: "center" }}>
+      <div style={{ fontSize: 70, color: c }}>{k}</div><div style={{ fontSize: 56, color: "#FFFFFF", lineHeight: 1.0 }}>{l}</div>{sub && <div style={{ fontSize: 32, color: "#C9CFE0", marginTop: 8 }}>{sub}</div>}</div>)}
+  </div>
+);
+// a small "+ Follow" pill near the bottom-right: the follow nudge, there without stealing the picture
+export const Follow: React.FC<{ t: number; at: number; text?: string }> = ({ t, at, text = "+ Follow for more" }) => t < at ? null : (
+  <div style={{ position: "absolute", right: 40, bottom: 250, padding: "12px 26px", borderRadius: 40, background: "#3B7BE0", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", transform: `scale(${Math.min(1, pop(t, at))})` }}>{text}</div>
+);
+// the frame-1 text hook: two lines in a box, gone by `until`
+export const HookCard: React.FC<{ t: number; l1: string; l2: string; until?: number; c?: string; top?: number }> = ({ t, l1, l2, until = 3, c = "#6BFFA6", top = 300 }) => t > until ? null : (
+  <div style={{ position: "absolute", top, left: 50, right: 50, padding: "24px 10px 28px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
+    <div style={{ fontSize: 84, color: "#FFFFFF" }}>{l1}</div>
+    <div style={{ fontSize: 92, color: c, marginTop: 8 }}>{l2}</div>
+  </div>
+);
+// a big phone held up to the viewer (screen space): a header and whatever screen content; slides up at `at`
+export const PhoneCard: React.FC<{ t: number; at: number; until?: number; title: string; children: React.ReactNode; top?: number; glow?: string }> = ({ t, at, until = 1e9, title, children, top = 470, glow = "#7FB8FF" }) => {
+  if (t < at || t > until) return null;
+  const k = Math.min(1, ease(t, at, at + 0.35));
+  return (
+    <div style={{ position: "absolute", left: 190, width: 700, top: top + (1 - k) * 500, height: 900, borderRadius: 70, background: "#14172A", border: "10px solid #0B0E1A", boxShadow: `0 0 80px ${glow}66, 0 20px 0 rgba(0,0,0,0.3)`, padding: 28, fontFamily: font, opacity: k }}>
+      <div style={{ height: "100%", borderRadius: 46, background: "#F4F6FB", overflow: "hidden", display: "flex", flexDirection: "column" }}>
+        <div style={{ padding: "26px 30px 18px", background: "#FFFFFF", borderBottom: "3px solid #DDE2EE", fontWeight: 900, fontSize: 44, color: "#0B0E1A", textAlign: "center" }}>{title}</div>
+        <div style={{ flex: 1, padding: 26, display: "flex", flexDirection: "column", gap: 18 }}>{children}</div>
+      </div>
+    </div>
+  );
+};
+// one chat bubble for PhoneCard: me = right/blue, them = left/grey
+export const Bubble: React.FC<{ t: number; at: number; me?: boolean; children: React.ReactNode }> = ({ t, at, me, children }) => t < at ? null : (
+  <div style={{ alignSelf: me ? "flex-end" : "flex-start", maxWidth: "82%", padding: "18px 26px", borderRadius: 34, background: me ? "#2F7BF6" : "#E2E6F0", color: me ? "#FFFFFF" : "#0B0E1A", fontWeight: 800, fontSize: 42, lineHeight: 1.15, transform: `scale(${Math.min(1, pop(t, at))})`, transformOrigin: me ? "100% 50%" : "0% 50%" }}>{children}</div>
+);

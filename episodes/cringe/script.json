@@ -1,0 +1,90 @@
+{
+ "title": "$1,000 Every Time You Embarrass Yourself in Front of Your Crush",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "facts": [],
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "THEO": "theo",
+  "AVA": "roommate"
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You just tripped in front of your crush. And made 1,000 dollars.",
+   "say": "You just tripped in front of your crush. And made a thousand dollars.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "Oh my gosh, are you okay?"
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Never better."
+  },
+  {
+   "scene": "class",
+   "who": "NARRATOR",
+   "text": "Every time you embarrass yourself in front of her, you get paid. So you get to work."
+  },
+  {
+   "scene": "class",
+   "who": "NARRATOR",
+   "text": "You call the teacher Mom. Right next to her. 1,000.",
+   "say": "You call the teacher Mom. Right next to her. A thousand."
+  },
+  {
+   "scene": "class",
+   "who": "THEO",
+   "text": "Bro. What is wrong with you?"
+  },
+  {
+   "scene": "lunch",
+   "who": "NARRATOR",
+   "text": "You wave back at a guy who was waving at her. 1,000.",
+   "say": "You wave back at a guy who was waving at her. A thousand."
+  },
+  {
+   "scene": "lunch",
+   "who": "NARRATOR",
+   "text": "You sing her name in the lunch line. Out loud. 5,000.",
+   "say": "You sing her name in the lunch line. Out loud. Five thousand."
+  },
+  {
+   "scene": "lunch",
+   "who": "NARRATOR",
+   "text": "By Friday: 23,000 dollars.",
+   "say": "By Friday: twenty-three thousand dollars.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "THEO",
+   "text": "Bro. She's been filming you. All week."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Her account: 4 million views. The boy who keeps embarrassing himself for me.",
+   "say": "Her account: four million views. The boy who keeps embarrassing himself for me.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "So... same time tomorrow?"
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Keep going for the money, or stop now? Comment A or B."
+  }
+ ]
+}

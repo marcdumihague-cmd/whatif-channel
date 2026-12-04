@@ -1,0 +1,97 @@
+{
+ "duration": 47.34,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You just tripped in front of your crush. And made 1,000 dollars.",
+   "start": 0.0,
+   "end": 4.47
+  },
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "Oh my gosh, are you okay?",
+   "start": 4.65,
+   "end": 7.02
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Never better.",
+   "start": 7.2,
+   "end": 8.17
+  },
+  {
+   "scene": "class",
+   "who": "NARRATOR",
+   "text": "Every time you embarrass yourself in front of her, you get paid. So you get to work.",
+   "start": 8.47,
+   "end": 14.69
+  },
+  {
+   "scene": "class",
+   "who": "NARRATOR",
+   "text": "You call the teacher Mom. Right next to her. 1,000.",
+   "start": 14.87,
+   "end": 18.64
+  },
+  {
+   "scene": "class",
+   "who": "THEO",
+   "text": "Bro. What is wrong with you?",
+   "start": 18.82,
+   "end": 21.19
+  },
+  {
+   "scene": "lunch",
+   "who": "NARRATOR",
+   "text": "You wave back at a guy who was waving at her. 1,000.",
+   "start": 21.49,
+   "end": 25.96
+  },
+  {
+   "scene": "lunch",
+   "who": "NARRATOR",
+   "text": "You sing her name in the lunch line. Out loud. 5,000.",
+   "start": 26.14,
+   "end": 30.26
+  },
+  {
+   "scene": "lunch",
+   "who": "NARRATOR",
+   "text": "By Friday: 23,000 dollars.",
+   "start": 30.44,
+   "end": 32.11
+  },
+  {
+   "scene": "twist",
+   "who": "THEO",
+   "text": "Bro. She's been filming you. All week.",
+   "start": 32.41,
+   "end": 35.13
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Her account: 4 million views. The boy who keeps embarrassing himself for me.",
+   "start": 35.31,
+   "end": 40.13
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "So... same time tomorrow?",
+   "start": 40.31,
+   "end": 41.98
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Keep going for the money, or stop now? Comment A or B.",
+   "start": 42.28,
+   "end": 46.74
+  }
+ ]
+}

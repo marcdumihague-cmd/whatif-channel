@@ -40,6 +40,9 @@ import { Short as SoulmateShort, DURATION as SM_DURATION } from "./sm/Short";
 import { Short as Hundred1, DURATION as H1_DURATION } from "./h1/Short";
 import { Short as LaughShort, DURATION as LF_DURATION } from "./lf/Short";
 import { Short as ThoughtsShort, DURATION as TH_DURATION } from "./th/Short";
+import { Short as ChoiceShort, DURATION as CH_DURATION } from "./ch/Short";
+import { Short as BalanceShort, DURATION as BA_DURATION } from "./ba/Short";
+import { Short as CringeShort, DURATION as CR_DURATION } from "./cr/Short";
 import { Short as Mall1Short, DURATION as ML_DURATION, Avatar as LockedAvatar } from "./ml/Short";
 import { Short as Hundred2Short, DURATION as H2_DURATION } from "./h2/Short";
 import timeline from "../public/test-scene/timeline.json";
@@ -91,6 +94,9 @@ export const Root = () => (
     <Composition id="Hundred1" component={Hundred1} durationInFrames={Math.ceil(H1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="LaughShort" component={LaughShort} durationInFrames={Math.ceil(LF_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="ThoughtsShort" component={ThoughtsShort} durationInFrames={Math.ceil(TH_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="ChoiceShort" component={ChoiceShort} durationInFrames={Math.ceil(CH_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="BalanceShort" component={BalanceShort} durationInFrames={Math.ceil(BA_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="CringeShort" component={CringeShort} durationInFrames={Math.ceil(CR_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Mall1" component={Mall1Short} durationInFrames={Math.ceil(ML_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred2" component={Hundred2Short} durationInFrames={Math.ceil(H2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Still id="LockedAvatar" component={LockedAvatar} width={1080} height={1080} />
