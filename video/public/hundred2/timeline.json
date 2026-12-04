@@ -1,0 +1,104 @@
+{
+ "duration": 44.54,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "You guys voted for roulette. All 757 dollars on red.",
+   "start": 0.0,
+   "end": 3.77
+  },
+  {
+   "scene": "hook",
+   "who": "MAX",
+   "text": "Everything? Jake, film this! Burger boy is going broke!",
+   "start": 3.95,
+   "end": 7.37
+  },
+  {
+   "scene": "table",
+   "who": "THEO",
+   "text": "Bro. If you lose, the bet's over. Tonight.",
+   "start": 7.67,
+   "end": 10.74
+  },
+  {
+   "scene": "table",
+   "who": "YOU",
+   "text": "Then it better hit.",
+   "start": 10.92,
+   "end": 12.59
+  },
+  {
+   "scene": "ava",
+   "who": "AVA",
+   "text": "You're actually doing this?",
+   "start": 12.89,
+   "end": 14.56
+  },
+  {
+   "scene": "ava",
+   "who": "YOU",
+   "text": "You said I got lucky. Let's find out.",
+   "start": 14.74,
+   "end": 17.81
+  },
+  {
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "Max spins. 18 red slots out of 38. Worse than a coin flip.",
+   "start": 18.11,
+   "end": 22.93
+  },
+  {
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "Black. Black. Red.",
+   "start": 23.11,
+   "end": 24.43
+  },
+  {
+   "scene": "win",
+   "who": "THEO",
+   "text": "Red! It's red!",
+   "start": 24.73,
+   "end": 26.05
+  },
+  {
+   "scene": "win",
+   "who": "NARRATOR",
+   "text": "1,514 dollars. In 10 seconds.",
+   "start": 26.23,
+   "end": 28.25
+  },
+  {
+   "scene": "win",
+   "who": "MAX",
+   "text": "Double or nothing. Right now.",
+   "start": 28.43,
+   "end": 30.45
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then you see it. Under the table, by Max's knee. A little button.",
+   "start": 30.75,
+   "end": 35.57
+  },
+  {
+   "scene": "twist",
+   "who": "AVA",
+   "text": "He does this every party.",
+   "start": 35.75,
+   "end": 37.77
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Walk away with the money, or expose Max in front of everyone? Vote in the comments.",
+   "start": 38.07,
+   "end": 43.94
+  }
+ ]
+}
