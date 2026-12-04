@@ -6,7 +6,7 @@ import { AbsoluteFill } from "remotion";
 import timeline from "../../public/ghost1/timeline.json";
 import lips from "../../public/ghost1/lips.json";
 import { ease } from "../ll/kit";
-import { Person, pose, walk, Mood, Look, YOU, MOM, extra, font } from "../v2/kit";
+import { Person, pose, walk, Mood, Look, YOU, MOM, extra, font, World, Layer } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
 import { VFrame, VShell } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
@@ -158,4 +158,15 @@ const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, night: Night, s
 export const Short: React.FC = () => (
   <VShell titles={{ night: "EVERY NIGHT", school: "NEXT DAY", jace: "THEN..." }} timeline={TL} name="ghost1" shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", DEV: "#8EE59B", MOM: "#FF9DB0" }} bg="#1E2A4A"
     hud={(t) => <TopCounter t={t} label="GHOST · SUBSCRIBERS" value={subs(t)} moving={false} unit="" />} />
+);
+
+// profile picture (1080x1080, shown as a small circle): you, smug, holding GHOST's mask up next to your face
+export const Avatar: React.FC = () => (
+  <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 40%, #3A4F8F 0%, #1E2A4A 55%, #0B0E1A 100%)" }}>
+    <div style={{ position: "absolute", left: -470, top: 110, width: 1920, height: 1080 }}><World cam={C(960, 640, 2.4)} t={1}>
+      <Layer><Person x={900} y={985} look={ME} mood="smug" t={1} p={pose({ turn: 0.3 })} lookX={0.6} seed={1} /></Layer>
+    </World></div>
+    <svg viewBox="-150 -150 300 300" style={{ position: "absolute", left: 500, top: 140, width: 600, height: 600, transform: "rotate(12deg)", filter: "drop-shadow(0 0 30px #9FB6FF)" }}><Mask /></svg>
+    <div style={{ position: "absolute", top: 800, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 170, letterSpacing: 4, color: "#FFFFFF", WebkitTextStroke: "20px #0B0E1A", paintOrder: "stroke fill", textShadow: "0 0 40px #9FB6FF" }}>GHOST</div>
+  </AbsoluteFill>
 );

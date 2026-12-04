@@ -5,8 +5,9 @@ series; no vertical animated series of this framing). Built on `youtube/playbook
 Account: the user's new third account, run by session 2 (environment `whatif-ghost`, its own token; see CLAUDE.md
 "Several sessions at once"). Never duplicated on misterwhatif or lockedin.animatedstories.
 Status at hand-over (2026-12-04): script, animation (`video/src/gh/Short.tsx`, comp `Ghost1`), mix cues (`tts/mix.py`
-ghost1 branch) and packaging done; NOT voiced yet (session 1 stopped its voice run at the hand-over). Next: voice-chain,
-mix, hf-check, contact sheet (test the new mask look first), render, deliver.
+ghost1 branch) and packaging done; NOT voiced yet (session 1 stopped its voice run at the hand-over). Session 2 (2026-12-04): voiced (no warnings), mixed 50.3 s,
+hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), rendered `video/out/ghost1.mp4`. Token saved on
+`whatif-ghost`; waiting for the account handle + IG user id to post.
 
 ## Canon
 - **You** (POV, unnamed, 16; voice `you`): navy hoodie, quiet at school. Secretly **GHOST**: a masked, faceless
@@ -27,6 +28,18 @@ mix, hf-check, contact sheet (test the new mask look first), render, deliver.
 - Follow nudge: "+ Follow for Part N+1" pill near the end question; caption line "Follow so you don't miss Part N+1".
 - 50-65 s per part. A new place every 6-8 s.
 - After 4-6 parts: "The Full Story (All Parts)".
+
+## Account profile (proposed 2026-12-04; the user sets it, the API can't)
+- Name (the field Instagram search matches): **GHOST | Animated Crush Story** (28/30). Same pattern as
+  "Locked In | Animated Stories": series name + searched words ("animated", "crush", "story" are the top terms in
+  `research/hashtags-crush-stories-2026-12-04.md`).
+- Bio (132/150):
+  Animated POV stories 👻
+  My crush doesn't know I'm her favorite YouTuber
+  New parts often · the top comment decides what happens next 👇
+- Profile picture: `video/out/ghost-avatar.png` (comp `GhostAvatar`): you, smug, GHOST's glowing mask beside your face,
+  "GHOST" under it; checked as a 110 px circle.
+- Category: Digital creator. Professional account (needed for the API). No link for now. Pin Part 1 once posted.
 
 ## Vote log
 | Part | Ending | Winner (most liked) |
