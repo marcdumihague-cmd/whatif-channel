@@ -1,7 +1,7 @@
 # Packaging: $100 to $10,000 by Prom (Part 2)
 
 Part 2 of the $100 series (misterwhatif; the user posts it). The comments voted: roulette, everything on red.
-File: `video/out/hundred2.mp4` (1080x1920, v2: 76.8 s). v2 (user 2026-12-04: v1, 44 s, was stale and lost new viewers): stake first, a 4-line catch-up over action (the bet, win car / lose fired, $100 -> $757, the vote), the walk into Max's party, a longer spin with earshot foley (ball, chips, crowd). Re-render: `Hundred2`. Plan + vote log: `youtube/crush-series.md`.
+File: `video/out/hundred2.mp4` (1080x1920, v2: 76.8 s). v2 (user 2026-12-04: v1, 44 s, was stale and lost new viewers): stake first, a 4-line catch-up over action (the bet, win car / lose fired, $100 -> $757, the vote), the walk into Max's party, a longer spin with earshot foley (ball, chips, crowd). New ending (user: the button twist was boring): Max slams down his car keys (his car vs your $1,514), the button, Ava: "He let you win the first one"; A take the bet (Ava cuts the button) / B go live and expose Max. Re-render: `Hundred2`. Plan + vote log: `youtube/crush-series.md`.
 
 Research reused (not re-run): `research/series-hundred-2026-12-02.md` (numbered "(Part N)" series group together;
 "$X to $Y" money titles 0.5-5M), `research/hashtags-crush-stories-2026-12-04.md` (hashtags the winners use),
@@ -15,23 +15,23 @@ with the new number, so the parts group and viewers of Part 1 recognise it. Othe
 "I Put Everything on Red (Part 2)" 94 (vague).
 
 Description:
-> You voted for roulette. So I put all $757 on red, at Max's own party. Then I saw what was under his table...
-> Walk away with the money, or expose Max? Comment A or B 👇
+> You voted for roulette. So I put all $757 on red, at Max's own party. Then Max put his car keys on the table...
+> Take the bet, or expose him live? Comment A or B 👇
 > An American roulette wheel has 38 pockets and only 18 are red: a bet on red wins 47.4% of the time.
 > #shorts #whatif #storytime #animation
 
 Tags: 100 to 10000, turning 100 into 10000, roulette, all on red, prove him wrong, what if, animated story, shorts
 
 Pin these two comments (the poll; most likes wins Part 3):
-- "A = walk away with the $1,514 💰"
-- "B = expose Max in front of everyone 🔥"
+- "A = take the bet, Ava cuts his button 🔑"
+- "B = go live and expose Max 🔥"
 
 ## TikTok
-Caption: You voted. All $757 on red at Max's party 🎰 Then I saw the button under his table... A: walk away or B: expose Max? 👇 #animation #storytime #whatif #crush #money
+Caption: You voted. All $757 on red at Max's party 🎰 Then he put his car keys on the table... A: take the bet or B: expose him live? 👇 #animation #storytime #whatif #crush #money
 
 ## Instagram Reels
 Caption: You voted: all $757 on red 🎰 Part 2
-Walk away with the money, or expose Max? Comment A or B 👇
+Then Max put his car keys on the table... Take the bet, or expose him? Comment A or B 👇
 Follow so you don't miss Part 3 🔥
 #animation #storytime #whatif #crush #money
 

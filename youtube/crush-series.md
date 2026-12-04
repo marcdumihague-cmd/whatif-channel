@@ -62,7 +62,7 @@ Finale (prom): she's beside you when the last number lands.
 **Mom**: works double shifts (blue work uniform); rent $1,400, your paycheck covers half (Part 1, "That night").
 **Theo**: your best friend, skeptical but loyal, the comic voice.
 
-**Money so far**: Part 1 ends at **$757**, 29 days left. Part 2 (Max's party, roulette, all on red): **$1,514**; Max's table has a hidden button (rigged), Ava knows ("He does this every party"): her first quiet help.
+**Money so far**: Part 1 ends at **$757**, 29 days left. Part 2 (Max's party, roulette, all on red): **$1,514**; Max's table has a hidden button (rigged: he let you win the first spin as bait), Max puts up his car (the series' prize) for one spin; Ava tells you ("He let you win the first one"): her first quiet help.
 
 Code: `video/src/h1/Short.tsx` (MAX, UNIFORM looks exported there), scripts `episodes/hundred<N>/`, Max's voice `rich3` (designed 2026-12-03, energetic; `rich` was too flat).
 
@@ -71,6 +71,6 @@ Code: `video/src/h1/Short.tsx` (MAX, UNIFORM looks exported there), scripts `epi
 | Part | Ends with | Winner (from the user) |
 |---|---|---|
 | 1 | Max's bet ($100 to $10,000 by prom; win his car, lose = his butler); garage-sale games, one sealed: $757. Ends "The most liked comment decides what I do next" | roulette, everything on red (user, 2026-12-04) |
-| 2 | Roulette at Max's party, all $757 on red: red, $1,514. Max wants double or nothing; the button under the table. Ends A: walk away with $1,514 / B: expose Max. "Vote in the comments" | |
+| 2 | Roulette at Max's party, all $757 on red: red, $1,514. Max slams down his car keys (his car vs your $1,514, one spin); the button under the table; Ava: "He let you win the first one." Ends A: take the bet, Ava cuts his button / B: go live and expose Max. "Vote in the comments" | |
 
 - Jake: Max's friend who films (his video goes viral). Max's voice: `rich3` (energetic, 2026-12-03).

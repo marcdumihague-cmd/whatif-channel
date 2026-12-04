@@ -125,24 +125,25 @@
   {
    "scene": "win",
    "who": "MAX",
-   "text": "Double or nothing. Right now.",
-   "say": "Double or nothing! Right now!"
+   "text": "Fine. My car keys. Against your 1,514. One spin.",
+   "say": "Fine. My car keys. Against your fifteen fourteen. One spin."
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
-   "text": "Then you see it. Under the table, by Max's knee. A little button.",
+   "text": "His car. The whole bet, won in one spin. Then you see it. Under the table, by his knee. A red button.",
    "hit": true
   },
   {
    "scene": "twist",
    "who": "AVA",
-   "text": "He does this every party."
+   "text": "He let you win the first one. So you'd bet everything."
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "Walk away with the money, or expose Max in front of everyone? Vote in the comments."
+   "text": "Take the bet, and let Ava pull the plug on his button? Or go live and expose Max in front of 200 people? Vote in the comments.",
+   "say": "Take the bet, and let Ava pull the plug on his button? Or go live and expose Max in front of two hundred people? Vote in the comments."
   }
  ]
 }

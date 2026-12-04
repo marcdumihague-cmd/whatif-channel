@@ -1,7 +1,8 @@
 // The $100 series, Part 2 (1080x1920, full screen). v2 (user 2026-12-04: v1 was too short and jumped into the roulette
 // before new viewers knew the story): the stake, a 4-line catch-up told over action (the bet at the burger place, the
-// stakes, $100 -> $757, the vote), arriving at Max's party, the bet, a longer spin, red: $1,514. Max wants double or
-// nothing; the button under his table; Ava: "He does this every party." Ends on A/B + "Vote in the comments".
+// stakes, $100 -> $757, the vote), arriving at Max's party, the bet, a longer spin, red: $1,514. Max slams down his car keys
+// (his car vs your $1,514, one spin); the button under his table; Ava: "He let you win the first one." Ends on A (take the
+// bet, Ava cuts the button) / B (go live, expose Max) + "Vote in the comments".
 // Bible: youtube/crush-series.md
 import React from "react";
 import { AbsoluteFill } from "remotion";
@@ -46,7 +47,7 @@ const Basement: React.FC<{ t: number; children?: React.ReactNode; cheer?: boolea
   </>
 );
 // the table, drawn after the people behind it so it hides their legs; open legs so the space under it shows
-const Table: React.FC<{ t: number; chips: number; button?: number }> = ({ t, chips, button = 0 }) => (
+const Table: React.FC<{ t: number; chips: number; button?: number; keys?: number }> = ({ t, chips, button = 0, keys: kk = -1 }) => (
   <g>
     <rect x={600} y={790} width={720} height={34} rx={10} fill="#1F7A4A" stroke="#5A3A22" strokeWidth={10} />
     <rect x={610} y={824} width={700} height={22} fill="#5A3A22" />
@@ -57,6 +58,9 @@ const Table: React.FC<{ t: number; chips: number; button?: number }> = ({ t, chi
     <g transform="translate(700 786)"><ellipse rx={78} ry={18} fill="#5A3A22" /><ellipse cy={-4} rx={66} ry={13} fill="#2A1A10" />{Array.from({ length: 12 }, (_, i) => { const a = (i / 12) * Math.PI * 2 + t * 4; return <ellipse key={i} cx={Math.cos(a) * 54} cy={-4 + Math.sin(a) * 9} rx={6} ry={3} fill={i % 2 ? "#D9434F" : "#1B1E2B"} />; })}<rect x={-4} y={-30} width={8} height={26} fill="#E8C25A" /></g>
     {/* the stack of chips: from your side onto red */}
     {chips >= 0 && Array.from({ length: 8 }, (_, i) => <ellipse key={i} cx={780 + chips * 95} cy={794 - i * 7} rx={24} ry={7} fill={i % 2 ? "#FFE14A" : "#FFFFFF"} stroke="#0B0E1A" strokeWidth={2} />)}
+    {/* Max's car keys, slammed onto the felt: drop from above at kk (a time), bounce once */}
+    {kk >= 0 && t >= kk && <g transform={`translate(1130 ${786 - Math.max(0, 1 - (t - kk) / 0.2) * 260 - (t - kk > 0.2 && t - kk < 0.4 ? Math.sin(((t - kk - 0.2) / 0.2) * Math.PI) * 14 : 0)})`}>
+      <circle r={14} fill="none" stroke="#C9C9D6" strokeWidth={5} /><rect x={6} y={-6} width={40} height={24} rx={8} fill="#1B1E2B" /><circle cx={26} cy={6} r={5} fill="#FF4B4B" /><rect x={-34} y={-4} width={24} height={8} rx={3} fill="#E8C25A" /></g>}
     {/* the button under the table at Max's knee */}
     {button > 0 && <g transform="translate(1200 852)"><rect x={-22} y={-6} width={44} height={20} rx={4} fill="#2A2D3C" /><circle cy={2} r={10} fill="#FF3B3B" /><circle cy={2} r={10 + 20 * ((t * 1.5) % 1)} fill="none" stroke="#FF3B3B" strokeWidth={4} opacity={(1 - ((t * 1.5) % 1)) * button} /><path d="M 22 4 Q 60 10 70 120" stroke="#2A2D3C" strokeWidth={4} fill="none" /></g>}
   </g>
@@ -271,25 +275,28 @@ const Win: React.FC<ShotProps> = ({ t, t1 }) => {
       <VFrame t={t} cam={cam} {...grade}>
         <Basement t={t} cheer={t < S(18)}>
           <People t={t} ava={1010} avaMood="happy" theo="laugh" theoP={pose("cheer")} you={t >= S(18) ? "smug" : "laugh"} youP={t < S(18) ? pose("cheer") : undefined} max="angry" maxP={t >= S(18) ? pose("point", { turn: -0.5, lean: 6 }) : pose("facepalm", { turn: -0.5 })} />
-          <Table t={t} chips={1} />
+          <Table t={t} chips={1} keys={F(18, 0.3)} />
+          {t >= F(18, 0.3) && <Tag t={t} at={F(18, 0.4)} x={1130} y={700} text="HIS CAR" bg="#6BFFA6" size={40} />}
           {t < S(18) && Array.from({ length: 24 }, (_, i) => <rect key={i} x={660 + rnd(i) * 600} y={((t - S(16)) * (260 + rnd(i + 7) * 200) + rnd(i + 3) * 300) % 700 + 300} width={14} height={8} fill={["#FFE14A", "#FF6B9A", "#6BFFA6"][i % 3]} transform={`rotate(${t * 200 + i * 40} ${660 + rnd(i) * 600} 500)`} />)}
         </Basement>
       </VFrame>
       <PlusMoney t={t} at={S(16) + 0.5} text="+$757" y={900} />
       {t >= S(17) && t < S(18) && <BigWord t={t} at={S(17)} text="$1,514" c="#6BFFA6" top={380} size={170} />}
+      {t >= F(18, 0.3) && t < F(18, 0.3) + 0.1 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: 0.45 }} />}
+      {t >= F(18, 0.45) && <BigWord t={t} at={F(18, 0.45)} text="$1,514 vs HIS CAR" c="#FFE14A" top={380} size={96} />}
     </AbsoluteFill>
   );
 };
 // 19-20: low under the table: Max's knee and a little red button. Ava, close to you, whispers.
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1180, 880, 3.0), C(1190, 880, 3.6)], [S(20) - 0.1, C(940, 540, 2.8), C(940, 530, 3.1)]], t1);
+  const cam = cuts(t, [[0, C(1180, 880, 3.0), C(1190, 880, 3.6)], [S(20) - 0.1, C(980, 520, 3.0), C(990, 510, 3.5)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
         <Basement t={t}>
           <People t={t} ava={1010} avaMood="worried" you="shocked" max="smug" maxP={pose("hips", { turn: -0.5, kL: -20, hL: 20 })} />
-          <Table t={t} chips={1} button={t >= F(19, 0.55) ? 1 : 0} />
-          <Tag t={t} at={F(19, 0.7)} until={S(20)} x={1250} y={760} text="?!" bg="#FF3B3B" fg="#FFFFFF" size={44} />
+          <Table t={t} chips={1} keys={0} button={t >= F(19, 0.6) ? 1 : 0} />
+          <Tag t={t} at={F(19, 0.75)} until={S(20)} x={1250} y={760} text="?!" bg="#FF3B3B" fg="#FFFFFF" size={44} />
         </Basement>
       </VFrame>
     </AbsoluteFill>
@@ -301,11 +308,11 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
     <VFrame t={t} cam={cuts(t, [[0, C(960, 600, 1.42), C(960, 600, 1.55)]], t1)} {...grade}>
       <Basement t={t}>
         <People t={t} ava={1010} avaMood="worried" you="determined" max="smug" maxP={pose("hips", { turn: -0.5 })} />
-        <Table t={t} chips={1} button={1} />
+        <Table t={t} chips={1} keys={0} button={1} />
       </Basement>
     </VFrame>
     <div style={{ position: "absolute", left: 50, right: 50, top: 380, display: "flex", gap: 30, fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, pop(t, S(21) + 0.3))})` }}>
-      {[["A", "WALK AWAY WITH $1,514", "#6BFFA6"], ["B", "EXPOSE MAX", "#FF6B6B"]].map(([k, l, c]) => <div key={k} style={{ flex: 1, padding: "20px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: `6px solid ${c}`, textAlign: "center" }}><div style={{ fontSize: 70, color: c }}>{k}</div><div style={{ fontSize: 44, color: "#FFFFFF" }}>{l}</div></div>)}
+      {[["A", "TAKE THE BET: AVA CUTS HIS BUTTON", "#6BFFA6"], ["B", "GO LIVE: EXPOSE MAX", "#FF6B6B"]].map(([k, l, c]) => <div key={k} style={{ flex: 1, padding: "20px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: `6px solid ${c}`, textAlign: "center" }}><div style={{ fontSize: 70, color: c }}>{k}</div><div style={{ fontSize: 44, color: "#FFFFFF" }}>{l}</div></div>)}
     </div>
   </AbsoluteFill>
 );
