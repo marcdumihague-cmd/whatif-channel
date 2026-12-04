@@ -76,7 +76,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
         <Basement t={t}>
-          <People t={t} youP={pose("reach", { turn: 0.5, aR: 50 })} />
+          <People t={t} youP={pose("hold", { turn: 0.5 })} />
           <Table t={t} chips={1} keys={0} button={1} />
           {t >= low && <AvaUnder t={t} cutting />}
           <Tag t={t} at={0.3} until={low} x={1130} y={700} text="HIS CAR" bg="#6BFFA6" size={40} />
@@ -99,7 +99,7 @@ const BetFlash: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={640} y={985} look={UNIFORM} mood={t >= slap ? "shocked" : "angry"} t={t} p={pose({ turn: 0.5 })} lookX={0.7} seed={1} />
           <DinerCounter x={740} y={985} w={460} />
           {t >= slap && <g transform="translate(900 752)"><BillUp s={1.4} /></g>}
-          <Person x={1050} y={985} look={MAX} mood={t >= F(1, 0.72) ? "laugh" : "smug"} t={t} p={pose(t >= slap - 0.3 && t < slap + 0.4 ? "holdBoth" : t >= F(1, 0.72) ? "point" : "hips", { turn: -0.5, aR: 80, lean: 10 })} flip lookX={0.7} seed={12} />
+          <Person x={1050} y={985} look={MAX} mood={t >= F(1, 0.72) ? "laugh" : "smug"} t={t} p={pose(t >= slap - 0.3 && t < slap + 0.4 ? "holdBoth" : "hips", { turn: -0.5, lean: 10 })} flip lookX={0.7} seed={12} />
           <Tag t={t} at={0.3} until={slap} x={990} y={520} text="MAX" bg="#FF8AB0" size={44} />
         </Diner>
       </VFrame>
@@ -117,7 +117,7 @@ const TableFlash: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
         <Basement t={t}>
-          <People t={t} max={t >= F(2, 0.55) ? "angry" : "smug"} maxP={t >= F(2, 0.5) && t < F(2, 0.8) ? pose("point", { turn: -0.5, lean: 6 }) : undefined} you="smug" />
+          <People t={t} max={t >= F(2, 0.55) ? "angry" : "smug"} maxP={t >= F(2, 0.5) && t < F(2, 0.8) ? pose("holdBoth", { turn: -0.5, lean: 8 }) : undefined} you="smug" />
           <Table t={t} chips={1} keys={F(2, 0.55)} button={t >= S(3) ? 1 : 0} />
           {t >= F(2, 0.6) && t < S(3) && <Tag t={t} at={F(2, 0.65)} x={1130} y={700} text="HIS CAR KEYS" bg="#6BFFA6" size={36} />}
         </Basement>
@@ -159,7 +159,7 @@ const Under: React.FC<ShotProps> = ({ t, t0, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
         <Basement t={t}>
-          <People t={t} you={t >= S(6) ? "smug" : "nervous"} max={t >= S(7) ? "angry" : "smug"} maxP={t >= S(7) && t < S(8) ? pose("point", { turn: -0.5, lean: 8 }) : undefined}
+          <People t={t} you={t >= S(6) ? "smug" : "nervous"} max={t >= S(7) ? "angry" : "smug"} maxP={t >= S(7) && t < S(8) ? pose("holdBoth", { turn: -0.5, lean: 10 }) : undefined}
             theo={t >= S(8) ? "laugh" : "worried"} theoP={t >= S(8) ? pose("holdUp", { turn: 0.5, aR: 120 }) : undefined} theoHold={t >= S(8) ? fan : undefined} />
           <Table t={t} chips={1} keys={0} button={1} cut={t >= snip()} />
           <AvaUnder t={t} x={1110 - (1 - crawl) * 300} cutting={t >= S(8)} />
@@ -238,7 +238,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         <Street t={t} light="red" dusk>
           <SportsCar x={1000} y={985} damage={0} t={0} c="#E8C25A" />
           <Person x={720} y={1000} look={YOU} mood={t >= S(16) ? "shocked" : t >= F(14, 0.45) ? "worried" : "laugh"} t={t} p={t >= S(16) ? pose("phone", { turn: 0.5 }) : pose("holdUp", { turn: 0.5, aR: 130 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={t >= S(16) ? <PhoneUp /> : KeysUp} />
-          <Person x={1300} y={1000} look={MAX} mood={t >= S(15) ? "laugh" : "smug"} t={t} p={t >= S(15) ? pose("holdUp", { turn: -0.5, aR: 120 }) : pose("point", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MAX")} seed={5} hold={t >= S(15) ? <PhoneUp /> : undefined} />
+          <Person x={1300} y={1000} look={MAX} mood={t >= S(15) ? "laugh" : "smug"} t={t} p={t >= S(15) ? pose("holdUp", { turn: -0.5, aR: 120 }) : pose("hips", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MAX")} seed={5} hold={t >= S(15) ? <PhoneUp /> : undefined} />
           {t >= F(14, 0.45) && t < S(15) && <Tag t={t} at={F(14, 0.5)} x={1000} y={680} text="OWNER: MAX'S DAD" bg="#FF8A8A" size={38} />}
         </Street>
       </VFrame>
