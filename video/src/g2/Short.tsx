@@ -181,21 +181,21 @@ const Lawn: React.FC<{ t: number; door: number; children?: React.ReactNode }> = 
     <Layer d={1.25} blur={4}><Dust t={t} n={8} o={0.25} color="#C9D4FF" /></Layer>
   </>
 );
-const Sign: React.FC<{ text: string; c: string }> = ({ text, c }) => (
-  <g transform="translate(0 -60) rotate(-6)"><line x1={0} y1={0} x2={0} y2={70} stroke="#6B4A2E" strokeWidth={8} /><rect x={-80} y={-70} width={160} height={70} rx={8} fill={c} stroke="#0B0E1A" strokeWidth={4} /><text x={0} y={-24} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#0B0E1A">{text}</text></g>
+const Sign: React.FC<{ text: string; c: string; flip?: boolean }> = ({ text, c, flip }) => (
+  <g transform="translate(0 -60) rotate(-6)"><line x1={0} y1={0} x2={0} y2={70} stroke="#6B4A2E" strokeWidth={8} /><rect x={-80} y={-70} width={160} height={70} rx={8} fill={c} stroke="#0B0E1A" strokeWidth={4} /><text x={0} y={-24} transform={flip ? "scale(-1 1)" : undefined} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#0B0E1A">{text}</text></g>
 );
 // 14-16: home. 200 fans on the lawn, Jace's post with your address, Mom opens the door
 const Home: React.FC<ShotProps> = ({ t, t1 }) => {
   const w = ease(t, S(14), S(14) + 1.6);
   const door = ease(t, S(16) - 0.5, S(16));
-  const cam = cuts(t, [[0, C(960, 600, 1.5), C(960, 590, 1.6)], [S(15) - 0.1, C(700, 540, 2.4)], [S(16) - 0.1, C(960, 580, 1.7)], [F(16, 0.35), C(960, 520, 2.6), C(960, 510, 2.9)]], t1);
-  const fans: [number, string?][] = [[720, "GHOST!!"], [820], [1100, "MARRY ME"], [1210], [1300, "GHOST"]];
+  const cam = cuts(t, [[0, C(960, 600, 1.5), C(960, 590, 1.6)], [S(15) - 0.1, C(700, 540, 2.4)], [S(16) - 0.1, C(960, 580, 1.7)], [F(16, 0.35), C(960, 560, 2.4), C(960, 550, 2.6)]], t1);
+  const fans: [number, string?][] = [[640, "GHOST!!"], [760], [1180, "MARRY ME"], [1290], [1390, "GHOST"]];
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.05)" tint="#5A6BFF" tintO={0.12}>
         <Lawn t={t} door={door}>
           {door > 0 && <Person x={960} y={985} look={MOM} mood="angry" t={t} p={pose("hips")} {...say(t, "MOM")} seed={6} />}
-          {fans.map(([x, s], i) => <Person key={x} x={x} y={1060} look={extra(10 + i)} mood="laugh" t={t} p={pose(s ? "holdUp" : i % 2 ? "cheer" : "phone", { turn: x < 960 ? 0.5 : -0.5 })} flip={x > 960} seed={50 + i} s={1.05} hold={s ? <Sign text={s} c={i % 2 ? "#F7A8C8" : "#FFE14A"} /> : undefined} />)}
+          {fans.map(([x, s], i) => <Person key={x} x={x + (t >= F(16, 0.35) ? (x > 960 ? 260 : -260) : 0)} y={1060} look={extra(10 + i)} mood="laugh" t={t} p={pose(s ? "holdUp" : i % 2 ? "cheer" : "phone", { turn: x < 960 ? 0.5 : -0.5 })} flip={x > 960} seed={50 + i} s={1.05} hold={s ? <Sign text={s} c={i % 2 ? "#F7A8C8" : "#FFE14A"} flip={x > 960} /> : undefined} />)}
           <Person x={400 + w * 180} y={1060} look={ME} mood={t < S(16) ? "shocked" : "worried"} t={t} p={w > 0 && w < 1 ? pose(walk(t), { turn: 0.5 }) : pose("phone", { turn: 0.5 })} seed={1} s={1.05} sweat={t >= S(15)} />
         </Lawn>
       </VFrame>
@@ -219,7 +219,6 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
       </Lawn>
     </VFrame>
     <Vote t={t} at={S(17) + 0.2} a={["TELL MOM", "even the money"]} b={["HIDE AT ZOE'S", "tonight"]} top={360} />
-    {t >= F(17, 0.75) && <BigWord t={t} at={F(17, 0.75)} text="VOTE IN THE COMMENTS" c="#FFFFFF" top={640} size={64} />}
     <Follow t={t} at={F(17, 0.85)} text="+ Follow for Part 3" />
   </AbsoluteFill>
 );
