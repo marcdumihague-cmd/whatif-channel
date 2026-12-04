@@ -1,0 +1,139 @@
+{
+ "duration": 78.96,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "One spin. Win, I get his car. Lose, I lose everything.",
+   "start": 0.0,
+   "end": 4.12
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Max, the rich kid, bet you 100 dollars you can't make 10,000 by prom. Or his dad gets you fired.",
+   "start": 4.4,
+   "end": 11.66
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You turned it into 1,514. So Max put his car on the table.",
+   "start": 11.82,
+   "end": 16.64
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "But his table has a hidden button.",
+   "start": 16.8,
+   "end": 19.52
+  },
+  {
+   "scene": "recap",
+   "who": "YOU",
+   "text": "And you guys voted: take the bet. Ava cuts the wire.",
+   "start": 19.68,
+   "end": 23.8
+  },
+  {
+   "scene": "under",
+   "who": "AVA",
+   "text": "Keep him talking. Thirty seconds.",
+   "start": 24.08,
+   "end": 26.1
+  },
+  {
+   "scene": "under",
+   "who": "YOU",
+   "text": "Hey Max. Nice table. Your dad buy you that too?",
+   "start": 26.26,
+   "end": 30.03
+  },
+  {
+   "scene": "under",
+   "who": "MAX",
+   "text": "Stop stalling, burger boy! Spin it!",
+   "start": 30.19,
+   "end": 32.56
+  },
+  {
+   "scene": "under",
+   "who": "THEO",
+   "text": "Bro, I took side bets. Forty people bet on Max.",
+   "start": 32.72,
+   "end": 36.49
+  },
+  {
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "The wheel spins. Max presses his knee into the button. Nothing happens.",
+   "start": 36.77,
+   "end": 41.24
+  },
+  {
+   "scene": "spin",
+   "who": "MAX",
+   "text": "What? No, no, no...",
+   "start": 41.4,
+   "end": 43.07
+  },
+  {
+   "scene": "spin",
+   "who": "THEO",
+   "text": "Come on, come on, come on...",
+   "start": 43.23,
+   "end": 45.6
+  },
+  {
+   "scene": "win",
+   "who": "THEO",
+   "text": "RED! It's RED!",
+   "start": 45.88,
+   "end": 47.2
+  },
+  {
+   "scene": "win",
+   "who": "NARRATOR",
+   "text": "His car. Plus 600 dollars from Theo's side bets.",
+   "start": 47.36,
+   "end": 50.78
+  },
+  {
+   "scene": "twist",
+   "who": "MAX",
+   "text": "Keep the keys. The car's in my dad's name. You can't sell it.",
+   "start": 51.06,
+   "end": 55.88
+  },
+  {
+   "scene": "twist",
+   "who": "MAX",
+   "text": "Oh, and check your phone.",
+   "start": 56.04,
+   "end": 58.06
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "A text from your boss. Don't come in Monday. You're fired.",
+   "start": 58.22,
+   "end": 62.34
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "You won his car. And lost the job that pays half your mom's rent.",
+   "start": 62.5,
+   "end": 67.67
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Turn Max's own car into a delivery hustle? Or team up with Ava and sell her jewelry to the 48,000 people who just watched this? Vote in the comments.",
+   "start": 67.95,
+   "end": 78.36
+  }
+ ]
+}
