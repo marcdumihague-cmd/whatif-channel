@@ -386,6 +386,20 @@ elif name == "hundred2":  # cues mirror video/src/h2/Short.tsx; earshot foley, s
         tt, k = tt + gap, k + 1
     place(sfx, es("crowd/cheer", seed=2), S(16) + 0.3, 0.3)  # red
     quiets = [(S(15), land)]  # the music drops out while the ball slows
+elif name == "hundred3":  # cues mirror video/src/h3/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, thump(), F(2, 0.55), 0.45)  # Max slams his keys on the felt
+    place(sfx, knock() * 0.5, F(8, 0.85), 0.3)  # snip
+    land = S(12) - 0.15
+    balls, tt, k = [es("ball/bounce", seed=j) * 0.5 for j in range(4)], S(9) - 0.2, 0
+    while tt < land:  # the ball rattling: ticks that slow down until it drops
+        gap = 0.07 + 0.5 * ((tt - S(9)) / (land - S(9))) ** 2
+        place(sfx, balls[k % 4], tt, 0.18)
+        tt, k = tt + gap, k + 1
+    place(sfx, es("crowd/cheer", seed=2), S(12) + 0.3, 0.3)  # red
+    place(sfx, knock() * 0.4, S(16) + 0.4, 0.25)  # the boss's text lands
+    place(sfx, knock() * 0.4, F(16, 0.6), 0.25)
+    quiets = [(S(11), land), (S(17), E(17))]  # the music drops while the ball slows, and under mom
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
@@ -438,6 +452,16 @@ elif name == "ghost2":  # cues mirror video/src/g2/Short.tsx; earshot foley, sof
     for k in range(5):
         place(sfx, beat_, S(17) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(16) - 0.4, S(16))]
+elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign
+    place(sfx, es("car_engine/start"), S(2) - 0.4, 0.15)  # the black car
+    place(sfx, es("bag/drop", seed=2), F(5, 0.75) + 0.35, 0.3)  # ball to the face
+    place(sfx, es("phone/vibrate"), S(11) + 0.2, 0.35)  # unknown number
+    beat_ = es("heart/beat")
+    for k in range(7):
+        place(sfx, beat_, S(12) + k * 0.7, 0.3)  # a heartbeat under the threat and the question
+    quiets = [(S(12) - 0.2, E(12) + 0.3)]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt

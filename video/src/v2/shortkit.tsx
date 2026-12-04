@@ -34,8 +34,8 @@ export const Vote: React.FC<{ t: number; at: number; a: [string, string?]; b: [s
   </div>
 );
 // a small "+ Follow" pill near the bottom-right: the follow nudge, there without stealing the picture
-export const Follow: React.FC<{ t: number; at: number; text?: string }> = ({ t, at, text = "+ Follow for more" }) => t < at ? null : (
-  <div style={{ position: "absolute", right: 40, top: 610, padding: "12px 26px", borderRadius: 40, background: "#3B7BE0", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", transform: `scale(${Math.min(1, pop(t, at))})` }}>{text}</div>
+export const Follow: React.FC<{ t: number; at: number; text?: string; top?: number }> = ({ t, at, text = "+ Follow for more", top = 610 }) => t < at ? null : (
+  <div style={{ position: "absolute", right: 40, top, padding: "12px 26px", borderRadius: 40, background: "#3B7BE0", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", transform: `scale(${Math.min(1, pop(t, at))})` }}>{text}</div>
 );
 // the frame-1 text hook: two lines in a box, gone by `until`
 export const HookCard: React.FC<{ t: number; l1: string; l2: string; until?: number; c?: string; top?: number }> = ({ t, l1, l2, until = 3, c = "#6BFFA6", top = 300 }) => t > until ? null : (

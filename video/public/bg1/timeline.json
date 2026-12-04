@@ -1,0 +1,118 @@
+{
+ "duration": 50.367,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MIA",
+   "text": "Why are you ALWAYS following me?!",
+   "say": "Why are you ALWAYS following me?!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.331
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Following? Me? I just really love this hallway.",
+   "start": 2.511,
+   "end": 5.058
+  },
+  {
+   "scene": "deal",
+   "who": "DAD",
+   "text": "1,000 dollars a day. Keep my daughter safe.",
+   "say": "One thousand dollars a day. Keep my daughter safe.",
+   "start": 5.358,
+   "end": 8.843
+  },
+  {
+   "scene": "deal",
+   "who": "YOU",
+   "text": "Sir, I'm 16. I can't even open a jar.",
+   "start": 9.023,
+   "end": 12.383
+  },
+  {
+   "scene": "deal",
+   "who": "DAD",
+   "text": "Exactly. Nobody will ever suspect you. And she can never know.",
+   "hit": true,
+   "start": 12.563,
+   "end": 17.004
+  },
+  {
+   "scene": "lunch",
+   "who": "BRAD",
+   "text": "Hey Mia! Think fast!",
+   "say": "Hey Mia! THINK FAST!",
+   "start": 17.304,
+   "end": 19.629
+  },
+  {
+   "scene": "lunch",
+   "who": "MIA",
+   "text": "Did you just take that to the face... for me?",
+   "start": 19.809,
+   "end": 22.73
+  },
+  {
+   "scene": "lunch",
+   "who": "YOU",
+   "text": "I like pain.",
+   "start": 22.91,
+   "end": 24.0
+  },
+  {
+   "scene": "lunch",
+   "who": "NARRATOR",
+   "text": "Day 9. 9,000 dollars. Mom's rent: paid. Your face: not so much.",
+   "say": "Day nine. Nine thousand dollars. Mom's rent: paid. Your face: not so much.",
+   "start": 24.18,
+   "end": 29.641
+  },
+  {
+   "scene": "walk",
+   "who": "MIA",
+   "text": "My dad pays someone to follow me. When I find him, he's done.",
+   "hit": true,
+   "start": 29.941,
+   "end": 33.488
+  },
+  {
+   "scene": "walk",
+   "who": "YOU",
+   "text": "Wow. What a creep. Crazy. Anyway.",
+   "start": 33.668,
+   "end": 37.388
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then your phone buzzes. Unknown number.",
+   "start": 37.688,
+   "end": 40.09
+  },
+  {
+   "scene": "twist",
+   "who": "UNKNOWN",
+   "text": "Stop protecting her. Or you're next.",
+   "hit": true,
+   "start": 40.27,
+   "end": 42.669
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "The ball. The falling sign. None of it was an accident.",
+   "start": 42.849,
+   "end": 46.282
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "What do I do? The top comment decides.",
+   "start": 46.462,
+   "end": 49.167
+  }
+ ]
+}

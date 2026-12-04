@@ -20,11 +20,11 @@ import { MAX, UNIFORM, Game, SaleTable, MenuBoard } from "../h1/Short";
 const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
-const JAKE: Look = { ...extra(6), tall: 1.04 };
+export const JAKE: Look = { ...extra(6), tall: 1.04 };
 const money = (t: number) => keys(t, [[F(3, 0.2), 100], [F(3, 0.8), 757], [F(16, 0.1), 757], [F(16, 0.5), 1514]]);
 
 // ---------- Max's basement: string lights, a neon sign, the roulette table ----------
-const Basement: React.FC<{ t: number; children?: React.ReactNode; cheer?: boolean; fg?: React.ReactNode }> = ({ t, children, cheer, fg }) => (
+export const Basement: React.FC<{ t: number; children?: React.ReactNode; cheer?: boolean; fg?: React.ReactNode }> = ({ t, children, cheer, fg }) => (
   <>
     <Layer d={0.6} blur={2}>
       <Grad id="bsW" x={-200} y={0} w={2320} h={1000} from="#1E1433" to="#2E1F4A" />
@@ -47,7 +47,7 @@ const Basement: React.FC<{ t: number; children?: React.ReactNode; cheer?: boolea
   </>
 );
 // the table, drawn after the people behind it so it hides their legs; open legs so the space under it shows
-const Table: React.FC<{ t: number; chips: number; button?: number; keys?: number }> = ({ t, chips, button = 0, keys: kk = -1 }) => (
+export const Table: React.FC<{ t: number; chips: number; button?: number; keys?: number; cut?: boolean }> = ({ t, chips, button = 0, keys: kk = -1, cut }) => (
   <g>
     <rect x={600} y={790} width={720} height={34} rx={10} fill="#1F7A4A" stroke="#5A3A22" strokeWidth={10} />
     <rect x={610} y={824} width={700} height={22} fill="#5A3A22" />
@@ -62,14 +62,14 @@ const Table: React.FC<{ t: number; chips: number; button?: number; keys?: number
     {kk >= 0 && t >= kk && <g transform={`translate(1130 ${786 - Math.max(0, 1 - (t - kk) / 0.2) * 260 - (t - kk > 0.2 && t - kk < 0.4 ? Math.sin(((t - kk - 0.2) / 0.2) * Math.PI) * 14 : 0)})`}>
       <circle r={14} fill="none" stroke="#C9C9D6" strokeWidth={5} /><rect x={6} y={-6} width={40} height={24} rx={8} fill="#1B1E2B" /><circle cx={26} cy={6} r={5} fill="#FF4B4B" /><rect x={-34} y={-4} width={24} height={8} rx={3} fill="#E8C25A" /></g>}
     {/* the button under the table at Max's knee */}
-    {button > 0 && <g transform="translate(1200 852)"><rect x={-22} y={-6} width={44} height={20} rx={4} fill="#2A2D3C" /><circle cy={2} r={10} fill="#FF3B3B" /><circle cy={2} r={10 + 20 * ((t * 1.5) % 1)} fill="none" stroke="#FF3B3B" strokeWidth={4} opacity={(1 - ((t * 1.5) % 1)) * button} /><path d="M 22 4 Q 60 10 70 120" stroke="#2A2D3C" strokeWidth={4} fill="none" /></g>}
+    {button > 0 && <g transform="translate(1200 852)"><rect x={-22} y={-6} width={44} height={20} rx={4} fill="#2A2D3C" /><circle cy={2} r={10} fill="#FF3B3B" />{!cut && <circle cy={2} r={10 + 20 * ((t * 1.5) % 1)} fill="none" stroke="#FF3B3B" strokeWidth={4} opacity={(1 - ((t * 1.5) % 1)) * button} />}<path d={cut ? "M 22 4 Q 50 8 56 50 M 62 80 L 70 120" : "M 22 4 Q 60 10 70 120"} stroke="#2A2D3C" strokeWidth={4} fill="none" /></g>}
   </g>
 );
 
 // the wheel from above, full screen: wheel and ball spin opposite ways; the ball drops into a red pocket at `land`
 const POCKETS = 38;
 const pocketColor = (i: number) => (i === 0 || i === 19 ? "#2FA35A" : i % 2 ? "#D9434F" : "#1B1E2B");
-const WheelTop: React.FC<{ t: number; t0: number; land: number }> = ({ t, t0, land }) => {
+export const WheelTop: React.FC<{ t: number; t0: number; land: number }> = ({ t, t0, land }) => {
   const k = 7; // the red pocket the ball lands in
   const wA = 300 * 2.4 * (1 - Math.exp(-(t - t0) / 2.4)); // wheel angle, slowing down
   const rest = Math.max(0, land - t);
@@ -106,9 +106,9 @@ const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > u
 const Ago: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", top: 240, right: 40, padding: "8px 22px", borderRadius: 14, background: "#FFF3D6", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 44, color: "#8A5A3A", transform: "rotate(3deg)" }}>{text}</div>
 );
-const grade = { filter: "saturate(1.12)", tint: "#FF6BC8", tintO: 0.12 };
+export const grade = { filter: "saturate(1.12)", tint: "#FF6BC8", tintO: 0.12 };
 const past = { filter: "sepia(0.45) saturate(0.9)", tint: "#FFC27A", tintO: 0.2 };
-const People: React.FC<{ t: number; you?: Mood; max?: Mood; theo?: Mood; ava?: number; avaMood?: Mood; youP?: ReturnType<typeof pose>; maxP?: ReturnType<typeof pose>; theoP?: ReturnType<typeof pose>; youX?: number; theoX?: number; jake?: boolean }> = ({ t, you = "determined", max = "smug", theo = "worried", ava = -1, avaMood = "neutral", youP, maxP, theoP, youX = 840, theoX = 680, jake = true }) => (
+export const People: React.FC<{ t: number; you?: Mood; max?: Mood; theo?: Mood; ava?: number; avaMood?: Mood; youP?: ReturnType<typeof pose>; maxP?: ReturnType<typeof pose>; theoP?: ReturnType<typeof pose>; youX?: number; theoX?: number; jake?: boolean }> = ({ t, you = "determined", max = "smug", theo = "worried", ava = -1, avaMood = "neutral", youP, maxP, theoP, youX = 840, theoX = 680, jake = true }) => (
   <>
     {jake && <Person x={1440} y={985} look={JAKE} mood="laugh" t={t} p={pose("holdUp", { turn: -0.5, aR: 125 })} flip seed={21} s={0.95} hold={<g transform="translate(0 -8) rotate(18)"><PhoneUp /></g>} />}
     <Person x={theoX} y={985} look={THEO} mood={theo} t={t} p={theoP ?? pose({ turn: 0.5 })} lookX={0.7} {...say(t, "THEO")} seed={2} />
