@@ -6,6 +6,7 @@ nothing to install. To update one, re-copy from its repo and change the commit h
 | Skills | Source | Commit | Licence |
 |--------|--------|--------|---------|
 | `yt-*` (11) | https://github.com/Jakeschincariol/youtube-agent-skill | a2feb2104981a375ffd4f87ee04f4f5344ac43c6 | MIT, `youtube-agent-skill/LICENSE` |
+| `ig-*` (13) | https://github.com/Jakeschincariol/instagram-agent-skill | d03c56bb598be770c60b201f94237e5d1a4268a6 | MIT, `instagram-agent-skill/LICENSE` |
 | `ponytail*` (6) + `.claude/rules/ponytail.md` (its AGENTS.md) | https://github.com/DietrichGebert/ponytail | 96608e078b2d5ea607c5c3b8b5a54d1c1fba6846 | MIT, `ponytail/LICENSE` |
 | `headroom` | https://github.com/headroomlabs-ai/headroom | 3c66c91eea3ad8cf77d7d66abe484cee876271eb | Apache-2.0, `headroom/LICENSE` + `headroom/NOTICE` |
 | `graphify` (`SKILL.md` = its `graphify/skill.md`, `references/` = its `graphify/skills/claude/references/`) | https://github.com/safishamsi/graphify | 480b61ed91cbc08177dc2c60caa9ffd6c9b95749 (v0.9.111) | Apache-2.0 (older parts MIT), `graphify/LICENSE` + `graphify/LICENSE-MIT` + `graphify/NOTICE` |

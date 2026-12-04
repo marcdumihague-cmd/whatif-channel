@@ -117,6 +117,11 @@ instead (it is the channel's voice). It is a draft until the user approves it.
 - `whatif-episode`: this channel's own end-to-end process for making an episode (ours, written 2026-11-16).
 - `yt-*`: YouTube workflow skills (script, package, seo, chapters, shorts, edit, retention,
   comment, plan, viral, audit). From Jakeschincariol/youtube-agent-skill.
+- `ig-*`: Instagram workflow skills (reel hooks, caption, human, profile, audit, plan, viral, carousel, story,
+  comment, reply, dm, repurpose). From Jakeschincariol/instagram-agent-skill. Offline; they never post. They look
+  for `~/.claude/instagram/voice.md` and `log.md`: use `youtube/voice.md` (misterwhatif) or `youtube/locked-series.md`
+  (lockedin.animatedstories) and `youtube/instagram-posts.md` instead. Hashtags: our own research wins
+  (`research/hashtag-count-2026-12-04.md`).
 - `ponytail*`: lazy-senior-dev coding mode, plus `/ponytail-review`, `/ponytail-audit`,
   `/ponytail-debt`. From DietrichGebert/ponytail.
 - `headroom`: how to add Headroom context compression to code that calls an LLM. From
