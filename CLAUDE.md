@@ -127,15 +127,23 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   `tts/mix.py`, `video/src/v2/*`): small edits only.
 - Before every commit: `git pull --rebase origin main`. On a conflict in an appended file (lessons, episodes, README),
   keep both sides. Never force-push.
-- At the start of each task, pull and re-read `youtube/lessons.md` and `youtube/playbook.md`: other sessions' lessons
-  only reach you through the repo.
+- **Shared learning (user rule, 2026-12-04):** every session saves EVERYTHING it learns in this repo the same day
+  (lessons in `youtube/lessons.md` tagged with the account, e.g. "(lockedin)", "(ghost)", "(misterwhatif)"; stats and
+  research in `research/`; rule changes in `youtube/playbook.md`), commits and pushes, so every channel learns from
+  the others. A lesson that only lives in one chat is lost. At the start of each task, pull and re-read
+  `youtube/lessons.md` and `youtube/playbook.md`, and apply what the other channels learned.
 - Only the session that owns lockedin.animatedstories posts there (never two sessions posting).
-- **Lanes decided (user, 2026-12-04):** session 1 (the original session, environment `whatif-channel`) = misterwhatif
-  (the user posts) + lockedin.animatedstories (Claude posts, token saved on `whatif-channel`). **Session 2 runs the
-  user's new third account** (handle: ask the user) and the GHOST series (`youtube/ghost-series.md`), in its own
-  environment `whatif-ghost` with that account's own token, so neither session can reach the other's account. Session 2
-  may post Reels to that account itself under the same rule as lockedin (only once the previous Reel's views have been
-  flat for a few hours; otherwise ask the user) and reports what it posted and the numbers.
+- **Lanes decided (user, 2026-12-04):**
+  - **Session 1** (the original session, environment `whatif-channel`) = lockedin.animatedstories (Claude posts, token
+    saved on `whatif-channel`; series `youtube/locked-series.md`).
+  - **Session 2** = the user's new third account (handle: ask the user) and the GHOST series (`youtube/ghost-series.md`),
+    environment `whatif-ghost` with that account's own token. Hand-over: `youtube/handoff-session2.md`.
+  - **Session 3** = misterwhatif (YouTube, TikTok, Instagram misterwhatif12; the user posts everything, so no token):
+    the $100 series (`youtube/crush-series.md`) and the standalone Shorts. Environment `whatif-main`. Hand-over:
+    `youtube/handoff-session3.md`.
+  - No session can reach another's account. Sessions 1 and 2 may post Reels to their own account only once the
+    previous Reel's views have been flat for a few hours (otherwise ask the user) and report what they posted and the
+    numbers.
 
 ## Voice profile
 
