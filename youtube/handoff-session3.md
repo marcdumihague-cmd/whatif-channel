@@ -4,8 +4,9 @@ Written by session 1 on 2026-12-04. Session 3: read this first. Everything is in
 (`video/out/*.mp4`) and voice recordings are not in git: re-render from the code if you need a file.
 
 ## 1. Your lane
-- You own **misterwhatif**: YouTube, TikTok and Instagram **misterwhatif12**. **The user posts everything there**; you
-  make the videos and the packaging, and you never upload. No Meta token in your environment (`whatif-main`).
+- You own **misterwhatif**: YouTube, TikTok and Instagram **misterwhatif12**. The user posts YouTube and TikTok. Since
+  2026-12-04 `whatif-main` holds misterwhatif12's own Meta token (network secret for graph.facebook.com): you read its
+  insights and may post Reels there (frequency rule in `youtube/instagram.md`; log in `youtube/misterwhatif-posts.md`).
 - Session 1 owns lockedin.animatedstories, session 2 the new third account + GHOST. Don't touch their files
   (`episodes/mall*`, `youtube/locked-series.md`, `episodes/ghost*`, `youtube/ghost-series.md`, `video/src/gh*`).
 - Working side by side: `CLAUDE.md`, "Several sessions at once". Save everything you learn in the repo the same day,

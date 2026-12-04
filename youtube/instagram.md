@@ -34,10 +34,10 @@ Posting: `scripts/ig-post.sh <video> <name> "<caption>"` (public copy on the `me
 
 ## misterwhatif (2026-12-04)
 - Username **misterwhatif12**, IG user id 17841449535215632; added as Instagram Tester on "What If Poster" (Unified-login setup page lists both accounts).
-- Tokens from that page are per account: the saved token (graph.facebook.com) is lockedin.animatedstories' (posting + its insights). One network secret per host, so misterwhatif's private insights (views, skip rate) still come from the user's screenshots.
+- Tokens from that page are per account: the token on `whatif-channel` is lockedin.animatedstories'. **Since 2026-12-04 misterwhatif12 has its own token, a network secret for graph.facebook.com on session 3's `whatif-main` environment** (insights + posting). The API gives views, reach, avg watch time, likes, comments, saves, shares; NOT skip rate or the retention curve (user screenshots), and no follow counts under 100 followers.
 - Its PUBLIC numbers work with the saved token via business discovery (likes, comments, followers, posts; no views):
   `curl -sg "https://graph.facebook.com/v23.0/17841432027796042?fields=business_discovery.username(misterwhatif12){followers_count,media_count,media.limit(10){caption,like_count,comments_count,timestamp,permalink}}"`
-- Never post to misterwhatif (user rule). Note: curl needs `-g` for these `{...}` field queries (brace globbing).
+- Posting to misterwhatif12: **allowed for session 3 since 2026-12-04 (user gave the token "so that you can post and view insights")**, same frequency rule as below; log in `youtube/misterwhatif-posts.md`. Sessions 1 and 2 never post there. Note: curl needs `-g` for these `{...}` field queries (brace globbing).
 
 ## Posting frequency (user rule, 2026-12-04)
 Post as many Reels as wanted on lockedin.animatedstories, but only once the previous Reel has stopped getting views
