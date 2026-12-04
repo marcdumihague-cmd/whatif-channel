@@ -386,6 +386,20 @@ elif name == "hundred2":  # cues mirror video/src/h2/Short.tsx; earshot foley, s
         tt, k = tt + gap, k + 1
     place(sfx, es("crowd/cheer", seed=2), S(16) + 0.3, 0.3)  # red
     quiets = [(S(15), land)]  # the music drops out while the ball slows
+elif name == "hundred3":  # cues mirror video/src/h3/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, thump(), F(2, 0.55), 0.45)  # Max slams his keys on the felt
+    place(sfx, knock() * 0.5, F(8, 0.85), 0.3)  # snip
+    land = S(12) - 0.15
+    balls, tt, k = [es("ball/bounce", seed=j) * 0.5 for j in range(4)], S(9) - 0.2, 0
+    while tt < land:  # the ball rattling: ticks that slow down until it drops
+        gap = 0.07 + 0.5 * ((tt - S(9)) / (land - S(9))) ** 2
+        place(sfx, balls[k % 4], tt, 0.18)
+        tt, k = tt + gap, k + 1
+    place(sfx, es("crowd/cheer", seed=2), S(12) + 0.3, 0.3)  # red
+    place(sfx, knock() * 0.4, S(16) + 0.4, 0.25)  # the boss's text lands
+    place(sfx, knock() * 0.4, F(16, 0.6), 0.25)
+    quiets = [(S(11), land), (S(17), E(17))]  # the music drops while the ball slows, and under mom
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")

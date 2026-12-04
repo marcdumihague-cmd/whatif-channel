@@ -46,7 +46,7 @@ const People: React.FC<{ t: number; you?: Mood; max?: Mood; theo?: Mood; youP?: 
 );
 // Ava crouched under the table, drawn after the table top so she reads in front of its legs
 const AvaUnder: React.FC<{ t: number; x?: number; cutting?: boolean }> = ({ t, x = 1110, cutting }) => (
-  <Person x={x} y={1000} look={AVA} mood={cutting ? "determined" : "worried"} t={t} s={0.62} p={pose("sit", { turn: 0.3, lean: 26, head: 10, aR: 80, eR: 10 })} shadow={false} lookX={0.8} {...say(t, "AVA")} seed={3} hold={<g transform="translate(6 0)"><Scissors t={t} open={!!cutting} /></g>} />
+  <Person x={x} y={1060} look={AVA} mood={cutting ? "determined" : "worried"} t={t} s={0.62} p={pose("sit", { turn: 0.3, lean: 26, head: 10, aR: 55, eR: -40 })} shadow={false} lookX={0.8} {...say(t, "AVA")} seed={3} hold={<g transform="translate(6 0)"><Scissors t={t} open={!!cutting} /></g>} />
 );
 
 const Part: React.FC = () => (
@@ -79,7 +79,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
           <People t={t} youP={pose("hold", { turn: 0.5 })} />
           <Table t={t} chips={1} keys={0} button={1} />
           {t >= low && <AvaUnder t={t} cutting />}
-          <Tag t={t} at={0.3} until={low} x={1130} y={700} text="HIS CAR" bg="#6BFFA6" size={40} />
+          <Tag t={t} at={0.3} until={low} x={1040} y={700} text="HIS CAR" bg="#6BFFA6" size={40} />
         </Basement>
       </VFrame>
       <Part />
@@ -112,14 +112,14 @@ const BetFlash: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // 2-3: tonight: the stack climbs to $1,514, Max slams his keys down; then low under the table: the hidden button
 const TableFlash: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1000, 700, 2.2), C(1000, 690, 2.5)], [S(3) - 0.1, C(1190, 880, 3.2), C(1200, 880, 3.6)]], t1);
+  const cam = cuts(t, [[0, C(1080, 700, 2.2), C(1080, 690, 2.5)], [S(3) - 0.1, C(1190, 880, 3.2), C(1200, 880, 3.6)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
         <Basement t={t}>
           <People t={t} max={t >= F(2, 0.55) ? "angry" : "smug"} maxP={t >= F(2, 0.5) && t < F(2, 0.8) ? pose("holdBoth", { turn: -0.5, lean: 8 }) : undefined} you="smug" />
           <Table t={t} chips={1} keys={F(2, 0.55)} button={t >= S(3) ? 1 : 0} />
-          {t >= F(2, 0.6) && t < S(3) && <Tag t={t} at={F(2, 0.65)} x={1130} y={700} text="HIS CAR KEYS" bg="#6BFFA6" size={36} />}
+          {t >= F(2, 0.6) && t < S(3) && <Tag t={t} at={F(2, 0.65)} x={1080} y={700} text="HIS CAR KEYS" bg="#6BFFA6" size={36} />}
         </Basement>
       </VFrame>
       {t >= S(3) && <Label t={t} at={F(3, 0.35)} y={1150} text="HIDDEN BUTTON" bg="#FF8A8A" />}
@@ -153,7 +153,7 @@ const Comments: React.FC<ShotProps> = ({ t, t0, t1 }) => {
 // 5-8: Ava slips under the table; you keep Max talking; Theo takes side bets; snip
 const Under: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const crawl = ease(t, t0, F(5, 0.6));
-  const cam = cuts(t, [[0, C(1100, 860, 2.8), C(1110, 860, 3.1)], [S(6) - 0.1, C(1020, 560, 2.4), C(1020, 550, 2.7)], [S(7) - 0.1, C(1200, 540, 2.8), C(1200, 530, 3.1)], [S(8) - 0.1, C(700, 560, 2.6), C(700, 550, 2.9)], [snip() - 0.25, C(1180, 880, 3.4), C(1185, 880, 3.6)]], t1);
+  const cam = cuts(t, [[0, C(1100, 860, 2.8), C(1110, 860, 3.1)], [S(6) - 0.1, C(1040, 560, 2.4), C(1040, 550, 2.7)], [S(7) - 0.1, C(1200, 540, 2.8), C(1200, 530, 3.1)], [S(8) - 0.1, C(700, 560, 2.6), C(700, 550, 2.9)], [snip() - 0.25, C(1180, 880, 3.4), C(1185, 880, 3.6)]], t1);
   const fan = <g transform="translate(0 -30)">{[-20, 0, 20].map((r) => <g key={r} transform={`rotate(${r})`}><BillUp s={0.9} /></g>)}</g>;
   return (
     <AbsoluteFill>
@@ -162,7 +162,7 @@ const Under: React.FC<ShotProps> = ({ t, t0, t1 }) => {
           <People t={t} you={t >= S(6) ? "smug" : "nervous"} max={t >= S(7) ? "angry" : "smug"} maxP={t >= S(7) && t < S(8) ? pose("holdBoth", { turn: -0.5, lean: 10 }) : undefined}
             theo={t >= S(8) ? "laugh" : "worried"} theoP={t >= S(8) ? pose("holdUp", { turn: 0.5, aR: 120 }) : undefined} theoHold={t >= S(8) ? fan : undefined} />
           <Table t={t} chips={1} keys={0} button={1} cut={t >= snip()} />
-          <AvaUnder t={t} x={1110 - (1 - crawl) * 300} cutting={t >= S(8)} />
+          {(t < S(6) - 0.1 || t >= snip() - 0.25) && <AvaUnder t={t} x={1110 - (1 - crawl) * 300} cutting={t >= S(8)} />}
           {t < S(6) && <Tag t={t} at={t0 + 0.3} x={1000} y={760} text="AVA" bg="#C9B0FF" size={40} />}
         </Basement>
       </VFrame>
@@ -228,21 +228,22 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         </Kitchen>
       </VFrame>
       <Label t={t} at={S(17) + 0.3} until={F(17, 0.5)} y={300} text="MOM, AFTER A DOUBLE SHIFT" bg="#C9D8FF" />
-      {t >= F(17, 0.55) && <BigWord t={t} at={F(17, 0.55)} text="HALF THE RENT: GONE" c="#FF8A8A" top={1180} size={74} />}
+      {t >= F(17, 0.55) && <BigWord t={t} at={F(17, 0.55)} text="HALF THE RENT: GONE" c="#FF8A8A" top={1380} size={70} />}
     </AbsoluteFill>
   );
-  const cam = cuts(t, [[0, C(960, 620, 1.42), C(960, 620, 1.55)], [F(14, 0.45), C(1180, 540, 2.6), C(1180, 530, 2.9)], [S(15) - 0.1, C(1120, 520, 2.8), C(1120, 510, 3.1)], [S(16) - 0.1, C(820, 560, 2.6), C(820, 550, 2.8)]], t1);
+  const cam = cuts(t, [[0, C(960, 620, 1.42), C(960, 620, 1.55)], [F(14, 0.45), C(1180, 540, 2.6), C(1180, 530, 2.9)], [S(15) - 0.1, C(1230, 520, 2.8), C(1230, 510, 3.1)], [S(16) - 0.1, C(820, 560, 2.6), C(820, 550, 2.8)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.05)">
         <Street t={t} light="red" dusk>
           <SportsCar x={1000} y={985} damage={0} t={0} c="#E8C25A" />
-          <Person x={720} y={1000} look={YOU} mood={t >= S(16) ? "shocked" : t >= F(14, 0.45) ? "worried" : "laugh"} t={t} p={t >= S(16) ? pose("phone", { turn: 0.5 }) : pose("holdUp", { turn: 0.5, aR: 130 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={t >= S(16) ? <PhoneUp /> : KeysUp} />
-          <Person x={1300} y={1000} look={MAX} mood={t >= S(15) ? "laugh" : "smug"} t={t} p={t >= S(15) ? pose("holdUp", { turn: -0.5, aR: 120 }) : pose("hips", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MAX")} seed={5} hold={t >= S(15) ? <PhoneUp /> : undefined} />
-          {t >= F(14, 0.45) && t < S(15) && <Tag t={t} at={F(14, 0.5)} x={1000} y={680} text="OWNER: MAX'S DAD" bg="#FF8A8A" size={38} />}
+          <Person x={760} y={1000} look={YOU} mood={t >= S(16) ? "shocked" : t >= F(14, 0.45) ? "worried" : "laugh"} t={t} p={t >= S(16) ? pose("phone", { turn: 0.5 }) : pose("holdUp", { turn: 0.5, aR: 130 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={t >= S(16) ? <PhoneUp /> : KeysUp} />
+          <Person x={1240} y={1000} look={MAX} mood={t >= S(15) ? "laugh" : "smug"} t={t} p={t >= S(15) ? pose("holdUp", { turn: -0.5, aR: 120 }) : pose("hips", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MAX")} seed={5} hold={t >= S(15) ? <PhoneUp /> : undefined} />
+          
         </Street>
       </VFrame>
-      {t < F(14, 0.45) && <Label t={t} at={S(14) + 0.1} y={300} text="HIS CAR. YOUR KEYS." bg="#6BFFA6" />}
+      {t < F(14, 0.45) && <Label t={t} at={S(14) + 0.1} y={460} text="HIS CAR. YOUR KEYS." bg="#6BFFA6" />}
+      {t >= F(14, 0.45) && t < S(15) && <Label t={t} at={F(14, 0.5)} y={1180} text="OWNER: MAX'S DAD" bg="#FF8A8A" />}
       <PhoneCard t={t} at={S(16) + 0.1} title="Boss (Big Bun Burgers)" top={420}>
         <Bubble t={t} at={S(16) + 0.4}>Don't come in Monday.</Bubble>
         <Bubble t={t} at={F(16, 0.6)}>You're fired.</Bubble>
@@ -259,12 +260,12 @@ const End: React.FC<ShotProps> = ({ t, t0, t1 }) => {
       <VFrame t={t} cam={cuts(t, [[0, C(960, 640, 1.42), C(960, 630, 1.55)]], t1)} filter="saturate(1.05)">
         <Street t={t} light="green" dusk>
           <SportsCar x={1000} y={985} damage={0} t={0} c="#E8C25A" />
-          <Person x={720} y={1000} look={YOU} mood="determined" t={t} p={pose("holdUp", { turn: 0.5, aR: 120 })} lookX={0.7} seed={1} hold={KeysUp} />
-          <Person x={1300 - (1 - w) * 400} y={1000} look={AVA} mood="smug" t={t} p={w < 1 ? pose(walk(t), { turn: -0.6 }) : pose("hips", { turn: -0.5 })} flip lookX={0.7} seed={3} />
+          <Person x={760} y={1000} look={YOU} mood="determined" t={t} p={pose("holdUp", { turn: 0.5, aR: 120 })} lookX={0.7} seed={1} hold={KeysUp} />
+          <Person x={1180 + (1 - w) * 400} y={1000} look={AVA} mood="smug" t={t} p={w < 1 ? pose(walk(t), { turn: -0.6 }) : pose("hips", { turn: -0.5 })} flip lookX={0.7} seed={3} />
         </Street>
       </VFrame>
       <Vote t={t} at={S(18) + 0.3} a={["DELIVERY HUSTLE", "in Max's own car"]} b={["TEAM UP WITH AVA", "sell her jewelry"]} />
-      <Follow t={t} at={S(18) + 1.3} text="+ Follow for Part 4" />
+      <Follow t={t} at={S(18) + 1.3} text="+ Follow for Part 4" top={700} />
     </AbsoluteFill>
   );
 };
