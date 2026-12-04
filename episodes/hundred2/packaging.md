@@ -32,7 +32,11 @@ Caption: You voted. All $757 on red at Max's party 🎰 Then I saw the button un
 ## Instagram Reels
 Caption: You voted: all $757 on red 🎰 Part 2
 Walk away with the money, or expose Max? Comment A or B 👇
+Follow so you don't miss Part 3 🔥
 #animation #storytime #whatif #crush #money
+
+ig-caption lint (2026-12-04): the follow line pushes the hashtags below the "... more" cut (was a WARN); its
+"no call to action" WARN is a false alarm (it doesn't read "Comment A or B" as an ask).
 
 Why: hashtags = the most-used tags of this month's winning story videos (#animation 15.1M views over 22 videos,
 #storytime 10.4M, #whatif 8.8M, #crush 6.6M) + the series' own topic (#money; YouTube adds #shorts, used by 8 winners
