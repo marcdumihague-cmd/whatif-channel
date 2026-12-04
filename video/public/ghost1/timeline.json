@@ -1,0 +1,125 @@
+{
+ "duration": 56.97,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "ZOE",
+   "text": "Ew. Don't sit there. That seat's for people who matter.",
+   "start": 0.0,
+   "end": 3.77
+  },
+  {
+   "scene": "hook",
+   "who": "ZOE",
+   "text": "Shh! GHOST just posted!",
+   "start": 3.95,
+   "end": 5.62
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "GHOST. 4 million subscribers. Her favorite YouTuber.",
+   "start": 5.8,
+   "end": 8.52
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "And he's standing right next to her. Holding a tray.",
+   "start": 8.7,
+   "end": 12.47
+  },
+  {
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "Every night, you put on the mask.",
+   "start": 12.77,
+   "end": 15.49
+  },
+  {
+   "scene": "night",
+   "who": "YOU",
+   "text": "What's up, ghosts! Today I'm spending 10,000 dollars in 10 minutes!",
+   "start": 15.67,
+   "end": 19.79
+  },
+  {
+   "scene": "night",
+   "who": "MOM",
+   "text": "Lights off, baby. School tomorrow.",
+   "start": 19.97,
+   "end": 21.99
+  },
+  {
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "Mom thinks you fix laptops. She has no idea who paid her rent this month.",
+   "start": 22.17,
+   "end": 27.69
+  },
+  {
+   "scene": "school",
+   "who": "DEV",
+   "text": "Bro. YouTube just paid you 38,000 dollars.",
+   "start": 27.99,
+   "end": 30.71
+  },
+  {
+   "scene": "school",
+   "who": "ZOE",
+   "text": "If I ever meet GHOST, I'm marrying him. Literally.",
+   "start": 30.89,
+   "end": 34.31
+  },
+  {
+   "scene": "school",
+   "who": "YOU",
+   "text": "Bold plan, Zoe.",
+   "start": 34.49,
+   "end": 35.81
+  },
+  {
+   "scene": "jace",
+   "who": "NARRATOR",
+   "text": "Then Jace walks in. Wearing your mask.",
+   "start": 36.11,
+   "end": 38.83
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "Yeah. It's true. I'm GHOST.",
+   "start": 39.01,
+   "end": 41.03
+  },
+  {
+   "scene": "jace",
+   "who": "ZOE",
+   "text": "Oh my gosh! I knew it!",
+   "start": 41.21,
+   "end": 43.58
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then your phone buzzes. A text from Jace.",
+   "start": 43.88,
+   "end": 46.95
+  },
+  {
+   "scene": "twist",
+   "who": "JACE",
+   "text": "I know it's you. Play along, or everyone sees your face.",
+   "start": 47.13,
+   "end": 51.25
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "What do you do now? The most liked comment decides what happens next.",
+   "start": 51.55,
+   "end": 56.37
+  }
+ ]
+}

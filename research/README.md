@@ -33,6 +33,7 @@ Everything gathered for the channel. Conclusions live in `youtube/viral-notes.md
 | `stats-channel-2026-12-03.md` | All our numbers so far: standalone Shorts beat teasers 5-15x; TikTok loses at 0:01; IG end-card cliff; long video 1 view |
 | `what-wins-2026-12-03.md` | What wins now ("What Would You Do?" POV series, "My Crush" Shorts), hook patterns, 5 fresh hooks |
 - `hashtags-crush-stories-2026-12-04.md`: which hashtags the most-viewed crush/trapped animated stories use (pick: #animation #crush #storytime #whatif #lovestory).
+- `series-ghost-2026-12-04.md`: new series pick "My Crush Doesn't Know I'm Her Favorite YouTuber" (this month's outliers: secret-identity crush 2.4M, 82M/45M short numbered series).
 - `shorts-batch-2026-12-04.md`: saturation check for the choice / balance / cringe Shorts (all picked; no exact-framing competitor).
 - `packaging-2026-12-04-shorts-batch.md`: title scores for those three Shorts.
 - `hashtag-count-2026-12-04.md`: how many hashtags (183-video sample + studies): Instagram 5, TikTok 5 (no #fyp), YouTube Shorts 3-4; count matters less than relevance.

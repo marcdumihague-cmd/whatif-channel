@@ -282,8 +282,8 @@ export const Head: React.FC<{ look: Look; mood: Mood; t: number; turn?: number; 
 export const Person: React.FC<{
   x: number; y: number; look: Look; mood?: Mood; t: number; s?: number; p?: Pose; flip?: boolean; lookX?: number; lookY?: number;
   lip?: Lip; talk?: boolean; hold?: React.ReactNode; holdL?: React.ReactNode; lightDir?: number; rim?: string; shadow?: boolean; seed?: number;
-  tear?: boolean; sweat?: boolean; blink?: boolean; behind?: React.ReactNode; cut?: number; // cut: hide everything below this y (seated behind a desk)
-}> = ({ x, y, look, mood = "neutral", t, s = 1, p = pose(), flip = false, lookX = 0, lookY = 0, lip, talk = false, hold, holdL, lightDir = -1, rim, shadow = true, seed = 0, tear, sweat, blink, behind, cut }) => {
+  tear?: boolean; sweat?: boolean; blink?: boolean; behind?: React.ReactNode; cut?: number; face?: React.ReactNode; // face: drawn over the head (a mask) // cut: hide everything below this y (seated behind a desk)
+}> = ({ x, y, look, mood = "neutral", t, s = 1, p = pose(), flip = false, lookX = 0, lookY = 0, lip, talk = false, hold, holdL, lightDir = -1, rim, shadow = true, seed = 0, tear, sweat, blink, behind, cut, face }) => {
   const id = React.useId().replace(/:/g, "");
   const ld = lightDir * (flip ? -1 : 1);
   const breathe = Math.sin(t * 2.3 + seed * 2) * 1;
@@ -375,6 +375,7 @@ export const Person: React.FC<{
         <Arm A={AR} held={hold} />
         <g transform={`translate(0 ${-452 - breathe * 1.6}) rotate(${p.head}) scale(${flip ? -1 : 1} 1)`}>
           <Head look={look} mood={mood} t={t} turn={(flip ? -1 : 1) * p.turn} lookX={(flip ? -1 : 1) * lookX} lookY={lookY} lip={lip} talk={talk} lightDir={lightDir} seed={seed} tear={tear} sweat={sweat} blink={blink} />
+          {face}
         </g>
       </g>
     </g>

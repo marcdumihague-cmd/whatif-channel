@@ -9,7 +9,7 @@ narrator plus short lines from a small recurring cast, and real facts woven in. 
 `youtube/voice.md` (writing), `youtube/viral-notes.md` (what makes these videos break out: read
 before writing any script) and `youtube/motion.md` (animation: nothing is ever still).
 
-Read this file, `youtube/episodes.md` and `youtube/lessons.md` at the start of every session. They are the project
+Read this file, `youtube/episodes.md`, `youtube/lessons.md` and `youtube/playbook.md` (the checklist every video must pass) at the start of every session. They are the project
 memory: update `youtube/episodes.md` whenever an episode changes status, and update this file when
 a decision about the channel changes.
 
@@ -78,6 +78,13 @@ bands above or below (user rule, 2026-11-30). See step 10 of the `whatif-episode
 **Talking pace (user rule, 2026-11-30):** a little faster than the raw voice, never rushed: `tts/voice.py` speeds
 every line up 1.1x without changing pitch (about 165 -> 180 words a minute; `"pace": {"speed": ...}` in
 `script.json` overrides it). Too slow is boring and tiring; don't go above ~1.15.
+
+**Keep learning after every video (user rule, 2026-12-04):** "constantly, non stop be learning"; copy what works in
+similar reels. Before each video: an outlier scan of what's winning now and one borrowed element; after each video's
+stats: map the curve to the script, write the lesson, update `youtube/playbook.md` (section F) the same day.
+
+**The GHOST series (2026-12-04):** "My Crush Doesn't Know I'm Her Favorite YouTuber (Part N)", vertical, for the
+user's new third account (proposed). Bible and vote log: `youtube/ghost-series.md`.
 
 **The $100 series (user request, 2026-12-02, next after the soulmate Short):** vertical Shorts. One main character
 starts with $100 to prove someone wrong by making money, with a crush involved. Part 1 ends: "the most liked comment

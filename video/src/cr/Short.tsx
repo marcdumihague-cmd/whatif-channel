@@ -31,7 +31,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   const cam = cuts(t, [[0, C(1020, 700, 1.5), C(1020, 690, 1.6)], [S(1) - 0.1, C(1320, 520, 2.6), C(1320, 510, 2.9)], [S(2) - 0.1, C(780, 560, 2.2)]], t1);
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cam} filter="saturate(1.1)" shake={t < 0.3 ? 8 : 0}>
+      <VFrame t={t} cam={cam} filter="saturate(1.1)">
         <Hallway t={t}>
           <Person x={1320} y={985} look={AVA} mood={t < S(2) ? "worried" : "laugh"} t={t} p={pose("reach", { turn: -0.5, lean: 10 })} flip lookX={0.7} lookY={0.6} {...say(t, "AVA")} seed={3} />
           <g transform={`rotate(${82 * (1 - up)} 700 985)`}><Person x={700} y={985} look={YOU} mood={t < S(2) ? "shocked" : "smug"} t={t} p={pose(t >= S(2) ? "holdUp" : "cheer", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} shadow={up > 0.5} /></g>

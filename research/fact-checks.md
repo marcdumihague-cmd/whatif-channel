@@ -100,3 +100,9 @@ Each fact in `episodes/dreams/script.json`, checked before writing:
 | Claim | Verdict | Source |
 |---|---|---|
 | People laugh about 30 times more with others than alone | True (Robert Provine; excludes media/laugh tracks) | [Psychology Today (Provine)](https://www.psychologytoday.com/us/articles/200011/the-science-of-laughter), [APA Monitor](https://www.apa.org/monitor/jun06/laughing), [Discover](https://discovermagazine.com/mind/whats-so-friggin-funny) |
+
+## ghost1 (2026-12-04)
+- "YouTube pays partners 55% of the net revenue from ads on their videos' watch pages": **true** (YouTube partner
+  earnings overview, [support.google.com/youtube/answer/72902](https://support.google.com/youtube/answer/72902);
+  [YouTube creator economy page](https://www.youtube.com/howyoutubeworks/creator-economy/)). Shown as an on-screen
+  label, not spoken.

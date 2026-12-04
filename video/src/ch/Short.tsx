@@ -41,7 +41,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   const took = t >= F(6, 0.4);
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cam} filter="saturate(1.1)" shake={t >= S(6) && t < S(6) + 0.3 ? 6 : 0}>
+      <VFrame t={t} cam={cam} filter="saturate(1.1)">
         <Hallway t={t}>
           <Person x={1480} y={985} look={AVA} mood="neutral" t={t} p={pose("reach", { turn: 0.5 })} lookX={0.7} seed={3} />
           <Person x={1100} y={985} look={HOST} mood={took ? "smug" : "deadpan"} t={t} p={pose(took ? "stand" : "hold", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MAN")} seed={9} hold={took ? undefined : <Briefcase />} />

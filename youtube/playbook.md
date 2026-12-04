@@ -1,0 +1,57 @@
+# Playbook: the checklist every Short and series part must pass
+
+Distilled from `youtube/lessons.md` (400+ lines) on 2026-12-04, at the user's request ("apply everything you have
+learned; keep learning after every video"). Read this before writing any script; tick every box before rendering.
+When a new lesson lands in `lessons.md`, add or change the matching line here the same day.
+
+## A. Pick (before writing)
+- [ ] Copy what's working: run an outlier scan for the idea (vidIQ `instagram_tiktok_outlier_search` when there are
+      credits; otherwise yt-dlp "this month, by views"). Write down 2+ winners and what exactly to borrow (hook shape,
+      title pattern, length, frame-1 image, ending). Save in `research/`.
+- [ ] Premise has a person (crush, mom, friend) + money/views/girls/survival, ideally all; wish fulfilment.
+- [ ] Saturation: a proven family with an open exact framing is ideal (`research/series-*`, `shorts-batch-*`).
+
+## B. Script
+- [ ] Line 1 = the stake, under 2 s, ideally a dialogue line with conflict (our best opening: $100 Part 1).
+- [ ] No rule line after the hook: show a second example in action (the rule line cost ~40%, lies Short).
+- [ ] No promise line, no recap in the last third, fewest words on context.
+- [ ] Dialogue first; introduce every character the first time; dialogue lines 2-8 words.
+- [ ] A stakes scene: what losing costs a person we care about (series especially).
+- [ ] One number climbs on screen at least 3 times.
+- [ ] Twist flips what the viewer believed AND raises the stakes; no boring twist.
+- [ ] Ending: Part 1 = "the top comment decides" (no options); Part 2+ = two tempting, risky options, "Vote in the
+      comments", and "You guys voted for ___" early; standalone = A/B one-word question.
+- [ ] Series Part N stands alone: stake first, then a ~4-line catch-up over action (Part 2 v1 lost new viewers).
+- [ ] Length: Shorts 45-65 s; series parts 50-75 s (82M "Seed" series parts are 42-49 s).
+- [ ] Never "That's real"; name the source. Numbers the ear must catch get a spelled-out `say`.
+- [ ] Don't end a line on a weak short word; emotional lines get a `say` with "!" / CAPS.
+- [ ] No `act` on recurring characters. 3-6 `hit` lines in a Short.
+
+## C. Picture
+- [ ] Frame 1 = the payoff image already happening + a 3-5 word text hook on a solid box (+ PART badge); no setup.
+- [ ] A new place every 6-8 s, a new shot every 1.5-3 s, each beat a different visual idea.
+- [ ] Every shot readable with the sound off (labels with `Label` in screen space; `Tag` only inside `VFrame`).
+- [ ] Vertical camera: wide shots keep the action between x ~650 and ~1300 (centre clamp ~1010 at z 1.5).
+- [ ] No camera shake (user 2026-12-03). No emoji in on-screen text. No 4 people lined up: reveal them.
+- [ ] Background people move and change expression; nobody frozen with an open mouth.
+- [ ] Big words only for the hook, money and stakes; never over a face (top ~420 or a free area).
+- [ ] No end card: the vote rides the last story shot; a small "+ Follow" pill near the vote (never over captions).
+- [ ] Title cards at scene changes; hype kit (swoosh, riser, hit).
+
+## D. Sound
+- [ ] Upbeat 116 bpm bed; soft low effects only; `hf-check` under -40 dB; earshot foley low-passed.
+- [ ] Pace 1.1x. Every Whisper WARNING goes to the user to listen.
+
+## E. Check and ship
+- [ ] Contact sheet every ~2.5 s; ask "where / who / what" for every tile; fix and re-check changed seconds.
+- [ ] Render one at a time (a render + the voice chain together is slow); free disk first.
+- [ ] Packaging with research: title scored (title.py), 5 researched hashtags, caption linted (ig-caption), follow
+      line in the caption, pinned A/B comments, cover frame = crush + money/stake.
+
+## F. Learn after every video (the loop)
+1. At ~24 h and ~72 h, get the numbers (user screenshots or the API): views, skip rate, avg watch, retention curve,
+   comments, follows.
+2. Map every drop on the curve to the line and the picture on screen at that second.
+3. Name the cause in one sentence, write it in `lessons.md`, and change the matching rule here.
+4. Re-run the outlier scan in the niche at least weekly; borrow one new working element per video.
+5. The next video must visibly apply the newest rule.
