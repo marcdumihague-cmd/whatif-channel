@@ -1,118 +1,128 @@
 {
- "duration": 54.07,
- "estimated": true,
+ "duration": 50.273,
  "lines": [
   {
    "scene": "hook",
    "who": "ZOE",
    "text": "Ew. Don't sit there. That seat's for people who matter.",
+   "say": "Ew! Don't sit THERE. That seat's for people who matter.",
+   "hit": true,
    "start": 0.0,
-   "end": 3.77
+   "end": 3.135
   },
   {
    "scene": "hook",
    "who": "ZOE",
    "text": "Shh! GHOST just posted!",
-   "start": 3.95,
-   "end": 5.62
+   "start": 3.315,
+   "end": 5.51
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "GHOST. 4 million subscribers. Her favorite YouTuber.",
-   "start": 5.8,
-   "end": 8.52
+   "say": "Ghost. 4 million subscribers. Her favorite YouTuber.",
+   "start": 5.69,
+   "end": 9.332
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "And he's standing right next to her. Holding a tray.",
-   "start": 8.7,
-   "end": 12.47
+   "hit": true,
+   "start": 9.512,
+   "end": 12.139
   },
   {
    "scene": "night",
    "who": "YOU",
    "text": "What's up, ghosts! Today I'm spending 10,000 dollars in 10 minutes!",
-   "start": 12.77,
-   "end": 16.89
+   "say": "What's up, GHOSTS! Today I'm spending ten thousand dollars in ten minutes!",
+   "start": 12.439,
+   "end": 15.93
   },
   {
    "scene": "night",
    "who": "MOM",
    "text": "Lights off, baby. School tomorrow.",
-   "start": 17.07,
-   "end": 19.09
+   "start": 16.11,
+   "end": 18.152
   },
   {
    "scene": "night",
    "who": "NARRATOR",
    "text": "Mom thinks you fix laptops. She has no idea who paid her rent this month.",
-   "start": 19.27,
-   "end": 24.79
+   "start": 18.332,
+   "end": 22.053
   },
   {
    "scene": "school",
    "who": "DEV",
    "text": "Bro. YouTube just paid you 38,000 dollars.",
-   "start": 25.09,
-   "end": 27.81
+   "say": "Bro. YouTube just paid you thirty-eight thousand dollars.",
+   "start": 22.353,
+   "end": 25.044
   },
   {
    "scene": "school",
    "who": "ZOE",
    "text": "If I ever meet GHOST, I'm marrying him. Literally.",
-   "start": 27.99,
-   "end": 31.41
+   "say": "If I EVER meet Ghost, I'm marrying him. Literally.",
+   "start": 25.224,
+   "end": 28.496
   },
   {
    "scene": "school",
    "who": "YOU",
    "text": "Bold plan, Zoe.",
-   "start": 31.59,
-   "end": 32.91
+   "start": 28.676,
+   "end": 29.982
   },
   {
    "scene": "jace",
    "who": "NARRATOR",
    "text": "Then Jace walks in. Wearing your mask.",
-   "start": 33.21,
-   "end": 35.93
+   "hit": true,
+   "start": 30.282,
+   "end": 32.839
   },
   {
    "scene": "jace",
    "who": "JACE",
    "text": "Yeah. It's true. I'm GHOST.",
-   "start": 36.11,
-   "end": 38.13
+   "say": "Yeah... it's true. I'M Ghost.",
+   "start": 33.019,
+   "end": 36.515
   },
   {
    "scene": "jace",
    "who": "ZOE",
    "text": "Oh my gosh! I knew it!",
-   "start": 38.31,
-   "end": 40.68
+   "say": "Oh my GOSH! I KNEW it!",
+   "start": 36.695,
+   "end": 38.377
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Then your phone buzzes. A text from Jace.",
-   "start": 40.98,
-   "end": 44.05
+   "start": 38.677,
+   "end": 40.946
   },
   {
    "scene": "twist",
    "who": "JACE",
    "text": "I know it's you. Play along, or everyone sees your face.",
-   "start": 44.23,
-   "end": 48.35
+   "hit": true,
+   "start": 41.126,
+   "end": 44.912
   },
   {
    "scene": "end",
    "who": "NARRATOR",
    "text": "What do you do now? The most liked comment decides what happens next.",
-   "start": 48.65,
-   "end": 53.47
+   "start": 45.212,
+   "end": 49.073
   }
  ]
 }
