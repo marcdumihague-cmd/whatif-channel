@@ -9,6 +9,7 @@ import { keys, Person, pose, Mood, Tag, YOU, THEO, AVA, extra, font } from "../v
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
 import { VFrame, VShell } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Vote, Follow, PhoneCard, Bubble } from "../v2/shortkit";
+import { Label } from "../v2/shortkit";
 import { Bedroom, Street, Cafeteria, LunchTable } from "../tw/sets";
 import { Diner, Booth } from "../mi/sets";
 
@@ -38,7 +39,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.05)" tint="#5A6BFF" tintO={0.14}>
         <Bedroom t={t} clock="11:48" day="FRI" night>
-          <Person x={1160} y={985} look={THEO} mood={t < S(3) ? "shocked" : "laugh"} t={t} p={pose(t >= S(3) ? "facepalm" : "phone", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
+          {t >= S(3) - 0.1 && <Person x={1160} y={985} look={THEO} mood={t < S(3) ? "shocked" : "laugh"} t={t} p={pose(t >= S(3) ? "facepalm" : "phone", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />}
           <Person x={860} y={985} look={YOU} mood={at<Mood>(t, [[0, "shocked"], [S(2), "nervous"], [S(4), "shocked"], [F(4, 0.6), "laugh"], [S(5), "smug"]])} t={t} p={pose("phone", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
         </Bedroom>
       </VFrame>
@@ -51,7 +52,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
         <Bubble t={t} at={F(5, 0.2)} me>Wanna fix that? Together?</Bubble>
       </PhoneCard>}
       <HookCard t={t} l1="I SENT MY CRUSH" l2="MY BANK BALANCE" c="#FF8A8A" until={S(1) - 0.1} top={270} />
-      {t >= S(1) && t < S(2) && <Tag t={t} at={S(1) + 0.1} x={540} y={1430} text="WRONG CHAT" bg="#FF8A8A" />}
+      {t >= S(1) && t < S(2) && <Label t={t} at={S(1) + 0.1} x={540} y={1430} text="WRONG CHAT" bg="#FF8A8A" />}
     </AbsoluteFill>
   );
 };
@@ -65,8 +66,8 @@ const Hustle: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={800} y={985} look={YOU} mood="determined" t={t} p={pose("phone", { turn: 0.5 })} lookX={0.7} seed={1} />
         </Street>
       </VFrame>
-      <Tag t={t} at={S(6) + 0.2} x={540} y={1300} text="SATURDAY" />
-      <Tag t={t} at={F(6, 0.7)} x={540} y={1400} text="SOLD: $80" bg="#6BFFA6" />
+      <Label t={t} at={S(6) + 0.2} x={540} y={1300} text="SATURDAY" />
+      <Label t={t} at={F(6, 0.7)} x={540} y={1400} text="SOLD: $80" bg="#6BFFA6" />
       <PlusMoney t={t} at={F(6, 0.8)} text="+$80" y={1100} />
     </AbsoluteFill>
   );
@@ -81,8 +82,8 @@ const Hustle: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={860} y={985} look={YOU} mood="laugh" t={t} p={pose("holdUp", { turn: 0.5 })} lookX={0.7} seed={1} />
         </Cafeteria>
       </VFrame>
-      <Tag t={t} at={S(7) + 0.2} x={540} y={1300} text="SUNDAY · AT THE GAME" />
-      <Tag t={t} at={F(7, 0.4)} x={540} y={1400} text="HER STICKERS · $5 EACH" bg="#FFB3C8" />
+      <Label t={t} at={S(7) + 0.2} x={540} y={1300} text="SUNDAY · AT THE GAME" />
+      <Label t={t} at={F(7, 0.4)} x={540} y={1400} text="HER STICKERS · $5 EACH" bg="#FFB3C8" />
       <PlusMoney t={t} at={F(7, 0.85)} text="+$640" y={1100} />
     </AbsoluteFill>
   );
@@ -94,7 +95,7 @@ const Hustle: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={820} y={985} look={YOU} mood="laugh" t={t} p={pose("cheer", { turn: 0.5 })} lookX={0.7} seed={1} />
         </Street>
       </VFrame>
-      <Tag t={t} at={S(9) + 0.1} x={540} y={1300} text="2 WEEKS LATER" />
+      <Label t={t} at={S(9) + 0.1} x={540} y={1300} text="2 WEEKS LATER" />
       <BigWord t={t} at={F(9, 0.6)} text="$5,200" c="#6BFFA6" top={420} size={180} />
     </AbsoluteFill>
   );
@@ -120,7 +121,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         <div style={{ textAlign: "center", fontSize: 130, fontWeight: 900, color: "#0B0E1A" }}>${Math.round(84000 * Math.min(1, ease(t, S(11), F(11, 0.7)))).toLocaleString("en-US")}</div>
         <div style={{ textAlign: "center", fontSize: 32, fontWeight: 800, color: "#3BA55C" }}>Sticker shop · +$2,140 this week</div>
       </PhoneCard>}
-      {t >= S(12) && t < S(13) && <BigWord t={t} at={S(12) + 0.1} text="12 CENTS?!" c="#FF8A8A" top={1150} size={120} />}
+      {t >= S(12) && t < S(13) && <BigWord t={t} at={S(12) + 0.1} text="12 CENTS?!" c="#FF8A8A" top={420} size={120} />}
       <Vote t={t} at={S(14) - 0.1} a={["MAD"]} b={["FLATTERED"]} ca="#FF8A8A" cb="#FFB3C8" />
       <Follow t={t} at={S(14) + 0.3} />
     </AbsoluteFill>

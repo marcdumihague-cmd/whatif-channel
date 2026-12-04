@@ -395,7 +395,7 @@ elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, sof
         tt += 0.9 - 0.5 * tt / S(6)
     place(sfx, es("bag/drop"), F(6, 0.4), 0.4)  # the case lands in your hands
     place(sfx, es("car_engine/start"), F(10, 0.2), 0.25)  # Theo's car
-    place(sfx, es("crowd/gasp"), F(14, 0.3), 0.12)
+    place(sfx, es("gasp/breath"), F(14, 0.3), 0.15)
     quiets = [(S(5), S(6)), (S(15), E(15))]
 elif name == "balance":  # cues mirror video/src/ba/Short.tsx
     F = lambda i, f: S(i) + (E(i) - S(i)) * f

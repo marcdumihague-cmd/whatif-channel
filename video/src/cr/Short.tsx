@@ -10,12 +10,13 @@ import { keys, Person, pose, Mood, Tag, YOU, THEO, AVA, TEACHER, extra, font } f
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
 import { VFrame, VShell } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Vote, Follow, PhoneCard } from "../v2/shortkit";
+import { Label } from "../v2/shortkit";
 import { Hallway, Classroom, Desk, Cafeteria, Street } from "../tw/sets";
 
 const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
-const money = (t: number) => keys(t, [[0.3, 0], [0.8, 1000], [F(4, 0.6), 1000], [F(4, 0.9), 2000], [F(6, 0.6), 2000], [F(6, 0.9), 3000], [F(7, 0.6), 3000], [F(7, 0.95), 8000], [F(8, 0.2), 8000], [F(8, 0.8), 23000]]);
+const money = (t: number) => keys(t, [[0.05, 0], [0.4, 1000], [F(4, 0.6), 1000], [F(4, 0.9), 2000], [F(6, 0.6), 2000], [F(6, 0.9), 3000], [F(7, 0.6), 3000], [F(7, 0.95), 8000], [F(8, 0.2), 8000], [F(8, 0.8), 23000]]);
 const GUY = extra(5);
 
 // a speech/song bubble in screen space
@@ -27,13 +28,13 @@ const Books: React.FC<{ t: number }> = ({ t }) => <>{[0, 1, 2].map((i) => { cons
 // 0-2: hallway. You on the floor, Ava bending over you; "Never better."
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   const up = ease(t, S(2) - 0.2, S(2) + 0.3);
-  const cam = cuts(t, [[0, C(980, 640, 1.8), C(980, 630, 2.0)], [S(1) - 0.1, C(1160, 520, 2.6), C(1160, 510, 2.9)], [S(2) - 0.1, C(900, 560, 2.2)]], t1);
+  const cam = cuts(t, [[0, C(1020, 700, 1.5), C(1020, 690, 1.6)], [S(1) - 0.1, C(1320, 520, 2.6), C(1320, 510, 2.9)], [S(2) - 0.1, C(780, 560, 2.2)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)" shake={t < 0.3 ? 8 : 0}>
         <Hallway t={t}>
-          <Person x={1160} y={985} look={AVA} mood={t < S(2) ? "worried" : "laugh"} t={t} p={pose("reach", { turn: -0.5, lean: 10 })} flip lookX={0.7} lookY={0.6} {...say(t, "AVA")} seed={3} />
-          <g transform={`rotate(${-82 * (1 - up)} 860 985)`}><Person x={860} y={985} look={YOU} mood={t < S(2) ? "shocked" : "smug"} t={t} p={pose(t >= S(2) ? "holdUp" : "cheer", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} shadow={up > 0.5} /></g>
+          <Person x={1320} y={985} look={AVA} mood={t < S(2) ? "worried" : "laugh"} t={t} p={pose("reach", { turn: -0.5, lean: 10 })} flip lookX={0.7} lookY={0.6} {...say(t, "AVA")} seed={3} />
+          <g transform={`rotate(${82 * (1 - up)} 700 985)`}><Person x={700} y={985} look={YOU} mood={t < S(2) ? "shocked" : "smug"} t={t} p={pose(t >= S(2) ? "holdUp" : "cheer", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} shadow={up > 0.5} /></g>
           <Books t={t} />
         </Hallway>
       </VFrame>
@@ -56,7 +57,7 @@ const Class: React.FC<ShotProps> = ({ t, t1 }) => {
           <Desk x={620} y={990} /><Desk x={840} y={990} /><Desk x={1060} y={990} />
         </Classroom>
       </VFrame>
-      <Tag t={t} at={S(3) + 0.3} until={S(4)} x={540} y={1300} text="EVERY CRINGE = $1,000" />
+      <Label t={t} at={S(3) + 0.3} until={S(4)} x={540} y={1300} text="EVERY CRINGE = $1,000" />
       <Say t={t} at={F(4, 0.2)} until={S(5)} text={`"Thanks, Mom!"`} />
       <PlusMoney t={t} at={F(4, 0.7)} text="+$1,000" y={1150} />
     </AbsoluteFill>
@@ -69,13 +70,13 @@ const Lunch: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)" tint="#FFC27A" tintO={0.12}>
         <Cafeteria t={t}>
-          <Person x={1400} y={985} look={GUY} mood={t < S(7) ? "happy" : "laugh"} t={t} p={pose(t < S(7) ? "wave" : "point", { turn: -0.5 })} flip lookX={0.7} seed={25} />
-          <Person x={1120} y={985} look={AVA} mood={t < S(7) ? "happy" : t < S(8) ? "laugh" : "smug"} t={t} p={pose(t >= S(7) ? "phone" : "wave", { turn: 0.5 })} lookX={-0.7} seed={3} />
-          <Person x={820} y={985} look={YOU} mood={t < S(7) ? "happy" : "laugh"} t={t} p={pose(t < S(7) ? "wave" : "cheer", { turn: 0.5 })} lookX={0.7} talk={t >= S(7) && t < S(8)} seed={1} />
-          {t >= S(7) && t < S(8) && [0, 1, 2, 3].map((i) => <text key={i} x={820 + Math.sin(t * 3 + i) * 90} y={520 - ((t * 80 + i * 50) % 200)} fontFamily={font} fontWeight={900} fontSize={60} fill="#FF6B9A" stroke="#0B0E1A" strokeWidth={3}>♪</text>)}
+          <Person x={1240} y={985} look={GUY} mood={t < S(7) ? "happy" : "laugh"} t={t} p={pose(t < S(7) ? "wave" : "point", { turn: -0.5 })} flip lookX={0.7} seed={25} />
+          <Person x={1000} y={985} look={AVA} mood={t < S(7) ? "happy" : t < S(8) ? "laugh" : "smug"} t={t} p={pose(t >= S(7) ? "phone" : "wave", { turn: 0.5 })} lookX={-0.7} seed={3} />
+          <Person x={760} y={985} look={YOU} mood={t < S(7) ? "happy" : "laugh"} t={t} p={pose(t < S(7) ? "wave" : "cheer", { turn: 0.5 })} lookX={0.7} talk={t >= S(7) && t < S(8)} seed={1} />
+          {t >= S(7) && t < S(8) && [0, 1, 2, 3].map((i) => <text key={i} x={760 + Math.sin(t * 3 + i) * 90} y={520 - ((t * 80 + i * 50) % 200)} fontFamily={font} fontWeight={900} fontSize={60} fill="#FF6B9A" stroke="#0B0E1A" strokeWidth={3}>♪</text>)}
         </Cafeteria>
       </VFrame>
-      {t < S(7) && <Tag t={t} at={S(6) + 0.3} x={540} y={1300} text="HE WAS WAVING AT HER" bg="#FF8A8A" />}
+      {t < S(7) && <Label t={t} at={S(6) + 0.3} x={540} y={1300} text="HE WAS WAVING AT HER" bg="#FF8A8A" />}
       <PlusMoney t={t} at={F(6, 0.7)} text="+$1,000" y={1150} />
       <Say t={t} at={S(7) + 0.2} until={S(8)} text="♪ AVAAAA ♪" c="#FFE3EC" />
       <PlusMoney t={t} at={F(7, 0.8)} text="+$5,000" y={1150} />
@@ -86,7 +87,7 @@ const Lunch: React.FC<ShotProps> = ({ t, t1 }) => {
 // 9-12: outside. Theo's phone: her account, 4 million views. "Same time tomorrow?" The vote rides the last shot.
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   const cam = cuts(t, [[0, C(760, 540, 2.4), C(760, 530, 2.6)], [S(11) - 0.1, C(1150, 520, 2.8), C(1150, 510, 3.1)], [S(12) - 0.1, C(960, 600, 1.5)]], t1);
-  const views = Math.round(4.1 * Math.min(1, ease(t, S(10), F(10, 0.5))) * 10) / 10;
+  const views = Math.round(4.1 * Math.min(1, ease(t, F(9, 0.5), S(10) + 1)) * 10) / 10;
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)" tint="#FFB3C8" tintO={t >= S(11) ? 0.14 : 0}>

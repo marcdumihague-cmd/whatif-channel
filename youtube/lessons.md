@@ -397,3 +397,4 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-04 (user): when a part shows the vote, use the REAL top commenter's username from the previous part (Part 2: @mehmettahirpaker). Ask the user for it if they haven't given it.
 - 2026-12-04: no emoji inside rendered on-screen UI (phone chats, names): the headless renderer's emoji font is not guaranteed; keep emoji to captions and descriptions.
 - 2026-12-04: running a full render and the voice chain at the same time slows both a lot (4 cores); queue them when nothing is urgent.
+- 2026-12-04: in vertical Shorts the camera centre is clamped to the 16:9 world: at z ~1.5 it can't go past x ~1010 (z 2.4: ~1350, z 3: ~1460). Keep wide two-shots between x ~650 and ~1300; a "C(1440, ..., 1.5)" silently frames x ~1010. Also `Tag` is world-space SVG: outside `VFrame` it renders nothing; use `Label` from shortkit for screen-space labels.

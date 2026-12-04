@@ -9,6 +9,7 @@ import { keys, Person, pose, walk, Mood, Tag, YOU, THEO, AVA, MOM, HOST, font } 
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
 import { VFrame, VShell } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Vote, Follow } from "../v2/shortkit";
+import { Label } from "../v2/shortkit";
 import { Hallway, Kitchen, Street, Car } from "../tw/sets";
 import { CashPile } from "../mi/sets";
 
@@ -49,7 +50,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
         </Hallway>
       </VFrame>
       <HookCard t={t} l1="$1,000,000" l2="OR YOUR CRUSH?" c="#FFB3C8" until={S(1) - 0.1} />
-      {t >= S(4) && t < S(5) && <Tag t={t} at={S(4) + 0.1} x={540} y={1300} text="AVA · NO IDEA" bg="#C9B0FF" />}
+      {t >= S(4) && t < S(5) && <Label t={t} at={S(4) + 0.1} x={540} y={1300} text="AVA · NO IDEA" bg="#C9B0FF" />}
       <Timer t={t} a={0.2} b={F(6, 0.3)} />
       <PlusMoney t={t} at={F(6, 0.5)} text="+$1,000,000" y={1100} />
     </AbsoluteFill>
@@ -67,7 +68,7 @@ const Rich: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={760} y={985} look={YOU} mood="smug" t={t} p={pose("point", { turn: 0.5 })} lookX={0.7} seed={1} />
         </Kitchen>
       </VFrame>
-      <Tag t={t} at={S(7) + 0.4} x={540} y={1300} text="RENT: 4 YEARS PAID" />
+      <Label t={t} at={S(7) + 0.4} x={540} y={1300} text="RENT: 4 YEARS PAID" />
     </AbsoluteFill>
   );
   if (t < S(11) - 0.15) {
@@ -77,11 +78,11 @@ const Rich: React.FC<ShotProps> = ({ t, t1 }) => {
         <VFrame t={t} cam={cuts(t, [[0, C(960, 600, 1.45), C(960, 600, 1.6)], [S(10) - 0.1, C(760, 520, 2.6), C(760, 510, 2.9)]], t1)} filter="saturate(1.1)">
           <Street t={t} light="green">
             <Car x={1150 + drive * 900} y={985} t={drive} />
-            {drive === 0 && <Tag t={t} at={S(9) + 0.3} x={1150} y={720} text="THEO'S DREAM CAR" bg="#FFB37A" />}
             <Person x={760} y={985} look={THEO} mood={t < S(10) ? "shocked" : "cry"} t={t} p={pose(t < S(10) ? "holdBoth" : "hug", { turn: 0.5 })} lookX={0.7} {...say(t, "THEO")} seed={2} tear={t >= S(10)} />
             <Person x={560} y={985} look={YOU} mood="laugh" t={t} p={pose("cheer", { turn: 0.5 })} lookX={0.7} seed={1} />
           </Street>
         </VFrame>
+        {drive === 0 && <Label t={t} at={S(9) + 0.3} y={1300} text="THEO'S DREAM CAR" bg="#FFB37A" />}
       </AbsoluteFill>
     );
   }
@@ -99,19 +100,20 @@ const Rich: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // 12-16: a week later, the man at Ava's locker. "Easy. Him." The vote rides the last shot.
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1300, 560, 1.6), C(1300, 550, 1.75)], [S(13) - 0.1, C(1180, 500, 2.8)], [S(14) - 0.1, C(1440, 500, 3.0), C(1440, 490, 3.3)], [S(15) - 0.1, C(620, 520, 3.0), C(620, 510, 3.3)], [S(16) - 0.1, C(1050, 580, 1.5), C(1050, 570, 1.6)]], t1);
+  const fin = t >= S(16) - 0.1; // the last shot: you have walked over to her
+  const cam = cuts(t, [[0, C(1300, 560, 1.6), C(1300, 550, 1.75)], [S(13) - 0.1, C(1180, 500, 2.8)], [S(14) - 0.1, C(1560, 500, 3.0), C(1560, 490, 3.3)], [S(15) - 0.1, C(620, 520, 3.0), C(620, 510, 3.3)], [S(16) - 0.1, C(1000, 580, 1.5), C(1000, 570, 1.6)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)" tint="#FFB3C8" tintO={t >= S(14) ? 0.14 : 0}>
         <Hallway t={t}>
-          <Person x={1440} y={985} look={AVA} mood={t < S(14) ? "neutral" : "love"} t={t} p={pose(t < S(14) ? "stand" : "point", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} />
-          <Person x={1180} y={985} look={HOST} mood={t < S(14) ? "smug" : "shocked"} t={t} p={pose("hold", { turn: 0.5 })} lookX={0.7} {...say(t, "MAN")} seed={9} hold={<Briefcase />} />
-          <Person x={620} y={985} look={YOU} mood={t < S(14) ? "worried" : t < S(16) ? "shocked" : "love"} t={t} p={pose({ turn: 0.5 })} lookX={0.7} seed={1} />
-          {t >= F(14, 0.4) && [0, 1, 2].map((i) => <path key={i} transform={`translate(${1300 + Math.sin(t * 2 + i * 2) * 140} ${560 - ((t * 60 + i * 70) % 210)}) scale(1.4)`} d="M 0 8 C -14 -4 -8 -16 0 -9 C 8 -16 14 -4 0 8 Z" fill="#FF6B9A" opacity={0.85} />)}
+          <Person x={fin ? 1120 : 1560} y={985} look={AVA} mood={t < S(14) ? "neutral" : "love"} t={t} p={pose(t < S(14) ? "stand" : "point", { turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} />
+          {!fin && <Person x={1180} y={985} look={HOST} mood={t < S(14) ? "smug" : "shocked"} t={t} p={pose("hold", { turn: 0.5 })} lookX={0.7} {...say(t, "MAN")} seed={9} hold={<Briefcase />} />}
+          <Person x={fin ? 880 : 620} y={985} look={YOU} mood={t < S(14) ? "worried" : t < S(16) ? "shocked" : "love"} t={t} p={pose({ turn: 0.5 })} lookX={0.7} seed={1} />
+          {t >= F(14, 0.4) && [0, 1, 2].map((i) => <path key={i} transform={`translate(${(fin ? 1000 : 1440) + Math.sin(t * 2 + i * 2) * 140} ${560 - ((t * 60 + i * 70) % 210)}) scale(1.4)`} d="M 0 8 C -14 -4 -8 -16 0 -9 C 8 -16 14 -4 0 8 Z" fill="#FF6B9A" opacity={0.85} />)}
         </Hallway>
       </VFrame>
-      {t >= S(14) && t < S(15) && <BigWord t={t} at={F(14, 0.5)} text="SHE SAID NO" c="#FFB3C8" top={1150} size={110} />}
-      {t >= S(15) && t < S(16) && <BigWord t={t} at={F(15, 0.5)} text="FOR YOU" c="#FFB3C8" top={1150} size={130} />}
+      {t >= S(14) && t < S(15) && <BigWord t={t} at={F(14, 0.5)} text="SHE SAID NO" c="#FFB3C8" top={420} size={110} />}
+      {t >= S(15) && t < S(16) && <BigWord t={t} at={F(15, 0.5)} text="FOR YOU" c="#FFB3C8" top={420} size={130} />}
       <Vote t={t} at={S(16) - 0.1} a={["THE MONEY", "$1,000,000"]} b={["MY CRUSH", "$0"]} ca="#6BFFA6" cb="#FFB3C8" />
       <Follow t={t} at={S(16) + 0.3} />
     </AbsoluteFill>

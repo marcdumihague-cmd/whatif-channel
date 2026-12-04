@@ -35,7 +35,7 @@ export const Vote: React.FC<{ t: number; at: number; a: [string, string?]; b: [s
 );
 // a small "+ Follow" pill near the bottom-right: the follow nudge, there without stealing the picture
 export const Follow: React.FC<{ t: number; at: number; text?: string }> = ({ t, at, text = "+ Follow for more" }) => t < at ? null : (
-  <div style={{ position: "absolute", right: 40, bottom: 250, padding: "12px 26px", borderRadius: 40, background: "#3B7BE0", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", transform: `scale(${Math.min(1, pop(t, at))})` }}>{text}</div>
+  <div style={{ position: "absolute", right: 40, top: 610, padding: "12px 26px", borderRadius: 40, background: "#3B7BE0", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", transform: `scale(${Math.min(1, pop(t, at))})` }}>{text}</div>
 );
 // the frame-1 text hook: two lines in a box, gone by `until`
 export const HookCard: React.FC<{ t: number; l1: string; l2: string; until?: number; c?: string; top?: number }> = ({ t, l1, l2, until = 3, c = "#6BFFA6", top = 300 }) => t > until ? null : (
@@ -60,4 +60,10 @@ export const PhoneCard: React.FC<{ t: number; at: number; until?: number; title:
 // one chat bubble for PhoneCard: me = right/blue, them = left/grey
 export const Bubble: React.FC<{ t: number; at: number; me?: boolean; children: React.ReactNode }> = ({ t, at, me, children }) => t < at ? null : (
   <div style={{ alignSelf: me ? "flex-end" : "flex-start", maxWidth: "82%", padding: "18px 26px", borderRadius: 34, background: me ? "#2F7BF6" : "#E2E6F0", color: me ? "#FFFFFF" : "#0B0E1A", fontWeight: 800, fontSize: 42, lineHeight: 1.15, transform: `scale(${Math.min(1, pop(t, at))})`, transformOrigin: me ? "100% 50%" : "0% 50%" }}>{children}</div>
+);
+// a screen-space label (the world-space Tag doesn't render outside VFrame): same props as Tag, y = screen top
+export const Label: React.FC<{ t: number; at: number; until?: number; x?: number; y: number; text: string; bg?: string }> = ({ t, at, until = 1e9, y, text, bg = "#FFE14A" }) => t < at || t > until ? null : (
+  <div style={{ position: "absolute", top: y, left: 0, right: 0, textAlign: "center", transform: `scale(${Math.min(1, pop(t, at))}) rotate(-2deg)` }}>
+    <span style={{ display: "inline-block", padding: "12px 30px", borderRadius: 18, background: bg, border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 52, color: "#0B0E1A" }}>{text}</span>
+  </div>
 );
