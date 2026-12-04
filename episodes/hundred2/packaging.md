@@ -1,7 +1,7 @@
 # Packaging: $100 to $10,000 by Prom (Part 2)
 
 Part 2 of the $100 series (misterwhatif; the user posts it). The comments voted: roulette, everything on red.
-File: `video/out/hundred2.mp4` (1080x1920). Re-render: `Hundred2`. Plan + vote log: `youtube/crush-series.md`.
+File: `video/out/hundred2.mp4` (1080x1920, v2: 76.8 s). v2 (user 2026-12-04: v1, 44 s, was stale and lost new viewers): stake first, a 4-line catch-up over action (the bet, win car / lose fired, $100 -> $757, the vote), the walk into Max's party, a longer spin with earshot foley (ball, chips, crowd). Re-render: `Hundred2`. Plan + vote log: `youtube/crush-series.md`.
 
 Research reused (not re-run): `research/series-hundred-2026-12-02.md` (numbered "(Part N)" series group together;
 "$X to $Y" money titles 0.5-5M), `research/hashtags-crush-stories-2026-12-04.md` (hashtags the winners use),
