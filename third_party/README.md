@@ -20,3 +20,9 @@ Graphify's Python tool is not included either: the skill installs it on first us
 Caveman's other 19 skills, its hooks (always-on mode, mode tracking), CLI, proxy and `caveman-compress` are
 not included: only the reply-style skill and its two aliases (`/caveman ultra`, `/caveman wenyan`).
 Full install: `/plugin marketplace add JuliusBrussee/caveman` then `/plugin install caveman@caveman`.
+
+## earshot (installed by `scripts/setup.sh`, not vendored)
+
+- Source: https://github.com/Leonxlnx/earshot, commit `7a7f7c5c70d4a763a1eca4b3666af7c77e313f97` (reviewed 2026-12-04, read-only, nothing unsafe found).
+- Licence: MIT. Sounds are rendered by code; its recorded sources are public domain and credited upstream.
+- Use: `.venv-qwen/bin/earshot make "<sound>" -o file.wav`. Low-pass bright sounds (clicks, splashes) before mixing: the no-high-pitch rule.
