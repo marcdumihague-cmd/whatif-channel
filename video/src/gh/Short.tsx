@@ -33,7 +33,7 @@ const Mask: React.FC = () => (
 );
 const MaskHeld: React.FC = () => <g transform="translate(0 -40) scale(0.55)"><Mask /></g>;
 const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
-  <div style={{ position: "absolute", top: 225, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
+  <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
 );
 // GHOST's video, as it looks on a phone (an inline SVG thumbnail)
 const GhostVideo: React.FC<{ title: string }> = ({ title }) => (
@@ -49,7 +49,7 @@ const GhostVideo: React.FC<{ title: string }> = ({ title }) => (
 
 // 0-3: cafeteria. Zoe sends you away, watches GHOST; you are GHOST, holding a tray
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 600, 1.5), C(960, 590, 1.62)], [S(1) - 0.1, C(1080, 560, 2.6)], [S(3) - 0.1, C(760, 520, 2.6), C(760, 510, 2.9)]], t1);
+  const cam = cuts(t, [[0, C(960, 680, 1.5), C(960, 670, 1.62)], [S(1) - 0.1, C(1080, 560, 2.6)], [S(3) - 0.1, C(760, 520, 2.6), C(760, 510, 2.9)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)" tint="#FFC27A" tintO={0.1}>
@@ -60,7 +60,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={760} y={985} look={ME} mood={at<Mood>(t, [[0, "sad"], [S(3), "smug"]])} t={t} p={pose("holdBoth", { turn: 0.5 })} lookX={0.7} seed={1} hold={<g transform="translate(-60 -40)"><rect x={-90} y={-14} width={180} height={18} rx={6} fill="#C9CED8" stroke="#0B0E1A" strokeWidth={3} /><circle cx={-30} cy={-24} r={18} fill="#E8B04A" /><rect x={20} y={-40} width={30} height={30} rx={4} fill="#D9434F" /></g>} />
         </Cafeteria>
       </VFrame>
-      <HookCard t={t} l1="MY CRUSH IS MY" l2="BIGGEST FAN" c="#F27BA8" until={S(1) - 0.1} top={330} />
+      <HookCard t={t} l1="MY CRUSH IS MY" l2="BIGGEST FAN" c="#F27BA8" until={S(1) - 0.1} top={390} />
       <Part t={t} />
       {t >= F(1, 0.4) && t < S(3) - 0.1 && <PhoneCard t={t} at={F(1, 0.4)} title="YouTube" top={480}><GhostVideo title="I Spent $10,000 in 10 Minutes" /></PhoneCard>}
       <Label t={t} at={S(3) + 0.3} y={1250} text="HE IS GHOST" bg="#F4F6FA" />
@@ -157,5 +157,5 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, night: Night, school: School, jace: Jace, twist: Twist, end: Twist };
 export const Short: React.FC = () => (
   <VShell titles={{ night: "EVERY NIGHT", school: "NEXT DAY", jace: "THEN..." }} timeline={TL} name="ghost1" shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", DEV: "#8EE59B", MOM: "#FF9DB0" }} bg="#1E2A4A"
-    hud={(t) => <TopCounter t={t} label="GHOST · SUBSCRIBERS" value={subs(t)} moving={false} />} />
+    hud={(t) => <TopCounter t={t} label="GHOST · SUBSCRIBERS" value={subs(t)} moving={false} unit="" />} />
 );
