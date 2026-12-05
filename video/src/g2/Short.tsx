@@ -20,6 +20,31 @@ import { ME, ZOE, JACE, DEV, Mask, MaskHeld } from "../gh/Short";
 
 // yt = the YouTube cut: no comment vote (votes live on Instagram)
 // hook = the first card (the trial-reel variant tests a stranger-first hook)
+// your house at night: lawn, porch light, the front door (opens for Mom)
+export const Lawn: React.FC<{ t: number; door: number; children?: React.ReactNode }> = ({ t, door, children }) => (
+  <>
+    <Layer d={0.4} blur={1.4}>
+      <Grad id="lawnSky" x={-200} y={0} w={2320} h={1000} from="#0B1030" to="#2D3470" />
+      <circle cx={1500} cy={260} r={60} fill="#F4F0D8" /><Bloom x={1500} y={260} r={260} color="#C9D4FF" o={0.4} />
+      {[...Array(30)].map((_, i) => <circle key={i} cx={rnd(i) * 2100 - 100} cy={rnd(i + 50) * 420} r={2 + rnd(i + 9) * 2} fill="#FFFFFF" opacity={0.5 + 0.5 * Math.sin(t * 2 + i)} />)}
+      {[-100, 260, 1560, 1820].map((x, i) => <g key={x}><rect x={x} y={560} width={300} height={260} fill="#1E2450" /><polygon points={`${x - 20},560 ${x + 150},440 ${x + 320},560`} fill="#171C40" /><rect x={x + 110} y={620} width={70} height={60} fill="#FFD98A" opacity={i % 2 ? 0.8 : 0.25} /></g>)}
+      <rect x={-200} y={800} width={2320} height={200} fill="#1C3A2A" />
+    </Layer>
+    <Layer>
+      <rect x={-200} y={900} width={2320} height={200} fill="#2E5A3E" />
+      <polygon points="560,470 960,250 1360,470" fill="#5A3A3A" stroke="#0B0E1A" strokeWidth={6} />
+      <rect x={600} y={470} width={720} height={515} fill="#8A9AC8" stroke="#0B0E1A" strokeWidth={6} />
+      {[680, 1120].map((x) => <g key={x}><rect x={x} y={560} width={120} height={110} fill="#FFD98A" stroke="#0B0E1A" strokeWidth={6} /><line x1={x + 60} y1={560} x2={x + 60} y2={670} stroke="#0B0E1A" strokeWidth={4} /></g>)}
+      <rect x={890} y={700} width={140} height={285} fill="#2A1E18" />
+      <rect x={890} y={700} width={140 * (1 - door * 0.85)} height={285} fill="#C8343F" stroke="#0B0E1A" strokeWidth={6} />
+      <circle cx={1060} cy={690} r={14} fill="#FFE6A0" /><Bloom x={1060} y={690} r={200} color="#FFD98A" o={0.6} />
+      <rect x={900} y={985} width={120} height={120} fill="#B8B2A8" />
+      {children}
+    </Layer>
+    <Layer d={1.25} blur={4}><Dust t={t} n={8} o={0.25} color="#C9D4FF" /></Layer>
+  </>
+);
+
 const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I SHOWED", "MY FACE"]) => {
 const { S, E, F, say } = lines(TL, lp);
 // subscribers: 4.03M creeping up, +1M during the viral lines, then still climbing
@@ -161,30 +186,6 @@ const Viral: React.FC<ShotProps> = ({ t, t1 }) => {
   );
 };
 
-// your house at night: lawn, porch light, the front door (opens for Mom)
-export const Lawn: React.FC<{ t: number; door: number; children?: React.ReactNode }> = ({ t, door, children }) => (
-  <>
-    <Layer d={0.4} blur={1.4}>
-      <Grad id="lawnSky" x={-200} y={0} w={2320} h={1000} from="#0B1030" to="#2D3470" />
-      <circle cx={1500} cy={260} r={60} fill="#F4F0D8" /><Bloom x={1500} y={260} r={260} color="#C9D4FF" o={0.4} />
-      {[...Array(30)].map((_, i) => <circle key={i} cx={rnd(i) * 2100 - 100} cy={rnd(i + 50) * 420} r={2 + rnd(i + 9) * 2} fill="#FFFFFF" opacity={0.5 + 0.5 * Math.sin(t * 2 + i)} />)}
-      {[-100, 260, 1560, 1820].map((x, i) => <g key={x}><rect x={x} y={560} width={300} height={260} fill="#1E2450" /><polygon points={`${x - 20},560 ${x + 150},440 ${x + 320},560`} fill="#171C40" /><rect x={x + 110} y={620} width={70} height={60} fill="#FFD98A" opacity={i % 2 ? 0.8 : 0.25} /></g>)}
-      <rect x={-200} y={800} width={2320} height={200} fill="#1C3A2A" />
-    </Layer>
-    <Layer>
-      <rect x={-200} y={900} width={2320} height={200} fill="#2E5A3E" />
-      <polygon points="560,470 960,250 1360,470" fill="#5A3A3A" stroke="#0B0E1A" strokeWidth={6} />
-      <rect x={600} y={470} width={720} height={515} fill="#8A9AC8" stroke="#0B0E1A" strokeWidth={6} />
-      {[680, 1120].map((x) => <g key={x}><rect x={x} y={560} width={120} height={110} fill="#FFD98A" stroke="#0B0E1A" strokeWidth={6} /><line x1={x + 60} y1={560} x2={x + 60} y2={670} stroke="#0B0E1A" strokeWidth={4} /></g>)}
-      <rect x={890} y={700} width={140} height={285} fill="#2A1E18" />
-      <rect x={890} y={700} width={140 * (1 - door * 0.85)} height={285} fill="#C8343F" stroke="#0B0E1A" strokeWidth={6} />
-      <circle cx={1060} cy={690} r={14} fill="#FFE6A0" /><Bloom x={1060} y={690} r={200} color="#FFD98A" o={0.6} />
-      <rect x={900} y={985} width={120} height={120} fill="#B8B2A8" />
-      {children}
-    </Layer>
-    <Layer d={1.25} blur={4}><Dust t={t} n={8} o={0.25} color="#C9D4FF" /></Layer>
-  </>
-);
 const Sign: React.FC<{ text: string; c: string; flip?: boolean }> = ({ text, c, flip }) => (
   <g transform="translate(0 -60) rotate(-6)"><line x1={0} y1={0} x2={0} y2={70} stroke="#6B4A2E" strokeWidth={8} /><rect x={-80} y={-70} width={160} height={70} rx={8} fill={c} stroke="#0B0E1A" strokeWidth={4} /><text x={0} y={-24} transform={flip ? "scale(-1 1)" : undefined} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#0B0E1A">{text}</text></g>
 );

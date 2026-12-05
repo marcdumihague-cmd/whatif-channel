@@ -119,12 +119,12 @@ const Move: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.15)">
         <Mansion t={t} burned={0}>
-          <rect x={1250} y={860} width={520} height={140} rx={70} fill="#4FC3F7" stroke="#FFFFFF" strokeWidth={10} />
+          <rect x={1040} y={890} width={420} height={120} rx={60} fill="#4FC3F7" stroke="#FFFFFF" strokeWidth={10} />
           <Person x={980} y={985} look={MOM} mood={t < S(9) ? "shocked" : "cry"} t={t} p={pose(t < S(9) ? "holdBoth" : "hug", { turn: -0.4 })} flip {...say(t, "MOM")} seed={6} />
           <Person x={820} y={985} look={ME} mood="happy" t={t} p={pose("hips", { turn: 0.4 })} seed={1} />
         </Mansion>
       </VFrame>
-      <PlusMoney t={t} at={S(8) + 0.3} text="PAID IN CASH" y={1430} />
+      <PlusMoney t={t} at={S(8) + 0.3} text="PAID IN CASH" y={760} />
       <Label t={t} at={S(8) + 0.2} until={S(9) - 0.1} y={1250} text="YOUR NEW HOUSE" bg="#6BFFA6" />
     </AbsoluteFill>
   );
@@ -167,14 +167,14 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
       </AbsoluteFill>
     );
   }
-  const cam = cuts(t, [[0, C(1100, 640, 1.3), C(1100, 630, 1.45)], [S(16) - 0.1, C(1260, 520, 2.8), C(1260, 510, 3.1)], [S(17) - 0.1, C(1000, 600, 1.5)]], t1);
+  const cam = cuts(t, [[0, C(960, 640, 1.3), C(960, 630, 1.4)], [S(16) - 0.1, C(1000, 520, 2.8), C(1000, 510, 3.1)], [S(17) - 0.1, C(1000, 600, 1.5)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} tint="#FF9A5A" tintO={0.16}>
         <Mansion t={t} burned={0}>
-          <Truck x={1500} y={1000} />
-          <Person x={1260} y={985} look={JACE} mood="smug" t={t} p={pose(t < S(16) ? "stand" : "point", { turn: -0.5 })} flip {...say(t, "JACE")} seed={9} />
-          <Person x={760} y={985} look={ME} mood={t < S(16) ? "neutral" : "shocked"} t={t} p={pose("stand", { turn: 0.5 })} seed={1} sweat={t >= S(16)} />
+          <Truck x={1180} y={1000} />
+          <Person x={1000} y={985} look={JACE} mood="smug" t={t} p={pose(t < S(16) ? "stand" : "point", { turn: -0.5 })} flip {...say(t, "JACE")} seed={9} />
+          <Person x={720} y={985} look={ME} mood={t < S(16) ? "neutral" : "shocked"} t={t} p={pose("stand", { turn: 0.5 })} seed={1} sweat={t >= S(16)} />
         </Mansion>
       </VFrame>
       {t >= S(17) && <Label t={t} at={S(17) + 0.2} y={1250} text="JACE · NEXT DOOR" bg="#FF8A8A" />}
