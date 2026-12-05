@@ -64,3 +64,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 3. Name the cause in one sentence, write it in `lessons.md`, and change the matching rule here.
 4. Re-run the outlier scan in the niche at least weekly; borrow one new working element per video.
 5. The next video must visibly apply the newest rule.
+6. (from GHOST Part 1, 60K views + 859 follows on a new account, `research/ghost1-why-it-worked-2026-12-05.md`)
+   Series Part 1 ends "The most liked comment decides what happens next", on a dilemma with an obvious 3-word
+   answer; give the viewer a secret by second 5; line 1 is an insult or threat; two escalations in the last 20 s;
+   post 18:30-20:00 UTC; judge a reel at 12-24 h, not 1 h.

@@ -59,3 +59,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
 - `idea-check-2026-12-04-underestimated.md`: the trial long video idea ($1,000 every time someone underestimates you): saturation table.
 - `stats-thoughts-tiktok-2026-12-05.md`: thoughts Short on TikTok at 3 h; the 0:01 cliff mapped to the narrator premise line.
 - `stats-lockedin-2026-12-05.md`: lockedin Reel numbers by age (mall1, bg1).
+- `ghost1-why-it-worked-2026-12-05.md`: why GHOST Part 1 got 60K views and 859 follows on a new account (comment-vote engine, obvious dilemma, dramatic irony), with rules for every channel.
