@@ -24,9 +24,9 @@
  "lines": [
   {
    "scene": "hook",
-   "who": "YOU",
-   "text": "One spin. Win, I get his car. Lose, I lose everything.",
-   "say": "One spin. Win... I get his car. Lose... I lose EVERYTHING.",
+   "who": "MAX",
+   "text": "My car against everything you have, burger boy. One spin.",
+   "say": "My CAR... against everything you have, burger boy. One spin!",
    "hit": true
   },
   {
