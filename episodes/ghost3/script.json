@@ -123,8 +123,7 @@
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "A: let Zoe stay over tonight, with Jace watching. B: pay Jace 100,000 dollars to move away. Vote in the comments.",
-   "say": "A: let Zoe stay over tonight, with Jace watching. B: pay Jace one hundred thousand dollars to move away. Vote in the comments."
+   "text": "A: Zoe stays over. B: pay Jace to leave. Comment A or B, and follow for Part 4."
   }
  ]
 }

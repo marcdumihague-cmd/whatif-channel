@@ -1,5 +1,5 @@
 {
- "duration": 66.581,
+ "duration": 64.561,
  "lines": [
   {
    "scene": "hook",
@@ -31,119 +31,118 @@
    "text": "So you make a choice: buy Mom a new house. Somewhere else.",
    "hit": true,
    "start": 11.06,
-   "end": 14.921
+   "end": 14.928
   },
   {
    "scene": "money",
    "who": "YOU",
    "text": "Mom. Look. This month alone.",
-   "start": 15.221,
-   "end": 17.694
+   "start": 15.228,
+   "end": 17.7
   },
   {
    "scene": "money",
    "who": "MOM",
    "text": "41,000 dollars?! I work two jobs for 3,000!",
    "say": "Forty one thousand dollars?! I work two jobs for three thousand!",
-   "start": 17.873,
-   "end": 22.025
+   "start": 17.88,
+   "end": 22.032
   },
   {
    "scene": "money",
    "who": "NARRATOR",
    "text": "So that night, she quits both.",
    "hit": true,
-   "start": 22.205,
-   "end": 24.237
+   "start": 22.212,
+   "end": 24.244
   },
   {
    "scene": "move",
    "who": "NARRATOR",
    "text": "3 AM. A moving truck. No fans. No Jace. 300 miles away.",
    "say": "Three AM. A moving truck. No fans. No Jace. Three hundred miles away.",
-   "start": 24.537,
-   "end": 30.944
+   "start": 24.544,
+   "end": 30.951
   },
   {
    "scene": "move",
    "who": "NARRATOR",
    "text": "A house with a pool. Paid in cash.",
-   "start": 31.124,
-   "end": 33.432
+   "start": 31.131,
+   "end": 33.439
   },
   {
    "scene": "move",
    "who": "MOM",
    "text": "Baby... this is ours?",
-   "start": 33.612,
-   "end": 35.218
+   "start": 33.619,
+   "end": 35.225
   },
   {
    "scene": "school",
    "who": "NARRATOR",
    "text": "Monday. A new school. Nobody knows your face.",
-   "start": 35.518,
-   "end": 38.641
+   "start": 35.525,
+   "end": 38.648
   },
   {
    "scene": "school",
    "who": "KID",
    "text": "GHOST's face reveal is fake. Real GHOST is way better looking.",
    "say": "Ghost's face reveal is fake. Real Ghost is way better looking.",
-   "start": 38.821,
-   "end": 42.898
+   "start": 38.828,
+   "end": 42.905
   },
   {
    "scene": "school",
    "who": "YOU",
    "text": "Yeah. Way better looking.",
-   "start": 43.078,
-   "end": 45.047
+   "start": 43.085,
+   "end": 45.054
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Then, at lunch, someone sits next to you.",
-   "start": 45.347,
-   "end": 47.424
+   "start": 45.354,
+   "end": 47.431
   },
   {
    "scene": "twist",
    "who": "ZOE",
    "text": "You moved without saying bye? So I transferred.",
    "hit": true,
-   "start": 47.604,
-   "end": 51.003
+   "start": 47.611,
+   "end": 51.009
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "That evening, a second moving truck. Right next door.",
-   "start": 51.183,
-   "end": 54.036
+   "start": 51.189,
+   "end": 54.043
   },
   {
    "scene": "twist",
    "who": "JACE",
    "text": "Hey, neighbor.",
    "hit": true,
-   "start": 54.216,
-   "end": 55.368
+   "start": 54.223,
+   "end": 55.375
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Jace's dad bought the house next to yours.",
-   "start": 55.548,
-   "end": 57.592
+   "start": 55.555,
+   "end": 57.599
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "A: let Zoe stay over tonight, with Jace watching. B: pay Jace 100,000 dollars to move away. Which one would you pick?",
-   "say": "A: let Zoe stay over tonight, with Jace watching. B: pay Jace one hundred thousand dollars to move away. Which one would you pick?",
-   "start": 57.892,
-   "end": 65.381
+   "text": "A: Zoe stays over. B: pay Jace to leave. Which one? Subscribe for Part 4.",
+   "start": 57.899,
+   "end": 63.361
   }
  ]
 }

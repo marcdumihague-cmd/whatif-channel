@@ -193,7 +193,7 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
       </Mansion>
     </VFrame>
     <Vote t={t} at={S(18) + 0.2} a={["ZOE STAYS OVER", "Jace is watching"]} b={["PAY JACE $100K", "to move away"]} top={360} />
-    <Follow t={t} at={F(18, 0.85)} text={yt ? "Subscribe for Part 4" : "+ Follow for Part 4"} top={690} />
+    <Follow t={t} at={F(18, 0.55)} text={yt ? "Subscribe for Part 4" : "+ Follow for Part 4"} top={690} />
   </AbsoluteFill>
 );
 

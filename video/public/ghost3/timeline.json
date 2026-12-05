@@ -1,5 +1,5 @@
 {
- "duration": 65.973,
+ "duration": 64.622,
  "lines": [
   {
    "scene": "hook",
@@ -8,142 +8,141 @@
    "say": "Where does a sixteen year old get two hundred fifty thousand dollars?!",
    "hit": true,
    "start": 0.0,
-   "end": 3.133
+   "end": 3.118
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "From YouTube. You're GHOST. 5 million subscribers.",
    "say": "From YouTube. You're Ghost. Five million subscribers.",
-   "start": 3.313,
-   "end": 7.251
+   "start": 3.298,
+   "end": 7.236
   },
   {
    "scene": "recap",
    "who": "NARRATOR",
    "text": "Jace posted your address. 200 fans on your lawn.",
-   "start": 7.551,
-   "end": 10.901
+   "start": 7.536,
+   "end": 10.88
   },
   {
    "scene": "recap",
    "who": "NARRATOR",
    "text": "You guys voted: buy Mom a new house. Somewhere else.",
    "hit": true,
-   "start": 11.081,
-   "end": 14.581
+   "start": 11.06,
+   "end": 14.56
   },
   {
    "scene": "money",
    "who": "YOU",
    "text": "Mom. Look. This month alone.",
-   "start": 14.881,
-   "end": 17.356
+   "start": 14.86,
+   "end": 17.333
   },
   {
    "scene": "money",
    "who": "MOM",
    "text": "41,000 dollars?! I work two jobs for 3,000!",
    "say": "Forty one thousand dollars?! I work two jobs for three thousand!",
-   "start": 17.536,
-   "end": 21.688
+   "start": 17.513,
+   "end": 21.665
   },
   {
    "scene": "money",
    "who": "NARRATOR",
    "text": "So that night, she quits both.",
    "hit": true,
-   "start": 21.868,
-   "end": 23.897
+   "start": 21.845,
+   "end": 23.877
   },
   {
    "scene": "move",
    "who": "NARRATOR",
    "text": "3 AM. A moving truck. No fans. No Jace. 300 miles away.",
    "say": "Three AM. A moving truck. No fans. No Jace. Three hundred miles away.",
-   "start": 24.197,
-   "end": 30.604
+   "start": 24.177,
+   "end": 30.583
   },
   {
    "scene": "move",
    "who": "NARRATOR",
    "text": "A house with a pool. Paid in cash.",
-   "start": 30.784,
-   "end": 33.111
+   "start": 30.763,
+   "end": 33.072
   },
   {
    "scene": "move",
    "who": "MOM",
    "text": "Baby... this is ours?",
-   "start": 33.291,
-   "end": 34.901
+   "start": 33.252,
+   "end": 34.858
   },
   {
    "scene": "school",
    "who": "NARRATOR",
    "text": "Monday. A new school. Nobody knows your face.",
-   "start": 35.201,
-   "end": 38.319
+   "start": 35.158,
+   "end": 38.28
   },
   {
    "scene": "school",
    "who": "KID",
    "text": "GHOST's face reveal is fake. Real GHOST is way better looking.",
    "say": "Ghost's face reveal is fake. Real Ghost is way better looking.",
-   "start": 38.499,
-   "end": 42.576
+   "start": 38.46,
+   "end": 42.538
   },
   {
    "scene": "school",
    "who": "YOU",
    "text": "Yeah. Way better looking.",
-   "start": 42.756,
-   "end": 44.729
+   "start": 42.718,
+   "end": 44.687
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Then, at lunch, someone sits next to you.",
-   "start": 45.029,
-   "end": 47.141
+   "start": 44.987,
+   "end": 47.063
   },
   {
    "scene": "twist",
    "who": "ZOE",
    "text": "You moved without saying bye? So I transferred.",
    "hit": true,
-   "start": 47.321,
-   "end": 50.74
+   "start": 47.243,
+   "end": 50.642
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "That evening, a second moving truck. Right next door.",
-   "start": 50.92,
-   "end": 53.773
+   "start": 50.822,
+   "end": 53.675
   },
   {
    "scene": "twist",
    "who": "JACE",
    "text": "Hey, neighbor.",
    "hit": true,
-   "start": 53.953,
-   "end": 55.118
+   "start": 53.855,
+   "end": 55.007
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Jace's dad bought the house next to yours.",
-   "start": 55.298,
-   "end": 57.34
+   "start": 55.187,
+   "end": 57.231
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "A: let Zoe stay over tonight, with Jace watching. B: pay Jace 100,000 dollars to move away. Vote in the comments.",
-   "say": "A: let Zoe stay over tonight, with Jace watching. B: pay Jace one hundred thousand dollars to move away. Vote in the comments.",
-   "start": 57.64,
-   "end": 64.773
+   "text": "A: Zoe stays over. B: pay Jace to leave. Comment A or B, and follow for Part 4.",
+   "start": 57.531,
+   "end": 63.422
   }
  ]
 }
