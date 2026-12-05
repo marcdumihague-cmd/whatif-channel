@@ -40,3 +40,7 @@ Description:
 > #shorts #animation #crush
 
 Tags: my crush doesn't know it's me, secret youtuber, face reveal, crush story, animated story, pov, part 3
+
+## Ending length (user rule 2026-12-05)
+Voice line cut to "A: Zoe stays over. B: pay Jace to leave. Comment A or B, and follow for Part 4." (5.9 s; was 8.3 s;
+Part 2's was 12.1 s). YouTube: "...Which one? Subscribe for Part 4." The details stay on the vote boxes. Video 64.6 s.
