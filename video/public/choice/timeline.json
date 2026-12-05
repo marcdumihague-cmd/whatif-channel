@@ -1,5 +1,5 @@
 {
- "duration": 45.589,
+ "duration": 41.971,
  "lines": [
   {
    "scene": "hook",
@@ -125,7 +125,7 @@
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "Would you take the money, or your crush? Comment A or B.",
+   "text": "",
    "start": 40.671,
    "end": 44.389
   }

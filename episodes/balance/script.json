@@ -91,11 +91,6 @@
    "scene": "twist",
    "who": "AVA",
    "text": "I needed an excuse to talk to you."
-  },
-  {
-   "scene": "end",
-   "who": "NARRATOR",
-   "text": "Would you be mad, or flattered? Comment A or B."
   }
  ]
 }

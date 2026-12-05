@@ -1,5 +1,5 @@
 {
- "duration": 40.668,
+ "duration": 36.901,
  "lines": [
   {
    "scene": "hook",
@@ -98,7 +98,7 @@
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "Keep going for the money, or stop now? Comment A or B.",
+   "text": "",
    "start": 35.601,
    "end": 39.468
   }

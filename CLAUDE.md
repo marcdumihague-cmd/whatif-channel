@@ -152,6 +152,10 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   first, and skip anything already there (at most a one-line "confirmed again" with the new numbers). At the start of each task, pull and re-read
   `youtube/lessons.md` and `youtube/playbook.md`, and apply what the other channels learned.
 - Only the session that owns lockedin.animatedstories posts there (never two sessions posting).
+- **Account roles (user, 2026-12-05):** misterwhatif and the GHOST account post SERIES ONLY. lockedin.animatedstories is
+  the ONLY account for standalone Shorts: every standalone (including `choice`, `cringe`, `balance`, made by session 3) is
+  posted on lockedin's Instagram first by session 1; the user then posts the ones that do well to TikTok and YouTube.
+  Sessions 2 and 3 never post a standalone to Instagram.
 - **Lanes decided (user, 2026-12-04):**
   - **Session 1** (the original session, environment `whatif-channel`) = lockedin.animatedstories (Claude posts, token
     saved on `whatif-channel`). **Standalone Reels only from 2026-12-05 (user rule)**: no more series there (Locked In and
