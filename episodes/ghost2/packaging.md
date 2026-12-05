@@ -44,3 +44,14 @@ HOUSE", a hook that works for strangers who never saw Part 1). A/B test (user's 
 > My crush thought the captain was GHOST. Then I took the mask off. Part 1 is on my page.
 > Which one? A or B, the most liked decides Part 3 👇 Follow so you don't miss Part 3 🔥
 > #animation #crush #storytime #whatif #lovestory
+
+## Test plan (user, 2026-12-05: "post the ones that do the best")
+Three trial reels (non-followers only), all the same story:
+| Trial | Opening card | Ending | Link |
+|---|---|---|---|
+| A | I SHOWED MY FACE | old: tell Mom / hide at Zoe's | https://www.instagram.com/reel/DgkD5EMOPFQ/ |
+| B | 200 FANS AT MY HOUSE | old | https://www.instagram.com/reel/DgkDmPWRVBn/ |
+| C | I SHOWED MY FACE | new: go live on the lawn / buy Mom a new house somewhere else | https://www.instagram.com/reel/DgkLB8qBlZw/ |
+Opening = A vs B (views, watch time). Ending = A vs C (comments per reach). ~19:30 UTC the best opening + best
+ending goes to followers (graduate the matching trial, or a normal post for B-opening + new ending).
+

@@ -12,3 +12,4 @@
 | 2026-12-05 09:38 (13.5 h) | ghost1 | 60,050 | 39,540 | 1,883 | 191 | 414 | 140 | 33.8 s of 50 s | 859 |
 | 2026-12-05 | ghost2-trialB | 17961691731266479 | https://www.instagram.com/reel/DgkDmPWRVBn/ |
 | 2026-12-05 | ghost2-trialA | 18421694662083775 | https://www.instagram.com/reel/DgkD5EMOPFQ/ |
+| 2026-12-05 | ghost2-trialC | 18121268288002140 | https://www.instagram.com/reel/DgkLB8qBlZw/ |
