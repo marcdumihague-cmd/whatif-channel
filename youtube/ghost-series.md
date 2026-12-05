@@ -23,8 +23,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 
 ## Rules for every part (on top of the playbook)
 - Frame 1: the payoff image + "PART N" badge + a 3-5 word text hook on a solid box.
-- Part 1 ends "The most liked comment decides what happens next" (no options). Part 2 names the top commenter
-  ("@jakemurphyyea said it, and over 1,000 of you agreed"). **From Part 2's vote on, ALL comments decide (user,
+- Part 1 ends "The most liked comment decides what happens next" (no options). **From Part 2's vote on, ALL comments decide (user,
   2026-12-05):** "Comment A or B", count every A and B comment, most votes wins (not the top comment). Part 2+: "You guys voted for ___"
   early, a ~4-line catch-up over action, two tempting risky options, "Vote in the comments".
 - Follow nudge: "+ Follow for Part N+1" pill near the end question; caption line "Follow so you don't miss Part N+1".

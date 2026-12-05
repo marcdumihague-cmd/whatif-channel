@@ -52,9 +52,8 @@
   {
    "scene": "recap",
    "who": "NARRATOR",
-   "text": "@jakemurphyyea said it, and over 1,000 of you agreed: show your face.",
-   "hit": true,
-   "say": "Jake Murphy yay said it, and over one thousand of you agreed: show your face."
+   "text": "You guys voted: show your face.",
+   "hit": true
   },
   {
    "scene": "reveal",
@@ -120,8 +119,8 @@
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "A: go live on the lawn, in front of 5 million people. Mom too. B: spend 250,000 dollars and buy Mom a new house, somewhere else. Tonight. Comment A or B.",
-   "say": "A: go live on the lawn, in front of 5 million people. Mom too. B: spend two hundred fifty thousand dollars and buy Mom a new house, somewhere else. Tonight. Comment A or B."
+   "text": "A: go live on the lawn, in front of 5 million people. Mom too. B: spend 250,000 dollars and buy Mom a new house, somewhere else. Tonight. Vote in the comments.",
+   "say": "A: go live on the lawn, in front of 5 million people. Mom too. B: spend two hundred fifty thousand dollars and buy Mom a new house, somewhere else. Tonight. Vote in the comments."
   }
  ]
 }

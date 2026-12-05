@@ -18,7 +18,7 @@ B: spend $250,000 and buy Mom a new house somewhere else, tonight (the user's op
 ```
 My crush found out I'm her favorite YouTuber 👻 Part 2
 You voted: show my face. So I did. Then 200 fans showed up at my house...
-Which one? Comment A or B, most votes decides Part 3 👇 Follow so you don't miss Part 3 🔥
+Which one? A or B, the most liked decides Part 3 👇 Follow so you don't miss Part 3 🔥
 #animation #crush #storytime #whatif #lovestory
 ```
 Cover: the first frame (PART 2 + "I SHOWED MY FACE", Jace in the mask, Zoe, you).
@@ -42,7 +42,7 @@ HOUSE", a hook that works for strangers who never saw Part 1). A/B test (user's 
 `TRIAL=MANUAL` trial reels 2026-12-05 ~09:55 UTC; the winner gets "Share to profile" (or a normal post) at ~19:30 UTC. Caption (caption.py READY):
 > 200 fans showed up at my house... because I showed my face 👻 Part 2
 > My crush thought the captain was GHOST. Then I took the mask off. Part 1 is on my page.
-> Which one? Comment A or B, most votes decides Part 3 👇 Follow so you don't miss Part 3 🔥
+> Which one? A or B, the most liked decides Part 3 👇 Follow so you don't miss Part 3 🔥
 > #animation #crush #storytime #whatif #lovestory
 
 ## Test plan (user, 2026-12-05: "post the ones that do the best")
