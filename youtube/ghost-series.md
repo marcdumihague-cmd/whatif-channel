@@ -54,6 +54,8 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 door while you're masked (near miss) · 20 s rent: release · 25 s "$38,214" (specific number) · 28 s Zoe "I'm marrying
 him" · 32 s Jace in YOUR mask · 35 s "I'm GHOST" · 41-44 s the threat (biggest peak) · 48 s the open question.
 
+**Short endings (user rule, 2026-12-05):** the voice says the 2 options in a few words each, then "follow for Part N", and the video ends (~5 s, 20 words max). Details only on the vote boxes. Part 2's 12 s ending was too long.
+
 **Vote options (user rule, 2026-12-05):** both options must lead to more parts; neither may end the story early. Test each with "if this wins, what are the next 2-3 parts?". Only the last 1-2 parts may offer an ending.
 - **Option rule (user, 2026-12-05):** an option must be something people WANT to type: a flex, a payback or a bold move ("show ur face" got 1,174 likes). Defensive options (hide, explain, wait) get few comments. Both options keep the stakes high and open a new problem.
 - **Option comments (user, 2026-12-05):** right after posting a part with options, Claude posts the two comments "A: ..." and "B: ..." itself (API; it can't pin them).
