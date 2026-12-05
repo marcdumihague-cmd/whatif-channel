@@ -1,0 +1,126 @@
+{
+ "duration": 43.765,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "ZARA",
+   "text": "500 dollars a day. You're my fake boyfriend.",
+   "say": "Five hundred dollars a day. You're my FAKE boyfriend.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.13
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Do I get a contract?",
+   "start": 3.31,
+   "end": 4.405
+  },
+  {
+   "scene": "hook",
+   "who": "ZARA",
+   "text": "Just act obsessed with me. Easy, right?",
+   "start": 4.585,
+   "end": 7.863
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Very easy. You've liked her since 7th grade.",
+   "say": "Very easy. You've liked her since seventh grade.",
+   "start": 8.043,
+   "end": 11.109
+  },
+  {
+   "scene": "ex",
+   "who": "ZARA",
+   "text": "That's my ex. Hold my hand. He's looking.",
+   "start": 11.409,
+   "end": 14.833
+  },
+  {
+   "scene": "ex",
+   "who": "TYLER",
+   "text": "You? Dating HIM?",
+   "say": "You? Dating HIM?!",
+   "start": 15.013,
+   "end": 17.838
+  },
+  {
+   "scene": "ex",
+   "who": "YOU",
+   "text": "Yeah. She's kind of obsessed with me.",
+   "start": 18.018,
+   "end": 19.951
+  },
+  {
+   "scene": "ex",
+   "who": "ZARA",
+   "text": "Okay, that was actually funny.",
+   "start": 20.131,
+   "end": 22.685
+  },
+  {
+   "scene": "ex",
+   "who": "NARRATOR",
+   "text": "By Friday: 2,500 dollars.",
+   "say": "By Friday: two thousand five hundred dollars.",
+   "start": 22.865,
+   "end": 25.127
+  },
+  {
+   "scene": "home",
+   "who": "MOM",
+   "text": "You paid the electric bill? With WHAT?!",
+   "say": "You paid the electric bill? With WHAT?!",
+   "start": 25.427,
+   "end": 28.132
+  },
+  {
+   "scene": "home",
+   "who": "YOU",
+   "text": "I have a job now. Kind of.",
+   "start": 28.312,
+   "end": 29.99
+  },
+  {
+   "scene": "offer",
+   "who": "TYLER",
+   "text": "5,000 dollars. Dump her. Tonight.",
+   "say": "Five thousand dollars. Dump her. TONIGHT.",
+   "hit": true,
+   "start": 30.29,
+   "end": 33.785
+  },
+  {
+   "scene": "offer",
+   "who": "YOU",
+   "text": "That's... a lot of money.",
+   "start": 33.965,
+   "end": 35.416
+  },
+  {
+   "scene": "twist",
+   "who": "ZARA",
+   "text": "Friday's over. You can stop pretending now.",
+   "start": 35.716,
+   "end": 38.349
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Right. Yeah. Pretending.",
+   "start": 38.529,
+   "end": 40.194
+  },
+  {
+   "scene": "twist",
+   "who": "ZARA",
+   "text": "Good. Because I wasn't.",
+   "hit": true,
+   "start": 40.374,
+   "end": 42.565
+  }
+ ]
+}

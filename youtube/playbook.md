@@ -44,7 +44,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] No camera shake (user 2026-12-03). No emoji in on-screen text. No 4 people lined up: reveal them.
 - [ ] Background people move and change expression; nobody frozen with an open mouth.
 - [ ] Big words only for the hook, money and stakes; never over a face (top ~420 or a free area).
-- [ ] No end card: the vote rides the last story shot; a small "+ Follow" pill near the vote (never over captions).
+- [ ] No end card and no spoken outro question after the payoff (laugh: -25 points on YouTube at the outro line): the vote rides the last story shot; a small "+ Follow" pill near the vote (never over captions).
 - [ ] Title cards at scene changes; hype kit (swoosh, riser, hit).
 
 ## D. Sound

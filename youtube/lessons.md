@@ -300,6 +300,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   `research/platform-gap-2026-12-03.md`. (user + us, 2026-12-03)
 - **Give a Short 2-3 days before judging it on YouTube** (user, 2026-12-03): the crush-laugh Short looked weak on
   YouTube at first, then started taking off. YouTube Shorts often tests a video in small batches before pushing it.
+  Update 2026-12-05 (laugh at 47 h): it got ~1.1K of its 1.2K views in the first ~5 h, then stayed flat for 40 h. So
+  "taking off" was the first push; a YouTube Short that plateaus after ~5 h rarely revives (one data point so far).
   Judge each platform after ~48-72 h, not on day one. The first-frame and scene-change rules still stand.
 - **Compare skip rates at the same age** (user data, 2026-12-03): the laugh Short's Instagram skip rate went 19% -> 31%
   as it reached colder viewers. Record each video's numbers at ~24 h and ~72 h; colder audiences judge frame 1 hardest.
@@ -439,3 +441,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-05 (misterwhatif, user rule for all sessions): after every insights check on a posted video, push what was learned, but only NEW findings; grep lessons/playbook/research first and don't repeat what's there (a repeat = at most one line "confirmed again" + numbers).
 - 2026-12-05 (ghost, user): after Part 1's top-comment vote, ALL comments decide: "Comment A or B", count every A and B comment, most votes wins. (The user first asked to name the top commenter in Part 2, then dropped it: the card with his name is enough.) A trial can't be edited: changing a trialled video means a fresh normal post instead of graduating the trial.
 - 2026-12-05 (ghost, user): "Vote in the comments" is fine as the ending line and caption wording for a vote; no need for "Comment A or B, most votes decides". And once a part is made, don't keep re-cutting it for small wording changes: the user doesn't want tokens spent on that. Apply wording ideas to the NEXT part.
+- 2026-12-05 (misterwhatif, laugh Short YouTube retention at 47 h, `research/stats-laugh-2026-12-03.md`): NEW: the final cliff (37% -> 12%) starts exactly on the spoken outro question after the twist, not only on a visual end card. Don't add a narrator question after the payoff line; the question rides the twist itself (or sits on screen during it), and the video ends on the payoff. Confirmed again: the rule line at 3-10 s costs ~40% (105% -> 63%), same as the lies Short; YouTube holds ~49% of a 54 s Short (Instagram 39%, TikTok 22% for the same video).
+- 2026-12-05 (user, lockedin): lockedin.animatedstories posts STANDALONE Reels only from now on (no series); each one must pass the full playbook before posting; Claude posts whenever the previous Reel's views have gone flat.
+
+- 2026-12-05 (lockedin): account roles decided by the user: lockedin = the only standalone account; misterwhatif + GHOST = series only. Standalones go to lockedin Instagram first; the user cross-posts the winners to TikTok/YouTube. Also: a background render crashed with "Page crashed!" when the disk had 615 MB free; clearing the npm + uv caches (~400 MB) and rendering at --concurrency 3 fixed it. `node sheet.mjs <Comp> <one number>` treats it as an interval (stills every N s), not a time: for one exact second pass two, e.g. `40,41.5`.

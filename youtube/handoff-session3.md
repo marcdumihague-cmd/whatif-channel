@@ -22,7 +22,7 @@ skill (step 10 = Shorts).
 |---|---|---|
 | $100 series Part 1 (`episodes/hundred1`) | posted | - |
 | $100 series Part 2 (`episodes/hundred2`, comp `Hundred2`) | posted on IG misterwhatif12 2026-12-04 | ask the user for the vote result (A: take the bet / B: go live, expose Max) and the top commenter's username; then Part 3 |
-| Standalone Reels for 2026-12-05: `choice`, `balance`, `cringe` (comps `ChoiceShort`, `BalanceShort`, `CringeShort`) | rendered, sent to the user with packaging | ask what was posted; `balance` had one Whisper WARNING line for the user to listen to |
+| Standalone Reels for 2026-12-05: `choice`, `balance`, `cringe` (comps `ChoiceShort`, `BalanceShort`, `CringeShort`) | MOVED to lockedin (user, 2026-12-05): session 1 posts them there; misterwhatif = series only, never post these to misterwhatif12 | - |
 | Laugh Short (`episodes/laugh`) | posted earlier | the user still owes its YouTube retention graph: ask for it |
 | Stats reviews | due | ~24 h and ~72 h after each post: playbook section F (user screenshots or vidIQ) |
 

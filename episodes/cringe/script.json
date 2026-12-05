@@ -81,11 +81,6 @@
    "scene": "twist",
    "who": "AVA",
    "text": "So... same time tomorrow?"
-  },
-  {
-   "scene": "end",
-   "who": "NARRATOR",
-   "text": "Keep going for the money, or stop now? Comment A or B."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "duration": 42.951,
+ "duration": 38.973,
  "lines": [
   {
    "scene": "hook",
@@ -112,7 +112,7 @@
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "Would you be mad, or flattered? Comment A or B.",
+   "text": "",
    "start": 37.673,
    "end": 41.751
   }

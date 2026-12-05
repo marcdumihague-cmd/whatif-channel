@@ -35,3 +35,5 @@ Claude makes and posts every part (`scripts/ig-post.sh`), then reads the numbers
 | Money/status on screen | yes: the $ counter | keep |
 | Post 18:30-20:00 UTC | posted 05:18 UTC (142 views at 4 h) | post Part 2 at 18:30-20:00 UTC |
 | Credit the top commenter by name in the next part | n/a | Part 2 shows the most-liked comment with the real username |
+
+**Stopped 2026-12-05 (user rule: lockedin posts standalone Reels only).** Part 1 stays up; no Part 2.
