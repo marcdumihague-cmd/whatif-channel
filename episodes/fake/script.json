@@ -1,0 +1,106 @@
+{
+ "title": "My Crush Paid Me $500 a Day to Be Her Fake Boyfriend",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "kai",
+  "ZARA": "lily",
+  "TYLER": "rich",
+  "MOM": "mom"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "ZARA",
+   "text": "500 dollars a day. You're my fake boyfriend.",
+   "say": "Five hundred dollars a day. You're my FAKE boyfriend.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Do I get a contract?"
+  },
+  {
+   "scene": "hook",
+   "who": "ZARA",
+   "text": "Just act obsessed with me. Easy, right?"
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Very easy. You've liked her since 7th grade.",
+   "say": "Very easy. You've liked her since seventh grade."
+  },
+  {
+   "scene": "ex",
+   "who": "ZARA",
+   "text": "That's my ex. Hold my hand. He's looking."
+  },
+  {
+   "scene": "ex",
+   "who": "TYLER",
+   "text": "You? Dating HIM?",
+   "say": "You? Dating HIM?!"
+  },
+  {
+   "scene": "ex",
+   "who": "YOU",
+   "text": "Yeah. She's kind of obsessed with me."
+  },
+  {
+   "scene": "ex",
+   "who": "ZARA",
+   "text": "Okay, that was actually funny."
+  },
+  {
+   "scene": "ex",
+   "who": "NARRATOR",
+   "text": "By Friday: 2,500 dollars.",
+   "say": "By Friday: two thousand five hundred dollars."
+  },
+  {
+   "scene": "home",
+   "who": "MOM",
+   "text": "You paid the electric bill? With WHAT?!",
+   "say": "You paid the electric bill? With WHAT?!"
+  },
+  {
+   "scene": "home",
+   "who": "YOU",
+   "text": "I have a job now. Kind of."
+  },
+  {
+   "scene": "offer",
+   "who": "TYLER",
+   "text": "5,000 dollars. Dump her. Tonight.",
+   "say": "Five thousand dollars. Dump her. TONIGHT.",
+   "hit": true
+  },
+  {
+   "scene": "offer",
+   "who": "YOU",
+   "text": "That's... a lot of money."
+  },
+  {
+   "scene": "twist",
+   "who": "ZARA",
+   "text": "Friday's over. You can stop pretending now."
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Right. Yeah. Pretending."
+  },
+  {
+   "scene": "twist",
+   "who": "ZARA",
+   "text": "Good. Because I wasn't.",
+   "hit": true
+  }
+ ]
+}
