@@ -46,3 +46,14 @@ Our own channel's numbers (screenshots stay out of the repo; only our reading is
 
 Same three lessons as the laugh Short: the first seconds after the hook must keep showing action (no rule line),
 facts go on screen as tags while something happens (not narrated over a still), and no separate end card.
+
+## YouTube at 47 h (user screenshot, 2026-12-05): the missing retention graph
+1.2K views; avg view duration 0:26 (49.4%). Views: ~1.1K within the first ~5 h, then flat for ~40 h, a small bump
+(+~80) at ~45 h. Curve mapped to `video/public/laugh/timeline.json`:
+- 0-3 s: ~105% (rewatches): the hook holds.
+- 3-10 s: ~105% -> ~63%: the end of the narrator's opening line (to 4.6 s) and the rule line "Every time Ava laughs,
+  1,000 dollars hits your account" (6.3-9.5 s). Same drop, same size, as the lies Short (confirmed again).
+- 10-47 s: slow slide ~63% -> ~38%: the story holds.
+- ~48 s: cliff ~37% -> ~12% the moment the narrator's question starts ("Would you fall on purpose...? Tell me in the
+  comments.", 48.3 s). The cliff isn't only a visual end card: a spoken outro question after the twist also sends
+  people away.
