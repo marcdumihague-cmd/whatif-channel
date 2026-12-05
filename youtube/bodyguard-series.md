@@ -23,3 +23,15 @@ Claude makes and posts every part (`scripts/ig-post.sh`), then reads the numbers
 | Part | Ends with | Winner |
 |---|---|---|
 | 1 | Unknown: "Stop protecting her. Or you're next." The accidents weren't accidents. Top comment decides. | (pending) |
+
+## Checked against GHOST Part 1's breakout (2026-12-05, `research/ghost1-why-it-worked-2026-12-05.md`)
+| GHOST rule | bg1 | Fix for Part 2+ |
+|---|---|---|
+| Ends "The most liked comment decides" on a dilemma with an obvious 3-word answer | ends "The top comment decides" after "Stop protecting her. Or you're next." (obvious answer: "keep protecting her") | say "The most liked comment decides" (likes = the vote, every liker comes back) |
+| A secret the viewer knows by second 5 | the hook card says it at 0 s; the dad's "she can never know" only at ~13 s | keep the secret in the first 5 s, spoken (Mia hunting "whoever follows me" while you're right there) |
+| Line 1 = insult or threat to you | Mia: "Why are you ALWAYS following me?!" (accusation) | sharper: an insult or a threat from Mia or the rival |
+| Hook card with a contradiction ("MY CRUSH IS MY BIGGEST FAN") | "PAID $1,000 A DAY TO PROTECT HER" (no contradiction) | e.g. "SHE HATES ME / HER DAD PAYS ME TO PROTECT HER" |
+| Two escalations in the last 20 s | yes: Mia's threat (30 s), the unknown text (40 s) | keep |
+| Money/status on screen | yes: the $ counter | keep |
+| Post 18:30-20:00 UTC | posted 05:18 UTC (142 views at 4 h) | post Part 2 at 18:30-20:00 UTC |
+| Credit the top commenter by name in the next part | n/a | Part 2 shows the most-liked comment with the real username |
