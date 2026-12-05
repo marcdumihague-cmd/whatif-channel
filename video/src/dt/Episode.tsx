@@ -7,10 +7,21 @@ import timeline from "../../public/doubt/timeline.json";
 import lips from "../../public/doubt/lips.json";
 import { ease, pop } from "../ll/kit";
 import { keys, Person, pose, walk, Mood, Tag, Slam, YOU, THEO, AVA, MOM, TEACHER, extra, Look, font } from "../v2/kit";
-import { lines, at, cuts, C, Frame, Card, Chip, Dark, Counter, Shell, ShotProps, Timeline } from "../v2/episode";
+import { lines, at, cuts, C, Frame, Card as SvgCard, Chip, Dark as SvgDark, Counter, Shell, ShotProps, Timeline } from "../v2/episode";
 import { Bedroom, Kitchen, Hallway, Classroom, Cafeteria, LunchTable, Street, Car, Crowd } from "../tw/sets";
 import { Bakery, Mansion, SportsCar } from "../fx/sets";
 import { Gala, Tables, Showroom, Monitor } from "./sets";
+
+// Card/Dark draw their children inside an SVG: host our HTML text in a foreignObject so it shows
+type CardP = React.ComponentProps<typeof SvgCard>;
+const Card: React.FC<CardP> = ({ children, ...p }) => (
+  <SvgCard {...p}><foreignObject x={-p.w / 2} y={-p.h / 2} width={p.w} height={p.h}>
+    <div style={{ width: p.w, height: p.h, boxSizing: "border-box", padding: "0 34px", display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.15 }}>{children}</div>
+  </foreignObject></SvgCard>
+);
+const Dark: React.FC<React.ComponentProps<typeof SvgDark>> = ({ children, ...p }) => (
+  <SvgDark {...p}><foreignObject x={0} y={0} width={1920} height={1080}><div style={{ position: "relative", width: 1920, height: 1080 }}>{children}</div></foreignObject></SvgDark>
+);
 
 const TL = timeline as Timeline;
 const { S, E, F, first, find, say } = lines(TL, lips);
@@ -66,7 +77,7 @@ const ColdOpen: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={960} y={985} look={YOU} mood={t < S(4) ? "nervous" : "smug"} t={t} p={pose(t < S(4) ? "stand" : "hips", { turn: 0 })} seed={1} />
         </Gala>
       </Frame>
-      <Slam t={t} at={F(4, 0.2)} until={S(5) - 0.1} text="$1,000 PER DOUBT" color="#6BFFA6" size={130} y={140} />
+      <Slam t={t} at={F(4, 0.2)} until={S(5) - 0.1} text="$1,000 PER DOUBT" color="#6BFFA6" size={108} y={140} />
       <Slam t={t} at={F(5, 0.35)} text="300 MILLIONAIRES" color="#FFE14A" size={130} y={140} />
     </AbsoluteFill>
   );
@@ -88,7 +99,7 @@ const Monday: React.FC<ShotProps> = ({ t, t1 }) => {
         </Kitchen>
       </Frame>
       <Chip t={t} from={0} to={S(a + 5)} text="MONDAY · 8:14 AM" />
-      <Card t={t} from={S(a + 2) + 0.1} to={S(a + 5) - 0.1} x={360} y={240} w={520} h={300}>
+      <Card t={t} from={S(a + 2) + 0.1} to={S(a + 5) - 0.1} x={360} y={300} w={520} h={300}>
         <div style={{ fontSize: 30, color: "#6B7390" }}>YOUR BANK</div>
         <div style={{ fontSize: 96, color: "#3BA55C" }}>${t >= S(a + 4) ? "2,000" : "1,000"}</div>
         <div style={{ fontSize: 28, color: "#0B0E1A" }}>Deposit · from: UNKNOWN</div>
@@ -189,7 +200,7 @@ const Ladder: React.FC<ShotProps> = ({ t, t1 }) => {
             <Person x={420 + w * 280} y={985} look={YOU} mood={at<Mood>(t, [[0, "neutral"], [S(a + 3), "smug"]])} t={t} p={w > 0 && w < 1 ? pose(walk(t), { turn: 0.5 }) : pose(t >= S(a + 6) ? "holdUp" : "hips", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={t >= S(a + 6) ? <g><rect x={-30} y={-24} width={60} height={30} rx={6} fill="#F2C230" stroke="#0B0E1A" strokeWidth={3} /><circle cx={0} cy={-36} r={10} fill="none" stroke="#C9CED8" strokeWidth={4} /></g> : undefined} />
           </Showroom>
         </Frame>
-        <Chip t={t} from={0} text="WEDNESDAY · DRESSED IN A HOODIE" />
+        <Chip t={t} from={0} text="IN A HOODIE" />
         <Tag t={t} at={F(a + 6, 0.5)} x={960} y={200} text="$1,000 KEYCHAIN · PAID IN CASH" bg="#F2C230" size={40} />
       </AbsoluteFill>
     );
@@ -248,7 +259,7 @@ const Cost: React.FC<ShotProps> = ({ t, t1 }) => {
         {t >= S(a + 5) && t < S(a + 7) - 0.1 && <Card t={t} from={S(a + 5)} x={1180} y={160} w={620} h={420}>
           <div style={{ fontSize: 30, color: "#6B7390", marginBottom: 10 }}>EVERY DING · WHO PAID</div>
           {[["Mon 8:14", "Mom"], ["Mon 8:15", "Mom"], ["Tue 9:02", "Coach Diaz"], ["Tue 11:40", "Ms. Park"], ["Tue 12:31", "Ava"]].map(([w, n], i) => (
-            <div key={w} style={{ display: "flex", justifyContent: "space-between", fontSize: 36, padding: "6px 0", color: n === "Ava" && t >= S(a + 6) ? "#D9434F" : "#0B0E1A", background: n === "Ava" && t >= S(a + 6) ? "#FFF0A8" : "transparent", opacity: t > S(a + 5) + i * 0.25 ? 1 : 0 }}><span>{w}</span><span>{n}</span></div>
+            <div key={w} style={{ width: "100%", display: "flex", justifyContent: "space-between", fontSize: 36, padding: "6px 0", color: n === "Ava" && t >= S(a + 6) ? "#D9434F" : "#0B0E1A", background: n === "Ava" && t >= S(a + 6) ? "#FFF0A8" : "transparent", opacity: t > S(a + 5) + i * 0.25 ? 1 : 0 }}><span>{w}</span><span>{n}</span></div>
           ))}
         </Card>}
         <Slam t={t} at={F(a + 2, 0.4)} until={S(a + 3)} text="SAME MINUTE" color="#FF8A8A" size={140} y={130} />
@@ -301,11 +312,11 @@ const Offer: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <Frame t={t} cam={cam} {...DAY}>
         <Hallway t={t}>
-          <Person x={1180} y={985} look={MAX} mood="smug" t={t} p={pose("holdUp", { turn: 0.5 })} flip lookX={0.7} {...say(t, "MAX")} seed={3} hold={<g transform="rotate(-8)"><rect x={-60} y={-80} width={120} height={80} rx={6} fill="#1E0A10" stroke="#E8C46A" strokeWidth={4} /><text x={0} y={-34} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={18} fill="#E8C46A">GALA</text></g>} />
+          <Person x={1180} y={985} look={MAX} mood="smug" t={t} p={pose("holdUp", { turn: 0.5 })} flip lookX={0.7} {...say(t, "MAX")} seed={3} hold={<g transform="rotate(-8)"><rect x={-60} y={-80} width={120} height={80} rx={6} fill="#1E0A10" stroke="#E8C46A" strokeWidth={4} /><text x={0} y={-34} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={18} fill="#E8C46A" transform="scale(-1 1)">GALA</text></g>} />
           <Person x={760} y={985} look={YOU} mood={t < S(a + 1) ? "neutral" : "smug"} t={t} p={pose(t < S(a + 1) ? "stand" : "hips", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
         </Hallway>
       </Frame>
-      <Slam t={t} at={F(a + 2, 0.35)} text="300 × $1,000 = $300,000" color="#6BFFA6" size={110} y={140} />
+      <Slam t={t} at={F(a + 2, 0.35)} text="300 × $1,000 = $300,000" color="#6BFFA6" size={92} y={140} />
     </AbsoluteFill>
   );
 };
