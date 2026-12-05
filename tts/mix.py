@@ -452,6 +452,20 @@ elif name in ("ghost2", "ghost2yt"):  # cues mirror video/src/g2/Short.tsx; ears
     for k in range(5):
         place(sfx, beat_, S(17) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(16) - 0.4, S(16))]
+elif name in ("ghost3", "ghost3yt"):  # cues mirror video/src/g3/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("crowd/cheer"), S(2) + 0.2, 0.12)  # fans on the lawn, the catch-up
+    place(sfx, es("phone/vibrate"), S(4) + 0.1, 0.3)  # YouTube Studio
+    place(sfx, es("car_engine/start"), S(7) - 0.3, 0.18)  # the 3 AM truck
+    place(sfx, es("door/opening"), S(8) + 0.2, 0.2)  # the new house
+    steps = [es("step/concrete", seed=k, events=1) for k in range(3)]
+    for k in range(3):
+        place(sfx, steps[k % 3], S(13) + 0.1 + k * 0.45, 0.22)  # Zoe walks up
+    place(sfx, es("car_engine/start", seed=2), S(15) + 0.2, 0.18)  # the second truck
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(18) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(16) - 0.4, S(16))]
 elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign

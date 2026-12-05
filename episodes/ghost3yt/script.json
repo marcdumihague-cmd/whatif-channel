@@ -1,0 +1,130 @@
+{
+ "title": "My Crush Doesn't Know I'm Her Favorite YouTuber (Part 3)",
+ "series": "ghost",
+ "part": 3,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "roommate",
+  "JACE": "rich",
+  "MOM": "mom",
+  "KID": "max"
+ },
+ "vote": {
+  "winner": "B: buy Mom a new house somewhere else",
+  "by": "all comments"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MOM",
+   "text": "Where does a 16-year-old get 250,000 dollars?!",
+   "say": "Where does a sixteen year old get two hundred fifty thousand dollars?!",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "From YouTube. You're GHOST. 5 million subscribers.",
+   "say": "From YouTube. You're Ghost. Five million subscribers."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Jace posted your address. 200 fans on your lawn."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you make a choice: buy Mom a new house. Somewhere else.",
+   "hit": true
+  },
+  {
+   "scene": "money",
+   "who": "YOU",
+   "text": "Mom. Look. This month alone."
+  },
+  {
+   "scene": "money",
+   "who": "MOM",
+   "text": "41,000 dollars?! I work two jobs for 3,000!",
+   "say": "Forty one thousand dollars?! I work two jobs for three thousand!"
+  },
+  {
+   "scene": "money",
+   "who": "NARRATOR",
+   "text": "So that night, she quits both.",
+   "hit": true
+  },
+  {
+   "scene": "move",
+   "who": "NARRATOR",
+   "text": "3 AM. A moving truck. No fans. No Jace. 300 miles away.",
+   "say": "Three AM. A moving truck. No fans. No Jace. Three hundred miles away."
+  },
+  {
+   "scene": "move",
+   "who": "NARRATOR",
+   "text": "A house with a pool. Paid in cash."
+  },
+  {
+   "scene": "move",
+   "who": "MOM",
+   "text": "Baby... this is ours?"
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "Monday. A new school. Nobody knows your face."
+  },
+  {
+   "scene": "school",
+   "who": "KID",
+   "text": "GHOST's face reveal is fake. Real GHOST is way better looking.",
+   "say": "Ghost's face reveal is fake. Real Ghost is way better looking."
+  },
+  {
+   "scene": "school",
+   "who": "YOU",
+   "text": "Yeah. Way better looking."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then, at lunch, someone sits next to you."
+  },
+  {
+   "scene": "twist",
+   "who": "ZOE",
+   "text": "You moved without saying bye? So I transferred.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "That evening, a second moving truck. Right next door."
+  },
+  {
+   "scene": "twist",
+   "who": "JACE",
+   "text": "Hey, neighbor.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Jace's dad bought the house next to yours."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: let Zoe stay over tonight, with Jace watching. B: pay Jace 100,000 dollars to move away. Which one would you pick?",
+   "say": "A: let Zoe stay over tonight, with Jace watching. B: pay Jace one hundred thousand dollars to move away. Which one would you pick?"
+  }
+ ]
+}

@@ -162,7 +162,7 @@ const Viral: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 
 // your house at night: lawn, porch light, the front door (opens for Mom)
-const Lawn: React.FC<{ t: number; door: number; children?: React.ReactNode }> = ({ t, door, children }) => (
+export const Lawn: React.FC<{ t: number; door: number; children?: React.ReactNode }> = ({ t, door, children }) => (
   <>
     <Layer d={0.4} blur={1.4}>
       <Grad id="lawnSky" x={-200} y={0} w={2320} h={1000} from="#0B1030" to="#2D3470" />
