@@ -11,6 +11,7 @@
 | bg1 | 9.5 h | 142 (flat since 4 h) | | | 0 | 0 | 0 | 0 | 1 |
 | fake (standalone, posted 2026-12-05 12:50 UTC, 44 s) | 2 h | 670 | 443 | 17.6 s (40%) | 6 | 2 (our 2 option comments) | 0 | 0 | 1 |
 | fake | 5 h | 1,429 | 912 | 17.8 s (41%) | 15 | 0 viewer comments | 0 | 0 | 1 |
+| fake | 8 h | 1,539 | 1,107 | 17.8 s | 15 | 1 viewer ("Keep her"); option B 3 likes, A 0 | 0 | 0 | 1 |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
