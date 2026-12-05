@@ -51,6 +51,11 @@ part (the only Reels getting comments), so the bio sells the series + the vote, 
 - Pin: $100 Part 1, Part 2, then the best standalone (laugh, most views). Update line 2 when a new series starts.
 - Link: keep the YouTube channel. The older bio at the top of this file is superseded.
 
+## Vote comments (user OK 2026-12-05)
+Claude posts the A and B options as two separate comments right after each series part goes up:
+`curl -s -X POST "https://graph.facebook.com/v23.0/<media-id>/comments" --data-urlencode "message=A = ..."` (works with
+misterwhatif12's token; first used on Part 2, 2026-12-05). Pinning is done in the app, if at all.
+
 ## Posting time, misterwhatif12 (Claude's call, user delegated it 2026-12-04)
 **~18:30 UTC (19:30 Spain in winter), every series part.** Why: (1) both series parts went up ~18:30 UTC and they are
 our best Reels (Part 1 1,620 views in 25 h; Part 2 2,217 in its first 5 h); (2) the same slot every day trains
