@@ -7,7 +7,18 @@
 | mall1 | ~14.5 h | 1,221 | 1,021 | 16.0 s (38%) | 19 | 4 | 2 | 1 | 1 |
 | mall1 | ~18.5 h | 1,356 | | | | | | | |
 | bg1 (posted 2026-12-05 05:18 UTC, 50 s) | 4 h | 142 | 122 | 18.3 s (37%) | 0 | 0 | 0 | 0 | 1 |
+| mall1 | 24 h | 1,364 | 1,131 | 16.3 s (39%) | 22 | 6 | 2 | 1 | 1 |
+| bg1 | 9.5 h | 142 (flat since 4 h) | | | 0 | 0 | 0 | 0 | 1 |
+| fake (standalone, posted 2026-12-05 12:50 UTC, 44 s) | 2 h | 670 | 443 | 17.6 s (40%) | 6 | 2 (our 2 option comments) | 0 | 0 | 1 |
+| fake | 5 h | 1,429 | 912 | 17.8 s (41%) | 15 | 0 viewer comments | 0 | 0 | 1 |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
 the same share of the video (~37%). Judge at 24 h.
+
+Read at 24 h / 2 h (2026-12-05 14:48 UTC): mall1 stopped at ~1,360 (it gained only 8 views between 18.5 h and 24 h:
+a lockedin Reel's life is ~18 h). bg1 never grew after 4 h. The first standalone, `fake`, has 670 views in 2 h: the
+fastest start on lockedin so far (mall1 268 in 1 h, bg1 142 in 4 h), posted 12:50 UTC (early afternoon Spain, morning US).
+Early-to-mid-afternoon UTC posts (12:50, 14:47) both started well; the 05:18 one died. The `comments` metric counts our own
+API option comments. Followers still 1 after ~2,200 views: the follow ask is not converting; next standalones need a
+reason to follow in-video (not only the pill).
