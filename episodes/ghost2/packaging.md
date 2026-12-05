@@ -29,7 +29,7 @@ Title: **My Crush Doesn't Know I'm Her Favorite YouTuber (Part 2)** (same series
 next part by it)
 Description:
 > I showed my face in front of the whole school. 9 million views, a million new subscribers, and my crush finally
-> noticed me... then 200 fans showed up at my house. Tell Mom, or hide at her place? Which one would you pick?
+> noticed me... then 200 fans showed up at my house. Go live on the lawn, or buy Mom a new house somewhere else? Which one would you pick?
 > Subscribe for Part 3 👻
 > #shorts #animation #crush
 
@@ -54,4 +54,10 @@ Three trial reels (non-followers only), all the same story:
 | C | I SHOWED MY FACE | new: go live on the lawn / buy Mom a new house somewhere else | https://www.instagram.com/reel/DgkLB8qBlZw/ |
 Opening = A vs B (views, watch time). Ending = A vs C (comments per reach). ~19:30 UTC the best opening + best
 ending goes to followers (graduate the matching trial, or a normal post for B-opening + new ending).
+
+## Result (2026-12-05 19:35 UTC)
+Opening: B "200 FANS AT MY HOUSE" 9,393 views vs A "I SHOWED MY FACE" 3,176 (same age; A had longer avg watch, 40.4 s vs
+35.3 s). Ending: new 0.65% comments/reach (C) vs old 0.63% (A), new 1.5 h younger, clearer A/B votes, top comment 33
+likes vs 12. Posted to followers: B opening + new ending (`ghost2t.mp4`) as a normal reel,
+https://www.instagram.com/reel/DglCd_bPLlf/ (media 17993991933116987), option comments posted.
 

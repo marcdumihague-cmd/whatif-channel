@@ -13,3 +13,8 @@
 | 2026-12-05 | ghost2-trialB | 17961691731266479 | https://www.instagram.com/reel/DgkDmPWRVBn/ |
 | 2026-12-05 | ghost2-trialA | 18421694662083775 | https://www.instagram.com/reel/DgkD5EMOPFQ/ |
 | 2026-12-05 | ghost2-trialC | 18121268288002140 | https://www.instagram.com/reel/DgkLB8qBlZw/ |
+| 2026-12-05 | ghost2-final | 17993991933116987 | https://www.instagram.com/reel/DglCd_bPLlf/ |
+| 2026-12-05 19:32 (23.5 h) | ghost1 | 82,764 | 53,814 | 2,679 | 261 | 584 | 264 | 34.2 s of 50 s | 1,354 |
+| 2026-12-05 19:32 (9.5 h, trial) | ghost2-trialA (I SHOWED MY FACE, old end) | 3,176 | 2,235 | 84 | 16 | 9 | 5 | 40.4 s of 55 s | |
+| 2026-12-05 19:32 (9.5 h, trial) | ghost2-trialB (200 FANS, old end) | 9,393 | 5,762 | 313 | 53 | 38 | 20 | 35.3 s of 55 s | |
+| 2026-12-05 19:32 (8 h, trial) | ghost2-trialC (I SHOWED MY FACE, new end) | 3,575 | 2,470 | 104 | 18 | 18 | 4 | 30.2 s of 61 s | |

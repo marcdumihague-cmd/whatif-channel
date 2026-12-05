@@ -62,3 +62,9 @@ boost. Part 2 (tonight) and the Part 2 trial reel will show if it repeats.
 - **Post 18:30-20:00 UTC.** Judge a reel at 12-24 h, not at 1 h.
 - **Credit the top commenter by name in the next part** (Part 2 does: "@jakemurphyyea · show ur face"): it
   tells viewers their comment can get into the video.
+
+## Update: Part 2 trial test (2026-12-05 evening)
+Three trial reels of the same Part 2 (non-followers only): opening card "200 FANS AT MY HOUSE" (the consequence) got 9,393
+views vs 3,176 for "I SHOWED MY FACE" (the action), 3x, with only that card different. Rule: the first card shows the
+most surprising result. Bold ending options tied defensive ones on comment rate but produced clearer votes.
+
