@@ -95,3 +95,5 @@ The $100 series, Part 3 (2026-12-04/05): `episodes/hundred3/` "$100 to $10,000 b
 Trial long video for the user's What-If-style channel test (2026-12-04/05, session 2): `episodes/doubt/` "What If You Got $1,000 Every Time Someone Doubted You?" (comp `Doubt`, thumb `DoubtThumb`, 5:41, `video/out/doubt.mp4` + `doubt-thumb.png`). Voiced (107 lines; Whisper flagged "Asch." and "Whose child is this?": the user should listen), mixed (hf ok), sheet checked, **rendered and sent to the user 2026-12-05**. Packaging in `packaging.md`. The user uploads it and then decides: new channel or keep this one.
 
 GHOST YouTube Shorts cuts (2026-12-05): `video/out/ghost1yt.mp4` (0:49, comp `Ghost1YT`) and `ghost2yt.mp4` (0:55, `Ghost2YT`), no comment vote; rendered and sent to the user for the new GHOST YouTube channel (the user uploads).
+
+GHOST Part 2 trial reel (2026-12-05): `video/out/ghost2t.mp4` (comp `Ghost2Trial`, 0:55): the Instagram cut with a stranger-first hook card "200 FANS / AT MY HOUSE". Rendered; the scheduled task posts it as a Trial Reel (TRIAL=MANUAL) ~1 h after the normal Part 2 tonight.
