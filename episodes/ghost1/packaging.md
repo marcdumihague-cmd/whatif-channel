@@ -21,8 +21,9 @@ Description:
 
 Tags: my crush doesn't know it's me, secret youtuber, faceless youtuber, crush story, animated story, pov, part 1
 
-## TikTok
-Caption: My crush doesn't know I'm her favorite YouTuber 👻 Then the captain said HE was me... and texted me THIS. What do I do? Top comment decides 👇 Part 1 #animation #crush #storytime #whatif #lovestory
+## TikTok (upload the YouTube cut `video/out/ghost1yt.mp4`: votes happen only on Instagram, user rule 2026-12-04)
+Caption: My crush doesn't know I'm her favorite YouTuber 👻 Then the captain said HE was me... and texted me THIS. What would you do? Follow for Part 2 🔥 #animation #crush #storytime #whatif #lovestory
+Cover: the first frame (PART 1 + "MY CRUSH IS MY BIGGEST FAN").
 
 ## Instagram Reels
 Caption: My crush doesn't know I'm her favorite YouTuber 👻 Part 1
