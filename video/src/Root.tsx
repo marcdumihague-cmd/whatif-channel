@@ -46,7 +46,7 @@ import { Short as CringeShort, DURATION as CR_DURATION } from "./cr/Short";
 import { Short as Ghost1, DURATION as GH1_DURATION, ShortYT as Ghost1YT, DURATION_YT as GH1Y_DURATION, Avatar as GhostAvatar } from "./gh/Short";
 import { Episode as Doubt, DURATION as DT_DURATION } from "./dt/Episode";
 import { Thumb as DoubtThumb } from "./dt/Thumb";
-import { Short as Ghost2, DURATION as GH2_DURATION, ShortYT as Ghost2YT, DURATION_YT as GH2Y_DURATION } from "./g2/Short";
+import { Short as Ghost2, DURATION as GH2_DURATION, ShortYT as Ghost2YT, ShortTrial as Ghost2Trial, DURATION_YT as GH2Y_DURATION } from "./g2/Short";
 import { Short as Bg1, DURATION as BG1_DURATION } from "./bg/Short";
 import { Short as Mall1Short, DURATION as ML_DURATION, Avatar as LockedAvatar } from "./ml/Short";
 import { Short as Hundred2Short, DURATION as H2_DURATION } from "./h2/Short";
@@ -108,6 +108,7 @@ export const Root = () => (
     <Composition id="Doubt" component={Doubt} durationInFrames={Math.ceil(DT_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Still id="DoubtThumb" component={DoubtThumb} width={1280} height={720} />
     <Composition id="Ghost1YT" component={Ghost1YT} durationInFrames={Math.ceil(GH1Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Ghost2Trial" component={Ghost2Trial} durationInFrames={Math.ceil(GH2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost2YT" component={Ghost2YT} durationInFrames={Math.ceil(GH2Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Still id="GhostAvatar" component={GhostAvatar} width={1080} height={1080} />
     <Composition id="Bg1" component={Bg1} durationInFrames={Math.ceil(BG1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />

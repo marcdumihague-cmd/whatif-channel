@@ -19,7 +19,8 @@ import { ME, ZOE, JACE, DEV, Mask, MaskHeld } from "../gh/Short";
 
 
 // yt = the YouTube cut: no comment vote (votes live on Instagram)
-const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean) => {
+// hook = the first card (the trial-reel variant tests a stranger-first hook)
+const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I SHOWED", "MY FACE"]) => {
 const { S, E, F, say } = lines(TL, lp);
 // subscribers: 4.03M creeping up, +1M during the viral lines, then still climbing
 const subs = (t: number) => Math.round(4030000 + t * 380 + 1000000 * ease(t, S(11), E(12)));
@@ -44,7 +45,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={760} y={985} look={ME} mood={t < S(1) ? "deadpan" : "smug"} t={t} p={pose("hips", { turn: 0.5 })} lookX={0.7} seed={1} />
         </Cafeteria>
       </VFrame>
-      <HookCard t={t} l1="I SHOWED" l2="MY FACE" c="#F27BA8" until={S(1) - 0.1} top={390} />
+      <HookCard t={t} l1={hook[0]} l2={hook[1]} c="#F27BA8" until={S(1) - 0.1} top={390} />
       <Part t={t} />
       <Label t={t} at={S(1) + 0.3} y={1250} text="THE REAL GHOST" bg="#F4F6FA" />
     </AbsoluteFill>
@@ -236,4 +237,5 @@ return Short;
 export const Short = make(timeline as Timeline, lips, false);
 export const DURATION = (timeline as Timeline).duration;
 export const ShortYT = make(timelineYT as Timeline, lipsYT, true);
+export const ShortTrial = make(timeline as Timeline, lips, false, ["200 FANS", "AT MY HOUSE"]);
 export const DURATION_YT = (timelineYT as Timeline).duration;
