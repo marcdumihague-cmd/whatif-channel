@@ -96,4 +96,4 @@ Trial long video for the user's What-If-style channel test (2026-12-04/05, sessi
 
 GHOST YouTube Shorts cuts (2026-12-05): `video/out/ghost1yt.mp4` (0:49, comp `Ghost1YT`) and `ghost2yt.mp4` (0:55, `Ghost2YT`), no comment vote; rendered and sent to the user for the new GHOST YouTube channel (the user uploads).
 
-GHOST Part 2 trial reel (2026-12-05): `video/out/ghost2t.mp4` (comp `Ghost2Trial`, 0:55): the Instagram cut with a stranger-first hook card "200 FANS / AT MY HOUSE". Rendered; the scheduled task posts it as a Trial Reel (TRIAL=MANUAL) ~1 h after the normal Part 2 tonight.
+GHOST Part 2 trial reel (2026-12-05): `video/out/ghost2t.mp4` (comp `Ghost2Trial`, 0:55): the Instagram cut with a stranger-first hook card "200 FANS / AT MY HOUSE". Posted 2026-12-05 ~09:55 UTC as trial B (https://www.instagram.com/reel/DgkDmPWRVBn/) against trial A = the normal cut (https://www.instagram.com/reel/DgkD5EMOPFQ/); the winner goes to followers ~19:30 UTC.

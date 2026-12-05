@@ -37,8 +37,8 @@ YouTube's first 3 hashtags show above the title: 3 tags (`research/hashtag-count
 
 ## Trial Reel (Instagram, non-followers first; user enabled trial reels 2026-12-05)
 File: `video/out/ghost2t.mp4` (comp `Ghost2Trial`: same as the Instagram cut but the first card says "200 FANS / AT MY
-HOUSE", a hook that works for strangers who never saw Part 1). Posted ~1 h after the normal Part 2 with
-`TRIAL=MANUAL` (never shared to followers, so they don't get Part 2 twice). Caption (caption.py READY):
+HOUSE", a hook that works for strangers who never saw Part 1). A/B test (user's idea: test BEFORE posting to followers): A = the Instagram cut and B = this cut, both posted as
+`TRIAL=MANUAL` trial reels 2026-12-05 ~09:55 UTC; the winner gets "Share to profile" (or a normal post) at ~19:30 UTC. Caption (caption.py READY):
 > 200 fans showed up at my house... because I showed my face 👻 Part 2
 > My crush thought the captain was GHOST. Then I took the mask off. Part 1 is on my page.
 > Which one? A or B, the most liked decides Part 3 👇 Follow so you don't miss Part 3 🔥
