@@ -153,7 +153,7 @@ const Expose: React.FC<ShotProps> = ({ t, t1 }) => {
       </VFrame>
       {t < S(6) && <Label t={t} at={F(5, 0.3)} y={460} text="LIVE ON JAKE'S PHONE" bg="#FF8A8A" />}
       {t >= S(6) && t < F(6, 0.6) && <Label t={t} at={F(6, 0.3)} y={1150} text="RIGGED" bg="#FF6B6B" />}
-      {t >= F(6, 0.6) && t < S(7) && <BigWord t={t} at={F(6, 0.62)} text="RIGGED. LIVE." c="#FF6B6B" top={1200} size={110} />}
+      {t >= F(6, 0.6) && t < S(7) && <BigWord t={t} at={F(6, 0.62)} text="RIGGED. LIVE." c="#FF6B6B" top={1340} size={100} />}
       {t >= S(9) && t < S(10) && <BigWord t={t} at={F(9, 0.3)} text="48,000 WATCHING" c="#FFE14A" top={380} size={96} />}
       {angry && <Label t={t} at={F(10, 0.55)} y={460} text="40 PEOPLE WANT A REFUND" bg="#FFE14A" />}
       <PlusMoney t={t} at={F(10, 0.3)} text="+$600" y={900} />
