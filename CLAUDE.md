@@ -82,6 +82,11 @@ every line up 1.1x without changing pitch (about 165 -> 180 words a minute; `"pa
 **Keep learning after every video (user rule, 2026-12-04):** "constantly, non stop be learning"; copy what works in
 similar reels. Before each video: an outlier scan of what's winning now and one borrowed element; after each video's
 stats: map the curve to the script, write the lesson, update `youtube/playbook.md` (section F) the same day.
+**Share only NEW learnings (user rule, 2026-12-05, given to every session):** every time a session posts a video and reads
+its insights, it writes what it learned to the repo and pushes it to `main` (merge `origin/main` first) so the other
+channels get it. First read `youtube/lessons.md`, `youtube/playbook.md` and `research/` and add only what is new:
+a new finding, a number that confirms or breaks an existing rule (then update that rule, don't add a duplicate).
+Nothing new? Log just the stats row.
 
 **The GHOST series (2026-12-04):** "My Crush Doesn't Know I'm Her Favorite YouTuber (Part N)", vertical, on the
 user's new third account, run by session 2. Bible and vote log: `youtube/ghost-series.md`; hand-over: `youtube/handoff-session2.md`.
