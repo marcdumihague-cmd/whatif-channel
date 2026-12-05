@@ -14,15 +14,15 @@
  "lines": [
   {
    "scene": "hook",
-   "who": "NARRATOR",
-   "text": "You just tripped in front of your crush. And made 1,000 dollars.",
-   "say": "You just tripped in front of your crush. And made a thousand dollars.",
+   "who": "AVA",
+   "text": "Did you just trip over NOTHING?",
+   "say": "Did you just trip over NOTHING?!",
    "hit": true
   },
   {
    "scene": "hook",
    "who": "AVA",
-   "text": "Oh my gosh, are you okay?"
+   "text": "Wait. Are you okay?"
   },
   {
    "scene": "hook",
@@ -31,8 +31,9 @@
   },
   {
    "scene": "class",
-   "who": "NARRATOR",
-   "text": "Every time you embarrass yourself in front of her, you get paid. So you get to work."
+   "who": "YOU",
+   "text": "Every cringe, 1,000 dollars. Watch this.",
+   "say": "Every cringe, one thousand dollars. Watch this."
   },
   {
    "scene": "class",

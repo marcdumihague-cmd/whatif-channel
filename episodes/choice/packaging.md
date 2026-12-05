@@ -18,7 +18,7 @@ Description:
 
 Tags: money or your crush, 1 million dollars or your crush, would you rather, crush, what if, what if animation, animated story, shorts
 
-Pin this comment: "A = take the money 💸 / B = pick your crush 💜"
+Post TWO separate comments right after posting and pin both (2026-12-05: one comment with both options lets nobody vote with likes): "A = take the money 💸" and "B = pick your crush 💜". Most likes wins.
 
 ## TikTok
 

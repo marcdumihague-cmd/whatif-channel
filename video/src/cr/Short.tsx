@@ -33,12 +33,12 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
         <Hallway t={t}>
-          <Person x={1320} y={985} look={AVA} mood={t < S(2) ? "worried" : "laugh"} t={t} p={pose("reach", { turn: -0.5, lean: 10 })} flip lookX={0.7} lookY={0.6} {...say(t, "AVA")} seed={3} />
+          <Person x={1320} y={985} look={AVA} mood={t < S(1) ? "laugh" : t < S(2) ? "worried" : "laugh"} t={t} p={pose("reach", { turn: -0.5, lean: 10 })} flip lookX={0.7} lookY={0.6} {...say(t, "AVA")} seed={3} />
           <g transform={`rotate(${82 * (1 - up)} 700 985)`}><Person x={700} y={985} look={YOU} mood={t < S(2) ? "shocked" : "smug"} t={t} p={pose(t >= S(2) ? "holdUp" : "cheer", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} shadow={up > 0.5} /></g>
           <Books t={t} />
         </Hallway>
       </VFrame>
-      <HookCard t={t} l1="EMBARRASS YOURSELF" l2="= $1,000" until={S(1) - 0.1} />
+      <HookCard t={t} l1="EMBARRASS YOURSELF" l2="= $1,000" until={S(2) - 0.1} />
       <PlusMoney t={t} at={0.3} text="+$1,000" y={1150} />
     </AbsoluteFill>
   );
@@ -53,7 +53,7 @@ const Class: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1300} y={985} look={TEACHER} mood={t < F(4, 0.4) ? "neutral" : "shocked"} t={t} p={pose(t < S(4) ? "point" : "hips", { turn: -0.5 })} flip lookX={0.7} seed={7} />
           <Person x={620} y={1094} look={THEO} mood={t < S(5) ? "neutral" : "deadpan"} t={t} p={pose(t >= S(5) ? "facepalm" : "sit", { turn: 0.3 })} shadow={false} {...say(t, "THEO")} seed={2} />
           <Person x={1060} y={1094} look={AVA} mood={t < F(4, 0.4) ? "neutral" : "laugh"} t={t} p={pose("sit", { turn: -0.3 })} flip shadow={false} seed={3} />
-          <Person x={840} y={1094} look={YOU} mood={t < S(4) ? "determined" : "smug"} t={t} p={pose(t >= S(4) && t < S(5) ? "wave" : "sit", { turn: 0.3 })} shadow={false} seed={1} />
+          <Person x={840} y={1094} look={YOU} mood={t < S(4) ? "determined" : "smug"} t={t} p={pose(t >= S(4) && t < S(5) ? "wave" : "sit", { turn: 0.3 })} shadow={false} {...say(t, "YOU")} seed={1} />
           <Desk x={620} y={990} /><Desk x={840} y={990} /><Desk x={1060} y={990} />
         </Classroom>
       </VFrame>
