@@ -56,3 +56,4 @@ him" · 32 s Jace in YOUR mask · 35 s "I'm GHOST" · 41-44 s the threat (bigges
 
 **Vote options (user rule, 2026-12-05):** both options must lead to more parts; neither may end the story early. Test each with "if this wins, what are the next 2-3 parts?". Only the last 1-2 parts may offer an ending.
 - **Option rule (user, 2026-12-05):** an option must be something people WANT to type: a flex, a payback or a bold move ("show ur face" got 1,174 likes). Defensive options (hide, explain, wait) get few comments. Both options keep the stakes high and open a new problem.
+- **Option comments (user, 2026-12-05):** right after posting a part with options, Claude posts the two comments "A: ..." and "B: ..." itself (API; it can't pin them).
