@@ -54,7 +54,7 @@ part (the only Reels getting comments), so the bio sells the series + the vote, 
 ## Vote comments (user OK 2026-12-05)
 Claude posts the A and B options as two separate comments right after each series part goes up:
 `curl -s -X POST "https://graph.facebook.com/v23.0/<media-id>/comments" --data-urlencode "message=A = ..."` (works with
-misterwhatif12's token; first used on Part 2, 2026-12-05). Pinning is done in the app, if at all.
+misterwhatif12's token). From Part 3 on only: the user had already posted Part 2's options; two duplicates posted there by mistake were deleted (DELETE /{comment-id} works). Pinning is done in the app, if at all.
 
 ## Posting time, misterwhatif12 (Claude's call, user delegated it 2026-12-04)
 **~18:30 UTC (19:30 Spain in winter), every series part.** Why: (1) both series parts went up ~18:30 UTC and they are
