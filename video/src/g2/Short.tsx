@@ -8,6 +8,8 @@ import timeline from "../../public/ghost2/timeline.json";
 import lips from "../../public/ghost2/lips.json";
 import timelineYT from "../../public/ghost2yt/timeline.json";
 import lipsYT from "../../public/ghost2yt/lips.json";
+import timelineOld from "../../public/ghost2old/timeline.json";
+import lipsOld from "../../public/ghost2old/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, Mood, MOM, extra, font, Layer, Grad, Bloom, Dust, rnd } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
@@ -20,7 +22,10 @@ import { ME, ZOE, JACE, DEV, Mask, MaskHeld } from "../gh/Short";
 
 // yt = the YouTube cut: no comment vote (votes live on Instagram)
 // hook = the first card (the trial-reel variant tests a stranger-first hook)
-const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I SHOWED", "MY FACE"]) => {
+// vote = the end options (new: user 2026-12-05; old: kept to test which gets more comments)
+const NEW_VOTE = { a: ["GO LIVE", "on the lawn · 5M watching"], b: ["BUY MOM A NEW HOUSE", "somewhere else · $250,000"] } as const;
+const OLD_VOTE = { a: ["TELL MOM", "even the money"], b: ["HIDE AT ZOE'S", "tonight"] } as const;
+const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I SHOWED", "MY FACE"], vote: { a: readonly [string, string]; b: readonly [string, string] } = NEW_VOTE) => {
 const { S, E, F, say } = lines(TL, lp);
 // subscribers: 4.03M creeping up, +1M during the viral lines, then still climbing
 const subs = (t: number) => Math.round(4030000 + t * 380 + 1000000 * ease(t, S(11), E(12)));
@@ -102,10 +107,10 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
         <div style={{ padding: "18px 28px", fontSize: 36, color: "#0B0E1A", borderBottom: "4px solid #E8E8F0" }}>Top comment · Part 1</div>
         <div style={{ display: "flex", alignItems: "center", padding: "22px 28px", background: hi ? "#FFF0A8" : "transparent" }}>
           <div style={{ flex: 1 }}><div style={{ fontSize: 30, color: "#8A90A8" }}>@jakemurphyyea</div><div style={{ fontSize: 64, color: "#D9434F" }}>show ur face</div></div>
-          <div style={{ fontSize: 40, color: "#E0245E" }}>♥ 25</div>
+          <div style={{ fontSize: 40, color: "#E0245E" }}>♥ 1,297</div>
         </div>
       </div>}
-      {hi && !yt && <BigWord t={t} at={F(5, 0.4)} text="YOU VOTED" c="#FFE14A" top={1000} size={120} />}
+      {hi && !yt && <BigWord t={t} at={F(5, 0.4)} text="1,297 AGREED" c="#FFE14A" top={1000} size={110} />}
     </AbsoluteFill>
   );
 };
@@ -222,14 +227,14 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
         <Person x={880} y={1000} look={ME} mood="worried" t={t} p={pose("think", { turn: 0.3 })} seed={1} sweat />
       </Lawn>
     </VFrame>
-    <Vote t={t} at={S(17) + 0.2} a={["GO LIVE", "on the lawn · 5M watching"]} b={["BUY MOM A NEW HOUSE", "somewhere else · $250,000"]} top={360} />
+    <Vote t={t} at={S(17) + 0.2} a={[...vote.a]} b={[...vote.b]} top={360} />
     <Follow t={t} at={F(17, 0.85)} text={yt ? "Subscribe for Part 3" : "+ Follow for Part 3"} top={690} />
   </AbsoluteFill>
 );
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, reveal: Reveal, viral: Viral, home: Home, end: End };
 const Short: React.FC = () => (
-  <VShell titles={{ recap: "PREVIOUSLY", viral: "6TH PERIOD", home: "THAT NIGHT" }} timeline={TL} name={yt ? "ghost2yt" : "ghost2"} shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", DEV: "#8EE59B", MOM: "#FF9DB0" }} bg="#1E2A4A"
+  <VShell titles={{ recap: "PREVIOUSLY", viral: "6TH PERIOD", home: "THAT NIGHT" }} timeline={TL} name={yt ? "ghost2yt" : vote === OLD_VOTE ? "ghost2old" : "ghost2"} shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", DEV: "#8EE59B", MOM: "#FF9DB0" }} bg="#1E2A4A"
     hud={(t) => <TopCounter t={t} label="GHOST · SUBSCRIBERS" value={subs(t)} moving={t > S(11) && t < E(12)} unit="" />} />
 );
 return Short;
@@ -238,4 +243,7 @@ export const Short = make(timeline as Timeline, lips, false);
 export const DURATION = (timeline as Timeline).duration;
 export const ShortYT = make(timelineYT as Timeline, lipsYT, true);
 export const ShortTrial = make(timeline as Timeline, lips, false, ["200 FANS", "AT MY HOUSE"]);
+export const ShortOld = make(timelineOld as Timeline, lipsOld, false, undefined, OLD_VOTE);
+export const ShortOldTrial = make(timelineOld as Timeline, lipsOld, false, ["200 FANS", "AT MY HOUSE"], OLD_VOTE);
+export const DURATION_OLD = (timelineOld as Timeline).duration;
 export const DURATION_YT = (timelineYT as Timeline).duration;

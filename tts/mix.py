@@ -438,7 +438,7 @@ elif name in ("ghost1", "ghost1yt"):  # cues mirror video/src/gh/Short.tsx; ears
     for k in range(6):
         place(sfx, beat_, S(14) + k * 0.7, 0.3)  # a heartbeat under the threat and the question
     quiets = [(S(14), E(14) + 0.3)]
-elif name in ("ghost2", "ghost2yt"):  # cues mirror video/src/g2/Short.tsx; earshot foley, soft and low
+elif name in ("ghost2", "ghost2yt", "ghost2old"):  # cues mirror video/src/g2/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("crowd/cheer"), 0.1, 0.12)  # the cafeteria hypes Jace
     place(sfx, es("phone/vibrate"), S(4) + 0.1, 0.3)  # the threat, in the catch-up

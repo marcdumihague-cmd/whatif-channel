@@ -23,7 +23,9 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 
 ## Rules for every part (on top of the playbook)
 - Frame 1: the payoff image + "PART N" badge + a 3-5 word text hook on a solid box.
-- Part 1 ends "The most liked comment decides what happens next" (no options). Part 2+: "You guys voted for ___"
+- Part 1 ends "The most liked comment decides what happens next" (no options). Part 2 names the top commenter
+  ("@jakemurphyyea said it, and over 1,000 of you agreed"). **From Part 2's vote on, ALL comments decide (user,
+  2026-12-05):** "Comment A or B", count every A and B comment, most votes wins (not the top comment). Part 2+: "You guys voted for ___"
   early, a ~4-line catch-up over action, two tempting risky options, "Vote in the comments".
 - Follow nudge: "+ Follow for Part N+1" pill near the end question; caption line "Follow so you don't miss Part N+1".
 - 50-65 s per part. A new place every 6-8 s.
@@ -43,7 +45,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 - Category: Digital creator. Professional account (needed for the API). No link for now. Pin Part 1 once posted.
 
 ## Vote log
-| Part | Ending | Winner (most liked) |
+| Part | Ending | Winner (Part 1: most liked comment; Part 2 on: most A/B comments) |
 |---|---|---|
 | 1 | Jace texts: "I know it's you. Play along, or everyone sees your face." Open: the top comment decides | @jakemurphyyea "show ur face" (25 likes at 2.5 h, 52 at 3 h) |
 | 2 | You unmask in front of the school, +1M subs, Zoe flirts; Jace posts your address, 200 fans on the lawn, Mom at the door. A: go live on the lawn, 5M watching, Mom too / B: spend $250,000, buy Mom a new house somewhere else tonight (the user's option) (first options "tell Mom / hide at Zoe's" dropped as too weak, user 2026-12-05) | (pending) |

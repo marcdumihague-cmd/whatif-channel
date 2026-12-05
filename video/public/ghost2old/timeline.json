@@ -1,0 +1,142 @@
+{
+ "duration": 57.379,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "ZOE",
+   "text": "Everyone shut up! GHOST is taking off his mask!",
+   "say": "Everyone shut up! Ghost is taking off his mask!",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.13
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "That's Jace. He's not GHOST. You are.",
+   "say": "That's Jace. He's not Ghost. You are.",
+   "start": 3.31,
+   "end": 6.228
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "4 million subscribers. Nobody knows your face.",
+   "start": 6.528,
+   "end": 9.231
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Jace stole your mask, and your crush.",
+   "start": 9.411,
+   "end": 11.596
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Then he texted you a photo of your face. Play along, or he leaks it.",
+   "start": 11.776,
+   "end": 15.474
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "@jakemurphyyea said it, and over 1,000 of you agreed: show your face.",
+   "hit": true,
+   "say": "Jake Murphy yay said it, and over one thousand of you agreed: show your face.",
+   "start": 15.654,
+   "end": 20.318
+  },
+  {
+   "scene": "reveal",
+   "who": "YOU",
+   "text": "Hey, Jace. Do the voice.",
+   "start": 20.618,
+   "end": 22.444
+  },
+  {
+   "scene": "reveal",
+   "who": "JACE",
+   "text": "The... the what?",
+   "start": 22.624,
+   "end": 23.925
+  },
+  {
+   "scene": "reveal",
+   "who": "YOU",
+   "text": "What's up, ghosts!",
+   "say": "What's up, ghosts!!",
+   "start": 24.105,
+   "end": 25.19
+  },
+  {
+   "scene": "reveal",
+   "who": "NARRATOR",
+   "text": "Every kid in this room knows that voice. Then you take the mask off.",
+   "hit": true,
+   "start": 25.37,
+   "end": 28.937
+  },
+  {
+   "scene": "reveal",
+   "who": "ZOE",
+   "text": "Wait... YOU'RE GHOST?!",
+   "say": "Wait... YOU'RE Ghost?!",
+   "start": 29.117,
+   "end": 30.882
+  },
+  {
+   "scene": "viral",
+   "who": "NARRATOR",
+   "text": "Phones out. By sixth period, the clip has 9 million views.",
+   "start": 31.182,
+   "end": 35.331
+  },
+  {
+   "scene": "viral",
+   "who": "DEV",
+   "text": "Bro. You just gained a million subscribers. In one day.",
+   "start": 35.511,
+   "end": 38.14
+  },
+  {
+   "scene": "viral",
+   "who": "ZOE",
+   "text": "So... about that marrying thing.",
+   "hit": true,
+   "start": 38.32,
+   "end": 40.437
+  },
+  {
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "Then you get home. 200 fans. On your lawn. Screaming your name.",
+   "start": 40.737,
+   "end": 45.188
+  },
+  {
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "Jace posted your address.",
+   "start": 45.368,
+   "end": 46.768
+  },
+  {
+   "scene": "home",
+   "who": "MOM",
+   "text": "Why are 200 kids screaming GHOST at my door?",
+   "say": "Why are 200 kids screaming GHOST at my door?!",
+   "hit": true,
+   "start": 46.948,
+   "end": 50.283
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: tell Mom everything, even the money. B: hide at Zoe's tonight. Comment A or B.",
+   "start": 50.583,
+   "end": 56.179
+  }
+ ]
+}

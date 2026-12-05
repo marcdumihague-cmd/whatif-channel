@@ -1,5 +1,5 @@
 {
- "duration": 60.588,
+ "duration": 62.041,
  "lines": [
   {
    "scene": "hook",
@@ -42,84 +42,85 @@
   {
    "scene": "recap",
    "who": "NARRATOR",
-   "text": "You guys voted: show your face.",
+   "text": "@jakemurphyyea said it, and over 1,000 of you agreed: show your face.",
    "hit": true,
+   "say": "Jake Murphy yay said it, and over one thousand of you agreed: show your face.",
    "start": 15.654,
-   "end": 18.204
+   "end": 20.318
   },
   {
    "scene": "reveal",
    "who": "YOU",
    "text": "Hey, Jace. Do the voice.",
-   "start": 18.504,
-   "end": 20.329
+   "start": 20.618,
+   "end": 22.444
   },
   {
    "scene": "reveal",
    "who": "JACE",
    "text": "The... the what?",
-   "start": 20.509,
-   "end": 21.81
+   "start": 22.624,
+   "end": 23.925
   },
   {
    "scene": "reveal",
    "who": "YOU",
    "text": "What's up, ghosts!",
    "say": "What's up, ghosts!!",
-   "start": 21.99,
-   "end": 23.075
+   "start": 24.105,
+   "end": 25.19
   },
   {
    "scene": "reveal",
    "who": "NARRATOR",
    "text": "Every kid in this room knows that voice. Then you take the mask off.",
    "hit": true,
-   "start": 23.255,
-   "end": 26.823
+   "start": 25.37,
+   "end": 28.937
   },
   {
    "scene": "reveal",
    "who": "ZOE",
    "text": "Wait... YOU'RE GHOST?!",
    "say": "Wait... YOU'RE Ghost?!",
-   "start": 27.003,
-   "end": 28.768
+   "start": 29.117,
+   "end": 30.882
   },
   {
    "scene": "viral",
    "who": "NARRATOR",
    "text": "Phones out. By sixth period, the clip has 9 million views.",
-   "start": 29.068,
-   "end": 33.217
+   "start": 31.182,
+   "end": 35.331
   },
   {
    "scene": "viral",
    "who": "DEV",
    "text": "Bro. You just gained a million subscribers. In one day.",
-   "start": 33.397,
-   "end": 36.025
+   "start": 35.511,
+   "end": 38.14
   },
   {
    "scene": "viral",
    "who": "ZOE",
    "text": "So... about that marrying thing.",
    "hit": true,
-   "start": 36.205,
-   "end": 38.322
+   "start": 38.32,
+   "end": 40.437
   },
   {
    "scene": "home",
    "who": "NARRATOR",
    "text": "Then you get home. 200 fans. On your lawn. Screaming your name.",
-   "start": 38.622,
-   "end": 43.073
+   "start": 40.737,
+   "end": 45.188
   },
   {
    "scene": "home",
    "who": "NARRATOR",
    "text": "Jace posted your address.",
-   "start": 43.253,
-   "end": 44.653
+   "start": 45.368,
+   "end": 46.768
   },
   {
    "scene": "home",
@@ -127,16 +128,16 @@
    "text": "Why are 200 kids screaming GHOST at my door?",
    "say": "Why are 200 kids screaming GHOST at my door?!",
    "hit": true,
-   "start": 44.833,
-   "end": 48.169
+   "start": 46.948,
+   "end": 50.283
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "A: go live on the lawn, in front of 5 million people. Mom too. B: spend 250,000 dollars and buy Mom a new house, somewhere else. Tonight. Vote in the comments.",
-   "say": "A: go live on the lawn, in front of 5 million people. Mom too. B: spend two hundred fifty thousand dollars and buy Mom a new house, somewhere else. Tonight. Vote in the comments.",
-   "start": 48.469,
-   "end": 59.388
+   "text": "A: go live on the lawn, in front of 5 million people. Mom too. B: spend 250,000 dollars and buy Mom a new house, somewhere else. Tonight. Comment A or B.",
+   "say": "A: go live on the lawn, in front of 5 million people. Mom too. B: spend two hundred fifty thousand dollars and buy Mom a new house, somewhere else. Tonight. Comment A or B.",
+   "start": 50.583,
+   "end": 60.841
   }
  ]
 }
