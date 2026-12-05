@@ -64,6 +64,8 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 3. Name the cause in one sentence, write it in `lessons.md`, and change the matching rule here.
 4. Re-run the outlier scan in the niche at least weekly; borrow one new working element per video.
 5. The next video must visibly apply the newest rule.
+7. (user, 2026-12-05) After every insights check: push only what's NEW (grep lessons/playbook/research first);
+   a repeat finding gets at most a one-line "confirmed again" with its numbers, never a re-written lesson.
 6. (from GHOST Part 1, 60K views + 859 follows on a new account, `research/ghost1-why-it-worked-2026-12-05.md`)
    Series Part 1 ends "The most liked comment decides what happens next", on a dilemma with an obvious 3-word
    answer; give the viewer a secret by second 5; line 1 is an insult or threat; two escalations in the last 20 s;

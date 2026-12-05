@@ -146,7 +146,10 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
 - **Shared learning (user rule, 2026-12-04):** every session saves EVERYTHING it learns in this repo the same day
   (lessons in `youtube/lessons.md` tagged with the account, e.g. "(lockedin)", "(ghost)", "(misterwhatif)"; stats and
   research in `research/`; rule changes in `youtube/playbook.md`), commits and pushes, so every channel learns from
-  the others. A lesson that only lives in one chat is lost. At the start of each task, pull and re-read
+  the others. A lesson that only lives in one chat is lost.
+  **After every post's insights (user rule, 2026-12-05):** each time a session reads a posted video's insights, it pushes
+  what it learned to the repo, but ONLY new findings: grep `youtube/lessons.md`, `youtube/playbook.md` and `research/`
+  first, and skip anything already there (at most a one-line "confirmed again" with the new numbers). At the start of each task, pull and re-read
   `youtube/lessons.md` and `youtube/playbook.md`, and apply what the other channels learned.
 - Only the session that owns lockedin.animatedstories posts there (never two sessions posting).
 - **Lanes decided (user, 2026-12-04):**
