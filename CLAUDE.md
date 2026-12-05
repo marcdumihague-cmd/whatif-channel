@@ -154,7 +154,9 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
 - Only the session that owns lockedin.animatedstories posts there (never two sessions posting).
 - **Lanes decided (user, 2026-12-04):**
   - **Session 1** (the original session, environment `whatif-channel`) = lockedin.animatedstories (Claude posts, token
-    saved on `whatif-channel`; series `youtube/locked-series.md`).
+    saved on `whatif-channel`). **Standalone Reels only from 2026-12-05 (user rule)**: no more series there (Locked In and
+    the bodyguard series are stopped); each Reel must pass the whole playbook before posting; post as soon as the previous
+    Reel's views have gone flat (no need to ask).
   - **Session 2** = the user's new third account (handle: ask the user) and the GHOST series (`youtube/ghost-series.md`),
     environment `whatif-ghost` with that account's own token. Hand-over: `youtube/handoff-session2.md`.
   - **Session 3** = misterwhatif (YouTube, TikTok, Instagram misterwhatif12; the user posts YouTube/TikTok; since 2026-12-04
