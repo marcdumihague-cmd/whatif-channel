@@ -1,5 +1,5 @@
 {
- "duration": 70.108,
+ "duration": 64.658,
  "lines": [
   {
    "scene": "hook",
@@ -8,147 +8,118 @@
    "say": "My CAR... against everything you have, burger boy. One spin!",
    "hit": true,
    "start": 0.0,
-   "end": 4.369
+   "end": 4.363
   },
   {
    "scene": "recap",
    "who": "NARRATOR",
    "text": "Max, the rich kid, bet you 100 dollars you can't make 10,000 by prom. Or his dad gets you fired.",
    "say": "Max, the rich kid, bet you a hundred dollars you can't make ten thousand by prom. Or his dad gets you fired.",
-   "start": 4.649,
-   "end": 10.984
+   "start": 4.643,
+   "end": 10.978
   },
   {
    "scene": "recap",
    "who": "NARRATOR",
    "text": "You turned it into 1,514. So Max put his car on the table.",
    "say": "You turned it into fifteen hundred and fourteen. So Max put his car on the table.",
-   "start": 11.144,
-   "end": 15.958
+   "start": 11.138,
+   "end": 15.951
   },
   {
    "scene": "recap",
    "who": "NARRATOR",
    "text": "But his table has a hidden button.",
-   "start": 16.118,
-   "end": 17.649
+   "start": 16.111,
+   "end": 17.643
   },
   {
    "scene": "recap",
    "who": "YOU",
-   "text": "And you guys voted: take the bet. Ava cuts the wire.",
+   "text": "And you guys voted: go live and expose him.",
    "hit": true,
-   "start": 17.809,
-   "end": 21.352
+   "start": 17.803,
+   "end": 20.492
   },
   {
-   "scene": "under",
-   "who": "AVA",
-   "text": "Keep him talking. Thirty seconds.",
-   "say": "Keep him talking. Thirty seconds.",
-   "start": 21.632,
-   "end": 23.902
-  },
-  {
-   "scene": "under",
+   "scene": "expose",
    "who": "YOU",
-   "text": "Hey Max. Nice table. Your dad buy you that too?",
-   "start": 24.062,
-   "end": 27.04
+   "text": "Jake, keep filming. Everyone, look under his table!",
+   "say": "Jake, keep filming. Everyone... look under his TABLE!",
+   "start": 20.772,
+   "end": 23.687
   },
   {
-   "scene": "under",
-   "who": "MAX",
-   "text": "Stop stalling, burger boy! Spin it!",
-   "say": "Stop stalling, burger boy! SPIN IT!",
-   "start": 27.2,
-   "end": 30.259
-  },
-  {
-   "scene": "under",
-   "who": "THEO",
-   "text": "Bro, I took side bets. Forty people bet on Max.",
-   "say": "Bro, I took side bets. Forty people bet on Max!",
-   "start": 30.419,
-   "end": 33.386
-  },
-  {
-   "scene": "spin",
+   "scene": "expose",
    "who": "NARRATOR",
-   "text": "The wheel spins. Max presses his knee into the button. Nothing happens.",
+   "text": "Under the table: a red button. A wire to the wheel. Live, for everyone.",
    "hit": true,
-   "start": 33.666,
-   "end": 37.602
+   "start": 23.847,
+   "end": 29.153
   },
   {
-   "scene": "spin",
+   "scene": "expose",
+   "who": "AVA",
+   "text": "He's been rigging it all night. I watched him.",
+   "start": 29.313,
+   "end": 31.78
+  },
+  {
+   "scene": "expose",
    "who": "MAX",
-   "text": "What? No, no, no...",
-   "start": 37.762,
-   "end": 39.714
+   "text": "It's a joke! It's not even plugged in!",
+   "say": "It's a JOKE! It's not even plugged in!",
+   "start": 31.94,
+   "end": 34.33
   },
   {
-   "scene": "spin",
+   "scene": "expose",
    "who": "THEO",
-   "text": "Come on, come on, come on...",
-   "start": 39.874,
-   "end": 41.811
+   "text": "Bro, the live just hit 48,000. And they're sending tips.",
+   "say": "Bro, the live just hit forty-eight thousand. And they're sending tips!",
+   "start": 34.49,
+   "end": 37.694
   },
   {
-   "scene": "win",
-   "who": "THEO",
-   "text": "RED! It's RED!",
-   "say": "RED! It's RED!",
-   "hit": true,
-   "start": 42.091,
-   "end": 43.542
-  },
-  {
-   "scene": "win",
+   "scene": "expose",
    "who": "NARRATOR",
-   "text": "His car. Plus 600 dollars from Theo's side bets.",
-   "say": "His car. Plus six hundred dollars from Theo's side bets.",
-   "start": 43.702,
-   "end": 46.938
+   "text": "600 dollars in tips. And 40 people want their money back. From Max.",
+   "say": "Six hundred dollars in tips. And forty people want their money back. From Max.",
+   "start": 37.854,
+   "end": 42.424
   },
   {
    "scene": "twist",
    "who": "MAX",
-   "text": "Keep the keys. The car's in my dad's name. You can't sell it.",
-   "say": "Keep the keys. The car's in my DAD'S name. You can't sell it.",
-   "start": 47.218,
-   "end": 50.201
-  },
-  {
-   "scene": "twist",
-   "who": "MAX",
-   "text": "Oh, and check your phone.",
-   "say": "Oh... and check your phone.",
-   "start": 50.361,
-   "end": 52.398
+   "text": "You think you won? Check your phone, burger boy.",
+   "say": "You think you WON? Check your phone, burger boy.",
+   "start": 42.704,
+   "end": 45.759
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "A text from your boss. Don't come in Monday. You're fired.",
    "hit": true,
-   "start": 52.558,
-   "end": 55.974
+   "start": 45.919,
+   "end": 49.334
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
-   "text": "You won his car. And lost the job that pays half your mom's rent.",
-   "start": 56.134,
-   "end": 59.983
+   "text": "Then a text from Max's dad. Delete the video and get 2,000 dollars. Or your mom's lease is over.",
+   "say": "Then a text from Max's dad. Delete the video, and get two thousand dollars. Or your mom's lease is over.",
+   "hit": true,
+   "start": 49.494,
+   "end": 55.241
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "Turn Max's own car into a delivery hustle? Or team up with Ava and sell her jewelry to the 48,000 people who just watched this? Vote in the comments.",
-   "say": "Turn Max's own car into a delivery hustle? Or team up with Ava, and sell her jewelry to the forty-eight thousand people who just watched this? Vote in the comments.",
-   "start": 60.263,
-   "end": 68.908
+   "text": "Take the 2,000 dollars and delete the video? Or keep it up, and team up with Ava to sell her jewelry to 48,000 new fans? Vote in the comments.",
+   "say": "Take the two thousand dollars, and delete the video? Or keep it up, and team up with Ava to sell her jewelry to forty-eight thousand new fans? Vote in the comments.",
+   "start": 55.521,
+   "end": 63.458
   }
  ]
 }

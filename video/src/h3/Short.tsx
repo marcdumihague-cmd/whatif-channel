@@ -139,7 +139,7 @@ const Comments: React.FC<ShotProps> = ({ t, t0, t1 }) => {
 // 5-10: you turn Jake's camera under the table: the button and the wire, live; Ava backs you; Max blusters; the live
 // explodes; the room turns on Max
 const Expose: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 600, 1.6), C(960, 600, 1.75)], [S(6) - 0.1, C(1190, 880, 3.4), C(1195, 880, 3.6)], [S(7) - 0.1, C(940, 560, 2.4), C(940, 550, 2.7)], [S(8) - 0.1, C(1210, 540, 2.8), C(1210, 530, 3.1)], [S(9) - 0.1, C(720, 560, 2.6), C(720, 550, 2.9)], [S(10) - 0.1, C(960, 600, 1.42), C(960, 600, 1.55)]], t1);
+  const cam = cuts(t, [[0, C(960, 600, 1.6), C(960, 600, 1.75)], [S(6) - 0.1, C(1190, 880, 3.4), C(1195, 880, 3.6)], [F(6, 0.6), C(960, 600, 1.42), C(960, 600, 1.55)], [S(7) - 0.1, C(940, 560, 2.4), C(940, 550, 2.7)], [S(8) - 0.1, C(1210, 540, 2.8), C(1210, 530, 3.1)], [S(9) - 0.1, C(720, 560, 2.6), C(720, 550, 2.9)], [S(10) - 0.1, C(960, 600, 1.42), C(960, 600, 1.55)]], t1);
   const angry = t >= S(10);
   return (
     <AbsoluteFill>
@@ -152,7 +152,8 @@ const Expose: React.FC<ShotProps> = ({ t, t1 }) => {
         </Basement>
       </VFrame>
       {t < S(6) && <Label t={t} at={F(5, 0.3)} y={460} text="LIVE ON JAKE'S PHONE" bg="#FF8A8A" />}
-      {t >= S(6) && t < S(7) && <Label t={t} at={F(6, 0.4)} y={1150} text="RIGGED" bg="#FF6B6B" />}
+      {t >= S(6) && t < F(6, 0.6) && <Label t={t} at={F(6, 0.3)} y={1150} text="RIGGED" bg="#FF6B6B" />}
+      {t >= F(6, 0.6) && t < S(7) && <BigWord t={t} at={F(6, 0.62)} text="RIGGED. LIVE." c="#FF6B6B" top={1200} size={110} />}
       {t >= S(9) && t < S(10) && <BigWord t={t} at={F(9, 0.3)} text="48,000 WATCHING" c="#FFE14A" top={380} size={96} />}
       {angry && <Label t={t} at={F(10, 0.55)} y={460} text="40 PEOPLE WANT A REFUND" bg="#FFE14A" />}
       <PlusMoney t={t} at={F(10, 0.3)} text="+$600" y={900} />
@@ -167,8 +168,8 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
         <Basement t={t}>
-          <People t={t} ava={1010} avaMood="worried" max={t >= S(12) ? "smug" : "laugh"} maxP={t < S(12) ? pose("holdUp", { turn: -0.5, aR: 120 }) : undefined} you={t >= S(12) ? "shocked" : "worried"} youP={t >= S(12) ? pose("phone", { turn: 0.5 }) : undefined} />
-          <Table t={t} chips={1} keys={0} button={1} />
+          <People t={t} ava={1010} avaMood="worried" max={t >= S(12) ? "smug" : "laugh"} maxP={pose("hips", { turn: -0.5 })} you={t >= S(12) ? "shocked" : "worried"} youP={t >= S(12) ? pose("phone", { turn: 0.5 }) : undefined} />
+          <Table t={t} chips={-1} keys={0} button={1} />
         </Basement>
       </VFrame>
       <PhoneCard t={t} at={S(12) + 0.1} until={S(13) - 0.05} title="Boss (Big Bun Burgers)" top={420}>
