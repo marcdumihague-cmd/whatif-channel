@@ -56,3 +56,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
   own computer.
 - `ig-monetization-2026-12-04.md`: what Instagram pays and the follower thresholds (no open per-view program).
 - `stats-thoughts-tiktok-2026-12-05.md`: thoughts Short on TikTok at 3 h; the 0:01 cliff mapped to the narrator premise line.
+- `stats-lockedin-2026-12-05.md`: lockedin Reel numbers by age (mall1, bg1).
