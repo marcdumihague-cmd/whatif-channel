@@ -58,3 +58,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
 - `money-plan-2026-12-04.md`: THE money goal (YouTube Partner Program + Full Story long videos), what each platform pays from Spain, milestones.
 - `idea-check-2026-12-04-underestimated.md`: the trial long video idea ($1,000 every time someone underestimates you): saturation table.
 - `stats-thoughts-tiktok-2026-12-05.md`: thoughts Short on TikTok at 3 h; the 0:01 cliff mapped to the narrator premise line.
+- `stats-lockedin-2026-12-05.md`: lockedin Reel numbers by age (mall1, bg1).
