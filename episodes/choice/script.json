@@ -16,9 +16,9 @@
  "lines": [
   {
    "scene": "hook",
-   "who": "NARRATOR",
-   "text": "1 million dollars, or your crush. You have 10 seconds.",
-   "say": "One million dollars, or your crush. You have ten seconds.",
+   "who": "MAN",
+   "text": "1 million dollars, or her. You have 10 seconds.",
+   "say": "One million dollars, or HER. You have ten seconds.",
    "hit": true
   },
   {
