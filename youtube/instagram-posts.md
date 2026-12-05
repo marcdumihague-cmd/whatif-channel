@@ -7,3 +7,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 | 2026-12-03 | laugh (DUPLICATE of misterwhatif, deleted by the user) | 18226301944351990 | https://www.instagram.com/reel/Dgf6Wvrtsp3/ |
 | 2026-12-04 | mall1 | 18157134652553422 | https://www.instagram.com/reel/Dgh878rBpdS/ |
 | 2026-12-05 | bg1 | 18365275183218514 | https://www.instagram.com/reel/Dgjgj6PBPg2/ |
+| 2026-12-05 | fake | 17876642541640610 | https://www.instagram.com/reel/DgkUbYRhQtK/ |
