@@ -18,7 +18,7 @@ Description:
 
 Tags: embarrass yourself in front of your crush, cringe, crush, 1000 dollars every time, what if, what if animation, animated story, shorts
 
-Pin this comment: "A = keep going 💸 / B = stop now 😭"
+Post TWO separate comments right after posting and pin both (2026-12-05: one comment with both options lets nobody vote with likes): "A = keep going 💸" and "B = stop now 😭". Most likes wins.
 
 ## TikTok
 

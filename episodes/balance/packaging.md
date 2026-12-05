@@ -18,7 +18,7 @@ Description:
 
 Tags: sent my crush my bank balance, texted my crush by accident, crush, bank balance, broke, what if, what if animation, animated story, shorts
 
-Pin this comment: "A = mad 😤 / B = flattered 💜"
+Post TWO separate comments right after posting and pin both (2026-12-05: one comment with both options lets nobody vote with likes): "A = mad 😤" and "B = flattered 💜". Most likes wins.
 
 ## TikTok
 
