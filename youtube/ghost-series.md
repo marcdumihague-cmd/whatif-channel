@@ -46,7 +46,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 | Part | Ending | Winner (most liked) |
 |---|---|---|
 | 1 | Jace texts: "I know it's you. Play along, or everyone sees your face." Open: the top comment decides | @jakemurphyyea "show ur face" (25 likes at 2.5 h, 52 at 3 h) |
-| 2 | You unmask in front of the school, +1M subs, Zoe flirts; Jace posts your address, 200 fans on the lawn, Mom at the door. A: tell Mom everything (even the money) / B: hide at Zoe's tonight | (pending) |
+| 2 | You unmask in front of the school, +1M subs, Zoe flirts; Jace posts your address, 200 fans on the lawn, Mom at the door. A: go live on the lawn, 5M watching, Mom too / B: spend $250,000, buy Mom a new house somewhere else tonight (the user's option) (first options "tell Mom / hide at Zoe's" dropped as too weak, user 2026-12-05) | (pending) |
 
 ## Beat map, Part 1 (stacked mini peaks; estimated times)
 0 s insult (70) · 9 s "standing right next to her" (contrast, 90) · 13 s you, masked, on camera · 17 s mom at the
@@ -54,3 +54,4 @@ door while you're masked (near miss) · 20 s rent: release · 25 s "$38,214" (sp
 him" · 32 s Jace in YOUR mask · 35 s "I'm GHOST" · 41-44 s the threat (biggest peak) · 48 s the open question.
 
 **Vote options (user rule, 2026-12-05):** both options must lead to more parts; neither may end the story early. Test each with "if this wins, what are the next 2-3 parts?". Only the last 1-2 parts may offer an ending.
+- **Option rule (user, 2026-12-05):** an option must be something people WANT to type: a flex, a payback or a bold move ("show ur face" got 1,174 likes). Defensive options (hide, explain, wait) get few comments. Both options keep the stakes high and open a new problem.

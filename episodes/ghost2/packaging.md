@@ -10,8 +10,9 @@ Part 1's top comment: @jakemurphyyea "show ur face" (25 likes, 2026-12-04 22:30 
 face" 3). Credited on screen at ~16 s.
 
 ## Ending (keeps the series going, rule 2026-12-05)
-A: tell Mom everything, even the money -> Mom's reaction, she wants to manage/quit the channel, Jace escalates.
-B: hide at Zoe's tonight -> a night at the crush's house, Mom panics, Jace finds out, Zoe's own secret.
+A: go live on the lawn, 5M watching, Mom too -> Part 3: the live goes huge, Jace crashes the chat/stream, Mom learns everything on camera; Part 4: Mom wants to quit the channel, a sponsor offers $1M, Jace's dad threatens to sue.
+B: spend $250,000 and buy Mom a new house somewhere else, tonight (the user's option) -> Part 3: the move, Mom asks where the money came from, a new school where nobody knows GHOST... yet; Part 4: Zoe follows, Jace leaks the new address too.
+(Changed 2026-12-05 after the user found the first options too weak: "tell Mom / hide at Zoe's" were defensive; both new ones are flexes people want to type, each blowing up in a new way. The two morning trial reels still carry the old options.)
 
 ## Instagram Reels caption (caption.py: READY)
 ```
@@ -21,7 +22,7 @@ Which one? A or B, the most liked decides Part 3 👇 Follow so you don't miss P
 #animation #crush #storytime #whatif #lovestory
 ```
 Cover: the first frame (PART 2 + "I SHOWED MY FACE", Jace in the mask, Zoe, you).
-After posting: pin two comments "A: tell Mom everything" and "B: hide at Zoe's"; reply to early comments.
+After posting: pin two comments "A: go live on the lawn" and "B: buy Mom a new house somewhere else"; reply to early comments.
 
 ## YouTube Shorts (new GHOST channel; upload the YouTube cut `video/out/ghost2yt.mp4`, no comment vote)
 Title: **My Crush Doesn't Know I'm Her Favorite YouTuber (Part 2)** (same series title, numbered: viewers search the

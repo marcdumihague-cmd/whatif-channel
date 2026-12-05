@@ -222,8 +222,8 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
         <Person x={880} y={1000} look={ME} mood="worried" t={t} p={pose("think", { turn: 0.3 })} seed={1} sweat />
       </Lawn>
     </VFrame>
-    <Vote t={t} at={S(17) + 0.2} a={["TELL MOM", "even the money"]} b={["HIDE AT ZOE'S", "tonight"]} top={360} />
-    <Follow t={t} at={F(17, 0.85)} text={yt ? "Subscribe for Part 3" : "+ Follow for Part 3"} />
+    <Vote t={t} at={S(17) + 0.2} a={["GO LIVE", "on the lawn · 5M watching"]} b={["BUY MOM A NEW HOUSE", "somewhere else · $250,000"]} top={360} />
+    <Follow t={t} at={F(17, 0.85)} text={yt ? "Subscribe for Part 3" : "+ Follow for Part 3"} top={690} />
   </AbsoluteFill>
 );
 
