@@ -22,8 +22,8 @@ import { JAKE, Basement, Table, WheelTop, grade } from "../h2/Short";
 const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
-// the real top comment of Part 2 (A side); set from the API before the final render
-const TOP = { user: "@sheluvvlex", text: "TAKE THE BET. GO BIG OR GO HOME", likes: "9.8K" };
+// real Part 2 comments only (API, 2026-12-05 16:15 UTC: A 3, B 3, one asking for both; no likes, so no like counts shown)
+const TOP = { user: "@sheluvvlex", text: "TAKE THE BET, GO BIG OR GO HOME", likes: "" };
 const money = (t: number) => keys(t, [[F(2, 0.3), 100], [F(2, 0.7), 1514], [S(13), 1514], [F(13, 0.5), 2114]]);
 const live = (t: number) => Math.round(keys(t, [[S(5), 214], [S(9), 3100], [S(12), 12400], [S(13), 48213]]));
 const snip = () => F(8, 0.85);
@@ -53,7 +53,7 @@ const Part: React.FC = () => (
   <div style={{ position: "absolute", top: 225, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 3</div>
 );
 const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > until ? null : (
-  <div style={{ position: "absolute", top: 400, left: 50, right: 50, padding: "22px 10px 26px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #6BFFA6", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
+  <div style={{ position: "absolute", top: 720, left: 50, right: 50, padding: "22px 10px 26px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #6BFFA6", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
     <div style={{ fontSize: 100, color: "#6BFFA6" }}>HIS CAR</div>
     <div style={{ fontSize: 76, color: "#FFFFFF", marginTop: 8 }}>OR EVERYTHING</div>
   </div>
@@ -71,7 +71,7 @@ const Live: React.FC<{ t: number }> = ({ t }) => (
 // 0: frame 1 = the keys and your chips on the felt; Max grins; a low cut to Ava's scissors at the button
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   const low = F(0, 0.55);
-  const cam = cuts(t, [[0, C(1000, 760, 2.4), C(1000, 760, 2.7)], [low, C(1150, 880, 3.0), C(1160, 880, 3.4)]], t1);
+  const cam = cuts(t, [[0, C(1110, 720, 2.4), C(1110, 720, 2.7)], [low, C(1150, 880, 3.0), C(1160, 880, 3.4)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
@@ -79,7 +79,6 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
           <People t={t} youP={pose("hold", { turn: 0.5 })} />
           <Table t={t} chips={1} keys={0} button={1} />
           {t >= low && <AvaUnder t={t} cutting />}
-          <Tag t={t} at={0.3} until={low} x={1040} y={700} text="HIS CAR" bg="#6BFFA6" size={40} />
         </Basement>
       </VFrame>
       <Part />
@@ -128,7 +127,7 @@ const TableFlash: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // 4: Part 2's comments: the top one lights up
 const Comments: React.FC<ShotProps> = ({ t, t0, t1 }) => {
-  const rows: [string, string, string][] = [[TOP.user, TOP.text, TOP.likes], ["@shisui._j", "go live AND cut the button", "2.2K"], ["@theo_fan", "B. expose him", "1.4K"], ["@kayla.mp4", "Ava is the real one", "880"]];
+  const rows: [string, string, string][] = [[TOP.user, TOP.text, TOP.likes], ["@shisui._j", "go live while Ava cuts the button", ""], ["@chris__davidson", "A", ""], ["@b.house73", "A", ""]];
   const hi = t >= F(4, 0.4);
   return (
     <AbsoluteFill>
@@ -142,7 +141,7 @@ const Comments: React.FC<ShotProps> = ({ t, t0, t1 }) => {
         {rows.map(([u, c, l], i) => (
           <div key={u} style={{ display: "flex", alignItems: "center", padding: "16px 28px", background: i === 0 && hi ? "#E2FFE9" : "transparent", transform: `scale(${i === 0 && hi ? 1 + 0.04 * Math.min(1, pop(t, F(4, 0.4))) : 1})` }}>
             <div style={{ flex: 1 }}><div style={{ fontSize: 26, color: "#8A90A8" }}>{u}</div><div style={{ fontSize: i === 0 ? 44 : 34, color: i === 0 ? "#1F9A4A" : "#0B0E1A" }}>{c}</div></div>
-            <div style={{ fontSize: 30, color: "#E0245E" }}>♥ {l}</div>
+            {l && <div style={{ fontSize: 30, color: "#E0245E" }}>♥ {l}</div>}
           </div>
         ))}
       </div>

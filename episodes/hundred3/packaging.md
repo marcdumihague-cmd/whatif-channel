@@ -26,8 +26,8 @@ Tags: 100 to 10000, prove him wrong, rich kid, roulette, won his car, what if, a
 
 ## Instagram Reels (Claude posts)
 Caption (ig-caption: REVIEW, only the known false "no call to action" WARN; first line lands whole):
-> You voted A: take the bet 🎰 Part 3
-> Ava cut his button. I won Max's car. Then my boss texted... Comment A or B for Part 4 👇
+> Part 3: the vote was a tie. I took the bet 🎰
+> Ava cut his button. I won Max's car. Then my boss texted... Vote for Part 4: like the A or B comment 👇
 > Follow so you don't miss Part 4 🔥
 > #animation #storytime #whatif #crush #money
 
