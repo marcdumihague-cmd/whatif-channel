@@ -24,3 +24,5 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 ## Posts by Claude
 | Date | Name | Media id | Link |
 |---|---|---|---|
+| 2026-12-06 | hundred3 | 18120988319110163 | https://www.instagram.com/reel/DgngYBttVj7/ |
+| 2026-12-06 | hundred2 stats @48 h | 11,804 views / 8,282 reach / 39.5 s / 287 likes / 21 comments / 14 saves / 2 shares; followers 17 |
