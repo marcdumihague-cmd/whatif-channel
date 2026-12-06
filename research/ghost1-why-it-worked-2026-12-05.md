@@ -68,3 +68,8 @@ Three trial reels of the same Part 2 (non-followers only): opening card "200 FAN
 views vs 3,176 for "I SHOWED MY FACE" (the action), 3x, with only that card different. Rule: the first card shows the
 most surprising result. Bold ending options tied defensive ones on comment rate but produced clearer votes.
 
+
+## Update: Part 2 at 13.5 h (2026-12-06 morning)
+Same-opening trials, different endings: bold options (go live / buy Mom a house) 7,229 views vs defensive (tell Mom /
+hide at Zoe's) 3,626, so the stronger ending doubled reach, not only comments. Final vote B 90 / A 32. Part 2 to followers:
+35.4K views at 13.5 h, 1.0% comments per reach (2x Part 1's rate).

@@ -18,3 +18,10 @@
 | 2026-12-05 19:32 (9.5 h, trial) | ghost2-trialA (I SHOWED MY FACE, old end) | 3,176 | 2,235 | 84 | 16 | 9 | 5 | 40.4 s of 55 s | |
 | 2026-12-05 19:32 (9.5 h, trial) | ghost2-trialB (200 FANS, old end) | 9,393 | 5,762 | 313 | 53 | 38 | 20 | 35.3 s of 55 s | |
 | 2026-12-05 19:32 (8 h, trial) | ghost2-trialC (I SHOWED MY FACE, new end) | 3,575 | 2,470 | 104 | 18 | 18 | 4 | 30.2 s of 61 s | |
+| 2026-12-06 09:10 (37.5 h) | ghost1 | 99,142 | 62,815 | 3,128 | 295 | 635 | 281 | 34.2 s of 50 s | 1,761 |
+| 2026-12-06 09:10 (13.5 h) | ghost2-final (200 FANS, new end, followers) | 35,419 | 23,059 | 1,471 | 231 | 176 | 105 | 40.2 s of 61 s | |
+| 2026-12-06 09:10 (23 h, trial) | ghost2-trialA (I SHOWED MY FACE, old end) | 3,626 | 2,544 | 98 | 19 | 12 | 9 | 39.2 s of 55 s | |
+| 2026-12-06 09:10 (23 h, trial) | ghost2-trialB (200 FANS, old end) | 14,599 | 9,069 | 485 | 68 | 69 | 34 | 35.8 s of 55 s | |
+| 2026-12-06 09:10 (21.5 h, trial) | ghost2-trialC (I SHOWED MY FACE, new end) | 7,229 | 4,754 | 239 | 29 | 29 | 17 | 33.7 s of 61 s | |
+| 2026-12-06 | ghost3-trialA | 18005745831000974 | https://www.instagram.com/reel/DgmfMezhaqM/ |
+| 2026-12-06 | ghost3-trialB | 18032164796866122 | https://www.instagram.com/reel/DgmfaEUPnXv/ |
