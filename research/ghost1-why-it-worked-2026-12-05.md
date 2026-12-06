@@ -73,3 +73,8 @@ most surprising result. Bold ending options tied defensive ones on comment rate 
 Same-opening trials, different endings: bold options (go live / buy Mom a house) 7,229 views vs defensive (tell Mom /
 hide at Zoe's) 3,626, so the stronger ending doubled reach, not only comments. Final vote B 90 / A 32. Part 2 to followers:
 35.4K views at 13.5 h, 1.0% comments per reach (2x Part 1's rate).
+
+## Update: Part 3 trial test (2026-12-06, ~10 h)
+"I BOUGHT MOM A $250K HOUSE" 22,452 views vs "MY BULLY MOVED IN NEXT DOOR" 6,803 (3.3x). So it isn't "consequence beats
+action": in both tests the card with a big number and a flex won ("200 FANS", "$250K"), and a card that spoils the
+ending's twist lost. Rule: frame-1 card = a number + a flex, never the twist.

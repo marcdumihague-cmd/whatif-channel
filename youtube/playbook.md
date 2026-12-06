@@ -25,6 +25,8 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
       ~8 s with no new peak, and any setup line ("Every night, you...") that only explains. Valleys stay: they make
       peaks land; every peak must pay off. Check the real retention curve: put re-hooks just before the drops.
 - [ ] One number climbs on screen at least 3 times.
+- [ ] Frame-1 hook card = a big number + a flex ("200 FANS AT MY HOUSE", "I BOUGHT MOM A $250K HOUSE"); never the
+      ending's twist. Two GHOST trial tests: number-and-flex cards won 3x and 3.3x over cards without a number (2026-12-06).
 - [ ] Twist flips what the viewer believed AND raises the stakes; no boring twist.
 - [ ] Ending: Part 1 = "the top comment decides" (no options); Part 2+ = two tempting, risky options, "Vote in the
       comments", and "You guys voted for ___" early; standalone = A/B one-word question.

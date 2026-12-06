@@ -44,3 +44,8 @@ Tags: my crush doesn't know it's me, secret youtuber, face reveal, crush story, 
 ## Ending length (user rule 2026-12-05)
 Voice line cut to "A: Zoe stays over. B: pay Jace to leave. Comment A or B, and follow for Part 4." (5.9 s; was 8.3 s;
 Part 2's was 12.1 s). YouTube: "...Which one? Subscribe for Part 4." The details stay on the vote boxes. Video 64.6 s.
+
+## Result (2026-12-06 19:20 UTC, trials ~10 h old)
+A "I BOUGHT MOM A $250K HOUSE": 22,452 views / 14,662 reach, 39.7 s avg, 139 comments. B "MY BULLY MOVED IN NEXT DOOR":
+6,803 / 4,487, 31.8 s, 37 comments. Posted A (`ghost3.mp4`) to followers as a normal reel: https://www.instagram.com/reel/DgnmB7MtWyc/
+(media 18122604323587481), option comments posted. Followers 2,040. YouTube/TikTok cut `ghost3yt.mp4` also has card A.

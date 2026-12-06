@@ -23,5 +23,9 @@
 | 2026-12-06 09:10 (23 h, trial) | ghost2-trialA (I SHOWED MY FACE, old end) | 3,626 | 2,544 | 98 | 19 | 12 | 9 | 39.2 s of 55 s | |
 | 2026-12-06 09:10 (23 h, trial) | ghost2-trialB (200 FANS, old end) | 14,599 | 9,069 | 485 | 68 | 69 | 34 | 35.8 s of 55 s | |
 | 2026-12-06 09:10 (21.5 h, trial) | ghost2-trialC (I SHOWED MY FACE, new end) | 7,229 | 4,754 | 239 | 29 | 29 | 17 | 33.7 s of 61 s | |
+| 2026-12-06 19:20 (10 h, trial) | ghost3-trialA (I BOUGHT MOM A $250K HOUSE) | 22,452 | 14,662 | 723 | 139 | 63 | 24 | 39.7 s of 65 s | 2,040 |
+| 2026-12-06 19:20 (10 h, trial) | ghost3-trialB (MY BULLY MOVED IN NEXT DOOR) | 6,803 | 4,487 | 169 | 37 | 17 | 4 | 31.8 s of 65 s | |
+| 2026-12-06 19:20 (24 h) | ghost2-final | 46,532 | 30,369 | 1,917 | 316 | 238 | 139 | 40.5 s of 61 s | |
 | 2026-12-06 | ghost3-trialA | 18005745831000974 | https://www.instagram.com/reel/DgmfMezhaqM/ |
 | 2026-12-06 | ghost3-trialB | 18032164796866122 | https://www.instagram.com/reel/DgmfaEUPnXv/ |
+| 2026-12-06 | ghost3-final | 18122604323587481 | https://www.instagram.com/reel/DgnmB7MtWyc/ |
