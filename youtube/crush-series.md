@@ -64,7 +64,12 @@ Finale (prom): she's beside you when the last number lands.
 
 **Money so far**: Part 1 ends at **$757**, 29 days left. Part 2 (Max's party, roulette, all on red): **$1,514**; Max's table has a hidden button (rigged: he let you win the first spin as bait), Max puts up his car (the series' prize) for one spin; Ava tells you ("He let you win the first one"): her first quiet help.
 
-**After Part 3 (keeps the series going)**: winning a CAR is not winning the BET ($10,000 cash by prom): the car is titled to Max's dad, so you can drive it but not sell it. The "lose" stake (fired) hit anyway, so the pressure is now rent, not just ego. Money: **$2,114** + Max's car (usable, unsellable). Jake's livestream: 48,000 watched (the crowd number). Part 4 options, each tested for 2-3 more parts (user rule 2026-12-05): **A delivery hustle** -> money climbs fast in Max's own car, Max's dad reports the car / Max sabotages the orders, a public run-in at school; **B team up with Ava** -> her jewelry sells to the live audience, Max's group turns on her, her parents find out. Neither ends the bet. Ava has now helped twice (Part 2 tip, Part 3 the wire) and stood with you by the car: she's ahead of the arc, so Part 4-5 is the real conversation (her jewelry, her parents) whichever option wins.
+**After Part 3 (B version, keeps the series going)**: exposing Max won the room, not the bet ($10,000 cash by prom).
+Money **$2,114** (live tips). Jake's live: 48,000 watched (the crowd number). The "lose" stake (fired) hit anyway, and
+Max's dad is also your mom's landlord: he offers $2,000 to delete the video, or her lease ends. Ava backed you in public
+(ahead of the arc), so Part 4-5 is the real conversation (her jewelry, her parents). Part 4 options, each with 2-3 more
+parts: **A take the $2,000** -> money jumps, the 48,000 call you a sellout, Max reposts the "deleted" video; **B team
+up with Ava** -> her jewelry sells to the live audience, Max's group turns on her, the lease fight. Neither ends the bet.
 
 Code: `video/src/h1/Short.tsx` (MAX, UNIFORM looks exported there), scripts `episodes/hundred<N>/`, Max's voice `rich3` (designed 2026-12-03, energetic; `rich` was too flat).
 
@@ -73,8 +78,8 @@ Code: `video/src/h1/Short.tsx` (MAX, UNIFORM looks exported there), scripts `epi
 | Part | Ends with | Winner (from the user) |
 |---|---|---|
 | 1 | Max's bet ($100 to $10,000 by prom; win his car, lose = his butler); garage-sale games, one sealed: $757. Ends "The most liked comment decides what I do next" | roulette, everything on red (top comment by @mehmettahirpaker, user 2026-12-04; shown by name in Part 2) |
-| 2 | Roulette at Max's party, all $757 on red: red, $1,514. Max slams down his car keys (his car vs your $1,514, one spin); the button under the table; Ava: "He let you win the first one." Ends A: take the bet, Ava cuts his button / B: go live and expose Max. "Vote in the comments" | A expected (user 2026-12-04; early comments agree); confirm + top commenter from the API on 12-05 |
-| 3 | Ava cuts the wire under the table while you keep Max talking; Theo takes side bets (40 on Max); Max presses the dead button; RED: his car + $600 side bets = $2,114. Twist: the car is in Max's dad's name (can't sell it), and your boss texts "You're fired" (half your mom's rent gone). Ends A: delivery hustle in Max's own car / B: team up with Ava, sell her jewelry to the 48,000 who watched Jake's live | |
+| 2 | Roulette at Max's party, all $757 on red: red, $1,514. Max slams down his car keys (his car vs your $1,514, one spin); the button under the table; Ava: "He let you win the first one." Ends A: take the bet, Ava cuts his button / B: go live and expose Max. "Vote in the comments" | **B, go live and expose Max** (typed votes B 4 / A 3, no likes, API 2026-12-05 18:30 UTC; user: "Make B"). Shown in Part 3 with the real B voters (@barudo_tn, @joshfarhall, @breckfast4, @shadow_slayer2202) |
+| 3 | Instead of spinning, you turn Jake's camera under the table: the button and the wire, live. Ava backs you ("I watched him"), Max blusters, the live hits 48,000 and pays $600 in tips = $2,114; 40 people want their money back from Max. Twist: your boss fires you, then Max's dad texts: delete the video for $2,000 or your mom's lease is over. Ends A: take the $2,000, delete the video / B: keep it up, team up with Ava (sell her jewelry to the 48,000) | |
 
 - Jake: Max's friend who films (his video goes viral). Max's voice: `rich3` (energetic, 2026-12-03).
 

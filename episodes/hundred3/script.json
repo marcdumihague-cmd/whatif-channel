@@ -13,11 +13,7 @@
  },
  "facts": [
   {
-   "fact": "To sell a car in the US, the owner named on the title has to sign it over; a car titled to someone else (here Max's dad) can't be sold by the person holding the keys.",
-   "source": "https://www.dmv.ca.gov/portal/vehicle-registration/titles/title-transfers-and-changes/"
-  },
-  {
-   "fact": "Recap: Max's bet ($100 to $10,000 by prom, lose = fired); Part 1 $100 -> $757; Part 2 all on red -> $1,514, Max's car keys vs the $1,514, a hidden button under his table; the vote: take the bet, Ava cuts the button.",
+   "fact": "Recap: Max's bet ($100 to $10,000 by prom, lose = fired); Part 1 $100 -> $757; Part 2 all on red -> $1,514, Max's car keys vs the $1,514, a hidden button under his table; the vote (B, 4 to 3): go live and expose Max.",
    "source": "youtube/crush-series.md (our own series)"
   }
  ],
@@ -49,72 +45,49 @@
   {
    "scene": "recap",
    "who": "YOU",
-   "text": "And you guys voted: take the bet. Ava cuts the wire.",
+   "text": "And you guys voted: go live and expose him.",
    "hit": true
   },
   {
-   "scene": "under",
-   "who": "AVA",
-   "text": "Keep him talking. Thirty seconds.",
-   "say": "Keep him talking. Thirty seconds."
-  },
-  {
-   "scene": "under",
+   "scene": "expose",
    "who": "YOU",
-   "text": "Hey Max. Nice table. Your dad buy you that too?"
+   "text": "Jake, keep filming. Everyone, look under his table!",
+   "say": "Jake, keep filming. Everyone... look under his TABLE!"
   },
   {
-   "scene": "under",
-   "who": "MAX",
-   "text": "Stop stalling, burger boy! Spin it!",
-   "say": "Stop stalling, burger boy! SPIN IT!"
-  },
-  {
-   "scene": "under",
-   "who": "THEO",
-   "text": "Bro, I took side bets. Forty people bet on Max.",
-   "say": "Bro, I took side bets. Forty people bet on Max!"
-  },
-  {
-   "scene": "spin",
+   "scene": "expose",
    "who": "NARRATOR",
-   "text": "The wheel spins. Max presses his knee into the button. Nothing happens.",
+   "text": "Under the table: a red button. A wire to the wheel. Live, for everyone.",
    "hit": true
   },
   {
-   "scene": "spin",
+   "scene": "expose",
+   "who": "AVA",
+   "text": "He's been rigging it all night. I watched him."
+  },
+  {
+   "scene": "expose",
    "who": "MAX",
-   "text": "What? No, no, no..."
+   "text": "It's a joke! It's not even plugged in!",
+   "say": "It's a JOKE! It's not even plugged in!"
   },
   {
-   "scene": "spin",
+   "scene": "expose",
    "who": "THEO",
-   "text": "Come on, come on, come on..."
+   "text": "Bro, the live just hit 48,000. And they're sending tips.",
+   "say": "Bro, the live just hit forty-eight thousand. And they're sending tips!"
   },
   {
-   "scene": "win",
-   "who": "THEO",
-   "text": "RED! It's RED!",
-   "say": "RED! It's RED!",
-   "hit": true
-  },
-  {
-   "scene": "win",
+   "scene": "expose",
    "who": "NARRATOR",
-   "text": "His car. Plus 600 dollars from Theo's side bets.",
-   "say": "His car. Plus six hundred dollars from Theo's side bets."
+   "text": "600 dollars in tips. And 40 people want their money back. From Max.",
+   "say": "Six hundred dollars in tips. And forty people want their money back. From Max."
   },
   {
    "scene": "twist",
    "who": "MAX",
-   "text": "Keep the keys. The car's in my dad's name. You can't sell it.",
-   "say": "Keep the keys. The car's in my DAD'S name. You can't sell it."
-  },
-  {
-   "scene": "twist",
-   "who": "MAX",
-   "text": "Oh, and check your phone.",
-   "say": "Oh... and check your phone."
+   "text": "You think you won? Check your phone, burger boy.",
+   "say": "You think you WON? Check your phone, burger boy."
   },
   {
    "scene": "twist",
@@ -125,13 +98,15 @@
   {
    "scene": "twist",
    "who": "NARRATOR",
-   "text": "You won his car. And lost the job that pays half your mom's rent."
+   "text": "Then a text from Max's dad. Delete the video and get 2,000 dollars. Or your mom's lease is over.",
+   "say": "Then a text from Max's dad. Delete the video, and get two thousand dollars. Or your mom's lease is over.",
+   "hit": true
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "Turn Max's own car into a delivery hustle? Or team up with Ava and sell her jewelry to the 48,000 people who just watched this? Vote in the comments.",
-   "say": "Turn Max's own car into a delivery hustle? Or team up with Ava, and sell her jewelry to the forty-eight thousand people who just watched this? Vote in the comments."
+   "text": "Take the 2,000 dollars and delete the video? Or keep it up, and team up with Ava to sell her jewelry to 48,000 new fans? Vote in the comments.",
+   "say": "Take the two thousand dollars, and delete the video? Or keep it up, and team up with Ava to sell her jewelry to forty-eight thousand new fans? Vote in the comments."
   }
  ]
 }
