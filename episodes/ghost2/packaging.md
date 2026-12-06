@@ -61,3 +61,8 @@ Opening: B "200 FANS AT MY HOUSE" 9,393 views vs A "I SHOWED MY FACE" 3,176 (sam
 likes vs 12. Posted to followers: B opening + new ending (`ghost2t.mp4`) as a normal reel,
 https://www.instagram.com/reel/DglCd_bPLlf/ (media 17993991933116987), option comments posted.
 
+
+## TikTok (upload the YouTube cut `video/out/ghost2yt.mp4`: votes happen only on Instagram)
+Caption: 200 fans showed up at my house... because I showed my face 👻 Part 2. Go live on the lawn, or buy Mom a new house somewhere else? Which one would you pick? Follow for Part 3 🔥 #animation #crush #storytime #whatif #lovestory
+(Leads with the consequence, which got 3x the views as the opening card in the Part 2 trial test; same 5 hashtags as Part 1.)
+Cover: the first frame (PART 2 + "I SHOWED MY FACE").
