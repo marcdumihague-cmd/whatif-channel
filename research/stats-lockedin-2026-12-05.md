@@ -15,6 +15,7 @@
 | bg1 | 24 h (final) | 146 | 125 | 18.2 s | 0 | 0 | 0 | 0 | 1 |
 | fake | 16.5 h | 1,553 (+14 overnight: flat) | 1,124 | 17.8 s | 15 | 2 viewer | 0 | 0 | 1 |
 | fake | 23.5 h (final) | 1,553 | 1,124 | 17.8 s | 15 | 2 viewer | 0 | 0 | 1 |
+| choice (standalone, posted 2026-12-06 12:31 UTC, 42 s) | 5 h | 180 | 135 | 17.1 s (41%) | 1 | 0 viewer; options 0 likes | 0 | 0 | 1 |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
