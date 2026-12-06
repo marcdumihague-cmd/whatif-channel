@@ -9,3 +9,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 | 2026-12-05 | bg1 | 18365275183218514 | https://www.instagram.com/reel/Dgjgj6PBPg2/ |
 | 2026-12-05 | fake | 17876642541640610 | https://www.instagram.com/reel/DgkUbYRhQtK/ |
 | 2026-12-06 | choice | 18353552449255828 | https://www.instagram.com/reel/Dgm3FSuBdM7/ |
+| 2026-12-06 | cringe | 18042807530895431 | https://www.instagram.com/reel/DgnuDF3zn1y/ |

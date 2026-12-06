@@ -16,6 +16,8 @@
 | fake | 16.5 h | 1,553 (+14 overnight: flat) | 1,124 | 17.8 s | 15 | 2 viewer | 0 | 0 | 1 |
 | fake | 23.5 h (final) | 1,553 | 1,124 | 17.8 s | 15 | 2 viewer | 0 | 0 | 1 |
 | choice (standalone, posted 2026-12-06 12:31 UTC, 42 s) | 5 h | 180 | 135 | 17.1 s (41%) | 1 | 0 viewer; options 0 likes | 0 | 0 | 1 |
+| choice | 8 h (flat since 5 h) | 180 | 135 | 17.0 s | 1 | 0 viewer | 0 | 0 | 1 |
+| cringe (standalone, posted 2026-12-06 20:31 UTC, 37 s) | 0 | | | | | | | | |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
@@ -27,3 +29,8 @@ fastest start on lockedin so far (mall1 268 in 1 h, bg1 142 in 4 h), posted 12:5
 Early-to-mid-afternoon UTC posts (12:50, 14:47) both started well; the 05:18 one died. The `comments` metric counts our own
 API option comments. Followers still 1 after ~2,200 views: the follow ask is not converting; next standalones need a
 reason to follow in-video (not only the pill).
+
+choice vs fake (2026-12-06): same length, same layout, both early afternoon UTC, both 41% watched. choice stopped at 180 views
+(1 like) after 5 h; fake reached 670 by 2 h (6 likes). Watch share is equal, so the difference is in the first ~130 viewers'
+likes/comments (fake 4.4% liked at 2 h, choice 0.7%), which decides whether Instagram widens the push. No clear single
+cause yet (one guess: fake's frame 1 is the crush + cash + her line; choice's frame 1 is a stranger in a suit). Watch cringe and balance before calling it.
