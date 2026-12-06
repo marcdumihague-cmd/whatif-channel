@@ -14,6 +14,7 @@
 | fake | 8 h | 1,539 | 1,107 | 17.8 s | 15 | 1 viewer ("Keep her"); option B 3 likes, A 0 | 0 | 0 | 1 |
 | bg1 | 24 h (final) | 146 | 125 | 18.2 s | 0 | 0 | 0 | 0 | 1 |
 | fake | 16.5 h | 1,553 (+14 overnight: flat) | 1,124 | 17.8 s | 15 | 2 viewer | 0 | 0 | 1 |
+| fake | 23.5 h (final) | 1,553 | 1,124 | 17.8 s | 15 | 2 viewer | 0 | 0 | 1 |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
