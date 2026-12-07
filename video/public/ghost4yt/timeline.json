@@ -1,0 +1,133 @@
+{
+ "duration": 49.558,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "ZOE",
+   "text": "So this is where GHOST films?",
+   "say": "So this is where Ghost films?",
+   "start": 0.0,
+   "end": 2.027
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Don't touch the mask!",
+   "hit": true,
+   "start": 2.207,
+   "end": 3.508
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So Zoe stays over. With Jace watching.",
+   "start": 3.808,
+   "end": 6.874
+  },
+  {
+   "scene": "movie",
+   "who": "NARRATOR",
+   "text": "Midnight. A horror movie. She grabs your arm.",
+   "start": 7.174,
+   "end": 10.923
+  },
+  {
+   "scene": "movie",
+   "who": "ZOE",
+   "text": "Don't laugh. I'm scared.",
+   "start": 11.103,
+   "end": 12.924
+  },
+  {
+   "scene": "movie",
+   "who": "NARRATOR",
+   "text": "Next door, a phone. Recording.",
+   "start": 13.104,
+   "end": 15.196
+  },
+  {
+   "scene": "post",
+   "who": "NARRATOR",
+   "text": "2 AM. Jace posts it.",
+   "say": "Two AM. Jace posts it.",
+   "start": 15.496,
+   "end": 17.393
+  },
+  {
+   "scene": "post",
+   "who": "NARRATOR",
+   "text": "GHOST's secret girlfriend. 9 million views by breakfast.",
+   "say": "Ghost's secret girlfriend. Nine million views by breakfast.",
+   "hit": true,
+   "start": 17.573,
+   "end": 21.068
+  },
+  {
+   "scene": "morning",
+   "who": "MOM",
+   "text": "Why is a girl on the news... and in my kitchen?",
+   "start": 21.368,
+   "end": 24.057
+  },
+  {
+   "scene": "morning",
+   "who": "NARRATOR",
+   "text": "Then your phone buzzes. A brand.",
+   "start": 24.237,
+   "end": 26.133
+  },
+  {
+   "scene": "morning",
+   "who": "NARRATOR",
+   "text": "500,000 dollars. For one video. You and Zoe.",
+   "say": "Five hundred thousand dollars. For one video. You and Zoe.",
+   "hit": true,
+   "start": 26.313,
+   "end": 30.765
+  },
+  {
+   "scene": "morning",
+   "who": "ZOE",
+   "text": "Half a million? I'm in.",
+   "start": 30.945,
+   "end": 32.597
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then a black car stops outside.",
+   "start": 32.897,
+   "end": 34.777
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Zoe's dad. A lawyer.",
+   "start": 34.957,
+   "end": 37.075
+  },
+  {
+   "scene": "twist",
+   "who": "DAD",
+   "text": "Post my daughter, and I take everything.",
+   "hit": true,
+   "start": 37.255,
+   "end": 39.271
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Next door, Jace is laughing.",
+   "start": 39.451,
+   "end": 41.86
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: film the 500K video anyway. B: sue Jace first. Which one? Subscribe for Part 5.",
+   "say": "A: film the five hundred K video anyway. B: sue Jace first. Which one? Subscribe for Part five.",
+   "start": 42.16,
+   "end": 48.358
+  }
+ ]
+}
