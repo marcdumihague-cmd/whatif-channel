@@ -11,3 +11,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 | 2026-12-06 | choice | 18353552449255828 | https://www.instagram.com/reel/Dgm3FSuBdM7/ |
 | 2026-12-06 | cringe | 18042807530895431 | https://www.instagram.com/reel/DgnuDF3zn1y/ |
 | 2026-12-07 | balance | 17881283337635450 | https://www.instagram.com/reel/DgppnTahCpp/ |
+| 2026-12-07 | away | 18048988871832353 | https://www.instagram.com/reel/DgqPyVdSw0x/ |
