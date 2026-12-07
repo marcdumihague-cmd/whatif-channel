@@ -29,3 +29,5 @@
 | 2026-12-06 | ghost3-trialA | 18005745831000974 | https://www.instagram.com/reel/DgmfMezhaqM/ |
 | 2026-12-06 | ghost3-trialB | 18032164796866122 | https://www.instagram.com/reel/DgmfaEUPnXv/ |
 | 2026-12-06 | ghost3-final | 18122604323587481 | https://www.instagram.com/reel/DgnmB7MtWyc/ |
+| 2026-12-07 | ghost4-trialA | 18137710120776706 | https://www.instagram.com/reel/DgqW0GAu0Mr/ |
+| 2026-12-07 | ghost4-trialB | 17997049020025774 | https://www.instagram.com/reel/DgqW_luhEAB/ |
