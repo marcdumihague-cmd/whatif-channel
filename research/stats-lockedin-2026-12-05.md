@@ -20,7 +20,7 @@
 | cringe (standalone, posted 2026-12-06 20:31 UTC, 37 s) | 16 h | 298 | 211 | 16.4 s (44%) | 3 | 0 viewer; option A 1 like | 0 | 0 | 1 |
 | choice | 24 h (final) | 184 | 137 | 16.9 s | 1 | 0 viewer | 0 | 0 | 1 |
 | cringe | 18 h (final, flat since 16 h) | 298 | 211 | 16.4 s | 3 | 0 viewer | 0 | 0 | 1 |
-| balance (standalone, posted 2026-12-07 14:31 UTC, 39 s) | 0 | | | | | | | | |
+| balance (standalone, posted 2026-12-07 14:31 UTC, 39 s) | 5 h | 192 | 140 | 17.2 s (44%) | 1 | 0 viewer; options 0 likes | 0 | 0 | 1 |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
@@ -42,3 +42,5 @@ Standalones so far (final): fake 1,553 · cringe 298 · choice 184. Watch share 
 not the difference; first-hour likes are (fake 4.4%, cringe ~1.4%, choice 0.7%). Both lockedin hits (mall1 1,364, fake 1,553)
 open on a girl talking straight to "you" with a stake in line 1; choice opens on a stranger in a suit, cringe on you on the
 floor. Next standalone tests this: frame 1 = the crush, line 1 = her offer/threat to "you".
+
+balance (5 h, 192) confirms it: its frame 1 is you alone with a phone, no crush. Rule added to the playbook (Frame 1).

@@ -43,6 +43,9 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 
 ## C. Picture
 - [ ] Frame 1 = the payoff image already happening + a 3-5 word text hook on a solid box (+ PART badge); no setup.
+      The crush is on screen in frame 1 and SHE says line 1 to "you" (offer, threat or dare). lockedin 2026-12-05/07:
+      crush-first openings fake 1,553 and mall1 1,364 views; a stranger (choice 184), you on the floor (cringe 298) or
+      you alone with a phone (balance ~190) all died at ~200. Same watch share (41-44%), so it's the first viewers' likes.
 - [ ] A new place every 6-8 s, a new shot every 1.5-3 s, each beat a different visual idea.
 - [ ] Every shot readable with the sound off (labels with `Label` in screen space; `Tag` only inside `VFrame`).
 - [ ] Vertical camera: wide shots keep the action between x ~650 and ~1300 (centre clamp ~1010 at z 1.5).
