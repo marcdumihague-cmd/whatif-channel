@@ -106,3 +106,4 @@ fake posted on lockedin 2026-12-05 ~13:00 UTC (bg1 flat at 142 views; user said 
 - 2026-12-05 19:35 UTC: Part 2 posted to followers (`ghost2t.mp4`: 200 FANS opening + new ending), https://www.instagram.com/reel/DglCd_bPLlf/ , after the 3-trial test.
 choice posted on lockedin 2026-12-06 12:31 UTC (fake final 1,553, flat 7+ h): https://www.instagram.com/reel/Dgm3FSuBdM7/ (media 18353552449255828). Option comments "A = the money" / "B = my crush" posted via API; pin by hand. Next: cringe, then balance.
 cringe posted on lockedin 2026-12-06 20:31 UTC (choice flat at 180 since 5 h): https://www.instagram.com/reel/DgnuDF3zn1y/ (media 18042807530895431). Options "A = keep going" / "B = stop now" posted via API; pin by hand. Next: balance.
+balance posted on lockedin 2026-12-07 14:31 UTC (cringe flat at 298): https://www.instagram.com/reel/DgppnTahCpp/ (media 17881283337635450). Options "A = mad" / "B = flattered" posted; pin by hand. Standalone queue now empty.

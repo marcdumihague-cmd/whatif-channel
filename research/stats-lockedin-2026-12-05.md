@@ -19,6 +19,8 @@
 | choice | 8 h (flat since 5 h) | 180 | 135 | 17.0 s | 1 | 0 viewer | 0 | 0 | 1 |
 | cringe (standalone, posted 2026-12-06 20:31 UTC, 37 s) | 16 h | 298 | 211 | 16.4 s (44%) | 3 | 0 viewer; option A 1 like | 0 | 0 | 1 |
 | choice | 24 h (final) | 184 | 137 | 16.9 s | 1 | 0 viewer | 0 | 0 | 1 |
+| cringe | 18 h (final, flat since 16 h) | 298 | 211 | 16.4 s | 3 | 0 viewer | 0 | 0 | 1 |
+| balance (standalone, posted 2026-12-07 14:31 UTC, 39 s) | 0 | | | | | | | | |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
@@ -35,3 +37,8 @@ choice vs fake (2026-12-06): same length, same layout, both early afternoon UTC,
 (1 like) after 5 h; fake reached 670 by 2 h (6 likes). Watch share is equal, so the difference is in the first ~130 viewers'
 likes/comments (fake 4.4% liked at 2 h, choice 0.7%), which decides whether Instagram widens the push. No clear single
 cause yet (one guess: fake's frame 1 is the crush + cash + her line; choice's frame 1 is a stranger in a suit). Watch cringe and balance before calling it.
+
+Standalones so far (final): fake 1,553 · cringe 298 · choice 184. Watch share is the same for all (41-44%), so retention is
+not the difference; first-hour likes are (fake 4.4%, cringe ~1.4%, choice 0.7%). Both lockedin hits (mall1 1,364, fake 1,553)
+open on a girl talking straight to "you" with a stake in line 1; choice opens on a stranger in a suit, cringe on you on the
+floor. Next standalone tests this: frame 1 = the crush, line 1 = her offer/threat to "you".
