@@ -46,6 +46,7 @@ import { Short as CringeShort, DURATION as CR_DURATION } from "./cr/Short";
 import { Short as Ghost1, DURATION as GH1_DURATION, ShortYT as Ghost1YT, DURATION_YT as GH1Y_DURATION, Avatar as GhostAvatar } from "./gh/Short";
 import { Episode as Doubt, DURATION as DT_DURATION } from "./dt/Episode";
 import { Thumb as DoubtThumb } from "./dt/Thumb";
+import { Short as Ghost4, DURATION as GH4_DURATION, ShortYT as Ghost4YT, ShortTrial as Ghost4Trial, DURATION_YT as GH4Y_DURATION } from "./g4/Short";
 import { Short as Ghost3, DURATION as GH3_DURATION, ShortYT as Ghost3YT, ShortTrial as Ghost3Trial, DURATION_YT as GH3Y_DURATION } from "./g3/Short";
 import { Short as Ghost2, DURATION as GH2_DURATION, ShortYT as Ghost2YT, ShortTrial as Ghost2Trial, DURATION_YT as GH2Y_DURATION } from "./g2/Short";
 import { Short as Bg1, DURATION as BG1_DURATION } from "./bg/Short";
@@ -112,6 +113,9 @@ export const Root = () => (
     <Still id="DoubtThumb" component={DoubtThumb} width={1280} height={720} />
     <Composition id="Ghost1YT" component={Ghost1YT} durationInFrames={Math.ceil(GH1Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost2Trial" component={Ghost2Trial} durationInFrames={Math.ceil(GH2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Ghost4" component={Ghost4} durationInFrames={Math.ceil(GH4_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Ghost4Trial" component={Ghost4Trial} durationInFrames={Math.ceil(GH4_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Ghost4YT" component={Ghost4YT} durationInFrames={Math.ceil(GH4Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost3" component={Ghost3} durationInFrames={Math.ceil(GH3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost3Trial" component={Ghost3Trial} durationInFrames={Math.ceil(GH3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost3YT" component={Ghost3YT} durationInFrames={Math.ceil(GH3Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
