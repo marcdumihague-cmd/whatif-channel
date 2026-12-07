@@ -90,7 +90,7 @@ const Room: React.FC<{ t: number; ava?: Mood; you?: Mood; theo?: Mood; avaP?: Re
 
 // 0: frame 1 = Ava holds the ring box up to you; the trays of rings on the table
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1040, 640, 2.3), C(1050, 630, 2.6)], [F(0, 0.6), C(980, 700, 2.4), C(980, 690, 2.7)]], t1);
+  const cam = cuts(t, [[0, C(1000, 600, 1.8), C(1010, 590, 2.0)], [F(0, 0.6), C(960, 640, 1.9), C(960, 630, 2.1)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...cozy}>
@@ -126,7 +126,7 @@ const BetFlash: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // 2: last time: the button under his table, live; then FIRED and the lease
 const LastTime: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1190, 880, 3.2), C(1200, 880, 3.5)], [F(2, 0.4), C(960, 600, 1.6), C(960, 600, 1.75)]], t1);
+  const cam = cuts(t, [[0, C(1190, 880, 3.2), C(1200, 880, 3.5)], [F(2, 0.4), C(1000, 700, 2.0), C(1000, 700, 2.15)]], t1);
   const wide = t >= F(2, 0.4);
   return (
     <AbsoluteFill>
@@ -174,7 +174,7 @@ const Drop: React.FC<ShotProps> = ({ t, t1 }) => {
     [0, C(1080, 620, 2.6), C(1090, 610, 2.8)],
     [S(5) - 0.1, C(960, 600, 1.42), C(960, 600, 1.55)],
     [S(6) - 0.1, C(620, 600, 2.6), C(620, 590, 2.9)],
-    [S(7) - 0.1, C(1390, 420, 2.3), C(1390, 410, 2.6)],
+    [S(7) - 0.1, C(1010, 560, 1.9), C(1010, 550, 2.1)],
     [F(7, 0.85), C(960, 600, 1.42), C(960, 600, 1.55)],
     [S(9) - 0.1, C(960, 620, 2.4), C(960, 610, 2.7)],
   ], t1);
@@ -189,11 +189,12 @@ const Drop: React.FC<ShotProps> = ({ t, t1 }) => {
           <RingTable t={t} left={left} />
         </Room>
       </VFrame>
-      {t < S(5) && <Label t={t} at={F(4, 0.3)} y={460} text="AVA MAKES THESE" bg="#C9B0FF" />}
+      {t < S(5) && <Label t={t} at={F(4, 0.3)} y={1150} text="AVA MAKES THESE" bg="#C9B0FF" />}
       {t >= S(5) && t < S(6) && <BigWord t={t} at={F(5, 0.2)} text="$25 EACH" c="#FFE14A" top={400} size={120} />}
       {t >= S(6) && t < S(7) && <BigWord t={t} at={F(6, 0.3)} text="9,000 WATCHING" c="#FF8A8A" top={400} size={100} />}
-      {t >= S(7) && t < S(8) && <BigWord t={t} at={F(7, 0.82)} text="SOLD OUT: 9 MIN" c="#6BFFA6" top={1420} size={96} />}
-      <PlusMoney t={t} at={F(8, 0.2)} text="+$2,500" y={900} />
+      {t >= S(7) && t < F(7, 0.82) && <div style={{ position: "absolute", top: 400, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 150, color: "#FFFFFF", WebkitTextStroke: "8px #0B0E1A", paintOrder: "stroke", fontVariantNumeric: "tabular-nums", transform: `scale(${1 + 0.06 * Math.max(0, Math.sin((t - S(7)) * 14))})` }}>SOLD {sold(t)}/100</div>}
+      {t >= S(7) && t < S(8) && <BigWord t={t} at={F(7, 0.82)} text="SOLD OUT: 9 MIN" c="#6BFFA6" top={1290} size={96} />}
+      <PlusMoney t={t} at={F(8, 0.2)} text="+$2,500" y={1200} />
       <Live t={t} />
     </AbsoluteFill>
   );
@@ -211,26 +212,26 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         </Room>
       </VFrame>
       {t < S(11) && <Label t={t} at={F(10, 0.5)} y={460} text="AVA'S DAD" bg="#FF8A8A" />}
-      {t >= S(11) && t < S(12) && <BigWord t={t} at={F(11, 0.5)} text="DONE WITH HIM" c="#FF6B6B" top={1420} size={100} />}
+      {t >= S(11) && t < S(12) && <BigWord t={t} at={F(11, 0.5)} text="DONE WITH HIM" c="#FF6B6B" top={1290} size={100} />}
       <PhoneCard t={t} at={S(12) + 0.1} title="Mom" top={420} glow="#FF8A8A">
         <Bubble t={t} at={F(12, 0.2)}>There's a notice on our door.</Bubble>
         <Bubble t={t} at={F(12, 0.6)}>7 days to leave.</Bubble>
       </PhoneCard>
-      {t >= F(12, 0.65) && <BigWord t={t} at={F(12, 0.65)} text="7 DAYS" c="#FFE14A" top={1420} size={170} />}
+      {t >= F(12, 0.65) && <BigWord t={t} at={F(12, 0.65)} text="7 DAYS" c="#FFE14A" top={1250} size={150} />}
     </AbsoluteFill>
   );
 };
 // 13: outside at dusk, you and Ava walk off together; the two options ride the shot
-const End: React.FC<ShotProps> = ({ t, t1 }) => (
+const End: React.FC<ShotProps> = ({ t, t0, t1 }) => (
   <AbsoluteFill>
     <VFrame t={t} cam={cuts(t, [[0, C(960, 640, 1.42), C(980, 630, 1.55)]], t1)} filter="saturate(1.05)">
       <Street t={t} light="green" dusk>
-        <Person x={860 + t * 4} y={1000} look={YOU} mood="determined" t={t} p={pose(walk(t), { turn: 0.6 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
-        <Person x={1080 + t * 4} y={1000} look={AVA} mood="smug" t={t} p={pose(walk(t + 0.2), { turn: 0.6 })} lookX={0.7} seed={3} />
+        <Person x={800 + (t - t0) * 30} y={1000} look={YOU} mood="determined" t={t} p={pose(walk(t), { turn: 0.6 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+        <Person x={1010 + (t - t0) * 30} y={1000} look={AVA} mood="smug" t={t} p={pose(walk(t + 0.2), { turn: 0.6 })} lookX={0.7} seed={3} />
       </Street>
     </VFrame>
     <Vote t={t} at={S(13) + 0.2} a={["GO LIVE ON HIS DAD'S LAWN", "48,000 watching"]} b={["BET ALL $4,614", "on a prom-night drop"]} />
-    <Follow t={t} at={F(13, 0.75)} text="+ Follow for Part 5" top={700} />
+    <Follow t={t} at={F(13, 0.75)} text="+ Follow for Part 5" top={1250} />
   </AbsoluteFill>
 );
 
