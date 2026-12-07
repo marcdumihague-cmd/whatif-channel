@@ -50,6 +50,7 @@ import { Short as Ghost3, DURATION as GH3_DURATION, ShortYT as Ghost3YT, ShortTr
 import { Short as Ghost2, DURATION as GH2_DURATION, ShortYT as Ghost2YT, ShortTrial as Ghost2Trial, DURATION_YT as GH2Y_DURATION } from "./g2/Short";
 import { Short as Bg1, DURATION as BG1_DURATION } from "./bg/Short";
 import { Short as Fake, DURATION as FAKE_DURATION } from "./fk/Short";
+import { Short as Away, DURATION as AWAY_DURATION } from "./aw/Short";
 import { Short as Mall1Short, DURATION as ML_DURATION, Avatar as LockedAvatar } from "./ml/Short";
 import { Short as Hundred2Short, DURATION as H2_DURATION } from "./h2/Short";
 import { Short as Hundred3Short, DURATION as H3_DURATION } from "./h3/Short";
@@ -118,6 +119,7 @@ export const Root = () => (
     <Still id="GhostAvatar" component={GhostAvatar} width={1080} height={1080} />
     <Composition id="Bg1" component={Bg1} durationInFrames={Math.ceil(BG1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Fake" component={Fake} durationInFrames={Math.ceil(FAKE_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Away" component={Away} durationInFrames={Math.ceil(AWAY_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Mall1" component={Mall1Short} durationInFrames={Math.ceil(ML_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred2" component={Hundred2Short} durationInFrames={Math.ceil(H2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred3" component={Hundred3Short} durationInFrames={Math.ceil(H3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />

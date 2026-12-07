@@ -1,0 +1,22 @@
+{
+ "title": "My Crush Paid Me $20,000 to Never Talk to Her Again",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "MIA": "waitress", "THEO": "theo", "DAD": "older"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "MIA", "text": "20,000 dollars. Never talk to me again.", "say": "Twenty thousand dollars. Never talk to me again.", "hit": true},
+  {"scene": "hook", "who": "YOU", "text": "Can I at least say deal?"},
+  {"scene": "hook", "who": "MIA", "text": "That counts as talking."},
+  {"scene": "hook", "who": "NARRATOR", "text": "You've liked her since day one. You took the money."},
+  {"scene": "flip", "who": "THEO", "text": "Bro. 20 grand to NOT talk to a girl?", "say": "Bro. Twenty grand to NOT talk to a girl?"},
+  {"scene": "flip", "who": "YOU", "text": "Easiest job I've ever had."},
+  {"scene": "flip", "who": "NARRATOR", "text": "Sneakers. Bought low, resold. By Friday: 41,000 dollars.", "say": "Sneakers. Bought low, resold. By Friday: forty one thousand dollars."},
+  {"scene": "tempt", "who": "MIA", "text": "Hey. Your shoelace is untied."},
+  {"scene": "tempt", "who": "MIA", "text": "You're really not gonna say anything? Wow."},
+  {"scene": "dad", "who": "DAD", "text": "That was MY money, kid. Stay away from my daughter.", "hit": true},
+  {"scene": "dad", "who": "YOU", "text": "Wait. YOU paid me?"},
+  {"scene": "twist", "who": "MIA", "text": "He made me do it. I hated every day."},
+  {"scene": "twist", "who": "MIA", "text": "Here. 20,000. All my savings. Now talk to me.", "say": "Here. Twenty thousand. All my savings. Now talk to me.", "hit": true},
+  {"scene": "twist", "who": "YOU", "text": "Hi."}
+ ]
+}

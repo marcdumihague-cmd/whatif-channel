@@ -486,6 +486,14 @@ elif name == "doubt":  # cues mirror video/src/dt/Episode.tsx: a soft phone buzz
     place(sfx, es("crowd/cheer"), F(find("Then 10 more"), 0.3), 0.22)  # the ovation
     place(sfx, buzz, S(find("Ding. But not your phone")), 0.3)  # Theo's phone
     quiets = [(S(find("Asch.")) - 0.6, E(find("Asch."))), (S(find("Ding. But not your phone")) - 0.4, S(find("Ding. But not your phone")))]
+elif name == "away":  # cues mirror video/src/aw/Short.tsx; soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("bag/drop"), 0.35, 0.25)  # the cash stack
+    place(sfx, es("laugh/crowd"), F(7, 0.5), 0.1)  # cafeteria murmur
+    place(sfx, es("door/opening"), S(9) - 0.5, 0.2)  # her dad's car door
+    beat_ = es("heart/beat")
+    for k in range(6): place(sfx, beat_, S(11) + k * 0.7, 0.3)
+    quiets = [(S(13) - 0.2, E(13) + 0.4)]
 elif name == "fake":  # cues mirror video/src/fk/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.2, 0.25)  # the cash slapped on the table
