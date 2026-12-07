@@ -39,7 +39,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={880} y={985} look={ME} mood={at<Mood>(t, [[0, "shocked"], [S(1), "nervous"], [S(3), "love"]])} t={t} p={pose(t >= S(3) ? "hold" : t >= S(1) && t < S(2) ? "shrug" : "stand", { turn: 0.5 })} lookX={0.7} hold={t >= S(3) ? <Cash n={6} /> : undefined} {...say(t, "YOU")} seed={1} />
         </Hallway>
       </VFrame>
-      <HookCard t={t} l1="MY CRUSH PAID ME" l2="TO NEVER TALK TO HER" until={S(1) - 0.1} top={380} c="#FF9DC4" />
+      <HookCard t={t} l1="MY CRUSH PAID ME" l2="TO IGNORE HER" until={S(1) - 0.1} top={380} c="#FF9DC4" />
       <PlusMoney t={t} at={0.4} text="+$20,000" y={1320} />
       <Label t={t} at={F(3, 0.1)} until={F(3, 0.55)} y={1300} text="SINCE DAY ONE" bg="#FF9DC4" />
       <Label t={t} at={F(3, 0.6)} y={1300} text="YOU TOOK IT" bg="#6BFFA6" />
@@ -106,7 +106,7 @@ const Dad: React.FC<ShotProps> = ({ t, t1 }) => {
 // 11-13: night. Mia walks up and holds out her own savings: "Now talk to me." "Hi." The vote rides these lines.
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   const w = ease(t, S(11) - 0.6, S(11) + 0.6), moving = w > 0 && w < 1;
-  const cam = cuts(t, [[0, C(1000, 520, 1.5), C(1000, 510, 1.6)], [S(12) - 0.1, C(1110, 520, 2.4), C(1110, 510, 2.6)], [S(13) - 0.1, C(1000, 520, 1.9), C(1000, 510, 2.1)]], t1);
+  const cam = cuts(t, [[0, C(1000, 520, 1.5), C(1000, 510, 1.6)], [S(12) - 0.1, C(1020, 520, 1.8), C(1020, 510, 1.95)], [S(13) - 0.1, C(1000, 520, 1.9), C(1000, 510, 2.1)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.0)" tint="#7FA0FF" tintO={0.14}>
@@ -116,7 +116,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         </Street>
       </VFrame>
       <Label t={t} at={S(12) + 0.2} until={S(13)} y={1300} text="HER OWN SAVINGS" bg="#FF9DC4" />
-      <PlusMoney t={t} at={F(12, 0.4)} text="+$20,000" y={1180} />
+      <PlusMoney t={t} at={F(12, 0.4)} text="+$20,000" y={600} />
       <Vote t={t} at={F(12, 0.7)} a={["KEEP ALL", "$61,000"]} b={["GIVE IT BACK", "talk to her"]} ca="#6BFFA6" cb="#FF9DC4" />
       <Follow t={t} at={S(13)} />
     </AbsoluteFill>
