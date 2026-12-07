@@ -30,3 +30,6 @@ Caption: I sent my crush my bank balance by accident. 80 cents 💀
 She said hers was 12 cents. Then I saw her phone... Mad or flattered? Comment A or B 👇
 Follow for more 🔥
 #animation #crush #storytime #whatif #lovestory
+
+When (YouTube, 2026-12-07 plan): Thursday 2026-12-10 ~19:00 Spain (13:00 ET), two days after fake (space uploads apart).
+Listen first to "Wanna fix that? Together?" (Whisper flagged it, 0.67).

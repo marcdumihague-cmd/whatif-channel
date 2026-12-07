@@ -31,3 +31,13 @@ Right after posting: two SEPARATE comments, both pinned: "A = take the $5,000 �
 Second 0 = Zara slapping $500 down with a command (dialogue); the viewer's secret by ~6 s ("you've liked her since
 7th grade"); two escalations in the last ~12 s (Tyler's $5,000, "Because I wasn't"); an obvious one-word answer;
 the A/B card rides the last line; no spoken outro; no point/reach poses in close-ups; money counter on screen.
+
+## YouTube Shorts (user uploads; file = the lockedin copy, `media` branch `fake.mp4`)
+Title: **My Crush Paid Me $500 a Day to Be Her Fake Boyfriend** (title.py 98, from the title table above)
+Description:
+> My crush paid me $500 a day to be her fake boyfriend. Then her ex offered me $5,000 to dump her.
+> Take the money, or keep her? Comment A or B. 👇
+> #whatif #crush #shorts #animation
+Tags: my crush paid me to be her fake boyfriend, fake boyfriend, fake dating, crush, what if, what if animation, animated story, shorts
+Pin two comments: "A = take the $5,000 💸" / "B = keep her 💜".
+When: Tuesday 2026-12-08 ~19:00 Spain (13:00 ET), `research/upload-timing-2026-11-13.md` (weekdays 2-5 PM ET; ~5 PM UTC best).
