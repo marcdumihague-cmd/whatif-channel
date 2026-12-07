@@ -124,7 +124,7 @@ const Post: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 8-11: the kitchen, Saturday morning. Mom; then the brand deal; Zoe's in
 const Morning: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1060, 560, 2.2), C(1060, 550, 2.4)], [S(9) - 0.1, C(940, 600, 1.7), C(940, 590, 1.85)], [S(11) - 0.1, C(1100, 540, 2.6), C(1100, 530, 2.9)]], t1);
+  const cam = cuts(t, [[0, C(880, 560, 2.2), C(880, 550, 2.4)], [S(9) - 0.1, C(940, 600, 1.7), C(940, 590, 1.85)], [S(11) - 0.1, C(1100, 540, 2.6), C(1100, 530, 2.9)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
@@ -154,7 +154,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
       <AbsoluteFill>
         <VFrame t={t} cam={cam}>
           <Street t={t} light="red">
-            <Car x={cx} y={1000} t={t} flip />
+            <g style={{ filter: "brightness(0.22) saturate(0)" }}><Car x={cx} y={1000} t={t} flip /></g>
             {out && <Person x={1060} y={985} look={DAD} mood="angry" t={t} p={pose(t < S(14) ? "stand" : "point", { turn: -0.5 })} flip {...say(t, "DAD")} seed={12} />}
             {out && <Person x={760} y={985} look={ME} mood="shocked" t={t} p={pose("stand", { turn: 0.5 })} seed={1} sweat />}
           </Street>
