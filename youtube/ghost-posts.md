@@ -26,8 +26,12 @@
 | 2026-12-06 19:20 (10 h, trial) | ghost3-trialA (I BOUGHT MOM A $250K HOUSE) | 22,452 | 14,662 | 723 | 139 | 63 | 24 | 39.7 s of 65 s | 2,040 |
 | 2026-12-06 19:20 (10 h, trial) | ghost3-trialB (MY BULLY MOVED IN NEXT DOOR) | 6,803 | 4,487 | 169 | 37 | 17 | 4 | 31.8 s of 65 s | |
 | 2026-12-06 19:20 (24 h) | ghost2-final | 46,532 | 30,369 | 1,917 | 316 | 238 | 139 | 40.5 s of 61 s | |
+| 2026-12-08 19:20 (22 h, trial) | ghost4-trialA (9 MILLION SAW MY CRUSH IN MY ROOM) | 5,861 | 4,087 | 123 | 97 | 12 | 8 | 27.3 s of 52 s | 2,370 |
+| 2026-12-08 19:20 (22 h, trial) | ghost4-trialB ($500,000 TO FILM WITH MY CRUSH) | 20,140 | 13,524 | 439 | 126 | 71 | 40 | 30.1 s of 52 s | |
+| 2026-12-08 19:20 (48 h) | ghost3-final | 13,941 | 8,639 | 499 | 70 | 61 | 35 | 33.5 s of 65 s | |
 | 2026-12-06 | ghost3-trialA | 18005745831000974 | https://www.instagram.com/reel/DgmfMezhaqM/ |
 | 2026-12-06 | ghost3-trialB | 18032164796866122 | https://www.instagram.com/reel/DgmfaEUPnXv/ |
 | 2026-12-06 | ghost3-final | 18122604323587481 | https://www.instagram.com/reel/DgnmB7MtWyc/ |
 | 2026-12-07 | ghost4-trialA | 18137710120776706 | https://www.instagram.com/reel/DgqW0GAu0Mr/ |
 | 2026-12-07 | ghost4-trialB | 17997049020025774 | https://www.instagram.com/reel/DgqW_luhEAB/ |
+| 2026-12-08 | ghost4-final | 18651961072035091 | https://www.instagram.com/reel/DgsvpNDBmne/ |

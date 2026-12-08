@@ -37,3 +37,10 @@ Description / TikTok caption:
 > My crush stayed over at my house... my bully filmed it, and 9 million people saw it. Then a brand offered us $500,000,
 > and her dad showed up. Film it anyway, or sue him first? Which one would you pick? Subscribe for Part 5 👻
 > #shorts #animation #crush
+
+## Result (2026-12-08 19:20 UTC, trials 22 h old)
+B "$500,000 TO FILM WITH MY CRUSH": 20,140 views / 13,524 reach, 30.1 s avg, 126 comments. A "9 MILLION SAW MY CRUSH IN
+MY ROOM": 5,861 / 4,087, 27.3 s, 97 comments. Posted B (`ghost4t.mp4`) to followers 19:22 UTC with the caption line
+"My crush and I got offered $500,000... then her dad showed up 👻 Part 4": https://www.instagram.com/reel/DgsvpNDBmne/
+(media 18651961072035091), option comments posted. Followers 2,370. The YouTube/TikTok cut `ghost4yt.mp4` has card A
+("9 MILLION..."); fine to upload as is.
