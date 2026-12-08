@@ -47,3 +47,4 @@ Pick the best 2-hour window per account (and whether it's the same for all three
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-07 21:08 | Mon | ghost | Part 4 trial A (9 MILLION) | trial | | | | | | | | |
 | 2026-12-07 21:08 | Mon | ghost | Part 4 trial B ($500,000) | trial | | | | | | | | |
+| 2026-12-08 18:31 | Tue | misterwhatif | $100 Part 4 (planned slot 15:00; posted at the slot set before the test began) | main | | | | | | | 0 | 20 -> |
