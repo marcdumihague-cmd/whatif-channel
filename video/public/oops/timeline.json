@@ -1,0 +1,104 @@
+{
+ "duration": 39.99,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "ZOE",
+   "text": "I sent you 10,000 dollars by accident. Send it back. Now.",
+   "start": 0.0,
+   "end": 4.12
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "What's it worth to you?",
+   "start": 4.3,
+   "end": 6.32
+  },
+  {
+   "scene": "hook",
+   "who": "ZOE",
+   "text": "Are you seriously negotiating right now?",
+   "start": 6.5,
+   "end": 8.87
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Her bank needed 24 hours to fix it. So you had 24 hours.",
+   "start": 9.05,
+   "end": 13.87
+  },
+  {
+   "scene": "flip",
+   "who": "THEO",
+   "text": "24 hours? Bro. Flip it.",
+   "start": 14.17,
+   "end": 16.19
+  },
+  {
+   "scene": "flip",
+   "who": "NARRATOR",
+   "text": "Graded cards. Bought at 9. Sold by 6. 17,000 dollars.",
+   "start": 16.37,
+   "end": 20.14
+  },
+  {
+   "scene": "deal",
+   "who": "ZOE",
+   "text": "2 hours left. Where's my money?",
+   "start": 20.44,
+   "end": 22.81
+  },
+  {
+   "scene": "deal",
+   "who": "YOU",
+   "text": "Here. All 10,000.",
+   "start": 22.99,
+   "end": 24.31
+  },
+  {
+   "scene": "deal",
+   "who": "ZOE",
+   "text": "You kept the profit, didn't you?",
+   "start": 24.49,
+   "end": 26.86
+  },
+  {
+   "scene": "deal",
+   "who": "YOU",
+   "text": "7,000 dollars. Dinner's on me?",
+   "start": 27.04,
+   "end": 29.06
+  },
+  {
+   "scene": "twist",
+   "who": "ZOE",
+   "text": "It wasn't an accident, you know.",
+   "start": 29.36,
+   "end": 31.73
+  },
+  {
+   "scene": "twist",
+   "who": "ZOE",
+   "text": "I wanted to see what you'd do with it.",
+   "start": 31.91,
+   "end": 35.33
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "So... did I pass?",
+   "start": 35.51,
+   "end": 37.18
+  },
+  {
+   "scene": "twist",
+   "who": "ZOE",
+   "text": "Pick me up at 8.",
+   "start": 37.36,
+   "end": 39.39
+  }
+ ]
+}

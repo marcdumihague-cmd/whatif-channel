@@ -1,0 +1,22 @@
+{
+ "title": "My Crush Accidentally Sent Me $10,000",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "ZOE": "lily", "THEO": "theo"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "ZOE", "text": "I sent you 10,000 dollars by accident. Send it back. Now.", "say": "I sent you ten thousand dollars by accident. Send it back. Now.", "hit": true},
+  {"scene": "hook", "who": "YOU", "text": "What's it worth to you?"},
+  {"scene": "hook", "who": "ZOE", "text": "Are you seriously negotiating right now?"},
+  {"scene": "hook", "who": "NARRATOR", "text": "Her bank needed 24 hours to fix it. So you had 24 hours.", "say": "Her bank needed twenty four hours to fix it. So you had twenty four hours."},
+  {"scene": "flip", "who": "THEO", "text": "24 hours? Bro. Flip it.", "say": "Twenty four hours? Bro. Flip it."},
+  {"scene": "flip", "who": "NARRATOR", "text": "Graded cards. Bought at 9. Sold by 6. 17,000 dollars.", "say": "Graded cards. Bought at nine. Sold by six. Seventeen thousand dollars."},
+  {"scene": "deal", "who": "ZOE", "text": "2 hours left. Where's my money?", "say": "Two hours left. Where's my money?"},
+  {"scene": "deal", "who": "YOU", "text": "Here. All 10,000.", "say": "Here. All ten thousand."},
+  {"scene": "deal", "who": "ZOE", "text": "You kept the profit, didn't you?"},
+  {"scene": "deal", "who": "YOU", "text": "7,000 dollars. Dinner's on me?", "say": "Seven thousand dollars. Dinner's on me?", "hit": true},
+  {"scene": "twist", "who": "ZOE", "text": "It wasn't an accident, you know."},
+  {"scene": "twist", "who": "ZOE", "text": "I wanted to see what you'd do with it.", "hit": true},
+  {"scene": "twist", "who": "YOU", "text": "So... did I pass?"},
+  {"scene": "twist", "who": "ZOE", "text": "Pick me up at 8.", "say": "Pick me up at eight."}
+ ]
+}
