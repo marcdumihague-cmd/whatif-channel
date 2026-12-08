@@ -506,6 +506,14 @@ elif name == "doubt":  # cues mirror video/src/dt/Episode.tsx: a soft phone buzz
     place(sfx, es("crowd/cheer"), F(find("Then 10 more"), 0.3), 0.22)  # the ovation
     place(sfx, buzz, S(find("Ding. But not your phone")), 0.3)  # Theo's phone
     quiets = [(S(find("Asch.")) - 0.6, E(find("Asch."))), (S(find("Ding. But not your phone")) - 0.4, S(find("Ding. But not your phone")))]
+elif name == "clock":  # cues mirror video/src/cl/Short.tsx; soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    tick = es("heart/beat")
+    for k in range(4): place(sfx, tick, S(2) + k * 0.8, 0.2)  # the clock starts
+    place(sfx, es("bag/drop"), F(5, 0.8), 0.25)  # boxes stack up
+    place(sfx, es("phone/vibrate"), S(6), 0.35)  # the reversed payment
+    for k in range(5): place(sfx, tick, S(9) - 1.8 + k * 0.4, 0.3)  # the last seconds
+    quiets = [(S(12) - 0.2, E(12) + 0.3)]
 elif name == "oops":  # cues mirror video/src/oo/Short.tsx; soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("phone/vibrate"), 0.1, 0.3)  # the transfer lands
