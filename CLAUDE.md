@@ -156,6 +156,15 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   the ONLY account for standalone Shorts: every standalone (including `choice`, `cringe`, `balance`, made by session 3) is
   posted on lockedin's Instagram first by session 1; the user then posts the ones that do well to TikTok and YouTube.
   Sessions 2 and 3 never post a standalone to Instagram.
+- **Series accounts post and produce EVERY DAY, automatically (user rule, 2026-12-08):** the two series accounts
+  (GHOST on Instagram, session 2; misterwhatif12 on Instagram, session 3) each make and post one new series part every
+  day without asking: count the last part's vote, write, voice, render, post the trial reels, then post the winner to
+  followers at that day's time slot, post the 2 option comments, read insights, log, push. This replaces the "wait
+  until the previous Reel is flat, otherwise ask" rule for these two accounts. Each session keeps its own daily
+  scheduled task so the cycle runs even when the user is away. YouTube/TikTok uploads stay with the user (give them the
+  file + packaging every day). **For the week 2026-12-08 to 2026-12-15 the main posts rotate through set time slots to
+  find the best posting time:** plan, slots and log in `research/posting-times-2026-12.md`; on 2026-12-15 write the
+  result into `youtube/playbook.md`.
 - **Lanes decided (user, 2026-12-04):**
   - **Session 1** (the original session, environment `whatif-channel`) = lockedin.animatedstories (Claude posts, token
     saved on `whatif-channel`). **Standalone Reels only from 2026-12-05 (user rule)**: no more series there (Locked In and
@@ -167,9 +176,9 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
     session 3 has misterwhatif12's Instagram token on `whatif-main` and may post Reels + read insights there):
     the $100 series (`youtube/crush-series.md`) and the standalone Shorts. Environment `whatif-main`. Hand-over:
     `youtube/handoff-session3.md`.
-  - No session can reach another's account. Sessions 1 and 2 may post Reels to their own account only once the
-    previous Reel's views have been flat for a few hours (otherwise ask the user) and report what they posted and the
-    numbers.
+  - No session can reach another's account. Session 1 (lockedin, standalones) posts once the previous Reel's views
+    have been flat for a few hours; sessions 2 and 3 post their series daily (rule above). All report what they posted
+    and the numbers.
 
 ## Voice profile
 

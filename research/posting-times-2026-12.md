@@ -1,0 +1,49 @@
+# Best posting time: one-week test (2026-12-08 to 2026-12-15)
+
+User rule 2026-12-08: the two series accounts post a new part every day, automatically, and for the next week we
+collect data on WHEN to post. Sessions 2 (GHOST, @ghost.animatedstories) and 3 (misterwhatif12, $100 series) both run
+this. Session 1 (lockedin, standalones) adds its post times and numbers to the log too, so we get three audiences.
+
+## What we already know (before the test)
+- GHOST Parts 1-3 all went to followers at 19:30-20:00 UTC (20:30-21:00 Spain = US afternoon): Part 1 60K views at
+  13.5 h, Part 2 35K, Part 3 posted 2026-12-06 19:2x. Part 1 took off overnight in the US, not in the first hour.
+- lockedin: 12:50 and 14:47 UTC both started well; 05:18 UTC died (142 views total).
+- misterwhatif $100 Part 2: a second wave came in the European daytime (10:30-16:15 UTC).
+- Marketing studies (`research/upload-timing-2026-11-13.md`): weekdays 2-5 PM ET, ~17:00 UTC; weak evidence.
+So we only know 19:30 UTC works for GHOST. We have never tried any other slot on a series account.
+
+## The plan
+Every day each series account posts ONE main part to followers, at that day's slot (UTC, Spain = UTC+1). The two
+accounts use different slots on the same day, so one week covers 7 slots twice. Trial reels go out ~6-10 h before the
+main post (they also give time data: they reach non-followers).
+
+| Day | GHOST main post (session 2) | misterwhatif12 main post (session 3) |
+|---|---|---|
+| Tue 12-08 | 19:30 (baseline) | 15:00 |
+| Wed 12-09 | 15:00 | 19:30 |
+| Thu 12-10 | 22:30 | 12:00 |
+| Fri 12-11 | 12:00 | 22:30 |
+| Sat 12-12 | 01:00 (Fri evening US) | 17:00 |
+| Sun 12-13 | 17:00 | 01:00 |
+| Mon 12-14 | 19:30 (baseline repeat) | 15:00 (repeat) |
+If a slot can't be hit (render late), post at the next free slot and log the real time. Never skip a day.
+If a slot is clearly worse (under half the account's median at 3 h), still finish the week: one bad day is noise.
+
+## What to log for every post (table below, one row per post)
+Post time (UTC), weekday, account, part, trial or main, views and reach at 1 h, 3 h, 12 h and 24 h (set a reminder or
+read them in the next cycle), avg watch, comments, followers before and 24 h after. Each day also try
+`GET /<ig-user-id>/insights?metric=online_followers&period=lifetime` (hours when followers are online; empty on GHOST on
+2026-12-08, Instagram fills it in later) and log any hours it returns.
+
+Compare slots by the **3 h and 24 h views as a share of that account's median** (so a weaker part doesn't make a slot
+look bad), and by follows per 1,000 reach. Note the part's quality next to it (a vote count, a cliffhanger rating).
+
+## Decide on 2026-12-15
+Pick the best 2-hour window per account (and whether it's the same for all three), write it in `youtube/playbook.md`
+(section E) and in `CLAUDE.md`, and keep posting there daily. Log anything surprising in `youtube/lessons.md`.
+
+## Log
+| Posted (UTC) | Day | Account | Post | Type | 1 h | 3 h | 12 h | 24 h views | Reach 24 h | Avg watch | Comments | Followers before -> +24 h |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 21:08 | Mon | ghost | Part 4 trial A (9 MILLION) | trial | | | | | | | | |
+| 2026-12-07 21:08 | Mon | ghost | Part 4 trial B ($500,000) | trial | | | | | | | | |
