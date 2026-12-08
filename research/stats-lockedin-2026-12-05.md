@@ -22,7 +22,7 @@
 | cringe | 18 h (final, flat since 16 h) | 298 | 211 | 16.4 s | 3 | 0 viewer | 0 | 0 | 1 |
 | balance (standalone, posted 2026-12-07 14:31 UTC, 39 s) | 5 h | 192 | 140 | 17.2 s (44%) | 1 | 0 viewer; options 0 likes | 0 | 0 | 1 |
 | balance | 5.5 h (flat) | 192 | | | 1 | | | | 1 |
-| away (standalone, crush-first test, posted 2026-12-07 20:05 UTC, 40 s) | 0 | | | | | | | | |
+| away (standalone, crush-first test, posted 2026-12-07 20:05 UTC, 40 s) | 16.5 h | 198 | 138 | 20.0 s (50%) | 3 | 0 viewer; options 0 likes | 0 | 0 | 1 |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
@@ -46,3 +46,9 @@ open on a girl talking straight to "you" with a stake in line 1; choice opens on
 floor. Next standalone tests this: frame 1 = the crush, line 1 = her offer/threat to "you".
 
 balance (5 h, 192) confirms it: its frame 1 is you alone with a phone, no crush. Rule added to the playbook (Frame 1).
+
+away (2026-12-08): the crush-first test failed: 198 views / 138 reach, though its like rate (3/138 = 2.2%) and watch share
+(50%) beat fake's (1.4% likes at 2 h, 41%). So likes and watch time are not what decided it. Every lockedin Reel gets a
+first batch of ~125-140 accounts (bg1 125, choice 137, balance 140, away 138); only mall1 and fake were pushed past it,
+and both were already past it in hour 1 (mall1 211 reach at 1 h, fake 443 at 2 h). The one signal the API doesn't give is
+the skip rate (swiped away in the first ~2 s): ask the user for the Insights screen of fake vs away.
