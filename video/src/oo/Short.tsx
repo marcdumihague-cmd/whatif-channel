@@ -27,7 +27,7 @@ const Phone: React.FC = () => <g transform="rotate(-6)"><rect x={-26} y={-46} wi
 const Cash: React.FC<{ n?: number }> = ({ n = 1 }) => <g transform="rotate(-8)">{Array.from({ length: n }, (_, i) => <g key={i} transform={`translate(0 ${-i * 9})`}><rect x={-38} y={-22} width={76} height={42} rx={4} fill="#5FBF6A" stroke="#2C6B34" strokeWidth={4} /><circle r={9} fill="#2C6B34" /></g>)}</g>;
 const Slab: React.FC<{ x: number; c: string }> = ({ x, c }) => <g transform={`translate(${x} -40)`}><rect x={-30} y={-42} width={60} height={84} rx={6} fill="#E8ECF4" stroke="#0B0E1A" strokeWidth={3} /><rect x={-22} y={-24} width={44} height={58} rx={4} fill={c} /><rect x={-22} y={-36} width={44} height={8} fill="#D9434F" /></g>;
 const Clock: React.FC<{ t: number }> = ({ t }) => (
-  <div style={{ position: "absolute", top: 420, left: 0, right: 0, textAlign: "center" }}>
+  <div style={{ position: "absolute", top: 520, left: 0, right: 0, textAlign: "center" }}>
     <span style={{ display: "inline-block", padding: "10px 28px", borderRadius: 16, background: "#0B0E1A", border: "5px solid #FF8A8A", fontFamily: font, fontWeight: 900, fontSize: 60, color: "#FF8A8A" }}>{hoursLeft(t)}:00:00 LEFT</span>
   </div>
 );
@@ -44,7 +44,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
           <LunchTable x={1000} y={1060} />
         </Cafeteria>
       </VFrame>
-      <HookCard t={t} l1="MY CRUSH SENT ME" l2="$10,000 BY ACCIDENT" until={S(1) - 0.1} top={380} c="#6BFFA6" />
+      <HookCard t={t} l1="MY CRUSH SENT ME" l2="$10K BY ACCIDENT" until={S(1) - 0.1} top={380} c="#6BFFA6" />
       <PlusMoney t={t} at={0.4} text="+$10,000" y={1320} />
       {t >= S(3) && <Clock t={t} />}
     </AbsoluteFill>
@@ -101,7 +101,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={880} y={985} look={ME} mood={t < S(12) ? "shocked" : t < S(13) ? "nervous" : "love"} t={t} p={pose(t >= S(12) && t < S(13) ? "shrug" : "stand", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
         </Street>
       </VFrame>
-      <BigWord t={t} at={F(11, 0.3)} text="IT WAS A TEST" c="#FFB3D1" top={420} size={110} />
+      {t < F(12, 0.5) && <BigWord t={t} at={F(11, 0.3)} text="IT WAS A TEST" c="#FFB3D1" top={420} size={110} />}
       <Vote t={t} at={F(12, 0.5)} a={["KEEP THE", "$7,000"]} b={["SPLIT IT", "with her"]} ca="#6BFFA6" cb="#FFB3D1" />
       <Follow t={t} at={S(13)} />
     </AbsoluteFill>
