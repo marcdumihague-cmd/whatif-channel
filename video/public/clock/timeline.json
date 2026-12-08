@@ -1,5 +1,5 @@
 {
- "duration": 38.016,
+ "duration": 39.138,
  "lines": [
   {
    "scene": "hook",
@@ -8,69 +8,69 @@
    "say": "Make ten thousand dollars in twenty four hours, or I date Chase.",
    "hit": true,
    "start": 0.0,
-   "end": 4.228
+   "end": 4.23
   },
   {
    "scene": "hook",
    "who": "YOU",
    "text": "Chase? The guy who eats glue?",
-   "start": 4.408,
-   "end": 6.152
+   "start": 4.41,
+   "end": 6.136
   },
   {
    "scene": "hook",
    "who": "ELLA",
-   "text": "Clock's ticking.",
-   "start": 6.332,
-   "end": 7.577
+   "text": "Better start now. The clock's ticking.",
+   "start": 6.316,
+   "end": 8.791
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "You had 37 dollars and a bike.",
    "say": "You had thirty seven dollars and a bike.",
-   "start": 7.757,
-   "end": 10.086
+   "start": 8.971,
+   "end": 11.267
   },
   {
    "scene": "sell",
    "who": "YOU",
    "text": "Bike: sold. 400 dollars.",
    "say": "Bike: sold. Four hundred dollars.",
-   "start": 10.386,
-   "end": 13.166
+   "start": 11.567,
+   "end": 14.327
   },
   {
    "scene": "sell",
    "who": "NARRATOR",
    "text": "Then garage sales. Bought cheap, resold online. 4,200 by midnight.",
    "say": "Then garage sales. Bought cheap, resold online. Forty two hundred by midnight.",
-   "start": 13.346,
-   "end": 17.785
+   "start": 14.507,
+   "end": 18.946
   },
   {
    "scene": "crash",
    "who": "THEO",
    "text": "Bro. That buyer just reversed the payment.",
    "hit": true,
-   "start": 18.085,
-   "end": 20.566
+   "start": 19.246,
+   "end": 21.727
   },
   {
    "scene": "crash",
    "who": "YOU",
    "text": "3,000 dollars. Gone.",
    "say": "Three thousand dollars. Gone.",
-   "start": 20.746,
-   "end": 22.269
+   "start": 21.907,
+   "end": 23.414
   },
   {
    "scene": "crash",
    "who": "NARRATOR",
    "text": "6 hours left. So you went live and sold everything you own.",
    "say": "Six hours left. So you went live and sold everything you own.",
-   "start": 22.449,
-   "end": 26.305
+   "start": 23.594,
+   "end": 27.431
   },
   {
    "scene": "twist",
@@ -78,36 +78,36 @@
    "text": "10,400 dollars. 4 seconds left.",
    "say": "Ten thousand four hundred dollars. Four seconds left.",
    "hit": true,
-   "start": 26.605,
-   "end": 29.593
+   "start": 27.731,
+   "end": 30.725
   },
   {
    "scene": "twist",
    "who": "ELLA",
    "text": "I was never going out with Chase.",
-   "start": 29.773,
-   "end": 31.607
+   "start": 30.905,
+   "end": 32.739
   },
   {
    "scene": "twist",
    "who": "YOU",
    "text": "Then why the deadline?",
-   "start": 31.787,
-   "end": 32.951
+   "start": 32.919,
+   "end": 34.062
   },
   {
    "scene": "twist",
    "who": "ELLA",
    "text": "I wanted to see if you'd fight for me.",
-   "start": 33.131,
-   "end": 35.107
+   "start": 34.242,
+   "end": 36.218
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Follow for one of these every day.",
-   "start": 35.287,
-   "end": 36.816
+   "start": 36.398,
+   "end": 37.938
   }
  ]
 }

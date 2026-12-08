@@ -20,7 +20,7 @@ const ME: Look = { ...base, skin: "#F0BE9C", hair: "#C9772E", hairStyle: "messy"
 const ELLA: Look = { ...base, skin: "#8A5A3C", hair: "#1D1614", hairStyle: "bob", top: "#FF6B6B", outfit: "jacket", under: "#FFFFFF", lashes: true, iris: "#5A3A22", pants: "#2E3550" };
 
 const money = (t: number) => keys(t, [[0, 37], [F(4, 0.4), 37], [F(4, 0.8), 437], [F(5, 0.5), 437], [F(5, 0.95), 4200], [F(6, 0.6), 4200], [F(6, 0.9), 1200], [F(8, 0.3), 1200], [F(9, 0.3), 10400]]);
-const left = (t: number) => Math.round(keys(t, [[0, 86400], [S(3), 86400], [E(5), 43200], [S(6), 39600], [E(8), 21600], [F(8, 0.99), 3600], [S(9), 4]]));
+const left = (t: number) => Math.round(keys(t, [[0, 86400], [S(3), 86400], [E(5), 43200], [S(6), 39600], [F(8, 0.5), 21600], [F(8, 0.98), 3600], [S(9), 4]]));
 const hms = (s: number) => [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map((n) => String(n).padStart(2, "0")).join(":");
 
 const Clock: React.FC<{ t: number }> = ({ t }) => {
