@@ -26,3 +26,5 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 |---|---|---|---|
 | 2026-12-06 | hundred3 | 18120988319110163 | https://www.instagram.com/reel/DgngYBttVj7/ |
 | 2026-12-06 | hundred2 stats @48 h | 11,804 views / 8,282 reach / 39.5 s / 287 likes / 21 comments / 14 saves / 2 shares; followers 17 |
+| 2026-12-08 | hundred4 | 18098997725680335 | https://www.instagram.com/reel/Dgsp5_8Aw9t/ |
+| 2026-12-08 | hundred3 stats @48 h | 3,657 views / 2,656 reach / 33.1 s / 67 likes / 6 comments; hundred2 @4 d 16,135 views / 10,855 reach; followers 20 |
