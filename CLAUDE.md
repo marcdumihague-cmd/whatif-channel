@@ -165,6 +165,10 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   file + packaging every day). **For the week 2026-12-08 to 2026-12-15 the main posts rotate through set time slots to
   find the best posting time:** plan, slots and log in `research/posting-times-2026-12.md`; on 2026-12-15 write the
   result into `youtube/playbook.md`.
+- **NEVER SACRIFICE QUALITY (user rule, 2026-12-08), above every other rule including daily posting:** recheck every
+  video against the quality gate in `youtube/playbook.md` (section E) before ANY post; if it isn't the best it can be,
+  fix it first and post late. Every rushed GHOST part did about half as well as the one before
+  (`research/ghost-decline-2026-12-08.md`).
 - **Lanes decided (user, 2026-12-04):**
   - **Session 1** (the original session, environment `whatif-channel`) = lockedin.animatedstories (Claude posts, token
     saved on `whatif-channel`). **Standalone Reels only from 2026-12-05 (user rule)**: no more series there (Locked In and

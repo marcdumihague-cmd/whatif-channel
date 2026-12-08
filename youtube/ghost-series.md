@@ -55,6 +55,10 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 door while you're masked (near miss) · 20 s rent: release · 25 s "$38,214" (specific number) · 28 s Zoe "I'm marrying
 him" · 32 s Jace in YOUR mask · 35 s "I'm GHOST" · 41-44 s the threat (biggest peak) · 48 s the open question.
 
+**Back to the premise (2026-12-08):** views halved every part since the crush learned the secret in Part 2 and the story
+turned into generic drama. From Part 5 on, every part must run on a secret the viewer knows and a character doesn't
+(dramatic irony), like Part 1. Quality comes before the daily rhythm (CLAUDE.md).
+
 **Daily (user rule, 2026-12-08):** a new part every day, made and posted automatically (vote count -> script -> voice -> render -> trial reels -> main post at the day's slot from `research/posting-times-2026-12.md` -> option comments -> insights -> log). Give the user the YouTube/TikTok cut and packaging each day.
 
 **Short endings (user rule, 2026-12-05):** the voice says the 2 options in a few words each, then "follow for Part N", and the video ends (~5 s, 20 words max). Details only on the vote boxes. Part 2's 12 s ending was too long.

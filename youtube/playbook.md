@@ -63,6 +63,20 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Pace 1.1x. Every Whisper WARNING goes to the user to listen.
 
 ## E. Check and ship
+**NEVER SACRIFICE QUALITY (user rule, 2026-12-08).** Not for the daily rhythm, not for a time slot, not for anything.
+A part that isn't the best it can be doesn't get posted: it gets fixed, even if that means posting late or skipping
+a slot. GHOST lost about half its views with every rushed part (`research/ghost-decline-2026-12-08.md`).
+Quality gate, every video, before ANY post (trial or main):
+- [ ] Script scored against the best video of its account (GHOST: Part 1) point by point: conflict or insult in
+      line 1, the premise / secret on screen by ~5 s, the hook card's promise paid off in the first 10-15 s, a new
+      beat every ~3 s, two escalations in the last 20 s, short ending. Worse on any point = rewrite before voicing.
+- [ ] Cut every line that doesn't move the story (read each line and ask "would anyone notice if it was gone?").
+- [ ] A series keeps its premise: the title's promise must still be what the part is about.
+- [ ] Stills of EVERY second of the final render (not ~20 frames): every character fully in frame, nothing overlapping,
+      every shot obvious with the sound off, motion in every shot. Fix and re-render the changed part.
+- [ ] Re-read the whole video once more as a viewer before posting: would I watch to the end? If not, fix it.
+- [ ] Never upload a file that is already live as a trial as the follower post (likely unoriginal-content hit): graduate
+      the trial in the app ("Share to profile", the user) or post a new cut.
 - [ ] Contact sheet every ~2.5 s; ask "where / who / what" for every tile; fix and re-check changed seconds.
 - [ ] Render one at a time (a render + the voice chain together is slow); free disk first.
 - [ ] Packaging with research: title scored (title.py), 5 researched hashtags, caption linted (ig-caption), follow

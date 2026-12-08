@@ -61,3 +61,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
 - `stats-lockedin-2026-12-05.md`: lockedin Reel numbers by age (mall1, bg1).
 - `ghost1-why-it-worked-2026-12-05.md`: why GHOST Part 1 got 60K views and 859 follows on a new account (comment-vote engine, obvious dilemma, dramatic irony), with rules for every channel.
 - `posting-times-2026-12.md`: one-week posting-time test on the series accounts (2026-12-08 to 12-15): slot plan, what to log, decision day.
+- `ghost-decline-2026-12-08.md`: why every GHOST part did worse (premise lost, rushed parts, filler, re-uploaded trials) and the quality gate it led to.
