@@ -23,7 +23,7 @@
 | balance (standalone, posted 2026-12-07 14:31 UTC, 39 s) | 5 h | 192 | 140 | 17.2 s (44%) | 1 | 0 viewer; options 0 likes | 0 | 0 | 1 |
 | balance | 5.5 h (flat) | 192 | | | 1 | | | | 1 |
 | away (standalone, crush-first test, posted 2026-12-07 20:05 UTC, 40 s) | 16.5 h | 198 | 138 | 20.0 s (50%) | 3 | 0 viewer; options 0 likes | 0 | 0 | 1 |
-| oops (standalone, posted 2026-12-08 12:56 UTC, 39 s) | 0 | | | | | | | | |
+| oops (standalone, posted 2026-12-08 12:56 UTC, 39 s) | 2 h | 2,162 | 1,284 | 23.4 s (60%) | 32 | 0 viewer | | | 1 |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
@@ -53,3 +53,9 @@ away (2026-12-08): the crush-first test failed: 198 views / 138 reach, though it
 first batch of ~125-140 accounts (bg1 125, choice 137, balance 140, away 138); only mall1 and fake were pushed past it,
 and both were already past it in hour 1 (mall1 211 reach at 1 h, fake 443 at 2 h). The one signal the API doesn't give is
 the skip rate (swiped away in the first ~2 s): ask the user for the Insights screen of fake vs away.
+
+oops (2026-12-08, 2 h): 2,162 views / 1,284 reach / 32 likes / 23.4 s average watch (60% of 39 s): past the first batch
+in hour 1 and the account's best start (fake 670 at 2 h). Different from the stalled Reels: the highest watch share yet
+(60% vs 41-50%), a countdown clock on screen from 0:09 ("24:00:00 LEFT" ticking down) that keeps a visible stake running,
+a money number that goes up AND down (10,000 -> 17,000 -> 7,000), posted 12:56 UTC. Followers still 1 after ~6,000 total
+views: the follow pill converts nobody.
