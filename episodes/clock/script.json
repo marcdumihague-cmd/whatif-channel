@@ -1,22 +1,96 @@
 {
  "title": "My Crush Gave Me 24 Hours to Make $10,000",
- "pace": {"gap": 0.18, "scene_gap": 0.3},
- "cast": {"NARRATOR": "narrator", "YOU": "kai", "ELLA": "waitress", "THEO": "theo"},
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "kai",
+  "ELLA": "waitress",
+  "THEO": "theo"
+ },
  "facts": [],
  "lines": [
-  {"scene": "hook", "who": "ELLA", "text": "Make 10,000 dollars in 24 hours, or I date Chase.", "say": "Make ten thousand dollars in twenty four hours, or I date Chase.", "hit": true},
-  {"scene": "hook", "who": "YOU", "text": "Chase? The guy who eats glue?"},
-  {"scene": "hook", "who": "ELLA", "text": "Clock's ticking."},
-  {"scene": "hook", "who": "NARRATOR", "text": "You had 37 dollars and a bike.", "say": "You had thirty seven dollars and a bike."},
-  {"scene": "sell", "who": "YOU", "text": "Bike: sold. 400 dollars.", "say": "Bike: sold. Four hundred dollars."},
-  {"scene": "sell", "who": "NARRATOR", "text": "Then garage sales. Bought cheap, resold online. 4,200 by midnight.", "say": "Then garage sales. Bought cheap, resold online. Forty two hundred by midnight."},
-  {"scene": "crash", "who": "THEO", "text": "Bro. That buyer just reversed the payment.", "hit": true},
-  {"scene": "crash", "who": "YOU", "text": "3,000 dollars. Gone.", "say": "Three thousand dollars. Gone."},
-  {"scene": "crash", "who": "NARRATOR", "text": "6 hours left. So you went live and sold everything you own.", "say": "Six hours left. So you went live and sold everything you own."},
-  {"scene": "twist", "who": "YOU", "text": "10,400 dollars. 4 seconds left.", "say": "Ten thousand four hundred dollars. Four seconds left.", "hit": true},
-  {"scene": "twist", "who": "ELLA", "text": "I was never going out with Chase."},
-  {"scene": "twist", "who": "YOU", "text": "Then why the deadline?"},
-  {"scene": "twist", "who": "ELLA", "text": "I wanted to see if you'd fight for me."},
-  {"scene": "twist", "who": "NARRATOR", "text": "Follow for one of these every day."}
+  {
+   "scene": "hook",
+   "who": "ELLA",
+   "text": "Make 10,000 dollars in 24 hours, or I date Chase.",
+   "say": "Make ten thousand dollars in twenty four hours, or I date Chase.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Chase? The guy who eats glue?"
+  },
+  {
+   "scene": "hook",
+   "who": "ELLA",
+   "text": "Better start now. The clock's ticking."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You had 37 dollars and a bike.",
+   "say": "You had thirty seven dollars and a bike."
+  },
+  {
+   "scene": "sell",
+   "who": "YOU",
+   "text": "Bike: sold. 400 dollars.",
+   "say": "Bike: sold. Four hundred dollars."
+  },
+  {
+   "scene": "sell",
+   "who": "NARRATOR",
+   "text": "Then garage sales. Bought cheap, resold online. 4,200 by midnight.",
+   "say": "Then garage sales. Bought cheap, resold online. Forty two hundred by midnight."
+  },
+  {
+   "scene": "crash",
+   "who": "THEO",
+   "text": "Bro. That buyer just reversed the payment.",
+   "hit": true
+  },
+  {
+   "scene": "crash",
+   "who": "YOU",
+   "text": "3,000 dollars. Gone.",
+   "say": "Three thousand dollars. Gone."
+  },
+  {
+   "scene": "crash",
+   "who": "NARRATOR",
+   "text": "6 hours left. So you went live and sold everything you own.",
+   "say": "Six hours left. So you went live and sold everything you own."
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "10,400 dollars. 4 seconds left.",
+   "say": "Ten thousand four hundred dollars. Four seconds left.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "ELLA",
+   "text": "I was never going out with Chase."
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Then why the deadline?"
+  },
+  {
+   "scene": "twist",
+   "who": "ELLA",
+   "text": "I wanted to see if you'd fight for me."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Follow for one of these every day."
+  }
  ]
 }
