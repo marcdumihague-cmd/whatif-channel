@@ -78,6 +78,9 @@ Quality gate, every video, before ANY post (trial or main):
 - [ ] Re-read the whole video once more as a viewer before posting: would I watch to the end? If not, fix it.
 - [ ] Never upload a file that is already live as a trial as the follower post (likely unoriginal-content hit): graduate
       the trial in the app ("Share to profile", the user) or post a new cut.
+- [ ] Trial reels (any account that can post them): render THREE files, 2 trials + 1 follower cut that differs from both
+      (its own frame-1 card and end card). Claude posts the follower cut itself at the slot; never make the daily post
+      wait on the user's "Share to profile" tap (the API can't do it). GHOST Part 5 missed its slot that way (2026-12-09).
 - [ ] Contact sheet every ~2.5 s; ask "where / who / what" for every tile; fix and re-check changed seconds.
 - [ ] Render one at a time (a render + the voice chain together is slow); free disk first.
 - [ ] Packaging with research: title scored (title.py), 5 researched hashtags, caption linted (ig-caption), follow
