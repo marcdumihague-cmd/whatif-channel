@@ -1,97 +1,107 @@
 {
- "duration": 35.81,
- "estimated": true,
+ "duration": 37.032,
  "lines": [
   {
    "scene": "hook",
    "who": "DAD",
    "text": "50,000 dollars. Stay away from my daughter.",
+   "say": "Fifty thousand dollars. Stay away from my daughter.",
+   "hit": true,
    "start": 0.0,
-   "end": 2.72
+   "end": 2.687
   },
   {
    "scene": "hook",
    "who": "YOU",
    "text": "Can I get that in cash?",
-   "start": 2.9,
-   "end": 5.27
+   "start": 2.867,
+   "end": 4.188
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "You took it. Then you broke the deal.",
-   "start": 5.45,
-   "end": 8.52
+   "start": 4.368,
+   "end": 6.768
   },
   {
    "scene": "flip",
    "who": "THEO",
-   "text": "50K? Bro. Police auction. Today.",
-   "start": 8.82,
-   "end": 10.84
+   "text": "50K? Bro. Storage auction. Today.",
+   "say": "Fifty K? Bro. Storage auction. Today.",
+   "start": 7.068,
+   "end": 10.054
   },
   {
    "scene": "flip",
    "who": "NARRATOR",
-   "text": "40 seized e-bikes. 900 dollars each.",
-   "start": 11.02,
-   "end": 13.39
+   "text": "One unit. 40 e-bikes inside. 36,000 dollars.",
+   "say": "One unit. Forty e-bikes inside. Thirty six thousand dollars.",
+   "start": 10.234,
+   "end": 14.593
   },
   {
    "scene": "crash",
    "who": "THEO",
    "text": "Bro. Half of them have no batteries.",
-   "start": 13.69,
-   "end": 16.41
+   "hit": true,
+   "start": 14.893,
+   "end": 17.375
   },
   {
    "scene": "crash",
    "who": "YOU",
    "text": "That's 9,000 dollars I don't have.",
-   "start": 16.59,
-   "end": 18.96
+   "say": "That's nine thousand dollars I don't have.",
+   "start": 17.555,
+   "end": 19.602
   },
   {
    "scene": "crash",
    "who": "NARRATOR",
    "text": "So you fixed them all. Then sold every bike for 2,800.",
-   "start": 19.14,
-   "end": 23.26
+   "say": "So you fixed them all. Then sold every bike for twenty eight hundred.",
+   "start": 19.782,
+   "end": 23.638
   },
   {
    "scene": "back",
    "who": "YOU",
    "text": "Your 50,000 back. Plus interest.",
-   "start": 23.56,
-   "end": 25.58
+   "say": "Your fifty thousand back. Plus interest.",
+   "hit": true,
+   "start": 23.938,
+   "end": 26.118
   },
   {
    "scene": "back",
    "who": "DAD",
    "text": "You turned my money into 112,000?",
-   "start": 25.76,
-   "end": 28.13
+   "say": "You turned my money into a hundred and twelve thousand?",
+   "start": 26.298,
+   "end": 29.133
   },
   {
    "scene": "twist",
    "who": "MAYA",
    "text": "Told you, Dad. Pay up.",
-   "start": 28.43,
-   "end": 30.45
+   "hit": true,
+   "start": 29.433,
+   "end": 30.967
   },
   {
    "scene": "twist",
    "who": "YOU",
    "text": "Wait. You bet on me?",
-   "start": 30.63,
-   "end": 32.66
+   "start": 31.147,
+   "end": 32.946
   },
   {
    "scene": "twist",
    "who": "MAYA",
    "text": "Obviously. So, do I get half?",
-   "start": 32.84,
-   "end": 35.21
+   "start": 33.126,
+   "end": 35.832
   }
  ]
 }

@@ -56,12 +56,12 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
 // 3-4: storage auction. Unit 7 opens: 40 e-bikes. You spend $36,000.
 const Flip: React.FC<ShotProps> = ({ t, t1 }) => {
   const o = keys(t, [[S(4), 0], [S(4) + 0.8, 1]]);
-  const cam = cuts(t, [[0, C(1000, 520, 1.5), C(1000, 510, 1.6)], [S(4) - 0.1, C(1100, 470, 1.7), C(1100, 460, 1.85)]], t1);
+  const cam = cuts(t, [[0, C(1060, 520, 1.5), C(1060, 510, 1.6)], [S(4) - 0.1, C(1100, 470, 1.7), C(1100, 460, 1.85)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
         <Storage t={t} open={(i) => (i === 7 ? o : 0)} hi={7} inside={(i) => (i === 7 ? <g>{[0, 1, 2].map((r) => <EBike key={r} x={1105 + (r - 1) * 50} y={780 - r * 90} s={0.7} />)}</g> : null)}>
-          <Person x={1290} y={985} look={THEO} mood={t < S(4) ? "determined" : "laugh"} t={t} p={pose(t < S(4) ? "point" : "cheer", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
+          <Person x={1260} y={985} look={THEO} mood={t < S(4) ? "determined" : "laugh"} t={t} p={pose(t < S(4) ? "point" : "cheer", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
           <Person x={860} y={985} look={ME} mood={t < S(4) ? "nervous" : "shocked"} t={t} p={pose(t < S(4) ? "hold" : "stand", { turn: 0.5 })} lookX={0.7} hold={t < S(4) ? <Cash n={8} /> : undefined} seed={1} />
         </Storage>
       </VFrame>
@@ -75,18 +75,18 @@ const Flip: React.FC<ShotProps> = ({ t, t1 }) => {
 // 5-7: the street outside. Half the bikes have no batteries (-$9,000). Then all 40 sell: +$112,000.
 const Crash: React.FC<ShotProps> = ({ t, t1 }) => {
   const sold = keys(t, [[F(7, 0.45), 0], [F(7, 0.95), 1]]);
-  const cam = cuts(t, [[0, C(1290, 520, 2.4), C(1290, 510, 2.6)], [S(6) - 0.1, C(870, 520, 2.4), C(870, 510, 2.6)], [S(7) - 0.1, C(1000, 520, 1.5), C(1000, 510, 1.6)]], t1);
+  const cam = cuts(t, [[0, C(1080, 520, 1.6), C(1080, 510, 1.75)], [S(6) - 0.1, C(870, 520, 2.4), C(870, 510, 2.6)], [S(7) - 0.1, C(1000, 520, 1.5), C(1000, 510, 1.6)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
         <Street t={t} light="green">
           {[0, 1, 2, 3, 4].map((i) => <EBike key={i} x={560 + i * 210 + sold * 1400} y={1000} s={0.55} dead={t < S(7) && i % 2 === 0} />)}
-          <Person x={1290} y={985} look={THEO} mood={t < S(7) ? "worried" : "laugh"} t={t} p={pose(t < S(7) ? "holdUp" : "cheer", { turn: -0.5 })} flip lookX={0.7} hold={t < S(7) ? <Battery /> : undefined} {...say(t, "THEO")} seed={2} />
+          <Person x={1260} y={985} look={THEO} mood={t < S(7) ? "worried" : "laugh"} t={t} p={pose(t < S(7) ? "holdUp" : "cheer", { turn: -0.5 })} flip lookX={0.7} hold={t < S(7) ? <Battery /> : undefined} {...say(t, "THEO")} seed={2} />
           <Person x={870} y={985} look={ME} mood={at<Mood>(t, [[0, "shocked"], [S(6), "worried"], [S(7), "determined"], [F(7, 0.7), "happy"]])} t={t} p={pose(t >= S(6) && t < S(7) ? "facepalm" : t >= F(7, 0.7) ? "cheer" : "stand", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
         </Street>
       </VFrame>
       {t < S(7) && <BigWord t={t} at={F(5, 0.4)} text="NO BATTERIES" c="#FF6B6B" top={420} size={110} />}
-      <PlusMoney t={t} at={F(6, 0.5)} text="-$9,000" y={1180} c="#FF6B6B" />
+      <PlusMoney t={t} at={F(6, 0.5)} text="-$9,000" y={610} c="#FF6B6B" />
       <Label t={t} at={S(7) + 0.2} y={1300} text="40 BIKES × $2,800" bg="#6BFFA6" />
       <PlusMoney t={t} at={F(7, 0.9)} text="+$112,000" y={1180} />
     </AbsoluteFill>
@@ -115,7 +115,7 @@ const Back: React.FC<ShotProps> = ({ t, t1 }) => {
 // 10-12: Maya walks in: she bet her dad you'd come back. Vote rides the last lines.
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   const w = keys(t, [[0, 0], [0.9, 1]]);
-  const cam = cuts(t, [[0, C(1150, 520, 1.6), C(1150, 510, 1.75)], [S(11) - 0.1, C(870, 520, 2.4), C(870, 510, 2.6)], [S(12) - 0.1, C(1000, 520, 1.6), C(1000, 510, 1.75)]], t1);
+  const cam = cuts(t, [[0, C(1150, 520, 1.6), C(1150, 510, 1.75)], [S(11) - 0.1, C(870, 520, 2.4), C(870, 510, 2.6)], [S(12) - 0.1, C(1095, 520, 1.6), C(1095, 510, 1.75)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)" tint="#FFB3D1" tintO={0.08}>
