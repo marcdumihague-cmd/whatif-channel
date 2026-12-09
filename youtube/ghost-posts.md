@@ -29,6 +29,8 @@
 | 2026-12-08 19:20 (22 h, trial) | ghost4-trialA (9 MILLION SAW MY CRUSH IN MY ROOM) | 5,861 | 4,087 | 123 | 97 | 12 | 8 | 27.3 s of 52 s | 2,370 |
 | 2026-12-08 19:20 (22 h, trial) | ghost4-trialB ($500,000 TO FILM WITH MY CRUSH) | 20,140 | 13,524 | 439 | 126 | 71 | 40 | 30.1 s of 52 s | |
 | 2026-12-08 19:20 (48 h) | ghost3-final | 13,941 | 8,639 | 499 | 70 | 61 | 35 | 33.5 s of 65 s | |
+| 2026-12-09 14:50 (7.5 h, trial) | ghost5-trialA (I SUED MY BULLY FOR $1,000,000) | 31,613 | 18,760 | 838 | 48 | 98 | 27 | 37.6 s of 56.6 s | 2,466 |
+| 2026-12-09 14:50 (7.5 h, trial) | ghost5-trialB ($1,000,000 COURT CASE / THE WHOLE SCHOOL CAME) | 5,949 | 3,660 | 153 | 35 | 20 | 8 | 33.8 s of 56.6 s | |
 | 2026-12-06 | ghost3-trialA | 18005745831000974 | https://www.instagram.com/reel/DgmfMezhaqM/ |
 | 2026-12-06 | ghost3-trialB | 18032164796866122 | https://www.instagram.com/reel/DgmfaEUPnXv/ |
 | 2026-12-06 | ghost3-final | 18122604323587481 | https://www.instagram.com/reel/DgnmB7MtWyc/ |

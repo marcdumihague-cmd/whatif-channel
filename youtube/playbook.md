@@ -27,7 +27,8 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] One number climbs on screen at least 3 times.
 - [ ] Frame-1 hook card = a big number + a flex, a DOLLAR amount when there is one ("$500,000 TO FILM WITH MY CRUSH",
       "I BOUGHT MOM A $250K HOUSE"); never the ending's twist. GHOST trial tests: number cards won 3x and 3.3x over no
-      number; a money number beat a views number 3.4x (2026-12-08).
+      number; a money number beat a views number 3.4x (2026-12-08) With two dollar cards, "I + what I did + $" ("I SUED MY BULLY FOR
+      $1,000,000") beat the event/crowd card ("$1,000,000 COURT CASE / THE WHOLE SCHOOL CAME") 5.3x (2026-12-09).
 - [ ] Twist flips what the viewer believed AND raises the stakes; no boring twist.
 - [ ] Ending: Part 1 = "the top comment decides" (no options); Part 2+ = two tempting, risky options, "Vote in the
       comments", and "You guys voted for ___" early; standalone = A/B one-word question.
