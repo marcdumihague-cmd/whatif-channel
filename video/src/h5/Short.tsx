@@ -158,7 +158,7 @@ const Plan: React.FC<ShotProps> = ({ t, t1 }) => {
           theo={t >= S(3) ? "worried" : "shocked"} theoP={t >= S(3) ? pose("holdUp", { turn: 0.5, aR: 125 }) : undefined}
           ava={night ? (t >= S(5) ? "laugh" : "determined") : "nervous"} avaP={night ? (t >= S(5) ? pose("cheer", { turn: -0.5 }) : pose("phone", { turn: -0.5 })) : undefined} avaHold={night && t < S(5) ? <PhoneUp /> : undefined} />
       </VFrame>
-      {t < S(3) && <BigWord t={t} at={F(2, 0.2)} text="500 × $25" c="#FFFFFF" top={380} size={120} />}
+      {t >= S(2) + 1.3 && t < S(3) && <BigWord t={t} at={S(2) + 1.3} text="500 × $25" c="#FFFFFF" top={380} size={120} />}
       {t >= F(2, 0.55) && t < S(3) && <BigWord t={t} at={F(2, 0.55)} text="= $12,500" c="#6BFFA6" top={520} size={130} />}
       {t >= S(3) && t < S(4) && <Label t={t} at={F(3, 0.15)} y={420} text="$114 LEFT" bg="#FF8A8A" />}
       {t >= F(3, 0.6) && t < S(4) && <BigWord t={t} at={F(3, 0.6)} text="6 DAYS" c="#FFE14A" top={1250} size={140} />}
