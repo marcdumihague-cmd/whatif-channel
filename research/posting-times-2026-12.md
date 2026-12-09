@@ -50,7 +50,7 @@ Pick the best 2-hour window per account (and whether it's the same for all three
 | 2026-12-08 19:22 | Tue | ghost | Part 4 main ($500,000 card; identical re-upload of trial B) | main | | 2,406 (2.7 h) | 3,478 (11 h) | | 2,424 (11 h) | 19.7 s (38%) | 48 | 2,370 -> 2,393 (11 h) |
 | 2026-12-09 07:23 | Wed | ghost | Part 5 trial A (I SUED MY BULLY) | trial | | | 31,613 (7.5 h) | | 18,760 (7.5 h) | 37.6 s (66%) | 48 | 2,393 -> 2,466 (7.5 h, both trials) |
 | 2026-12-09 07:23 | Wed | ghost | Part 5 trial B (COURT CASE) | trial | | | 5,949 (7.5 h) | | 3,660 (7.5 h) | 33.8 s (60%) | 35 | |
-| 2026-12-09 15:00 | Wed | ghost | Part 5 main: NOT POSTED by 18:05 (waiting for the user to "Share to profile" trial A; trial A alone: 40,590 views / 25,421 reach / 36.9 s at 10.7 h) | main | | | | | | | 58 | 2,393 -> 2,491 (10.7 h) |
+| 2026-12-09 15:00 | Wed | ghost | Part 5 main: missed the slot; the user shared trial A to profile ~18:20 UTC, so this day does not count for the slot test (trial A alone trial A alone: 40,590 views / 25,421 reach / 36.9 s at 10.7 h) | main | | | | | | | 58 | 2,393 -> 2,491 (10.7 h) |
 | 2026-12-08 18:31 | Tue | misterwhatif | $100 Part 4 (planned slot 15:00; posted at the slot set before the test began) | main | | 1,063 views / 676 reach / 19.5 s avg (3 h) | | | | | 0 | 20 -> |
 
 ## Instagram "followers online" (GHOST, first data 2026-12-09; hours as the API returns them, assumed Pacific time)
