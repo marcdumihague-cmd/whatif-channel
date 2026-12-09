@@ -1,0 +1,97 @@
+{
+ "duration": 35.81,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "50,000 dollars. Stay away from my daughter.",
+   "start": 0.0,
+   "end": 2.72
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Can I get that in cash?",
+   "start": 2.9,
+   "end": 5.27
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You took it. Then you broke the deal.",
+   "start": 5.45,
+   "end": 8.52
+  },
+  {
+   "scene": "flip",
+   "who": "THEO",
+   "text": "50K? Bro. Police auction. Today.",
+   "start": 8.82,
+   "end": 10.84
+  },
+  {
+   "scene": "flip",
+   "who": "NARRATOR",
+   "text": "40 seized e-bikes. 900 dollars each.",
+   "start": 11.02,
+   "end": 13.39
+  },
+  {
+   "scene": "crash",
+   "who": "THEO",
+   "text": "Bro. Half of them have no batteries.",
+   "start": 13.69,
+   "end": 16.41
+  },
+  {
+   "scene": "crash",
+   "who": "YOU",
+   "text": "That's 9,000 dollars I don't have.",
+   "start": 16.59,
+   "end": 18.96
+  },
+  {
+   "scene": "crash",
+   "who": "NARRATOR",
+   "text": "So you fixed them all. Then sold every bike for 2,800.",
+   "start": 19.14,
+   "end": 23.26
+  },
+  {
+   "scene": "back",
+   "who": "YOU",
+   "text": "Your 50,000 back. Plus interest.",
+   "start": 23.56,
+   "end": 25.58
+  },
+  {
+   "scene": "back",
+   "who": "DAD",
+   "text": "You turned my money into 112,000?",
+   "start": 25.76,
+   "end": 28.13
+  },
+  {
+   "scene": "twist",
+   "who": "MAYA",
+   "text": "Told you, Dad. Pay up.",
+   "start": 28.43,
+   "end": 30.45
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Wait. You bet on me?",
+   "start": 30.63,
+   "end": 32.66
+  },
+  {
+   "scene": "twist",
+   "who": "MAYA",
+   "text": "Obviously. So, do I get half?",
+   "start": 32.84,
+   "end": 35.21
+  }
+ ]
+}

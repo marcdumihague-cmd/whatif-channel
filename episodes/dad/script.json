@@ -1,0 +1,93 @@
+{
+ "title": "My Crush's Dad Paid Me $50,000 to Leave Her",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "kai",
+  "MAYA": "lily",
+  "THEO": "theo",
+  "DAD": "older"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "50,000 dollars. Stay away from my daughter.",
+   "say": "Fifty thousand dollars. Stay away from my daughter.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Can I get that in cash?"
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You took it. Then you broke the deal."
+  },
+  {
+   "scene": "flip",
+   "who": "THEO",
+   "text": "50K? Bro. Storage auction. Today.",
+   "say": "Fifty K? Bro. Storage auction. Today."
+  },
+  {
+   "scene": "flip",
+   "who": "NARRATOR",
+   "text": "One unit. 40 e-bikes inside. 36,000 dollars.",
+   "say": "One unit. Forty e-bikes inside. Thirty six thousand dollars."
+  },
+  {
+   "scene": "crash",
+   "who": "THEO",
+   "text": "Bro. Half of them have no batteries.",
+   "hit": true
+  },
+  {
+   "scene": "crash",
+   "who": "YOU",
+   "text": "That's 9,000 dollars I don't have.",
+   "say": "That's nine thousand dollars I don't have."
+  },
+  {
+   "scene": "crash",
+   "who": "NARRATOR",
+   "text": "So you fixed them all. Then sold every bike for 2,800.",
+   "say": "So you fixed them all. Then sold every bike for twenty eight hundred."
+  },
+  {
+   "scene": "back",
+   "who": "YOU",
+   "text": "Your 50,000 back. Plus interest.",
+   "say": "Your fifty thousand back. Plus interest.",
+   "hit": true
+  },
+  {
+   "scene": "back",
+   "who": "DAD",
+   "text": "You turned my money into 112,000?",
+   "say": "You turned my money into a hundred and twelve thousand?"
+  },
+  {
+   "scene": "twist",
+   "who": "MAYA",
+   "text": "Told you, Dad. Pay up.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Wait. You bet on me?"
+  },
+  {
+   "scene": "twist",
+   "who": "MAYA",
+   "text": "Obviously. So, do I get half?"
+  }
+ ]
+}
