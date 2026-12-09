@@ -28,7 +28,9 @@
 | oops | 6.5 h | 4,315 | 2,841 | 22.8 s (58%) | 63 | 5 | 0 | 1 | |
 | oops | 23.5 h | 5,713 | 3,827 | 22.9 s (59%) | 84 | 6 | 0 | 2 | |
 | oops | 23.9 h | 5,749 | 3,841 | | | | | | | (36 views in 20 min: flat tail, clock posted)
-| clock (standalone, posted 2026-12-09 12:53 UTC, 39 s, spoken follow line test) | 0 h | | | | | | | | |
+| clock (standalone, posted 2026-12-09 12:53 UTC, 39 s, spoken follow line test) | 2 h | 147 | 128 | 10.5 s (27%) | 2 | 0 viewer; options 0 likes | 0 | 0 | 1 |
+| clock | 6 h | 147 | 128 | 10.5 s (27%) | 2 | 0 | 0 | 0 | 1 | (flat since 2 h)
+| dad (standalone, posted 2026-12-09 19:02 UTC, 37 s, counter jumps in second 1) | 0 h | | | | | | | | |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but

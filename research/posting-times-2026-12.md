@@ -59,3 +59,4 @@ broad plateau ~1,000-1,070 from hours 6-18. If the hours are Pacific: peak 12:00
 are online most of the day, so the slot test (views) decides, not this curve alone. Re-read daily.
 | 2026-12-08 19:22 | Tue | ghost | Part 4 main ($500,000 card) | main | | | | | | | | 2,370 -> |
 | 2026-12-08 18:31 | Tue | misterwhatif | $100 Part 4 (planned slot 15:00; posted at the slot set before the test began) | main | | 1,063 views / 676 reach / 19.5 s avg (3 h) | | 1,757 (20 h) | 1,402 | 21.4 s | 3 | 20 -> 20 |
+| 2026-12-09 19:31 | Wed | misterwhatif | $100 Part 5 | main | | | | | | | 0 | 20 -> |

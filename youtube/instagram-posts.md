@@ -14,3 +14,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 | 2026-12-07 | away | 18048988871832353 | https://www.instagram.com/reel/DgqPyVdSw0x/ |
 | 2026-12-08 | oops | 17979995760188767 | https://www.instagram.com/reel/DgsDjJCMwIy/ |
 | 2026-12-09 | clock | 17999669811060208 | https://www.instagram.com/reel/Dgun0GpoE84/ |
+| 2026-12-09 | dad | 18146128564720363 | https://www.instagram.com/reel/DgvSIzPNwvv/ |
