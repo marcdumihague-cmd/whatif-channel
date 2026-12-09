@@ -20,7 +20,7 @@ import { MAX, UNIFORM, MenuBoard } from "../h1/Short";
 const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
-const money = (t: number) => keys(t, [[F(0, 0.45), 4614], [F(0, 0.8), 114]]);
+const money = (t: number) => keys(t, [[0.6, 4614], [F(0, 0.6), 114]]);
 const reserved = (t: number) => Math.round(keys(t, [[F(4, 0.25), 0], [F(4, 0.95), 480], [S(7), 480], [F(7, 0.3), 300], [F(7, 0.75), 120]]));
 const past = { filter: "sepia(0.45) saturate(0.9)", tint: "#FFC27A", tintO: 0.2 };
 const eve = { filter: "saturate(1.05)", tint: "#FFB070", tintO: 0.08 };
@@ -86,14 +86,14 @@ const Room: React.FC<{ t: number; night?: boolean; ava?: Mood; you?: Mood; theo?
 
 // 0: frame 1 = Ava in front of the cartons, ring box up, as your money drops to $114
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(990, 600, 1.8), C(995, 590, 2.0)], [F(0, 0.55), C(985, 620, 1.65), C(985, 610, 1.8)]], t1);
+  const cam = cuts(t, [[0, C(990, 600, 1.8), C(995, 590, 2.0)], [F(0, 0.62), C(985, 620, 1.65), C(985, 610, 1.8)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...eve}>
         <Room t={t} ava="shocked" you="smug" avaP={pose("holdUp", { turn: -0.5, aR: 160, eR: 10 })} avaHold={<RingBox s={1.4} />} youP={pose("hips", { turn: 0.5 })} />
       </VFrame>
       <Part />
-      <PlusMoney t={t} at={F(0, 0.5)} text="-$4,500" x={330} y={560} c="#FF6B6B" />
+      <PlusMoney t={t} at={0.6} text="-$4,500" x={330} y={560} c="#FF6B6B" />
       <HookText t={t} until={E(0)} />
     </AbsoluteFill>
   );
