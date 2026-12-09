@@ -26,6 +26,7 @@
 | oops (standalone, posted 2026-12-08 12:56 UTC, 39 s) | 2 h | 2,162 | 1,284 | 23.4 s (60%) | 32 | 0 viewer | | | 1 |
 | oops | 6 h | 4,156 | 2,697 | 22.9 s (59%) | 62 | 3 viewer (all "split") ; A 2 likes, B 0 | 1 | 0 | 1 |
 | oops | 6.5 h | 4,315 | 2,841 | 22.8 s (58%) | 63 | 5 | 0 | 1 | |
+| oops | 23.5 h | 5,713 | 3,827 | 22.9 s (59%) | 84 | 6 | 0 | 2 | |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
