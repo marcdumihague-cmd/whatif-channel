@@ -1,0 +1,20 @@
+{
+ "title": "$100 to $10,000 by Prom (Part 5)",
+ "pace": {"gap": 0.14, "scene_gap": 0.26},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "THEO": "theo", "AVA": "roommate"},
+ "facts": [
+  {"fact": "Recap: Max's bet ($100 to $10,000 by prom); Part 4: Ava's rings sold out, $4,614; her dad; 7 days to leave. Vote on Part 4 (API 2026-12-09 14:30 UTC): B 6 likes / A 4, plus a typed 'bet it all' (@dapi_dapxyz).", "source": "youtube/crush-series.md (our own series)"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "AVA", "text": "You spent all 4,614 dollars? On 500 of my rings?", "say": "You spent ALL forty-six fourteen? On five hundred of my rings?!", "hit": true},
+  {"scene": "recap", "who": "NARRATOR", "text": "Max bet you 100 dollars you can't make 10,000 by prom. And you voted: bet it all.", "say": "Max bet you a hundred dollars you can't make ten thousand by prom. And you voted: bet it all."},
+  {"scene": "room", "who": "YOU", "text": "500 rings at 25 dollars is 12,500. That wins the bet.", "say": "Five hundred rings at twenty-five dollars is twelve thousand five hundred. That wins the bet.", "hit": true},
+  {"scene": "room", "who": "THEO", "text": "Bro, you have 114 dollars left. And 6 days till you're evicted.", "say": "Bro, you have a hundred and fourteen dollars left. And six days till you're evicted."},
+  {"scene": "room", "who": "NARRATOR", "text": "Ava posts one video. By midnight, 480 people reserve a ring.", "say": "Ava posts one video. By midnight, four hundred and eighty people reserve a ring.", "hit": true},
+  {"scene": "room", "who": "AVA", "text": "480! We're so close!", "say": "Four eighty! We're so close!"},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then Max posts a photo. A green finger. Burger boy's rings are fake.", "hit": true},
+  {"scene": "twist", "who": "NARRATOR", "text": "480. 300. 120.", "say": "Four eighty. Three hundred. One twenty."},
+  {"scene": "twist", "who": "AVA", "text": "And my dad says if I go to prom with you, I can't come home.", "hit": true},
+  {"scene": "end", "who": "YOU", "text": "A: test the rings live, 24 hours underwater. B: crash Max's party and sell there. Vote, and follow for Part 6.", "say": "A: test the rings live, twenty-four hours underwater. B: crash Max's party and sell there. Vote, and follow for Part 6!"}
+ ]
+}
