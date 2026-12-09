@@ -45,7 +45,7 @@ const Cartons: React.FC<{ x: number; y: number }> = ({ x, y }) => (
   </g>
 );
 const Part: React.FC = () => (
-  <div style={{ position: "absolute", top: 225, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 5</div>
+  <div style={{ position: "absolute", top: 300, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 5</div>
 );
 const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > until ? null : (
   <div style={{ position: "absolute", top: 1180, left: 50, right: 50, padding: "22px 10px 26px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #6BFFA6", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
@@ -68,7 +68,7 @@ const Reserved: React.FC<{ t: number }> = ({ t }) => {
 };
 // the green finger in Max's photo
 const GreenFinger: React.FC = () => (
-  <svg width={300} height={170} viewBox="0 0 300 170" style={{ display: "block", margin: "8px auto", borderRadius: 18, background: "#E8E2D8" }}>
+  <svg width={600} height={340} viewBox="0 0 300 170" style={{ display: "block", margin: "8px auto", borderRadius: 18, background: "#E8E2D8" }}>
     <rect x={40} y={70} width={200} height={60} rx={30} fill="#F0BE9C" /><rect x={60} y={58} width={70} height={40} rx={18} fill="#8FD14F" />
     <circle cx={95} cy={78} r={22} fill="none" stroke="#C9A040" strokeWidth={8} /><text x={210} y={50} fontSize={40}>🤢</text>
   </svg>
@@ -77,23 +77,23 @@ const GreenFinger: React.FC = () => (
 // your room: the cartons, the cast; night from the reservations on
 const Room: React.FC<{ t: number; night?: boolean; ava?: Mood; you?: Mood; theo?: Mood; avaP?: ReturnType<typeof pose>; youP?: ReturnType<typeof pose>; theoP?: ReturnType<typeof pose>; avaHold?: React.ReactNode; youHold?: React.ReactNode; theoAt?: number; clock?: string }> = ({ t, night, ava = "smug", you = "determined", theo = "worried", avaP, youP, theoP, avaHold, youHold, theoAt, clock = "6:40" }) => (
   <Bedroom t={t} clock={clock} day="TUESDAY" night={night}>
-    <Cartons x={620} y={985} />
+    <Cartons x={500} y={985} />
     {theoAt !== undefined && <Person x={theoAt} y={985} look={THEO} mood={theo} t={t} p={theoP ?? pose({ turn: 0.5 })} lookX={0.7} {...say(t, "THEO")} seed={2} />}
-    <Person x={960} y={985} look={YOU} mood={you} t={t} p={youP ?? pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={youHold} />
-    <Person x={1200} y={985} look={AVA} mood={ava} t={t} p={avaP ?? pose({ turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} hold={avaHold} />
+    <Person x={880} y={985} look={YOU} mood={you} t={t} p={youP ?? pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={youHold} />
+    <Person x={1090} y={985} look={AVA} mood={ava} t={t} p={avaP ?? pose({ turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} hold={avaHold} />
   </Bedroom>
 );
 
 // 0: frame 1 = Ava in front of the cartons, ring box up, as your money drops to $114
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1040, 600, 1.9), C(1050, 590, 2.1)], [F(0, 0.55), C(860, 640, 1.7), C(860, 630, 1.85)]], t1);
+  const cam = cuts(t, [[0, C(990, 600, 1.8), C(995, 590, 2.0)], [F(0, 0.55), C(985, 620, 1.65), C(985, 610, 1.8)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...eve}>
-        <Room t={t} ava="shocked" you="smug" avaP={pose("holdUp", { turn: -0.5, aR: 112 })} avaHold={<RingBox s={1.4} />} youP={pose("hips", { turn: 0.5 })} />
+        <Room t={t} ava="shocked" you="smug" avaP={pose("holdUp", { turn: -0.5, aR: 160, eR: 10 })} avaHold={<RingBox s={1.4} />} youP={pose("hips", { turn: 0.5 })} />
       </VFrame>
       <Part />
-      <PlusMoney t={t} at={F(0, 0.5)} text="-$4,500" y={760} c="#FF6B6B" />
+      <PlusMoney t={t} at={F(0, 0.5)} text="-$4,500" x={330} y={560} c="#FF6B6B" />
       <HookText t={t} until={E(0)} />
     </AbsoluteFill>
   );
@@ -145,15 +145,15 @@ const Recap: React.FC<ShotProps> = ({ t, t0, t1 }) => {
 const Plan: React.FC<ShotProps> = ({ t, t1 }) => {
   const night = t >= S(4) - 0.1;
   const cam = cuts(t, [
-    [0, C(980, 600, 2.3), C(980, 590, 2.5)],
-    [S(3) - 0.1, C(760, 620, 1.8), C(760, 610, 1.95)],
-    [S(4) - 0.1, C(1080, 640, 1.6), C(1080, 630, 1.75)],
-    [S(5) - 0.1, C(1160, 600, 2.3), C(1160, 590, 2.5)],
+    [0, C(985, 620, 1.75), C(985, 610, 1.9)],
+    [S(3) - 0.1, C(800, 620, 1.55), C(800, 610, 1.7)],
+    [S(4) - 0.1, C(985, 640, 1.6), C(985, 630, 1.75)],
+    [S(5) - 0.1, C(1050, 600, 2.0), C(1050, 590, 2.2)],
   ], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...(night ? { filter: "saturate(0.95)", tint: "#3A5FC8", tintO: 0.16 } : eve)}>
-        <Room t={t} night={night} clock={night ? (t >= F(4, 0.9) ? "11:59" : "10:30") : "6:41"} theoAt={t < S(4) ? 560 : undefined}
+        <Room t={t} night={night} clock={night ? (t >= F(4, 0.9) ? "11:59" : "10:30") : "6:41"} theoAt={t < S(4) ? 690 : undefined}
           you={t < S(3) ? "smug" : night ? "laugh" : "nervous"} youP={t < S(3) ? pose("holdUp", { turn: 0.5, aR: 120 }) : night && t >= S(5) ? pose("cheer", { turn: 0.5 }) : undefined} youHold={t < S(3) ? <RingBox s={1.2} /> : undefined}
           theo={t >= S(3) ? "worried" : "shocked"} theoP={t >= S(3) ? pose("holdUp", { turn: 0.5, aR: 125 }) : undefined}
           ava={night ? (t >= S(5) ? "laugh" : "determined") : "nervous"} avaP={night ? (t >= S(5) ? pose("cheer", { turn: -0.5 }) : pose("phone", { turn: -0.5 })) : undefined} avaHold={night && t < S(5) ? <PhoneUp /> : undefined} />
@@ -169,7 +169,7 @@ const Plan: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // 6-8: Max's photo, the reservations crash, Ava's dad
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1080, 640, 1.6), C(1080, 630, 1.75)], [S(7) - 0.1, C(960, 600, 2.3), C(960, 590, 2.5)], [S(8) - 0.1, C(1180, 600, 2.4), C(1180, 590, 2.6)]], t1);
+  const cam = cuts(t, [[0, C(985, 640, 1.6), C(985, 630, 1.75)], [S(7) - 0.1, C(880, 600, 2.1), C(880, 590, 2.3)], [S(8) - 0.1, C(1070, 600, 2.1), C(1070, 590, 2.3)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(0.95)" tint="#3A5FC8" tintO={0.16}>
@@ -186,14 +186,14 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         <Bubble t={t} at={F(8, 0.3)}>Go to prom with him</Bubble>
         <Bubble t={t} at={F(8, 0.6)}>and don't come home.</Bubble>
       </PhoneCard>
-      {t >= F(8, 0.7) && <BigWord t={t} at={F(8, 0.7)} text="DON'T COME HOME" c="#FF6B6B" top={1250} size={96} />}
+      {t >= F(8, 0.7) && <BigWord t={t} at={F(8, 0.7)} text="DON'T COME HOME" c="#FF6B6B" top={1330} size={64} />}
     </AbsoluteFill>
   );
 };
 // 9: you and Ava among the cartons at night; the options ride the shot
 const End: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
-    <VFrame t={t} cam={cuts(t, [[0, C(960, 640, 1.42), C(980, 630, 1.55)]], t1)} filter="saturate(0.95)" tint="#3A5FC8" tintO={0.14}>
+    <VFrame t={t} cam={cuts(t, [[0, C(975, 640, 1.42), C(985, 630, 1.55)]], t1)} filter="saturate(0.95)" tint="#3A5FC8" tintO={0.14}>
       <Room t={t} night clock="12:20" you="determined" youP={pose("holdUp", { turn: 0.5, aR: 120 })} youHold={<RingBox s={1.2} />} ava="determined" avaP={pose("hips", { turn: -0.5 })} />
     </VFrame>
     <Vote t={t} at={S(9) + 0.2} a={["TEST THEM LIVE", "24 hours underwater"]} b={["CRASH MAX'S PARTY", "sell the rings there"]} />
