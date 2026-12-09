@@ -49,6 +49,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 | 1 | Jace texts: "I know it's you. Play along, or everyone sees your face." Open: the top comment decides | @jakemurphyyea "show ur face" (25 likes at 2.5 h, 52 at 3 h) |
 | 2 | You unmask in front of the school, +1M subs, Zoe flirts; Jace posts your address, 200 fans on the lawn, Mom at the door. A: go live on the lawn, 5M watching, Mom too / B: spend $250,000, buy Mom a new house somewhere else tonight (the user's option) (first options "tell Mom / hide at Zoe's" dropped as too weak, user 2026-12-05) | **B, 90 to 32** (typed A/B comments on the 2 posts with these options, 2026-12-06 09:00 UTC; ~15 said "both", several "C: sue Jace", not counted). Part 3 trials posted 2026-12-06 09:1x UTC |
 | 3 | The move: $250K house paid in cash, new school, Zoe transferred, Jace moved in next door. A: let Zoe stay over (Jace is watching) / B: pay Jace $100K to move away | **A, 99 to 14** (all typed A/B comments, 2026-12-07; write-ins "sue Jace" / "call the police" for the 2nd time -> Part 4 option B) |
+| 4 | Zoe stays over, Jace films it, 9M views, a $500K brand deal, her dad (a lawyer) threatens to sue. A: film the $500K video anyway / B: sue Jace first | **B, 186 to 27** (all typed A/B comments, 2026-12-09 06:30 UTC) |
 
 ## Beat map, Part 1 (stacked mini peaks; estimated times)
 0 s insult (70) · 9 s "standing right next to her" (contrast, 90) · 13 s you, masked, on camera · 17 s mom at the

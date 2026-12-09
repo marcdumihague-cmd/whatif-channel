@@ -482,6 +482,22 @@ elif name in ("ghost4", "ghost4yt"):  # cues mirror video/src/g4/Short.tsx; ears
     for k in range(5):
         place(sfx, beat_, S(16) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(14) - 0.4, S(14))]
+elif name in ("ghost5", "ghost5yt"):  # cues mirror video/src/g5/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    steps = [es("step/concrete", seed=k, events=1) for k in range(3)]
+    for k in range(3):
+        place(sfx, steps[k % 3], 0.1 + k * 0.45, 0.2)  # the courthouse hallway
+    place(sfx, es("book/place"), S(3) + 0.3, 0.25)  # Zoe's dad slaps the file down
+    place(sfx, es("door/opening"), S(4) - 0.3, 0.2)  # the courtroom doors
+    place(sfx, es("laugh/crowd"), F(5, 0.8), 0.12)  # the school laughs at "fake"
+    place(sfx, es("switch/lamp"), S(7) + 0.5, 0.2)  # the screen comes on
+    place(sfx, es("crowd/cheer"), F(8, 0.7), 0.15)  # the gallery gasps at $2M
+    beat_ = es("heart/beat")
+    for k in range(4):
+        place(sfx, beat_, S(12) + k * 0.7, 0.25)  # the IRS man
+    for k in range(5):
+        place(sfx, beat_, S(14) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(11) - 0.4, S(11))]
 elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign

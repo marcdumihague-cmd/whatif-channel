@@ -47,5 +47,10 @@ Pick the best 2-hour window per account (and whether it's the same for all three
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-07 21:08 | Mon | ghost | Part 4 trial A (9 MILLION) | trial | | | | 5,861 (22 h) | 4,087 | 27.3 s | 97 | 2,040 -> 2,370 (both trials + Part 3) |
 | 2026-12-07 21:08 | Mon | ghost | Part 4 trial B ($500,000) | trial | | | | 20,140 (22 h) | 13,524 | 30.1 s | 126 | |
-| 2026-12-08 19:22 | Tue | ghost | Part 4 main ($500,000 card) | main | | | | | | | | 2,370 -> |
+| 2026-12-08 19:22 | Tue | ghost | Part 4 main ($500,000 card; identical re-upload of trial B) | main | | 2,406 (2.7 h) | 3,478 (11 h) | | 2,424 (11 h) | 19.7 s (38%) | 48 | 2,370 -> 2,393 (11 h) |
 | 2026-12-08 18:31 | Tue | misterwhatif | $100 Part 4 (planned slot 15:00; posted at the slot set before the test began) | main | | 1,063 views / 676 reach / 19.5 s avg (3 h) | | | | | 0 | 20 -> |
+
+## Instagram "followers online" (GHOST, first data 2026-12-09; hours as the API returns them, assumed Pacific time)
+Day ending 2026-12-08: lowest 631 at hour 23 and 646 at hour 0; highest 1,140 at hour 5 and 1,107 at hour 4, with a
+broad plateau ~1,000-1,070 from hours 6-18. If the hours are Pacific: peak 12:00-14:00 UTC, low 07:00-09:00 UTC. Followers
+are online most of the day, so the slot test (views) decides, not this curve alone. Re-read daily.

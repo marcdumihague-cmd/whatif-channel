@@ -1,0 +1,115 @@
+{
+ "title": "My Crush Doesn't Know I'm Her Favorite YouTuber (Part 5)",
+ "series": "ghost",
+ "part": 5,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "roommate",
+  "JACE": "rich",
+  "MOM": "mom",
+  "DAD": "dad",
+  "KID": "max",
+  "JUDGE": "older"
+ },
+ "vote": {
+  "winner": "B: sue Jace first",
+  "by": "all comments, 186 to 27"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "JACE",
+   "text": "Sue me? You can't even afford a lawyer."
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "He has no idea. You're GHOST. 5 million subscribers.",
+   "say": "He has no idea. You're Ghost. Five million subscribers."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys voted: sue Jace. 1 million dollars. For posting Zoe.",
+   "say": "You guys voted: sue Jace. One million dollars. For posting Zoe.",
+   "hit": true
+  },
+  {
+   "scene": "lawyer",
+   "who": "DAD",
+   "text": "My daughter, on 9 million phones? I'll take the case. Free.",
+   "say": "My daughter, on nine million phones? I'll take the case. Free."
+  },
+  {
+   "scene": "court",
+   "who": "NARRATOR",
+   "text": "Monday. Court. The whole school came to watch."
+  },
+  {
+   "scene": "court",
+   "who": "KID",
+   "text": "He's suing as GHOST? GHOST's face reveal was fake!",
+   "say": "He's suing as Ghost? Ghost's face reveal was fake!"
+  },
+  {
+   "scene": "court",
+   "who": "JUDGE",
+   "text": "Only GHOST can sue for GHOST's video. Prove it.",
+   "say": "Only Ghost can sue for Ghost's video. Prove it."
+  },
+  {
+   "scene": "proof",
+   "who": "NARRATOR",
+   "text": "So you log into GHOST's channel. On the big screen.",
+   "say": "So you log into Ghost's channel. On the big screen."
+  },
+  {
+   "scene": "proof",
+   "who": "NARRATOR",
+   "text": "5 million subscribers. 2 million dollars made. Your face.",
+   "say": "Five million subscribers. Two million dollars made. Your face.",
+   "hit": true
+  },
+  {
+   "scene": "proof",
+   "who": "ZOE",
+   "text": "Told you. He's the real one."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then Jace's lawyer stands up. Smiling."
+  },
+  {
+   "scene": "twist",
+   "who": "JACE",
+   "text": "2 million dollars. Did GHOST ever pay taxes on it?",
+   "say": "Two million dollars. Did Ghost ever pay taxes on it?",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "You didn't. And the man in the back row? IRS.",
+   "say": "You didn't. And the man in the back row? I. R. S.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "MOM",
+   "text": "Baby... tell me you paid taxes."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: pay it all, start from zero. B: make 2 million in 7 days. Comment A or B, and follow for Part 6.",
+   "say": "A: pay it all, start from zero. B: make two million in seven days. Comment A or B, and follow for Part six."
+  }
+ ]
+}
