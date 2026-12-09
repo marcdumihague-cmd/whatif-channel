@@ -51,6 +51,8 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
       UTC) also stopped at 198 views / 138 reach with a higher like rate (2.2%) and watch share (50%) than fake. Keep the
       rule as the default; the breakout signal is still unknown (likely the 1-3 s skip rate, which only the app shows).
 - [ ] A new place every 6-8 s, a new shot every 1.5-3 s, each beat a different visual idea.
+- [ ] Something CHANGES on screen in the first second (the money counter jumps, an object pops in). lockedin 2026-12-09:
+      oops (+$10,000 at 0.7 s) 60% watch, 5,749 views; clock (same recipe, $37 and one hallway two-shot for 13 s) 27% watch, 147 views.
 - [ ] Every shot readable with the sound off (labels with `Label` in screen space; `Tag` only inside `VFrame`).
 - [ ] Vertical camera: wide shots keep the action between x ~650 and ~1300 (centre clamp ~1010 at z 1.5).
 - [ ] No camera shake (user 2026-12-03). No emoji in on-screen text. No 4 people lined up: reveal them.
