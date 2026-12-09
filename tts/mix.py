@@ -403,6 +403,14 @@ elif name == "hundred4":  # cues mirror video/src/h4/Short.tsx (B: the ring drop
     place(sfx, knock() * 0.4, F(12, 0.2), 0.25)  # mom's texts land
     place(sfx, knock() * 0.4, F(12, 0.6), 0.25)
     quiets = [(S(11), E(12))]  # the music drops under her dad and the notice
+elif name == "hundred5":  # cues mirror video/src/h5/Short.tsx (B: all in on rings); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, thump(), F(0, 0.5), 0.4)  # the money drops to $114
+    place(sfx, es("crowd/cheer", seed=4), F(4, 0.9), 0.2)  # 480 reserved
+    place(sfx, knock() * 0.4, F(6, 0.55), 0.25)  # Max's post lands
+    place(sfx, knock() * 0.4, F(8, 0.3), 0.25)  # her dad's texts
+    place(sfx, knock() * 0.4, F(8, 0.6), 0.25)
+    quiets = [(S(7), E(8))]  # the music drops under the crash and her dad
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
