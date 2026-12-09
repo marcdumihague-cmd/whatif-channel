@@ -112,4 +112,4 @@ away (new lockedin standalone, "My Crush Paid Me $20,000 to Never Talk to Her Ag
 YouTube uploads by the user (logged 2026-12-07): cringe and choice (already on YouTube before 2026-12-07). Sent for YouTube 2026-12-07: fake and choice (lockedin Instagram copies).
 Next for YouTube (planned 2026-12-07): fake Tue 2026-12-08 ~19:00 Spain, balance Thu 2026-12-10 ~19:00 Spain.
 oops (new lockedin standalone, "My Crush Accidentally Sent Me $10,000", comp `Oops`, `video/src/oo/`) posted 2026-12-08 12:56 UTC (away flat at 198): https://www.instagram.com/reel/DgsDjJCMwIy/ (media 17979995760188767). Options posted; pin by hand.
-- 2026-12-08 (lockedin) `clock` standalone ("My Crush Gave Me 24 Hours to Make $10,000", 39 s, comp `Clock`): RENDERED, posting on lockedin once `oops` is flat (check 12:30 UTC Dec 9). Test: spoken follow line as the last line.
+- 2026-12-08 (lockedin) `clock` standalone ("My Crush Gave Me 24 Hours to Make $10,000", 39 s, comp `Clock`): POSTED on lockedin 2026-12-09 12:53 UTC (https://www.instagram.com/reel/Dgun0GpoE84/), A/B comments posted. Test: spoken follow line as the last line.
