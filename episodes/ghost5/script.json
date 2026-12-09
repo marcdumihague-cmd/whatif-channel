@@ -49,7 +49,7 @@
   {
    "scene": "court",
    "who": "NARRATOR",
-   "text": "Monday. Court. The whole school came to watch."
+   "text": "Monday. The whole school came to watch."
   },
   {
    "scene": "court",
@@ -108,8 +108,8 @@
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "A: pay it all, start from zero. B: make 2 million in 7 days. Comment A or B, and follow for Part 6.",
-   "say": "A: pay it all, start from zero. B: make two million in seven days. Comment A or B, and follow for Part six."
+   "text": "A: pay it all. B: make 2 million in 7 days. Comment A or B, and follow for Part 6.",
+   "say": "A: pay it all. B: make two million in seven days. Comment A or B, and follow for Part six."
   }
  ]
 }

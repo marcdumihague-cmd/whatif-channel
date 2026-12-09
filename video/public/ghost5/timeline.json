@@ -1,111 +1,124 @@
 {
- "duration": 58.63,
- "estimated": true,
+ "duration": 56.589,
  "lines": [
   {
    "scene": "hook",
    "who": "JACE",
    "text": "Sue me? You can't even afford a lawyer.",
    "start": 0.0,
-   "end": 3.07
+   "end": 2.916
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "He has no idea. You're GHOST. 5 million subscribers.",
-   "start": 3.25,
-   "end": 6.67
+   "say": "He has no idea. You're Ghost. Five million subscribers.",
+   "start": 3.096,
+   "end": 7.108
   },
   {
    "scene": "recap",
    "who": "NARRATOR",
    "text": "You guys voted: sue Jace. 1 million dollars. For posting Zoe.",
-   "start": 6.97,
-   "end": 11.09
+   "say": "You guys voted: sue Jace. One million dollars. For posting Zoe.",
+   "hit": true,
+   "start": 7.408,
+   "end": 11.994
   },
   {
    "scene": "lawyer",
    "who": "DAD",
    "text": "My daughter, on 9 million phones? I'll take the case. Free.",
-   "start": 11.39,
-   "end": 15.51
+   "say": "My daughter, on nine million phones? I'll take the case. Free.",
+   "start": 12.294,
+   "end": 16.12
   },
   {
    "scene": "court",
    "who": "NARRATOR",
-   "text": "Monday. Court. The whole school came to watch.",
-   "start": 15.81,
-   "end": 18.88
+   "text": "Monday. The whole school came to watch.",
+   "start": 16.42,
+   "end": 19.337
   },
   {
    "scene": "court",
    "who": "KID",
    "text": "He's suing as GHOST? GHOST's face reveal was fake!",
-   "start": 19.06,
-   "end": 22.48
+   "say": "He's suing as Ghost? Ghost's face reveal was fake!",
+   "start": 19.517,
+   "end": 23.738
   },
   {
    "scene": "court",
    "who": "JUDGE",
    "text": "Only GHOST can sue for GHOST's video. Prove it.",
-   "start": 22.66,
-   "end": 26.08
+   "say": "Only Ghost can sue for Ghost's video. Prove it.",
+   "start": 23.918,
+   "end": 27.018
   },
   {
    "scene": "proof",
    "who": "NARRATOR",
    "text": "So you log into GHOST's channel. On the big screen.",
-   "start": 26.38,
-   "end": 30.15
+   "say": "So you log into Ghost's channel. On the big screen.",
+   "start": 27.318,
+   "end": 30.142
   },
   {
    "scene": "proof",
    "who": "NARRATOR",
    "text": "5 million subscribers. 2 million dollars made. Your face.",
-   "start": 30.33,
-   "end": 33.75
+   "say": "Five million subscribers. Two million dollars made. Your face.",
+   "hit": true,
+   "start": 30.322,
+   "end": 34.604
   },
   {
    "scene": "proof",
    "who": "ZOE",
    "text": "Told you. He's the real one.",
-   "start": 33.93,
-   "end": 36.3
+   "start": 34.784,
+   "end": 36.381
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "Then Jace's lawyer stands up. Smiling.",
-   "start": 36.6,
-   "end": 38.97
+   "start": 36.681,
+   "end": 39.083
   },
   {
    "scene": "twist",
    "who": "JACE",
    "text": "2 million dollars. Did GHOST ever pay taxes on it?",
-   "start": 39.15,
-   "end": 42.92
+   "say": "Two million dollars. Did Ghost ever pay taxes on it?",
+   "hit": true,
+   "start": 39.263,
+   "end": 42.651
   },
   {
    "scene": "twist",
    "who": "NARRATOR",
    "text": "You didn't. And the man in the back row? IRS.",
-   "start": 43.1,
-   "end": 46.86
+   "say": "You didn't. And the man in the back row? I. R. S.",
+   "hit": true,
+   "start": 42.831,
+   "end": 46.696
   },
   {
    "scene": "twist",
    "who": "MOM",
    "text": "Baby... tell me you paid taxes.",
-   "start": 47.04,
-   "end": 49.42
+   "start": 46.876,
+   "end": 48.901
   },
   {
    "scene": "end",
    "who": "NARRATOR",
-   "text": "A: pay it all, start from zero. B: make 2 million in 7 days. Comment A or B, and follow for Part 6.",
-   "start": 49.72,
-   "end": 58.03
+   "text": "A: pay it all. B: make 2 million in 7 days. Comment A or B, and follow for Part 6.",
+   "say": "A: pay it all. B: make two million in seven days. Comment A or B, and follow for Part six.",
+   "start": 49.201,
+   "end": 55.389
   }
  ]
 }

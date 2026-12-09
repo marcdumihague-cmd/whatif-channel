@@ -25,7 +25,7 @@ const LAWYER: Look = { ...HOST, skin: "#E9B694", hair: "#2A2D3C", top: "#2A2D3C"
 const KID: Look = { ...extra(14), top: "#1B1E2B" };
 
 // GHOST's channel page on the courtroom screen (shown = 0..1 reveal)
-const Screen: React.FC<{ shown: number; t: number }> = ({ shown, t }) => (
+const Screen: React.FC<{ shown: number; t: number; subs?: number }> = ({ shown, t, subs = 5000000 }) => (
   <g>
     <rect x={150} y={250} width={480} height={320} rx={12} fill="#0B0E1A" stroke="#2A2E3D" strokeWidth={10} />
     {shown > 0 && <g opacity={Math.min(1, shown * 2)}>
@@ -35,7 +35,7 @@ const Screen: React.FC<{ shown: number; t: number }> = ({ shown, t }) => (
       <path d="M 192 400 Q 240 340 288 400 Q 270 372 240 376 Q 210 372 192 400 Z" fill="#3A2A24" />
       <circle cx={222} cy={420} r={7} fill="#4E7A4A" /><circle cx={258} cy={420} r={7} fill="#4E7A4A" />
       <path d="M 222 448 Q 240 460 258 448" stroke="#8A4A3A" strokeWidth={5} fill="none" />
-      <text x={320} y={400} fontFamily={font} fontWeight={900} fontSize={34} fill="#FFFFFF">{Math.round(5000000 + 12400 * shown).toLocaleString("en-US")}</text>
+      <text x={320} y={400} fontFamily={font} fontWeight={900} fontSize={34} fill="#FFFFFF">{subs.toLocaleString("en-US")}</text>
       <text x={320} y={432} fontFamily={font} fontWeight={700} fontSize={22} fill="#9AA3BC">subscribers</text>
       <text x={320} y={490} fontFamily={font} fontWeight={900} fontSize={40} fill="#6BFFA6">${Math.round(2031550 * shown).toLocaleString("en-US")}</text>
       <text x={320} y={520} fontFamily={font} fontWeight={700} fontSize={22} fill="#9AA3BC">lifetime earnings</text>
@@ -89,21 +89,21 @@ const Gallery: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, child
 // yt = the YouTube cut (no comment vote); hook = the frame-1 card (the trial reels test it)
 const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I SUED MY BULLY", "FOR $1,000,000"]) => {
 const { S, F, say } = lines(TL, lp);
-const subs = (t: number) => Math.round(5090000 + t * 700 + (t > S(8) ? 250000 : 0));
+const subs = (t: number) => Math.round(5090000 + t * 700);
 const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 5</div>
 );
 
 // 0-2: the courthouse hallway. Jace mocks you; you smile (he has no idea); the vote
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1080, 540, 2.4), C(1080, 530, 2.6)], [S(1) - 0.1, C(860, 540, 2.6), C(860, 530, 2.9)], [S(2) - 0.1, C(960, 600, 1.6), C(960, 590, 1.75)]], t1);
+  const cam = cuts(t, [[0, C(1080, 540, 2.4), C(1080, 530, 2.6)], [S(1) - 0.1, C(860, 540, 2.6), C(860, 530, 2.9)], [S(2) - 0.1, C(960, 660, 1.95), C(960, 650, 2.1)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
         <Hallway t={t}>
           <Person x={1080} y={985} look={JACE} mood={t < S(2) ? "smug" : "laugh"} t={t} p={pose(t < S(1) ? "point" : "hips", { turn: -0.5 })} flip {...say(t, "JACE")} seed={9} />
-          <Person x={1240} y={985} look={LAWYER} mood="deadpan" t={t} p={pose("hold", { turn: -0.5 })} flip seed={21} />
-          <Person x={860} y={985} look={ME} mood={t < S(1) ? "neutral" : "smug"} t={t} p={pose(t < S(2) ? "stand" : "hold", { turn: 0.5 })} seed={1} />
+          <Person x={1240} y={985} look={LAWYER} mood="deadpan" t={t} p={pose("stand", { turn: -0.5 })} flip seed={21} />
+          <Person x={860} y={985} look={ME} mood={t < S(1) ? "neutral" : "smug"} t={t} p={pose("stand", { turn: 0.5 })} seed={1} />
         </Hallway>
       </VFrame>
       <HookCard t={t} l1={hook[0]} l2={hook[1]} c="#6BFFA6" until={S(1) - 0.1} top={390} />
@@ -154,7 +154,6 @@ const Courtroom: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1500} y={985} look={LAWYER} mood="deadpan" t={t} p={pose("stand", { turn: -0.4 })} flip seed={21} />
         </Court>
       </VFrame>
-      {!judge && <Label t={t} at={S(4) + 0.3} y={1250} text="COURT · MONDAY" bg="#F4F6FA" />}
       {judge && <BigWord t={t} at={F(6, 0.7)} text="PROVE IT" c="#FFE14A" top={420} size={140} />}
     </AbsoluteFill>
   );
@@ -173,15 +172,16 @@ const Proof: React.FC<ShotProps> = ({ t, t1 }) => {
     </AbsoluteFill>
   );
   const shown = ease(t, S(7) + 0.6, S(8) + 1.5);
-  const cam = cuts(t, [[0, C(620, 560, 1.8), C(560, 520, 2.0)], [S(8) - 0.1, C(420, 430, 2.6), C(400, 420, 2.8)]], t1);
+  const cam = cuts(t, [[0, C(900, 420, 1.5), C(900, 410, 1.6)], [S(8) - 0.1, C(1100, 430, 2.0), C(1100, 420, 2.15)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
-        <Court t={t} shown={shown} bench={<Person x={960} y={830} look={JUDGE} mood={shown > 0.5 ? "shocked" : "neutral"} t={t} p={pose("stand", { turn: -0.3 })} seed={14} />}>
-          <Person x={700} y={985} look={ME} mood="smug" t={t} p={pose("point", { turn: -0.4 })} flip seed={1} />
-          <Person x={1360} y={985} look={JACE} mood="shocked" t={t} p={pose("stand", { turn: -0.4 })} flip seed={9} sweat />
+        <Court t={t} shown={0} bench={<Person x={960} y={830} look={JUDGE} mood={shown > 0.5 ? "shocked" : "neutral"} t={t} p={pose("stand", { turn: -0.3 })} seed={14} />}>
+          <Person x={640} y={985} look={ME} mood="smug" t={t} p={pose("point", { turn: 0.4 })} seed={1} />
+          <Person x={1220} y={985} look={JACE} mood="shocked" t={t} p={pose("stand", { turn: -0.4 })} flip seed={9} sweat />
         </Court>
       </VFrame>
+      {(() => { const w = t < S(8) ? 860 : 1000, k = Math.min(1, ease(t, S(7) + 0.2, S(7) + 0.6) * 1.05); return <svg viewBox="140 240 500 340" style={{ position: "absolute", left: (1080 - w) / 2, top: t < S(8) ? 330 : 300, width: w, transform: `scale(${k})` }}><Screen shown={shown} t={t} subs={subs(t)} /></svg>; })()}
       {t < S(8) && <Label t={t} at={S(7) + 0.4} y={1250} text="GHOST'S REAL CHANNEL" bg="#FF8A8A" />}
       {t >= S(8) && <PlusMoney t={t} at={F(8, 0.45)} text="$2,000,000 MADE" y={1250} />}
     </AbsoluteFill>
@@ -205,16 +205,17 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
       </AbsoluteFill>
     );
   }
-  const cam = cuts(t, [[0, C(1400, 600, 1.9), C(1400, 590, 2.05)], [S(11) - 0.1, C(1360, 480, 2.8), C(1360, 470, 3.1)]], t1);
+  const cam = cuts(t, [[0, C(1150, 600, 1.9), C(1150, 590, 2.05)], [S(11) - 0.1, C(1050, 480, 2.8), C(1050, 470, 3.1)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
         <Court t={t} shown={1}>
-          <Person x={1360} y={985} look={JACE} mood="smug" t={t} p={pose(t < S(11) ? "hips" : "point", { turn: -0.4 })} flip {...say(t, "JACE")} seed={9} />
-          <Person x={1520} y={985} look={LAWYER} mood="smug" t={t} p={pose("holdUp", { turn: -0.4 })} flip seed={21} />
-          <Person x={1100} y={985} look={ME} mood={t < S(11) ? "smug" : "shocked"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} sweat={t >= S(11)} />
+          <Person x={1050} y={985} look={JACE} mood="smug" t={t} p={pose(t < S(11) ? "hips" : "point", { turn: -0.4 })} flip {...say(t, "JACE")} seed={9} />
+          <Person x={1250} y={985} look={LAWYER} mood="smug" t={t} p={pose("stand", { turn: -0.4 })} flip seed={21} />
+          <Person x={800} y={985} look={ME} mood={t < S(11) ? "smug" : "shocked"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} sweat={t >= S(11)} />
         </Court>
       </VFrame>
+      {t < S(11) && <Label t={t} at={S(10) + 0.4} y={1250} text="JACE'S LAWYER" bg="#F4F6FA" />}
       {t >= S(11) && <BigWord t={t} at={F(11, 0.7)} text="TAXES?" c="#FF8A8A" top={420} size={160} />}
     </AbsoluteFill>
   );
@@ -236,7 +237,7 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Hook, lawyer: Lawyer, court: Courtroom, proof: Proof, twist: Twist, end: End };
 const Short: React.FC = () => (
-  <VShell titles={{ lawyer: "THE LAWYER", court: "COURT", twist: "THEN" }} timeline={TL} name={yt ? "ghost5yt" : "ghost5"} shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", MOM: "#FF9DB0", DAD: "#FFE14A", KID: "#B8E986", JUDGE: "#E9D9A8" }} bg="#1E2A4A"
+  <VShell titles={{ lawyer: "THE LAWYER", court: "MONDAY", twist: "THEN" }} timeline={TL} name={yt ? "ghost5yt" : "ghost5"} shots={shots} colors={{ ZOE: "#F7A8C8", YOU: "#7FE3DD", JACE: "#FF8A8A", MOM: "#FF9DB0", DAD: "#FFE14A", KID: "#B8E986", JUDGE: "#E9D9A8" }} bg="#1E2A4A"
     hud={(t) => <TopCounter t={t} label="GHOST · SUBSCRIBERS" value={subs(t)} moving unit="" />} />
 );
 return Short;
