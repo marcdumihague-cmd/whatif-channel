@@ -20,7 +20,7 @@ import { ME, ZOE, JACE } from "../gh/Short";
 
 const DAD: Look = { ...HOST, skin: "#F2C4A4", hair: "#B8A06A", glasses: true, iris: "#4F86C6" };
 const JUDGE: Look = { ...OWNER, top: "#15161F", outfit: "suit", under: "#F2F4F8", glasses: true };
-const IRS: Look = { ...HOST, skin: "#C98B62", hair: "#2A1D17", hairStyle: "buzz", top: "#4A505E", under: "#DDE2EA", glasses: true };
+export const IRS: Look = { ...HOST, skin: "#C98B62", hair: "#2A1D17", hairStyle: "buzz", top: "#4A505E", under: "#DDE2EA", glasses: true };
 const LAWYER: Look = { ...HOST, skin: "#E9B694", hair: "#2A2D3C", top: "#2A2D3C", under: "#C8343F" };
 const KID: Look = { ...extra(14), top: "#1B1E2B" };
 
@@ -45,7 +45,7 @@ const Screen: React.FC<{ shown: number; t: number; subs?: number }> = ({ shown, 
 );
 
 // the courtroom, front view: wood walls, the seal, the judge's bench, the screen; children = people (judge first)
-const Court: React.FC<{ t: number; shown: number; children?: React.ReactNode; bench?: React.ReactNode }> = ({ t, shown, children, bench }) => (
+export const Court: React.FC<{ t: number; shown: number; children?: React.ReactNode; bench?: React.ReactNode }> = ({ t, shown, children, bench }) => (
   <>
     <Layer d={0.4} blur={1.4}>
       <Grad id="courtW" x={-200} y={0} w={2320} h={900} from="#7A5434" to="#4E3420" />
@@ -68,7 +68,7 @@ const Court: React.FC<{ t: number; shown: number; children?: React.ReactNode; be
   </>
 );
 // the gallery: the whole school on benches (children = people sitting)
-const Gallery: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => (
+export const Gallery: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => (
   <>
     <Layer d={0.4} blur={1.4}>
       <Grad id="galW" x={-200} y={0} w={2320} h={900} from="#7A5434" to="#4E3420" />

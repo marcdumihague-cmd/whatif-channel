@@ -1,0 +1,88 @@
+{
+ "title": "My Crush Doesn't Know I'm Her Favorite YouTuber (Part 6)",
+ "series": "ghost",
+ "part": 6,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "roommate",
+  "JACE": "rich",
+  "IRS": "man"
+ },
+ "facts": [
+  {
+   "text": "Minors pay income tax like adults: a dependent child must file a return once earned income is above the standard deduction.",
+   "source": "IRS Publication 929, Tax Rules for Children and Dependents"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You just paid 2 million dollars in taxes. You have 0.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "IRS",
+   "text": "Kids pay taxes too. Next time, file."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you pay it all. GHOST. 5 million subscribers. Broke."
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "And nobody knows. Not even Zoe."
+  },
+  {
+   "scene": "secret",
+   "who": "ZOE",
+   "text": "Friday's my birthday. You're taking me somewhere fancy, right?"
+  },
+  {
+   "scene": "secret",
+   "who": "YOU",
+   "text": "Obviously."
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "You have 12 dollars. And every brand just cancelled you.",
+   "hit": true
+  },
+  {
+   "scene": "jace",
+   "who": "NARRATOR",
+   "text": "But Jace still lives next door. And he went through your trash."
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "An IRS letter? Broke GHOST. 1 million dollars for your channel.",
+   "hit": true
+  },
+  {
+   "scene": "jace",
+   "who": "NARRATOR",
+   "text": "Say no, and Zoe finds out you're broke. Before her birthday."
+  },
+  {
+   "scene": "twist",
+   "who": "ZOE",
+   "text": "I booked us a table! 800 dollars!",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: sell GHOST to Jace. B: tell the truth on camera, tonight. Which one? Subscribe for Part 7."
+  }
+ ]
+}
