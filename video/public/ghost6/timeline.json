@@ -1,0 +1,93 @@
+{
+ "duration": 46.409,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You just paid 2 million dollars in taxes. You have 0.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.867
+  },
+  {
+   "scene": "hook",
+   "who": "IRS",
+   "text": "Kids pay taxes too. Next time, file.",
+   "start": 4.047,
+   "end": 6.741
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys voted: pay it all. GHOST. 5 million subscribers. Broke.",
+   "start": 7.041,
+   "end": 12.504
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "And nobody knows. Not even Zoe.",
+   "start": 12.804,
+   "end": 15.21
+  },
+  {
+   "scene": "secret",
+   "who": "ZOE",
+   "text": "Friday's my birthday. You're taking me somewhere fancy, right?",
+   "start": 15.39,
+   "end": 18.67
+  },
+  {
+   "scene": "secret",
+   "who": "YOU",
+   "text": "Obviously.",
+   "start": 18.85,
+   "end": 19.742
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "You have 12 dollars. And every brand just cancelled you.",
+   "hit": true,
+   "start": 19.922,
+   "end": 23.424
+  },
+  {
+   "scene": "jace",
+   "who": "NARRATOR",
+   "text": "But Jace still lives next door. And he went through your trash.",
+   "start": 23.724,
+   "end": 27.003
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "An IRS letter? Broke GHOST. 1 million dollars for your channel.",
+   "hit": true,
+   "start": 27.183,
+   "end": 31.987
+  },
+  {
+   "scene": "jace",
+   "who": "NARRATOR",
+   "text": "Say no, and Zoe finds out you're broke. Before her birthday.",
+   "start": 32.167,
+   "end": 35.44
+  },
+  {
+   "scene": "twist",
+   "who": "ZOE",
+   "text": "I booked us a table! 800 dollars!",
+   "hit": true,
+   "start": 35.74,
+   "end": 38.288
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: sell GHOST to Jace. B: tell the truth on camera, tonight. Comment A or B, and follow for Part 7.",
+   "start": 38.588,
+   "end": 45.209
+  }
+ ]
+}

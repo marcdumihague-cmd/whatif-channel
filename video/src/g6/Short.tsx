@@ -39,18 +39,18 @@ const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
 // 0-2: the court, the day after: you pay, the bank drains to $0; the IRS man; recap
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   const irs = t >= S(1) - 0.05 && t < S(2) - 0.05;
-  const cam = cuts(t, [[0, C(860, 560, 2.2), C(860, 550, 2.4)], [S(1) - 0.1, C(1120, 470, 2.8), C(1120, 460, 3.0)], [S(2) - 0.1, C(980, 600, 1.7), C(980, 590, 1.85)]], t1);
+  const cam = cuts(t, [[0, C(990, 600, 1.8), C(990, 590, 1.95)], [S(1) - 0.1, C(1120, 470, 2.8), C(1120, 460, 3.0)], [S(2) - 0.1, C(980, 600, 1.7), C(980, 590, 1.85)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} tint="#3A4A7A" tintO={0.1}>
         <Court t={t} shown={0}>
-          <Person x={860} y={985} look={ME} mood={t < S(0) + 2.4 ? "worried" : "shocked"} t={t} p={pose(t < S(2) ? "holdUp" : "stand", { turn: 0.4 })} seed={1} sweat />
-          <Person x={1120} y={985} look={IRS} mood="deadpan" t={t} p={pose(irs ? "point" : "hold", { turn: -0.4 })} flip {...say(t, "IRS")} seed={22} />
+          <Person x={860} y={985} look={ME} mood={t < S(0) + 2.4 ? "worried" : "shocked"} t={t} p={pose(t < S(1) ? "hold" : "stand", { turn: 0.4 })} seed={1} sweat />
+          <Person x={1120} y={985} look={IRS} mood="deadpan" t={t} p={pose(irs ? "point" : t < S(1) ? "hold" : "stand", { turn: -0.4 })} flip {...say(t, "IRS")} seed={22} />
         </Court>
       </VFrame>
       <HookCard t={t} l1={hook[0]} l2={hook[1]} c="#FF8A8A" until={S(1) - 0.1} top={390} />
       <Part t={t} />
-      {t < S(1) && <BigWord t={t} at={S(0) + 2.6} text="$0" c="#FF6B6B" top={900} size={260} />}
+      {t < S(1) && <BigWord t={t} at={S(0) + 2.6} text="$0" c="#FF6B6B" top={1120} size={260} />}
       {irs && <Label t={t} at={S(1) + 0.2} y={1250} text="IRS · TAX AGENT" bg="#F4F6FA" />}
       {t >= S(2) && <BigWord t={t} at={S(2) + 0.2} text={yt ? "YOU PAID IT ALL" : "YOU VOTED A"} c="#FFE14A" top={420} size={yt ? 110 : 120} />}
       {t >= S(2) && <Label t={t} at={F(2, 0.55)} y={1250} text="5M SUBSCRIBERS · $0" bg="#FF8A8A" />}
@@ -72,8 +72,8 @@ const Secret: React.FC<ShotProps> = ({ t, t1 }) => {
       {t < S(4) && <Label t={t} at={S(3) + 0.3} y={1250} text="ZOE · NO IDEA YOU'RE BROKE" bg="#F7A8C8" />}
       {t >= S(4) && t < S(5) && <BigWord t={t} at={F(4, 0.3)} text="FRIDAY · HER BIRTHDAY" c="#F7A8C8" top={420} size={100} />}
       {t >= S(6) && <PhoneCard t={t} at={S(6) + 0.3} title="Email · Brand partnerships" top={440} glow="#FF8A8A">
-        <div style={{ fontSize: 48, fontWeight: 900, color: "#0B0E1A", marginTop: 16, lineHeight: 1.1 }}>Deal cancelled</div>
-        <div style={{ fontSize: 36, fontWeight: 800, color: "#C8343F", marginTop: 12 }}>{t > F(6, 0.6) ? "+ 4 more cancelled" : "1 of 5"}</div>
+        {[40000, 25000, 18000, 12000, 9000].map((v, i) => t < S(6) + 0.5 + i * 0.45 ? null : <div key={v} style={{ fontSize: 58, fontWeight: 900, color: "#C8343F", marginTop: 14, textDecoration: "line-through" }}>❌ ${v.toLocaleString("en-US")} deal</div>)}
+        <div style={{ fontSize: 40, fontWeight: 800, color: "#6B7390", marginTop: 18 }}>All cancelled · tax scandal</div>
       </PhoneCard>}
     </AbsoluteFill>
   );
@@ -86,14 +86,18 @@ const Jace: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="brightness(0.8) saturate(0.9)" tint="#2A3A7A" tintO={0.22}>
         <Mansion t={t} burned={0}>
-          <Bin x={1250} y={1000} />
-          <Person x={1080} y={985} look={JACE} mood="smug" t={t} p={pose("holdUp", { turn: -0.5 })} flip {...say(t, "JACE")} seed={9} />
+          <Bin x={950} y={1000} />
+          <Person x={1080} y={985} look={JACE} mood="smug" t={t} p={pose(t < S(9) ? "holdUp" : "hips", { turn: -0.5 })} flip {...say(t, "JACE")} seed={9} />
           <Person x={820} y={985} look={ME} mood={t < S(8) ? "neutral" : "shocked"} t={t} p={pose("stand", { turn: 0.5 })} seed={1} sweat={t >= S(8)} />
         </Mansion>
       </VFrame>
       {t < S(8) && <Label t={t} at={S(7) + 0.4} y={1250} text="JACE · STILL NEXT DOOR" bg="#FF8A8A" />}
-      {t >= S(8) && t < S(9) && <Label t={t} at={S(8) + 0.2} y={1250} text="YOUR IRS LETTER" bg="#F4F6FA" />}
-      {t >= S(8) && t < S(9) && <PlusMoney t={t} at={F(8, 0.55)} text="$1,000,000 FOR GHOST" y={1100} />}
+      {t >= S(8) && t < S(9) && <div style={{ position: "absolute", top: 400, left: 170, right: 170, padding: "24px 30px", background: "#FBFAF5", border: "5px solid #0B0E1A", borderRadius: 10, fontFamily: font, transform: `rotate(-3deg) scale(${Math.min(1, ease(t, S(8), S(8) + 0.3))})` }}>
+        <div style={{ fontSize: 30, fontWeight: 900, color: "#0B0E1A", letterSpacing: 2 }}>INTERNAL REVENUE SERVICE</div>
+        <div style={{ fontSize: 34, fontWeight: 700, color: "#6B7390", marginTop: 10 }}>Payment received · balance left:</div>
+        <div style={{ fontSize: 96, fontWeight: 900, color: "#C8343F" }}>$0</div>
+      </div>}
+      {t >= S(8) && t < S(9) && <PlusMoney t={t} at={F(8, 0.55)} text="$1,000,000" y={1150} />}
       {t >= S(9) && <BigWord t={t} at={F(9, 0.45)} text="BEFORE HER BIRTHDAY" c="#F7A8C8" top={420} size={100} />}
     </AbsoluteFill>
   );
@@ -108,8 +112,10 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => (
       </Mansion>
     </VFrame>
     <PhoneCard t={t} at={S(10) - 0.05} title="Zoe 💕 · now" top={440} glow="#F7A8C8">
-      <div style={{ fontSize: 48, fontWeight: 900, color: "#0B0E1A", marginTop: 16, lineHeight: 1.1 }}>Booked us a table!! 😍</div>
-      <div style={{ fontSize: 64, fontWeight: 900, color: "#C8343F", marginTop: 12 }}>$800</div>
+      <div style={{ fontSize: 60, fontWeight: 900, color: "#0B0E1A", marginTop: 18, lineHeight: 1.1 }}>Booked us a table!! 😍</div>
+      <div style={{ fontSize: 44, fontWeight: 800, color: "#6B7390", marginTop: 16 }}>Friday · 8 PM · for 2</div>
+      <div style={{ fontSize: 150, fontWeight: 900, color: "#C8343F", marginTop: 10 }}>$800</div>
+      <div style={{ fontSize: 40, fontWeight: 800, color: "#6B7390" }}>you have $12</div>
     </PhoneCard>
   </AbsoluteFill>
 );
