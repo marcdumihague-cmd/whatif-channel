@@ -54,6 +54,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Something CHANGES on screen in the first second (the money counter jumps, an object pops in). lockedin 2026-12-09:
       oops (+$10,000 at 0.7 s) 60% watch, 5,749 views; clock (same recipe, $37 and one hallway two-shot for 13 s) 27% watch, 147 views.
       CONFIRMED 2026-12-09 by `dad` (counter to $50,000 at 0.7 s, a new shot every line): 1,824 views / 58% watch at 2 h.
+      3 for 3: `steal` (2026-12-10, prize to $100,000 at 0.7 s) 1,830 views / 57% watch at 2 h.
 - [ ] Every shot readable with the sound off (labels with `Label` in screen space; `Tag` only inside `VFrame`).
 - [ ] Vertical camera: wide shots keep the action between x ~650 and ~1300 (centre clamp ~1010 at z 1.5).
 - [ ] No camera shake (user 2026-12-03). No emoji in on-screen text. No 4 people lined up: reveal them.

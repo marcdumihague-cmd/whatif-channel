@@ -45,11 +45,11 @@ export const HookCard: React.FC<{ t: number; l1: string; l2: string; until?: num
   </div>
 );
 // a big phone held up to the viewer (screen space): a header and whatever screen content; slides up at `at`
-export const PhoneCard: React.FC<{ t: number; at: number; until?: number; title: string; children: React.ReactNode; top?: number; glow?: string }> = ({ t, at, until = 1e9, title, children, top = 470, glow = "#7FB8FF" }) => {
+export const PhoneCard: React.FC<{ t: number; at: number; until?: number; title: string; children: React.ReactNode; top?: number; glow?: string; h?: number }> = ({ t, at, until = 1e9, title, children, top = 470, glow = "#7FB8FF", h = 900 }) => {
   if (t < at || t > until) return null;
   const k = Math.min(1, ease(t, at, at + 0.35));
   return (
-    <div style={{ position: "absolute", left: 190, width: 700, top: top + (1 - k) * 500, height: 900, borderRadius: 70, background: "#14172A", border: "10px solid #0B0E1A", boxShadow: `0 0 80px ${glow}66, 0 20px 0 rgba(0,0,0,0.3)`, padding: 28, fontFamily: font, opacity: k }}>
+    <div style={{ position: "absolute", left: 190, width: 700, top: top + (1 - k) * 500, height: h, borderRadius: 70, background: "#14172A", border: "10px solid #0B0E1A", boxShadow: `0 0 80px ${glow}66, 0 20px 0 rgba(0,0,0,0.3)`, padding: 28, fontFamily: font, opacity: k }}>
       <div style={{ height: "100%", borderRadius: 46, background: "#F4F6FB", overflow: "hidden", display: "flex", flexDirection: "column" }}>
         <div style={{ padding: "26px 30px 18px", background: "#FFFFFF", borderBottom: "3px solid #DDE2EE", fontWeight: 900, fontSize: 44, color: "#0B0E1A", textAlign: "center" }}>{title}</div>
         <div style={{ flex: 1, padding: 26, display: "flex", flexDirection: "column", gap: 18 }}>{children}</div>

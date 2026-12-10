@@ -411,6 +411,14 @@ elif name == "hundred5":  # cues mirror video/src/h5/Short.tsx (B: all in on rin
     place(sfx, knock() * 0.4, F(8, 0.3), 0.25)  # her dad's texts
     place(sfx, knock() * 0.4, F(8, 0.6), 0.25)
     quiets = [(S(7), E(8))]  # the music drops under the crash and her dad
+elif name == "hundred6":  # cues mirror video/src/h6/Short.tsx (A: 24 h underwater); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, thump() * 0.6, 0.85, 0.35)  # the ring lands in the tank
+    place(sfx, thump(), F(4, 0.25), 0.45)  # the power cuts out
+    place(sfx, es("crowd/cheer", seed=5), F(6, 0.35), 0.2)  # still gold
+    place(sfx, knock() * 0.4, F(7, 0.3), 0.25)  # the DM lands
+    place(sfx, knock() * 0.4, F(7, 0.65), 0.25)
+    quiets = [(F(4, 0.25), F(6, 0.3)), (S(8), E(8))]  # the music drops in the dark and under Ava's line
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
@@ -542,6 +550,12 @@ elif name == "doubt":  # cues mirror video/src/dt/Episode.tsx: a soft phone buzz
     place(sfx, es("crowd/cheer"), F(find("Then 10 more"), 0.3), 0.22)  # the ovation
     place(sfx, buzz, S(find("Ding. But not your phone")), 0.3)  # Theo's phone
     quiets = [(S(find("Asch.")) - 0.6, E(find("Asch."))), (S(find("Ding. But not your phone")) - 0.4, S(find("Ding. But not your phone")))]
+elif name == "steal":  # cues mirror video/src/st/Short.tsx; soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    for k in range(4): place(sfx, beat_, S(5) + k * 0.5, 0.3)  # waiting for the cards
+    place(sfx, es("bag/drop"), F(9, 0.5), 0.25)  # the cash handed over
+    quiets = [(S(6) - 0.3, S(6) + 0.2), (S(11) - 0.2, E(11) + 0.3)]
 elif name == "dad":  # cues mirror video/src/dd/Short.tsx; soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.3)  # the $50,000 lands
