@@ -538,6 +538,12 @@ elif name == "doubt":  # cues mirror video/src/dt/Episode.tsx: a soft phone buzz
     place(sfx, es("crowd/cheer"), F(find("Then 10 more"), 0.3), 0.22)  # the ovation
     place(sfx, buzz, S(find("Ding. But not your phone")), 0.3)  # Theo's phone
     quiets = [(S(find("Asch.")) - 0.6, E(find("Asch."))), (S(find("Ding. But not your phone")) - 0.4, S(find("Ding. But not your phone")))]
+elif name == "steal":  # cues mirror video/src/st/Short.tsx; soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    for k in range(4): place(sfx, beat_, S(5) + k * 0.5, 0.3)  # waiting for the cards
+    place(sfx, es("bag/drop"), F(9, 0.5), 0.25)  # the cash handed over
+    quiets = [(S(6) - 0.3, S(6) + 0.2), (S(11) - 0.2, E(11) + 0.3)]
 elif name == "dad":  # cues mirror video/src/dd/Short.tsx; soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.3)  # the $50,000 lands

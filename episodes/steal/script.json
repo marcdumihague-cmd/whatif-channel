@@ -1,0 +1,20 @@
+{
+ "title": "My Crush and I Played Split or Steal for $100,000",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "LENA": "lily", "THEO": "theo", "HOST": "man"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "HOST", "text": "100,000 dollars. Split, or steal?", "say": "One hundred thousand dollars. Split, or steal?", "hit": true},
+  {"scene": "hook", "who": "LENA", "text": "Split. I swear on my life."},
+  {"scene": "hook", "who": "NARRATOR", "text": "Both split: 50,000 each. One steals: they take it all.", "say": "Both split: fifty thousand each. One steals: they take it all."},
+  {"scene": "crowd", "who": "THEO", "text": "Bro. She stole my lunch for 3 years.", "say": "Bro. She stole my lunch for three years."},
+  {"scene": "crowd", "who": "YOU", "text": "That was 2nd grade, Theo.", "say": "That was second grade, Theo."},
+  {"scene": "reveal", "who": "HOST", "text": "Show your cards!"},
+  {"scene": "reveal", "who": "NARRATOR", "text": "You picked split. She picked steal.", "hit": true},
+  {"scene": "reveal", "who": "YOU", "text": "You swore on your life!"},
+  {"scene": "reveal", "who": "LENA", "text": "And you believed me. On live TV."},
+  {"scene": "twist", "who": "LENA", "text": "Here. Your 50,000. Cash.", "say": "Here. Your fifty thousand. Cash.", "hit": true},
+  {"scene": "twist", "who": "YOU", "text": "Then why steal?"},
+  {"scene": "twist", "who": "LENA", "text": "To see if you'd still talk to me after."}
+ ]
+}
