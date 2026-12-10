@@ -26,5 +26,5 @@ Pick: "Split or Steal With My Crush ($100,000)" (100; the searched phrase first)
 
 ## Follow test (new, 2026-12-10)
 0 follows from ~7,500 breakout views with the follow pill + caption line. Test: a third comment with a concrete
-reason, "New money story every day at 7 PM UTC. Follow so you don't miss tomorrow's 🔒", pinned FIRST by the user.
+reason, "A new money story every day. Follow so you don't miss tomorrow's 🔒" (posted 2026-12-10), pinned FIRST by the user.
 Compare followers_count before/after.

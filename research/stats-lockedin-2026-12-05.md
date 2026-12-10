@@ -32,6 +32,8 @@
 | clock | 6 h | 147 | 128 | 10.5 s (27%) | 2 | 0 | 0 | 0 | 1 | (flat since 2 h)
 | dad (standalone, posted 2026-12-09 19:02 UTC, 37 s, counter jumps in second 1) | 2 h | 1,824 | 1,171 | 21.4 s (58%) | 27 | 1 viewer ("A what she contributed"); options 0 likes | 0 | 0 | 1 |
 | dad | 17.5 h | 2,525 | 1,588 | 21.9 s (59%) | 40 | 4 | 0 | 0 | 1 |
+| dad | 18 h | 2,545 | 1,599 | | | | | | | (+20 in 25 min: flat, steal posted)
+| steal (standalone, posted 2026-12-10 12:56 UTC, 32 s, follow-reason comment test, followers 1 before) | 0 h | | | | | | | | |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
