@@ -26,7 +26,7 @@ const past = { filter: "sepia(0.45) saturate(0.9)", tint: "#FFC27A", tintO: 0.2 
 const eve = { filter: "saturate(1.05)", tint: "#FFB070", tintO: 0.08 };
 
 // a small velvet box with a ring, held in a hand
-const RingBox: React.FC<{ s?: number }> = ({ s = 1 }) => (
+export const RingBox: React.FC<{ s?: number }> = ({ s = 1 }) => (
   <g transform={`scale(${s})`}>
     <rect x={-22} y={-18} width={44} height={30} rx={6} fill="#5B2A7A" stroke="#0B0E1A" strokeWidth={3} />
     <path d="M -22 -18 L -18 -44 L 18 -44 L 22 -18 Z" fill="#7C3FA6" stroke="#0B0E1A" strokeWidth={3} />
@@ -34,7 +34,7 @@ const RingBox: React.FC<{ s?: number }> = ({ s = 1 }) => (
   </g>
 );
 // the shipment: a stack of cartons stamped "RINGS x100"
-const Cartons: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+export const Cartons: React.FC<{ x: number; y: number }> = ({ x, y }) => (
   <g>
     {[[0, 0], [130, 0], [65, -100], [195, -100], [130, -200]].map(([dx, dy], i) => (
       <g key={i} transform={`translate(${x + dx} ${y + dy})`}>
