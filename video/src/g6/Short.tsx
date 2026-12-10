@@ -143,7 +143,7 @@ return Short;
 };
 export const Short = make(timeline as Timeline, lips, false);
 export const ShortTrial = make(timeline as Timeline, lips, false, ["I WENT FROM", "$2,000,000 TO $0"]);
-export const ShortFollow = make(timeline as Timeline, lips, false, ["I PAID $2,000,000", "IN TAXES"], true);
+export const ShortFollow = make(timeline as Timeline, lips, false, ["I PAID $2M IN TAXES", "NOW I HAVE $12"], true);
 export const DURATION = (timeline as Timeline).duration;
 export const ShortYT = make(timelineYT as Timeline, lipsYT, true);
 export const DURATION_YT = (timelineYT as Timeline).duration;

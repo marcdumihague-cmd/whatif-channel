@@ -87,7 +87,7 @@ export const Gallery: React.FC<{ t: number; children?: React.ReactNode }> = ({ t
 );
 
 // yt = the YouTube cut (no comment vote); hook = the frame-1 card (the trial reels test it)
-const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I SUED MY BULLY", "FOR $1,000,000"]) => {
+const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I SUED MY BULLY", "FOR $1,000,000"], alt = false) => {
 const { S, F, say } = lines(TL, lp);
 const subs = (t: number) => Math.round(5090000 + t * 700);
 const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
@@ -231,7 +231,7 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
       </Court>
     </VFrame>
     <Vote t={t} at={S(14) + 0.2} a={["PAY IT ALL", "start from $0"]} b={["MAKE $2M", "in 7 days"]} top={360} />
-    <Follow t={t} at={F(14, 0.55)} text={yt ? "Subscribe for Part 6" : "+ Follow for Part 6"} top={690} />
+    <Follow t={t} at={F(14, 0.55)} text={yt ? "Subscribe for Part 6" : alt ? "+ Follow · Part 6 tomorrow" : "+ Follow for Part 6"} top={690} />
   </AbsoluteFill>
 );
 
@@ -244,6 +244,7 @@ return Short;
 };
 export const Short = make(timeline as Timeline, lips, false);
 export const ShortTrial = make(timeline as Timeline, lips, false, ["$1,000,000 COURT CASE", "THE WHOLE SCHOOL CAME"]);
+export const ShortFollow = make(timeline as Timeline, lips, false, ["I SUED MY BULLY", "FOR $1M IN COURT"], true);
 export const DURATION = (timeline as Timeline).duration;
 export const ShortYT = make(timelineYT as Timeline, lipsYT, true);
 export const DURATION_YT = (timelineYT as Timeline).duration;
