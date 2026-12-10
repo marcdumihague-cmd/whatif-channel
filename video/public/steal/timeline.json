@@ -1,90 +1,97 @@
 {
- "duration": 31.04,
- "estimated": true,
+ "duration": 31.647,
  "lines": [
   {
    "scene": "hook",
    "who": "HOST",
    "text": "100,000 dollars. Split, or steal?",
+   "say": "One hundred thousand dollars. Split, or steal?",
+   "hit": true,
    "start": 0.0,
-   "end": 2.02
+   "end": 3.136
   },
   {
    "scene": "hook",
    "who": "LENA",
    "text": "Split. I swear on my life.",
-   "start": 2.2,
-   "end": 4.57
+   "start": 3.316,
+   "end": 6.016
   },
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "Both split: 50,000 each. One steals: they take it all.",
-   "start": 4.75,
-   "end": 8.52
+   "say": "Both split: fifty thousand each. One steals: they take it all.",
+   "start": 6.196,
+   "end": 10.271
   },
   {
    "scene": "crowd",
    "who": "THEO",
    "text": "Bro. She stole my lunch for 3 years.",
-   "start": 8.82,
-   "end": 11.89
+   "say": "Bro. She stole my lunch for three years.",
+   "start": 10.571,
+   "end": 12.984
   },
   {
    "scene": "crowd",
    "who": "YOU",
    "text": "That was 2nd grade, Theo.",
-   "start": 12.07,
-   "end": 14.09
+   "say": "That was second grade, Theo.",
+   "start": 13.164,
+   "end": 14.473
   },
   {
    "scene": "reveal",
    "who": "HOST",
    "text": "Show your cards!",
-   "start": 14.39,
-   "end": 15.71
+   "start": 14.773,
+   "end": 16.013
   },
   {
    "scene": "reveal",
    "who": "NARRATOR",
    "text": "You picked split. She picked steal.",
-   "start": 15.89,
-   "end": 18.26
+   "hit": true,
+   "start": 16.193,
+   "end": 18.595
   },
   {
    "scene": "reveal",
    "who": "YOU",
    "text": "You swore on your life!",
-   "start": 18.44,
-   "end": 20.47
+   "start": 18.775,
+   "end": 20.138
   },
   {
    "scene": "reveal",
    "who": "LENA",
    "text": "And you believed me. On live TV.",
-   "start": 20.65,
-   "end": 23.37
+   "start": 20.318,
+   "end": 23.302
   },
   {
    "scene": "twist",
    "who": "LENA",
    "text": "Here. Your 50,000. Cash.",
-   "start": 23.67,
-   "end": 25.34
+   "say": "Here. Your fifty thousand. Cash.",
+   "hit": true,
+   "start": 23.602,
+   "end": 27.035
   },
   {
    "scene": "twist",
    "who": "YOU",
    "text": "Then why steal?",
-   "start": 25.52,
-   "end": 26.84
+   "start": 27.215,
+   "end": 28.234
   },
   {
    "scene": "twist",
    "who": "LENA",
    "text": "To see if you'd still talk to me after.",
-   "start": 27.02,
-   "end": 30.44
+   "start": 28.414,
+   "end": 30.447
   }
  ]
 }

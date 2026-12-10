@@ -38,8 +38,8 @@ const Screen: React.FC<{ t: number }> = ({ t }) => {
   const s = share(t);
   return (
     <g>
-      <text x={420} y={150} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={110} fill="#FFE14A">${Math.round(keys(t, [[0.3, 0], [0.7, 100000]])).toLocaleString("en-US")}</text>
-      <text x={420} y={270} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={80} fill={t >= F(6, 0.5) && s < 1 ? "#FF5C5C" : "#FFFFFF"}>{t >= F(6, 0.5) ? "SHE STOLE IT" : "SPLIT OR STEAL?"}</text>
+      <text x={420} y={150} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={84} fill="#FFE14A">${Math.round(keys(t, [[0.3, 0], [0.7, 100000]])).toLocaleString("en-US")}</text>
+      <text x={420} y={270} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={58} fill={t >= F(6, 0.5) && s < 1 ? "#FF5C5C" : "#FFFFFF"}>{t >= F(6, 0.5) ? "SHE STOLE IT" : "SPLIT OR STEAL?"}</text>
     </g>
   );
 };
@@ -53,10 +53,12 @@ const Stage: React.FC<ShotProps & { cams: [number, ReturnType<typeof C>, ReturnT
     <VFrame t={t} cam={cam} filter="saturate(1.1)">
       <Studio t={t} screen={<Screen t={t} />} cheer={t >= F(6, 0.4) && t < S(7)}>
         <Person x={1010} y={960} look={HOST} mood={t >= F(6, 0.4) ? "shocked" : "happy"} t={t} p={pose(t < S(1) ? "cheer" : "point", { turn: 0 })} lookX={0.4} {...say(t, "HOST")} seed={5} />
-        <Person x={800} y={985} look={ME} mood={at<Mood>(t, [[0, "shocked"], [S(1), "love"], [S(3), "nervous"], [S(4), "deadpan"], [S(5), "nervous"], [F(6, 0.5), "shocked"], [S(7), "angry"], [S(8), "sad"]])} t={t} p={pose(t >= S(5) ? "holdUp" : "stand", { turn: 0.5 })} lookX={0.7} hold={t >= S(5) ? <Card t={t} flip={flip} word="SPLIT" /> : undefined} {...say(t, "YOU")} seed={1} />
-        <Person x={1220} y={985} look={LENA} mood={at<Mood>(t, [[0, "happy"], [S(1), "love"], [S(3), "smug"], [F(6, 0.5), "smug"], [S(8), "deadpan"]])} t={t} p={pose(t >= S(5) ? "holdUp" : "hips", { turn: -0.5 })} flip lookX={0.7} hold={t >= S(5) ? <Card t={t} flip={flip} word="STEAL" /> : undefined} {...say(t, "LENA")} seed={4} />
-        <Podium x={800} y={990} label="YOU" />
-        <Podium x={1220} y={990} label="LENA" />
+        <Person x={800} y={985} look={ME} mood={at<Mood>(t, [[0, "shocked"], [S(1), "love"], [S(3), "nervous"], [S(4), "deadpan"], [S(5), "nervous"], [F(6, 0.5), "shocked"], [S(7), "angry"], [S(8), "sad"]])} t={t} p={pose("stand", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+        <Person x={1220} y={985} look={LENA} mood={at<Mood>(t, [[0, "happy"], [S(1), "love"], [S(3), "smug"], [F(6, 0.5), "smug"], [S(8), "deadpan"]])} t={t} p={pose("hips", { turn: -0.5 })} flip lookX={0.7} {...say(t, "LENA")} seed={4} />
+        <Podium x={800} y={990} label=" " />
+        <Podium x={1220} y={990} label=" " />
+        {t >= S(5) && <g transform="translate(800 660) scale(1.1)"><Card t={t} flip={flip} word="SPLIT" /></g>}
+        {t >= S(5) && <g transform="translate(1220 660) scale(1.1)"><Card t={t} flip={flip} word="STEAL" /></g>}
         <Person x={1560} y={985} look={THEO} mood={t < S(4) ? "worried" : "deadpan"} t={t} p={pose(t < S(4) ? "point" : "facepalm", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
       </Studio>
     </VFrame>
@@ -70,7 +72,8 @@ const Hook: React.FC<ShotProps> = (p) => {
       <Stage {...p} cams={[[0, C(1010, 470, 1.45), C(1010, 460, 1.55)], [S(1) - 0.1, C(1220, 520, 2.4), C(1220, 510, 2.6)], [S(2) - 0.1, C(1010, 470, 1.45), C(1010, 460, 1.55)]]} />
       <HookCard t={t} l1="MY CRUSH AND I PLAYED" l2="SPLIT OR STEAL" until={S(1) - 0.1} top={380} c="#FFE14A" />
       <PlusMoney t={t} at={0.4} text="$100,000" y={1320} c="#FFE14A" />
-      <Label t={t} at={F(2, 0.2)} y={1300} text="BOTH SPLIT: $50K EACH · ONE STEALS: ALL" bg="#FFE14A" />
+      <Label t={t} at={F(2, 0.15)} until={F(2, 0.55)} y={1300} text="BOTH SPLIT = $50K EACH" bg="#6BFFA6" />
+      <Label t={t} at={F(2, 0.55)} y={1300} text="ONE STEALS = TAKES ALL" bg="#FF8A8A" />
     </AbsoluteFill>
   );
 };
@@ -85,9 +88,9 @@ const Reveal: React.FC<ShotProps> = (p) => {
   const { t } = p;
   return (
     <AbsoluteFill>
-      <Stage {...p} cams={[[0, C(1010, 470, 1.45), C(1010, 460, 1.55)], [F(5, 0.5), C(1010, 520, 1.9), C(1010, 510, 2.0)], [S(7) - 0.1, C(800, 520, 2.4), C(800, 510, 2.6)], [S(8) - 0.1, C(1220, 520, 2.4), C(1220, 510, 2.6)]]} />
+      <Stage {...p} cams={[[0, C(1010, 470, 1.45), C(1010, 460, 1.55)], [F(5, 0.5), C(1010, 560, 1.55), C(1010, 550, 1.65)], [S(7) - 0.1, C(800, 520, 2.4), C(800, 510, 2.6)], [S(8) - 0.1, C(1220, 520, 2.4), C(1220, 510, 2.6)]]} />
       {t < S(7) && <BigWord t={t} at={F(6, 0.5)} text="SHE STOLE IT" c="#FF5C5C" top={420} size={110} />}
-      <PlusMoney t={t} at={F(6, 0.75)} text="-$50,000" y={610} c="#FF5C5C" />
+      <PlusMoney t={t} at={F(6, 0.75)} text="-$50,000" y={1180} c="#FF5C5C" />
     </AbsoluteFill>
   );
 };
