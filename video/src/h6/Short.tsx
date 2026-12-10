@@ -49,13 +49,12 @@ const Part: React.FC = () => (
   <div style={{ position: "absolute", top: 300, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 6</div>
 );
 const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > until ? null : (
-  <div style={{ position: "absolute", top: 1180, left: 50, right: 50, padding: "22px 10px 26px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #6BFFA6", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
-    <div style={{ fontSize: 92, color: "#6BFFA6" }}>24 HOURS UNDERWATER</div>
-    <div style={{ fontSize: 72, color: "#FFFFFF", marginTop: 8 }}>LIVE</div>
+  <div style={{ position: "absolute", top: 900, left: 40, right: 40, padding: "12px 10px 16px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #6BFFA6", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
+    <div style={{ fontSize: 80, color: "#6BFFA6" }}>24 HOURS UNDERWATER</div>
   </div>
 );
-const Live: React.FC<{ t: number }> = ({ t }) => (
-  <div style={{ position: "absolute", top: 1240, right: 40, padding: "8px 22px", borderRadius: 16, background: "rgba(11,14,26,0.85)", border: "4px solid #FF3B3B", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>
+const Live: React.FC<{ t: number; top?: number }> = ({ t, top = 1240 }) => (
+  <div style={{ position: "absolute", top, right: 40, padding: "8px 22px", borderRadius: 16, background: "rgba(11,14,26,0.85)", border: "4px solid #FF3B3B", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>
     <span style={{ color: "#FF3B3B", opacity: Math.sin(t * 6) > -0.3 ? 1 : 0.3 }}>● LIVE</span> {live(t).toLocaleString("en-US")} watching
   </div>
 );
@@ -76,27 +75,27 @@ const Orders: React.FC<{ t: number }> = ({ t }) => {
 };
 
 // your room at night: cartons, the tank in the middle, the cast either side
-const Room: React.FC<{ t: number; ring?: number; out?: boolean; ava?: Mood; you?: Mood; theo?: Mood; avaP?: ReturnType<typeof pose>; youP?: ReturnType<typeof pose>; theoP?: ReturnType<typeof pose>; avaHold?: React.ReactNode; youHold?: React.ReactNode; theoHold?: React.ReactNode; theoAt?: number; clock?: string; zzz?: boolean }> = ({ t, ring = -1, out, ava = "determined", you = "determined", theo = "worried", avaP, youP, theoP, avaHold, youHold, theoHold, theoAt, clock = "8:00", zzz }) => (
+const Room: React.FC<{ t: number; ring?: number; out?: boolean; ava?: Mood; you?: Mood; theo?: Mood; avaP?: ReturnType<typeof pose>; youP?: ReturnType<typeof pose>; theoP?: ReturnType<typeof pose>; avaHold?: React.ReactNode; youHold?: React.ReactNode; theoHold?: React.ReactNode; theoAt?: number; youAt?: number; avaAt?: number; clock?: string; zzz?: boolean }> = ({ t, ring = -1, out, ava = "determined", you = "determined", theo = "worried", avaP, youP, theoP, avaHold, youHold, theoHold, theoAt, youAt = 800, avaAt = 1170, clock = "8:00", zzz }) => (
   <Bedroom t={t} clock={clock} day="WEDNESDAY" night>
     <Cartons x={430} y={985} />
     {theoAt !== undefined && <Person x={theoAt} y={985} look={THEO} mood={theo} t={t} p={theoP ?? pose({ turn: 0.5 })} lookX={0.7} {...say(t, "THEO")} seed={2} hold={theoHold} />}
     {zzz && theoAt !== undefined && <Zzz t={t} x={theoAt + 40} y={560} />}
-    <Person x={800} y={985} look={YOU} mood={you} t={t} p={youP ?? pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={youHold} />
-    <Person x={1170} y={985} look={AVA} mood={ava} t={t} p={avaP ?? pose({ turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} hold={avaHold} />
+    <Person x={youAt} y={985} look={YOU} mood={you} t={t} p={youP ?? pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} hold={youHold} />
+    <Person x={avaAt} y={985} look={AVA} mood={ava} t={t} p={avaP ?? pose({ turn: -0.5 })} flip lookX={0.7} {...say(t, "AVA")} seed={3} hold={avaHold} />
     <Tank t={t} ring={ring} out={out} />
   </Bedroom>
 );
 
 // 0: frame 1 = Ava holds the ring over the tank and drops it; the live count jumps
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(985, 640, 1.7), C(985, 630, 1.85)], [F(0, 0.6), C(985, 760, 2.5), C(985, 750, 2.7)]], t1);
+  const cam = cuts(t, [[0, C(985, 780, 1.7), C(985, 775, 1.82)], [F(0, 0.6), C(985, 780, 2.05), C(985, 775, 2.2)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...night}>
         <Room t={t} ring={DROP} ava="determined" you="nervous" avaP={t < DROP ? pose("reach", { turn: -0.5, aR: 70 }) : pose("hips", { turn: -0.5 })} avaHold={t < DROP ? <Ring /> : undefined} />
       </VFrame>
       <Part />
-      <Live t={t} />
+      <Live t={t} top={320} />
       <HookText t={t} until={E(0)} />
     </AbsoluteFill>
   );
@@ -107,10 +106,10 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
   const rows: [string, string, number | null][] = [["misterwhatif12", "A = test the rings live, 24 hours underwater 💧", 21], ["misterwhatif12", "B = crash Max's party and sell them there 🎉", 0], ["xavier2viral", "A", null]];
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cuts(t, [[0, C(985, 640, 1.6), C(985, 630, 1.75)]], t1)} {...night}>
+      <VFrame t={t} cam={cuts(t, [[0, C(985, 470, 1.6), C(985, 465, 1.72)]], t1)} {...night}>
         <Room t={t} ring={-1} you={t < vote ? "worried" : "laugh"} ava={t < vote ? "sad" : "determined"} avaP={pose("phone", { turn: -0.5 })} avaHold={<PhoneUp />} />
       </VFrame>
-      {t < vote && <PhoneCard t={t} at={S(1) + 0.05} until={vote - 0.05} title="@max.sterling" top={420} glow="#FF8A8A">
+      {t < vote && <PhoneCard t={t} at={S(1) + 0.05} until={vote - 0.05} title="@max.sterling" top={330} h={520} glow="#FF8A8A">
         <Bubble t={t} at={S(1) + 0.2}>Burger Boy's rings are FAKE. 🤢</Bubble>
         <Bubble t={t} at={F(1, 0.3)}>480 → 120 orders</Bubble>
       </PhoneCard>}
@@ -123,23 +122,23 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
           </div>
         ))}
       </div>}
-      {t >= vote && <BigWord t={t} at={vote + 0.2} text="YOU VOTED: PROVE IT LIVE" c="#6BFFA6" top={1120} size={76} />}
+      {t >= vote && <BigWord t={t} at={vote + 0.2} text="YOU VOTED: PROVE IT LIVE" c="#6BFFA6" top={700} size={76} />}
     </AbsoluteFill>
   );
 };
 // 2-3: the 24 hours: the counter climbs, Theo falls asleep, Max shows up in the chat
 const Hours: React.FC<ShotProps> = ({ t, t1 }) => {
   const asleep = t >= F(2, 0.38) && t < S(3);
-  const cam = cuts(t, [[0, C(985, 700, 2.1), C(985, 690, 2.3)], [F(2, 0.38) - 0.05, C(900, 640, 1.65), C(900, 630, 1.8)], [F(2, 0.72) - 0.05, C(985, 640, 1.6), C(985, 630, 1.7)], [S(3) - 0.1, C(900, 620, 1.9), C(900, 610, 2.1)]], t1);
+  const cam = cuts(t, [[0, C(985, 700, 2.1), C(985, 690, 2.3)], [F(2, 0.38) - 0.05, C(985, 640, 1.4), C(985, 630, 1.5)], [F(2, 0.72) - 0.05, C(985, 640, 1.6), C(985, 630, 1.7)], [S(3) - 0.1, C(985, 620, 1.45), C(985, 610, 1.55)]], t1);
   const clock = t < F(2, 0.38) ? "9:00" : t < F(2, 0.72) ? "5:00" : t < S(3) ? "4:00" : "5:12";
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...night}>
-        <Room t={t} ring={-10} clock={clock} theoAt={720} zzz={asleep} theo={asleep ? "sleepy" : t >= S(3) ? "shocked" : "happy"} theoP={asleep ? pose("slump", { turn: 0.5 }) : t >= S(3) ? pose("holdUp", { turn: 0.5, aR: 125 }) : undefined} theoHold={t >= S(3) ? <PhoneUp /> : undefined}
+        <Room t={t} ring={-10} clock={clock} theoAt={985} youAt={760} avaAt={1210} zzz={asleep} theo={asleep ? "sleepy" : t >= S(3) ? "shocked" : "happy"} theoP={asleep ? pose("slump", { turn: 0.5 }) : t >= S(3) ? pose("holdUp", { turn: 0.5, aR: 125 }) : undefined} theoHold={t >= S(3) ? <PhoneUp /> : undefined}
           you={t >= S(3) ? "angry" : "determined"} ava={t >= F(2, 0.72) ? "smug" : "determined"} avaP={pose("hips", { turn: -0.5 })} />
       </VFrame>
       <Hour t={t} />
-      {t >= S(3) && <div style={{ position: "absolute", left: 60, top: 1000, width: 640, padding: "14px 20px", borderRadius: 22, background: "rgba(11,14,26,0.85)", fontFamily: font, fontWeight: 800, fontSize: 34, color: "#FFFFFF", transform: `translateY(${(1 - Math.min(1, pop(t, S(3) + 0.3))) * 60}px)` }}>
+      {t >= S(3) && <div style={{ position: "absolute", left: 60, top: 1130, width: 640, padding: "14px 20px", borderRadius: 22, background: "rgba(11,14,26,0.85)", fontFamily: font, fontWeight: 800, fontSize: 34, color: "#FFFFFF", transform: `translateY(${(1 - Math.min(1, pop(t, S(3) + 0.3))) * 60}px)` }}>
         <span style={{ color: "#FF8AB0" }}>@max.sterling</span> it's already green lol 🤢
       </div>}
       <Live t={t} />
@@ -149,13 +148,13 @@ const Hours: React.FC<ShotProps> = ({ t, t1 }) => {
 // 4-6: hour 23, the power cut; Theo's phone light on the tank; hour 24: still gold, the orders come back
 const Dark: React.FC<ShotProps> = ({ t, t1 }) => {
   const off = t >= F(4, 0.25), light = t >= F(5, 0.4), out = t >= F(6, 0.3);
-  const cam = cuts(t, [[0, C(985, 640, 1.6), C(985, 630, 1.7)], [S(5) - 0.1, C(880, 640, 1.9), C(880, 630, 2.05)], [S(6) - 0.1, C(1080, 640, 2.0), C(1080, 630, 2.2)]], t1);
+  const cam = cuts(t, [[0, C(985, 640, 1.6), C(985, 630, 1.7)], [S(5) - 0.1, C(880, 640, 1.9), C(880, 630, 2.05)], [S(6) - 0.1, C(1000, 640, 2.0), C(1000, 630, 2.2)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...night}>
         <Room t={t} ring={-10} out={out} clock={off ? "--:--" : "6:59"} theoAt={720} theo={off ? "shocked" : "worried"} theoP={light ? pose("holdUp", { turn: 0.5, aR: 100 }) : undefined} theoHold={light ? <PhoneUp /> : undefined}
           you={out ? "laugh" : off ? "shocked" : "worried"} youP={t >= S(5) && t < S(6) ? pose("point", { turn: 0.5 }) : out ? pose("cheer", { turn: 0.5 }) : undefined}
-          ava={out ? "laugh" : "shocked"} avaP={out ? pose("holdUp", { turn: -0.5, aR: 150 }) : undefined} avaHold={out ? <Ring /> : undefined} />
+          ava={out ? "laugh" : "shocked"} avaP={out ? pose("reach", { turn: -0.5, aR: 70 }) : undefined} avaHold={out ? <g transform="scale(1.6)"><Ring /></g> : undefined} />
       </VFrame>
       {off && <AbsoluteFill style={{ background: light ? "radial-gradient(circle at 50% 52%, rgba(0,0,0,0) 0, rgba(0,0,0,0) 230px, rgba(5,6,14,0.78) 420px)" : "rgba(5,6,14,0.82)" }} />}
       {t >= F(4, 0.25) && t < F(4, 0.32) && <AbsoluteFill style={{ background: "#000000" }} />}
@@ -169,13 +168,13 @@ const Dark: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // 7-8: the $8,000 DM; Ava: "It's my brand."
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(985, 640, 1.6), C(985, 630, 1.75)], [S(8) - 0.1, C(1120, 600, 2.3), C(1120, 590, 2.5)]], t1);
+  const cam = cuts(t, [[0, C(985, 470, 1.6), C(985, 465, 1.72)], [S(8) - 0.1, C(1120, 600, 2.3), C(1120, 590, 2.5)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...night}>
         <Room t={t} ring={-10} clock="7:20" you={t >= S(8) ? "nervous" : "shocked"} youP={pose("phone", { turn: 0.5 })} youHold={<PhoneUp />} ava={t >= S(8) ? "angry" : "shocked"} avaP={t >= S(8) ? pose("hips", { turn: -0.5 }) : undefined} />
       </VFrame>
-      <PhoneCard t={t} at={S(7) + 0.1} until={S(8) - 0.05} title="Jewelry Co. ✓" top={420} glow="#6BFFA6">
+      <PhoneCard t={t} at={S(7) + 0.1} until={S(8) - 0.05} title="Jewelry Co. ✓" top={440} h={520} glow="#6BFFA6">
         <Bubble t={t} at={F(7, 0.3)}>We want to buy Ava's ring brand.</Bubble>
         <Bubble t={t} at={F(7, 0.65)}>$8,000. Tonight only.</Bubble>
       </PhoneCard>
@@ -197,6 +196,6 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, tank: Hours, dark: Dark, twist: Twist, end: End };
 export const Short: React.FC = () => (
-  <VShell titles={{ tank: "24 HOURS", dark: "HOUR 23", twist: "WAIT..." }} timeline={TL} name="hundred6" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#C9B0FF" }} bg="#2E1F4A"
+  <VShell titles={{ twist: "WAIT..." }} timeline={TL} name="hundred6" shots={shots} colors={{ THEO: "#FFB37A", YOU: "#7FE3DD", AVA: "#C9B0FF" }} bg="#2E1F4A"
     hud={(t, scene) => <TopCounter t={t} label="GOAL: $10,000 BY PROM" value={money()} moving={false} />} />
 );
