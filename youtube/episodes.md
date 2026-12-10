@@ -118,4 +118,4 @@ oops (new lockedin standalone, "My Crush Accidentally Sent Me $10,000", comp `Oo
 
 Daily hand-off log (user rule 2026-12-10: every day at 16:00 Spain, Claude gives the user in chat the TikTok GHOST part + one YouTube standalone, files + packaging):
 - 2026-12-10: TikTok GHOST Part 3 (`ghost3yt.mp4`; the user had reached Part 3 on TikTok) · YouTube standalone: oops (`video/out/yt/oops.mp4`)
-- 2026-12-10 (second batch, user asked for 3 more): TikTok GHOST Parts 4 and 5 (`ghost4yt.mp4`, `ghost5yt.mp4`) · YouTube standalone: dad (`video/out/yt/dad.mp4`). Next TikTok: Part 6.
+- 2026-12-10 (second batch): YouTube standalone: dad (`video/out/yt/dad.mp4`). Parts 4-5 were sent by mistake: the user posts ONE GHOST part a day on TikTok, so Part 4 is 2026-12-11, Part 5 2026-12-12, and so on (user, 2026-12-10).
