@@ -32,7 +32,7 @@ const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: 
 const { S, F, say } = lines(TL, lp);
 // GHOST's bank: $2,031,550 drains to $0 during line 0, then $12 from line 6
 const bank = (t: number) => t < S(6) ? Math.round(2031550 * (1 - ease(t, S(0) + 0.4, S(0) + 2.6))) : 12;
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) - 0.1 ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 6</div>
 );
 
@@ -50,7 +50,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
       </VFrame>
       <HookCard t={t} l1={hook[0]} l2={hook[1]} c="#FF8A8A" until={S(1) - 0.1} top={390} />
       <Part t={t} />
-      {t < S(1) && <BigWord t={t} at={S(0) + 2.6} text="$0" c="#FF6B6B" top={1120} size={260} />}
+      {t < S(1) - 0.1 && <BigWord t={t} at={S(0) + 2.6} text="$0" c="#FF6B6B" top={1120} size={260} />}
       {irs && <Label t={t} at={S(1) + 0.2} y={1250} text="IRS · TAX AGENT" bg="#F4F6FA" />}
       {t >= S(2) && <BigWord t={t} at={S(2) + 0.2} text={yt ? "YOU PAID IT ALL" : "YOU VOTED A"} c="#FFE14A" top={420} size={yt ? 110 : 120} />}
       {t >= S(2) && <Label t={t} at={F(2, 0.55)} y={1250} text="5M SUBSCRIBERS · $0" bg="#FF8A8A" />}
