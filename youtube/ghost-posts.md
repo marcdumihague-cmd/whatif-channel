@@ -41,3 +41,5 @@
 | 2026-12-08 | ghost4-final | 18651961072035091 | https://www.instagram.com/reel/DgsvpNDBmne/ |
 | 2026-12-09 | ghost5-trialA | 18131202374512768 | https://www.instagram.com/reel/DguCDP4pPZs/ |
 | 2026-12-09 | ghost5-trialB | 17941346961408902 | https://www.instagram.com/reel/DguCTdXT97G/ |
+| 2026-12-10 | ghost6-trialA | 18120576215138764 | https://www.instagram.com/reel/DgwmWp2umlj/ |
+| 2026-12-10 | ghost6-trialB | 18158030029535004 | https://www.instagram.com/reel/DgwmirfBNfb/ |
