@@ -129,12 +129,12 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
 // 2-3: the 24 hours: the counter climbs, Theo falls asleep, Max shows up in the chat
 const Hours: React.FC<ShotProps> = ({ t, t1 }) => {
   const asleep = t >= F(2, 0.38) && t < S(3);
-  const cam = cuts(t, [[0, C(985, 700, 2.1), C(985, 690, 2.3)], [F(2, 0.38) - 0.05, C(985, 640, 1.4), C(985, 630, 1.5)], [F(2, 0.72) - 0.05, C(985, 640, 1.6), C(985, 630, 1.7)], [S(3) - 0.1, C(985, 620, 1.45), C(985, 610, 1.55)]], t1);
+  const cam = cuts(t, [[0, C(985, 700, 1.75), C(985, 690, 1.9)], [F(2, 0.38) - 0.05, C(985, 640, 1.4), C(985, 630, 1.5)], [F(2, 0.72) - 0.05, C(985, 640, 1.6), C(985, 630, 1.7)], [S(3) - 0.1, C(985, 620, 1.45), C(985, 610, 1.55)]], t1);
   const clock = t < F(2, 0.38) ? "9:00" : t < F(2, 0.72) ? "5:00" : t < S(3) ? "4:00" : "5:12";
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...night}>
-        <Room t={t} ring={-10} clock={clock} theoAt={985} youAt={760} avaAt={1210} zzz={asleep} theo={asleep ? "sleepy" : t >= S(3) ? "shocked" : "happy"} theoP={asleep ? pose("slump", { turn: 0.5 }) : t >= S(3) ? pose("holdUp", { turn: 0.5, aR: 125 }) : undefined} theoHold={t >= S(3) ? <PhoneUp /> : undefined}
+        <Room t={t} ring={-10} clock={clock} theoAt={t >= F(2, 0.38) - 0.05 ? 985 : undefined} youAt={760} avaAt={1210} zzz={asleep} theo={asleep ? "sleepy" : t >= S(3) ? "shocked" : "happy"} theoP={asleep ? pose("slump", { turn: 0.5 }) : t >= S(3) ? pose("holdUp", { turn: 0.5, aR: 125 }) : undefined} theoHold={t >= S(3) ? <PhoneUp /> : undefined}
           you={t >= S(3) ? "angry" : "determined"} ava={t >= F(2, 0.72) ? "smug" : "determined"} avaP={pose("hips", { turn: -0.5 })} />
       </VFrame>
       <Hour t={t} />
