@@ -1,0 +1,19 @@
+{
+ "title": "$100 to $10,000 by Prom (Part 7)",
+ "pace": {"gap": 0.14, "scene_gap": 0.26},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "THEO": "theo", "AVA": "roommate"},
+ "facts": [
+  {"fact": "Recap: Part 6: the 24 h underwater live, still gold, 500 orders; a company offered $8,000 for Ava's brand. Vote on Part 6 (API 2026-12-11 07:45 UTC): B 15 likes / A 4, typed B 2 / A 1. Money $114. 500 rings in hand from Part 5 ($9 each), so 1,200 more = $10,800.", "source": "youtube/crush-series.md (our own series)"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "AVA", "text": "You said no to 8,000 dollars? For my brand?", "say": "You said no to eight thousand dollars? For my brand?", "hit": true},
+  {"scene": "recap", "who": "NARRATOR", "text": "You voted B: no sale, 1,200 more orders. The rings cost 10,800 dollars, due in 48 hours. You have 114.", "say": "You voted B: no sale, twelve hundred more orders. The rings cost ten thousand eight hundred dollars, due in forty-eight hours. You have a hundred and fourteen.", "hit": true},
+  {"scene": "sell", "who": "THEO", "text": "Sell your stuff, bro. All of it."},
+  {"scene": "sell", "who": "NARRATOR", "text": "Console: 300. Bike: 900. Sneakers: 600. Your gold chain: 400.", "say": "Console: three hundred. Bike: nine hundred. Sneakers: six hundred. Your gold chain: four hundred."},
+  {"scene": "sell", "who": "NARRATOR", "text": "2,314 dollars. Still 8,500 short, and 30 hours left.", "say": "Two thousand three hundred and fourteen dollars. Still eighty-five hundred short, and thirty hours left."},
+  {"scene": "sell", "who": "AVA", "text": "Here. My 2,000 in savings. Don't make me regret it.", "say": "Here. My two thousand in savings. Don't make me regret it."},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then the supplier texts: order cancelled. Their new owner? Max's dad.", "hit": true},
+  {"scene": "twist", "who": "AVA", "text": "Then we make them ourselves.", "hit": true},
+  {"scene": "end", "who": "YOU", "text": "A: make 1,200 rings by hand in 30 hours. B: buy from a cash-only guy across town, tonight. Vote, and follow for Part 8.", "say": "A: make twelve hundred rings by hand, in thirty hours. B: buy from a cash-only guy across town, tonight. Vote, and follow for Part 8!"}
+ ]
+}

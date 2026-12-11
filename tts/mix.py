@@ -419,6 +419,14 @@ elif name == "hundred6":  # cues mirror video/src/h6/Short.tsx (A: 24 h underwat
     place(sfx, knock() * 0.4, F(7, 0.3), 0.25)  # the DM lands
     place(sfx, knock() * 0.4, F(7, 0.65), 0.25)
     quiets = [(F(4, 0.25), F(6, 0.3)), (S(8), E(8))]  # the music drops in the dark and under Ava's line
+elif name == "hundred7":  # cues mirror video/src/h7/Short.tsx (B: said no, 1,200 orders); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, thump() * 0.6, 0.3, 0.35)  # the orders jump
+    for k, f in enumerate((0.08, 0.3, 0.52, 0.76)):  # each item sold
+        place(sfx, es("chips/stack", seed=k + 1), F(3, f), 0.25)
+    place(sfx, es("chips/stack", seed=7), F(5, 0.35), 0.3)  # Ava's savings
+    place(sfx, es("phone/vibrate"), S(6) + 0.05, 0.25)  # the supplier's text
+    quiets = [(S(7), E(7))]  # the music drops under Ava's line
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
