@@ -50,7 +50,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
           <g transform="translate(1010 1010) scale(1.35)"><Car x={0} y={0} t={0} /></g>
         </Street>
       </VFrame>
-      <HookCard t={t} l1="LAST HAND ON THE CAR" l2="WINS $200,000" until={S(1) - 0.1} top={380} c="#6BFFA6" />
+      <HookCard t={t} l1="LAST TO LET GO" l2="WINS $200,000" until={S(1) - 0.1} top={380} c="#6BFFA6" />
       <PlusMoney t={t} at={0.4} text="$200,000" y={1320} c="#6BFFA6" />
       <Label t={t} at={S(1) + 0.1} until={S(2)} y={1300} text="ZARA: MY CRUSH" bg="#FFB3D1" />
     </AbsoluteFill>
@@ -114,9 +114,9 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
           <LunchTable x={1010} y={1060} />
         </Cafeteria>
       </VFrame>
-      <PlusMoney t={t} at={F(9, 0.6)} text="+$100,000" y={1180} />
+      <PlusMoney t={t} at={F(9, 0.6)} text="+$100,000" y={640} />
       {t < F(10, 0.5) && <Label t={t} at={F(9, 0.2)} y={1300} text="SOLD THE CAR: $200,000" bg="#6BFFA6" />}
-      {t >= S(11) && <BigWord t={t} at={F(11, 0.3)} text="HER MOM OWNS THE BUILDING" c="#FFB3D1" top={420} size={74} />}
+      {t >= S(11) && <BigWord t={t} at={F(11, 0.3)} text="HER MOM OWNS IT" c="#FFB3D1" top={420} size={90} />}
       <Vote t={t} at={F(10, 0.6)} top={t >= S(11) ? 560 : 360} a={["KEEP THE", "$100,000"]} b={["TAKE HER OUT", "with it"]} ca="#6BFFA6" cb="#FFB3D1" />
       <Follow t={t} at={S(11)} top={t >= S(11) ? 810 : 610} />
     </AbsoluteFill>
@@ -125,7 +125,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, night: Night, letgo: LetGo, twist: Twist };
 export const Short: React.FC = () => (
-  <VShell titles={{ night: "THAT NIGHT", letgo: "HOUR 31", twist: "1 WEEK LATER" }} timeline={TL} name="car" shots={shots} colors={{ HOST: "#FFE14A", YOU: "#8FB8FF", THEO: "#FFC27A", ZARA: "#FFB3D1" }} bg="#1A1040"
+  <VShell titles={{ night: "THAT NIGHT", twist: "1 WEEK LATER" }} timeline={TL} name="car" shots={shots} colors={{ HOST: "#FFE14A", YOU: "#8FB8FF", THEO: "#FFC27A", ZARA: "#FFB3D1" }} bg="#1A1040"
     hud={(t) => <><TopCounter t={t} label={label(t)} value={money(t)} moving={Math.abs(money(t + 0.05) - money(t)) > 1} />
       <div style={{ position: "absolute", top: 290, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 700, fontSize: 28, color: "#FFFFFF", opacity: 0.55 }}>@lockedin.animatedstories</div></>} />
 );
