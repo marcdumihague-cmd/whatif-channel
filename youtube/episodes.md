@@ -122,3 +122,4 @@ Daily hand-off log (user rule 2026-12-10: every day at 16:00 Spain, Claude gives
 - 2026-12-10: TikTok GHOST Part 3 (`ghost3yt.mp4`; the user had reached Part 3 on TikTok) · YouTube standalone: oops (`video/out/yt/oops.mp4`)
 - 2026-12-10 (second batch): YouTube standalone: dad (`video/out/yt/dad.mp4`). Parts 4-5 were sent by mistake: the user posts ONE GHOST part a day on TikTok, so Part 4 is 2026-12-11, Part 5 2026-12-12, and so on (user, 2026-12-10).
 - 2026-12-10 (lockedin) `steal` standalone ("Split or Steal With My Crush ($100,000)", 32 s, comp `Steal`): POSTED on lockedin 2026-12-10 12:56 UTC (https://www.instagram.com/reel/DgxNFcXOH7_/), A/B comments + a follow-reason comment posted (user to pin the follow one first).
+- 2026-12-11 (lockedin) `car` standalone ("Last Hand on the Car Wins It ($200,000)", 29 s, comp `Car`): POSTED on lockedin 2026-12-11 12:53 UTC (https://www.instagram.com/reel/DgzxgaSz2yl/), A/B comments posted. steal flat at 1,983.
