@@ -35,6 +35,7 @@
 | 2026-12-09 18:05 (10.7 h, trial) | ghost5-trialB | 7,415 | 4,674 | 199 | 37 | | | 34.3 s of 56.6 s | |
 | 2026-12-10 21:35 (14 h, trial) | ghost6-trialA (I PAID $2,000,000 IN TAXES) | 6,141 | 3,954 | 110 | 30 | 18 | 7 | 27.4 s of 46.4 s | 2,566 |
 | 2026-12-10 21:35 (14 h, trial) | ghost6-trialB (I WENT FROM $2,000,000 TO $0) | 216 | 158 | 5 | 5 | 1 | 0 | 21.3 s of 46.4 s | |
+| 2026-12-11 06:20 (8.3 h) | ghost5-follow (I SUED MY BULLY FOR $1M IN COURT) | 4,586 | 2,855 | | 17 | | | 27.8 s of 56.6 s | 2,584 |
 | 2026-12-06 | ghost3-trialA | 18005745831000974 | https://www.instagram.com/reel/DgmfMezhaqM/ |
 | 2026-12-06 | ghost3-trialB | 18032164796866122 | https://www.instagram.com/reel/DgmfaEUPnXv/ |
 | 2026-12-06 | ghost3-final | 18122604323587481 | https://www.instagram.com/reel/DgnmB7MtWyc/ |
