@@ -50,6 +50,8 @@ Pick the best 2-hour window per account (and whether it's the same for all three
 | 2026-12-08 19:22 | Tue | ghost | Part 4 main ($500,000 card; identical re-upload of trial B) | main | | 2,406 (2.7 h) | 3,478 (11 h) | | 2,424 (11 h) | 19.7 s (38%) | 48 | 2,370 -> 2,393 (11 h) |
 | 2026-12-09 07:23 | Wed | ghost | Part 5 trial A (I SUED MY BULLY) | trial | | | 31,613 (7.5 h) | | 18,760 (7.5 h) | 37.6 s (66%) | 48 | 2,393 -> 2,466 (7.5 h, both trials) |
 | 2026-12-09 07:23 | Wed | ghost | Part 5 trial B (COURT CASE) | trial | | | 5,949 (7.5 h) | | 3,660 (7.5 h) | 33.8 s (60%) | 35 | |
+| 2026-12-10 07:19 | Thu | ghost | Part 6 trials A / B (I PAID $2M IN TAXES / I WENT FROM $2M TO $0) | trial | | | 6,141 / 216 (14 h) | | 3,954 / 158 (14 h) | 27.4 s / 21.3 s of 46.4 s | 30 / 5 | 2,491 -> 2,566 |
+| 2026-12-10 22:01 | Thu | ghost | Part 5 follower cut (late: Part 5 had never reached the profile; Thu 22:30 slot used for it, so Thu counts for the slot test) | main | | | 4,586 (8.3 h) | | 2,855 (8.3 h) | 27.8 s (49%) | 17 | 2,566 -> 2,584 (8 h) |
 | 2026-12-09 15:00 | Wed | ghost | Part 5 main: missed the slot; the user shared trial A to profile ~18:20 UTC, so this day does not count for the slot test (trial A alone trial A alone: 40,590 views / 25,421 reach / 36.9 s at 10.7 h) | main | | | | | | | 58 | 2,393 -> 2,491 (10.7 h) |
 | 2026-12-08 18:31 | Tue | misterwhatif | $100 Part 4 (planned slot 15:00; posted at the slot set before the test began) | main | | 1,063 views / 676 reach / 19.5 s avg (3 h) | | | | | 0 | 20 -> |
 
