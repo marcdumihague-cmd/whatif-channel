@@ -117,6 +117,10 @@ cross-posts, IG Gifts/brand deals. TikTok Creator Rewards isn't open in Spain: g
 part never asks to vote or says "you voted": its own end line ("Which one would you pick?") and no comment card.
 GHOST: comps `Ghost1YT`, `Ghost2YT` (episodes `ghost1yt`, `ghost2yt`; only the changed lines are re-voiced).
 
+**Comment replies (user rule, 2026-12-11):** every session replies to the comments on its own Instagram posts for the
+user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
+comments. Style and API: `youtube/comment-replies.md`.
+
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,
 TikTok, Instagram), give them the title, thumbnail, description and tags (or caption and hashtags)
 for that platform, each backed by research done for that video: keyword search volume and

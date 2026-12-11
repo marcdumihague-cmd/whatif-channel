@@ -1,0 +1,61 @@
+# Replying to comments (user rule, 2026-12-11, every account)
+
+The user asked Claude to reply to comments on our posts for them. **Every session may reply to comments on its own
+account's posts** (through the Meta API, same token it posts with). This guide comes from the user's own 155 replies on
+@ghost.animatedstories (2026-12-04 to 12-08) plus the user's instructions.
+
+## The user's style (what they actually did)
+
+- Almost every comment gets a reply, mostly one emoji: ❤️ 🔥 🙌 😂 👏 (sometimes doubled or tripled: 🔥🔥🔥).
+- Often tagged: `@username ❤️`.
+- Emoji by type of comment:
+  - plain vote ("A", "B") -> ❤️ / 🔥 / 🙌
+  - funny or unhinged idea ("C: buy Jace's house and give it to Zoe") -> 😂
+  - hype ("let's go, finally sue Jace") -> "lets goooo🔥🔥"
+  - a good idea -> "I like this one🔥", "Not bad"
+  - a deep comment -> "spitting straight facts"
+  - wholesome ("make mom happy") -> "Always❤️"
+- Questions get a short straight answer: "Bro is this video only for non subs??" -> "Yes"; "I think I'm too early" ->
+  "No you not"; "Be smart with our money guys" -> "What would that be?😂".
+- Never more than a few words.
+
+## How Claude replies (the user's rules)
+
+1. **Personal, every time.** The user used emojis because they can't write each one; Claude can. Pick up a word from
+   the comment, so it reads like a human answered *that* comment, not a bot. One emoji alone is still fine for a bare
+   "A"/"B" now and then, but mix it up.
+2. **Very short.** Never paragraphs, never long sentences. About 2-8 words + an emoji. Lowercase and casual is fine.
+3. **Answer questions, but never promise anything.** No dates ("Part 7 tomorrow", "coming today"), no "I will",
+   no "that might happen", no face-reveal or plot promises. If the next part is already posted, you may point to it.
+   Plot questions: tease, don't spoil ("you'll see 👀", "votes decide 👀").
+4. **Never offensive.** No insults, slurs, politics, mocking. Don't reply to, like or play along with an offensive
+   comment or an offensive username (the user once 😂'd one: don't). Skip it. Rude but harmless ("this is mid") ->
+   skip or one calm line, never argue.
+5. **Votes: stay neutral.** Never say which option is winning or which we prefer ("A is winning", "good choice, A!").
+   It biases the vote. React to their reasoning, not the side: "bro thought this through 😂".
+6. **No vote talk on YouTube/TikTok cuts** (they never vote). The user replies there; this guide is for them too.
+7. Write-ins worth using: note them for the next part's options (series rule).
+8. Never reply to our own option comments, never to spam/bots ("check my page", links), never to DMs-in-comments
+   asking for money or personal info.
+9. Never lie (e.g. about how the videos are made); if a true short answer isn't possible, skip it.
+10. One reply per comment. If the same person comments 3 times, reply once.
+
+## Examples (comment -> reply)
+
+- "B" -> "@x B gang 🔥" / "@x locked in 🙌" / "❤️"
+- "A and sue jace" -> "jace is shaking rn 😂"
+- "Need part 2" -> "votes decide what happens 👀" (no date)
+- "Show your face" -> "ghost stays ghost 👻"
+- "This came on my feed 4 times" -> "the algorithm wants you here 😂"
+- "C: slime Jace" -> "jace deserves it 😂"
+- "Both!" -> "greedy 😂🔥"
+- "what's the song" -> "it's made for the video 🎵"
+
+## How (API)
+
+- Reply: `curl -s -X POST "https://graph.facebook.com/v23.0/<comment-id>/replies" --data-urlencode "message=..."`.
+- List comments with our replies: `/<media-id>/comments?fields=id,text,username,replies{username}` (curl `-g`
+  because of the braces). Skip comments that already have a reply from our username.
+- Liking a comment is NOT possible through the API; the user does likes in the app if they want. Hiding a comment:
+  `POST /<comment-id>?hide=true` (use only for clearly offensive comments).
+- When: once a day with the daily cycle, plus a round 1-2 h after each post (early replies push the post).
