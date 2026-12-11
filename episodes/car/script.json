@@ -1,0 +1,20 @@
+{
+ "title": "Last Hand on the Car Wins It (My Crush Was Next to Me)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "ZARA": "lily", "THEO": "theo", "HOST": "man"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "HOST", "text": "Last hand on the car wins it. 200,000 dollars.", "say": "Last hand on the car wins it. Two hundred thousand dollars.", "hit": true},
+  {"scene": "hook", "who": "ZARA", "text": "Let go, and I'll owe you a date."},
+  {"scene": "hook", "who": "YOU", "text": "Nice try."},
+  {"scene": "night", "who": "NARRATOR", "text": "Hour 20. 3 people left.", "say": "Hour twenty. Three people left."},
+  {"scene": "night", "who": "THEO", "text": "Bro. I can't feel my legs.", "hit": true},
+  {"scene": "night", "who": "NARRATOR", "text": "Hour 31. Just you and her.", "say": "Hour thirty one. Just you and her."},
+  {"scene": "night", "who": "ZARA", "text": "I need this. It's my mom's rent."},
+  {"scene": "letgo", "who": "NARRATOR", "text": "So you let go.", "hit": true},
+  {"scene": "letgo", "who": "HOST", "text": "We have a winner!"},
+  {"scene": "twist", "who": "ZARA", "text": "I sold the car. Half is yours.", "hit": true},
+  {"scene": "twist", "who": "YOU", "text": "Wait. What about your mom's rent?"},
+  {"scene": "twist", "who": "ZARA", "text": "My mom owns the building."}
+ ]
+}

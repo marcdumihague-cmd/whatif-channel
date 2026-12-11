@@ -1,0 +1,90 @@
+{
+ "duration": 30.34,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "HOST",
+   "text": "Last hand on the car wins it. 200,000 dollars.",
+   "start": 0.0,
+   "end": 3.42
+  },
+  {
+   "scene": "hook",
+   "who": "ZARA",
+   "text": "Let go, and I'll owe you a date.",
+   "start": 3.6,
+   "end": 6.67
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Nice try.",
+   "start": 6.85,
+   "end": 7.82
+  },
+  {
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "Hour 20. 3 people left.",
+   "start": 8.12,
+   "end": 10.14
+  },
+  {
+   "scene": "night",
+   "who": "THEO",
+   "text": "Bro. I can't feel my legs.",
+   "start": 10.32,
+   "end": 12.69
+  },
+  {
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "Hour 31. Just you and her.",
+   "start": 12.87,
+   "end": 15.24
+  },
+  {
+   "scene": "night",
+   "who": "ZARA",
+   "text": "I need this. It's my mom's rent.",
+   "start": 15.42,
+   "end": 18.14
+  },
+  {
+   "scene": "letgo",
+   "who": "NARRATOR",
+   "text": "So you let go.",
+   "start": 18.44,
+   "end": 20.12
+  },
+  {
+   "scene": "letgo",
+   "who": "HOST",
+   "text": "We have a winner!",
+   "start": 20.3,
+   "end": 21.97
+  },
+  {
+   "scene": "twist",
+   "who": "ZARA",
+   "text": "I sold the car. Half is yours.",
+   "start": 22.27,
+   "end": 24.99
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Wait. What about your mom's rent?",
+   "start": 25.17,
+   "end": 27.54
+  },
+  {
+   "scene": "twist",
+   "who": "ZARA",
+   "text": "My mom owns the building.",
+   "start": 27.72,
+   "end": 29.74
+  }
+ ]
+}
