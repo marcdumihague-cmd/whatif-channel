@@ -121,6 +121,9 @@ GHOST: comps `Ghost1YT`, `Ghost2YT` (episodes `ghost1yt`, `ghost2yt`; only the c
 user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
 comments. Style and API: `youtube/comment-replies.md`.
 
+**Hashtags (user rule, 2026-12-12):** exactly THREE hashtags on every video on every platform, never #pov
+(TikTok/Instagram `#animation #crush #storytime`, YouTube `#shorts #animation #crush`).
+
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,
 TikTok, Instagram), give them the title, thumbnail, description and tags (or caption and hashtags)
 for that platform, each backed by research done for that video: keyword search volume and
