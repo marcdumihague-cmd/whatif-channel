@@ -1,0 +1,91 @@
+{
+ "title": "My Crush Doesn't Know I'm Her Favorite YouTuber (Part 7)",
+ "series": "ghost",
+ "part": 7,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "roommate",
+  "JACE": "rich"
+ },
+ "vote": {
+  "winner": "B: tell the truth on camera, tonight",
+  "by": "all comments, 37 to 2"
+ },
+ "facts": [
+  {
+   "text": "Super Chat lets viewers pay to highlight a message during a YouTube live stream; the creator receives a share of the revenue.",
+   "source": "YouTube Help, Super Chat & Super Stickers"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You just told 5 million people you're broke. Live.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "I paid 2 million in taxes. I have 12 dollars."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you told the truth. On camera. Tonight."
+  },
+  {
+   "scene": "money",
+   "who": "NARRATOR",
+   "text": "Then the Super Chats started."
+  },
+  {
+   "scene": "money",
+   "who": "NARRATOR",
+   "text": "5 dollars. 50. 1,000. In 1 hour, fans sent 90,000 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "money",
+   "who": "YOU",
+   "text": "Guys... thank you."
+  },
+  {
+   "scene": "zoe",
+   "who": "NARRATOR",
+   "text": "But you forgot one thing. It's 8 PM. Friday."
+  },
+  {
+   "scene": "zoe",
+   "who": "ZOE",
+   "text": "Table for 2. He said he'd be here."
+  },
+  {
+   "scene": "zoe",
+   "who": "NARRATOR",
+   "text": "She's watching your live. Alone. On her birthday."
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "He's not coming, Zoe. Happy birthday.",
+   "hit": true
+  },
+  {
+   "scene": "jace",
+   "who": "NARRATOR",
+   "text": "And Jace just paid the 800 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: run there, still live. B: buy out the whole restaurant. Which one? Subscribe for Part 8."
+  }
+ ]
+}

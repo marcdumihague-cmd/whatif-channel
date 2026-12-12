@@ -534,6 +534,20 @@ elif name in ("ghost6", "ghost6yt"):  # cues mirror video/src/g6/Short.tsx; ears
     for k in range(5):
         place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(10) - 0.4, S(10))]
+elif name in ("ghost7", "ghost7yt"):  # cues mirror video/src/g7/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("switch/lamp"), 0.2, 0.22)  # the ring light, live
+    chips = es("chips/stack")
+    for k in range(5):
+        place(sfx, chips, S(3) + 0.2 + k * (S(5) - S(3) - 0.6) / 5, 0.22)  # each Super Chat lands
+    place(sfx, es("crowd/cheer"), S(5) + 0.1, 0.12)  # the chat goes wild (soft)
+    place(sfx, es("plate/ceramic"), S(6) + 0.4, 0.18)  # the restaurant
+    place(sfx, es("step/floorboard"), S(9) - 0.5, 0.25)  # Jace walks up
+    place(sfx, es("book/place"), S(10) + 0.1, 0.25)  # the paid bill on the table
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(9) - 0.3, S(9))]
 elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign
