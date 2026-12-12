@@ -17,3 +17,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 | 2026-12-09 | dad | 18146128564720363 | https://www.instagram.com/reel/DgvSIzPNwvv/ |
 | 2026-12-10 | steal | 18100156361672263 | https://www.instagram.com/reel/DgxNFcXOH7_/ |
 | 2026-12-11 | car | 17922169308497050 | https://www.instagram.com/reel/DgzxgaSz2yl/ |
+| 2026-12-12 | number | 18123238022095876 | https://www.instagram.com/reel/Dg2WIxmBHHO/ |
