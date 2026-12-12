@@ -119,7 +119,8 @@ GHOST: comps `Ghost1YT`, `Ghost2YT` (episodes `ghost1yt`, `ghost2yt`; only the c
 
 **Comment replies (user rule, 2026-12-11):** every session replies to the comments on its own Instagram posts for the
 user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
-comments. Style and API: `youtube/comment-replies.md`.
+comments. **The first hours of each new video matter most**: reply to its first comments in rounds ~30 min, 1 h, 2 h
+and 3 h after posting. Style and API: `youtube/comment-replies.md`.
 
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,
 TikTok, Instagram), give them the title, thumbnail, description and tags (or caption and hashtags)
