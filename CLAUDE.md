@@ -119,7 +119,8 @@ GHOST: comps `Ghost1YT`, `Ghost2YT` (episodes `ghost1yt`, `ghost2yt`; only the c
 
 **Comment replies (user rule, 2026-12-11):** every session replies to the comments on its own Instagram posts for the
 user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
-comments. Style and API: `youtube/comment-replies.md`.
+comments. **The first hours of each new video matter most**: reply to its first comments in rounds ~30 min, 1 h, 2 h
+and 3 h after posting. Style and API: `youtube/comment-replies.md`.
 
 **Hashtags (user rule, 2026-12-12):** exactly THREE hashtags on every video on every platform, never #pov
 (TikTok/Instagram `#animation #crush #storytime`, YouTube `#shorts #animation #crush`).

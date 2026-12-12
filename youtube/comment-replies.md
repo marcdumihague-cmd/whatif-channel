@@ -58,4 +58,12 @@ account's posts** (through the Meta API, same token it posts with). This guide c
   because of the braces). Skip comments that already have a reply from our username.
 - Liking a comment is NOT possible through the API; the user does likes in the app if they want. Hiding a comment:
   `POST /<comment-id>?hide=true` (use only for clearly offensive comments).
-- When: once a day with the daily cycle, plus a round 1-2 h after each post (early replies push the post).
+- When: once a day with the daily cycle for older posts, but see "First hours first" below.
+
+## First hours first (user rule, 2026-12-12): the most important part of this guide
+Replying to the FIRST comments on the NEWEST video matters most: the first hours decide how far Instagram pushes a
+Reel, and replies there double the comment count and pull people back into the thread. So, after every new post
+(trials and follower post):
+- Reply to every new comment on the new video in rounds: ~30 min, 1 h, 2 h and 3 h after posting (send_later), then
+  in the daily round.
+- The newest video always comes first; older posts only when the new one is done.
