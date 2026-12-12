@@ -1,0 +1,93 @@
+{
+ "duration": 40.893,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You just told 5 million people you're broke. Live.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.364
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "I paid 2 million in taxes. I have 12 dollars.",
+   "start": 3.544,
+   "end": 6.396
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you told the truth. On camera. Tonight.",
+   "start": 6.696,
+   "end": 9.316
+  },
+  {
+   "scene": "money",
+   "who": "NARRATOR",
+   "text": "Then the Super Chats started.",
+   "start": 9.616,
+   "end": 11.148
+  },
+  {
+   "scene": "money",
+   "who": "NARRATOR",
+   "text": "5 dollars. 50. 1,000. In 1 hour, fans sent 90,000 dollars.",
+   "hit": true,
+   "start": 11.328,
+   "end": 17.148
+  },
+  {
+   "scene": "money",
+   "who": "YOU",
+   "text": "Guys... thank you.",
+   "start": 17.328,
+   "end": 18.421
+  },
+  {
+   "scene": "zoe",
+   "who": "NARRATOR",
+   "text": "But you forgot one thing. It's 8 PM. Friday.",
+   "start": 18.721,
+   "end": 21.673
+  },
+  {
+   "scene": "zoe",
+   "who": "ZOE",
+   "text": "Table for 2. He said he'd be here.",
+   "start": 21.853,
+   "end": 24.237
+  },
+  {
+   "scene": "zoe",
+   "who": "NARRATOR",
+   "text": "She's watching your live. Alone. On her birthday.",
+   "start": 24.417,
+   "end": 27.925
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "He's not coming, Zoe. Happy birthday.",
+   "hit": true,
+   "start": 28.225,
+   "end": 30.834
+  },
+  {
+   "scene": "jace",
+   "who": "NARRATOR",
+   "text": "And Jace just paid the 800 dollars.",
+   "hit": true,
+   "start": 31.014,
+   "end": 33.202
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: run there, still live. B: buy out the whole restaurant. Which one? Subscribe for Part 8.",
+   "start": 33.502,
+   "end": 39.693
+  }
+ ]
+}
