@@ -23,7 +23,7 @@ Write-ins: "break up with Zoe", "she's a gold digger" (fuel for Part 8's Zoe bea
 I told 5 million people I'm broke... live 👻 Part 7
 You voted: tell the truth. Then my fans sent $90,000, and my crush was alone at her birthday dinner.
 Vote A or B in the comments 👇 Follow so you don't miss Part 8 🔥
-#animation #crush #storytime #whatif #lovestory
+#animation #crush #storytime
 ```
 Option comments: "A: run there, still live" / "B: buy out the whole restaurant"
 
@@ -31,5 +31,5 @@ Option comments: "A: run there, still live" / "B: buy out the whole restaurant"
 TikTok (one block):
 ```
 My Crush Doesn't Know I'm Her Favorite YouTuber (Part 7) 👻 I told 5 million people I'm broke, live. My fans sent $90,000 in 1 hour... but my crush was alone at her birthday dinner, and my bully just paid the bill. Run there still live, or buy the whole restaurant? Which one would you pick? Follow for Part 8
-#animation #crush #storytime #lovestory #pov
+#animation #crush #storytime
 ```
