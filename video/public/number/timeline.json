@@ -1,90 +1,97 @@
 {
- "duration": 28.24,
- "estimated": true,
+ "duration": 29.23,
  "lines": [
   {
    "scene": "hook",
    "who": "HOST",
    "text": "10,000 dollars, or her number?",
+   "say": "Ten thousand dollars, or her number?",
+   "hit": true,
    "start": 0.0,
-   "end": 2.02
+   "end": 1.746
   },
   {
    "scene": "hook",
    "who": "IVY",
    "text": "Most guys take the cash.",
-   "start": 2.2,
-   "end": 4.22
+   "start": 1.926,
+   "end": 3.902
   },
   {
    "scene": "hook",
    "who": "YOU",
    "text": "Can I see her number first?",
-   "start": 4.4,
-   "end": 6.77
+   "start": 4.082,
+   "end": 5.684
   },
   {
    "scene": "raise",
    "who": "HOST",
    "text": "Fine. 50,000. Final offer.",
-   "start": 7.07,
-   "end": 8.74
+   "say": "Fine. Fifty thousand. Final offer.",
+   "hit": true,
+   "start": 5.984,
+   "end": 9.329
   },
   {
    "scene": "raise",
    "who": "THEO",
    "text": "Bro. Take the money!",
-   "start": 8.92,
-   "end": 10.6
+   "start": 9.509,
+   "end": 10.975
   },
   {
    "scene": "raise",
    "who": "YOU",
    "text": "Her number.",
-   "start": 10.78,
-   "end": 11.75
+   "hit": true,
+   "start": 11.155,
+   "end": 11.952
   },
   {
    "scene": "text",
    "who": "NARRATOR",
    "text": "That night, the clip hits 3 million views.",
-   "start": 12.05,
-   "end": 15.12
+   "say": "That night, the clip hits three million views.",
+   "start": 12.252,
+   "end": 14.792
   },
   {
    "scene": "text",
    "who": "IVY",
    "text": "Meet me tomorrow. Come alone.",
-   "start": 15.3,
-   "end": 17.32
+   "start": 14.972,
+   "end": 17.445
   },
   {
    "scene": "twist",
    "who": "IVY",
    "text": "That show? It's my channel.",
-   "start": 17.62,
-   "end": 19.64
+   "hit": true,
+   "start": 17.745,
+   "end": 19.778
   },
   {
    "scene": "twist",
    "who": "IVY",
    "text": "Every guy took the cash. Except you.",
-   "start": 19.82,
-   "end": 22.54
+   "start": 19.958,
+   "end": 22.654
   },
   {
    "scene": "twist",
    "who": "IVY",
    "text": "So here's the 50,000. Doubled.",
-   "start": 22.72,
-   "end": 24.74
+   "say": "So here's the fifty thousand. Doubled.",
+   "start": 22.834,
+   "end": 25.814
   },
   {
    "scene": "twist",
    "who": "YOU",
    "text": "Wait. Do I still get the number?",
-   "start": 24.92,
-   "end": 27.64
+   "start": 25.994,
+   "end": 28.03
   }
  ]
 }

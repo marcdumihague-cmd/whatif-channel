@@ -97,28 +97,23 @@ const Text: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 
 // 8-11: her studio. The show is her channel; she doubles the $50,000.
-const Screen: React.FC<{ t: number }> = () => (
-  <g>
-    <text x={420} y={150} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={70} fill="#FFE14A">CASH OR NUMBER?</text>
-    <text x={420} y={260} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={58} fill="#FFFFFF">HOSTED BY IVY</text>
-  </g>
-);
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   const given = t >= F(10, 0.5);
   const cam = cuts(t, [[0, C(1010, 520, 1.45), C(1010, 510, 1.55)], [S(9) - 0.1, C(1180, 520, 2.4), C(1180, 510, 2.6)], [S(10) - 0.1, C(1010, 520, 1.8), C(1010, 510, 1.95)], [S(11) - 0.1, C(840, 520, 2.4), C(840, 510, 2.6)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
-        <Studio t={t} screen={<Screen t={t} />} cheer={t >= F(10, 0.5)}>
+        <Studio t={t} screen={null} cheer={t >= F(10, 0.5)}>
           <Person x={1180} y={985} look={IVY} mood={at<Mood>(t, [[0, "smug"], [S(9), "love"], [S(10), "happy"], [S(11), "laugh"]])} t={t} p={pose(t < S(10) ? "hips" : given ? "cheer" : "holdUp", { turn: -0.5 })} flip lookX={0.7} hold={t >= S(10) && !given ? <Cash n={12} /> : undefined} {...say(t, "IVY")} seed={4} />
           <Person x={840} y={985} look={ME} mood={at<Mood>(t, [[0, "shocked"], [S(9), "nervous"], [F(10, 0.5), "shocked"], [S(11), "love"]])} t={t} p={pose(given ? "holdUp" : "stand", { turn: 0.5 })} lookX={0.7} hold={given ? <Cash n={12} /> : undefined} {...say(t, "YOU")} seed={1} />
         </Studio>
       </VFrame>
-      <BigWord t={t} at={F(8, 0.4)} text="HER CHANNEL" c="#FFB3D1" top={420} size={110} />
+      {t < S(10) && <BigWord t={t} at={F(8, 0.4)} text="HER CHANNEL" c="#FFB3D1" top={420} size={110} />}
+      {t < S(9) && <Label t={t} at={0.4} y={1300} text="IVY'S STUDIO" bg="#FFB3D1" />}
       {t < S(10) && <Label t={t} at={S(9) + 0.1} y={1300} text="IT WAS A TEST" bg="#FFE14A" />}
       <PlusMoney t={t} at={F(10, 0.6)} text="+$100,000" y={640} />
-      <Vote t={t} at={F(10, 0.7)} top={t >= S(11) ? 560 : 360} a={["THE", "$50,000"]} b={["HER", "NUMBER"]} ca="#6BFFA6" cb="#FFB3D1" />
-      <Follow t={t} at={S(11)} top={810} />
+      <Vote t={t} at={F(10, 0.7)} top={420} a={["THE", "$50,000"]} b={["HER", "NUMBER"]} ca="#6BFFA6" cb="#FFB3D1" />
+      <Follow t={t} at={S(11)} top={670} />
     </AbsoluteFill>
   );
 };
