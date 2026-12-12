@@ -57,7 +57,7 @@ const Chat: React.FC<{ t: number; at: number }> = ({ t, at }) => {
   if (t < at) return null;
   const n = Math.min(CHAT.length, Math.floor((t - at) * 3) + 1);
   return (
-    <div style={{ position: "absolute", left: 40, bottom: 470, width: 470, display: "flex", flexDirection: "column", gap: 10, fontFamily: font, zIndex: 2 }}>
+    <div style={{ position: "absolute", left: 40, bottom: 430, width: 470, display: "flex", flexDirection: "column", gap: 10, fontFamily: font, zIndex: 2 }}>
       {CHAT.slice(Math.max(0, n - 4), n).map((m, i) => <div key={m} style={{ padding: "10px 20px", borderRadius: 18, background: "rgba(11,14,26,0.78)", color: "#FFFFFF", fontSize: 38, fontWeight: 800, opacity: 0.6 + i * 0.13 }}><span style={{ color: ["#7FE3DD", "#FFE14A", "#F7A8C8", "#9FD3F0"][(n - 4 + i + 8) % 4] }}>@fan{(n + i) * 37 % 900}</span> {m}</div>)}
     </div>
   );
@@ -88,7 +88,7 @@ const masked = <Mask />;
 
 // 0-5: your bedroom, mask on, live: "I have $12", the recap, the Super Chats, "thank you"
 const Stream: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(900, 600, 1.9), C(900, 590, 2.05)], [S(1) - 0.1, C(880, 470, 2.9), C(880, 460, 3.1)], [S(2) - 0.1, C(940, 600, 1.7), C(940, 590, 1.85)], [S(4) - 0.1, C(900, 540, 2.2), C(900, 530, 2.4)], [S(5) - 0.1, C(880, 480, 2.8), C(880, 470, 3.0)]], t1);
+  const cam = cuts(t, [[0, C(900, 520, 1.9), C(900, 510, 2.05)], [S(1) - 0.1, C(880, 560, 2.0), C(880, 550, 2.15)], [S(2) - 0.1, C(940, 600, 1.7), C(940, 590, 1.85)], [S(3) - 0.1, C(900, 390, 1.6), C(900, 380, 1.7)], [S(5) - 0.1, C(880, 520, 2.0), C(880, 510, 2.15)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} tint="#3A2A7A" tintO={0.12}>
@@ -113,7 +113,7 @@ const Stream: React.FC<ShotProps> = ({ t, t1 }) => {
 // 6-10: the restaurant. Zoe alone at the table, watching your live; Jace sits down and pays the $800
 const Dinner: React.FC<ShotProps> = ({ t, t1 }) => {
   const jace = t >= S(9) - 0.2;
-  const cam = cuts(t, [[0, C(960, 640, 1.5), C(960, 630, 1.6)], [S(7) - 0.1, C(900, 520, 2.6), C(900, 510, 2.85)], [S(8) - 0.1, C(940, 600, 1.9), C(940, 590, 2.05)], [S(9) - 0.1, C(1020, 560, 2.1), C(1020, 550, 2.3)], [S(10) - 0.1, C(1060, 520, 2.5), C(1060, 510, 2.7)]], t1);
+  const cam = cuts(t, [[0, C(960, 640, 1.5), C(960, 630, 1.6)], [S(7) - 0.1, C(920, 600, 1.9), C(920, 590, 2.05)], [S(8) - 0.1, C(960, 620, 1.6), C(960, 610, 1.7)], [S(9) - 0.1, C(1010, 620, 1.6), C(1010, 610, 1.7)], [S(10) - 0.1, C(1040, 600, 1.8), C(1040, 590, 1.95)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.05)">
@@ -121,17 +121,20 @@ const Dinner: React.FC<ShotProps> = ({ t, t1 }) => {
           <Chair x={860} y={1060} />
           <Chair x={1160} y={1060} />
           <Person x={860} y={1060} look={ZOE} mood={t < S(9) ? "sad" : t < S(10) ? "shocked" : "nervous"} t={t} p={pose("sit", t < S(9) ? { aR: 70, eR: 80, turn: 0.4 } : { turn: 0.4 })} hold={t < S(9) ? <PhoneUp /> : undefined} {...say(t, "ZOE")} seed={3} shadow={false} />
-          {jace && <Person x={1160} y={1060} look={JACE} mood="smug" t={t} p={pose("sit", t >= S(10) ? { aR: 70, eR: 80, turn: -0.4 } : { turn: -0.4 })} flip {...say(t, "JACE")} seed={9} shadow={false} />}
+          {jace && <Person x={1160} y={1060} look={JACE} mood="smug" t={t} p={pose("sit", { turn: -0.4 })} flip {...say(t, "JACE")} seed={9} shadow={false} />}
           <Table t={t} x={1010} y={1100} />
         </Restaurant>
       </VFrame>
       {t < S(7) && <BigWord t={t} at={F(6, 0.5)} text="8 PM · FRIDAY" c="#F7A8C8" top={420} size={120} />}
       {t < S(7) && <Label t={t} at={S(6) + 0.3} y={1250} text="ZOE'S BIRTHDAY DINNER" bg="#F7A8C8" />}
-      {t >= S(7) && t < S(8) && <Label t={t} at={S(7) + 0.3} y={1250} text="TABLE FOR 2 · 1 CHAIR EMPTY" bg="#F7A8C8" />}
       {t >= S(8) && t < S(9) - 0.1 && <PhoneCard t={t} at={S(8) + 0.1} title="Zoe's phone · YouTube" top={430} glow="#E53935">
         <div style={{ fontSize: 52, fontWeight: 900, color: "#E53935", marginTop: 14 }}>● LIVE · GHOST</div>
         <div style={{ fontSize: 46, fontWeight: 800, color: "#0B0E1A", marginTop: 10 }}>"I have 12 dollars"</div>
-        <div style={{ fontSize: 40, fontWeight: 800, color: "#6B7390", marginTop: 10 }}>5.2M watching · 8:12 PM</div>
+        <div style={{ marginTop: 16, height: 300, borderRadius: 14, background: "#2A2F55", display: "flex", alignItems: "center", justifyContent: "center", gap: 30 }}>
+          <svg viewBox="-115 -85 230 175" style={{ width: 300, height: 230 }}><Mask /></svg>
+          <div style={{ fontSize: 110, fontWeight: 900, color: "#FF6B6B" }}>$12</div>
+        </div>
+        <div style={{ fontSize: 40, fontWeight: 800, color: "#6B7390", marginTop: 12 }}>5.2M watching · 8:12 PM</div>
       </PhoneCard>}
       {jace && t < S(10) && <Label t={t} at={S(9) + 0.2} y={1250} text="JACE · UNINVITED" bg="#FF8A8A" />}
       {t >= S(10) && <div style={{ position: "absolute", top: 420, left: 240, right: 240, padding: "26px 34px", background: "#FBFAF5", border: "5px solid #0B0E1A", borderRadius: 10, fontFamily: font, transform: `rotate(3deg) scale(${Math.min(1, ease(t, S(10), S(10) + 0.3))})` }}>
