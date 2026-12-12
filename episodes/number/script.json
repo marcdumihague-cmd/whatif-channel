@@ -1,0 +1,20 @@
+{
+ "title": "$50,000 or My Crush's Number? (I Picked Wrong... Or Did I)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "IVY": "lily", "THEO": "theo", "HOST": "man"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "HOST", "text": "10,000 dollars, or her number?", "say": "Ten thousand dollars, or her number?", "hit": true},
+  {"scene": "hook", "who": "IVY", "text": "Most guys take the cash."},
+  {"scene": "hook", "who": "YOU", "text": "Can I see her number first?"},
+  {"scene": "raise", "who": "HOST", "text": "Fine. 50,000. Final offer.", "say": "Fine. Fifty thousand. Final offer.", "hit": true},
+  {"scene": "raise", "who": "THEO", "text": "Bro. Take the money!"},
+  {"scene": "raise", "who": "YOU", "text": "Her number.", "hit": true},
+  {"scene": "text", "who": "NARRATOR", "text": "That night, the clip hits 3 million views.", "say": "That night, the clip hits three million views."},
+  {"scene": "text", "who": "IVY", "text": "Meet me tomorrow. Come alone."},
+  {"scene": "twist", "who": "IVY", "text": "That show? It's my channel.", "hit": true},
+  {"scene": "twist", "who": "IVY", "text": "Every guy took the cash. Except you."},
+  {"scene": "twist", "who": "IVY", "text": "So here's the 50,000. Doubled.", "say": "So here's the fifty thousand. Doubled."},
+  {"scene": "twist", "who": "YOU", "text": "Wait. Do I still get the number?"}
+ ]
+}

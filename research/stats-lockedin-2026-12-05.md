@@ -36,6 +36,7 @@
 | steal (standalone, posted 2026-12-10 12:56 UTC, 32 s, follow-reason comment test, followers 1 before) | 2 h | 1,830 | 1,149 | 18.1 s (57%) | 21 | 1 viewer ("B"); options 0 likes; follow comment 0 likes | 0 | 0 | 1 |
 | steal | 23.5 h | 1,983 | 1,202 | 18.2 s (57%) | 21 | 4 | 0 | 0 | 1 |
 | car (standalone, posted 2026-12-11 12:53 UTC, 29 s) | 2 h | 1,693 | 1,137 | 14.7 s (51%) | 8 | 0 viewer; options 0 likes | 0 | 1 | 1 |
+| car | 23.6 h | 1,729 | 1,168 | 14.7 s (51%) | 9 | 2 (ours) | 0 | 1 | 1 | (+36 in 21.6 h: flat; bio now "Animated POV stories 🔒 / New parts often", the mall line removed by the user)
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but

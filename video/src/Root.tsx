@@ -59,6 +59,7 @@ import { Short as ClockShort, DURATION as CLOCK_DURATION } from "./cl/Short";
 import { Short as DadShort, DURATION as DAD_DURATION } from "./dd/Short";
 import { Short as StealShort, DURATION as STEAL_DURATION } from "./st/Short";
 import { Short as CarShort, DURATION as CAR_DURATION } from "./ca/Short";
+import { Short as NumberShort, DURATION as NUMBER_DURATION } from "./nm/Short";
 import { Short as Mall1Short, DURATION as ML_DURATION, Avatar as LockedAvatar } from "./ml/Short";
 import { Short as Hundred2Short, DURATION as H2_DURATION } from "./h2/Short";
 import { Short as Hundred3Short, DURATION as H3_DURATION } from "./h3/Short";
@@ -149,6 +150,7 @@ export const Root = () => (
     <Composition id="Dad" component={DadShort} durationInFrames={Math.ceil(DAD_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Steal" component={StealShort} durationInFrames={Math.ceil(STEAL_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Car" component={CarShort} durationInFrames={Math.ceil(CAR_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Number" component={NumberShort} durationInFrames={Math.ceil(NUMBER_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Mall1" component={Mall1Short} durationInFrames={Math.ceil(ML_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred2" component={Hundred2Short} durationInFrames={Math.ceil(H2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred3" component={Hundred3Short} durationInFrames={Math.ceil(H3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />

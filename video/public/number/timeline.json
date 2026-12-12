@@ -1,0 +1,90 @@
+{
+ "duration": 28.24,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "HOST",
+   "text": "10,000 dollars, or her number?",
+   "start": 0.0,
+   "end": 2.02
+  },
+  {
+   "scene": "hook",
+   "who": "IVY",
+   "text": "Most guys take the cash.",
+   "start": 2.2,
+   "end": 4.22
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Can I see her number first?",
+   "start": 4.4,
+   "end": 6.77
+  },
+  {
+   "scene": "raise",
+   "who": "HOST",
+   "text": "Fine. 50,000. Final offer.",
+   "start": 7.07,
+   "end": 8.74
+  },
+  {
+   "scene": "raise",
+   "who": "THEO",
+   "text": "Bro. Take the money!",
+   "start": 8.92,
+   "end": 10.6
+  },
+  {
+   "scene": "raise",
+   "who": "YOU",
+   "text": "Her number.",
+   "start": 10.78,
+   "end": 11.75
+  },
+  {
+   "scene": "text",
+   "who": "NARRATOR",
+   "text": "That night, the clip hits 3 million views.",
+   "start": 12.05,
+   "end": 15.12
+  },
+  {
+   "scene": "text",
+   "who": "IVY",
+   "text": "Meet me tomorrow. Come alone.",
+   "start": 15.3,
+   "end": 17.32
+  },
+  {
+   "scene": "twist",
+   "who": "IVY",
+   "text": "That show? It's my channel.",
+   "start": 17.62,
+   "end": 19.64
+  },
+  {
+   "scene": "twist",
+   "who": "IVY",
+   "text": "Every guy took the cash. Except you.",
+   "start": 19.82,
+   "end": 22.54
+  },
+  {
+   "scene": "twist",
+   "who": "IVY",
+   "text": "So here's the 50,000. Doubled.",
+   "start": 22.72,
+   "end": 24.74
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Wait. Do I still get the number?",
+   "start": 24.92,
+   "end": 27.64
+  }
+ ]
+}
