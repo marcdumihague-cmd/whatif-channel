@@ -58,12 +58,14 @@ import { Short as Oops, DURATION as OOPS_DURATION } from "./oo/Short";
 import { Short as ClockShort, DURATION as CLOCK_DURATION } from "./cl/Short";
 import { Short as DadShort, DURATION as DAD_DURATION } from "./dd/Short";
 import { Short as StealShort, DURATION as STEAL_DURATION } from "./st/Short";
+import { Short as CarShort, DURATION as CAR_DURATION } from "./ca/Short";
 import { Short as Mall1Short, DURATION as ML_DURATION, Avatar as LockedAvatar } from "./ml/Short";
 import { Short as Hundred2Short, DURATION as H2_DURATION } from "./h2/Short";
 import { Short as Hundred3Short, DURATION as H3_DURATION } from "./h3/Short";
 import { Short as Hundred4Short, DURATION as H4_DURATION } from "./h4/Short";
 import { Short as Hundred5Short, DURATION as H5_DURATION } from "./h5/Short";
 import { Short as Hundred6Short, DURATION as H6_DURATION } from "./h6/Short";
+import { Short as Hundred7Short, DURATION as H7_DURATION } from "./h7/Short";
 import timeline from "../public/test-scene/timeline.json";
 
 export const FPS = 30;
@@ -145,12 +147,14 @@ export const Root = () => (
     <Composition id="Clock" component={ClockShort} durationInFrames={Math.ceil(CLOCK_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Dad" component={DadShort} durationInFrames={Math.ceil(DAD_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Steal" component={StealShort} durationInFrames={Math.ceil(STEAL_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Car" component={CarShort} durationInFrames={Math.ceil(CAR_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Mall1" component={Mall1Short} durationInFrames={Math.ceil(ML_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred2" component={Hundred2Short} durationInFrames={Math.ceil(H2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred3" component={Hundred3Short} durationInFrames={Math.ceil(H3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred4" component={Hundred4Short} durationInFrames={Math.ceil(H4_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred5" component={Hundred5Short} durationInFrames={Math.ceil(H5_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred6" component={Hundred6Short} durationInFrames={Math.ceil(H6_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Hundred7" component={Hundred7Short} durationInFrames={Math.ceil(H7_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Still id="LockedAvatar" component={LockedAvatar} width={1080} height={1080} />
   </>
 );
