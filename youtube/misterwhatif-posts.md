@@ -33,3 +33,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-10 | hundred6 stats @3 h | 2,221 views / 1,604 reach / 29.0 s (59%) / 46 likes / 6 comments / 1 save; vote so far B 13 / A 4 (+ typed B 2, A 1); followers 21 |
 | 2026-12-11 | hundred7 | 18031117301921875 | https://www.instagram.com/reel/Dg0zu99NJ5Z/ |
 | 2026-12-11 | hundred7 stats @3 h | 240 views / 186 reach / 16.5 s (35%) / 5 likes / 3 comments; hundred6 @38 h 2,721 views / 2,001 reach; followers 23 |
+| 2026-12-12 | hundred8 | 17920567029548926 | https://www.instagram.com/reel/Dg2yxlgByaR/ |
