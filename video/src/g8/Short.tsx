@@ -33,7 +33,7 @@ const TV: React.FC<{ t: number; y?: number }> = ({ t, y = 430 }) => (
   </g>
 );
 
-const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I BOUGHT THE", "WHOLE RESTAURANT"], alt = false) => {
+const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I BOUGHT A WHOLE", "RESTAURANT"], alt = false) => {
 const { S, F, say } = lines(TL, lp);
 // GHOST's bank: $90,012 -> $12 during line 0; -$299,988 when the debt lands (line 9)
 const bank = (t: number) => t < S(9) + 0.6 ? 90012 - Math.round(90000 * ease(t, S(0) + 0.6, S(0) + 2.4)) : 12 - 300000;
@@ -137,7 +137,7 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
         <Person x={880} y={985} look={ME} mood="shocked" t={t} p={pose("phone", { turn: 0.4 })} seed={1} face={<Mask />} />
       </Bedroom>
     </VFrame>
-    <Vote t={t} at={S(10) + 0.2} a={alt ? ["GHOST'S RESTAURANT", "live every night"] : ["OPEN GHOST'S", "live every night"]} b={alt ? ["SELL JACE HALF", "the debt comes too"] : ["SELL JACE HALF", "debt included"]} top={360} />
+    <Vote t={t} at={S(10) + 0.2} a={alt ? ["GHOST'S RESTAURANT", "live every night"] : ["RUN IT LIVE", "every night"]} b={alt ? ["SELL JACE HALF", "the debt comes too"] : ["SELL JACE HALF", "debt included"]} top={360} />
     <Follow t={t} at={F(10, 0.55)} text={yt ? "Subscribe for Part 9" : alt ? "+ Follow · Part 9 tomorrow" : "+ Follow for Part 9"} top={690} />
   </AbsoluteFill>
 );
