@@ -22,8 +22,8 @@ const OWNER: Look = { ...extra(5), hair: "#C9C9C9", hairStyle: "slick", top: "#1
 const WAITRESS: Look = { ...extra(3), hair: "#2A1D17", hairStyle: "bob", top: "#1B1E2B", outfit: "apron", under: "#FFFFFF", skin: "#C98B62" };
 
 // the wall TV in the restaurant, showing GHOST's live (subject plane, drawn before the people)
-const TV: React.FC<{ t: number }> = ({ t }) => (
-  <g transform="translate(1010 430) scale(0.8)">
+const TV: React.FC<{ t: number; y?: number }> = ({ t, y = 430 }) => (
+  <g transform={`translate(1010 ${y}) scale(0.8)`}>
     <rect x={-200} y={-120} width={400} height={240} rx={14} fill="#0B0E1A" stroke="#3A3F52" strokeWidth={8} />
     <rect x={-186} y={-106} width={372} height={212} rx={6} fill="#2A2F55" />
     <g transform="translate(-40 10) scale(0.9)"><Mask /></g>
@@ -72,12 +72,12 @@ const Call: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 3-7: the restaurant. The waitress kicks Jace out; GHOST on the TV; Zoe: "for me?"
 const Kick: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1010, 640, 1.5), C(1010, 630, 1.6)], [S(4) - 0.1, C(1010, 660, 1.8), C(1010, 650, 1.95)], [S(5) - 0.1, C(1120, 660, 1.9), C(1120, 650, 2.05)], [S(6) - 0.1, C(1010, 460, 2.3), C(1010, 450, 2.5)], [S(7) - 0.1, C(900, 600, 1.9), C(900, 590, 2.05)]], t1);
+  const cam = cuts(t, [[0, C(1010, 640, 1.5), C(1010, 630, 1.6)], [S(4) - 0.1, C(1010, 660, 1.8), C(1010, 650, 1.95)], [S(5) - 0.1, C(1120, 660, 1.9), C(1120, 650, 2.05)], [S(6) - 0.1, C(1010, 320, 2.5), C(1010, 310, 2.7)], [S(7) - 0.1, C(900, 600, 1.9), C(900, 590, 2.05)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
         <Restaurant t={t}>
-          <TV t={t} />
+          <TV t={t} y={t > S(6) - 0.1 && t < S(7) - 0.1 ? 280 : 430} />
           <Chair x={820} y={1060} /><Chair x={1200} y={1060} />
           <Person x={1010} y={985} look={WAITRESS} mood="deadpan" t={t} p={pose(t >= S(4) && t < S(5) ? "point" : "stand", { turn: 0.3 })} {...say(t, "WAITRESS")} seed={14} />
           <Person x={820} y={1060} look={ZOE} mood={t < S(6) ? "shocked" : "love"} t={t} p={pose("sit", { turn: 0.4 })} {...say(t, "ZOE")} seed={3} shadow={false} />
