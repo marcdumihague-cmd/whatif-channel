@@ -439,6 +439,18 @@ elif name == "hundred8":  # cues mirror video/src/h8/Short.tsx (B: the cash-only
     place(sfx, thump(), F(5, 0.55), 0.4)  # green
     place(sfx, es("phone/vibrate"), S(7) + 0.05, 0.25)  # the last text
     quiets = [(F(5, 0.55), E(6))]  # the music drops when it turns green
+elif name == "hundred9":  # cues mirror video/src/h9/Short.tsx (A: crash Max's party); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    tt = F(2, 0.75)
+    while tt < S(5):  # a heartbeat under the 60-second countdown, speeding up
+        place(sfx, beat_, tt, 0.3)
+        tt += max(0.45, 0.85 - 0.4 * (tt - F(2, 0.75)) / (S(5) - F(2, 0.75)))
+    for f in (0.42, 0.58, 0.74, 0.92):
+        place(sfx, es("bag/drop"), F(3, f), 0.22)  # each brick lands in Ava's bag
+    place(sfx, thump(), S(5), 0.45)  # Max on the stairs
+    place(sfx, thump() * 0.6, F(6, 0.72), 0.35)  # cops called
+    quiets = [(S(5), E(5))]
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
