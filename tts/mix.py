@@ -446,7 +446,7 @@ elif name == "hundred9":  # cues mirror video/src/h9/Short.tsx (A: crash Max's p
     while tt < S(5):  # a heartbeat under the 60-second countdown, speeding up
         place(sfx, beat_, tt, 0.3)
         tt += max(0.45, 0.85 - 0.4 * (tt - F(2, 0.75)) / (S(5) - F(2, 0.75)))
-    for f in (0.42, 0.58, 0.74, 0.92):
+    for f in (0.34, 0.51, 0.66, 0.81):
         place(sfx, es("bag/drop"), F(3, f), 0.22)  # each brick lands in Ava's bag
     place(sfx, thump(), S(5), 0.45)  # Max on the stairs
     place(sfx, thump() * 0.6, F(6, 0.72), 0.35)  # cops called

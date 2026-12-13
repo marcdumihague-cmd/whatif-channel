@@ -23,7 +23,7 @@ const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
 // the four counted steps land on the narrator's "1,000 / 2,000 / 3,000 / 3,600"
-const STEPS = () => [F(3, 0.42), F(3, 0.58), F(3, 0.74), F(3, 0.92)];
+const STEPS = () => [F(3, 0.34), F(3, 0.51), F(3, 0.66), F(3, 0.81)];
 const taken = (t: number) => STEPS().filter((s) => t >= s).length;
 const money = (t: number) => 714 + [0, 1000, 2000, 3000, 3600][taken(t)];
 const GO = () => F(2, 0.75);
@@ -35,9 +35,9 @@ const Part: React.FC = () => (
 );
 // the giant countdown: the one number that runs through the middle of the part
 const Countdown: React.FC<{ t: number }> = ({ t }) => {
-  if (t < GO() || t > E(5)) return null;
+  if (t < GO() || t > S(5) + 0.3) return null;
   const n = secs(t), frozen = t >= S(5);
-  return <div style={{ position: "absolute", top: 470, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 190, color: frozen || n <= 20 ? "#FF6B6B" : "#FFFFFF", WebkitTextStroke: "12px #0B0E1A", paintOrder: "stroke", fontVariantNumeric: "tabular-nums", transform: `scale(${1 + 0.06 * Math.max(0, 1 - ((t - GO()) % 1) * 4)})` }}>0:{String(n).padStart(2, "0")}</div>;
+  return <div style={{ position: "absolute", top: 250, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 170, color: frozen || n <= 20 ? "#FF6B6B" : "#FFFFFF", WebkitTextStroke: "12px #0B0E1A", paintOrder: "stroke", fontVariantNumeric: "tabular-nums", transform: `scale(${1 + 0.06 * Math.max(0, 1 - ((t - GO()) % 1) * 4)})` }}>0:{String(n).padStart(2, "0")}</div>;
 };
 const Live: React.FC<{ t: number }> = ({ t }) => (
   <div style={{ position: "absolute", top: 1180, left: 0, right: 0, textAlign: "center" }}>
@@ -55,7 +55,7 @@ const Brick: React.FC = () => (
 );
 // the cash guy's duffel on the couch seat: bricks on top, fewer as you take yours
 const Duffel: React.FC<{ t: number }> = ({ t }) => (
-  <g transform="translate(1210 862)">
+  <g transform="translate(1080 872) scale(0.8)">
     <rect x={-120} y={-50} width={240} height={100} rx={40} fill="#1E2233" stroke="#0B0E1A" strokeWidth={5} />
     <path d="M -60 -50 Q 0 -100 60 -50" fill="none" stroke="#0B0E1A" strokeWidth={9} />
     {Array.from({ length: 8 - taken(t) }, (_, i) => <g key={i} transform={`translate(${-75 + (i % 4) * 50} ${-58 - Math.floor(i / 4) * 30}) scale(0.62)`}><Brick /></g>)}
@@ -64,14 +64,14 @@ const Duffel: React.FC<{ t: number }> = ({ t }) => (
 );
 // stairs up to the house, right of the couch
 const Stairs: React.FC = () => (
-  <g>{Array.from({ length: 7 }, (_, i) => <rect key={i} x={1560 + i * 50} y={985 - (i + 1) * 62} width={420 - i * 50} height={62} fill={i % 2 ? "#3A2A55" : "#45336A"} stroke="#21183A" strokeWidth={3} />)}
-    <rect x={1540} y={520} width={10} height={465} fill="#21183A" /><path d="M 1545 600 L 1900 300" stroke="#21183A" strokeWidth={10} /></g>
+  <g>{Array.from({ length: 7 }, (_, i) => <rect key={i} x={1260 + i * 50} y={985 - (i + 1) * 62} width={420 - i * 50} height={62} fill={i % 2 ? "#3A2A55" : "#45336A"} stroke="#21183A" strokeWidth={3} />)}
+    <rect x={1240} y={520} width={10} height={465} fill="#21183A" /><path d="M 1245 600 L 1600 300" stroke="#21183A" strokeWidth={10} /></g>
 );
 const Room: React.FC<{ t: number; children: React.ReactNode; guy?: React.ReactNode; cheer?: boolean }> = ({ t, children, guy, cheer }) => (
-  <Basement t={t} cheer={cheer}>
+  <Basement t={t} cheer={cheer} sign={false}>
     <Stairs />
     {guy}
-    <g transform="translate(1210 985) scale(0.55) translate(-1210 -985)"><Couch x={1210} y={985} /></g>
+    <g transform="translate(1080 985) scale(0.45) translate(-1080 -985)"><Couch x={1080} y={985} /></g>
     <Duffel t={t} />
     {children}
   </Basement>
@@ -84,13 +84,14 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
-        <Room t={t} guy={<Person x={1330} y={960} look={GUY} mood="laugh" t={t} p={pose("holdUp", { turn: -0.4, aR: 70 })} flip lookX={0.7} seed={4} hold={<g transform={`rotate(${8 * Math.sin(t * 9)})`}><Brick /></g>} />}>
-          <Person x={700 + 90 * enter} y={985} look={YOU} mood="angry" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
-          <Person x={800 + 100 * enter} y={985} look={AVA} mood="angry" t={t} p={t > 0.3 ? pose("point", { turn: 0.5 }) : pose({ turn: 0.5 })} lookX={0.7} {...say(t, "AVA")} seed={3} />
+        <Room t={t} guy={<Person x={1150} y={960} look={GUY} mood="laugh" t={t} p={pose("holdUp", { turn: -0.4, aR: 70 })} flip lookX={0.7} seed={4} hold={<g transform={`rotate(${8 * Math.sin(t * 9)})`}><Brick /></g>} />}>
+          <Person x={650 + 90 * enter} y={985} look={YOU} mood="angry" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+          <Person x={740 + 100 * enter} y={985} look={AVA} mood="angry" t={t} p={t > 0.3 ? pose("point", { turn: 0.5 }) : pose({ turn: 0.5 })} lookX={0.7} {...say(t, "AVA")} seed={3} />
         </Room>
       </VFrame>
       <Part />
-      {t > 0.5 && <Label t={t} at={0.5} y={1240} text="OUR $3,600" bg="#6BFFA6" />}
+      {t < 1.2 && <Label t={t} at={0} y={1240} text="MAX'S PARTY" bg="#FF8AB0" />}
+      {t >= 1.2 && <Label t={t} at={1.2} y={1240} text="OUR $3,600" bg="#6BFFA6" />}
     </AbsoluteFill>
   );
 };
@@ -99,10 +100,10 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
   const go = Math.min(1, ease(t, F(1, 0.55), F(1, 1) + 0.3));
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cuts(t, [[0, C(1230, 700, 1.45), C(1240, 690, 1.52)]], t1)} {...grade}>
-        <Room t={t} guy={<Person x={1330 + 330 * go} y={960 + 0 * go} look={GUY} mood="smug" t={t} p={go > 0 ? pose({ turn: 0.5 }) : pose("phone", { turn: -0.4 })} flip={go <= 0} lookX={0.7} seed={4} hold={go > 0 ? undefined : <PhoneUp />} />}>
-          <Person x={790} y={985} look={YOU} mood="determined" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
-          <Person x={900} y={985} look={AVA} mood="determined" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "AVA")} seed={3} />
+      <VFrame t={t} cam={cuts(t, [[0, C(960, 700, 1.45), C(960, 690, 1.52)]], t1)} {...grade}>
+        <Room t={t} guy={<Person x={1150 + 300 * go} y={960} look={GUY} mood="smug" t={t} p={go > 0 ? pose({ turn: 0.5 }) : pose("phone", { turn: -0.4 })} flip={go <= 0} lookX={0.7} seed={4} hold={go > 0 ? undefined : <PhoneUp />} />}>
+          <Person x={780} y={985} look={YOU} mood="determined" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+          <Person x={885} y={985} look={AVA} mood="determined" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "AVA")} seed={3} />
         </Room>
       </VFrame>
       {t >= F(1, 0.3) && t < F(1, 0.6) && <Label t={t} at={F(1, 0.3)} y={1240} text="HE WORKS FOR MAX" bg="#FF8A8A" />}
@@ -112,16 +113,16 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // 2-4: Theo at the stairs, 60 seconds; you count back exactly $3,600 into Ava's bag; she zips it
 const Grab: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1450, 640, 1.9), C(1450, 635, 2.0)], [S(3) - 0.1, C(1110, 760, 1.85), C(1110, 755, 1.95)], [S(4) - 0.1, C(1050, 700, 1.55), C(1050, 695, 1.62)]], t1);
+  const cam = cuts(t, [[0, C(1240, 640, 2.2), C(1240, 635, 2.35)], [S(3) - 0.1, C(940, 630, 2.0), C(940, 625, 2.12)], [S(4) - 0.1, C(960, 700, 1.5), C(960, 695, 1.58)]], t1);
   const fly = STEPS().map((s) => Math.min(1, ease(t, s - 0.25, s)));
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
         <Room t={t}>
-          <Person x={1500} y={985} look={THEO} mood={t >= S(3) ? "nervous" : "shocked"} t={t} p={t < S(3) ? pose("point", { turn: 0.3 }) : pose({ turn: 0.6 })} flip={t < S(3)} lookX={0.7} {...say(t, "THEO")} seed={2} />
-          <Person x={930} y={985} look={AVA} mood={t >= S(4) ? "determined" : "nervous"} t={t} p={pose("holdUp", { turn: 0.5, aR: 60 })} lookX={0.7} {...say(t, "AVA")} seed={3} hold={<g transform="translate(0 6)"><rect x={-46} y={-28} width={92} height={56} rx={14} fill="#1E2233" stroke="#0B0E1A" strokeWidth={3} /><path d="M -22 -28 Q 0 -52 22 -28" fill="none" stroke="#0B0E1A" strokeWidth={6} /></g>} />
-          <Person x={1060} y={985} look={YOU} mood={t >= S(3) ? "determined" : "shocked"} t={t} p={pose("reach", { turn: 0.5, aR: 40 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
-          {fly.map((k, i) => k > 0 && k < 1 && <g key={i} transform={`translate(${1210 - 250 * k} ${800 - 120 * Math.sin(k * Math.PI)})`}><Brick /></g>)}
+          <Person x={1220} y={985} look={THEO} mood={t >= S(3) ? "nervous" : "shocked"} t={t} p={t < S(3) ? pose("point", { turn: -0.3, aR: 150 }) : pose({ turn: 0.6 })} flip={t < S(3)} lookX={0.7} {...say(t, "THEO")} seed={2} />
+          <Person x={790} y={985} look={AVA} mood={t >= S(4) ? "determined" : "nervous"} t={t} p={pose("holdUp", { turn: 0.5, aR: 60 })} lookX={0.7} {...say(t, "AVA")} seed={3} hold={<g transform="translate(0 6)"><rect x={-46} y={-28} width={92} height={56} rx={14} fill="#1E2233" stroke="#0B0E1A" strokeWidth={3} /><path d="M -22 -28 Q 0 -52 22 -28" fill="none" stroke="#0B0E1A" strokeWidth={6} /></g>} />
+          <Person x={900} y={985} look={YOU} mood={t >= S(3) ? "determined" : "shocked"} t={t} p={pose("reach", { turn: 0.5, aR: 40 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+          {fly.map((k, i) => k > 0 && k < 1 && <g key={i} transform={`translate(${1080 - 280 * k} ${830 - 120 * Math.sin(k * Math.PI)})`}><Brick /></g>)}
         </Room>
       </VFrame>
       <Countdown t={t} />
@@ -132,16 +133,16 @@ const Grab: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // 5-6: Max on the stairs, Jake filming; the live count races, the cops are called
 const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1640, 600, 1.95), C(1640, 595, 2.1)], [S(6) - 0.1, C(1260, 650, 1.35), C(1260, 645, 1.42)]], t1);
+  const cam = cuts(t, [[0, C(1170, 600, 2.2), C(1170, 595, 2.32)], [S(6) - 0.1, C(960, 650, 1.42), C(960, 645, 1.5)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...grade}>
         <Room t={t}>
-          <Person x={1760} y={985} look={JAKE} mood="laugh" t={t} p={pose("holdUp", { turn: -0.5, aR: 125 })} flip seed={21} s={0.95} hold={<g transform="translate(0 -8) rotate(18)"><PhoneUp /></g>} />
-          <Person x={1600} y={985} look={MAX} mood="laugh" t={t} p={pose("point", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MAX")} seed={5} />
-          <Person x={1420} y={985} look={THEO} mood="shocked" t={t} p={pose({ turn: -0.4 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
-          <Person x={930} y={985} look={AVA} mood="shocked" t={t} p={pose("holdUp", { turn: 0.5, aR: 60 })} lookX={0.7} {...say(t, "AVA")} seed={3} />
-          <Person x={1060} y={985} look={YOU} mood="shocked" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+          <Person x={1390} y={985} look={JAKE} mood="laugh" t={t} p={pose("holdUp", { turn: -0.5, aR: 125 })} flip seed={21} s={0.95} hold={<g transform="translate(0 -8) rotate(18)"><PhoneUp /></g>} />
+          <Person x={1250 - 50 * Math.min(1, ease(t, S(6) - 0.4, S(6)))} y={985} look={MAX} mood="laugh" t={t} p={pose("holdUp", { turn: -0.5, aR: 70 })} flip lookX={0.7} {...say(t, "MAX")} seed={5} hold={<g transform="rotate(-10) scale(1.3)"><PhoneUp /></g>} />
+          <Person x={680} y={985} look={THEO} mood="shocked" t={t} p={pose({ turn: 0.4 })} lookX={0.7} {...say(t, "THEO")} seed={2} />
+          <Person x={790} y={985} look={AVA} mood="shocked" t={t} p={pose("holdUp", { turn: 0.5, aR: 60 })} lookX={0.7} {...say(t, "AVA")} seed={3} />
+          <Person x={900} y={985} look={YOU} mood="shocked" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
         </Room>
       </VFrame>
       <Siren t={t} from={F(6, 0.7)} />
@@ -154,11 +155,12 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
 // 7: the options, sirens still washing the room
 const End: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
-    <VFrame t={t} cam={cuts(t, [[0, C(1180, 650, 1.42), C(1180, 640, 1.52)]], t1)} {...grade}>
+    <VFrame t={t} cam={cuts(t, [[0, C(960, 650, 1.42), C(960, 640, 1.52)]], t1)} {...grade}>
       <Room t={t}>
-        <Person x={1560} y={985} look={MAX} mood="smug" t={t} p={pose("hips", { turn: -0.5 })} flip lookX={0.7} seed={5} />
-        <Person x={930} y={985} look={AVA} mood="worried" t={t} p={pose("holdUp", { turn: 0.5, aR: 60 })} lookX={0.7} {...say(t, "AVA")} seed={3} />
-        <Person x={1060} y={985} look={YOU} mood="determined" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+        <Person x={1200} y={985} look={MAX} mood="smug" t={t} p={pose("hips", { turn: -0.5 })} flip lookX={0.7} seed={5} />
+        <Person x={680} y={985} look={THEO} mood="worried" t={t} p={pose({ turn: 0.4 })} lookX={0.7} {...say(t, "THEO")} seed={2} />
+        <Person x={790} y={985} look={AVA} mood="worried" t={t} p={pose("holdUp", { turn: 0.5, aR: 60 })} lookX={0.7} {...say(t, "AVA")} seed={3} />
+        <Person x={900} y={985} look={YOU} mood="determined" t={t} p={pose({ turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
       </Room>
     </VFrame>
     <Siren t={t} from={-1} />
