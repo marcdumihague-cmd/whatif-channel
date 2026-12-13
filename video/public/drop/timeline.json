@@ -1,90 +1,95 @@
 {
- "duration": 28.82,
- "estimated": true,
+ "duration": 25.413,
  "lines": [
   {
    "scene": "hook",
    "who": "NARRATOR",
    "text": "1,000,000 dollars just fell from the sky.",
+   "say": "One million dollars just fell from the sky.",
+   "hit": true,
    "start": 0.0,
-   "end": 2.72
+   "end": 2.545
   },
   {
    "scene": "hook",
    "who": "THEO",
    "text": "Bro. Grab everything!",
-   "start": 2.9,
-   "end": 4.22
+   "start": 2.725,
+   "end": 4.108
   },
   {
    "scene": "hook",
    "who": "YOU",
    "text": "Already on it!",
-   "start": 4.4,
-   "end": 5.72
+   "start": 4.288,
+   "end": 5.241
   },
   {
    "scene": "crowd",
    "who": "NARRATOR",
    "text": "Then you see her. On the ground.",
-   "start": 6.02,
-   "end": 8.74
+   "start": 5.541,
+   "end": 7.653
   },
   {
    "scene": "crowd",
    "who": "MIA",
    "text": "Help! They're stepping on my hand!",
-   "start": 8.92,
-   "end": 11.29
+   "hit": true,
+   "start": 7.833,
+   "end": 10.522
   },
   {
    "scene": "crowd",
    "who": "NARRATOR",
    "text": "You drop the bag.",
-   "start": 11.47,
-   "end": 13.15
+   "hit": true,
+   "start": 10.702,
+   "end": 11.801
   },
   {
    "scene": "crowd",
    "who": "THEO",
    "text": "Bro! Someone took your bag!",
-   "start": 13.33,
-   "end": 15.35
+   "start": 11.981,
+   "end": 13.798
   },
   {
    "scene": "twist",
    "who": "MIA",
    "text": "You let 90,000 dollars go. For me?",
-   "start": 15.65,
-   "end": 18.37
+   "say": "You let ninety thousand dollars go. For me?",
+   "start": 14.098,
+   "end": 17.367
   },
   {
    "scene": "twist",
    "who": "YOU",
    "text": "Your hand looked worse than my bank account.",
-   "start": 18.55,
-   "end": 21.62
+   "start": 17.547,
+   "end": 19.514
   },
   {
    "scene": "twist",
    "who": "MIA",
    "text": "Then take my bag.",
-   "start": 21.8,
-   "end": 23.47
+   "hit": true,
+   "start": 19.694,
+   "end": 20.861
   },
   {
    "scene": "twist",
    "who": "YOU",
    "text": "Wait. How much did you grab?",
-   "start": 23.65,
-   "end": 26.02
+   "start": 21.041,
+   "end": 22.576
   },
   {
    "scene": "twist",
    "who": "MIA",
    "text": "Enough for a second date.",
-   "start": 26.2,
-   "end": 28.22
+   "start": 22.756,
+   "end": 24.213
   }
  ]
 }

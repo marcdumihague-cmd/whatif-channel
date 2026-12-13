@@ -47,17 +47,18 @@ const Bag: React.FC<{ full?: number; c?: string }> = ({ full = 1, c = "#2B2F45" 
 
 // 0-2: the street, cash everywhere.
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(900, 520, 1.4), C(900, 510, 1.5)], [S(1) - 0.1, C(1240, 520, 2.4), C(1240, 510, 2.6)], [S(2) - 0.1, C(860, 520, 2.3), C(860, 510, 2.5)]], t1);
+  const cam = cuts(t, [[0, C(900, 520, 1.4), C(900, 510, 1.5)], [S(1) - 0.1, C(1300, 520, 2.4), C(1300, 510, 2.6)], [S(2) - 0.1, C(760, 520, 2.3), C(760, 510, 2.5)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.15)">
         <Street t={t} light="green" fg={<Rain t={t + 3} n={10} />}>
           <Rain t={t} />
-          <Person x={1100} y={960} look={EXTRA[0]} mood="laugh" t={t} p={pose("cheer", { turn: -0.5 })} flip lookX={0.7} seed={7} />
+          <Person x={560} y={960} look={EXTRA[0]} mood="laugh" t={t} p={pose("cheer", { turn: 0.5 })} lookX={0.7} seed={7} />
           <Person x={1450} y={975} look={EXTRA[1]} mood="shocked" t={t} p={pose("reach", { turn: -0.5 })} flip lookX={0.7} seed={8} />
-          <Person x={650} y={985} look={MIA} mood="laugh" t={t} p={pose("cheer", { turn: 0.5 })} lookX={0.7} seed={4} />
-          <Person x={1240} y={985} look={THEO} mood={t < S(1) ? "shocked" : "laugh"} t={t} p={pose(t < S(1) ? "cheer" : "point", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
-          <Person x={860} y={985} look={ME} mood={at<Mood>(t, [[0, "shocked"], [S(1), "laugh"], [S(2), "determined"]])} t={t} p={pose("holdUp", { turn: 0.5 })} lookX={0.7} hold={<Bag full={keys(t, [[0.3, 0], [F(2, 0.7), 1]])} />} {...say(t, "YOU")} seed={1} />
+          
+          <Person x={1300} y={985} look={THEO} mood={t < S(1) ? "shocked" : "laugh"} t={t} p={pose(t < S(1) ? "cheer" : "point", { turn: -0.5 })} flip lookX={0.7} {...say(t, "THEO")} seed={2} />
+          <Person x={1050} y={990} look={MIA} mood="laugh" t={t} p={pose("cheer", { turn: -0.5 })} flip lookX={0.7} seed={4} />
+          <Person x={760} y={985} look={ME} mood={at<Mood>(t, [[0, "shocked"], [S(1), "laugh"], [S(2), "determined"]])} t={t} p={pose("holdUp", { turn: 0.5 })} lookX={0.7} hold={<Bag full={keys(t, [[0.3, 0], [F(2, 0.7), 1]])} />} {...say(t, "YOU")} seed={1} />
         </Street>
       </VFrame>
       <HookCard t={t} l1="$1,000,000" l2="FELL FROM THE SKY" until={S(1) - 0.1} top={380} c="#6BFFA6" />
@@ -82,7 +83,7 @@ const Crowd: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1250} y={1040} look={MIA} mood={t < S(5) ? "cry" : "shocked"} t={t} p={pose("sit", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MIA")} seed={4} />
           {t >= S(6) && <Person x={thiefX} y={985} look={EXTRA[0]} mood="laugh" t={t} p={pose("holdUp", { turn: 0.5 })} lookX={0.7} hold={<Bag />} seed={7} />}
           <Person x={dropped ? 1110 : 980} y={985} look={ME} mood={at<Mood>(t, [[0, "laugh"], [S(3), "shocked"], [S(5), "determined"], [S(6), "worried"]])} t={t} p={pose(dropped ? "reach" : "holdUp", { turn: 0.5 })} lookX={0.7} hold={dropped ? undefined : <Bag />} seed={1} />
-          {dropped && t < S(6) && <g transform="translate(900 1010)"><Bag /></g>}
+          {dropped && t < S(6) && <g transform={`translate(1040 ${keys(t, [[F(5, 0.3), 640], [F(5, 0.8), 1000]])})`}><Bag /></g>}
           <Person x={640} y={985} look={THEO} mood={t >= S(6) ? "shocked" : "worried"} t={t} p={pose(t >= S(6) ? "point" : "stand", { turn: 0.5 })} lookX={0.7} {...say(t, "THEO")} seed={2} />
         </Street>
       </VFrame>
@@ -107,8 +108,8 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         </Hospital>
       </VFrame>
       {t < S(8) && <Label t={t} at={0.4} y={1300} text="HER HAND: SPRAINED" bg="#FFB3D1" />}
-      <BigWord t={t} at={F(9, 0.3)} text="HER BAG" c="#FFB3D1" top={420} size={110} />
-      <PlusMoney t={t} at={F(9, 0.6)} text="+$400,000" y={640} />
+      {t < S(10) && <BigWord t={t} at={F(9, 0.3)} text="HER BAG" c="#FFB3D1" top={420} size={110} />}
+      <PlusMoney t={t} at={F(9, 0.6)} text="+$400,000" y={1180} />
       <Vote t={t} at={F(10, 0.6)} top={420} a={["KEEP", "ALL OF IT"]} b={["SPLIT IT", "with her"]} ca="#6BFFA6" cb="#FFB3D1" />
       <Follow t={t} at={S(11)} top={670} />
     </AbsoluteFill>
