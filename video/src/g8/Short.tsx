@@ -23,7 +23,7 @@ const WAITRESS: Look = { ...extra(3), hair: "#2A1D17", hairStyle: "bob", top: "#
 
 // the wall TV in the restaurant, showing GHOST's live (subject plane, drawn before the people)
 const TV: React.FC<{ t: number }> = ({ t }) => (
-  <g transform="translate(1010 250)">
+  <g transform="translate(1010 430) scale(0.8)">
     <rect x={-200} y={-120} width={400} height={240} rx={14} fill="#0B0E1A" stroke="#3A3F52" strokeWidth={8} />
     <rect x={-186} y={-106} width={372} height={212} rx={6} fill="#2A2F55" />
     <g transform="translate(-40 10) scale(0.9)"><Mask /></g>
@@ -33,7 +33,7 @@ const TV: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 
-const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I BOUGHT A RESTAURANT", "TO KICK OUT MY BULLY"], alt = false) => {
+const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I BOUGHT THE", "WHOLE RESTAURANT"], alt = false) => {
 const { S, F, say } = lines(TL, lp);
 // GHOST's bank: $90,012 -> $12 during line 0; -$299,988 when the debt lands (line 9)
 const bank = (t: number) => t < S(9) + 0.6 ? 90012 - Math.round(90000 * ease(t, S(0) + 0.6, S(0) + 2.4)) : 12 - 300000;
@@ -59,6 +59,10 @@ const Call: React.FC<ShotProps> = ({ t, t1 }) => {
         <div style={{ fontSize: 50, fontWeight: 900, color: "#0B0E1A", marginTop: 14 }}>The whole restaurant</div>
         <div style={{ fontSize: 130, fontWeight: 900, color: "#2E9E5B" }}>$90,000</div>
         <div style={{ fontSize: 42, fontWeight: 800, color: "#6B7390" }}>cash · tonight · SOLD ✅</div>
+        <div style={{ marginTop: 16, height: 230, borderRadius: 14, background: "#2A1612", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+          <div style={{ fontSize: 64, fontWeight: 900, color: "#E8C46A", letterSpacing: 8 }}>LUMIÈRE</div>
+          <div style={{ fontSize: 40, fontWeight: 800, color: "#F2E6D0", marginTop: 8 }}>new owner: GHOST 👻</div>
+        </div>
       </PhoneCard>}
       {t >= S(2) && <BigWord t={t} at={S(2) + 0.2} text={yt ? "SOLD" : "YOU VOTED B"} c="#FFE14A" top={430} size={130} />}
       {t >= S(2) && <Label t={t} at={F(2, 0.5)} y={1250} text="GHOST · NEW OWNER" bg="#7FE3DD" />}
@@ -68,16 +72,16 @@ const Call: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 3-7: the restaurant. The waitress kicks Jace out; GHOST on the TV; Zoe: "for me?"
 const Kick: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1010, 640, 1.5), C(1010, 630, 1.6)], [S(4) - 0.1, C(1010, 560, 2.2), C(1010, 550, 2.4)], [S(5) - 0.1, C(1120, 560, 2.3), C(1120, 550, 2.5)], [S(6) - 0.1, C(1010, 300, 2.3), C(1010, 290, 2.5)], [S(7) - 0.1, C(900, 600, 1.9), C(900, 590, 2.05)]], t1);
+  const cam = cuts(t, [[0, C(1010, 640, 1.5), C(1010, 630, 1.6)], [S(4) - 0.1, C(1010, 660, 1.8), C(1010, 650, 1.95)], [S(5) - 0.1, C(1120, 660, 1.9), C(1120, 650, 2.05)], [S(6) - 0.1, C(1010, 460, 2.3), C(1010, 450, 2.5)], [S(7) - 0.1, C(900, 600, 1.9), C(900, 590, 2.05)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
         <Restaurant t={t}>
           <TV t={t} />
-          <Chair x={860} y={1060} /><Chair x={1160} y={1060} />
+          <Chair x={820} y={1060} /><Chair x={1200} y={1060} />
           <Person x={1010} y={985} look={WAITRESS} mood="deadpan" t={t} p={pose(t >= S(4) && t < S(5) ? "point" : "stand", { turn: 0.3 })} {...say(t, "WAITRESS")} seed={14} />
-          <Person x={860} y={1060} look={ZOE} mood={t < S(6) ? "shocked" : "love"} t={t} p={pose("sit", { turn: 0.4 })} {...say(t, "ZOE")} seed={3} shadow={false} />
-          <Person x={1160} y={1060} look={JACE} mood={t < S(5) ? "smug" : "angry"} t={t} p={pose("sit", { turn: -0.4 })} flip {...say(t, "JACE")} seed={9} shadow={false} />
+          <Person x={820} y={1060} look={ZOE} mood={t < S(6) ? "shocked" : "love"} t={t} p={pose("sit", { turn: 0.4 })} {...say(t, "ZOE")} seed={3} shadow={false} />
+          <Person x={1200} y={1060} look={JACE} mood={t < S(5) ? "smug" : "angry"} t={t} p={pose("sit", { turn: -0.4 })} flip {...say(t, "JACE")} seed={9} shadow={false} />
           <Table t={t} x={1010} y={1100} />
         </Restaurant>
       </VFrame>
@@ -105,10 +109,10 @@ const Debt: React.FC<ShotProps> = ({ t, t1 }) => {
         ) : (
           <Restaurant t={t}>
             <TV t={t} />
-            <Chair x={860} y={1060} /><Chair x={1160} y={1060} />
+            <Chair x={820} y={1060} /><Chair x={1200} y={1060} />
             {owner && <Person x={1180} y={985} look={OWNER} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip {...say(t, "OWNER")} seed={21} />}
-            <Person x={860} y={1060} look={ZOE} mood="love" t={t} p={pose("sit", { turn: 0.4 })} seed={3} shadow={false} />
-            {!owner && <Person x={1160 + out * 500} y={985} look={JACE} mood="angry" t={t} p={pose("stand", { turn: 0.6 })} seed={9} />}
+            <Person x={820} y={1060} look={ZOE} mood="love" t={t} p={pose("sit", { turn: 0.4 })} seed={3} shadow={false} />
+            {!owner && <Person x={1200 + out * 500} y={985} look={JACE} mood="angry" t={t} p={pose("stand", { turn: 0.6 })} seed={9} />}
             <Table t={t} x={1010} y={1100} />
           </Restaurant>
         )}
@@ -147,7 +151,7 @@ return Short;
 };
 export const Short = make(timeline as Timeline, lips, false);
 export const ShortTrial = make(timeline as Timeline, lips, false, ["I SPENT $90,000", "ON A RESTAURANT"]);
-export const ShortFollow = make(timeline as Timeline, lips, false, ["I BOUGHT IT FOR HER", "I DIDN'T READ PAGE 2"], true);
+export const ShortFollow = make(timeline as Timeline, lips, false, ["BOUGHT IT FOR HER", "NEVER READ PAGE 2"], true);
 export const DURATION = (timeline as Timeline).duration;
 export const ShortYT = make(timelineYT as Timeline, lipsYT, true);
 export const DURATION_YT = (timelineYT as Timeline).duration;

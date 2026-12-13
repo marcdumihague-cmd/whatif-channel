@@ -12,9 +12,9 @@ Vote: B "buy out the whole restaurant" won **92 to 55** (all comments on Part 7'
 - Ending 2 options + follow, 21 words.
 
 ## Trials (only the frame-1 card differs) + follower cut
-- A (`ghost8.mp4`): "I BOUGHT A RESTAURANT / TO KICK OUT MY BULLY" (I + bold thing).
+- A (`ghost8.mp4`): "I BOUGHT THE / WHOLE RESTAURANT" (I + bold thing; the longer line wrapped to 4 lines at 1080 wide).
 - B (`ghost8t.mp4`): "I SPENT $90,000 / ON A RESTAURANT" (I + $).
-- Follower (`ghost8f.mp4`): "I BOUGHT IT FOR HER / I DIDN'T READ PAGE 2", end card subs "live every night" / "the debt comes too".
+- Follower (`ghost8f.mp4`): "BOUGHT IT FOR HER / NEVER READ PAGE 2", end card subs "live every night" / "the debt comes too".
 
 ## Instagram caption
 ```
