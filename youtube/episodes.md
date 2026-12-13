@@ -98,6 +98,8 @@ The $100 series, Part 6: POSTED on IG misterwhatif12 2026-12-10 12:02 UTC (https
 
 The $100 series, Part 7: POSTED on IG misterwhatif12 2026-12-11 22:32 UTC (https://www.instagram.com/reel/Dg0zu99NJ5Z/, media 18031117301921875). `episodes/hundred7/` (0:48, `video/out/hundred7.mp4`, comp `Hundred7`), B won 15-4 (said no to $8,000): the $10,800 bill in 48 h, the street sale ($2,314), Ava's $2,000, Max's dad buys the supplier. Ends A make 1,200 rings by hand in 30 h / B cash-only guy across town. Passed the quality gate (stills of every second of the final file).
 
+The $100 series, Part 8: POSTED on IG misterwhatif12 2026-12-12 17:02 UTC (https://www.instagram.com/reel/Dg2yxlgByaR/, media 17920567029548926). `episodes/hundred8/` (0:41, `video/out/hundred8.mp4`, comp `Hundred8`), B won (thin, 2-1): the cash-only guy, 1,200 rings for $3,600 ($714 left), all fake (green in 10 s), "say hi to Max". Ends A crash Max's party / B tell all 1,700 buyers the truth live. Passed the quality gate (stills of every second of the final file).
+
 Trial long video for the user's What-If-style channel test (2026-12-04/05, session 2): `episodes/doubt/` "What If You Got $1,000 Every Time Someone Doubted You?" (comp `Doubt`, thumb `DoubtThumb`, 5:41, `video/out/doubt.mp4` + `doubt-thumb.png`). Voiced (107 lines; Whisper flagged "Asch." and "Whose child is this?": the user should listen), mixed (hf ok), sheet checked, **rendered and sent to the user 2026-12-05**. Packaging in `packaging.md`. The user uploads it and then decides: new channel or keep this one.
 
 GHOST YouTube Shorts cuts (2026-12-05): `video/out/ghost1yt.mp4` (0:49, comp `Ghost1YT`) and `ghost2yt.mp4` (0:55, `Ghost2YT`), no comment vote; rendered and sent to the user for the new GHOST YouTube channel (the user uploads).
@@ -130,3 +132,4 @@ Daily hand-off log (user rule 2026-12-10: every day at 16:00 Spain, Claude gives
 - 2026-12-12 (later): the user posted car and asked for another (they have 2 YouTube channels): got steal now. 12-13 = TikTok Part 5 + YouTube away; 12-14 = TikTok Part 6 + clock.
 - 2026-12-10 (lockedin) `steal` standalone ("Split or Steal With My Crush ($100,000)", 32 s, comp `Steal`): POSTED on lockedin 2026-12-10 12:56 UTC (https://www.instagram.com/reel/DgxNFcXOH7_/), A/B comments + a follow-reason comment posted (user to pin the follow one first).
 - 2026-12-11 (lockedin) `car` standalone ("Last Hand on the Car Wins It ($200,000)", 29 s, comp `Car`): POSTED on lockedin 2026-12-11 12:53 UTC (https://www.instagram.com/reel/DgzxgaSz2yl/), A/B comments posted. steal flat at 1,983.
+| number (lockedin standalone, "$10,000 or Her Number?") | posted 2026-12-12 ~12:55 UTC | https://www.instagram.com/reel/Dg2WIxmBHHO/ (media 18123238022095876); 29 s; she tests you, you win |

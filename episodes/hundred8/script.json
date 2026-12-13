@@ -1,0 +1,19 @@
+{
+ "title": "$100 to $10,000 by Prom (Part 8)",
+ "pace": {"gap": 0.14, "scene_gap": 0.26},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "THEO": "theo", "AVA": "roommate", "GUY": "man"},
+ "facts": [
+  {"fact": "Recap: Part 7: $10,800 bill in 48 h, the street sale ($2,314), Ava's $2,000 = $4,314; the supplier's new owner is Max's dad. Vote on Part 7 (API 2026-12-12 07:45 UTC): B 1 like + typed B 1 (@luvxviie) / A typed 1 (@xavieralvarado11134). 30 hours left at the end of Part 7.", "source": "youtube/crush-series.md (our own series)"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "AVA", "text": "Cash only. No questions. And keep the bag closed.", "hit": true},
+  {"scene": "recap", "who": "NARRATOR", "text": "You voted B: the cash-only guy. 4,314 dollars in a bag, 30 hours left.", "say": "You voted B: the cash-only guy. Four thousand three hundred and fourteen dollars in a bag, thirty hours left."},
+  {"scene": "deal", "who": "GUY", "text": "1,200 rings. 3 bucks each. 3,600, cash.", "say": "Twelve hundred rings. Three bucks each. Thirty-six hundred, cash.", "hit": true},
+  {"scene": "deal", "who": "NARRATOR", "text": "You hand it over. 714 dollars left, and 1,200 rings in the trunk.", "say": "You hand it over. Seven hundred and fourteen dollars left, and twelve hundred rings in the trunk."},
+  {"scene": "deal", "who": "THEO", "text": "Bro. We're actually gonna make it!"},
+  {"scene": "test", "who": "NARRATOR", "text": "Back home, Ava drops one in water. 10 seconds. It turns green.", "say": "Back home, Ava drops one in water. Ten seconds. It turns green.", "hit": true},
+  {"scene": "test", "who": "AVA", "text": "They're fake. All 1,200 of them.", "say": "They're fake. All twelve hundred of them."},
+  {"scene": "test", "who": "NARRATOR", "text": "His number? Disconnected. His last text: say hi to Max.", "hit": true},
+  {"scene": "end", "who": "YOU", "text": "A: crash Max's party and get our money back. B: go live and tell all 1,700 buyers the truth. Vote, and follow for Part 9.", "say": "A: crash Max's party, and get our money back. B: go live, and tell all seventeen hundred buyers the truth. Vote, and follow for Part 9!"}
+ ]
+}

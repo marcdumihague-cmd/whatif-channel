@@ -427,6 +427,18 @@ elif name == "hundred7":  # cues mirror video/src/h7/Short.tsx (B: said no, 1,20
     place(sfx, es("chips/stack", seed=7), F(5, 0.35), 0.3)  # Ava's savings
     place(sfx, es("phone/vibrate"), S(6) + 0.05, 0.25)  # the supplier's text
     quiets = [(S(7), E(7))]  # the music drops under Ava's line
+elif name == "hundred8":  # cues mirror video/src/h8/Short.tsx (B: the cash-only guy); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, thump() * 0.6, 0.2, 0.35)  # the van doors swing open
+    place(sfx, es("bag/drop"), F(3, 0.12) + 0.6, 0.3)  # the cash lands in his hand
+    place(sfx, es("plate/ceramic"), S(5) + 0.85, 0.2)  # the ring hits the glass
+    tt = S(5) + 0.9
+    while tt < F(5, 0.55):  # a soft tick under the 10-second count
+        place(sfx, click() * 0.5, tt, 0.15)
+        tt += (F(5, 0.55) - S(5) - 0.9) / 10
+    place(sfx, thump(), F(5, 0.55), 0.4)  # green
+    place(sfx, es("phone/vibrate"), S(7) + 0.05, 0.25)  # the last text
+    quiets = [(F(5, 0.55), E(6))]  # the music drops when it turns green
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
@@ -572,6 +584,12 @@ elif name == "doubt":  # cues mirror video/src/dt/Episode.tsx: a soft phone buzz
     place(sfx, es("crowd/cheer"), F(find("Then 10 more"), 0.3), 0.22)  # the ovation
     place(sfx, buzz, S(find("Ding. But not your phone")), 0.3)  # Theo's phone
     quiets = [(S(find("Asch.")) - 0.6, E(find("Asch."))), (S(find("Ding. But not your phone")) - 0.4, S(find("Ding. But not your phone")))]
+elif name == "number":  # cues mirror video/src/nm/Short.tsx; soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    for k in range(3): place(sfx, beat_, S(5) - 1.2 + k * 0.5, 0.3)  # before you choose
+    place(sfx, es("bag/drop"), F(10, 0.5), 0.25)  # the cash handed over
+    quiets = [(S(5) - 0.3, S(5) + 0.2), (S(11) - 0.2, E(11) + 0.3)]
 elif name == "car":  # cues mirror video/src/ca/Short.tsx; soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")

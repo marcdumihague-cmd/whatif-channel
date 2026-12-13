@@ -1,0 +1,78 @@
+{
+ "duration": 41.23,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "Cash only. No questions. And keep the bag closed.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.209
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You voted B: the cash-only guy. 4,314 dollars in a bag, 30 hours left.",
+   "say": "You voted B: the cash-only guy. Four thousand three hundred and fourteen dollars in a bag, thirty hours left.",
+   "start": 3.469,
+   "end": 9.804
+  },
+  {
+   "scene": "deal",
+   "who": "GUY",
+   "text": "1,200 rings. 3 bucks each. 3,600, cash.",
+   "say": "Twelve hundred rings. Three bucks each. Thirty-six hundred, cash.",
+   "hit": true,
+   "start": 10.064,
+   "end": 13.48
+  },
+  {
+   "scene": "deal",
+   "who": "NARRATOR",
+   "text": "You hand it over. 714 dollars left, and 1,200 rings in the trunk.",
+   "say": "You hand it over. Seven hundred and fourteen dollars left, and twelve hundred rings in the trunk.",
+   "start": 13.62,
+   "end": 18.434
+  },
+  {
+   "scene": "deal",
+   "who": "THEO",
+   "text": "Bro. We're actually gonna make it!",
+   "start": 18.574,
+   "end": 20.394
+  },
+  {
+   "scene": "test",
+   "who": "NARRATOR",
+   "text": "Back home, Ava drops one in water. 10 seconds. It turns green.",
+   "say": "Back home, Ava drops one in water. Ten seconds. It turns green.",
+   "hit": true,
+   "start": 20.654,
+   "end": 24.725
+  },
+  {
+   "scene": "test",
+   "who": "AVA",
+   "text": "They're fake. All 1,200 of them.",
+   "say": "They're fake. All twelve hundred of them.",
+   "start": 24.865,
+   "end": 27.051
+  },
+  {
+   "scene": "test",
+   "who": "NARRATOR",
+   "text": "His number? Disconnected. His last text: say hi to Max.",
+   "hit": true,
+   "start": 27.191,
+   "end": 32.135
+  },
+  {
+   "scene": "end",
+   "who": "YOU",
+   "text": "A: crash Max's party and get our money back. B: go live and tell all 1,700 buyers the truth. Vote, and follow for Part 9.",
+   "say": "A: crash Max's party, and get our money back. B: go live, and tell all seventeen hundred buyers the truth. Vote, and follow for Part 9!",
+   "start": 32.395,
+   "end": 40.03
+  }
+ ]
+}
