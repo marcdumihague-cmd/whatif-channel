@@ -38,6 +38,7 @@
 | car (standalone, posted 2026-12-11 12:53 UTC, 29 s) | 2 h | 1,693 | 1,137 | 14.7 s (51%) | 8 | 0 viewer; options 0 likes | 0 | 1 | 1 |
 | car | 23.6 h | 1,729 | 1,168 | 14.7 s (51%) | 9 | 2 (ours) | 0 | 1 | 1 | (+36 in 21.6 h: flat; bio now "Animated POV stories 🔒 / New parts often", the mall line removed by the user)
 | number (standalone, posted 2026-12-12 12:55 UTC Saturday, 29 s, she tests you and you win) | 2 h | 258 | 170 | 17.8 s (61%) | 2 | 0 viewer; options 0 likes | 0 | 0 | 1 | stalled after the first batch despite the best watch share yet
+| number | 23.6 h | 259 | 171 | 17.7 s (61%) | 2 | 2 (ours) | 0 | 0 | 1 | (flat since 2 h. Weekend check: fake broke out on a Saturday (2026-12-05, 1,553), choice stalled on a Sunday: the day alone does not explain it)
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but

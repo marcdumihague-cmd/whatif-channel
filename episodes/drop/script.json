@@ -1,0 +1,20 @@
+{
+ "title": "$1,000,000 Fell From the Sky (I Dropped My Bag for My Crush)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "MIA": "lily", "THEO": "theo"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "NARRATOR", "text": "1,000,000 dollars just fell from the sky.", "say": "One million dollars just fell from the sky.", "hit": true},
+  {"scene": "hook", "who": "THEO", "text": "Bro. Grab everything!"},
+  {"scene": "hook", "who": "YOU", "text": "Already on it!"},
+  {"scene": "crowd", "who": "NARRATOR", "text": "Then you see her. On the ground."},
+  {"scene": "crowd", "who": "MIA", "text": "Help! They're stepping on my hand!", "hit": true},
+  {"scene": "crowd", "who": "NARRATOR", "text": "You drop the bag.", "hit": true},
+  {"scene": "crowd", "who": "THEO", "text": "Bro! Someone took your bag!"},
+  {"scene": "twist", "who": "MIA", "text": "You let 90,000 dollars go. For me?", "say": "You let ninety thousand dollars go. For me?"},
+  {"scene": "twist", "who": "YOU", "text": "Your hand looked worse than my bank account."},
+  {"scene": "twist", "who": "MIA", "text": "Then take my bag.", "hit": true},
+  {"scene": "twist", "who": "YOU", "text": "Wait. How much did you grab?"},
+  {"scene": "twist", "who": "MIA", "text": "Enough for a second date."}
+ ]
+}
