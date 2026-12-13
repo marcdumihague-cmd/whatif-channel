@@ -18,7 +18,7 @@ import { Bedroom, T, PhoneUp } from "../tw/sets";
 import { ME, ZOE, JACE, Mask } from "../gh/Short";
 
 // a fancy restaurant at night: dark wood, gold lamps, window onto the city, a candle-lit table for 2 (subject plane)
-const Restaurant: React.FC<{ t: number; children?: React.ReactNode; fg?: React.ReactNode }> = ({ t, children, fg }) => (
+export const Restaurant: React.FC<{ t: number; children?: React.ReactNode; fg?: React.ReactNode }> = ({ t, children, fg }) => (
   <>
     <Layer d={0.6} blur={1.8}>
       <Grad id="resW" x={-200} y={0} w={2320} h={1000} from="#2A1612" to="#4A2A20" />
@@ -38,7 +38,7 @@ const Restaurant: React.FC<{ t: number; children?: React.ReactNode; fg?: React.R
   </>
 );
 // the table in front of the sitter: white cloth, candle, two glasses, a phone; draw it after the people
-const Table: React.FC<{ t: number; x: number; y: number }> = ({ t, x, y }) => (
+export const Table: React.FC<{ t: number; x: number; y: number }> = ({ t, x, y }) => (
   <g>
     <rect x={x - 230} y={y - 150} width={460} height={34} rx={10} fill="#FBFAF5" />
     <path d={`M ${x - 230} ${y - 120} L ${x + 230} ${y - 120} L ${x + 250} ${y + 20} L ${x - 250} ${y + 20} Z`} fill="#F1EEE4" />
@@ -47,13 +47,13 @@ const Table: React.FC<{ t: number; x: number; y: number }> = ({ t, x, y }) => (
     {[-140, 140].map((d) => <g key={d}><path d={`M ${x + d - 22} ${y - 230} L ${x + d + 22} ${y - 230} L ${x + d + 10} ${y - 190} L ${x + d - 10} ${y - 190} Z`} fill="#D8E8F2" opacity={0.8} /><line x1={x + d} y1={y - 190} x2={x + d} y2={y - 152} stroke="#D8E8F2" strokeWidth={5} /></g>)}
   </g>
 );
-const Chair: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+export const Chair: React.FC<{ x: number; y: number }> = ({ x, y }) => (
   <g><rect x={x - 70} y={y - 330} width={140} height={260} rx={30} fill="#6A1E2A" stroke="#3A0E14" strokeWidth={6} /><rect x={x - 90} y={y - 90} width={180} height={40} rx={12} fill="#7A2632" /></g>
 );
 
 // the live stream's chat: messages scroll up (screen space)
 const CHAT = ["LMAOOO 💀", "respect fr", "W GHOST", "bro is broke 😭", "IRS got him", "honesty 🙌", "we got you", "sending $$$", "goat behavior", "realest youtuber"];
-const Chat: React.FC<{ t: number; at: number }> = ({ t, at }) => {
+export const Chat: React.FC<{ t: number; at: number }> = ({ t, at }) => {
   if (t < at) return null;
   const n = Math.min(CHAT.length, Math.floor((t - at) * 3) + 1);
   return (
@@ -63,7 +63,7 @@ const Chat: React.FC<{ t: number; at: number }> = ({ t, at }) => {
   );
 };
 // LIVE badge + viewer count (screen space)
-const Live: React.FC<{ t: number }> = ({ t }) => (
+export const Live: React.FC<{ t: number }> = ({ t }) => (
   <div style={{ position: "absolute", top: 300, right: 50, display: "flex", gap: 14, fontFamily: font, zIndex: 2 }}>
     <div style={{ padding: "8px 22px", borderRadius: 12, background: "#E53935", color: "#FFF", fontSize: 50, fontWeight: 900, opacity: 0.75 + 0.25 * Math.sin(t * 6) }}>● LIVE</div>
     <div style={{ padding: "8px 22px", borderRadius: 12, background: "rgba(11,14,26,0.8)", color: "#FFF", fontSize: 50, fontWeight: 900 }}>👁 5.2M</div>
