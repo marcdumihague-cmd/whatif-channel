@@ -23,7 +23,7 @@ Caption (3 hashtags, user rule 2026-12-12):
 > Follow so you don't miss Part 11 🔥
 > #animation #crush #storytime
 
-Vote comments (two separate comments, posted right after; check first that none exist):
+Vote comments (two separate comments; POSTED 2026-12-14 15:01 UTC, media 18645254320021461):
 - `A = let her go, fix it tomorrow 💔`
 - `B = tell her dad the truth, live 🎥`
 
