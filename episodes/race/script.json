@@ -1,0 +1,20 @@
+{
+ "title": "My Crush Gave Us $1,000 Each. Most Money by Friday Gets the Date",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "MIA": "lily", "THEO": "theo"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "MIA", "text": "1,000 dollars each. Most money by Friday gets a date.", "say": "One thousand dollars each. Most money by Friday gets a date.", "hit": true},
+  {"scene": "race", "who": "THEO", "text": "Easy. All of it on crypto."},
+  {"scene": "race", "who": "YOU", "text": "4 tickets. Her favorite band.", "say": "Four tickets. Her favorite band."},
+  {"scene": "race", "who": "NARRATOR", "text": "Tuesday. Theo's coin doubles.", "hit": true},
+  {"scene": "race", "who": "THEO", "text": "Bro. You're at zero!"},
+  {"scene": "race", "who": "NARRATOR", "text": "Wednesday. The show sells out.", "hit": true},
+  {"scene": "race", "who": "NARRATOR", "text": "Thursday. Theo's coin crashes.", "hit": true},
+  {"scene": "race", "who": "THEO", "text": "Don't. Say. Anything."},
+  {"scene": "friday", "who": "MIA", "text": "So? Who won?"},
+  {"scene": "friday", "who": "YOU", "text": "9,000 dollars. I sold 2 tickets.", "say": "Nine thousand dollars. I sold two tickets."},
+  {"scene": "friday", "who": "MIA", "text": "And the other 2?"},
+  {"scene": "friday", "who": "YOU", "text": "Front row. Tonight. You and me."}
+ ]
+}
