@@ -26,6 +26,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 - Part 1 ends "The most liked comment decides what happens next" (no options). **From Part 2's vote on, ALL comments decide (user,
   2026-12-05):** "Comment A or B", count every A and B comment, most votes wins (not the top comment). Part 2+: "You guys voted for ___"
   early, a ~4-line catch-up over action, two tempting risky options, "Vote in the comments".
+  Since Part 9 (2026-12-14): one vote per person (two accounts posted 40 and 30 "B" comments each on Part 9).
 - Follow nudge: "+ Follow for Part N+1" pill near the end question; caption line "Follow so you don't miss Part N+1".
 - 50-65 s per part. A new place every 6-8 s.
 - After 4-6 parts: "The Full Story (All Parts)".
