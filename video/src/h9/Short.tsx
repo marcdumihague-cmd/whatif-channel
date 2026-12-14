@@ -47,10 +47,10 @@ const Live: React.FC<{ t: number }> = ({ t }) => (
   </div>
 );
 // red/blue police light washing over the room once the cops are called
-const Siren: React.FC<{ t: number; from: number }> = ({ t, from }) => t < from ? null : (
+export const Siren: React.FC<{ t: number; from: number }> = ({ t, from }) => t < from ? null : (
   <AbsoluteFill style={{ background: Math.sin(t * 9) > 0 ? "#FF2A2A" : "#2A5BFF", opacity: 0.16 * Math.min(1, (t - from) / 0.4), mixBlendMode: "screen" }} />
 );
-const Brick: React.FC = () => (
+export const Brick: React.FC = () => (
   <g><rect x={-40} y={-19} width={80} height={38} rx={5} fill="#5BBF73" stroke="#1E5A2E" strokeWidth={4} /><rect x={-9} y={-19} width={18} height={38} fill="#E9E4D8" /></g>
 );
 // the cash guy's duffel on the couch seat: bricks on top, fewer as you take yours
@@ -67,7 +67,7 @@ const Stairs: React.FC = () => (
   <g>{Array.from({ length: 7 }, (_, i) => <rect key={i} x={1260 + i * 50} y={985 - (i + 1) * 62} width={420 - i * 50} height={62} fill={i % 2 ? "#3A2A55" : "#45336A"} stroke="#21183A" strokeWidth={3} />)}
     <rect x={1240} y={520} width={10} height={465} fill="#21183A" /><path d="M 1245 600 L 1600 300" stroke="#21183A" strokeWidth={10} /></g>
 );
-const Room: React.FC<{ t: number; children: React.ReactNode; guy?: React.ReactNode; cheer?: boolean }> = ({ t, children, guy, cheer }) => (
+export const Room: React.FC<{ t: number; children: React.ReactNode; guy?: React.ReactNode; cheer?: boolean }> = ({ t, children, guy, cheer }) => (
   <Basement t={t} cheer={cheer} sign={false}>
     <Stairs />
     {guy}

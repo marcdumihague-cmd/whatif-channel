@@ -20,7 +20,7 @@ import { JAKE, Basement, Table, grade } from "../h2/Short";
 const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
-const DAD: Look = { ...PRINCIPAL, skin: "#E2A27A", hair: "#5A2A1A", hairStyle: "slick", beard: "#5A2A1A", top: "#2F3A52", under: "#E8E8F0", pants: "#2F3A52" };
+export const DAD: Look = { ...PRINCIPAL, skin: "#E2A27A", hair: "#5A2A1A", hairStyle: "slick", beard: "#5A2A1A", top: "#2F3A52", under: "#E8E8F0", pants: "#2F3A52" };
 const money = (t: number) => keys(t, [[F(1, 0.3), 100], [F(1, 0.7), 2114], [F(8, 0.2), 2114], [F(8, 0.6), 4614]]);
 const live = (t: number) => Math.round(keys(t, [[S(5), 120], [F(5, 0.8), 900], [S(6), 2400], [E(6), 9012], [E(7), 21480]]));
 const sold = (t: number) => Math.round(keys(t, [[S(7), 0], [F(7, 0.22), 10], [F(7, 0.45), 50], [F(7, 0.8), 100]]));

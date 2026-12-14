@@ -451,6 +451,14 @@ elif name == "hundred9":  # cues mirror video/src/h9/Short.tsx (A: crash Max's p
     place(sfx, thump(), S(5), 0.45)  # Max on the stairs
     place(sfx, thump() * 0.6, F(6, 0.72), 0.35)  # cops called
     quiets = [(S(5), E(5))]
+elif name == "hundred10":  # cues mirror video/src/h10/Short.tsx (B: show the cops); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, thump() * 0.6, 0.2, 0.35)  # the cops' light hits the room
+    place(sfx, es("bag/drop"), S(3) + 0.3, 0.25)  # the box opens
+    place(sfx, es("phone/vibrate"), F(3, 0.6), 0.25)  # Theo's phone, the last text
+    place(sfx, thump(), F(5, 0.55), 0.4)  # "Keep it."
+    place(sfx, thump() * 0.7, F(6, 0.6), 0.35)  # Ava's dad on the stairs
+    quiets = [(S(6), E(7))]
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
