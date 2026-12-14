@@ -51,7 +51,7 @@ const Open: React.FC<ShotProps> = ({ t, t1 }) => {
           <Chair x={760} y={1060} /><Chair x={1260} y={1060} />
           <Person x={760} y={1060} look={FANS[0]} mood="happy" t={t} p={pose("sit", { turn: 0.4 })} seed={31} shadow={false} />
           <Person x={1260} y={1060} look={FANS[1]} mood="laugh" t={t} p={pose("sit", { turn: -0.4 })} flip seed={32} shadow={false} />
-          <Person x={1010} y={985} look={ME} mood="happy" t={t} p={pose(t >= S(1) && t < S(2) ? "wave" : t >= S(2) ? "cheer" : "hips")} {...say(t, "YOU")} seed={1} face={<Mask />} />
+          <Person x={1010} y={985} look={ME} mood="happy" t={t} p={pose(t >= S(1) && t < S(2) ? "wave" : t >= S(2) ? "cheer" : t > 2.4 ? "point" : "hips")} {...say(t, "YOU")} seed={1} face={<Mask />} />
         </Restaurant>
       </VFrame>
       <Live t={t} />
@@ -65,9 +65,9 @@ const Open: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 3-4: night 1: full tables, you carry plates, the sales counter climbs to $40,000
 const Rush: React.FC<ShotProps> = ({ t, t1 }) => {
-  const walk = ease(t, S(3), S(4) + 1.5);
+  const walk = ease(t, S(3), S(4) - 0.2);
   const sales = Math.round(40000 * ease(t, S(4), S(4) + 1.2));
-  const cam = cuts(t, [[0, C(1010, 620, 1.45), C(1010, 610, 1.55)], [S(4) - 0.1, C(1010, 600, 1.75), C(1010, 590, 1.9)]], t1);
+  const cam = cuts(t, [[0, C(1010, 620, 1.45), C(1010, 610, 1.55)], [S(4) - 0.1, C(1010, 520, 1.75), C(1010, 510, 1.85)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
@@ -75,12 +75,12 @@ const Rush: React.FC<ShotProps> = ({ t, t1 }) => {
           {[700, 1320].map((x) => <g key={x}><Chair x={x - 110} y={1060} /><Chair x={x + 110} y={1060} /></g>)}
           {[[590, 2], [810, 3], [1210, 4], [1430, 5]].map(([x, k], i) => <Person key={x} x={x} y={1060} look={FANS[k]} mood={i % 2 ? "laugh" : "happy"} t={t} p={pose("sit", { turn: x < 1010 ? 0.4 : -0.4 })} flip={x > 1010} seed={40 + i} shadow={false} />)}
           <Table t={t} x={700} y={1100} /><Table t={t} x={1320} y={1100} />
-          <Person x={760 + walk * 500} y={985} look={ME} mood="happy" t={t} p={pose(t < S(4) ? "holdUp" : "cheer")} seed={1} face={<Mask />} />
+          <Person x={760 + walk * 250} y={985} look={ME} mood="happy" t={t} p={pose(t < S(4) ? "holdUp" : "cheer")} seed={1} face={<Mask />} />
         </Restaurant>
       </VFrame>
       <Live t={t} />
       {t < S(4) && <Label t={t} at={S(3) + 0.3} y={1250} text="LINE OUTSIDE · 2,000 FANS" bg="#FFE14A" />}
-      {t >= S(4) && <div style={{ position: "absolute", top: 440, left: 160, right: 160, padding: "24px 30px", borderRadius: 24, background: "rgba(11,14,26,0.88)", border: "6px solid #6BFFA6", textAlign: "center", fontFamily: font, zIndex: 2 }}>
+      {t >= S(4) && <div style={{ position: "absolute", top: 410, left: 190, right: 190, padding: "20px 30px", borderRadius: 24, background: "rgba(11,14,26,0.88)", border: "6px solid #6BFFA6", textAlign: "center", fontFamily: font, zIndex: 2 }}>
         <div style={{ fontSize: 40, fontWeight: 900, color: "#B9C0D8", letterSpacing: 3 }}>NIGHT 1 · SALES</div>
         <div style={{ fontSize: 150, fontWeight: 900, color: "#6BFFA6" }}>${sales.toLocaleString("en-US")}</div>
       </div>}
@@ -90,7 +90,7 @@ const Rush: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 5-7: Zoe stands at the long family table: "Dinner's on him!"; then the receipt
 const Zoe: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1010, 600, 1.8), C(1010, 590, 1.95)], [S(6) - 0.1, C(1010, 640, 1.45), C(1010, 630, 1.55)], [S(7) - 0.1, C(1010, 660, 1.5), C(1010, 650, 1.6)]], t1);
+  const cam = cuts(t, [[0, C(1010, 600, 1.8), C(1010, 590, 1.95)], [S(6) - 0.1, C(1010, 640, 1.45), C(1010, 630, 1.55)], [S(7) - 0.1, C(1010, 620, 1.45), C(1010, 615, 1.5)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
@@ -104,7 +104,7 @@ const Zoe: React.FC<ShotProps> = ({ t, t1 }) => {
       {t >= S(5) && t < S(6) && <Label t={t} at={S(5) + 0.2} y={1250} text="ZOE · FREE DINNER FOR EVERYONE" bg="#F7A8C8" />}
       {t >= S(6) && t < S(7) && <BigWord t={t} at={F(6, 0.55)} text="30 OF THEM" c="#F7A8C8" top={430} size={140} />}
       {t >= S(6) && t < S(7) && <Label t={t} at={S(6) + 0.2} y={1250} text="ZOE DOESN'T KNOW · $300,000 DEBT" bg="#FF8A8A" />}
-      {t >= S(7) && <Paper t={t} at={S(7) + 0.1} head="NIGHT 1 · RECEIPT" rows={[["Sales", "$40,000", "#0B0E1A"], ["You keep (5%)", "+$2,000", "#2E9E5B"], ["Zoe's family", "-$2,100", "#C8343F"], ["Tonight", "-$100", "#C8343F"]]} />}
+      {t >= S(7) && <Paper t={t} at={S(7) + 0.1} head="NIGHT 1 · RECEIPT" rows={[["Sales", "$40,000", "#0B0E1A"], ["You keep (5%)", "+$2,000", "#2E9E5B"], ["Zoe's family", "-$2,100", "#C8343F"], ["Tonight", "-$100", "#C8343F"]]} top={320} />}
     </AbsoluteFill>
   );
 };
@@ -123,7 +123,7 @@ const Jace: React.FC<ShotProps> = ({ t, t1 }) => {
         </Restaurant>
       </VFrame>
       {t < S(9) && <Label t={t} at={S(8) + 0.4} y={1250} text="JACE + HIS LAWYER" bg="#FF8A8A" />}
-      {t >= S(9) && t < S(10) && <Paper t={t} at={S(9) + 0.3} head="DEBT SOLD BY THE BANK" rows={[["Debt", "$300,000", "#0B0E1A"], ["Owed to", "JACE", "#C8343F"]]} />}
+      {t >= S(9) && t < S(10) && <Paper t={t} at={S(9) + 0.3} head="DEBT SOLD BY THE BANK" rows={[["Debt", "$300,000", "#0B0E1A"], ["Owed to", "JACE", "#C8343F"]]} top={1100} />}
       {t >= S(10) && <BigWord t={t} at={S(10) + 0.2} text="30 DAYS" c="#FF6B6B" top={430} size={170} />}
       {t >= S(10) && <Label t={t} at={F(10, 0.4)} y={1250} text="OR GHOST'S IS HIS" bg="#FF8A8A" />}
     </AbsoluteFill>
