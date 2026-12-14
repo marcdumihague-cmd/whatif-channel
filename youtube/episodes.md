@@ -131,3 +131,4 @@ Daily hand-off log (user rule 2026-12-10: every day at 16:00 Spain, Claude gives
 - 2026-12-11 (lockedin) `car` standalone ("Last Hand on the Car Wins It ($200,000)", 29 s, comp `Car`): POSTED on lockedin 2026-12-11 12:53 UTC (https://www.instagram.com/reel/DgzxgaSz2yl/), A/B comments posted. steal flat at 1,983.
 | number (lockedin standalone, "$10,000 or Her Number?") | posted 2026-12-12 ~12:55 UTC | https://www.instagram.com/reel/Dg2WIxmBHHO/ (media 18123238022095876); 29 s; she tests you, you win |
 | drop (lockedin standalone, "Money Fell From the Sky ($1,000,000)") | posted 2026-12-13 ~12:47 UTC (Sunday) | https://www.instagram.com/reel/Dg46QFIhp6G/ (media 18114572447461056); 25 s; she rewards you |
+| race (lockedin standalone, FORMAT BREAK: split screen, "Crypto vs Concert Tickets ($1,000 Each)") | posted 2026-12-14 12:20 UTC (Monday) | https://www.instagram.com/reel/Dg7cBsChK71/ (media 18100309025162058); 30 s; crush sets the test, you win |
