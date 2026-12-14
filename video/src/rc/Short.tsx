@@ -37,7 +37,7 @@ const Half: React.FC<{ top: boolean; children: React.ReactNode }> = ({ top, chil
   </div>
 );
 // the two counters, side by side, under the safe top strip
-const Duo: React.FC<{ t: number }> = ({ t }) => {
+const Duo: React.FC<{ t: number; top: number }> = ({ t, top }) => {
   const box = (name: string, v: number, mv: boolean, c: string) => (
     <div style={{ width: 400, padding: "10px 0 14px", borderRadius: 26, background: "rgba(11,14,26,0.9)", border: `6px solid ${mv ? "#FFE14A" : c}`, textAlign: "center", fontFamily: font }}>
       <div style={{ fontWeight: 900, fontSize: 34, color: c }}>{name}</div>
@@ -46,14 +46,14 @@ const Duo: React.FC<{ t: number }> = ({ t }) => {
   );
   const th = keys(t, theoK()), me = keys(t, meK());
   return (
-    <div style={{ position: "absolute", top: 150, left: 0, right: 0, display: "flex", justifyContent: "center", gap: 40 }}>
+    <div style={{ position: "absolute", top, left: 0, right: 0, display: "flex", justifyContent: "center", gap: 40 }}>
       {box("THEO", th, Math.abs(keys(t + 0.05, theoK()) - th) > 1, "#FFC27A")}
       {box("ME", me, Math.abs(keys(t + 0.05, meK()) - me) > 1, "#8FB8FF")}
     </div>
   );
 };
 const Day: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", top: 960 - 44, left: 0, right: 0, textAlign: "center" }}>
+  <div style={{ position: "absolute", top: 24, left: 0, right: 0, textAlign: "center" }}>
     <span style={{ display: "inline-block", padding: "10px 34px", borderRadius: 40, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 52, color: "#0B0E1A" }}>{text}</span>
   </div>
 );
@@ -80,7 +80,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 1-7: split screen. Theo on top (crypto at his desk), you below (tickets, then the resale crowd).
 const Race: React.FC<ShotProps> = ({ t, t1 }) => {
-  const theoCam = cuts(t, [[0, C(1010, 770, 1.4), C(1010, 760, 1.5)], [S(3) - 0.1, C(1010, 740, 1.7), C(1010, 730, 1.8)], [S(6) - 0.1, C(1010, 740, 1.7), C(1010, 730, 1.85)]], t1);
+  const theoCam = cuts(t, [[0, C(1010, 690, 1.4), C(1010, 680, 1.5)], [S(3) - 0.1, C(1010, 660, 1.6), C(1010, 650, 1.7)], [S(6) - 0.1, C(1010, 660, 1.6), C(1010, 650, 1.75)]], t1);
   const meCam = cuts(t, [[0, C(1010, 770, 1.5), C(1010, 760, 1.6)], [S(5) - 0.1, C(1100, 770, 1.4), C(1100, 760, 1.5)]], t1);
   const up = t >= F(3, 0.5) && t < F(6, 0.5), crashed = t >= F(6, 0.5), sold = t >= S(5);
   const theoMood = at<Mood>(t, [[0, "smug"], [F(3, 0.5), "laugh"], [F(6, 0.5), "shocked"], [S(7), "sad"]]);
@@ -129,7 +129,7 @@ const Friday: React.FC<ShotProps> = ({ t, t1 }) => {
         <Cafeteria t={t}>
           <Person x={1400} y={985} look={THEO} mood="sad" t={t} p={pose("slump", { turn: -0.5 })} flip lookX={0.7} seed={2} />
           <Person x={1140} y={985} look={MIA} mood={at<Mood>(t, [[0, "smug"], [S(9), "shocked"], [S(10), "smug"], [F(11, 0.4), "love"]])} t={t} p={pose(t < S(10) ? "hips" : "think", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MIA")} seed={4} />
-          <Person x={880} y={985} look={ME} mood={at<Mood>(t, [[0, "smug"], [S(11), "love"]])} t={t} p={pose(show ? "holdUp" : "stand", { turn: 0.5 })} lookX={0.7} hold={show ? <Tickets n={2} /> : undefined} {...say(t, "YOU")} seed={1} />
+          <Person x={880} y={985} look={ME} mood={at<Mood>(t, [[0, "smug"], [S(11), "love"]])} t={t} p={pose(show ? "hold" : "stand", { turn: 0.5 })} lookX={0.7} hold={show ? <Tickets n={2} /> : undefined} {...say(t, "YOU")} seed={1} />
           <LunchTable x={1010} y={1060} />
         </Cafeteria>
       </VFrame>
@@ -142,6 +142,6 @@ const Friday: React.FC<ShotProps> = ({ t, t1 }) => {
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, race: Race, friday: Friday };
 export const Short: React.FC = () => (
   <VShell titles={{ friday: "FRIDAY" }} timeline={TL} name="race" shots={shots} colors={{ YOU: "#8FB8FF", THEO: "#FFC27A", MIA: "#FFB3D1" }} bg="#1A1040"
-    hud={(t) => <><Duo t={t} />
-      <div style={{ position: "absolute", top: 100, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 700, fontSize: 28, color: "#FFFFFF", opacity: 0.55 }}>@lockedin.animatedstories</div></>} />
+    hud={(t, scene) => <><Duo t={t} top={scene === "race" ? 885 : 150} />
+      <div style={{ position: "absolute", top: scene === "race" ? 1040 : 100, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 700, fontSize: 28, color: "#FFFFFF", opacity: 0.55 }}>@lockedin.animatedstories</div></>} />
 );
