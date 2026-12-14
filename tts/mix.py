@@ -571,6 +571,18 @@ elif name in ("ghost8", "ghost8yt"):  # cues mirror video/src/g8/Short.tsx; ears
     for k in range(5):
         place(sfx, beat_, S(10) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(9) - 0.3, S(9))]
+elif name in ("ghost9", "ghost9yt"):  # cues mirror video/src/g9/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("plate/ceramic"), 0.3, 0.2)  # opening night
+    place(sfx, es("chips/stack"), S(4) + 0.3, 0.22)  # $40,000
+    place(sfx, es("plate/ceramic"), S(5) + 0.2, 0.18)  # Zoe's family table
+    place(sfx, es("book/place"), S(7) + 0.3, 0.22)  # the receipt
+    place(sfx, es("step/floorboard"), S(8) + 0.2, 0.25)  # Jace walks in
+    place(sfx, es("book/place"), S(9) + 0.4, 0.25)  # the debt papers
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(9) - 0.3, S(9))]
 elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign

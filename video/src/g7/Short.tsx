@@ -18,7 +18,7 @@ import { Bedroom, T, PhoneUp } from "../tw/sets";
 import { ME, ZOE, JACE, Mask } from "../gh/Short";
 
 // a fancy restaurant at night: dark wood, gold lamps, window onto the city, a candle-lit table for 2 (subject plane)
-export const Restaurant: React.FC<{ t: number; children?: React.ReactNode; fg?: React.ReactNode }> = ({ t, children, fg }) => (
+export const Restaurant: React.FC<{ t: number; children?: React.ReactNode; fg?: React.ReactNode; name?: string }> = ({ t, children, fg, name = "LUMIÈRE" }) => (
   <>
     <Layer d={0.6} blur={1.8}>
       <Grad id="resW" x={-200} y={0} w={2320} h={1000} from="#2A1612" to="#4A2A20" />
@@ -27,7 +27,7 @@ export const Restaurant: React.FC<{ t: number; children?: React.ReactNode; fg?: 
       <g transform="translate(640 90)"><rect width={640} height={290} rx={12} fill="#1B1210" /><Grad id="resWin" x={14} y={14} w={612} h={262} from="#0F1A3A" to="#2A3466" rx={6} />
         {Array.from({ length: 14 }, (_, k) => <rect key={k} x={30 + k * 42} y={150 + (k % 4) * 22} width={30} height={130 - (k % 4) * 22} fill="#151C38" />)}
         {Array.from({ length: 22 }, (_, k) => <circle key={k} cx={40 + (k * 61) % 580} cy={170 + (k * 37) % 90} r={4} fill="#FFD98A" opacity={0.6 + 0.4 * Math.sin(t * 2 + k)} />)}</g>
-      <g transform="translate(960 40)"><T x={0} y={0} s={40} w={900} c="#E8C46A" ls={8}>LUMIÈRE</T></g>
+      <g transform="translate(960 40)"><T x={0} y={0} s={40} w={900} c="#E8C46A" ls={8}>{name}</T></g>
       {[260, 1660].map((x) => <g key={x}><line x1={x} y1={0} x2={x} y2={180} stroke="#C9A24A" strokeWidth={5} /><path d={`M ${x - 60} 230 L ${x + 60} 230 L ${x + 30} 180 L ${x - 30} 180 Z`} fill="#E8C46A" /><Bloom x={x} y={240} r={280} color="#FFD27A" o={0.45} /></g>)}
     </Layer>
     <Layer>
