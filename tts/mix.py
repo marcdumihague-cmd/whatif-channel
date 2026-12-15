@@ -600,6 +600,11 @@ elif name == "doubt":  # cues mirror video/src/dt/Episode.tsx: a soft phone buzz
     place(sfx, es("crowd/cheer"), F(find("Then 10 more"), 0.3), 0.22)  # the ovation
     place(sfx, buzz, S(find("Ding. But not your phone")), 0.3)  # Theo's phone
     quiets = [(S(find("Asch.")) - 0.6, E(find("Asch."))), (S(find("Ding. But not your phone")) - 0.4, S(find("Ding. But not your phone")))]
+elif name == "prom":  # cues mirror video/src/pm/Short.tsx; soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("bag/drop"), F(5, 0.5), 0.25)  # the phones are fake
+    for k in range(3): place(sfx, es("heart/beat"), S(9) + k * 0.5, 0.3)  # who's taking me?
+    quiets = [(S(5) - 0.3, S(5) + 0.2), (S(11) - 0.2, E(11) + 0.3)]
 elif name == "race":  # cues mirror video/src/rc/Short.tsx; soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), F(6, 0.5), 0.25)  # Theo's coin crashes
