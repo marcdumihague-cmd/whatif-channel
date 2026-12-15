@@ -1,20 +1,89 @@
 {
  "title": "First to $10,000 Takes My Crush to Prom (Rich Kid vs Me)",
- "pace": {"gap": 0.18, "scene_gap": 0.3},
- "cast": {"NARRATOR": "narrator", "YOU": "kai", "MIA": "lily", "MASON": "rich3"},
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "kai",
+  "MIA": "lily",
+  "MASON": "rich3"
+ },
  "facts": [],
  "lines": [
-  {"scene": "hook", "who": "MIA", "text": "First to 10,000 dollars takes me to prom.", "say": "First to ten thousand dollars takes me to prom.", "hit": true},
-  {"scene": "race", "who": "MASON", "text": "My dad just sent me 5,000.", "say": "My dad just sent me five thousand."},
-  {"scene": "race", "who": "YOU", "text": "I have 50 dollars. And a lawn mower.", "say": "I have fifty dollars. And a lawn mower."},
-  {"scene": "race", "who": "NARRATOR", "text": "Day 2. Mason buys 40 phones to flip.", "say": "Day two. Mason buys forty phones to flip.", "hit": true},
-  {"scene": "race", "who": "NARRATOR", "text": "You mow 12 lawns.", "say": "You mow twelve lawns."},
-  {"scene": "race", "who": "NARRATOR", "text": "Day 5. Mason's phones are fake.", "say": "Day five. Mason's phones are fake.", "hit": true},
-  {"scene": "race", "who": "MASON", "text": "My dad's gonna kill me."},
-  {"scene": "race", "who": "NARRATOR", "text": "Day 6. Your mowing video hits 4 million views.", "say": "Day six. Your mowing video hits four million views.", "hit": true},
-  {"scene": "race", "who": "NARRATOR", "text": "A mower brand pays you 10,000 dollars.", "say": "A mower brand pays you ten thousand dollars.", "hit": true},
-  {"scene": "prom", "who": "MIA", "text": "So? Who's taking me?"},
-  {"scene": "prom", "who": "YOU", "text": "The mower guy."},
-  {"scene": "prom", "who": "MIA", "text": "Then pick me up. On the mower."}
+  {
+   "scene": "hook",
+   "who": "MIA",
+   "text": "First to 10,000 dollars takes me to prom.",
+   "say": "First to ten thousand dollars takes me to prom.",
+   "hit": true
+  },
+  {
+   "scene": "race",
+   "who": "MASON",
+   "text": "My dad just sent me 5,000.",
+   "say": "My dad just sent me five thousand."
+  },
+  {
+   "scene": "race",
+   "who": "YOU",
+   "text": "I have 50 dollars. And a lawn mower.",
+   "say": "I have fifty dollars. And a lawn mower."
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Day 2. Mason buys 40 phones to flip.",
+   "say": "Day two. Mason buys forty phones to flip.",
+   "hit": true
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Meanwhile, you cut 12 lawns.",
+   "say": "Meanwhile, you cut twelve lawns."
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Day 5. Mason's phones are fake.",
+   "say": "Day five. Mason's phones are fake.",
+   "hit": true
+  },
+  {
+   "scene": "race",
+   "who": "MASON",
+   "text": "My dad's gonna kill me."
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Day 6. Your mowing video hits 4 million views.",
+   "say": "Day six. Your mowing video hits four million views.",
+   "hit": true
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "A mower brand pays you 10,000 dollars.",
+   "say": "A mower brand pays you ten thousand dollars.",
+   "hit": true
+  },
+  {
+   "scene": "prom",
+   "who": "MIA",
+   "text": "So? Who's taking me?"
+  },
+  {
+   "scene": "prom",
+   "who": "YOU",
+   "text": "The mower guy."
+  },
+  {
+   "scene": "prom",
+   "who": "MIA",
+   "text": "Then pick me up. On the mower."
+  }
  ]
 }

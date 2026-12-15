@@ -41,25 +41,24 @@ const Boxes: React.FC<{ fake: boolean }> = ({ fake }) => (
 );
 const Grass: React.FC = () => <rect x={-200} y={975} width={2320} height={140} fill="#5FBF6A" />;
 
-const Half: React.FC<{ top: boolean; children: React.ReactNode }> = ({ top, children }) => (
+const Half: React.FC<{ top: boolean; shift?: number; children: React.ReactNode }> = ({ top, shift = 480, children }) => (
   <div style={{ position: "absolute", left: 0, top: top ? 0 : 960, width: 1080, height: 960, overflow: "hidden" }}>
-    <div style={{ position: "absolute", left: 0, top: -480, width: 1080, height: 1920 }}>{children}</div>
+    <div style={{ position: "absolute", left: 0, top: -shift, width: 1080, height: 1920 }}>{children}</div>
   </div>
 );
-const Duo: React.FC<{ t: number; top: number }> = ({ t, top }) => {
-  const box = (name: string, v: number, mv: boolean, c: string) => (
-    <div style={{ width: 400, padding: "10px 0 14px", borderRadius: 26, background: "rgba(11,14,26,0.9)", border: `6px solid ${mv ? "#FFE14A" : c}`, textAlign: "center", fontFamily: font }}>
-      <div style={{ fontWeight: 900, fontSize: 34, color: c }}>{name}</div>
-      <div style={{ fontWeight: 900, fontSize: 76, color: "#FFFFFF" }}>${Math.round(v).toLocaleString("en-US")}</div>
+// the two counters: side by side at the top (hook, prom), or one per half on the left edge (race: no face covered)
+const Duo: React.FC<{ t: number; split: boolean }> = ({ t, split }) => {
+  const box = (name: string, v: number, mv: boolean, c: string, pos: React.CSSProperties) => (
+    <div style={{ position: "absolute", ...pos, width: split ? 300 : 400, padding: "8px 0 12px", borderRadius: 24, background: "rgba(11,14,26,0.9)", border: `6px solid ${mv ? "#FFE14A" : c}`, textAlign: "center", fontFamily: font }}>
+      <div style={{ fontWeight: 900, fontSize: 32, color: c }}>{name}</div>
+      <div style={{ fontWeight: 900, fontSize: split ? 62 : 76, color: "#FFFFFF" }}>${Math.round(v).toLocaleString("en-US")}</div>
     </div>
   );
   const ma = keys(t, masonK()), me = keys(t, meK());
-  return (
-    <div style={{ position: "absolute", top, left: 0, right: 0, display: "flex", justifyContent: "center", gap: 40 }}>
-      {box("MASON", ma, Math.abs(keys(t + 0.05, masonK()) - ma) > 1, "#FFE14A")}
-      {box("ME", me, Math.abs(keys(t + 0.05, meK()) - me) > 1, "#8FB8FF")}
-    </div>
-  );
+  return <>
+    {box("MASON", ma, Math.abs(keys(t + 0.05, masonK()) - ma) > 1, "#FFE14A", split ? { top: 130, left: 24 } : { top: 150, left: 120 })}
+    {box("ME", me, Math.abs(keys(t + 0.05, meK()) - me) > 1, "#8FB8FF", split ? { top: 990, left: 24 } : { top: 150, left: 560 })}
+  </>;
 };
 const Day: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", top: 24, left: 0, right: 0, textAlign: "center" }}>
@@ -88,7 +87,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
 // 1-8: split screen. Mason on top (his room, the phone boxes), you below (the lawns, then the viral video).
 const Race: React.FC<ShotProps> = ({ t, t1 }) => {
   const topCam = cuts(t, [[0, C(1010, 690, 1.4), C(1010, 680, 1.5)], [S(3) - 0.1, C(1090, 690, 1.4), C(1090, 680, 1.5)], [S(5) - 0.1, C(1090, 660, 1.6), C(1090, 650, 1.75)]], t1);
-  const meCam = cuts(t, [[0, C(1010, 770, 1.5), C(1010, 760, 1.6)], [S(4) - 0.1, C(1060, 770, 1.4), C(1060, 760, 1.5)], [S(7) - 0.1, C(1010, 770, 1.5), C(1010, 760, 1.65)]], t1);
+  const meCam = cuts(t, [[0, C(1010, 540, 1.42), C(1020, 540, 1.42)], [S(4) - 0.1, C(1130, 540, 1.42), C(1150, 540, 1.42)], [S(7) - 0.1, C(1100, 540, 1.42), C(1100, 540, 1.48)]], t1);
   const boxes = t >= F(3, 0.4), fake = t >= F(5, 0.4), mowing = t >= S(4) && t < S(7), viral = t >= S(7);
   const views = Math.round(keys(t, [[S(7), 0], [F(7, 0.9), 4000000]]));
   return (
@@ -96,16 +95,16 @@ const Race: React.FC<ShotProps> = ({ t, t1 }) => {
       <Half top>
         <VFrame t={t} cam={topCam} filter="saturate(1.05)">
           <Bedroom t={t} clock={t < S(3) ? "4:10" : t < S(5) ? "6:30" : "9:02"} day={t < S(3) ? "MON" : t < S(5) ? "TUE" : "FRI"}>
-            {boxes && <g transform="translate(1180 985)"><Boxes fake={fake} /></g>}
-            <Person x={980} y={985} look={MASON} mood={at<Mood>(t, [[0, "smug"], [S(3), "laugh"], [F(5, 0.4), "shocked"], [S(6), "cry"]])} t={t} p={pose(fake ? (t >= S(6) ? "facepalm" : "slump") : boxes ? "cheer" : "phone", { turn: 0.5 })} lookX={0.7} {...say(t, "MASON")} seed={3} />
+            {boxes && <g transform="translate(1250 985)"><Boxes fake={fake} /></g>}
+            <Person x={1100} y={985} look={MASON} mood={at<Mood>(t, [[0, "smug"], [S(3), "laugh"], [F(5, 0.4), "shocked"], [S(6), "cry"]])} t={t} p={pose(fake ? (t >= S(6) ? "facepalm" : "slump") : boxes ? "cheer" : "phone", { turn: 0.5 })} lookX={0.7} {...say(t, "MASON")} seed={3} />
           </Bedroom>
         </VFrame>
       </Half>
-      <Half top={false}>
+      <Half top={false} shift={790}>
         <VFrame t={t} cam={meCam} filter="saturate(1.1)">
           <Street t={t} light="green">
             <Grass />
-            {(mowing || viral) && <g transform={`translate(${keys(t, [[S(4), 1150], [S(7), 1250]])} 1000)`}><Mower t={t} /></g>}
+            {(mowing || viral) && <g transform={`translate(${keys(t, [[S(4), 1150], [S(7), 1250]])} 945)`}><Mower t={t} /></g>}
             <Person x={mowing ? keys(t, [[S(4), 1010], [S(7), 1110]]) : 1010} y={985} look={ME} mood={at<Mood>(t, [[0, "nervous"], [S(4), "determined"], [S(7), "shocked"], [F(8, 0.6), "laugh"]])} t={t} p={pose(viral ? (t >= F(8, 0.6) ? "cheer" : "phone") : mowing ? "reach" : "shrug", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
           </Street>
         </VFrame>
@@ -114,30 +113,29 @@ const Race: React.FC<ShotProps> = ({ t, t1 }) => {
       <Day text={t < S(3) ? "DAY 1" : t < S(5) ? "DAY 2" : t < S(7) ? "DAY 5" : "DAY 6"} />
       {boxes && !fake && <Label t={t} at={F(3, 0.5)} y={620} text="40 PHONES TO FLIP" bg="#FFFFFF" />}
       {fake && t < S(7) && <Label t={t} at={F(5, 0.5)} y={620} text="ALL FAKE" bg="#FF8A8A" />}
-      {mowing && <Label t={t} at={F(4, 0.2)} y={1700} text="12 LAWNS × $50" bg="#6BFFA6" />}
-      {viral && <div style={{ position: "absolute", top: 1180, left: 0, right: 0, textAlign: "center" }}>
+      {mowing && <Label t={t} at={F(4, 0.2)} y={1720} text="12 LAWNS CUT" bg="#6BFFA6" />}
+      {viral && t < S(8) && <div style={{ position: "absolute", top: 1710, left: 0, right: 0, textAlign: "center" }}>
         <span style={{ display: "inline-block", padding: "12px 30px", borderRadius: 20, background: "#0B0E1A", border: "6px solid #FF4D6D", fontFamily: font, fontWeight: 900, fontSize: 64, color: "#FFFFFF" }}>▶ {views.toLocaleString("en-US")} VIEWS</span>
       </div>}
-      {t >= S(8) && <Label t={t} at={F(8, 0.3)} y={1700} text="MOWER BRAND DEAL" bg="#FFE14A" />}
-      <PlusMoney t={t} at={F(8, 0.6)} text="+$10,000" y={1380} c="#6BFFA6" />
+      {t >= S(8) && <Label t={t} at={S(8)} y={1720} text="MOWER BRAND DEAL" bg="#FFE14A" />}
+      <PlusMoney t={t} at={F(8, 0.6)} text="+$10,000" y={1250} c="#6BFFA6" />
     </AbsoluteFill>
   );
 };
 
 // 9-11: prom night. Mia in the street lights; you on the mower; Mason in the back.
 const Prom: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1010, 520, 1.5), C(1010, 510, 1.6)], [S(10) - 0.1, C(880, 520, 2.3), C(880, 510, 2.5)], [S(11) - 0.1, C(1050, 520, 1.6), C(1050, 510, 1.75)]], t1);
+  const cam = cuts(t, [[0, C(1010, 600, 1.5), C(1010, 590, 1.6)], [S(10) - 0.1, C(880, 520, 2.3), C(880, 510, 2.5)], [S(11) - 0.1, C(1010, 620, 1.5), C(1010, 610, 1.6)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.1)" tint="#7A5BFF" tintO={0.16}>
         <Street t={t} light="green" dusk>
           <Person x={1420} y={985} look={MASON} mood="sad" t={t} p={pose("slump", { turn: -0.5 })} flip lookX={0.7} seed={3} />
           <Person x={1160} y={985} look={MIA} mood={at<Mood>(t, [[0, "smug"], [S(10), "shocked"], [S(11), "laugh"]])} t={t} p={pose(t < S(11) ? "hips" : "point", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MIA")} seed={4} />
-          <g transform="translate(860 1000)"><Mower t={t} /></g>
           <Person x={860} y={985} look={ME} mood={at<Mood>(t, [[0, "smug"], [S(11), "love"]])} t={t} p={pose("hips", { turn: 0.5 })} lookX={0.7} {...say(t, "YOU")} seed={1} />
+          <g transform="translate(900 1020) scale(1.5)"><Mower t={t} /></g>
         </Street>
       </VFrame>
-      <Label t={t} at={0.3} until={S(10)} y={1300} text="PROM NIGHT" bg="#FFB3D1" />
       {t >= S(11) && <BigWord t={t} at={F(11, 0.4)} text="ON THE MOWER" c="#FFE14A" top={420} size={110} />}
     </AbsoluteFill>
   );
@@ -146,6 +144,6 @@ const Prom: React.FC<ShotProps> = ({ t, t1 }) => {
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, race: Race, prom: Prom };
 export const Short: React.FC = () => (
   <VShell titles={{ prom: "PROM NIGHT" }} timeline={TL} name="prom" shots={shots} colors={{ YOU: "#8FB8FF", MASON: "#FFE14A", MIA: "#FFB3D1" }} bg="#1A1040"
-    hud={(t, scene) => <><Duo t={t} top={scene === "race" ? 885 : 150} />
-      <div style={{ position: "absolute", top: scene === "race" ? 1040 : 100, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 700, fontSize: 28, color: "#FFFFFF", opacity: 0.55 }}>@lockedin.animatedstories</div></>} />
+    hud={(t, scene) => <><Duo t={t} split={scene === "race"} />
+      <div style={{ position: "absolute", top: 100, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 700, fontSize: 28, color: "#FFFFFF", opacity: 0.55 }}>@lockedin.animatedstories</div></>} />
 );
