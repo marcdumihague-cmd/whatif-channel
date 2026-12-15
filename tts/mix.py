@@ -459,6 +459,16 @@ elif name == "hundred10":  # cues mirror video/src/h10/Short.tsx (B: show the co
     place(sfx, thump(), F(5, 0.55), 0.4)  # "Keep it."
     place(sfx, thump() * 0.7, F(6, 0.6), 0.35)  # Ava's dad on the stairs
     quiets = [(S(6), E(7))]
+elif name == "hundred11":  # cues mirror video/src/h11/Short.tsx (B: tell her dad the truth); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, thump() * 0.5, 0.15, 0.3)  # you step in front of her dad
+    for f in (0.5, 0.62, 0.8):  # the three tips land on the spoken numbers
+        place(sfx, es("phone/vibrate"), F(3, f) - 0.05, 0.22)
+        place(sfx, es("chips/stack"), F(3, f), 0.2)
+    place(sfx, es("crowd/cheer"), F(3, 0.55), 0.12)  # the live chat goes crazy
+    place(sfx, thump(), F(7, 0.1), 0.4)  # "10,000 by prom"
+    place(sfx, thump() * 0.7, F(7, 0.55), 0.35)  # "Ava changes schools"
+    quiets = [(S(6), E(7))]
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")

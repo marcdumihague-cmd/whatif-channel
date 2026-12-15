@@ -1,0 +1,19 @@
+{
+ "title": "$100 to $10,000 by Prom (Part 11)",
+ "pace": {"gap": 0.14, "scene_gap": 0.26},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "THEO": "theo", "AVA": "roommate", "MAX": "rich3", "DAD": "older"},
+ "facts": [
+  {"fact": "Recap: Part 10: the cops believed you (\"Kid, it's your money. Keep it.\"), $4,314; Ava's dad came down the stairs: \"Ava. In the car. Now. Or don't come home.\" Vote on Part 10 (API 2026-12-15 07:45 UTC): B 4 likes + 2 typed / A 0. B = tell her dad the truth, live.", "source": "youtube/crush-series.md (our own series)"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "AVA", "text": "Don't tell him. He'll never let me sell another ring.", "hit": true},
+  {"scene": "recap", "who": "NARRATOR", "text": "You voted B. So you tell him the truth. Live, in front of 40,000.", "say": "You voted B. So you tell him the truth. Live, in front of forty thousand."},
+  {"scene": "truth", "who": "YOU", "text": "Sir, Max sold us the fakes. Ava's real rings sold 1,700 in one day.", "say": "Sir, Max sold us the fakes. Ava's real rings sold seventeen hundred in one day."},
+  {"scene": "truth", "who": "NARRATOR", "text": "And the live goes crazy. Tips pour in. 5,000. 5,500. 5,814 dollars.", "say": "And the live goes crazy. Tips pour in. Five thousand. Fifty-five hundred. Fifty-eight hundred and fourteen dollars."},
+  {"scene": "truth", "who": "DAD", "text": "Ava made all that?"},
+  {"scene": "truth", "who": "AVA", "text": "Every ring, Dad. By hand."},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then her dad looks at you. And raises the bet.", "hit": true},
+  {"scene": "twist", "who": "DAD", "text": "10,000 by prom. Miss it, and Ava changes schools.", "say": "Ten thousand by prom. Miss it, and Ava changes schools.", "hit": true},
+  {"scene": "end", "who": "YOU", "text": "A: make 1,000 real rings by hand, with Ava, by Friday. B: sell the green ones as Max's Fake Rings, live. Vote, and follow for Part 12.", "say": "A: make a thousand real rings by hand, with Ava, by Friday. B: sell the green ones as Max's Fake Rings, live. Vote, and follow for Part 12!"}
+ ]
+}

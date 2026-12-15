@@ -72,6 +72,7 @@ import { Short as Hundred7Short, DURATION as H7_DURATION } from "./h7/Short";
 import { Short as Hundred8Short, DURATION as H8_DURATION } from "./h8/Short";
 import { Short as Hundred9Short, DURATION as H9_DURATION } from "./h9/Short";
 import { Short as Hundred10Short, DURATION as H10_DURATION } from "./h10/Short";
+import { Short as Hundred11Short, DURATION as H11_DURATION } from "./h11/Short";
 import timeline from "../public/test-scene/timeline.json";
 
 export const FPS = 30;
@@ -167,6 +168,7 @@ export const Root = () => (
     <Composition id="Hundred8" component={Hundred8Short} durationInFrames={Math.ceil(H8_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred9" component={Hundred9Short} durationInFrames={Math.ceil(H9_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred10" component={Hundred10Short} durationInFrames={Math.ceil(H10_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Hundred11" component={Hundred11Short} durationInFrames={Math.ceil(H11_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Still id="LockedAvatar" component={LockedAvatar} width={1080} height={1080} />
   </>
 );
