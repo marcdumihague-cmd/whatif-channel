@@ -12,7 +12,12 @@ No saturation run: it is a mix of familiar money formats in our own race shape, 
 vidIQ has no credits.
 
 ## Title (for TikTok/YouTube later; title.py, thumbnail words "ON THE MOWER")
-See the scores in the session log; pick "First to $10,000 Takes My Crush to Prom" (it opens on the stake).
+| Title | Score |
+|---|---|
+| First to $10,000 Takes My Crush to Prom | 100 |
+| Rich Kid vs Lawn Mower ($10,000 Race) | 94 |
+| $5,000 Head Start vs My Lawn Mower | 94 |
+Pick "First to $10,000 Takes My Crush to Prom" (it opens on the stake).
 
 ## Instagram caption
 `caption.txt`: 3 hashtags; caption.py says READY.
