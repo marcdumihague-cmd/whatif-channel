@@ -23,7 +23,7 @@ Caption (3 hashtags, user rule 2026-12-12):
 > Follow so you don't miss Part 12 🔥
 > #animation #crush #storytime
 
-Vote comments (two separate comments, posted right after; check first that none exist):
+Vote comments (two separate comments; POSTED 2026-12-15 12:02 UTC, media 18127508041908146):
 - `A = 1,000 real rings by hand, with Ava 💍`
 - `B = sell the fakes as "Max's Fake Rings" 😂`
 
