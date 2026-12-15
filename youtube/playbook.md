@@ -59,7 +59,8 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
       BROKEN once (4 of 5): `number` (2026-12-12, offer to $10,000 at 0.7 s) stalled at 258 views / 170 reach at 2 h with
       the best watch share yet (61%). The rule is needed but not enough: watch share does not decide the push.
       2026-12-14: 3 stalls in a row (number, drop, race) with 53-71% watch and a shrinking first batch (170, 127, 52 reach
-      at 2 h): when that happens, check the account's recommendation status before changing the videos.
+      at 2 h): first read again at ~24 h. `race` had 121 views at 3 h and 1,735 at 24 h (a late push), so it was not
+      the account. Rotate the layout so no look runs more than ~4 Reels in a row.
 - [ ] Every shot readable with the sound off (labels with `Label` in screen space; `Tag` only inside `VFrame`).
 - [ ] Vertical camera: wide shots keep the action between x ~650 and ~1300 (centre clamp ~1010 at z 1.5).
 - [ ] No camera shake (user 2026-12-03). No emoji in on-screen text. No 4 people lined up: reveal them.
@@ -96,8 +97,13 @@ Quality gate, every video, before ANY post (trial or main):
       line in the caption, pinned A/B comments, cover frame = crush + money/stake.
 
 ## F. Learn after every video (the loop)
-0. Series accounts post daily (user 2026-12-08). Until 2026-12-15, post the main part at the day's slot in
-   `research/posting-times-2026-12.md` and log its views at 1 h / 3 h / 12 h / 24 h in that file's table.
+0. Series accounts post daily (user 2026-12-08). **Posting time (slot test result, 2026-12-15, misterwhatif12):**
+   post the main part at **12:00-14:00 UTC**; if the part isn't through the quality gate by 14:00, post at
+   **18:00-20:00 UTC**; never between 22:00 and 09:00 UTC. Lifetime views by slot (one part each, so content is mixed
+   in): Thu 12:00 2,920 (best), Wed 19:30 2,483, Tue 18:30 2,166, Sun 08:15 1,997, Sat 17:00 1,777, Mon 15:00 1,590
+   (17 h, still growing), Fri 22:30 855 (worst, the only slot under half the others). Weak evidence: only the late-night
+   slot is clearly bad. GHOST adds its own result here (its main posts mostly went out at ~19:20 UTC). **GHOST result (2026-12-15):** the follower cut went out at 19:20-19:35 UTC on 6 of 8 days and got 2,000-3,500 views at ~11 h whatever the part; the two late ones (22:01, 22:41 UTC) were not better, and 22:41 was the weakest (1,319 at 8 h). The big numbers come from the trial reels posted at 06:30-08:00 UTC to non-followers (Part 5: 40,590 at 10.7 h; Part 8: 12,293 at 12 h; Part 10: 8,144 at 12.7 h). Keep GHOST trials at 06:30-08:00 UTC and the follower cut at ~19:30 UTC; the slot matters far less than the part (Part 9's 50 s cut lost 80% of the trial views; Part 10's 41 s cut got them back). Log every post's
+   views at 3 h / 12 h / 24 h in `research/posting-times-2026-12.md`.
 1. At ~24 h and ~72 h, get the numbers (user screenshots or the API): views, skip rate, avg watch, retention curve,
    comments, follows.
 2. Map every drop on the curve to the line and the picture on screen at that second.

@@ -1,0 +1,102 @@
+{
+ "duration": 31.181,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MIA",
+   "text": "First to 10,000 dollars takes me to prom.",
+   "say": "First to ten thousand dollars takes me to prom.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.068
+  },
+  {
+   "scene": "race",
+   "who": "MASON",
+   "text": "My dad just sent me 5,000.",
+   "say": "My dad just sent me five thousand.",
+   "start": 3.368,
+   "end": 5.928
+  },
+  {
+   "scene": "race",
+   "who": "YOU",
+   "text": "I have 50 dollars. And a lawn mower.",
+   "say": "I have fifty dollars. And a lawn mower.",
+   "start": 6.108,
+   "end": 8.79
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Day 2. Mason buys 40 phones to flip.",
+   "say": "Day two. Mason buys forty phones to flip.",
+   "hit": true,
+   "start": 8.97,
+   "end": 11.676
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Meanwhile, you cut 12 lawns.",
+   "say": "Meanwhile, you cut twelve lawns.",
+   "start": 11.856,
+   "end": 13.748
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Day 5. Mason's phones are fake.",
+   "say": "Day five. Mason's phones are fake.",
+   "hit": true,
+   "start": 13.928,
+   "end": 16.157
+  },
+  {
+   "scene": "race",
+   "who": "MASON",
+   "text": "My dad's gonna kill me.",
+   "start": 16.337,
+   "end": 17.982
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Day 6. Your mowing video hits 4 million views.",
+   "say": "Day six. Your mowing video hits four million views.",
+   "hit": true,
+   "start": 18.162,
+   "end": 21.218
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "A mower brand pays you 10,000 dollars.",
+   "say": "A mower brand pays you ten thousand dollars.",
+   "hit": true,
+   "start": 21.398,
+   "end": 24.019
+  },
+  {
+   "scene": "prom",
+   "who": "MIA",
+   "text": "So? Who's taking me?",
+   "start": 24.319,
+   "end": 27.02
+  },
+  {
+   "scene": "prom",
+   "who": "YOU",
+   "text": "The mower guy.",
+   "start": 27.2,
+   "end": 28.219
+  },
+  {
+   "scene": "prom",
+   "who": "MIA",
+   "text": "Then pick me up. On the mower.",
+   "start": 28.399,
+   "end": 29.981
+  }
+ ]
+}
