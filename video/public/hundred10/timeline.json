@@ -1,0 +1,76 @@
+{
+ "duration": 40.257,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "Show them the rings. If they believe Max, we're done.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.134
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You voted B: stay. 2 cops, 40,000 people watching, and Max says you robbed him.",
+   "say": "You voted B: stay. Two cops, forty thousand people watching, and Max says you robbed him.",
+   "start": 3.394,
+   "end": 8.188
+  },
+  {
+   "scene": "case",
+   "who": "MAX",
+   "text": "He took 3,600 dollars out of my bag. It's all on my live!",
+   "say": "He took thirty-six hundred dollars out of my bag. It's all on my live!",
+   "hit": true,
+   "start": 8.448,
+   "end": 11.949
+  },
+  {
+   "scene": "case",
+   "who": "NARRATOR",
+   "text": "So you open the box. 1,200 rings, all green. And Theo holds up the text: say hi to Max.",
+   "say": "So you open the box. Twelve hundred rings, all green. And Theo holds up the text: say hi to Max.",
+   "start": 12.089,
+   "end": 18.27
+  },
+  {
+   "scene": "case",
+   "who": "THEO",
+   "text": "Your guy sold us fakes, Max!",
+   "start": 18.41,
+   "end": 20.597
+  },
+  {
+   "scene": "case",
+   "who": "COP",
+   "text": "Kid, it's your money. Keep it.",
+   "hit": true,
+   "start": 20.737,
+   "end": 22.339
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then a man walks down the stairs. Not Max's dad. Ava's.",
+   "hit": true,
+   "start": 22.599,
+   "end": 26.304
+  },
+  {
+   "scene": "twist",
+   "who": "DAD",
+   "text": "Ava. In the car. Now. Or don't come home.",
+   "start": 26.444,
+   "end": 30.442
+  },
+  {
+   "scene": "end",
+   "who": "YOU",
+   "text": "A: let her go, and fix it tomorrow. B: tell her dad the truth, live, in front of 40,000. Vote, and follow for Part 11.",
+   "say": "A: let her go, and fix it tomorrow. B: tell her dad the truth, live, in front of forty thousand. Vote, and follow for Part 11!",
+   "start": 30.702,
+   "end": 39.057
+  }
+ ]
+}

@@ -24,7 +24,7 @@ export const JAKE: Look = { ...extra(6), tall: 1.04 };
 const money = (t: number) => keys(t, [[F(3, 0.2), 100], [F(3, 0.8), 757], [F(16, 0.1), 757], [F(16, 0.5), 1514]]);
 
 // ---------- Max's basement: string lights, a neon sign, the roulette table ----------
-export const Basement: React.FC<{ t: number; children?: React.ReactNode; cheer?: boolean; fg?: React.ReactNode }> = ({ t, children, cheer, fg }) => (
+export const Basement: React.FC<{ t: number; children?: React.ReactNode; cheer?: boolean; fg?: React.ReactNode; sign?: boolean }> = ({ t, children, cheer, fg, sign = true }) => (
   <>
     <Layer d={0.6} blur={2}>
       <Grad id="bsW" x={-200} y={0} w={2320} h={1000} from="#1E1433" to="#2E1F4A" />
@@ -32,9 +32,11 @@ export const Basement: React.FC<{ t: number; children?: React.ReactNode; cheer?:
       <path d="M -200 120 Q 360 230 960 130 T 2120 140" stroke="#3A2D55" strokeWidth={4} fill="none" />
       {Array.from({ length: 26 }, (_, i) => { const x = -180 + i * 88, y = 120 + Math.sin((i / 25) * Math.PI * 2) * 40 + 40; const on = 0.6 + 0.4 * Math.sin(t * 3 + i); return <g key={i}><circle cx={x} cy={y} r={9} fill={["#FFE14A", "#FF6B9A", "#6BFFA6", "#8FB7FF"][i % 4]} opacity={on} /><Bloom x={x} y={y} r={40} color="#FFE9B8" o={0.25 * on} /></g>; })}
       {/* neon sign */}
+      {sign && <>
       <rect x={700} y={230} width={520} height={130} rx={24} fill="#0B0E1A" />
       <T x={960} y={290} s={50} w={900} c="#FF6B9A">MAX'S</T><T x={960} y={340} s={40} w={900} c="#FFE14A" ls={4}>CASINO NIGHT</T>
       <Bloom x={960} y={300} r={340} color="#FF6B9A" o={0.35} />
+      </>}
       {/* couches and a TV */}
       <rect x={1380} y={250} width={420} height={240} rx={14} fill="#0B0E1A" /><rect x={1394} y={264} width={392} height={212} rx={8} fill="#2F5DD0" opacity={0.5 + 0.2 * Math.sin(t * 5)} />
       <Crowd t={t} n={9} x0={-120} x1={2040} y={780} s={0.62} phones={!cheer} cheer={cheer} mood={cheer ? "laugh" : "shocked"} seed={3} />

@@ -1,0 +1,96 @@
+{
+ "duration": 30.287,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MIA",
+   "text": "1,000 dollars each. Most money by Friday gets a date.",
+   "say": "One thousand dollars each. Most money by Friday gets a date.",
+   "hit": true,
+   "start": 0.0,
+   "end": 4.439
+  },
+  {
+   "scene": "race",
+   "who": "THEO",
+   "text": "Easy. All of it on crypto.",
+   "start": 4.739,
+   "end": 7.063
+  },
+  {
+   "scene": "race",
+   "who": "YOU",
+   "text": "4 tickets. Her favorite band.",
+   "say": "Four tickets. Her favorite band.",
+   "start": 7.243,
+   "end": 9.647
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Tuesday. Theo's coin doubles.",
+   "hit": true,
+   "start": 9.827,
+   "end": 12.014
+  },
+  {
+   "scene": "race",
+   "who": "THEO",
+   "text": "Bro. You're at zero!",
+   "start": 12.194,
+   "end": 13.858
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Wednesday. The show sells out.",
+   "hit": true,
+   "start": 14.038,
+   "end": 16.152
+  },
+  {
+   "scene": "race",
+   "who": "NARRATOR",
+   "text": "Thursday. Theo's coin crashes.",
+   "hit": true,
+   "start": 16.332,
+   "end": 18.232
+  },
+  {
+   "scene": "race",
+   "who": "THEO",
+   "text": "Don't. Say. Anything.",
+   "start": 18.412,
+   "end": 20.236
+  },
+  {
+   "scene": "friday",
+   "who": "MIA",
+   "text": "So? Who won?",
+   "start": 20.536,
+   "end": 22.648
+  },
+  {
+   "scene": "friday",
+   "who": "YOU",
+   "text": "9,000 dollars. I sold 2 tickets.",
+   "say": "Nine thousand dollars. I sold two tickets.",
+   "start": 22.828,
+   "end": 25.013
+  },
+  {
+   "scene": "friday",
+   "who": "MIA",
+   "text": "And the other 2?",
+   "start": 25.193,
+   "end": 26.944
+  },
+  {
+   "scene": "friday",
+   "who": "YOU",
+   "text": "Front row. Tonight. You and me.",
+   "start": 27.124,
+   "end": 29.087
+  }
+ ]
+}

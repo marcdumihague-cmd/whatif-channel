@@ -1,0 +1,19 @@
+{
+ "title": "$100 to $10,000 by Prom (Part 10)",
+ "pace": {"gap": 0.14, "scene_gap": 0.26},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "THEO": "theo", "AVA": "roommate", "MAX": "rich3", "COP": "dad", "DAD": "older"},
+ "facts": [
+  {"fact": "Recap: Part 9: at Max's party you took back exactly $3,600 from the cash guy's bag ($714 -> $4,314); Max filmed it live (40,000) and called the cops. Vote on Part 9 (API 2026-12-14 07:45 UTC): B 6 likes + 1 typed (@par.son.wong) / A 0. B = stay and show the cops the fake rings.", "source": "youtube/crush-series.md (our own series)"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "AVA", "text": "Show them the rings. If they believe Max, we're done.", "hit": true},
+  {"scene": "recap", "who": "NARRATOR", "text": "You voted B: stay. 2 cops, 40,000 people watching, and Max says you robbed him.", "say": "You voted B: stay. Two cops, forty thousand people watching, and Max says you robbed him."},
+  {"scene": "case", "who": "MAX", "text": "He took 3,600 dollars out of my bag. It's all on my live!", "say": "He took thirty-six hundred dollars out of my bag. It's all on my live!", "hit": true},
+  {"scene": "case", "who": "NARRATOR", "text": "So you open the box. 1,200 rings, all green. And Theo holds up the text: say hi to Max.", "say": "So you open the box. Twelve hundred rings, all green. And Theo holds up the text: say hi to Max."},
+  {"scene": "case", "who": "THEO", "text": "Your guy sold us fakes, Max!"},
+  {"scene": "case", "who": "COP", "text": "Kid, it's your money. Keep it.", "hit": true},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then a man walks down the stairs. Not Max's dad. Ava's.", "hit": true},
+  {"scene": "twist", "who": "DAD", "text": "Ava. In the car. Now. Or don't come home."},
+  {"scene": "end", "who": "YOU", "text": "A: let her go, and fix it tomorrow. B: tell her dad the truth, live, in front of 40,000. Vote, and follow for Part 11.", "say": "A: let her go, and fix it tomorrow. B: tell her dad the truth, live, in front of forty thousand. Vote, and follow for Part 11!"}
+ ]
+}

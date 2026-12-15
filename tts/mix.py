@@ -439,6 +439,26 @@ elif name == "hundred8":  # cues mirror video/src/h8/Short.tsx (B: the cash-only
     place(sfx, thump(), F(5, 0.55), 0.4)  # green
     place(sfx, es("phone/vibrate"), S(7) + 0.05, 0.25)  # the last text
     quiets = [(F(5, 0.55), E(6))]  # the music drops when it turns green
+elif name == "hundred9":  # cues mirror video/src/h9/Short.tsx (A: crash Max's party); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    tt = F(2, 0.75)
+    while tt < S(5):  # a heartbeat under the 60-second countdown, speeding up
+        place(sfx, beat_, tt, 0.3)
+        tt += max(0.45, 0.85 - 0.4 * (tt - F(2, 0.75)) / (S(5) - F(2, 0.75)))
+    for f in (0.34, 0.51, 0.66, 0.81):
+        place(sfx, es("bag/drop"), F(3, f), 0.22)  # each brick lands in Ava's bag
+    place(sfx, thump(), S(5), 0.45)  # Max on the stairs
+    place(sfx, thump() * 0.6, F(6, 0.72), 0.35)  # cops called
+    quiets = [(S(5), E(5))]
+elif name == "hundred10":  # cues mirror video/src/h10/Short.tsx (B: show the cops); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, thump() * 0.6, 0.2, 0.35)  # the cops' light hits the room
+    place(sfx, es("bag/drop"), S(3) + 0.3, 0.25)  # the box opens
+    place(sfx, es("phone/vibrate"), F(3, 0.6), 0.25)  # Theo's phone, the last text
+    place(sfx, thump(), F(5, 0.55), 0.4)  # "Keep it."
+    place(sfx, thump() * 0.7, F(6, 0.6), 0.35)  # Ava's dad on the stairs
+    quiets = [(S(6), E(7))]
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
@@ -607,6 +627,19 @@ elif name == "doubt":  # cues mirror video/src/dt/Episode.tsx: a soft phone buzz
     place(sfx, es("crowd/cheer"), F(find("Then 10 more"), 0.3), 0.22)  # the ovation
     place(sfx, buzz, S(find("Ding. But not your phone")), 0.3)  # Theo's phone
     quiets = [(S(find("Asch.")) - 0.6, E(find("Asch."))), (S(find("Ding. But not your phone")) - 0.4, S(find("Ding. But not your phone")))]
+elif name == "race":  # cues mirror video/src/rc/Short.tsx; soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("bag/drop"), F(6, 0.5), 0.25)  # Theo's coin crashes
+    beat_ = es("heart/beat")
+    for k in range(3): place(sfx, beat_, S(8) + k * 0.5, 0.3)  # who won?
+    quiets = [(S(6) - 0.3, S(6) + 0.2), (S(11) - 0.2, E(11) + 0.3)]
+elif name == "drop":  # cues mirror video/src/dp/Short.tsx; soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    for k in range(3): place(sfx, beat_, S(4) + k * 0.5, 0.3)  # she's on the ground
+    place(sfx, es("bag/drop"), F(5, 0.35), 0.3)  # you drop the bag
+    place(sfx, es("bag/drop"), F(9, 0.5), 0.25)  # her bag handed over
+    quiets = [(S(5) - 0.3, E(5) + 0.2), (S(11) - 0.2, E(11) + 0.3)]
 elif name == "number":  # cues mirror video/src/nm/Short.tsx; soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")

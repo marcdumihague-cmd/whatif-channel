@@ -19,7 +19,7 @@ import { Cartons } from "../h5/Short";
 const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
-const GUY: Look = { ...HOST, top: "#2A2D3C", outfit: "hoodie", hairStyle: "slick", beard: "#17131A", skin: "#D9A07A" };
+export const GUY: Look = { ...HOST, top: "#2A2D3C", outfit: "hoodie", hairStyle: "slick", beard: "#17131A", skin: "#D9A07A" };
 const night = { filter: "saturate(0.95)", tint: "#3A5FC8", tintO: 0.18 };
 const PAY = () => F(3, 0.12);
 const money = (t: number) => Math.round(4314 - 3600 * Math.min(1, ease(t, PAY(), PAY() + 0.5)));

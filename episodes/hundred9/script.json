@@ -1,0 +1,18 @@
+{
+ "title": "$100 to $10,000 by Prom (Part 9)",
+ "pace": {"gap": 0.14, "scene_gap": 0.26},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "THEO": "theo", "AVA": "roommate", "MAX": "rich3"},
+ "facts": [
+  {"fact": "Recap: Part 8: 1,200 rings from a cash-only guy for $3,600 ($4,314 -> $714), all fake; his last text 'say hi to Max'; 20 hours left. Vote on Part 8 (API 2026-12-13 07:45 UTC): A 3 likes + 1 typed (@gptx_julian) / B 2 likes. A = crash Max's party, get our money back.", "source": "youtube/crush-series.md (our own series)"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "AVA", "text": "There. On Max's couch. That guy is counting our money.", "hit": true},
+  {"scene": "recap", "who": "NARRATOR", "text": "You voted A: crash Max's party. The cash guy works for Max. And he left his bag.", "say": "You voted A: crash Max's party. The cash guy works for Max. And he just left his bag."},
+  {"scene": "grab", "who": "THEO", "text": "Max is upstairs. You've got 60 seconds. Go!", "say": "Max is upstairs. You've got sixty seconds. Go!"},
+  {"scene": "grab", "who": "NARRATOR", "text": "You count out only what's yours. 1,000. 2,000. 3,000. 3,600.", "say": "You count out only what's yours. One thousand. Two thousand. Three thousand. Thirty-six hundred.", "hit": true},
+  {"scene": "grab", "who": "AVA", "text": "Not one dollar more. Let's go."},
+  {"scene": "twist", "who": "MAX", "text": "Smile, Burger Boy. You're live.", "hit": true},
+  {"scene": "twist", "who": "NARRATOR", "text": "40,000 people just watched you take cash out of Max's bag. And he already called the cops.", "say": "Forty thousand people just watched you take cash out of Max's bag. And he already called the cops.", "hit": true},
+  {"scene": "end", "who": "YOU", "text": "A: run with the 3,600. B: stay and show the cops the fake rings. Vote, and follow for Part 10.", "say": "A: run with the thirty-six hundred. B: stay, and show the cops the fake rings. Vote, and follow for Part 10!"}
+ ]
+}
