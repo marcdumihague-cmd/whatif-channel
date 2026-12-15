@@ -57,3 +57,4 @@
 | 2026-12-14 | ghost9t-trial-b | 18113132297290865 | https://www.instagram.com/reel/Dg65ztiKOf9/ |
 | 2026-12-14 | ghost9-trial-a | 18077500034491089 | https://www.instagram.com/reel/Dg69oKpSCpS/ |
 | 2026-12-14 | ghost9-final | 18128316322728923 | https://www.instagram.com/reel/Dg8NmiuNud5/ |
+| 2026-12-15 | ghost10t-trial-b | 18154423060552511 | https://www.instagram.com/reel/Dg9a4l-AAx4/ |
