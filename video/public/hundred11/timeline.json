@@ -1,0 +1,76 @@
+{
+ "duration": 40.86,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "Don't tell him. He'll never let me sell another ring.",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.62
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You voted B. So you tell him the truth. Live, in front of 40,000.",
+   "say": "You voted B. So you tell him the truth. Live, in front of forty thousand.",
+   "start": 2.88,
+   "end": 7.022
+  },
+  {
+   "scene": "truth",
+   "who": "YOU",
+   "text": "Sir, Max sold us the fakes. Ava's real rings sold 1,700 in one day.",
+   "say": "Sir, Max sold us the fakes. Ava's real rings sold seventeen hundred in one day.",
+   "start": 7.282,
+   "end": 12.306
+  },
+  {
+   "scene": "truth",
+   "who": "NARRATOR",
+   "text": "And the live goes crazy. Tips pour in. 5,000. 5,500. 5,814 dollars.",
+   "say": "And the live goes crazy. Tips pour in. Five thousand. Fifty-five hundred. Fifty-eight hundred and fourteen dollars.",
+   "start": 12.446,
+   "end": 19.645
+  },
+  {
+   "scene": "truth",
+   "who": "DAD",
+   "text": "Ava made all that?",
+   "start": 19.785,
+   "end": 21.315
+  },
+  {
+   "scene": "truth",
+   "who": "AVA",
+   "text": "Every ring, Dad. By hand.",
+   "start": 21.455,
+   "end": 23.13
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then her dad looks at you. And raises the bet.",
+   "hit": true,
+   "start": 23.39,
+   "end": 26.081
+  },
+  {
+   "scene": "twist",
+   "who": "DAD",
+   "text": "10,000 by prom. Miss it, and Ava changes schools.",
+   "say": "Ten thousand by prom. Miss it, and Ava changes schools.",
+   "hit": true,
+   "start": 26.221,
+   "end": 30.23
+  },
+  {
+   "scene": "end",
+   "who": "YOU",
+   "text": "A: make 1,000 real rings by hand, with Ava, by Friday. B: sell the green ones as Max's Fake Rings, live. Vote, and follow for Part 12.",
+   "say": "A: make a thousand real rings by hand, with Ava, by Friday. B: sell the green ones as Max's Fake Rings, live. Vote, and follow for Part 12!",
+   "start": 30.49,
+   "end": 39.66
+  }
+ ]
+}
