@@ -603,6 +603,16 @@ elif name in ("ghost9", "ghost9yt"):  # cues mirror video/src/g9/Short.tsx; ears
     for k in range(5):
         place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(9) - 0.3, S(9))]
+elif name in ("ghost10", "ghost10yt"):  # cues mirror video/src/g10/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("book/place"), 0.3, 0.22)  # Dad's papers on the desk
+    place(sfx, es("book/place", seed=2), F(2, 0.75), 0.3)  # the VOID stamp
+    place(sfx, es("chips/stack"), S(4) + 0.3, 0.2)  # the debt drains to $0
+    place(sfx, es("step/floorboard"), S(7) - 0.1, 0.25)  # Zoe bursts in
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(8) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(5) - 0.3, S(5))]
 elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign
