@@ -55,6 +55,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 | 6 | Broke, $12; brands cancel; Jace offers $1M for GHOST; Zoe booked an $800 birthday table. A: sell GHOST to Jace / B: tell the truth on camera, tonight | **B, 37 to 2** (all comments, 2026-12-12 06:20 UTC; write-ins "break up with Zoe", "she's a gold digger") |
 | 7 | You confess live; fans send $90,000; Zoe alone at her $800 birthday table, Jace sits down and pays. A: run there, still live / B: buy out the whole restaurant | **B, 92 to 55** (all comments, 2026-12-13 06:30 UTC; write-ins "slime Jace", "leave Zoe") |
 | 8 | You buy the restaurant live, Jace kicked out, then page 2: $300,000 of debt. A: open GHOST's restaurant, live every night / B: sell Jace half, debt included | **A, 86 to 3** (all comments, 2026-12-14 06:30 UTC; ~6 more A written other ways) |
+| 9 | GHOST's opens: $40,000 night 1, Zoe's family of 30 eats free, Jace buys your debt from the bank: 30 days. A: cook-off vs Jace, winner takes all / B: call Zoe's lawyer dad | **B, 35 to 1** (one vote per person, all 3 posts, 2026-12-15 06:30 UTC; 2 spam accounts posted 70 B between them; write-ins "slime Jace", "break up with Zoe") |
 
 ## Beat map, Part 1 (stacked mini peaks; estimated times)
 0 s insult (70) · 9 s "standing right next to her" (contrast, 90) · 13 s you, masked, on camera · 17 s mom at the
