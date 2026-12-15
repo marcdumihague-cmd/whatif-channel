@@ -102,7 +102,7 @@ Quality gate, every video, before ANY post (trial or main):
    **18:00-20:00 UTC**; never between 22:00 and 09:00 UTC. Lifetime views by slot (one part each, so content is mixed
    in): Thu 12:00 2,920 (best), Wed 19:30 2,483, Tue 18:30 2,166, Sun 08:15 1,997, Sat 17:00 1,777, Mon 15:00 1,590
    (17 h, still growing), Fri 22:30 855 (worst, the only slot under half the others). Weak evidence: only the late-night
-   slot is clearly bad. GHOST adds its own result here (its main posts mostly went out at ~19:20 UTC). Log every post's
+   slot is clearly bad. GHOST adds its own result here (its main posts mostly went out at ~19:20 UTC). **GHOST result (2026-12-15):** the follower cut went out at 19:20-19:35 UTC on 6 of 8 days and got 2,000-3,500 views at ~11 h whatever the part; the two late ones (22:01, 22:41 UTC) were not better, and 22:41 was the weakest (1,319 at 8 h). The big numbers come from the trial reels posted at 06:30-08:00 UTC to non-followers (Part 5: 40,590 at 10.7 h; Part 8: 12,293 at 12 h; Part 10: 8,144 at 12.7 h). Keep GHOST trials at 06:30-08:00 UTC and the follower cut at ~19:30 UTC; the slot matters far less than the part (Part 9's 50 s cut lost 80% of the trial views; Part 10's 41 s cut got them back). Log every post's
    views at 3 h / 12 h / 24 h in `research/posting-times-2026-12.md`.
 1. At ~24 h and ~72 h, get the numbers (user screenshots or the API): views, skip rate, avg watch, retention curve,
    comments, follows.
