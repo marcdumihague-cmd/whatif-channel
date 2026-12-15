@@ -42,6 +42,8 @@
 | drop (standalone, posted 2026-12-13 12:47 UTC Sunday, 25 s, cash rains in frame 1, she rewards you) | 2 h | 181 | 127 | 13.3 s (53%) | 1 | 0 viewer; options 0 likes | 0 | 0 | 1 | stalled in the first batch
 | drop | 23.2 h | 188 | 130 | 13.4 s (53%) | 1 | 2 (ours) | 0 | 0 | 1 | (flat since 2 h)
 | race (standalone, FORMAT BREAK: split screen, no top counter/hook box/A-B boxes; posted 2026-12-14 12:20 UTC Monday, 30 s) | 2 h | 100 | 52 | 21.6 s (71%) | 1 | 0 viewer; options 0 likes | 0 | 0 | 1 | stalled; the smallest first batch yet (1 h: 48 views / 20 reach)
+| race | 3 h | 121 | 68 | 21.2 s (70%) | 1 | 0 viewer | | | 1 |
+| race | 23.7 h | 1,735 | 1,098 | 19.2 s (63%) | 13 | 3 (1 not visible via the API) | | 0 | 1 | LATE BREAKOUT: pushed between 3 h and 24 h. number (259) and drop (189) never were
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
