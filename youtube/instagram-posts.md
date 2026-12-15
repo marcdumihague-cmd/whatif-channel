@@ -20,3 +20,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 | 2026-12-12 | number | 18123238022095876 | https://www.instagram.com/reel/Dg2WIxmBHHO/ |
 | 2026-12-13 | drop | 18114572447461056 | https://www.instagram.com/reel/Dg46QFIhp6G/ |
 | 2026-12-14 | race | 18100309025162058 | https://www.instagram.com/reel/Dg7cBsChK71/ |
+| 2026-12-15 | prom | 18815901202025378 | https://www.instagram.com/reel/Dg-BPWttpAh/ |
