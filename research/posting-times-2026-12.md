@@ -65,3 +65,10 @@ are online most of the day, so the slot test (views) decides, not this curve alo
 | 2026-12-12 17:02 | Sat | misterwhatif | $100 Part 8 (van opens in frame 1, ring turns green) | main | | 556 views / 404 reach / 14.2 s avg of 41.2 s, 35% (3 h); 8 likes, 0 viewer comments, 1 save; 2.3x Part 7 at 3 h (240) but the same 35% watch | | | | | 0 | 23 -> 24 (3 h) |
 | 2026-12-13 08:15 | Sun | misterwhatif | $100 Part 9 (one setting, 0:60 countdown, Max goes live) - OFF-SLOT (the 01:00 UTC slot had passed when the daily cycle started at 07:44) | main | | 1,692 views / 1,291 reach / 15.5 s avg of 37.1 s, 42% (3 h); 20 likes, 1 viewer comment, 1 save; 1 h 1,357, 2 h 1,566 (front-loaded); 3x Part 8 at 3 h (556) | | | | | 1 | 24 -> 25 (3 h) |
 | 2026-12-14 15:00 | Mon | misterwhatif | $100 Part 10 (one question in line 1, a WHO DO 40,000 BELIEVE? meter answers it; Ava's dad twist) | main | | 395 views / 305 reach / 15.8 s avg of 40.3 s, 39% (3 h); 7 likes, 1 viewer comment, 3 saves, 0 shares; 1 h 128, 2 h 264 (stuck in the first batch, like Part 7); 0.23x Part 9 at 3 h (1,692) | | | | | 1 | 24 -> 24 (3 h) |
+
+## Result for misterwhatif12 (session 3, 2026-12-15)
+Lifetime views read 2026-12-15 07:50 UTC: Tue 12-08 18:31 Part 4 2,166 / Wed 19:31 Part 5 2,483 / Thu 12:02 Part 6 2,920
+(59% watch, the best part too) / Fri 22:32 Part 7 855 / Sat 17:02 Part 8 1,777 / Sun 08:15 Part 9 1,997 (off-slot) / Mon
+15:02 Part 10 1,590 (17 h; 395 at 3 h, so mid-afternoon starts slow and grows overnight). Decision: 12:00-14:00 UTC,
+fallback 18:00-20:00 UTC, never 22:00-09:00 UTC (written into `youtube/playbook.md` F.0). Only the late-night slot is
+clearly worse; the rest sit within noise of one part each. Re-check at 100 followers with `online_followers`.

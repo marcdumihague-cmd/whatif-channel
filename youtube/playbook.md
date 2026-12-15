@@ -96,8 +96,13 @@ Quality gate, every video, before ANY post (trial or main):
       line in the caption, pinned A/B comments, cover frame = crush + money/stake.
 
 ## F. Learn after every video (the loop)
-0. Series accounts post daily (user 2026-12-08). Until 2026-12-15, post the main part at the day's slot in
-   `research/posting-times-2026-12.md` and log its views at 1 h / 3 h / 12 h / 24 h in that file's table.
+0. Series accounts post daily (user 2026-12-08). **Posting time (slot test result, 2026-12-15, misterwhatif12):**
+   post the main part at **12:00-14:00 UTC**; if the part isn't through the quality gate by 14:00, post at
+   **18:00-20:00 UTC**; never between 22:00 and 09:00 UTC. Lifetime views by slot (one part each, so content is mixed
+   in): Thu 12:00 2,920 (best), Wed 19:30 2,483, Tue 18:30 2,166, Sun 08:15 1,997, Sat 17:00 1,777, Mon 15:00 1,590
+   (17 h, still growing), Fri 22:30 855 (worst, the only slot under half the others). Weak evidence: only the late-night
+   slot is clearly bad. GHOST adds its own result here (its main posts mostly went out at ~19:20 UTC). Log every post's
+   views at 3 h / 12 h / 24 h in `research/posting-times-2026-12.md`.
 1. At ~24 h and ~72 h, get the numbers (user screenshots or the API): views, skip rate, avg watch, retention curve,
    comments, follows.
 2. Map every drop on the curve to the line and the picture on screen at that second.
