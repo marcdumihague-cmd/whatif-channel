@@ -107,6 +107,10 @@ misterwhatif (duplicates count as unoriginal content).
 new third account**, so they can post Trial Reels. Every packaging and posting choice serves follows: a follow
 nudge in every video and caption, series parts that make people want the next one, and a steady posting rhythm.
 
+**lockedin DEADLINE (user, 2026-12-16): one lockedin Reel over 100,000 views by 2026-12-26, or the user deletes the
+channel.** Quality has gone down and recent Reels did badly. Do NOT use vidIQ credits (user, 2026-12-16). Plan and daily
+log: `research/100k-plan-2026-12-16.md`.
+
 **Money goal (set in stone, user 2026-12-04):** Instagram pays nothing per view, so the money engine is the YouTube
 Partner Program on ONE YouTube channel: every vertical part also goes up there as a Short, and after every 4-6 parts a
 long "The Full Story (All Parts)" video (8+ min) earns the long-form ads (10-30x Shorts per view). Milestones: 1,000
