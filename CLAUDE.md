@@ -110,6 +110,10 @@ nudge in every video and caption, series parts that make people want the next on
 **lockedin DEADLINE (user, 2026-12-16): one lockedin Reel over 100,000 views by 2026-12-26, or the user deletes the
 channel.** Quality has gone down and recent Reels did badly. Do NOT use vidIQ credits (user, 2026-12-16). Plan and daily
 log: `research/100k-plan-2026-12-16.md`.
+**lockedin may post series Part 1s again (user, 2026-12-16, replaces "standalones only"):** "post new Part 1's until one
+works and then keep going with that one, stop making the series that don't work." Each new premise gets a Part 1
+built on GHOST Part 1's engine (`research/ghost1-why-it-worked-2026-12-05.md`); the first one that breaks out gets Part 2,
+3...; a Part 1 that doesn't work is dropped, never continued.
 
 **Money goal (set in stone, user 2026-12-04):** Instagram pays nothing per view, so the money engine is the YouTube
 Partner Program on ONE YouTube channel: every vertical part also goes up there as a Short, and after every 4-6 parts a
