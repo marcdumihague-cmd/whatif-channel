@@ -1,0 +1,71 @@
+{
+ "duration": 37.647,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Zoe's dad erased your 300,000 dollar debt, if you dumped her. So why are you at prom with her?",
+   "hit": true,
+   "start": 0.0,
+   "end": 5.679
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys voted: take the deal. Date her in secret.",
+   "start": 5.979,
+   "end": 9.767
+  },
+  {
+   "scene": "floor",
+   "who": "NARRATOR",
+   "text": "It's a masquerade prom. 400 masks. Nobody can tell who's who.",
+   "start": 10.067,
+   "end": 15.166
+  },
+  {
+   "scene": "floor",
+   "who": "ZOE",
+   "text": "My dad thinks I came with Dev.",
+   "start": 15.346,
+   "end": 17.167
+  },
+  {
+   "scene": "floor",
+   "who": "NARRATOR",
+   "text": "She has no idea her dad wiped your debt to make you dump her.",
+   "start": 17.347,
+   "end": 20.261
+  },
+  {
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "Then the chaperone walks in. It's her dad.",
+   "start": 20.561,
+   "end": 22.968
+  },
+  {
+   "scene": "door",
+   "who": "DAD",
+   "text": "Zoe. Who's behind that mask?",
+   "hit": true,
+   "start": 23.148,
+   "end": 25.854
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "Mr. Hale! I know who it is.",
+   "hit": true,
+   "start": 26.154,
+   "end": 29.002
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: pull off your mask, right in front of him. B: grab Zoe and run. Comment A or B, and follow for Part 12.",
+   "start": 29.302,
+   "end": 36.447
+  }
+ ]
+}
