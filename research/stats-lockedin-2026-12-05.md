@@ -45,6 +45,8 @@
 | race | 3 h | 121 | 68 | 21.2 s (70%) | 1 | 0 viewer | | | 1 |
 | race | 23.7 h | 1,735 | 1,098 | 19.2 s (63%) | 13 | 3 (1 not visible via the API) | | 0 | 1 | LATE BREAKOUT: pushed between 3 h and 24 h. number (259) and drop (189) never were
 | prom (standalone, split screen #2: rich kid vs lawn mower, first to $10,000 takes Mia to prom; posted 2026-12-15 12:23 UTC Tuesday, 31 s) | 2 h | 1,805 | 1,232 | 17.4 s (56%) | 10 | 0 viewer; options 0 likes | 0 | 0 | 1 | BROKE OUT FAST: 193 views at 30 min, past race's 24 h total by 2 h. Split screen 2 for 2; still 0 follows
+| prom | 23.6 h | 1,855 | 1,260 | 17.3 s (56%) | 10 | 2 (ours) | 0 | 0 | 1 | flat: 97% of the 24 h views came in the first 2 h (race: 93% came after 3 h)
+| race | 47.7 h | 1,739 | 1,101 | 19.2 s (63%) | 13 | 3 | 0 | 0 | 1 | final (+4 on day 2)
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
