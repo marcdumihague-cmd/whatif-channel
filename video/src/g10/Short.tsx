@@ -18,7 +18,7 @@ import { T } from "../tw/sets";
 import { LawOffice } from "../me/sets";
 import { ME, ZOE, Mask } from "../gh/Short";
 
-const DAD: Look = { ...HOST, skin: "#F2C4A4", hair: "#B8A06A", glasses: true, iris: "#4F86C6" };
+export const DAD: Look = { ...HOST, skin: "#F2C4A4", hair: "#B8A06A", glasses: true, iris: "#4F86C6" };
 
 // Dad's big desk (subject plane): drawn after Dad so it hides his legs
 const BigDesk: React.FC<{ x: number }> = ({ x }) => (
