@@ -1,0 +1,25 @@
+{
+ "title": "I Secretly Won $50 Million. My Crush Has No Idea (Part 1)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "MIA": "lily", "MASON": "rich3"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "MIA", "text": "Ew. You can't even afford lunch.", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "She has no idea you won 50 million dollars last night.", "say": "She has no idea you won fifty million dollars last night.", "hit": true},
+  {"scene": "car", "who": "MASON", "text": "Mia! My dad got me a Tesla."},
+  {"scene": "car", "who": "MIA", "text": "Now that's a real man."},
+  {"scene": "car", "who": "NARRATOR", "text": "The dealership that sold it? You bought it this morning.", "hit": true},
+  {"scene": "car", "who": "YOU", "text": "Nice car, Mason. Keep it clean."},
+  {"scene": "home", "who": "MIA", "text": "Mom, what do you mean we have to leave?"},
+  {"scene": "home", "who": "NARRATOR", "text": "Her mom lost her job. They owe 9,000 dollars by Friday, or they lose the house.", "say": "Her mom lost her job. They owe nine thousand dollars by Friday, or they lose the house."},
+  {"scene": "room", "who": "NARRATOR", "text": "You earn 9,000 dollars in 2 days. Just from interest.", "say": "You earn nine thousand dollars in two days. Just from interest."},
+  {"scene": "room", "who": "YOU", "text": "Send it anonymous. She can never know."},
+  {"scene": "news", "who": "MIA", "text": "Someone saved our house! Nobody knows who!"},
+  {"scene": "news", "who": "MASON", "text": "Probably some loser."},
+  {"scene": "news", "who": "NARRATOR", "text": "Then the news says the jackpot winner goes to this school.", "hit": true},
+  {"scene": "news", "who": "MASON", "text": "Whoever it is, I'm finding him."},
+  {"scene": "news", "who": "MIA", "text": "They bought the ticket at the gas station on Elm."},
+  {"scene": "news", "who": "MIA", "text": "Wait. You go there every morning.", "hit": true},
+  {"scene": "news", "who": "NARRATOR", "text": "Do you tell her? The most liked comment decides. Follow for Part 2.", "say": "Do you tell her? The most liked comment decides. Follow for part two."}
+ ]
+}
