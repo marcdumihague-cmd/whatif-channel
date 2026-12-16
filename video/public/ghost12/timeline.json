@@ -1,0 +1,120 @@
+{
+ "duration": 61.816,
+ "lines": [
+  {
+   "scene": "unmask",
+   "who": "DAD",
+   "text": "Take off the mask, son. Right now.",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.028
+  },
+  {
+   "scene": "unmask",
+   "who": "NARRATOR",
+   "text": "If he sees your face, the deal is off. And you owe Jace 300,000 dollars again.",
+   "start": 2.208,
+   "end": 6.504
+  },
+  {
+   "scene": "unmask",
+   "who": "JACE",
+   "text": "Go on, GHOST. Show him.",
+   "start": 6.684,
+   "end": 8.869
+  },
+  {
+   "scene": "unmask",
+   "who": "NARRATOR",
+   "text": "So you don't let Jace do it. You do it yourself.",
+   "start": 9.049,
+   "end": 11.454
+  },
+  {
+   "scene": "unmask",
+   "who": "YOU",
+   "text": "It's me, sir. And I'm not leaving her.",
+   "hit": true,
+   "start": 11.634,
+   "end": 13.816
+  },
+  {
+   "scene": "fallout",
+   "who": "DAD",
+   "text": "Then the deal is off. Jace, he's all yours.",
+   "start": 14.116,
+   "end": 16.587
+  },
+  {
+   "scene": "fallout",
+   "who": "ZOE",
+   "text": "What deal? Dad... you paid him to dump me?!",
+   "start": 16.767,
+   "end": 20.114
+  },
+  {
+   "scene": "fallout",
+   "who": "NARRATOR",
+   "text": "400 masks turn around. And every phone is filming.",
+   "start": 20.294,
+   "end": 24.589
+  },
+  {
+   "scene": "viral",
+   "who": "NARRATOR",
+   "text": "By morning, the clip has 30 million views. GHOST picked her over 300,000 dollars.",
+   "start": 24.889,
+   "end": 30.347
+  },
+  {
+   "scene": "viral",
+   "who": "DEV",
+   "text": "Bro. 3 brands. 1 million dollars. For one video.",
+   "start": 30.527,
+   "end": 35.046
+  },
+  {
+   "scene": "pay",
+   "who": "NARRATOR",
+   "text": "Monday. You knock on Jace's door. And pay him. All 300,000.",
+   "start": 35.346,
+   "end": 40.229
+  },
+  {
+   "scene": "pay",
+   "who": "JACE",
+   "text": "Wait. You actually had it?",
+   "start": 40.409,
+   "end": 42.663
+  },
+  {
+   "scene": "pay",
+   "who": "NARRATOR",
+   "text": "Then a black car stops outside. Zoe's dad. With a folder.",
+   "start": 42.843,
+   "end": 46.702
+  },
+  {
+   "scene": "pay",
+   "who": "DAD",
+   "text": "Those brand deals need a lawyer. 10 percent. And dinner on Sundays.",
+   "hit": true,
+   "start": 46.882,
+   "end": 50.607
+  },
+  {
+   "scene": "end",
+   "who": "ZOE",
+   "text": "Told you, Dad. I'm marrying GHOST.",
+   "start": 50.907,
+   "end": 53.454
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "GHOST. 16. 8 million subscribers. And the girl. Would you have taken the 300,000 instead?",
+   "start": 53.634,
+   "end": 60.616
+  }
+ ]
+}

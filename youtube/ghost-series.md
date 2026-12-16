@@ -57,6 +57,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 | 8 | You buy the restaurant live, Jace kicked out, then page 2: $300,000 of debt. A: open GHOST's restaurant, live every night / B: sell Jace half, debt included | **A, 86 to 3** (all comments, 2026-12-14 06:30 UTC; ~6 more A written other ways) |
 | 9 | GHOST's opens: $40,000 night 1, Zoe's family of 30 eats free, Jace buys your debt from the bank: 30 days. A: cook-off vs Jace, winner takes all / B: call Zoe's lawyer dad | **B, 35 to 1** (one vote per person, all 3 posts, 2026-12-15 06:30 UTC; 2 spam accounts posted 70 B between them; write-ins "slime Jace", "break up with Zoe") |
 | 10 | Zoe's lawyer dad voids the $300,000 loan (you're 16), his price: break up with Zoe tonight; Zoe bursts in "GHOST is taking me to prom!". A: take the deal, date Zoe in secret / B: say no, owe Jace $300,000 | **A, 48 to 20** (one vote per person, all 3 posts, 2026-12-16 06:20 UTC; write-ins "get another lawyer" x5, "break up, she's a gold digger" x3) |
+| 11 | Masquerade prom with Zoe; the chaperone is her dad; Jace: "Mr. Hale! I know who it is." A: pull off your mask in front of him / B: grab Zoe and run | **A, 13 to 6** (one vote per person, 2026-12-16; write-in "dump Zoe, gold digger") |
 
 ## Beat map, Part 1 (stacked mini peaks; estimated times)
 0 s insult (70) · 9 s "standing right next to her" (contrast, 90) · 13 s you, masked, on camera · 17 s mom at the
@@ -79,6 +80,15 @@ turned into generic drama. From Part 5 on, every part must run on a secret the v
 Best post per part fell from 133,520 (Part 1) to 3,708 (Part 11). The user gave 10 days (to 2026-12-26) to get one video
 over 100,000 views. The account now posts brand-new Part 1s until one works (~20,000 views in 24 h with >=50% watch share),
 then continues only that series.
+
+## Part 12, the FINAL (user, 2026-12-16) and the long YouTube cut
+The user asked for a last part ending the series and a long YouTube version "edited well, not just a compilation".
+- Part 12 (`episodes/ghost12/`, comp `Ghost12`, `video/out/ghost12.mp4`, 1:02): you unmask yourself, Dad's deal is off and
+  exposed in front of 400 masks, the clip gets 30M views and $1M of brand deals, you pay Jace all $300,000, Dad becomes
+  your lawyer ("10 percent. And dinner on Sundays"), Zoe: "I'm marrying GHOST". No options. Packaging: its `packaging.md`.
+- The Full Story (`episodes/ghostfull/`, comp `GhostFull`, 16:9, 8:04): built by `episodes/ghostfull/build.py` from the
+  parts' own takes (cold open from Part 12, recaps/votes/hooks cut, 5 new narrator bridges, chapter cards); drawn by
+  `video/src/gl/Long.tsx` through `LongCtx` in `video/src/v2/vertical.tsx`. Packaging: its `packaging.md`.
 
 ## New starts
 | # | Date | Story | Hook card | Best post views (3 h / 24 h) | Watch | Verdict |

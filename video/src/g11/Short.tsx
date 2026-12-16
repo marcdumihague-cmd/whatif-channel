@@ -13,14 +13,14 @@ import lipsYT from "../../public/ghost11yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, extra, font, Layer, Grad, Dust, Bloom } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { TopCounter, BigWord, HookCard, Follow, Label, Vote } from "../v2/shortkit";
 import { T } from "../tw/sets";
 import { ME, ZOE, JACE } from "../gh/Short";
 import { DAD } from "../g10/Short";
 
 // a masquerade eye mask in head space, with holes so the eyes still act (dy lifts it onto the forehead)
-const EyeMask: React.FC<{ c: string; dy?: number }> = ({ c, dy = 0 }) => (
+export const EyeMask: React.FC<{ c: string; dy?: number }> = ({ c, dy = 0 }) => (
   <g transform={`translate(0 ${dy})`}>
     <path fillRule="evenodd" fill={c} stroke="#0B0E1A" strokeWidth={4}
       d="M -78 -20 Q -40 -44 0 -24 Q 40 -44 78 -20 Q 74 18 40 20 Q 14 20 0 6 Q -14 20 -40 20 Q -74 18 -78 -20 Z M -31 -27 a 19 22 0 1 0 0.1 0 Z M 31 -27 a 19 22 0 1 0 0.1 0 Z" />
@@ -31,7 +31,7 @@ const MASKS = ["#7C5CD6", "#2FA39B", "#E9C46A", "#D8607A", "#3F7FB8", "#C8343F"]
 
 // the gym on prom night: purple walls, a MASQUERADE banner, string lights, a spinning disco ball, an EXIT door, and
 // masked couples swaying in the back plane
-const Prom: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => (
+export const Prom: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => (
   <>
     <Layer d={0.6} blur={1.6}>
       <Grad id="gymW" x={-200} y={0} w={2320} h={1000} from="#2A1846" to="#4A2A6E" />
@@ -71,7 +71,7 @@ const { S, F, say } = lines(TL, lp);
 // the debt: drains to $0 over line 0 (the deal), comes back while Dad asks who's behind the mask (line 6)
 const debt = (t: number) => t < S(6) ? 300088 * (1 - ease(t, 0.3, F(0, 0.45))) : 300088 * ease(t, S(6) + 0.2, F(6, 0.95));
 const moving = (t: number) => (t > 0.3 && t < F(0, 0.45)) || (t > S(6) + 0.2 && t < F(6, 0.95));
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) - 0.1 ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => React.useContext(LongCtx).on || t > S(1) - 0.1 ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 11</div>
 );
 const sway = (t: number) => Math.sin(t * 1.4) * 10;

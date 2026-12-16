@@ -635,6 +635,36 @@ elif name in ("ghost11", "ghost11yt"):  # cues mirror video/src/g11/Short.tsx; e
     for k in range(5):
         place(sfx, beat_, S(8) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(6) - 0.3, S(6))]
+elif name == "ghostfull":  # the long cut: each part's own effects (its sfx.wav stem, `mix.py <part> --stem`), laid where
+    # video/src/gl/Long.tsx shows that part's picture (each line owns half the pause on either side), + a swoosh per chapter
+    stems = {}
+    for j, l in enumerate(L):
+        part, base = (l["src"][0], l["src"][2]) if "src" in l else l["vis"]
+        if part not in stems:
+            stems[part] = sf.read(ROOT / "video/public" / ("ghost12" if part == 12 else f"ghost{part}yt") / "sfx.wav", dtype="float32")[0]
+        a = 0 if j == 0 else (E(j - 1) + S(j)) / 2
+        b = n / SR if j == len(L) - 1 else (E(j) + S(j + 1)) / 2
+        src0 = int(max(0, base + a - S(j)) * SR)
+        seg = stems[part][src0:src0 + int(b * SR) - int(a * SR)]
+        sfx[int(a * SR):int(a * SR) + len(seg)] += seg
+        if l.get("chapter"):
+            place(sfx, swoosh(), S(j) - 0.4, 0.12)
+elif name == "ghost12":  # cues mirror video/src/g12/Short.tsx (the FINAL); earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    for k in range(4):
+        place(sfx, beat_, S(3) + k * 0.6, 0.3)  # you reach for your mask
+    place(sfx, es("gasp/breath"), S(4) + 0.4, 0.2)  # the mask comes off
+    place(sfx, es("chips/stack"), S(5) + 0.3, 0.2)  # the debt climbs back
+    place(sfx, es("crowd/cheer"), S(7) + 0.1, 0.08)  # 400 masks turn around
+    place(sfx, es("phone/vibrate"), S(8) + 0.2, 0.25)  # the clip trends
+    place(sfx, es("chips/stack", seed=1), F(9, 0.55), 0.2)  # +$1,000,000
+    place(sfx, es("door/opening"), S(10) + 0.2, 0.25)  # Jace's door
+    place(sfx, es("chips/stack", seed=2), F(10, 0.5), 0.2)  # paid: the debt drains to $0
+    for k in range(4):
+        place(sfx, es("step/concrete", seed=k, events=1), S(12) + 0.4 + k * 0.4, 0.18)  # Dad walks up
+    place(sfx, es("crowd/cheer", seed=1), S(15) + 0.2, 0.1)  # THE END
+    quiets = [(S(4) - 0.3, S(4))]
 elif name == "own1":  # cues mirror video/src/ow/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("chips/stack"), 0.35, 0.2)  # what you secretly own climbs to $2.4 billion
@@ -762,6 +792,8 @@ if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their 
     hype_kit()
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
+if "--stem" in sys.argv:  # the effects alone, for the long cut (video/src/gl) to reuse
+    sf.write(pub / "sfx.wav", sfx, SR)
 music = beat(n)
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)

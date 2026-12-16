@@ -12,7 +12,7 @@ import lipsYT from "../../public/ghost7yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, font, Layer, Grad, Bloom, Dust } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Follow, PhoneCard, Label, Vote } from "../v2/shortkit";
 import { Bedroom, T, PhoneUp } from "../tw/sets";
 import { ME, ZOE, JACE, Mask } from "../gh/Short";
@@ -81,7 +81,7 @@ const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: 
 const { S, F, say } = lines(TL, lp);
 // GHOST's bank: $12, then the Super Chats pile up to $90,012 during line 4
 const bank = (t: number) => 12 + Math.round(90000 * ease(t, S(3) + 0.3, S(5) - 0.2));
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) - 0.1 ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => React.useContext(LongCtx).on || t > S(1) - 0.1 ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 7</div>
 );
 const masked = <Mask />;

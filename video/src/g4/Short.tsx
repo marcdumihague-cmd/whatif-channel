@@ -11,7 +11,7 @@ import lipsYT from "../../public/ghost4yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, MOM, HOST, font, Look } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Follow, PhoneCard, Label, Vote } from "../v2/shortkit";
 import { Bedroom, Kitchen, Street, Car } from "../tw/sets";
 import { Mansion } from "../fx/sets";
@@ -36,7 +36,7 @@ const Rec: React.FC<{ t: number }> = ({ t }) => (
 const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["9 MILLION SAW MY", "CRUSH IN MY ROOM"]) => {
 const { S, E, F, say } = lines(TL, lp);
 const subs = (t: number) => Math.round(5080000 + t * 900 + (t > S(7) ? 300000 : 0));
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => React.useContext(LongCtx).on || t > S(1) ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 4</div>
 );
 

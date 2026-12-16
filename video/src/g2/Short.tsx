@@ -11,7 +11,7 @@ import lipsYT from "../../public/ghost2yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, Mood, MOM, extra, font, Layer, Grad, Bloom, Dust, rnd } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Follow, PhoneCard, Bubble, Label, Vote } from "../v2/shortkit";
 import { Cafeteria, LunchTable, Bedroom, Hallway, Street } from "../tw/sets";
 import { ME, ZOE, JACE, DEV, Mask, MaskHeld } from "../gh/Short";
@@ -49,7 +49,7 @@ const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: 
 const { S, E, F, say } = lines(TL, lp);
 // subscribers: 4.03M creeping up, +1M during the viral lines, then still climbing
 const subs = (t: number) => Math.round(4030000 + t * 380 + 1000000 * ease(t, S(11), E(12)));
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => React.useContext(LongCtx).on || t > S(1) ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 2</div>
 );
 const crowd = (t: number, mood: Mood, n = 3, x0 = 1260) => [...Array(n)].map((_, i) => (

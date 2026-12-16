@@ -12,7 +12,7 @@ import lipsYT from "../../public/ghost10yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, font, HOST, Look, Layer, Grad, Dust, Bloom } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { TopCounter, BigWord, HookCard, Follow, Label, Vote } from "../v2/shortkit";
 import { T } from "../tw/sets";
 import { LawOffice } from "../me/sets";
@@ -71,7 +71,7 @@ const Prom: React.FC<{ t: number; at: number; top?: number }> = ({ t, at, top = 
 // the debt: drains to $0 over line 0 (the promise), snaps back at the recap, drains for real on line 4
 const debt = (t: number) => t < S(1) ? 300088 * (1 - ease(t, 0.3, F(0, 0.9))) : t < S(4) ? 300088 : 300088 * (1 - ease(t, S(4) + 0.2, F(4, 0.9)));
 const draining = (t: number) => (t > 0.3 && t < F(0, 0.9)) || (t > S(4) + 0.2 && t < F(4, 0.9));
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) - 0.1 ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => React.useContext(LongCtx).on || t > S(1) - 0.1 ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 10</div>
 );
 const zoeIn = (t: number) => 1 - ease(t, S(7) - 0.1, S(7) + 0.7);

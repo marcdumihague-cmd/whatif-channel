@@ -12,7 +12,7 @@ import lipsYT from "../../public/ghost8yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, font, extra, Look } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { TopCounter, BigWord, HookCard, Follow, PhoneCard, Label, Vote } from "../v2/shortkit";
 import { Bedroom, PhoneUp } from "../tw/sets";
 import { ME, ZOE, JACE, Mask } from "../gh/Short";
@@ -37,7 +37,7 @@ const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: 
 const { S, F, say } = lines(TL, lp);
 // GHOST's bank: $90,012 -> $12 during line 0; -$299,988 when the debt lands (line 9)
 const bank = (t: number) => t < S(9) + 0.6 ? 90012 - Math.round(90000 * ease(t, S(0) + 0.6, S(0) + 2.4)) : 12 - 300000;
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) - 0.1 ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => React.useContext(LongCtx).on || t > S(1) - 0.1 ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 8</div>
 );
 
