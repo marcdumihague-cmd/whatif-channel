@@ -12,6 +12,16 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Saturation: a proven family with an open exact framing is ideal (`research/series-*`, `shorts-batch-*`).
 
 ## B. Script
+- [ ] **A REAL STORY, not a 30-second sketch (user, 2026-12-16: "30-second videos with absolutely no story"; lockedin
+      shrank 44 s -> 25 s and its views fell with it: oops 39 s 5,749, dad 37 s 2,545, steal 32 s 1,983, then 25-31 s
+      at 1,700-1,900 or stalled; GHOST Part 1, 50 s, 16 lines, 5 places: 82K).** 45-60 s, 15-20 lines. "You" want
+      something and someone is in the way; at least 3 escalating beats where things get worse before they get better;
+      a secret the viewer knows by second 5; the crush is a person with her own want, not a prize; one moment of
+      feeling (fear, embarrassment, loyalty) and an ending that pays off something planted. Test before voicing: tell
+      the story in 3 sentences to someone; if it sounds like a gag or a stat, rewrite it.
+- [ ] **Learn from every flop (user, 2026-12-16):** each Reel's 24 h verdict names what was different from the best
+      Reel so far and changes ONE named thing in the next one. Growth means each Reel beats the last; if two in a row
+      don't, stop and rethink the format, not the hook.
 - [ ] Line 1 = the stake, under 2 s, ideally a dialogue line with conflict (our best opening: $100 Part 1). Never a
       narrator line explaining the premise: second 0 is the premise's best example happening; the text hook carries
       the rule (thoughts Short: ~40% left at 0:01 on TikTok).
