@@ -635,6 +635,19 @@ elif name in ("ghost11", "ghost11yt"):  # cues mirror video/src/g11/Short.tsx; e
     for k in range(5):
         place(sfx, beat_, S(8) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(6) - 0.3, S(6))]
+elif name == "own1":  # cues mirror video/src/ow/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("chips/stack"), 0.35, 0.2)  # what you secretly own climbs to $2.4 billion
+    place(sfx, es("book/place"), S(2) + 0.2, 0.25)  # the will on the desk
+    for k in range(4):
+        place(sfx, es("step/concrete", seed=k, events=1), 0.15 + S(6) + k * 0.33, 0.18)  # you walk into the boardroom
+    place(sfx, es("book/place", seed=2), S(7) + 0.3, 0.25)  # the layoff list
+    place(sfx, es("phone/vibrate"), S(9) - 0.4, 0.3)  # Ella calls
+    place(sfx, es("door/opening"), S(10) + 0.3, 0.25)  # her dad walks in
+    beat_ = es("heart/beat")
+    for k in range(6):
+        place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the begging and the question
+    quiets = [(S(8) - 0.3, S(8))]
 elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign
