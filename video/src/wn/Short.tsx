@@ -25,7 +25,7 @@ const bankK = () => [[0, 0], [0.3, 0], [0.9, 50000000], [F(4, 0.45), 50000000], 
 
 // the gas station cup: the plant (hook) and the payoff (end)
 const Cup: React.FC<{ s?: number }> = ({ s = 1 }) => (
-  <g transform={`scale(${s})`}>
+  <g transform={`scale(${-s} ${s})`}>{/* only ever held by "you", who is flipped: un-mirror the text */}
     <line x1={8} y1={-96} x2={22} y2={-140} stroke="#FF4D6D" strokeWidth={7} strokeLinecap="round" />
     <path d="M-34 -96 L34 -96 L26 0 L-26 0 Z" fill="#FFFFFF" stroke="#0B0E1A" strokeWidth={5} strokeLinejoin="round" />
     <rect x={-31} y={-70} width={62} height={30} fill="#E2533F" />
@@ -72,7 +72,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
         <Hallway t={t}>
           <Person x={840} y={985} look={MIA} mood={t < S(1) ? "angry" : "smug"} t={t} p={pose(t < S(1) ? "point" : "hips", { turn: 0.5 })} lookX={0.7} {...say(t, "MIA")} seed={4} />
-          <Person x={1230} y={985} look={ME} mood={t < S(1) ? "sad" : "smug"} t={t} p={pose(t < S(1) ? "hold" : "phone", { turn: -0.5 })} flip lookX={0.7} hold={<Cup s={1.1} />} seed={1} />
+          <Person x={1230} y={985} look={ME} mood={t < S(1) ? "sad" : "smug"} t={t} p={pose("hold", { turn: -0.5 })} flip lookX={0.7} hold={<Cup s={1.1} />} seed={1} />
         </Hallway>
       </VFrame>
       <HookCard t={t} l1="I'M SECRETLY" l2="WORTH $50M" until={S(1) - 0.1} top={330} />
@@ -84,7 +84,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 2-5: the parking lot. Mason's Tesla; you bought the dealership this morning.
 const CarScene: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1060, 600, 1.5), C(1060, 590, 1.62)], [S(3) - 0.1, C(820, 540, 2.2), C(820, 530, 2.4)], [S(4) - 0.1, C(1330, 560, 1.9), C(1330, 550, 2.05)], [S(5) - 0.1, C(1150, 580, 1.6), C(1150, 570, 1.72)]], t1);
+  const cam = cuts(t, [[0, C(900, 600, 1.45), C(920, 590, 1.55)], [S(3) - 0.1, C(790, 540, 2.2), C(790, 530, 2.4)], [S(4) - 0.1, C(1380, 560, 1.9), C(1380, 550, 2.05)], [S(5) - 0.1, C(1380, 580, 2.6), C(1380, 570, 2.75)]], t1);
   const deal = t >= F(4, 0.3);
   return (
     <AbsoluteFill>
@@ -97,7 +97,7 @@ const CarScene: React.FC<ShotProps> = ({ t, t1 }) => {
         </Street>
       </VFrame>
       <Label t={t} at={F(2, 0.4)} until={S(4) - 0.1} y={1330} text="MASON'S NEW TESLA" bg="#FFFFFF" />
-      <PhoneCard t={t} at={F(4, 0.25)} until={S(5) - 0.1} title="Bank" top={720} h={470} glow="#6BFFA6">
+      <PhoneCard t={t} at={F(4, 0.25)} until={S(5) - 0.1} title="Bank" top={1000} h={470} glow="#6BFFA6">
         <div style={{ fontWeight: 900, fontSize: 40, color: "#5A6178" }}>PAID</div>
         <div style={{ fontWeight: 900, fontSize: 84, color: "#E2233F", lineHeight: 1 }}>-$4,000,000</div>
         <div style={{ fontWeight: 900, fontSize: 44, color: "#0B0E1A" }}>Oakley Motors (the whole dealership)</div>
@@ -109,17 +109,17 @@ const CarScene: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 6-7: Mia's living room, night. Her mom with the notice; $9,000 by Friday.
 const Home: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(820, 560, 1.9), C(820, 550, 2.05)], [S(7) - 0.1, C(700, 600, 1.55), C(700, 590, 1.66)]], t1);
+  const cam = cuts(t, [[0, C(960, 620, 1.3), C(960, 610, 1.38)], [S(7) - 0.1, C(900, 600, 1.9), C(900, 590, 2.05)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(0.9)" tint="#3A3A8A" tintO={0.18}>
         <LivingRoom t={t} tv={<rect width={660} height={374} fill="#22263A" />}>
-          <Couch x={560} y={985} />
-          <Person x={520} y={985} look={MOM} mood="cry" t={t} p={pose("sit", { turn: 0.4 })} lookX={0.5} hold={<Notice />} tear seed={8} />
-          <Person x={860} y={985} look={MIA} mood={t < S(7) ? "shocked" : "cry"} t={t} p={pose(t < S(7) ? "reach" : "slump", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MIA")} tear={t >= S(7)} seed={4} />
+          <Couch x={880} y={985} />
+          <Person x={840} y={985} look={MOM} mood="cry" t={t} p={pose("sit", { turn: 0.4 })} lookX={0.5} hold={<Notice />} tear seed={8} />
+          <Person x={1110} y={985} look={MIA} mood={t < S(7) ? "shocked" : "cry"} t={t} p={pose(t < S(7) ? "reach" : "slump", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MIA")} tear={t >= S(7)} seed={4} />
         </LivingRoom>
       </VFrame>
-      <Label t={t} at={F(6, 0.2)} y={420} text="MIA'S HOUSE" bg="#FFB3D1" />
+      <Label t={t} at={F(6, 0.55)} y={420} text="MIA'S HOUSE" bg="#FFB3D1" />
       <Label t={t} at={F(7, 0.35)} y={1330} text="PAY $9,000 BY FRIDAY" bg="#FF8A8A" />
     </AbsoluteFill>
   );
@@ -135,8 +135,8 @@ const Room: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1010} y={985} look={ME} mood={at<Mood>(t, [[0, "worried"], [S(9), "determined"], [F(9, 0.8), "love"]])} t={t} p={pose("phone", { turn: 0.3 })} lookX={0.6} {...say(t, "YOU")} seed={1} />
         </Bedroom>
       </VFrame>
-      <PlusMoney t={t} at={F(8, 0.5)} text="+$6,800 A DAY" y={1150} />
-      <PhoneCard t={t} at={F(9, 0.1)} title="Send money" top={700} h={500} glow="#6BFFA6">
+      <PlusMoney t={t} at={F(8, 0.5)} text="+$6,800 A DAY" y={1250} />
+      <PhoneCard t={t} at={F(9, 0.1)} title="Send money" top={1060} h={500} glow="#6BFFA6">
         <div style={{ fontWeight: 900, fontSize: 84, color: "#0B0E1A", lineHeight: 1 }}>$9,000.00</div>
         <div style={{ fontWeight: 800, fontSize: 42, color: "#5A6178" }}>To: Mia's mom</div>
         <div style={{ fontWeight: 900, fontSize: 42, color: "#0B0E1A" }}>From: <span style={{ color: "#3B7BE0" }}>Anonymous</span></div>
@@ -149,12 +149,12 @@ const Room: React.FC<ShotProps> = ({ t, t1 }) => {
 // 10-16: the cafeteria. Mia saved; the news; Mason hunts; Mia sees your cup.
 const NewsScene: React.FC<ShotProps> = ({ t, t1 }) => {
   const cam = cuts(t, [
-    [0, C(960, 600, 1.5), C(960, 590, 1.62)],
-    [S(12) - 0.1, C(1010, 620, 1.35), C(1010, 610, 1.45)],
+    [0, C(1000, 600, 1.5), C(1000, 590, 1.62)],
+    [S(12) - 0.1, C(1040, 640, 1.5), C(1040, 630, 1.6)],
     [S(13) - 0.1, C(720, 520, 2.3), C(720, 510, 2.5)],
     [S(14) - 0.1, C(960, 560, 1.9), C(960, 550, 2.05)],
-    [S(15) - 0.1, C(1130, 560, 1.75), C(1130, 550, 1.9)],
-    [S(16) - 0.1, C(1270, 600, 2.4), C(1270, 590, 2.7)],
+    [S(15) - 0.1, C(1160, 560, 1.75), C(1160, 550, 1.9)],
+    [S(16) - 0.1, C(1160, 600, 1.9), C(1160, 590, 2.05)],
   ], t1);
   const sees = t >= S(15);
   return (
@@ -162,15 +162,15 @@ const NewsScene: React.FC<ShotProps> = ({ t, t1 }) => {
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
         <Cafeteria t={t}>
           <Person x={720} y={985} look={MASON} mood={at<Mood>(t, [[0, "smug"], [S(12), "shocked"], [S(13), "determined"]])} t={t} p={pose(t < S(12) ? "hips" : t < S(14) ? "point" : "hips", { turn: 0.5 })} lookX={0.7} {...say(t, "MASON")} seed={3} />
-          <Person x={960} y={985} look={MIA} mood={at<Mood>(t, [[0, "laugh"], [S(12), "shocked"], [S(14), "think"], [S(15), "shocked"]])} t={t} p={pose(t < S(12) ? "cheer" : t < S(15) ? "phone" : "point", { turn: sees ? 0.5 : -0.2 })} flip={sees} lookX={0.7} {...say(t, "MIA")} seed={4} />
-          <Person x={1270} y={985} look={ME} mood={at<Mood>(t, [[0, "smug"], [S(12), "nervous"], [S(15), "shocked"]])} t={t} p={pose("hold", { turn: -0.5 })} flip lookX={0.7} hold={<Cup s={1.1} />} sweat={t >= S(13)} seed={1} />
+          <Person x={960} y={985} look={MIA} mood={at<Mood>(t, [[0, "laugh"], [S(12), "shocked"], [S(14), "worried"], [S(15), "shocked"]])} t={t} p={pose(t < S(12) ? "cheer" : t < S(15) ? "phone" : "point", { turn: sees ? 0.5 : -0.2 })} flip={sees} lookX={0.7} {...say(t, "MIA")} seed={4} />
+          <Person x={1360} y={985} look={ME} mood={at<Mood>(t, [[0, "smug"], [S(12), "nervous"], [S(15), "shocked"]])} t={t} p={pose("hold", { turn: -0.5 })} flip lookX={0.7} hold={<Cup s={1.1} />} sweat={t >= S(13)} seed={1} />
         </Cafeteria>
       </VFrame>
       <Label t={t} at={F(10, 0.4)} until={S(12) - 0.1} y={1330} text="HOUSE SAVED" bg="#6BFFA6" />
       {t < S(15) && <News t={t} at={F(12, 0.3)} />}
       {t >= S(14) && t < S(15) && <Label t={t} at={F(14, 0.3)} y={1330} text="TICKET: ELM ST GAS" bg="#FFE14A" />}
       {t >= S(15) && t < S(16) && <Label t={t} at={F(15, 0.4)} y={1330} text="ELM GAS CUP" bg="#FFE14A" />}
-      {t >= S(16) && <BigWord t={t} at={S(16) + 0.1} text="TELL HER?" c="#FFE14A" top={360} size={130} />}
+      {t >= S(16) && <BigWord t={t} at={S(16) + 0.1} text="TELL HER?" c="#FFE14A" top={330} size={130} />}
       <Follow t={t} at={F(16, 0.55)} text="+ Follow for Part 2" top={560} />
     </AbsoluteFill>
   );
