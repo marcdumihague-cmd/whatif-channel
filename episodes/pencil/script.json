@@ -1,0 +1,19 @@
+{
+ "title": "I Secretly Sent My Crush $5,000 (Then He Took the Credit)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "MIA": "lily", "MASON": "rich3"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "MIA", "text": "Someone just sent me 5,000 dollars!", "say": "Someone just sent me five thousand dollars!", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "It was you. Your whole savings.", "hit": true},
+  {"scene": "split", "who": "NARRATOR", "text": "Day 1. She asks the whole school who sent it.", "say": "Day one. She asks the whole school who sent it."},
+  {"scene": "split", "who": "NARRATOR", "text": "You have 3 dollars left. Noodles all week.", "say": "You have three dollars left. Noodles all week."},
+  {"scene": "split", "who": "NARRATOR", "text": "Day 3. Mason says it was him.", "say": "Day three. Mason says it was him.", "hit": true},
+  {"scene": "split", "who": "MASON", "text": "Yeah. That was me."},
+  {"scene": "split", "who": "YOU", "text": "You've gotta be kidding me."},
+  {"scene": "note", "who": "MIA", "text": "Then why does the note say pencil?", "hit": true},
+  {"scene": "note", "who": "MASON", "text": "What pencil?"},
+  {"scene": "note", "who": "MIA", "text": "You never asked for your pencil back."},
+  {"scene": "note", "who": "YOU", "text": "Keep it."}
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "duration": 25.008,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MIA",
+   "text": "Someone just sent me 5,000 dollars!",
+   "say": "Someone just sent me five thousand dollars!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.692
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "It was you. Your whole savings.",
+   "hit": true,
+   "start": 2.872,
+   "end": 4.976
+  },
+  {
+   "scene": "split",
+   "who": "NARRATOR",
+   "text": "Day 1. She asks the whole school who sent it.",
+   "say": "Day one. She asks the whole school who sent it.",
+   "start": 5.276,
+   "end": 8.257
+  },
+  {
+   "scene": "split",
+   "who": "NARRATOR",
+   "text": "You have 3 dollars left. Noodles all week.",
+   "say": "You have three dollars left. Noodles all week.",
+   "start": 8.437,
+   "end": 11.202
+  },
+  {
+   "scene": "split",
+   "who": "NARRATOR",
+   "text": "Day 3. Mason says it was him.",
+   "say": "Day three. Mason says it was him.",
+   "hit": true,
+   "start": 11.382,
+   "end": 13.201
+  },
+  {
+   "scene": "split",
+   "who": "MASON",
+   "text": "Yeah. That was me.",
+   "start": 13.381,
+   "end": 15.045
+  },
+  {
+   "scene": "split",
+   "who": "YOU",
+   "text": "You've gotta be kidding me.",
+   "start": 15.225,
+   "end": 16.604
+  },
+  {
+   "scene": "note",
+   "who": "MIA",
+   "text": "Then why does the note say pencil?",
+   "hit": true,
+   "start": 16.904,
+   "end": 18.948
+  },
+  {
+   "scene": "note",
+   "who": "MASON",
+   "text": "What pencil?",
+   "start": 19.128,
+   "end": 20.234
+  },
+  {
+   "scene": "note",
+   "who": "MIA",
+   "text": "You never asked for your pencil back.",
+   "start": 20.414,
+   "end": 23.109
+  },
+  {
+   "scene": "note",
+   "who": "YOU",
+   "text": "Keep it.",
+   "start": 23.289,
+   "end": 23.808
+  }
+ ]
+}
