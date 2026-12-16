@@ -1,0 +1,71 @@
+{
+ "title": "My Crush Doesn't Know I'm Her Favorite YouTuber (Part 11)",
+ "series": "ghost",
+ "part": 11,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "roommate",
+  "DAD": "dad",
+  "JACE": "rich"
+ },
+ "vote": {
+  "winner": "A: take the deal, date Zoe in secret",
+  "by": "all comments, one vote per person, 48 to 20"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Zoe's dad erased your 300,000 dollar debt, if you dumped her. So why are you at prom with her?",
+   "hit": true
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys voted: take the deal. Date her in secret."
+  },
+  {
+   "scene": "floor",
+   "who": "NARRATOR",
+   "text": "It's a masquerade prom. 400 masks. Nobody can tell who's who."
+  },
+  {
+   "scene": "floor",
+   "who": "ZOE",
+   "text": "My dad thinks I came with Dev."
+  },
+  {
+   "scene": "floor",
+   "who": "NARRATOR",
+   "text": "She has no idea her dad wiped your debt to make you dump her."
+  },
+  {
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "Then the chaperone walks in. It's her dad."
+  },
+  {
+   "scene": "door",
+   "who": "DAD",
+   "text": "Zoe. Who's behind that mask?",
+   "hit": true
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "Mr. Hale! I know who it is.",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: pull off your mask, right in front of him. B: grab Zoe and run. Comment A or B, and follow for Part 12."
+  }
+ ]
+}
