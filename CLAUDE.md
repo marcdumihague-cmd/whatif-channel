@@ -177,6 +177,7 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   file + packaging every day). **For the week 2026-12-08 to 2026-12-15 the main posts rotate through set time slots to
   find the best posting time:** plan, slots and log in `research/posting-times-2026-12.md`; on 2026-12-15 write the
   result into `youtube/playbook.md`.
+- **GHOST account: new Part 1s until one works (user, 2026-12-16):** the user gave 10 days (to 2026-12-26) to get ONE video over 100,000 views or the channel is deleted. The GHOST series ("My Crush Doesn't Know I'm Her Favorite YouTuber") is stopped after Part 11. Session 2 posts brand-new Part 1s (fresh stories a stranger understands cold, 1-2 days of work each) until one works (~20,000 views in 24 h, >=50% watch), then continues only that series; series that don't work are dropped. Log: `youtube/ghost-series.md` "New starts".
 - **misterwhatif12 daily posting PAUSED (user, 2026-12-15):** the user is posting something from another chat; session 3 makes and posts no new $100 parts until the user says so (daily scheduled task disabled).
 - **misterwhatif12 posting time (slot test, 2026-12-15):** 12:00-14:00 UTC, fallback 18:00-20:00 UTC, never 22:00-09:00 UTC (`youtube/playbook.md` F.0).
 - **NEVER SACRIFICE QUALITY (user rule, 2026-12-08), above every other rule including daily posting:** recheck every
