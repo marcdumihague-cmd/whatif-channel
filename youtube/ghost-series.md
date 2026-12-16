@@ -74,3 +74,12 @@ turned into generic drama. From Part 5 on, every part must run on a secret the v
 **Vote options (user rule, 2026-12-05):** both options must lead to more parts; neither may end the story early. Test each with "if this wins, what are the next 2-3 parts?". Only the last 1-2 parts may offer an ending.
 - **Option rule (user, 2026-12-05):** an option must be something people WANT to type: a flex, a payback or a bold move ("show ur face" got 1,174 likes). Defensive options (hide, explain, wait) get few comments. Both options keep the stakes high and open a new problem.
 - **Option comments (user, 2026-12-05):** right after posting a part with options, Claude posts the two comments "A: ..." and "B: ..." itself (API; it can't pin them).
+
+## STOPPED after Part 11 (user, 2026-12-16)
+Best post per part fell from 133,520 (Part 1) to 3,708 (Part 11). The user gave 10 days (to 2026-12-26) to get one video
+over 100,000 views. The account now posts brand-new Part 1s until one works (~20,000 views in 24 h with >=50% watch share),
+then continues only that series.
+
+## New starts
+| # | Date | Story | Hook card | Best post views (3 h / 24 h) | Watch | Verdict |
+|---|---|---|---|---|---|---|
