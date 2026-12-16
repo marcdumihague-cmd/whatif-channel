@@ -469,6 +469,25 @@ elif name == "hundred11":  # cues mirror video/src/h11/Short.tsx (B: tell her da
     place(sfx, thump(), F(7, 0.1), 0.4)  # "10,000 by prom"
     place(sfx, thump() * 0.7, F(7, 0.55), 0.35)  # "Ava changes schools"
     quiets = [(S(6), E(7))]
+elif name == "hundred12":  # cues mirror video/src/h12/Short.tsx (the finale); soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    for k in range(9):  # wire snips and taps while everyone works
+        place(sfx, click(), S(2) + 0.4 + k * 0.75, 0.25)
+    place(sfx, es("chips/stack"), F(3, 0.33), 0.25)  # the counter hits 1,000
+    place(sfx, es("crowd/cheer"), S(4) + 0.3, 0.06)  # the gym
+    for f in (0.444, 0.689, 0.786):  # the sale lands on the spoken numbers
+        place(sfx, es("phone/vibrate"), F(6, f) - 0.05, 0.2)
+        place(sfx, es("chips/stack"), F(6, f), 0.2)
+    beat_ = es("heart/beat")
+    for k in range(5):  # 10 seconds to midnight
+        place(sfx, beat_, S(7) + k * 0.75, 0.3)
+    place(sfx, es("crowd/cheer"), E(8) - 0.2, 0.16)  # $10,000
+    place(sfx, click(), F(9, 0.9), 0.3)  # the keys land in your hand
+    quiets = [(S(7), E(8) - 0.2)]
+elif name == "hundredfull":  # the long cut (tts/long.py): the parts' own effects are in voice.wav; a swoosh per chapter card
+    for c in json.loads((pub / "edit.json").read_text())["cards"]:
+        place(sfx, swoosh(), c["at"] / 30 - 0.25, 0.12)
+    quiets = []
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
@@ -690,6 +709,7 @@ if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their 
     hype_kit()
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
+sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
 music = beat(n)
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)

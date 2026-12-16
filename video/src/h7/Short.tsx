@@ -11,7 +11,7 @@ import lips from "../../public/hundred7/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, YOU, THEO, AVA, font } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, Wide } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
 import { PhoneUp, Bedroom, Street } from "../tw/sets";
 import { Cartons } from "../h5/Short";
@@ -31,7 +31,7 @@ const money = (t: number) => {
 const moving = (t: number) => SALES.some((_, i) => t >= saleAt(i) && t < saleAt(i) + 0.4) || (t >= cashAt() && t < cashAt() + 0.6);
 const hours = (t: number) => Math.round(keys(t, [[S(4), 48], [F(4, 0.85), 30]]));
 
-const Part: React.FC = () => (
+const Part: React.FC = () => React.useContext(Wide) ? null : ( // the long 16:9 cut has its own chapter cards
   <div style={{ position: "absolute", top: 300, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 7</div>
 );
 const pill = (border: string): React.CSSProperties => ({ position: "absolute", top: 308, right: 36, padding: "10px 24px", borderRadius: 18, background: "rgba(11,14,26,0.88)", border: `5px solid ${border}`, fontFamily: font, fontWeight: 900, fontSize: 46, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" });

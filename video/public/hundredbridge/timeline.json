@@ -1,0 +1,103 @@
+{
+ "duration": 51.259,
+ "lines": [
+  {
+   "scene": "c1",
+   "who": "NARRATOR",
+   "text": "30 days earlier, it all started with a cold burger.",
+   "say": "Thirty days earlier, it all started with a cold burger.",
+   "start": 0.0,
+   "end": 2.84
+  },
+  {
+   "scene": "c2",
+   "who": "NARRATOR",
+   "text": "Flipping games is too slow. 29 days left. So you go all in.",
+   "say": "Flipping games is too slow. Twenty-nine days left. So you go all in.",
+   "start": 3.1,
+   "end": 7.321
+  },
+  {
+   "scene": "c3",
+   "who": "NARRATOR",
+   "text": "One spin for his car. But you saw the button.",
+   "start": 7.581,
+   "end": 10.421
+  },
+  {
+   "scene": "c4",
+   "who": "NARRATOR",
+   "text": "You don't delete it. But you're fired, and your mom could lose the apartment.",
+   "start": 10.681,
+   "end": 14.538
+  },
+  {
+   "scene": "c5",
+   "who": "NARRATOR",
+   "text": "7 days until you're out. So you bet everything on one prom drop.",
+   "say": "Seven days until you're out. So you bet everything on one prom drop.",
+   "start": 14.798,
+   "end": 18.512
+  },
+  {
+   "scene": "c6",
+   "who": "NARRATOR",
+   "text": "There's only one way to prove they're real. Live, underwater, for 24 hours.",
+   "say": "There's only one way to prove they're real. Live, underwater, for twenty-four hours.",
+   "start": 18.773,
+   "end": 23.581
+  },
+  {
+   "scene": "c7",
+   "who": "NARRATOR",
+   "text": "You say no. And take 1,200 more orders. They cost 10,800 dollars. You have 114.",
+   "say": "You say no. And take twelve hundred more orders. They cost ten thousand eight hundred dollars. You have a hundred and fourteen.",
+   "start": 23.841,
+   "end": 31.904
+  },
+  {
+   "scene": "c8",
+   "who": "NARRATOR",
+   "text": "1,200 rings by hand in 30 hours? Impossible. But Theo knows a guy.",
+   "say": "Twelve hundred rings by hand in thirty hours? Impossible. But Theo knows a guy.",
+   "start": 32.164,
+   "end": 36.895
+  },
+  {
+   "scene": "c9",
+   "who": "NARRATOR",
+   "text": "So that night, you crash Max's party.",
+   "start": 37.155,
+   "end": 39.484
+  },
+  {
+   "scene": "c10",
+   "who": "NARRATOR",
+   "text": "You could run with the cash. You stay.",
+   "start": 39.744,
+   "end": 41.781
+  },
+  {
+   "scene": "c11",
+   "who": "NARRATOR",
+   "text": "And 40,000 people are still watching.",
+   "say": "And forty thousand people are still watching.",
+   "start": 42.041,
+   "end": 44.154
+  },
+  {
+   "scene": "c12",
+   "who": "NARRATOR",
+   "text": "So you go back to the start. Real rings. By hand.",
+   "start": 44.414,
+   "end": 48.193
+  },
+  {
+   "scene": "c13",
+   "who": "NARRATOR",
+   "text": "Subscribe for the next story.",
+   "start": 48.453,
+   "end": 50.059
+  }
+ ]
+}

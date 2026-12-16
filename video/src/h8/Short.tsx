@@ -11,7 +11,7 @@ import lips from "../../public/hundred8/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, YOU, THEO, AVA, HOST, font, Look } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, Wide } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
 import { PhoneUp, Bedroom, Street } from "../tw/sets";
 import { Cartons } from "../h5/Short";
@@ -26,7 +26,7 @@ const money = (t: number) => Math.round(4314 - 3600 * Math.min(1, ease(t, PAY(),
 const hours = (t: number) => Math.round(keys(t, [[S(1), 30], [E(4), 27], [S(5), 22], [E(7), 20]]));
 const GREEN = () => F(5, 0.55);
 
-const Part: React.FC = () => (
+const Part: React.FC = () => React.useContext(Wide) ? null : ( // the long 16:9 cut has its own chapter cards
   <div style={{ position: "absolute", top: 300, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 8</div>
 );
 const Clock: React.FC<{ t: number }> = ({ t }) => {

@@ -12,7 +12,7 @@ import lips from "../../public/hundred10/lips.json";
 import { ease } from "../ll/kit";
 import { keys, Person, pose, YOU, THEO, AVA, OWNER, font, Look } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, Wide } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, Label, PhoneCard, Bubble } from "../v2/shortkit";
 import { PhoneUp } from "../tw/sets";
 import { grade } from "../h2/Short";
@@ -27,7 +27,7 @@ const COP: Look = { ...OWNER, skin: "#B57A55", hair: "#1D1614", hairStyle: "buzz
 // % of the 40,000 who think you're a thief
 const thief = (t: number) => Math.round(keys(t, [[F(1, 0.5), 50], [F(2, 0.2), 50], [E(2), 90], [F(3, 0.35), 90], [E(3), 45], [E(4), 30], [F(5, 0.2), 30], [F(5, 0.7), 5]]));
 
-const Part: React.FC = () => (
+const Part: React.FC = () => React.useContext(Wide) ? null : ( // the long 16:9 cut has its own chapter cards
   <div style={{ position: "absolute", top: 300, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 10</div>
 );
 // the one number of the part: who the live believes

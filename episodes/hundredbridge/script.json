@@ -1,0 +1,23 @@
+{
+ "title": "$100 to $10,000 by Prom: The Full Story (bridge narration for the long YouTube cut)",
+ "pace": {"gap": 0.14, "scene_gap": 0.26},
+ "cast": {"NARRATOR": "narrator"},
+ "facts": [
+  {"fact": "Bridge lines replace the per-part recaps and vote calls in the long cut; each states the choice the audience made, as story.", "source": "youtube/crush-series.md (our own series)"}
+ ],
+ "lines": [
+  {"scene": "c1", "who": "NARRATOR", "text": "30 days earlier, it all started with a cold burger.", "say": "Thirty days earlier, it all started with a cold burger."},
+  {"scene": "c2", "who": "NARRATOR", "text": "Flipping games is too slow. 29 days left. So you go all in.", "say": "Flipping games is too slow. Twenty-nine days left. So you go all in."},
+  {"scene": "c3", "who": "NARRATOR", "text": "One spin for his car. But you saw the button."},
+  {"scene": "c4", "who": "NARRATOR", "text": "You don't delete it. But you're fired, and your mom could lose the apartment."},
+  {"scene": "c5", "who": "NARRATOR", "text": "7 days until you're out. So you bet everything on one prom drop.", "say": "Seven days until you're out. So you bet everything on one prom drop."},
+  {"scene": "c6", "who": "NARRATOR", "text": "There's only one way to prove they're real. Live, underwater, for 24 hours.", "say": "There's only one way to prove they're real. Live, underwater, for twenty-four hours."},
+  {"scene": "c7", "who": "NARRATOR", "text": "You say no. And take 1,200 more orders. They cost 10,800 dollars. You have 114.", "say": "You say no. And take twelve hundred more orders. They cost ten thousand eight hundred dollars. You have a hundred and fourteen."},
+  {"scene": "c8", "who": "NARRATOR", "text": "1,200 rings by hand in 30 hours? Impossible. But Theo knows a guy.", "say": "Twelve hundred rings by hand in thirty hours? Impossible. But Theo knows a guy."},
+  {"scene": "c9", "who": "NARRATOR", "text": "So that night, you crash Max's party."},
+  {"scene": "c10", "who": "NARRATOR", "text": "You could run with the cash. You stay."},
+  {"scene": "c11", "who": "NARRATOR", "text": "And 40,000 people are still watching.", "say": "And forty thousand people are still watching."},
+  {"scene": "c12", "who": "NARRATOR", "text": "So you go back to the start. Real rings. By hand."},
+  {"scene": "c13", "who": "NARRATOR", "text": "Subscribe for the next story."}
+ ]
+}

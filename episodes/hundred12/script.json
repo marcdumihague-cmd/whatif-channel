@@ -1,0 +1,24 @@
+{
+ "title": "$100 to $10,000 by Prom (Part 12, the finale)",
+ "pace": {"gap": 0.14, "scene_gap": 0.26},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "THEO": "theo", "AVA": "roommate", "MAX": "rich3", "DAD": "older"},
+ "facts": [
+  {"fact": "Recap: Part 11: $5,814; Ava's dad raised the bet: $10,000 by prom or Ava changes schools. Vote on Part 11 (API 2026-12-16 00:05 UTC): A 5 likes / B 0. A = make 1,000 real rings by hand, with Ava, by Friday. The user asked for a final part that ends the series (2026-12-16).", "source": "youtube/crush-series.md (our own series)"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "AVA", "text": "1,000 real rings by Friday. We've made 12.", "say": "A thousand real rings by Friday. We've made twelve.", "hit": true},
+  {"scene": "recap", "who": "NARRATOR", "text": "You voted A: real rings, by hand."},
+  {"scene": "make", "who": "NARRATOR", "text": "So everyone comes. Theo cuts wire. Your mom sands. And the waitress Max yelled at on day 1 brings coffee.", "say": "So everyone comes. Theo cuts wire. Your mom sands. And the waitress Max yelled at on day one brings coffee."},
+  {"scene": "make", "who": "THEO", "text": "Friday. 1,000 rings. I can't feel my fingers.", "say": "Friday. A thousand rings. I can't feel my fingers."},
+  {"scene": "prom", "who": "NARRATOR", "text": "Prom. Max parked his car in the middle of the gym, under a sign: Burger Boy loses."},
+  {"scene": "prom", "who": "MAX", "text": "Midnight, Burger Boy. Where's my 10,000?", "say": "Midnight, Burger Boy. Where's my ten thousand?", "hit": true},
+  {"scene": "sale", "who": "NARRATOR", "text": "Ava goes live. 25 dollars a ring. And the money moves. 7,000. 8,500. 9,975.", "say": "Ava goes live. Twenty-five dollars a ring. And the money moves. Seven thousand. Eighty-five hundred. Ninety-nine seventy-five."},
+  {"scene": "sale", "who": "NARRATOR", "text": "25 dollars short. 1 ring left. 10 seconds to midnight.", "say": "Twenty-five dollars short. One ring left. Ten seconds to midnight.", "hit": true},
+  {"scene": "win", "who": "DAD", "text": "I'll buy the last one. For my daughter.", "hit": true},
+  {"scene": "win", "who": "NARRATOR", "text": "10,000 dollars. And in front of the whole school, Max hands you his keys.", "say": "Ten thousand dollars. And in front of the whole school, Max hands you his keys."},
+  {"scene": "win", "who": "MAX", "text": "Take it."},
+  {"scene": "win", "who": "AVA", "text": "So. Now what, Burger Boy?"},
+  {"scene": "end", "who": "YOU", "text": "Keep Max's car, or give it back? What would you do?"},
+  {"scene": "end", "who": "NARRATOR", "text": "The end. Follow for the next story."}
+ ]
+}

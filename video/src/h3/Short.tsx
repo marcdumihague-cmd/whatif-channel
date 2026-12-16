@@ -11,7 +11,7 @@ import lips from "../../public/hundred3/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, walk, Mood, Tag, YOU, THEO, AVA, MOM, Look, font, rnd } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, Wide } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
 import { PhoneUp, Street, Bedroom } from "../tw/sets";
 import { Diner, DinerCounter, BillUp } from "../mi/sets";
@@ -37,7 +37,7 @@ const People: React.FC<{ t: number; you?: Mood; max?: Mood; theo?: Mood; youP?: 
     <Person x={1200} y={985} look={MAX} mood={max} t={t} p={maxP ?? pose("hips", { turn: -0.5 })} flip lookX={0.7} {...say(t, "MAX")} seed={5} />
   </>
 );
-const Part: React.FC = () => (
+const Part: React.FC = () => React.useContext(Wide) ? null : ( // the long 16:9 cut has its own chapter cards
   <div style={{ position: "absolute", top: 225, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 3</div>
 );
 const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > until ? null : (

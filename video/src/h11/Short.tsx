@@ -11,7 +11,7 @@ import lips from "../../public/hundred11/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, YOU, THEO, AVA, font } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, Wide } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, Label, PhoneCard, Bubble } from "../v2/shortkit";
 import { PhoneUp } from "../tw/sets";
 import { grade } from "../h2/Short";
@@ -27,7 +27,7 @@ const STEPS = () => [F(3, 0.385), F(3, 0.49), F(3, 0.72)];
 const money = (t: number) => [4314, 5000, 5500, 5814][STEPS().filter((s) => t >= s).length];
 const viewers = (t: number) => Math.round(40000 + 1800 * Math.min(1, t / 20) + 60 * t);
 
-const Part: React.FC = () => (
+const Part: React.FC = () => React.useContext(Wide) ? null : ( // the long 16:9 cut has its own chapter cards
   <div style={{ position: "absolute", top: 300, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 11</div>
 );
 const Live: React.FC<{ t: number; top?: number }> = ({ t, top = 1240 }) => (
