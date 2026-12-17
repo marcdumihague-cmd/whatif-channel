@@ -48,6 +48,7 @@
 | prom | 23.6 h | 1,855 | 1,260 | 17.3 s (56%) | 10 | 2 (ours) | 0 | 0 | 1 | flat: 97% of the 24 h views came in the first 2 h (race: 93% came after 3 h)
 | race | 47.7 h | 1,739 | 1,101 | 19.2 s (63%) | 13 | 3 | 0 | 0 | 1 | final (+4 on day 2)
 | pencil (standalone, split screen #3, SHARE TEST: on-screen "WHO HAS YOUR PENCIL?" + caption "Send this to the person who still has your pencil", no A/B vote; posted 2026-12-16 12:21 UTC Wednesday, 25 s) | 2 h | 1,885 | 1,131 | 16.8 s (67%) | 9 | 0 viewer | 0 | 0 | 1 | broke out (30 min: 113 views); 0 shares despite the share ask
+| pencil | 23.7 h | 1,916 | 1,155 | 16.8 s (67%) | 10 | 0 viewer | 0 | 0 | 1 | flat (+31 since 2 h); the share ask brought 0 shares
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but

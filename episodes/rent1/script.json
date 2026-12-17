@@ -1,0 +1,24 @@
+{
+ "title": "He Rents MY Lamborghini to Impress My Crush (Part 1)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "MIA": "lily", "MASON": "rich3"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "MASON", "text": "Move, broke boy. Real men drive Lamborghinis.", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "That Lamborghini is yours. He rents it from you. 800 dollars a day.", "say": "That Lamborghini is yours. He rents it from you. Eight hundred dollars a day.", "hit": true},
+  {"scene": "hook", "who": "MIA", "text": "Mason! Can I get a ride?"},
+  {"scene": "hook", "who": "MASON", "text": "Get in, Mia. Broke boy walks."},
+  {"scene": "garage", "who": "NARRATOR", "text": "Day 3. His card gets declined.", "say": "Day three. His card gets declined.", "hit": true},
+  {"scene": "garage", "who": "MASON", "text": "Bro. Let me keep it till prom. I'll pay double."},
+  {"scene": "garage", "who": "YOU", "text": "Double. Cash. By Friday."},
+  {"scene": "locker", "who": "MIA", "text": "Mason asked to borrow 3,000 dollars. Just till Friday.", "say": "Mason asked to borrow three thousand dollars. Just till Friday."},
+  {"scene": "locker", "who": "MIA", "text": "It's everything I saved for my mom's surgery."},
+  {"scene": "locker", "who": "YOU", "text": "Mia, don't give him that money."},
+  {"scene": "locker", "who": "MIA", "text": "Jealous much? At least he has a car."},
+  {"scene": "friday", "who": "NARRATOR", "text": "Friday. Mason pays you. In cash.", "hit": true},
+  {"scene": "friday", "who": "MASON", "text": "There. Now stay away from my girl."},
+  {"scene": "friday", "who": "NARRATOR", "text": "There's a note in the envelope. In Mia's handwriting.", "hit": true},
+  {"scene": "friday", "who": "NARRATOR", "text": "For Mom's surgery. Don't spend it."},
+  {"scene": "friday", "who": "NARRATOR", "text": "What do you do? The most liked comment decides. Follow for Part 2.", "say": "What do you do? The most liked comment decides. Follow for part two."}
+ ]
+}

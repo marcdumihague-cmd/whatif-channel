@@ -1,0 +1,118 @@
+{
+ "duration": 51.38,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MASON",
+   "text": "Move, broke boy. Real men drive Lamborghinis.",
+   "start": 0.0,
+   "end": 2.72
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "That Lamborghini is yours. He rents it from you. 800 dollars a day.",
+   "start": 2.9,
+   "end": 7.72
+  },
+  {
+   "scene": "hook",
+   "who": "MIA",
+   "text": "Mason! Can I get a ride?",
+   "start": 7.9,
+   "end": 10.27
+  },
+  {
+   "scene": "hook",
+   "who": "MASON",
+   "text": "Get in, Mia. Broke boy walks.",
+   "start": 10.45,
+   "end": 12.82
+  },
+  {
+   "scene": "garage",
+   "who": "NARRATOR",
+   "text": "Day 3. His card gets declined.",
+   "start": 13.12,
+   "end": 15.49
+  },
+  {
+   "scene": "garage",
+   "who": "MASON",
+   "text": "Bro. Let me keep it till prom. I'll pay double.",
+   "start": 15.67,
+   "end": 19.44
+  },
+  {
+   "scene": "garage",
+   "who": "YOU",
+   "text": "Double. Cash. By Friday.",
+   "start": 19.62,
+   "end": 21.29
+  },
+  {
+   "scene": "locker",
+   "who": "MIA",
+   "text": "Mason asked to borrow 3,000 dollars. Just till Friday.",
+   "start": 21.59,
+   "end": 25.01
+  },
+  {
+   "scene": "locker",
+   "who": "MIA",
+   "text": "It's everything I saved for my mom's surgery.",
+   "start": 25.19,
+   "end": 28.26
+  },
+  {
+   "scene": "locker",
+   "who": "YOU",
+   "text": "Mia, don't give him that money.",
+   "start": 28.44,
+   "end": 30.81
+  },
+  {
+   "scene": "locker",
+   "who": "MIA",
+   "text": "Jealous much? At least he has a car.",
+   "start": 30.99,
+   "end": 34.06
+  },
+  {
+   "scene": "friday",
+   "who": "NARRATOR",
+   "text": "Friday. Mason pays you. In cash.",
+   "start": 34.36,
+   "end": 36.73
+  },
+  {
+   "scene": "friday",
+   "who": "MASON",
+   "text": "There. Now stay away from my girl.",
+   "start": 36.91,
+   "end": 39.63
+  },
+  {
+   "scene": "friday",
+   "who": "NARRATOR",
+   "text": "There's a note in the envelope. In Mia's handwriting.",
+   "start": 39.81,
+   "end": 43.23
+  },
+  {
+   "scene": "friday",
+   "who": "NARRATOR",
+   "text": "For Mom's surgery. Don't spend it.",
+   "start": 43.41,
+   "end": 45.78
+  },
+  {
+   "scene": "friday",
+   "who": "NARRATOR",
+   "text": "What do you do? The most liked comment decides. Follow for Part 2.",
+   "start": 45.96,
+   "end": 50.78
+  }
+ ]
+}
