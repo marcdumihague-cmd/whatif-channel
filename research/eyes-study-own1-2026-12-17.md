@@ -152,7 +152,7 @@ Read:
 3. **The eyes check before posting:** `eyes index video/out/<name>.mp4`, then `eyes dna <id>`. Target band: 18-21
    cuts/min, median shot 2.3-3.0 s, at most 25% of shots over 4 s, 150-170 wpm, first word at 0.0 s, a cut in the
    first 3 s, the last 10 s not static. Outside the band = look at that part again (it's a flag, not a law).
-4. **A follower post of a reel that already went viral as a trial gets almost no watch time.** own1's follower cut
-   had 1,652 views and an average watch of **5.9 s** at 30 min, and one comment said "u alr did dat vid". Followers
-   had already seen the trial. When a trial goes viral, the follower slot gets the NEXT part (or the trial gets
-   graduated in the app), not a re-cut of the same story.
+4. **A follower post of a reel that already went viral as a trial still works: judge it at 2 h, not 30 min.**
+   own1's follower cut looked dead at 30 min (1,652 views, 5.9 s avg watch, one "u alr did dat vid" comment), then
+   at 2 h had 20,855 views, 11,996 reach, 18.6 s avg watch, 763 likes (6.4% likes/reach), 172 saves. Instagram
+   showed it to non-followers too. (Corrected the same evening; the 30-minute reading had said to skip it.)
