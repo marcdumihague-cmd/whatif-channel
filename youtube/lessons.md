@@ -530,3 +530,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   parts' trials (Parts 9-11) stalled at 4-9K. Trial reels go to non-followers: a story a stranger understands cold
   (new Part 1) travels; a Part 9+ that needs earlier parts doesn't. For reach, start new Part 1s; keep late parts for
   followers.
+- 2026-12-17 (ghost, user feedback): **Never make a video the user didn't ask for, and never hand over Part N for a channel
+  that doesn't have Part 1.** "Give me another" after a series Part 1 did NOT mean its Part 2: the user has 2 YouTube
+  channels, and Part 2 on one channel with Part 1 on the other makes no sense. A series' parts go on the SAME channel
+  as its Part 1, in order, only after the earlier part is posted there. If the next video for a channel is unclear (no
+  standalone left), ask which channel and what, before making anything.
