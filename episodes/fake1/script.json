@@ -1,0 +1,87 @@
+{
+ "title": "My Crush Is Paying Me $1,000 to Be Her Fake Boyfriend (Part 1)",
+ "series": "fake",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "MIA": "lily",
+  "BRAD": "rich",
+  "BDAD": "older"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "party",
+   "who": "BRAD",
+   "text": "You're dating HIM? Bro can't even afford the parking.",
+   "hit": true
+  },
+  {
+   "scene": "party",
+   "who": "NARRATOR",
+   "text": "He has no idea she's paying you 1,000 dollars to pretend."
+  },
+  {
+   "scene": "deal",
+   "who": "MIA",
+   "text": "One night. Act like you love me. Make Brad jealous."
+  },
+  {
+   "scene": "deal",
+   "who": "NARRATOR",
+   "text": "Easy. You've liked her since 4th grade. She has no idea."
+  },
+  {
+   "scene": "yacht",
+   "who": "NARRATOR",
+   "text": "Saturday. Brad's yacht party. 200 people."
+  },
+  {
+   "scene": "yacht",
+   "who": "MIA",
+   "text": "Hold my hand. He's looking."
+  },
+  {
+   "scene": "dance",
+   "who": "NARRATOR",
+   "text": "So you slow-dance with her. In front of everyone."
+  },
+  {
+   "scene": "dance",
+   "who": "BRAD",
+   "text": "500 dollars says she dumps you by midnight."
+  },
+  {
+   "scene": "dance",
+   "who": "NARRATOR",
+   "text": "You bet all 1,000.",
+   "hit": true
+  },
+  {
+   "scene": "deck",
+   "who": "NARRATOR",
+   "text": "11:58. Mia pulls you close."
+  },
+  {
+   "scene": "deck",
+   "who": "MIA",
+   "text": "Brad wants me back. Should I go?"
+  },
+  {
+   "scene": "check",
+   "who": "NARRATOR",
+   "text": "Then Brad's dad walks over. With a check. 10,000 dollars. If you leave. Right now.",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Take the 10,000, or tell her the truth? The most liked comment decides what happens next."
+  }
+ ]
+}

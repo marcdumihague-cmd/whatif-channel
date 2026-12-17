@@ -93,3 +93,5 @@ The user asked for a last part ending the series and a long YouTube version "edi
 ## New starts
 | # | Date | Story | Hook card | Best post views (3 h / 24 h) | Watch | Verdict |
 |---|---|---|---|---|---|---|
+| 1 | 2026-12-17 | own1 "My Crush's Dad Doesn't Know I Own His Company" | | trial 06:45 UTC, follower cut ~19:30 UTC | | |
+| 2 | (building) | fake1 "My Crush Is Paying Me $1,000 to Be Her Fake Boyfriend" (`episodes/fake1/`): fake-dating trope + secret crush, bet, rival's dad's $10,000 check at the end | | | | |
