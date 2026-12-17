@@ -30,3 +30,7 @@ Option comments (pin both): "A: tell her everything, right now 🗣️" / "B: fi
 
 ## TikTok / YouTube
 The user posts them (YouTube cut has no vote: its own end line, CLAUDE.md YouTube-cuts rule); texts at the hand-off.
+
+## eyes check (2026-12-17, after re-render with the vote staged as beats)
+22.8 cuts/min (band 18-21: slightly faster, fine for a twist-heavy part), median shot 2.45 s, 6% of shots over 4 s,
+169 words/min, 2 cuts in the first 3 s, last 10 s at 25.4 cuts/min (was 0 before the fix). Every second re-checked.
