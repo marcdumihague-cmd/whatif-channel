@@ -7,6 +7,8 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import timeline from "../../public/own1/timeline.json";
 import lips from "../../public/own1/lips.json";
+import timelineYT from "../../public/own1yt/timeline.json";
+import lipsYT from "../../public/own1yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, extra, font, Layer, Grad, Dust, Bloom, Shafts, YOU, HOST, TEACHER, Look } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
@@ -15,9 +17,14 @@ import { TopCounter, BigWord, HookCard, Follow, Label } from "../v2/shortkit";
 import { T, Bedroom } from "../tw/sets";
 import { LawOffice } from "../me/sets";
 
-const TL = timeline as Timeline;
-const { S, F, say } = lines(TL, lips);
-export const DURATION = TL.duration;
+const TL = timeline as Timeline, TLY = timelineYT as Timeline;
+const IG = lines(TL, lips), YTL = lines(TLY, lipsYT);
+// shortcut: module-level cut switch (yt = the YouTube/TikTok cut, no comment vote), set by each export before it renders; fine while each render shows one composition
+let YT = false;
+const cur = () => (YT ? YTL : IG);
+const S = (i: number) => cur().S(i), F = (i: number, k: number) => cur().F(i, k);
+const say = (t: number, who: string) => cur().say(t, who);
+export const DURATION = TL.duration, DURATION_YT = TLY.duration;
 
 export const ME: Look = { ...YOU, top: "#3B4A66", hair: "#2A1D17" };
 export const ELLA: Look = { ...extra(5), hair: "#2A1D17", hairStyle: "long", top: "#F2B33D", outfit: "jacket", under: "#FFFFFF", lashes: true, skin: "#C98B62", iris: "#6B4A2E", pants: "#2B2F45", shoes: "#F2F4F8" };
@@ -247,18 +254,19 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
     </VFrame>
     <BigWord t={t} at={S(12) + 0.2} text="FIRE HIM?" c="#FF6B6B" top={330} size={120} />
     <BigWord t={t} at={F(12, 0.25)} text="SAVE HIM?" c="#6BFFA6" top={480} size={120} />
-    <Label t={t} at={F(12, 0.55)} y={1250} text="MOST LIKED COMMENT DECIDES" bg="#FFE14A" />
-    <Follow t={t} at={F(12, 0.7)} text="+ Follow for Part 2" top={1430} />
+    <Label t={t} at={F(12, 0.55)} y={1250} text={YT ? "WHICH ONE WOULD YOU PICK?" : "MOST LIKED COMMENT DECIDES"} bg="#FFE14A" />
+    <Follow t={t} at={F(12, 0.7)} text={YT ? "Subscribe for Part 2" : "+ Follow for Part 2"} top={1430} />
   </AbsoluteFill>
 );
 
 const worth = (t: number) => 2400000000 * ease(t, 0.3, 1.9);
 const shots: Record<string, React.FC<ShotProps>> = { porch: Door1, will: WillShot, porch2: Door2, board: BoardShot, call: Call, door: Beg, end: End };
 const Main: React.FC = () => (
-  <VShell titles={{ will: "LAST MONTH", board: "MONDAY", door: "THEN..." }} timeline={TL} name="own1" shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", ASSIST: "#C9CFE0", YOU: "#7FE3DD" }} bg="#1E2236"
+  <VShell titles={{ will: "LAST MONTH", board: "MONDAY", door: "THEN..." }} timeline={YT ? TLY : TL} name={YT ? "own1yt" : "own1"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", ASSIST: "#C9CFE0", YOU: "#7FE3DD" }} bg="#1E2236"
     hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={Math.round(worth(t))} moving={t > 0.3 && t < 1.9} c="#6BFFA6" />} />
 );
 // the follower cut: same video, its own frame-1 card (never re-upload an identical file)
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
-export const Short: React.FC = () => { HOOK = ["HER DAD CALLED ME BROKE", "I OWN HIS COMPANY"]; return <Main />; };
-export const ShortFollow: React.FC = () => { HOOK = ["HE CALLED ME BROKE", "HE WORKS FOR ME"]; return <Main />; };
+export const Short: React.FC = () => { YT = false; HOOK = ["HER DAD CALLED ME BROKE", "I OWN HIS COMPANY"]; return <Main />; };
+export const ShortYT: React.FC = () => { YT = true; HOOK = ["HER DAD CALLED ME BROKE", "I OWN HIS COMPANY"]; return <Main />; };
+export const ShortFollow: React.FC = () => { YT = false; HOOK = ["HE CALLED ME BROKE", "HE WORKS FOR ME"]; return <Main />; };
