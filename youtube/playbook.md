@@ -138,8 +138,8 @@ Quality gate, every video, before ANY post (trial or main):
 8. (2026-12-17, `research/eyes-study-own1-2026-12-17.md`) **Judge a trial by likes/reach at 2-3 h, not watch %.** Every
    trial kept 55-69% watch, hit or flop; likes/reach separated them: own1 6.5%, GHOST's best parts 3.6-5.3%, stalled
    parts 2.2-3.3%. 5%+ = it's working, continue it. Under 3.5% = the premise isn't landing with strangers: make a new
-   Part 1. When a trial goes viral, the follower slot gets the NEXT part, not a re-cut of the same story (own1's
-   follower cut: 5.9 s avg watch, "u alr did dat vid").
+   Part 1. A follower cut of a viral trial still pays: own1's started weak (30 min: 5.9 s avg watch, "u alr did dat vid") but
+   at 2 h had 20,855 views, 18.6 s avg watch, 6.4% likes/reach. Keep posting it; judge it at 2 h, not 30 min.
 9. (2026-12-17) Niche read for titles (YouTube Shorts, this month, 156 videos): first-person titles ("My Crush…",
    "I…") median 74K vs 1.8K; one emoji helps; "Part N" in the TITLE goes with low medians (keep it in the video,
    test dropping it from YouTube titles); on YouTube the crush hits run 96-140 s.
