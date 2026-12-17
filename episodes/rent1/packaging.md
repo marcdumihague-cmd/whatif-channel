@@ -23,3 +23,9 @@ vote line (YouTube-cut rule): re-voice the last line as "What would you do?".
 Premise demand (free, no vidIQ): Dhar Mann "Boy PRETENDS Owning PORSCHE For A Girl" 16.3M, "Teen Exposed For Faking A
 Rich Life" 3.0M (`research/100k-plan-2026-12-16.md`, rent1 section). Not checked: search volume (no vidIQ credits by rule).
 Sound: Claude can't listen; the user should listen to the mix once (hf-check -68.3 dB ok, voice had no WARNING lines).
+
+## eyes check (2026-12-17, playbook E)
+First render: 18.8 cuts/min, 0 cuts in the first 3 s, 24% shots >4 s, last 10 s static (0:40 window 6 cuts/min): failed
+two rules. Fixed with a punch-in on Mason at 1.6 s and two cuts in the last 10 s (tight on your face at the note, a
+punch-in at "the most liked comment"). Re-render: **22.3 cuts/min, median shot 2.4 s, 10% shots >4 s, 1 cut in the
+first 3 s, 0:40 window 18 cuts/min**, 146 wpm, first word 0.0 s. Cold-stranger test: needs nothing from another video.

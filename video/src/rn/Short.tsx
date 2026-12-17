@@ -80,7 +80,7 @@ const Note: React.FC<{ t: number; at: number }> = ({ t, at }) => {
 
 // 0-3: the school lot. Mason's insult beside the Lamborghini; it's yours; Mia gets in.
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [S(1) - 0.1, C(1150, 600, 2.0), C(1150, 590, 2.15)], [S(2) - 0.1, C(960, 600, 1.45), C(960, 590, 1.55)], [S(3) + 1.0, C(1180, 540, 2.6), C(1180, 530, 2.8)]], t1);
+  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [F(0, 0.42), C(840, 560, 2.2), C(840, 550, 2.4)], [S(1) - 0.1, C(1150, 600, 2.0), C(1150, 590, 2.15)], [S(2) - 0.1, C(960, 600, 1.45), C(960, 590, 1.55)], [S(3) + 1.0, C(1180, 540, 2.6), C(1180, 530, 2.8)]], t1);
   const miaX = keys(t, [[S(2) - 0.2, 560], [S(2) + 0.8, 920]]);
   const inCar = t >= F(3, 0.5);
   return (
@@ -149,7 +149,7 @@ const Locker: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 11-15: Friday at the garage. He pays you cash; her note is in the envelope.
 const Friday: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [S(13) - 0.1, C(1200, 560, 2.5), C(1200, 550, 2.7)], [S(15) - 0.1, C(1180, 560, 2.0), C(1180, 550, 2.15)]], t1);
+  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [S(13) - 0.1, C(1200, 560, 2.5), C(1200, 550, 2.7)], [S(14) - 0.1, C(1200, 520, 3.1), C(1200, 510, 3.3)], [S(15) - 0.1, C(1180, 560, 2.0), C(1180, 550, 2.15)], [F(15, 0.5), C(1190, 560, 3.4), C(1190, 555, 3.6)]], t1);
   const handed = t >= F(11, 0.5);
   const masonX = t >= S(13) ? keys(t, [[S(13), 760], [S(13) + 2, 440]]) : 760;
   return (
