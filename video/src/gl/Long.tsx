@@ -24,13 +24,14 @@ import { ShortYT as P11 } from "../g11/Short";
 import { Short as P12 } from "../g12/Short";
 
 type Line = { scene: string; who: string; text: string; start: number; end: number; src?: [number, number, number]; vis?: [number, number]; chapter?: string; endcard?: boolean };
-const L = (timeline as { lines: Line[] }).lines;
+const L = (timeline as unknown as { lines: Line[] }).lines;
 export const DURATION = (timeline as { duration: number }).duration;
 const PARTS: Record<number, React.FC> = { 1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10, 11: P11, 12: P12 };
 // the subscriber counters restart lower in Part 5 than Part 4 ended (+330k from the viral post): shift them so they join up
 const SUBS: Record<number, number> = { 5: 330000 };
 const COLORS = { ZOE: "#F7A8C8", YOU: "#7FE3DD", DAD: "#FFE14A", JACE: "#FF8A8A", DEV: "#8EE59B", MOM: "#FFC27A", NARRATOR: "#FFFFFF" };
 
+// quiet: no part titles or big words over a chapter card or a new bridge line (they would pop mid-shot)
 // the line whose stretch holds t (each line owns half of the pause on either side) and that part's own time
 const where = (t: number) => {
   let j = 0;
@@ -69,7 +70,7 @@ const EndScreen: React.FC<{ t: number; at: number }> = ({ t, at }) => {
 
 export const Long: React.FC = () => {
   const { t } = useT();
-  const w = where(t), Part = PARTS[w.part], quiet = L.some((l) => l.chapter && t > l.start - 0.4 && t < l.start + 2.2), subs = SUBS[w.part] ?? 0;
+  const w = where(t), Part = PARTS[w.part], quiet = !L[w.j].src || L.some((l) => l.chapter && t > l.start - 0.4 && t < l.start + 2.2), subs = SUBS[w.part] ?? 0;
   return (
     <AbsoluteFill style={{ background: "#090B1C" }}>
       <LongCtx.Provider value={{ on: true, pass: "world", t: w.t, quiet, subs }}>

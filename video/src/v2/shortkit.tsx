@@ -24,9 +24,9 @@ export const BandCard: React.FC<{ t: number; at: number; children: React.ReactNo
   const k = pop(t, at);
   return <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 1920, padding: "0 60px", background: bg, transform: `scale(${1.15 - 0.15 * Math.min(1, k)})`, opacity: Math.min(1, k * 2), fontFamily: font, fontWeight: 900, textAlign: "center", display: "flex", flexDirection: "column", justifyContent: "center", gap: 24 }}><div style={{ zoom: 1.35, display: "flex", flexDirection: "column", alignItems: "center", gap: 30 }}>{children}</div></div>;
 };
-export const BigWord: React.FC<{ t: number; at: number; text: string; c?: string; top?: number; size?: number }> = ({ t, at, text, c = "#FFFFFF", top = 760, size = 200 }) => {
-  const quiet = React.useContext(LongCtx).quiet; // a long-cut chapter card says it already
-  if (t < at || quiet) return null;
+export const BigWord: React.FC<{ t: number; at: number; text: string; c?: string; top?: number; size?: number; ltop?: number }> = ({ t, at, text, c = "#FFFFFF", top: top0 = 760, size = 200, ltop }) => {
+  const lc = React.useContext(LongCtx), top = lc.on && ltop ? ltop : top0; // ltop: where it sits in the 16:9 long cut
+  if (t < at || lc.quiet) return null; // a long-cut chapter card or bridge line says it already
   const k = pop(t, at);
   return <div style={{ position: "absolute", top, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: size, color: c, WebkitTextStroke: `${size * 0.12}px #0B0E1A`, paintOrder: "stroke fill", transform: `scale(${2.2 - 1.2 * Math.min(1, k)}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5) }}>{text}</div>;
 };

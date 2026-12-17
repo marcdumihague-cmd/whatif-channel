@@ -101,11 +101,11 @@ const Floor: React.FC<ShotProps> = ({ t, t1 }) => {
       </VFrame>
       <HookCard t={t} l1={hook[0]} l2={hook[1]} c="#F7A8C8" until={S(1) - 0.1} top={390} />
       <Part t={t} />
-      {t >= S(1) - 0.05 && t < S(2) && <BigWord t={t} at={S(1) + 0.2} text={yt ? "SECRET DATE" : "YOU VOTED A"} c="#FFE14A" top={430} size={130} />}
+      {t >= S(1) - 0.05 && t < S(2) && <BigWord t={t} at={S(1) + 0.2} text={yt ? "SECRET DATE" : "YOU VOTED A"} c="#FFE14A" top={430} ltop={590} size={130} />}
       {t >= S(1) - 0.05 && t < S(2) && <Label t={t} at={F(1, 0.45)} y={1250} text="THE DEAL: DUMP ZOE" bg="#FF8A8A" />}
-      {t >= S(2) && t < S(3) && <BigWord t={t} at={S(2) + 0.3} text="400 MASKS" c="#9FD3F0" top={430} size={150} />}
+      {t >= S(2) && t < S(3) && <BigWord t={t} at={S(2) + 0.3} text="400 MASKS" c="#9FD3F0" top={430} ltop={590} size={150} />}
       {t >= S(3) && t < S(4) && <Label t={t} at={F(3, 0.5)} y={1250} text="DAD THINKS: DEV" bg="#8EE59B" />}
-      {t >= S(4) && <BigWord t={t} at={S(4) + 0.3} text="SHE HAS NO IDEA" c="#FF6B6B" top={430} size={120} />}
+      {t >= S(4) && <BigWord t={t} at={S(4) + 0.3} text="SHE HAS NO IDEA" c="#FF6B6B" top={430} ltop={590} size={120} />}
       {t >= S(4) && <Label t={t} at={F(4, 0.55)} y={1250} text="$300,000 DEAL · DUMP HER" bg="#FFE14A" />}
     </AbsoluteFill>
   );
@@ -128,7 +128,7 @@ const Door: React.FC<ShotProps> = ({ t, t1 }) => {
         </Prom>
       </VFrame>
       {t < S(6) && <Label t={t} at={S(5) + 1.0} y={1250} text="CHAPERONE · HER DAD" bg="#FFE14A" />}
-      {t >= S(6) && <BigWord t={t} at={F(6, 0.5)} text="WHO IS IT?" c="#FF6B6B" top={430} size={150} />}
+      {t >= S(6) && <BigWord t={t} at={F(6, 0.5)} text="WHO IS IT?" c="#FF6B6B" top={430} ltop={590} size={150} />}
       {t >= S(6) && <Label t={t} at={F(6, 0.75)} y={1250} text="IF HE KNOWS: DEBT IS BACK" bg="#FF8A8A" />}
     </AbsoluteFill>
   );
@@ -146,7 +146,7 @@ const Jace: React.FC<ShotProps> = ({ t, t1 }) => {
         </Prom>
       </VFrame>
       <Label t={t} at={S(7) + 0.3} y={1100} text="JACE · LOST $300,000" bg="#FF8A8A" />
-      <BigWord t={t} at={F(7, 0.6)} text="HE KNOWS" c="#FF6B6B" top={430} size={160} />
+      <BigWord t={t} at={F(7, 0.6)} text="HE KNOWS" c="#FF6B6B" top={430} ltop={590} size={160} />
     </AbsoluteFill>
   );
 };
