@@ -65,7 +65,8 @@
   {
    "scene": "deck",
    "who": "NARRATOR",
-   "text": "11:58. Mia pulls you close."
+   "text": "11:58. Mia pulls you close.",
+   "say": "Eleven fifty-eight. Mia pulls you close."
   },
   {
    "scene": "deck",
