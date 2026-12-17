@@ -145,6 +145,7 @@ Daily hand-off log (user rule 2026-12-10: every day at 16:00 Spain, Claude gives
 - 2026-12-15 (later): the user did not post today ("save it for tomorrow"). 12-16 = TikTok Part 6 + YouTube race again (same files and text); then Part 7 + drop on 12-17.
 - 2026-12-16: TikTok Part 6 (`video/out/ghost6yt.mp4`) + YouTube race (`video/out/yt/race.mp4`) given again. 12-17 = TikTok Part 7 + YouTube drop.
 - 2026-12-16 (later): user posted both and asked for another: YouTube drop (`video/out/yt/drop.mp4`, "Money Fell From the Sky ($1,000,000)") given. YouTube standalones left: only the long 16:9 `doubt`. 12-17 = TikTok Part 7 (+ new standalones needed for YouTube).
+- 2026-12-17: TikTok Part 7 (`video/out/ghost7yt.mp4`). No YouTube Short standalone left; suggested the GHOST Full Story (16:9) for YouTube and a no-vote own1 cut. 12-18 = TikTok Part 8.
 - 2026-12-10 (lockedin) `steal` standalone ("Split or Steal With My Crush ($100,000)", 32 s, comp `Steal`): POSTED on lockedin 2026-12-10 12:56 UTC (https://www.instagram.com/reel/DgxNFcXOH7_/), A/B comments + a follow-reason comment posted (user to pin the follow one first).
 - 2026-12-11 (lockedin) `car` standalone ("Last Hand on the Car Wins It ($200,000)", 29 s, comp `Car`): POSTED on lockedin 2026-12-11 12:53 UTC (https://www.instagram.com/reel/DgzxgaSz2yl/), A/B comments posted. steal flat at 1,983.
 | number (lockedin standalone, "$10,000 or Her Number?") | posted 2026-12-12 ~12:55 UTC | https://www.instagram.com/reel/Dg2WIxmBHHO/ (media 18123238022095876); 29 s; she tests you, you win |
