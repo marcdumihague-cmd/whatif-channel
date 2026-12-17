@@ -721,6 +721,12 @@ elif name == "doubt":  # cues mirror video/src/dt/Episode.tsx: a soft phone buzz
     place(sfx, es("crowd/cheer"), F(find("Then 10 more"), 0.3), 0.22)  # the ovation
     place(sfx, buzz, S(find("Ding. But not your phone")), 0.3)  # Theo's phone
     quiets = [(S(find("Asch.")) - 0.6, E(find("Asch."))), (S(find("Ding. But not your phone")) - 0.4, S(find("Ding. But not your phone")))]
+elif name == "rent1":  # cues mirror video/src/rn/Short.tsx; soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("bag/drop"), F(4, 0.4), 0.25)  # card declined
+    place(sfx, es("bag/drop"), F(11, 0.55), 0.2)  # the envelope
+    for k in range(4): place(sfx, es("heart/beat"), S(13) + k * 0.5, 0.3)  # her note
+    quiets = [(S(8) - 0.2, E(8) + 0.2), (S(13) - 0.2, E(14) + 0.3)]
 elif name == "rich1":  # cues mirror video/src/wn/Short.tsx; soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), F(4, 0.5), 0.25)  # you bought the dealership

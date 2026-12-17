@@ -1,0 +1,126 @@
+{
+ "duration": 50.987,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MASON",
+   "text": "Move, broke boy. Real men drive Lamborghinis.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.846
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "That Lamborghini is yours. He rents it from you. 800 dollars a day.",
+   "say": "That Lamborghini is yours. He rents it from you. Eight hundred dollars a day.",
+   "hit": true,
+   "start": 4.026,
+   "end": 8.244
+  },
+  {
+   "scene": "hook",
+   "who": "MIA",
+   "text": "Mason! Can I get a ride?",
+   "start": 8.424,
+   "end": 10.832
+  },
+  {
+   "scene": "hook",
+   "who": "MASON",
+   "text": "Get in, Mia. Broke boy walks.",
+   "start": 11.012,
+   "end": 12.831
+  },
+  {
+   "scene": "garage",
+   "who": "NARRATOR",
+   "text": "Day 3. His card gets declined.",
+   "say": "Day three. His card gets declined.",
+   "hit": true,
+   "start": 13.131,
+   "end": 15.458
+  },
+  {
+   "scene": "garage",
+   "who": "MASON",
+   "text": "Bro. Let me keep it till prom. I'll pay double.",
+   "start": 15.638,
+   "end": 18.987
+  },
+  {
+   "scene": "garage",
+   "who": "YOU",
+   "text": "Double. Cash. By Friday.",
+   "start": 19.167,
+   "end": 20.838
+  },
+  {
+   "scene": "locker",
+   "who": "MIA",
+   "text": "Mason asked to borrow 3,000 dollars. Just till Friday.",
+   "say": "Mason asked to borrow three thousand dollars. Just till Friday.",
+   "start": 21.138,
+   "end": 25.954
+  },
+  {
+   "scene": "locker",
+   "who": "MIA",
+   "text": "It's everything I saved for my mom's surgery.",
+   "start": 26.134,
+   "end": 28.534
+  },
+  {
+   "scene": "locker",
+   "who": "YOU",
+   "text": "Mia, don't give him that money.",
+   "start": 28.714,
+   "end": 30.528
+  },
+  {
+   "scene": "locker",
+   "who": "MIA",
+   "text": "Jealous much? At least he has a car.",
+   "start": 30.708,
+   "end": 33.766
+  },
+  {
+   "scene": "friday",
+   "who": "NARRATOR",
+   "text": "Friday. Mason pays you. In cash.",
+   "hit": true,
+   "start": 34.066,
+   "end": 37.051
+  },
+  {
+   "scene": "friday",
+   "who": "MASON",
+   "text": "There. Now stay away from my girl.",
+   "start": 37.231,
+   "end": 39.635
+  },
+  {
+   "scene": "friday",
+   "who": "NARRATOR",
+   "text": "There's a note in the envelope. In Mia's handwriting.",
+   "hit": true,
+   "start": 39.815,
+   "end": 42.518
+  },
+  {
+   "scene": "friday",
+   "who": "NARRATOR",
+   "text": "For Mom's surgery. Don't spend it.",
+   "start": 42.698,
+   "end": 44.807
+  },
+  {
+   "scene": "friday",
+   "who": "NARRATOR",
+   "text": "What do you do? The most liked comment decides. Follow for Part 2.",
+   "say": "What do you do? The most liked comment decides. Follow for part two.",
+   "start": 44.987,
+   "end": 49.787
+  }
+ ]
+}

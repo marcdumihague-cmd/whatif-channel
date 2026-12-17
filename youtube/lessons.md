@@ -520,3 +520,19 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-16 (misterwhatif): world-space signs high on a set collide with the money HUD as soon as the camera pushes in. Show such signs only in the wide shots (a `sign` prop per shot), and keep pills and labels off faces and signs (bottom band above the captions).
 - 2026-12-16 (all): voice.wav/mix.wav are gitignored, so a new container only has them for parts voiced there (parts 1-2 of $100 were gone). voice.py is seeded per attempt, so re-voicing the same script.json reproduces the takes; compare the new timeline.json with git before trusting it.
 - 2026-12-17 (ghost): the GHOST Full Story (8:04, `episodes/ghostfull/`, `video/src/gl/Long.tsx`) was built the other way round from $100's `Wide` mode, and a few things only showed up in its stills: (1) reused takes must keep `"speed": 1` in the long script, or voice.py speeds them up a second time; (2) part titles and big words that pop on a part's own beat look random under a NEW bridge line or a chapter card: hide them there (`LongCtx.quiet`); (3) counters that restart per part (subscribers 5.0M at the end of Part 4, 4.7M at the start of Part 5) jump backwards in one video: add a per-part offset so they climb the whole way; (4) Short words placed high (top ~430) land on world signs/banners in 16:9: give them a long-cut position (`BigWord ltop`); (5) drop each part's own end card and "PREVIOUSLY" title, keep its labels. Check stills every 4 s of the final file: 3 of these were only visible there.
+
+- 2026-12-17 (ghost): **A brand-new Part 1 on the GHOST engine broke out as a morning trial reel.** own1 "My Crush's Dad
+  Doesn't Know I Own His Company" (insult from her dad on frame 1, secret by second 3, a moving money number, ends on
+  "Fire him, or save his job?" + "the most liked comment decides"), posted as ONE trial at 06:46 UTC: 174 views at
+  30 min, 2.1K at 1 h, 7.5K at 2 h, **27.6K at 3 h**, avg watch 21 s → 29 s of 48 s (61%), 110 comments, top comment
+  384 likes. Same engine, new premise = it repeats (GHOST P1 was not luck). A trial in the 06:30-08:00 UTC batch can
+  take off within hours; don't wait for the evening to judge.
+- 2026-12-17 (ghost): own1's trial reached **326K views the same day** (reach 191K, avg watch 64%), while late GHOST
+  parts' trials (Parts 9-11) stalled at 4-9K. Trial reels go to non-followers: a story a stranger understands cold
+  (new Part 1) travels; a Part 9+ that needs earlier parts doesn't. For reach, start new Part 1s; keep late parts for
+  followers.
+- 2026-12-17 (ghost, user feedback): **Never make a video the user didn't ask for, and never hand over Part N for a channel
+  that doesn't have Part 1.** "Give me another" after a series Part 1 did NOT mean its Part 2: the user has 2 YouTube
+  channels, and Part 2 on one channel with Part 1 on the other makes no sense. A series' parts go on the SAME channel
+  as its Part 1, in order, only after the earlier part is posted there. If the next video for a channel is unclear (no
+  standalone left), ask which channel and what, before making anything.
