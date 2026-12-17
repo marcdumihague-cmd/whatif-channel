@@ -82,6 +82,10 @@ every line up 1.1x without changing pitch (about 165 -> 180 words a minute; `"pa
 **Keep learning after every video (user rule, 2026-12-04):** "constantly, non stop be learning"; copy what works in
 similar reels. Before each video: an outlier scan of what's winning now and one borrowed element; after each video's
 stats: map the curve to the script, write the lesson, update `youtube/playbook.md` (section F) the same day.
+**Measure every video with eyes (user rule, 2026-12-17, every channel):** before each post run the eyes check and the
+cold-stranger test (`youtube/playbook.md` E), and after each post judge trials by likes/reach at 2-3 h (F.8). Each new
+finding goes into `research/` + `youtube/lessons.md` the same day, pushed to `main`. Baseline study:
+`research/eyes-study-own1-2026-12-17.md` (why own1 got 638K).
 **Share only NEW learnings (user rule, 2026-12-05, given to every session):** every time a session posts a video and reads
 its insights, it writes what it learned to the repo and pushes it to `main` (merge `origin/main` first) so the other
 channels get it. First read `youtube/lessons.md`, `youtube/playbook.md` and `research/` and add only what is new:

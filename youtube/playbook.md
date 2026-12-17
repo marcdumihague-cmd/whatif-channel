@@ -106,6 +106,15 @@ Quality gate, every video, before ANY post (trial or main):
 - [ ] Packaging with research: title scored (title.py), 5 researched hashtags, caption linted (ig-caption), follow
       line in the caption, pinned A/B comments, cover frame = crush + money/stake.
 
+- [ ] **eyes check (all channels, 2026-12-17, `research/eyes-study-own1-2026-12-17.md`):** `eyes index video/out/<name>.mp4`,
+      then `eyes dna <id>` (if `eyes` is missing: `./scripts/setup.sh`). Target band, measured on the two hits (own1
+      638K, GHOST Part 1 191K): 18-21 cuts/min, median shot 2.3-3.0 s, at most 25% of shots over 4 s, 150-170 words/min,
+      first word at 0.0 s, a cut in the first 3 s, the last 10 s NOT static (stage the vote as moving beats). Outside the
+      band = look at that part again. Paste the numbers into the episode's packaging.md.
+- [ ] **Cold-stranger test (2026-12-17):** read the script as someone who never saw the account. Any line that needs an
+      earlier part ("you voted", a name or debt from Part 4) is cut or explained in 3 words. own1 (needs nothing) got
+      638K; GHOST Parts 6-11 (same kit, same edit pace, needed the backstory) got 4-29K.
+
 ## F. Learn after every video (the loop)
 0. Series accounts post daily (user 2026-12-08). **Posting time (slot test result, 2026-12-15, misterwhatif12):**
    post the main part at **12:00-14:00 UTC**; if the part isn't through the quality gate by 14:00, post at
@@ -126,3 +135,11 @@ Quality gate, every video, before ANY post (trial or main):
    Series Part 1 ends "The most liked comment decides what happens next", on a dilemma with an obvious 3-word
    answer; give the viewer a secret by second 5; line 1 is an insult or threat; two escalations in the last 20 s;
    post 18:30-20:00 UTC; judge a reel at 12-24 h, not 1 h.
+8. (2026-12-17, `research/eyes-study-own1-2026-12-17.md`) **Judge a trial by likes/reach at 2-3 h, not watch %.** Every
+   trial kept 55-69% watch, hit or flop; likes/reach separated them: own1 6.5%, GHOST's best parts 3.6-5.3%, stalled
+   parts 2.2-3.3%. 5%+ = it's working, continue it. Under 3.5% = the premise isn't landing with strangers: make a new
+   Part 1. When a trial goes viral, the follower slot gets the NEXT part, not a re-cut of the same story (own1's
+   follower cut: 5.9 s avg watch, "u alr did dat vid").
+9. (2026-12-17) Niche read for titles (YouTube Shorts, this month, 156 videos): first-person titles ("My Crush…",
+   "I…") median 74K vs 1.8K; one emoji helps; "Part N" in the TITLE goes with low medians (keep it in the video,
+   test dropping it from YouTube titles); on YouTube the crush hits run 96-140 s.

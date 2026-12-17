@@ -536,3 +536,9 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   channels, and Part 2 on one channel with Part 1 on the other makes no sense. A series' parts go on the SAME channel
   as its Part 1, in order, only after the earlier part is posted there. If the next video for a channel is unclear (no
   standalone left), ask which channel and what, before making anything.
+- 2026-12-17 (ghost, eyes study, `research/eyes-study-own1-2026-12-17.md`): **own1 (638K) was cut exactly like GHOST
+  Part 1 and like the GHOST parts that flopped** (eyes: ~19 cuts/min, 2.9 s shots, 155 wpm). Editing pace inside our
+  band doesn't decide views. What decided it: a complete story a stranger gets from zero, insult at 0.0 s, secret by
+  4 s, a revenge-vs-mercy vote. Likes/reach (6.5% vs 2-3%) is the early signal of that; watch % is not. Every
+  channel: run the eyes check and the cold-stranger test before posting (playbook E), judge trials by likes/reach (F.8).
+
