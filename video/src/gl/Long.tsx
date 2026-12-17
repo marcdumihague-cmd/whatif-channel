@@ -5,7 +5,7 @@
 // width, pass "over" = the part's labels, words and counter, scaled. Short-only bits (hook card, PART badge, vote,
 // follow pill) switch themselves off. Chapter cards mark each part; captions and one continuous mix are the long cut's own.
 import React from "react";
-import { AbsoluteFill, Audio, staticFile } from "remotion";
+import { AbsoluteFill, Audio, Freeze, staticFile } from "remotion";
 import timeline from "../../public/ghostfull/timeline.json";
 import { useT, pop, ease } from "../ll/kit";
 import { Captions, font } from "../v2/kit";
@@ -83,6 +83,21 @@ export const Long: React.FC = () => {
       <EndScreen t={t} at={L.find((l) => l.endcard)!.start - 0.2} />
       <Captions t={t} lines={L.filter((l) => l.text)} colors={COLORS} />
       <Audio src={staticFile("ghostfull/mix.wav")} />
+    </AbsoluteFill>
+  );
+};
+
+// thumbnail: the set alone (no captions, counters or labels) frozen at a chosen second, plus the hook words
+export const Thumb: React.FC<{ at?: number }> = ({ at = 76 }) => {
+  const w = where(at), Part = PARTS[w.part];
+  const word = (s: string, top: number, size: number, c: string) => <div style={{ position: "absolute", top, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: size, color: c, WebkitTextStroke: `${size / 7}px #0B0E1A`, paintOrder: "stroke fill", transform: "rotate(-3deg)" }}>{s}</div>;
+  return (
+    <AbsoluteFill style={{ background: "#090B1C" }}>
+      <Freeze frame={Math.round(at * 30)}><div style={{ width: 1920, height: 1080, transform: "scale(0.6667)", transformOrigin: "0 0" }}>
+        <LongCtx.Provider value={{ on: true, pass: "world", t: w.t, quiet: true, subs: 0 }}><AbsoluteFill style={{ visibility: "hidden" }}><Part /></AbsoluteFill></LongCtx.Provider>
+      </div></Freeze>
+      {word("SHE HAS NO IDEA", 24, 118, "#FFFFFF")}
+      <div style={{ position: "absolute", right: 40, bottom: 40, padding: "10px 26px", borderRadius: 18, background: "#22C55E", border: "8px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 84, color: "#FFFFFF", transform: "rotate(4deg)" }}>$300,000</div>
     </AbsoluteFill>
   );
 };

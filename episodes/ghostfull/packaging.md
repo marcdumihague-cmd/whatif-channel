@@ -31,7 +31,7 @@ Walmart After Closing 1 Year (Full Story)"; "The Full Story (All 6 Parts)" compi
 Alternative to A/B test in Studio: `I'm Secretly My Crush's Favorite YouTuber (Full Story)`.
 
 ## Thumbnail
-You (hoodie) pulling the white GHOST mask off, Zoe shocked beside you, the prom lights behind; 3 words "SHE HAS NO IDEA"
+You (hoodie) in the white GHOST mask in the school cafeteria, the whole school and Zoe staring in shock (the Part 2 unmasking, 1:16; it read clearer than the prom shots, which are busy and dark at feed size); 3 words "SHE HAS NO IDEA"
 + a "$300,000" tag. Why: one face reveal = the series' premise in a picture; the winners' thumbnails in
 `research/what-wins-2026-12-03.md` are a character, a big emotion and 2-4 words. Checked at feed size.
 
