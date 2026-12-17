@@ -26,6 +26,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 - Part 1 ends "The most liked comment decides what happens next" (no options). **From Part 2's vote on, ALL comments decide (user,
   2026-12-05):** "Comment A or B", count every A and B comment, most votes wins (not the top comment). Part 2+: "You guys voted for ___"
   early, a ~4-line catch-up over action, two tempting risky options, "Vote in the comments".
+  Since Part 9 (2026-12-14): one vote per person (two accounts posted 40 and 30 "B" comments each on Part 9).
 - Follow nudge: "+ Follow for Part N+1" pill near the end question; caption line "Follow so you don't miss Part N+1".
 - 50-65 s per part. A new place every 6-8 s.
 - After 4-6 parts: "The Full Story (All Parts)".
@@ -50,6 +51,13 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
 | 2 | You unmask in front of the school, +1M subs, Zoe flirts; Jace posts your address, 200 fans on the lawn, Mom at the door. A: go live on the lawn, 5M watching, Mom too / B: spend $250,000, buy Mom a new house somewhere else tonight (the user's option) (first options "tell Mom / hide at Zoe's" dropped as too weak, user 2026-12-05) | **B, 90 to 32** (typed A/B comments on the 2 posts with these options, 2026-12-06 09:00 UTC; ~15 said "both", several "C: sue Jace", not counted). Part 3 trials posted 2026-12-06 09:1x UTC |
 | 3 | The move: $250K house paid in cash, new school, Zoe transferred, Jace moved in next door. A: let Zoe stay over (Jace is watching) / B: pay Jace $100K to move away | **A, 99 to 14** (all typed A/B comments, 2026-12-07; write-ins "sue Jace" / "call the police" for the 2nd time -> Part 4 option B) |
 | 4 | Zoe stays over, Jace films it, 9M views, a $500K brand deal, her dad (a lawyer) threatens to sue. A: film the $500K video anyway / B: sue Jace first | **B, 186 to 27** (all typed A/B comments, 2026-12-09 06:30 UTC) |
+| 5 | You sue Jace for $1M and win; the IRS wants $2M in taxes. A: pay it all / B: make 2 million in 7 days | **A, 37 to 22** (all comments; ~6 write-ins "he's a minor") |
+| 6 | Broke, $12; brands cancel; Jace offers $1M for GHOST; Zoe booked an $800 birthday table. A: sell GHOST to Jace / B: tell the truth on camera, tonight | **B, 37 to 2** (all comments, 2026-12-12 06:20 UTC; write-ins "break up with Zoe", "she's a gold digger") |
+| 7 | You confess live; fans send $90,000; Zoe alone at her $800 birthday table, Jace sits down and pays. A: run there, still live / B: buy out the whole restaurant | **B, 92 to 55** (all comments, 2026-12-13 06:30 UTC; write-ins "slime Jace", "leave Zoe") |
+| 8 | You buy the restaurant live, Jace kicked out, then page 2: $300,000 of debt. A: open GHOST's restaurant, live every night / B: sell Jace half, debt included | **A, 86 to 3** (all comments, 2026-12-14 06:30 UTC; ~6 more A written other ways) |
+| 9 | GHOST's opens: $40,000 night 1, Zoe's family of 30 eats free, Jace buys your debt from the bank: 30 days. A: cook-off vs Jace, winner takes all / B: call Zoe's lawyer dad | **B, 35 to 1** (one vote per person, all 3 posts, 2026-12-15 06:30 UTC; 2 spam accounts posted 70 B between them; write-ins "slime Jace", "break up with Zoe") |
+| 10 | Zoe's lawyer dad voids the $300,000 loan (you're 16), his price: break up with Zoe tonight; Zoe bursts in "GHOST is taking me to prom!". A: take the deal, date Zoe in secret / B: say no, owe Jace $300,000 | **A, 48 to 20** (one vote per person, all 3 posts, 2026-12-16 06:20 UTC; write-ins "get another lawyer" x5, "break up, she's a gold digger" x3) |
+| 11 | Masquerade prom with Zoe; the chaperone is her dad; Jace: "Mr. Hale! I know who it is." A: pull off your mask in front of him / B: grab Zoe and run | **A, 13 to 6** (one vote per person, 2026-12-16; write-in "dump Zoe, gold digger") |
 
 ## Beat map, Part 1 (stacked mini peaks; estimated times)
 0 s insult (70) · 9 s "standing right next to her" (contrast, 90) · 13 s you, masked, on camera · 17 s mom at the
@@ -67,3 +75,31 @@ turned into generic drama. From Part 5 on, every part must run on a secret the v
 **Vote options (user rule, 2026-12-05):** both options must lead to more parts; neither may end the story early. Test each with "if this wins, what are the next 2-3 parts?". Only the last 1-2 parts may offer an ending.
 - **Option rule (user, 2026-12-05):** an option must be something people WANT to type: a flex, a payback or a bold move ("show ur face" got 1,174 likes). Defensive options (hide, explain, wait) get few comments. Both options keep the stakes high and open a new problem.
 - **Option comments (user, 2026-12-05):** right after posting a part with options, Claude posts the two comments "A: ..." and "B: ..." itself (API; it can't pin them).
+
+## STOPPED after Part 11 (user, 2026-12-16)
+Best post per part fell from 133,520 (Part 1) to 3,708 (Part 11). The user gave 10 days (to 2026-12-26) to get one video
+over 100,000 views. The account now posts brand-new Part 1s until one works (~20,000 views in 24 h with >=50% watch share),
+then continues only that series.
+
+## Part 12, the FINAL (user, 2026-12-16) and the long YouTube cut
+The user asked for a last part ending the series and a long YouTube version "edited well, not just a compilation".
+- Part 12 (`episodes/ghost12/`, comp `Ghost12`, `video/out/ghost12.mp4`, 1:02): you unmask yourself, Dad's deal is off and
+  exposed in front of 400 masks, the clip gets 30M views and $1M of brand deals, you pay Jace all $300,000, Dad becomes
+  your lawyer ("10 percent. And dinner on Sundays"), Zoe: "I'm marrying GHOST". No options. Packaging: its `packaging.md`.
+- The Full Story (`episodes/ghostfull/`, comp `GhostFull`, 16:9, 8:04): built by `episodes/ghostfull/build.py` from the
+  parts' own takes (cold open from Part 12, recaps/votes/hooks cut, 5 new narrator bridges, chapter cards); drawn by
+  `video/src/gl/Long.tsx` through `LongCtx` in `video/src/v2/vertical.tsx`. Packaging: its `packaging.md`.
+
+## New starts
+| # | Date | Story | Hook card | Best post views (3 h / 24 h) | Watch | Verdict |
+|---|---|---|---|---|---|---|
+| 1 | 2026-12-17 | own1 "My Crush's Dad Doesn't Know I Own His Company" | | trial 06:46 UTC (https://www.instagram.com/reel/DhCkW-8gJg1/): 0.5 h 174 · 1 h 2,085 · 2 h 7,540 · **3 h 27,592** (reach 13,041, 750 likes, 110 comments, 49 shares, 138 saves) | 21.0 s → 29.3 s of 47.8 s (61%) · followers post 19:26 UTC (https://www.instagram.com/reel/DhD7asNh5O9/, media 18082537481768715) | **WORKS at 3 h** (past 20K, >50% watch). **326,257 views** by ~16:00 UTC same day (reach 191K, avg watch 30.8 s = 64%): the 100K goal is passed. Account 3,763 followers. Top comment 384 likes: "Save him but show him who you are first". Part 2 next. |
+| 2 | (building) | fake1 "My Crush Is Paying Me $1,000 to Be Her Fake Boyfriend" (`episodes/fake1/`): fake-dating trope + secret crush, bet, rival's dad's $10,000 check at the end | | | | |
+
+## Decision 2026-12-17 (user: "do what you think is best")
+- The **own series** ("My Crush's Dad Doesn't Know I Own His Company") is the main series: one part a day, trial 06:30-08:00
+  UTC + follower cut ~19:30 UTC, A/B vote from Part 2 on. Code pattern `video/src/o2/`.
+- The **GHOST series stays finished**: Part 12 (final) posts 2026-12-18 12:50 UTC; its Full Story is the YouTube long video.
+  Reason: its main posts still get ~30K from followers, but its trials stalled at 4-9K, and the story has a proper ending.
+- **Reach rule:** when an own part's trial is under ~10K at 24 h, the morning trial slot goes to a new Part 1 (fake1 is
+  ready to animate) and that own part goes to followers only.

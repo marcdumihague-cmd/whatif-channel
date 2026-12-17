@@ -595,6 +595,108 @@ elif name in ("ghost6", "ghost6yt"):  # cues mirror video/src/g6/Short.tsx; ears
     for k in range(5):
         place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(10) - 0.4, S(10))]
+elif name in ("ghost7", "ghost7yt"):  # cues mirror video/src/g7/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("switch/lamp"), 0.2, 0.22)  # the ring light, live
+    chips = es("chips/stack")
+    for k in range(5):
+        place(sfx, chips, S(3) + 0.2 + k * (S(5) - S(3) - 0.6) / 5, 0.22)  # each Super Chat lands
+    place(sfx, es("crowd/cheer"), S(5) + 0.1, 0.12)  # the chat goes wild (soft)
+    place(sfx, es("plate/ceramic"), S(6) + 0.4, 0.18)  # the restaurant
+    place(sfx, es("step/floorboard"), S(9) - 0.5, 0.25)  # Jace walks up
+    place(sfx, es("book/place"), S(10) + 0.1, 0.25)  # the paid bill on the table
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(9) - 0.3, S(9))]
+elif name in ("ghost8", "ghost8yt"):  # cues mirror video/src/g8/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("phone/vibrate"), 0.3, 0.25)  # the call to the restaurant
+    place(sfx, es("chips/stack"), S(1) + 0.4, 0.22)  # SOLD
+    place(sfx, es("plate/ceramic"), S(3) + 0.3, 0.18)  # the restaurant
+    place(sfx, es("step/floorboard"), S(8) + 0.2, 0.25)  # Jace walks out
+    place(sfx, es("book/place"), F(8, 0.55), 0.25)  # page 2
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(10) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(9) - 0.3, S(9))]
+elif name in ("ghost9", "ghost9yt"):  # cues mirror video/src/g9/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("plate/ceramic"), 0.3, 0.2)  # opening night
+    place(sfx, es("chips/stack"), S(4) + 0.3, 0.22)  # $40,000
+    place(sfx, es("plate/ceramic"), S(5) + 0.2, 0.18)  # Zoe's family table
+    place(sfx, es("book/place"), S(7) + 0.3, 0.22)  # the receipt
+    place(sfx, es("step/floorboard"), S(8) + 0.2, 0.25)  # Jace walks in
+    place(sfx, es("book/place"), S(9) + 0.4, 0.25)  # the debt papers
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(9) - 0.3, S(9))]
+elif name in ("ghost10", "ghost10yt"):  # cues mirror video/src/g10/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("book/place"), 0.3, 0.22)  # Dad's papers on the desk
+    place(sfx, es("book/place", seed=2), F(2, 0.75), 0.3)  # the VOID stamp
+    place(sfx, es("chips/stack"), S(4) + 0.3, 0.2)  # the debt drains to $0
+    place(sfx, es("step/floorboard"), S(7) - 0.1, 0.25)  # Zoe bursts in
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(8) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(5) - 0.3, S(5))]
+elif name in ("ghost11", "ghost11yt"):  # cues mirror video/src/g11/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("chips/stack"), 0.35, 0.2)  # the debt drains to $0
+    place(sfx, es("crowd/cheer"), S(2) + 0.2, 0.1)  # 400 masks on the floor
+    place(sfx, es("door/opening"), S(5) - 0.1, 0.25)  # the chaperone walks in
+    for k in range(4):
+        place(sfx, es("step/floorboard", seed=k, events=1), S(5) + 0.3 + k * 0.4, 0.2)  # Dad's steps across the floor
+    place(sfx, es("gasp/breath"), S(7) + 0.1, 0.2)  # Jace
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(8) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(6) - 0.3, S(6))]
+elif name == "ghostfull":  # the long cut: each part's own effects (its sfx.wav stem, `mix.py <part> --stem`), laid where
+    # video/src/gl/Long.tsx shows that part's picture (each line owns half the pause on either side), + a swoosh per chapter
+    stems = {}
+    for j, l in enumerate(L):
+        part, base = (l["src"][0], l["src"][2]) if "src" in l else l["vis"]
+        if part not in stems:
+            stems[part] = sf.read(ROOT / "video/public" / ("ghost12" if part == 12 else f"ghost{part}yt") / "sfx.wav", dtype="float32")[0]
+        a = 0 if j == 0 else (E(j - 1) + S(j)) / 2
+        b = n / SR if j == len(L) - 1 else (E(j) + S(j + 1)) / 2
+        src0 = int(max(0, base + a - S(j)) * SR)
+        seg = stems[part][src0:src0 + int(b * SR) - int(a * SR)]
+        sfx[int(a * SR):int(a * SR) + len(seg)] += seg
+        if l.get("chapter"):
+            place(sfx, swoosh(), S(j) - 0.4, 0.12)
+elif name == "ghost12":  # cues mirror video/src/g12/Short.tsx (the FINAL); earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    for k in range(4):
+        place(sfx, beat_, S(3) + k * 0.6, 0.3)  # you reach for your mask
+    place(sfx, es("gasp/breath"), S(4) + 0.4, 0.2)  # the mask comes off
+    place(sfx, es("chips/stack"), S(5) + 0.3, 0.2)  # the debt climbs back
+    place(sfx, es("crowd/cheer"), S(7) + 0.1, 0.08)  # 400 masks turn around
+    place(sfx, es("phone/vibrate"), S(8) + 0.2, 0.25)  # the clip trends
+    place(sfx, es("chips/stack", seed=1), F(9, 0.55), 0.2)  # +$1,000,000
+    place(sfx, es("door/opening"), S(10) + 0.2, 0.25)  # Jace's door
+    place(sfx, es("chips/stack", seed=2), F(10, 0.5), 0.2)  # paid: the debt drains to $0
+    for k in range(4):
+        place(sfx, es("step/concrete", seed=k, events=1), S(12) + 0.4 + k * 0.4, 0.18)  # Dad walks up
+    place(sfx, es("crowd/cheer", seed=1), S(15) + 0.2, 0.1)  # THE END
+    quiets = [(S(4) - 0.3, S(4))]
+elif name == "own1":  # cues mirror video/src/ow/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("chips/stack"), 0.35, 0.2)  # what you secretly own climbs to $2.4 billion
+    place(sfx, es("book/place"), S(2) + 0.2, 0.25)  # the will on the desk
+    for k in range(4):
+        place(sfx, es("step/concrete", seed=k, events=1), 0.15 + S(6) + k * 0.33, 0.18)  # you walk into the boardroom
+    place(sfx, es("book/place", seed=2), S(7) + 0.3, 0.25)  # the layoff list
+    place(sfx, es("phone/vibrate"), S(9) - 0.4, 0.3)  # Ella calls
+    place(sfx, es("door/opening"), S(10) + 0.3, 0.25)  # her dad walks in
+    beat_ = es("heart/beat")
+    for k in range(6):
+        place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the begging and the question
+    quiets = [(S(8) - 0.3, S(8))]
 elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign
@@ -715,6 +817,8 @@ if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their 
     hype_kit()
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
+if "--stem" in sys.argv:  # the effects alone, for the long cut (video/src/gl) to reuse
+    sf.write(pub / "sfx.wav", sfx, SR)
 sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
 music = beat(n)
 # duck the music under speech, and drop it out for the quiet climax moments

@@ -1,0 +1,71 @@
+{
+ "duration": 39.284,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Zoe's dad can make your 300,000 dollar debt disappear. In 1 day.",
+   "hit": true,
+   "start": 0.0,
+   "end": 4.586
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you called Zoe's dad. The lawyer.",
+   "start": 4.886,
+   "end": 7.446
+  },
+  {
+   "scene": "office",
+   "who": "DAD",
+   "text": "You're 16. A loan signed by a minor? In court, it's gone.",
+   "start": 7.746,
+   "end": 12.774
+  },
+  {
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "In most US states, a minor can cancel almost any contract.",
+   "start": 12.954,
+   "end": 16.162
+  },
+  {
+   "scene": "office",
+   "who": "YOU",
+   "text": "So I owe Jace nothing?!",
+   "start": 16.342,
+   "end": 18.094
+  },
+  {
+   "scene": "office",
+   "who": "DAD",
+   "text": "Nothing. My price? Break up with Zoe. Tonight.",
+   "hit": true,
+   "start": 18.274,
+   "end": 22.113
+  },
+  {
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "Zoe doesn't know about the debt. Or the deal. She's right outside the door.",
+   "start": 22.413,
+   "end": 27.622
+  },
+  {
+   "scene": "burst",
+   "who": "ZOE",
+   "text": "Dad! GHOST is taking me to prom!",
+   "hit": true,
+   "start": 27.922,
+   "end": 30.157
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: take the deal, date Zoe in secret. B: say no, and owe Jace 300,000. Which one? Subscribe for Part 11.",
+   "start": 30.457,
+   "end": 38.084
+  }
+ ]
+}

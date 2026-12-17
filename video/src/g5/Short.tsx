@@ -12,7 +12,7 @@ import lipsYT from "../../public/ghost5yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, MOM, HOST, OWNER, extra, font, Look, Layer, Grad, Bloom, Dust } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Follow, Label, Vote } from "../v2/shortkit";
 import { Hallway } from "../tw/sets";
 import { LawOffice } from "../me/sets";
@@ -90,7 +90,7 @@ export const Gallery: React.FC<{ t: number; children?: React.ReactNode }> = ({ t
 const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I SUED MY BULLY", "FOR $1,000,000"], alt = false) => {
 const { S, F, say } = lines(TL, lp);
 const subs = (t: number) => Math.round(5090000 + t * 700);
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => React.useContext(LongCtx).on || t > S(1) ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 5</div>
 );
 
