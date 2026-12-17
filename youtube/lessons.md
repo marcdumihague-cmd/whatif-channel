@@ -526,3 +526,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   30 min, 2.1K at 1 h, 7.5K at 2 h, **27.6K at 3 h**, avg watch 21 s → 29 s of 48 s (61%), 110 comments, top comment
   384 likes. Same engine, new premise = it repeats (GHOST P1 was not luck). A trial in the 06:30-08:00 UTC batch can
   take off within hours; don't wait for the evening to judge.
+- 2026-12-17 (ghost): own1's trial reached **326K views the same day** (reach 191K, avg watch 64%), while late GHOST
+  parts' trials (Parts 9-11) stalled at 4-9K. Trial reels go to non-followers: a story a stranger understands cold
+  (new Part 1) travels; a Part 9+ that needs earlier parts doesn't. For reach, start new Part 1s; keep late parts for
+  followers.
