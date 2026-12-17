@@ -140,10 +140,14 @@ const Door: React.FC<ShotProps> = ({ t, t1 }) => {
   );
 };
 
-// 12: the vote over the two of you at the door
+// 12: the vote staged as beats (eyes: own1's moving ending vs a held two-shot): A on you, B on her, pull back to vote
 const End: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
-    <VFrame t={t} cam={cuts(t, [[0, C(940, 520, 1.7), C(940, 510, 1.8)]], t1)}>
+    <VFrame t={t} cam={cuts(t, [
+      [0, C(1060, 500, 2.3), C(1060, 490, 2.45)],
+      [F(12, 0.35), C(820, 500, 2.3), C(820, 490, 2.45)],
+      [F(12, 0.62), C(940, 540, 1.6), C(940, 520, 1.75)],
+    ], t1)}>
       <Porch t={t} day>
         <Person x={1060} y={985} look={ME} mood="worried" t={t} p={pose("shrug", { turn: -0.4 })} flip seed={1} />
         <Person x={820} y={985} look={ELLA} mood="cry" t={t} p={pose("holdBoth", { turn: 0.4, head: -6 })} seed={3} tear />
