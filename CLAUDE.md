@@ -233,6 +233,12 @@ instead (it is the channel's voice). It is a draft until the user approves it.
   caveman"; off with "normal mode"). From JuliusBrussee/caveman. Only when the user turns it on, and only
   for chat replies: scripts, packaging text, lessons and anything saved to a file stay in normal writing.
 
+- `eyes` (claude-eyes): lets Claude "watch" a video: `eyes index <url-or-file>`, then `eyes dna ID` (cuts/min, shot
+  lengths, words/min, on-screen text, loudness), `eyes search`, `eyes compare REF ID`. Use it to measure what a winning
+  reel does and to check our renders against it. Installed by `scripts/setup.sh` (pinned). Public repo: other creators'
+  transcripts/frames stay in `~/.cache/eyes`, only our numbers go to `research/`. From moritzkremb/claude-eyes, added
+  2026-12-17 at the user's request after a safety review.
+
 Sources, versions and licences: `third_party/README.md`.
 
 ## Coding rules

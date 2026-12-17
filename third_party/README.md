@@ -11,6 +11,7 @@ nothing to install. To update one, re-copy from its repo and change the commit h
 | `headroom` | https://github.com/headroomlabs-ai/headroom | 3c66c91eea3ad8cf77d7d66abe484cee876271eb | Apache-2.0, `headroom/LICENSE` + `headroom/NOTICE` |
 | `graphify` (`SKILL.md` = its `graphify/skill.md`, `references/` = its `graphify/skills/claude/references/`) | https://github.com/safishamsi/graphify | 480b61ed91cbc08177dc2c60caa9ffd6c9b95749 (v0.9.111) | Apache-2.0 (older parts MIT), `graphify/LICENSE` + `graphify/LICENSE-MIT` + `graphify/NOTICE` |
 | `caveman`, `ultracave`, `megacave` (each skill's `SKILL.md`) | https://github.com/JuliusBrussee/caveman | 9b243662ff98d392bc0a95b865a554583d71be75 (v4.1.0) | Apache-2.0 (MIT before 3.0.0), `caveman/LICENSE` + `caveman/LICENSE-MIT` + `caveman/NOTICE` + `caveman/LICENSING.md` |
+| `eyes` (its `skills/eyes/SKILL.md`; section 0 changed to use `scripts/setup.sh` + a public-repo note) | https://github.com/moritzkremb/claude-eyes | a5409613b2bfba96147efbebb6c92b400fe305c8 (v0.2.0) | MIT, `claude-eyes/LICENSE` |
 
 Not included: Ponytail's hooks and cost band (they need the full plugin install:
 `/plugin marketplace add DietrichGebert/ponytail` then `/plugin install ponytail@ponytail`), and
@@ -27,3 +28,10 @@ Full install: `/plugin marketplace add JuliusBrussee/caveman` then `/plugin inst
 - Source: https://github.com/Leonxlnx/earshot, commit `7a7f7c5c70d4a763a1eca4b3666af7c77e313f97` (reviewed 2026-12-04, read-only, nothing unsafe found).
 - Licence: MIT. Sounds are rendered by code; its recorded sources are public domain and credited upstream.
 - Use: `.venv-qwen/bin/earshot make "<sound>" -o file.wav`. Low-pass bright sounds (clicks, splashes) before mixing: the no-high-pitch rule.
+
+## claude-eyes CLI (installed by `scripts/setup.sh`, skill vendored above)
+
+- Reviewed 2026-12-17 (read-only): runs locally, uploads nothing unless `--transcriber elevenlabs` is chosen; downloads
+  videos with yt-dlp and the whisper model from huggingface.co. Installed with `uv tool install` pinned to the commit above.
+- whisper.cpp is built from https://github.com/ggml-org/whisper.cpp at commit `c331e9ca30b539cb5104150cabd654b6d6cd011c` (static `whisper-cli` into `~/.local/bin`), model
+  `base.en` (~140 MB; the 570 MB large model is too slow on CPU).
