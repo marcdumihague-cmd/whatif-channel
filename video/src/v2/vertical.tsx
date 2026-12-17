@@ -10,7 +10,10 @@ import { World, Vignette, Grain, Cam, Captions } from "./kit";
 import { ShotProps, Timeline, sceneTitles } from "./episode";
 
 export const K = 1920 / 1080, TOP = 0, Z0 = K / 1.25;
-const fit = (c: Cam): Cam => { const z = Math.max(1, c.z / Z0), h = 540 / z, w = 540 / K / z; return { x: Math.min(1920 + 200 - w, Math.max(-200 + w, c.x)), y: Math.min(1080 - h, Math.max(h, c.y)), z }; };
+// Wide: the Short is drawn inside the long 16:9 cut (HundredFull), which shows the whole 3413-px-wide band,
+// so x is kept inside the set (no off-set area) and the Short's own audio is left out.
+export const Wide = React.createContext(false);
+const fit = (c: Cam, wide: boolean): Cam => { const z = Math.max(1, c.z / Z0), h = 540 / z, w = wide ? 960 / z : 540 / K / z, m = wide ? 0 : 200; return { x: Math.min(1920 + m - w, Math.max(-m + w, c.x)), y: Math.min(1080 - h, Math.max(h, c.y)), z }; };
 // The long 16:9 cut (video/src/gl) plays a Short's shots twice: pass "world" draws only the VFrame, full-frame at the
 // same zoom (16:9 then shows the set's full width); pass "over" draws only the screen-space overlays, in a 1080x1920 box
 // scaled by OV.s around the screen centre. t = the Short's own time, set by the long cut.
@@ -26,10 +29,11 @@ const VFrameLong: React.FC<{ t: number; cam: Cam; filter?: string; tint?: string
 );
 export const VFrame: React.FC<{ t: number; cam: Cam; filter?: string; tint?: string; tintO?: number; shake?: number; children: React.ReactNode }> = (props) => {
   const lc = React.useContext(LongCtx);
+  const wide = React.useContext(Wide);
   if (lc.on) return lc.pass === "world" ? <VFrameLong {...props} /> : null;
   const { t, cam, filter, tint, tintO = 0.15, shake = 0, children } = props;
   return <div style={{ position: "absolute", left: 540 - 960 * K, top: TOP, width: 1920, height: 1080, transform: `scale(${K})`, transformOrigin: "0 0", overflow: "hidden", filter }}>
-    <World cam={fit(cam)} shake={shake} t={t}>{children}</World>
+    <World cam={fit(cam, wide)} shake={shake} t={t}>{children}</World>
     {tint && <AbsoluteFill style={{ background: tint, mixBlendMode: "soft-light", opacity: tintO }} />}
     <Vignette o={0.4} /><Grain t={t} o={0.08} />
   </div>;
@@ -38,6 +42,7 @@ export const VFrame: React.FC<{ t: number; cam: Cam; filter?: string; tint?: str
 export const VShell: React.FC<{ timeline: Timeline; name: string; shots: Record<string, React.FC<ShotProps>>; colors: Record<string, string>; bg: string; hud?: (t: number, scene: string) => React.ReactNode; titles?: Record<string, string> }> = ({ timeline, name, shots, colors, bg, hud, titles }) => {
   const lc = React.useContext(LongCtx);
   const ft = useT().t, t = lc.on ? lc.t! : ft;
+  const wide = React.useContext(Wide);
   const L = timeline.lines;
   const SH: { name: string; a: number; b: number }[] = [];
   L.forEach((l, i) => { const last = SH[SH.length - 1]; if (last && last.name === l.scene) last.b = i; else SH.push({ name: l.scene, a: i, b: i }); });
@@ -58,8 +63,8 @@ export const VShell: React.FC<{ timeline: Timeline; name: string; shots: Record<
       <Shot t={t} t0={start(k)} t1={k + 1 < SH.length ? start(k + 1) : timeline.duration} />
       {hud?.(t, SH[k].name)}
       {sceneTitles(L, titles, t, 330, 90)}
-      <Captions t={t} lines={L} colors={colors} y={1560} />
-      {!("estimated" in timeline) && <Audio src={staticFile(`${name}/mix.wav`)} />}
+      <div style={wide ? { position: "absolute", inset: 0, transform: "scale(1.35)", transformOrigin: "540px 1600px" } : undefined}><Captions t={t} lines={L} colors={colors} y={1560} /></div>
+      {!wide && !("estimated" in timeline) && <Audio src={staticFile(`${name}/mix.wav`)} />}
     </AbsoluteFill>
   );
 };

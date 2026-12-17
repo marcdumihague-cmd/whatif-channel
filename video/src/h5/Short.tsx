@@ -11,7 +11,7 @@ import lips from "../../public/hundred5/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, Mood, YOU, THEO, AVA, font } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, Wide } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
 import { PhoneUp, Bedroom } from "../tw/sets";
 import { Diner, DinerCounter, BillUp } from "../mi/sets";
@@ -44,7 +44,7 @@ export const Cartons: React.FC<{ x: number; y: number }> = ({ x, y }) => (
     ))}
   </g>
 );
-const Part: React.FC = () => (
+const Part: React.FC = () => React.useContext(Wide) ? null : ( // the long 16:9 cut has its own chapter cards
   <div style={{ position: "absolute", top: 300, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 5</div>
 );
 const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > until ? null : (

@@ -9,7 +9,7 @@ import lips from "../../public/hundred1/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, walk, Mood, Tag, YOU, THEO, AVA, MOM, extra, Look, font } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, Wide } from "../v2/vertical";
 import { PlusMoney, TopCounter, BandCard, BigWord } from "../v2/shortkit";
 import { Hallway, Bedroom, Street, Kitchen, PhoneUp, T } from "../tw/sets";
 import { Diner, DinerCounter, BillUp } from "../mi/sets";
@@ -43,7 +43,7 @@ const Src: React.FC<{ t: number; at: number; text: string }> = ({ t, at, text })
   <div style={{ position: "absolute", top: 560, left: 60, right: 60, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 34, color: "#0B0E1A", transform: `scale(${Math.min(1, pop(t, at))})` }}><span style={{ background: "#FFFFFF", border: "5px solid #0B0E1A", borderRadius: 14, padding: "6px 18px" }}>{text}</span></div>
 );
 
-const WAITRESS: Look = { skin: "#C98B62", hair: "#2A1D17", hairStyle: "pony", top: "#C2464E", outfit: "tee", pants: "#2A2D3C", shoes: "#2A2D3C", iris: "#4A3A2A", lashes: true, tall: 0.98 };
+export const WAITRESS: Look = { skin: "#C98B62", hair: "#2A1D17", hairStyle: "pony", top: "#C2464E", outfit: "tee", pants: "#2A2D3C", shoes: "#2A2D3C", iris: "#4A3A2A", lashes: true, tall: 0.98 };
 const CUST1: Look = { ...extra(2), tall: 1.0 }, CUST2: Look = { ...extra(7), tall: 0.98 }, CUST3: Look = { ...extra(10), tall: 1.0 }, CUST4: Look = { ...extra(13), tall: 0.96 };
 const Burger: React.FC = () => <g transform="translate(0 -14)"><ellipse rx={20} ry={9} fill="#E0A04A" /><rect x={-20} y={0} width={40} height={6} fill="#5A3A22" /><ellipse cy={9} rx={20} ry={6} fill="#E0A04A" /></g>;
 // the menu board over the counter: says "burger place" at a glance
@@ -236,7 +236,7 @@ const End: React.FC<ShotProps> = ({ t, t0 }) => {
     </BandCard>
   );
 };
-const Part: React.FC = () => (
+const Part: React.FC = () => React.useContext(Wide) ? null : ( // the long 16:9 cut has its own chapter cards
   <div style={{ position: "absolute", top: 225, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
 );
 

@@ -1,0 +1,114 @@
+{
+ "duration": 55.796,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "AVA",
+   "text": "1,000 real rings by Friday. We've made 12.",
+   "say": "A thousand real rings by Friday. We've made twelve.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.277
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You voted A: real rings, by hand.",
+   "start": 3.537,
+   "end": 6.232
+  },
+  {
+   "scene": "make",
+   "who": "NARRATOR",
+   "text": "So everyone comes. Theo cuts wire. Your mom sands. And the waitress Max yelled at on day 1 brings coffee.",
+   "say": "So everyone comes. Theo cuts wire. Your mom sands. And the waitress Max yelled at on day one brings coffee.",
+   "start": 6.492,
+   "end": 13.48
+  },
+  {
+   "scene": "make",
+   "who": "THEO",
+   "text": "Friday. 1,000 rings. I can't feel my fingers.",
+   "say": "Friday. A thousand rings. I can't feel my fingers.",
+   "start": 13.62,
+   "end": 17.695
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "Prom. Max parked his car in the middle of the gym, under a sign: Burger Boy loses.",
+   "start": 17.955,
+   "end": 23.202
+  },
+  {
+   "scene": "prom",
+   "who": "MAX",
+   "text": "Midnight, Burger Boy. Where's my 10,000?",
+   "say": "Midnight, Burger Boy. Where's my ten thousand?",
+   "hit": true,
+   "start": 23.342,
+   "end": 26.616
+  },
+  {
+   "scene": "sale",
+   "who": "NARRATOR",
+   "text": "Ava goes live. 25 dollars a ring. And the money moves. 7,000. 8,500. 9,975.",
+   "say": "Ava goes live. Twenty-five dollars a ring. And the money moves. Seven thousand. Eighty-five hundred. Ninety-nine seventy-five.",
+   "start": 26.876,
+   "end": 35.175
+  },
+  {
+   "scene": "sale",
+   "who": "NARRATOR",
+   "text": "25 dollars short. 1 ring left. 10 seconds to midnight.",
+   "say": "Twenty-five dollars short. One ring left. Ten seconds to midnight.",
+   "hit": true,
+   "start": 35.315,
+   "end": 38.943
+  },
+  {
+   "scene": "win",
+   "who": "DAD",
+   "text": "I'll buy the last one. For my daughter.",
+   "hit": true,
+   "start": 39.203,
+   "end": 41.461
+  },
+  {
+   "scene": "win",
+   "who": "NARRATOR",
+   "text": "10,000 dollars. And in front of the whole school, Max hands you his keys.",
+   "say": "Ten thousand dollars. And in front of the whole school, Max hands you his keys.",
+   "start": 41.601,
+   "end": 45.234
+  },
+  {
+   "scene": "win",
+   "who": "MAX",
+   "text": "Take it.",
+   "start": 45.374,
+   "end": 45.963
+  },
+  {
+   "scene": "win",
+   "who": "AVA",
+   "text": "So. Now what, Burger Boy?",
+   "start": 46.103,
+   "end": 48.509
+  },
+  {
+   "scene": "end",
+   "who": "YOU",
+   "text": "Keep Max's car, or give it back? What would you do?",
+   "start": 48.769,
+   "end": 51.75
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "The end. Follow for the next story.",
+   "start": 51.89,
+   "end": 54.596
+  }
+ ]
+}

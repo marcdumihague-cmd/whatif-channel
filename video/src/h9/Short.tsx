@@ -12,7 +12,7 @@ import lips from "../../public/hundred9/lips.json";
 import { ease } from "../ll/kit";
 import { keys, Person, pose, YOU, THEO, AVA, font } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, Wide } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, Label } from "../v2/shortkit";
 import { Couch, PhoneUp } from "../tw/sets";
 import { Basement, JAKE, grade } from "../h2/Short";
@@ -30,7 +30,7 @@ const GO = () => F(2, 0.75);
 const secs = (t: number) => Math.max(0, Math.ceil(keys(t, [[GO(), 60], [S(5), 14]])));
 const live = (t: number) => Math.round(keys(t, [[S(5), 6200], [S(6), 12400], [E(6), 40000]]));
 
-const Part: React.FC = () => (
+const Part: React.FC = () => React.useContext(Wide) ? null : ( // the long 16:9 cut has its own chapter cards
   <div style={{ position: "absolute", top: 300, left: 36, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 9</div>
 );
 // the giant countdown: the one number that runs through the middle of the part
