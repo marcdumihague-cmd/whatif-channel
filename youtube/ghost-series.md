@@ -93,5 +93,5 @@ The user asked for a last part ending the series and a long YouTube version "edi
 ## New starts
 | # | Date | Story | Hook card | Best post views (3 h / 24 h) | Watch | Verdict |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-17 | own1 "My Crush's Dad Doesn't Know I Own His Company" | | trial posted 06:46 UTC (https://www.instagram.com/reel/DhCkW-8gJg1/); follower cut ~19:30 UTC | | |
+| 1 | 2026-12-17 | own1 "My Crush's Dad Doesn't Know I Own His Company" | | trial 06:46 UTC (https://www.instagram.com/reel/DhCkW-8gJg1/): 0.5 h 174 · 1 h 2,085 · 2 h 7,540 · **3 h 27,592** (reach 13,041, 750 likes, 110 comments, 49 shares, 138 saves) | 21.0 s → 29.3 s of 47.8 s (61%) | **WORKS at 3 h** (past 20K, >50% watch). Top comment 384 likes: "Save him but show him who you are first". Part 2 next. |
 | 2 | (building) | fake1 "My Crush Is Paying Me $1,000 to Be Her Fake Boyfriend" (`episodes/fake1/`): fake-dating trope + secret crush, bet, rival's dad's $10,000 check at the end | | | | |
