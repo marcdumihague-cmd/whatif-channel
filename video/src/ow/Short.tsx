@@ -19,14 +19,14 @@ const TL = timeline as Timeline;
 const { S, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
 
-const ME: Look = { ...YOU, top: "#3B4A66", hair: "#2A1D17" };
-const ELLA: Look = { ...extra(5), hair: "#2A1D17", hairStyle: "long", top: "#F2B33D", outfit: "jacket", under: "#FFFFFF", lashes: true, skin: "#C98B62", iris: "#6B4A2E", pants: "#2B2F45", shoes: "#F2F4F8" };
-const DAD: Look = { ...extra(3), skin: "#E9B694", hair: "#5A4632", hairStyle: "buzz", beard: "#5A4632", top: "#5F7A5A", outfit: "jacket", under: "#D9D2C0", pants: "#3A3F52", iris: "#4F86C6", tall: 1.05 };
-const LAWYER: Look = { ...HOST, skin: "#D9A07A", hair: "#8C8F99", glasses: true };
-const ASSIST: Look = { ...TEACHER, top: "#20264A", outfit: "suit", under: "#F2F4F8" };
+export const ME: Look = { ...YOU, top: "#3B4A66", hair: "#2A1D17" };
+export const ELLA: Look = { ...extra(5), hair: "#2A1D17", hairStyle: "long", top: "#F2B33D", outfit: "jacket", under: "#FFFFFF", lashes: true, skin: "#C98B62", iris: "#6B4A2E", pants: "#2B2F45", shoes: "#F2F4F8" };
+export const DAD: Look = { ...extra(3), skin: "#E9B694", hair: "#5A4632", hairStyle: "buzz", beard: "#5A4632", top: "#5F7A5A", outfit: "jacket", under: "#D9D2C0", pants: "#3A3F52", iris: "#4F86C6", tall: 1.05 };
+export const LAWYER: Look = { ...HOST, skin: "#D9A07A", hair: "#8C8F99", glasses: true };
+export const ASSIST: Look = { ...TEACHER, top: "#20264A", outfit: "suit", under: "#F2F4F8" };
 
 // flowers in your hand (subject plane, hand space)
-const Flowers: React.FC = () => (
+export const Flowers: React.FC = () => (
   <g transform="translate(0 -20)">
     <path d="M -8 0 L -30 -90 M 0 0 L 0 -100 M 8 0 L 30 -90" stroke="#3BA55C" strokeWidth={7} />
     {[[-30, -95, "#FF6B8A"], [0, -108, "#FFE14A"], [30, -95, "#F7A8C8"]].map(([x, y, c]) => <circle key={String(x)} cx={x as number} cy={y as number} r={20} fill={c as string} stroke="#0B0E1A" strokeWidth={4} />)}
@@ -34,11 +34,11 @@ const Flowers: React.FC = () => (
   </g>
 );
 // her house at night: siding, a warm open door, a porch light, a lit window
-const Porch: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => (
+export const Porch: React.FC<{ t: number; children?: React.ReactNode; day?: boolean }> = ({ t, children, day }) => (
   <>
     <Layer d={0.5} blur={2}>
-      <Grad id="pSky" x={-200} y={0} w={2320} h={1000} from="#0E1638" to="#26306A" />
-      {Array.from({ length: 30 }, (_, i) => <circle key={i} cx={(i * 337) % 2300 - 200} cy={(i * 97) % 300 + 20} r={3} fill="#FFFFFF" opacity={0.4 + 0.5 * Math.abs(Math.sin(t * 2 + i))} />)}
+      <Grad id="pSky" x={-200} y={0} w={2320} h={1000} from={day ? "#7FB8F0" : "#0E1638"} to={day ? "#DCEBFA" : "#26306A"} />
+      {!day && Array.from({ length: 30 }, (_, i) => <circle key={i} cx={(i * 337) % 2300 - 200} cy={(i * 97) % 300 + 20} r={3} fill="#FFFFFF" opacity={0.4 + 0.5 * Math.abs(Math.sin(t * 2 + i))} />)}
     </Layer>
     <Layer d={0.8} blur={1}>
       <rect x={-200} y={140} width={2320} height={860} fill="#C9B79A" />
@@ -61,7 +61,7 @@ const Porch: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, childre
   </>
 );
 // the boardroom: city windows, a VANCE MOTORS screen, a long table with the board seated behind it
-const Board: React.FC<{ t: number; children?: React.ReactNode; screen?: string }> = ({ t, children, screen = "VANCE MOTORS" }) => (
+export const Board: React.FC<{ t: number; children?: React.ReactNode; screen?: string }> = ({ t, children, screen = "VANCE MOTORS" }) => (
   <>
     <Layer d={0.5} blur={1.8}>
       <Grad id="bW" x={-200} y={0} w={2320} h={1000} from="#2A3048" to="#1E2236" />
@@ -87,7 +87,7 @@ const Board: React.FC<{ t: number; children?: React.ReactNode; screen?: string }
   </>
 );
 // the CEO chair seen from behind: hides you at the end
-const Chair: React.FC<{ x: number }> = ({ x }) => (
+export const Chair: React.FC<{ x: number }> = ({ x }) => (
   <g transform={`translate(${x} 0)`}>
     <rect x={-150} y={480} width={300} height={420} rx={60} fill="#1B1E2B" stroke="#0B0E1A" strokeWidth={6} />
     <rect x={-120} y={510} width={240} height={360} rx={44} fill="#2A2D3C" />
@@ -95,14 +95,14 @@ const Chair: React.FC<{ x: number }> = ({ x }) => (
   </g>
 );
 // the layoff list: a paper card in screen space, name #1 lights up
-const List: React.FC<{ t: number; at: number; hi: number }> = ({ t, at, hi }) => t < at ? null : (
+export const List: React.FC<{ t: number; at: number; hi: number }> = ({ t, at, hi }) => t < at ? null : (
   <div style={{ position: "absolute", top: 380, left: 120, right: 120, padding: "26px 36px", background: "#FBFAF5", border: "5px solid #0B0E1A", borderRadius: 10, fontFamily: font, transform: `rotate(2deg) scale(${Math.min(1, ease(t, at, at + 0.3))})`, zIndex: 2 }}>
     <div style={{ fontSize: 36, fontWeight: 900, color: "#6B7390", letterSpacing: 3 }}>LAYOFF LIST · 300 NAMES</div>
     {["RICK DAWSON", "M. ALVAREZ", "J. CHEN"].map((n, i) => <div key={n} style={{ display: "flex", gap: 20, fontSize: 52, fontWeight: 900, marginTop: 10, color: i === 0 && t >= hi ? "#C8343F" : "#0B0E1A", background: i === 0 && t >= hi ? "#FFE14A" : "transparent", borderRadius: 8, padding: "0 10px" }}><span>{i + 1}.</span><span>{n}</span></div>)}
   </div>
 );
 // the will: a paper card in screen space
-const Will: React.FC<{ t: number; at: number }> = ({ t, at }) => t < at ? null : (
+export const Will: React.FC<{ t: number; at: number }> = ({ t, at }) => t < at ? null : (
   <div style={{ position: "absolute", top: 380, left: 140, right: 140, padding: "26px 36px", background: "#FBF4E2", border: "5px solid #0B0E1A", borderRadius: 10, fontFamily: font, transform: `rotate(-2deg) scale(${Math.min(1, ease(t, at, at + 0.3))})`, zIndex: 2, textAlign: "center" }}>
     <div style={{ fontSize: 36, fontWeight: 900, color: "#8A6A4C", letterSpacing: 4 }}>LAST WILL</div>
     <div style={{ fontSize: 50, fontWeight: 900, color: "#0B0E1A", marginTop: 10 }}>Everything goes to</div>
