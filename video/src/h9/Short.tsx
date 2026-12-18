@@ -12,7 +12,7 @@ import lips from "../../public/hundred9/lips.json";
 import { ease } from "../ll/kit";
 import { keys, Person, pose, YOU, THEO, AVA, font } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell, Wide } from "../v2/vertical";
+import { VFrame, VShell, Wide, Fill } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, Label } from "../v2/shortkit";
 import { Couch, PhoneUp } from "../tw/sets";
 import { Basement, JAKE, grade } from "../h2/Short";
@@ -48,7 +48,7 @@ const Live: React.FC<{ t: number }> = ({ t }) => (
 );
 // red/blue police light washing over the room once the cops are called
 export const Siren: React.FC<{ t: number; from: number }> = ({ t, from }) => t < from ? null : (
-  <AbsoluteFill style={{ background: Math.sin(t * 9) > 0 ? "#FF2A2A" : "#2A5BFF", opacity: 0.16 * Math.min(1, (t - from) / 0.4), mixBlendMode: "screen" }} />
+  <Fill style={{ background: Math.sin(t * 9) > 0 ? "#FF2A2A" : "#2A5BFF", opacity: 0.16 * Math.min(1, (t - from) / 0.4), mixBlendMode: "screen" }} />
 );
 export const Brick: React.FC = () => (
   <g><rect x={-40} y={-19} width={80} height={38} rx={5} fill="#5BBF73" stroke="#1E5A2E" strokeWidth={4} /><rect x={-9} y={-19} width={18} height={38} fill="#E9E4D8" /></g>

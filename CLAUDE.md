@@ -125,6 +125,11 @@ cross-posts, IG Gifts/brand deals. TikTok Creator Rewards isn't open in Spain: g
 part never asks to vote or says "you voted": its own end line ("Which one would you pick?") and no comment card.
 GHOST: comps `Ghost1YT`, `Ghost2YT` (episodes `ghost1yt`, `ghost2yt`; only the changed lines are re-voiced).
 
+**Reading the numbers + when to switch (user rule, 2026-12-18):** weigh every stat by its sample size. A video with
+more views gives numbers that are more accurate (tested on more people), so they count more; a small video's watch %,
+skip rate or likes are noisy and must not overturn a finding from a bigger one. Whenever a series feels stuck or isn't
+working, just start a new series. The moment an account reaches 200 followers, post Trial Reels and use them to test.
+
 **Comment replies (user rule, 2026-12-11):** every session replies to the comments on its own Instagram posts for the
 user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
 comments. **The first hours of each new video matter most**: reply to its first comments in rounds ~30 min, 1 h, 2 h

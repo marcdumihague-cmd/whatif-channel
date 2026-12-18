@@ -13,7 +13,13 @@ export const K = 1920 / 1080, TOP = 0, Z0 = K / 1.25;
 // Wide: the Short is drawn inside the long 16:9 cut (HundredFull), which shows the whole 3413-px-wide band,
 // so x is kept inside the set (no off-set area) and the Short's own audio is left out.
 export const Wide = React.createContext(false);
-const fit = (c: Cam, wide: boolean): Cam => { const z = Math.max(1, c.z / Z0), h = 540 / z, w = wide ? 960 / z : 540 / K / z, m = wide ? 0 : 200; return { x: Math.min(1920 + m - w, Math.max(-m + w, c.x)), y: Math.min(1080 - h, Math.max(h, c.y)), z }; };
+// a full-screen overlay (flash, blackout, full-screen close-up background) that also covers the 16:9 sides in Wide mode
+export const Fill: React.FC<{ style?: React.CSSProperties; children?: React.ReactNode }> = ({ style, children }) => (
+  <AbsoluteFill style={{ ...style, ...(React.useContext(Wide) ? { left: -1170, right: -1170, width: "auto" } : {}) }}>{children}</AbsoluteFill>
+);
+// wide: never below 1.3, so a phone "wide shot" becomes a medium shot in 16:9 (people stay big)
+// when wide zooms in past the shot's own zoom, the view moves up (keeps the point 30% from the top fixed) so heads stay in
+const fit = (c: Cam, wide: boolean): Cam => { const z0 = Math.max(1, c.z / Z0), z = Math.max(wide ? 1.3 : 1, z0), h = 540 / z, w = wide ? 960 / z : 540 / K / z, m = wide ? 0 : 200, y = c.y - 0.4 * (540 / z0 - h); return { x: Math.min(1920 + m - w, Math.max(-m + w, c.x)), y: Math.min(1080 - h, Math.max(h, y)), z }; };
 export const VFrame: React.FC<{ t: number; cam: Cam; filter?: string; tint?: string; tintO?: number; shake?: number; children: React.ReactNode }> = ({ t, cam, filter, tint, tintO = 0.15, shake = 0, children }) => (
   <div style={{ position: "absolute", left: 540 - 960 * K, top: TOP, width: 1920, height: 1080, transform: `scale(${K})`, transformOrigin: "0 0", overflow: "hidden", filter }}>
     <World cam={fit(cam, React.useContext(Wide))} shake={shake} t={t}>{children}</World>
@@ -37,7 +43,8 @@ export const VShell: React.FC<{ timeline: Timeline; name: string; shots: Record<
     <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 40%, ${bg} 0%, #090B1C 80%)` }}>
       <Shot t={t} t0={start(k)} t1={k + 1 < SH.length ? start(k + 1) : timeline.duration} />
       {hud?.(t, SH[k].name)}
-      {sceneTitles(L, titles, t, 330, 90)}
+      {/* wide: scene titles go to the top-left corner under the counter, off the signs and faces */}
+      <div style={wide ? { position: "absolute", inset: 0, transform: "translate(-1290px, -40px) scale(0.8)", transformOrigin: "540px 330px" } : undefined}>{sceneTitles(L, titles, t, 330, 90)}</div>
       <div style={wide ? { position: "absolute", inset: 0, transform: "scale(1.35)", transformOrigin: "540px 1600px" } : undefined}><Captions t={t} lines={L} colors={colors} y={1560} /></div>
       {!wide && !("estimated" in timeline) && <Audio src={staticFile(`${name}/mix.wav`)} />}
     </AbsoluteFill>

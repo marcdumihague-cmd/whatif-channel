@@ -518,3 +518,15 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-16 (misterwhatif, own mistake caught in stills): characters standing ~240 px apart in "hold"/"holdUp" poses reach into the next person's face or chest (Ava's arm on your face, your arm on Max's chin). In two-shots use arms-down poses, or a raised arm (aR ~165) that goes up, not across, and keep 300+ px between people who hold things.
 - 2026-12-16 (misterwhatif): world-space signs high on a set collide with the money HUD as soon as the camera pushes in. Show such signs only in the wide shots (a `sign` prop per shot), and keep pills and labels off faces and signs (bottom band above the captions).
 - 2026-12-16 (all): voice.wav/mix.wav are gitignored, so a new container only has them for parts voiced there (parts 1-2 of $100 were gone). voice.py is seeded per attempt, so re-voicing the same script.json reproduces the takes; compare the new timeline.json with git before trusting it.
+
+- (misterwhatif, user rule 2026-12-18) Weigh every stat by its sample: numbers from videos with more views are more
+  trustworthy (tested on more people); a small video's watch %, skip rate or likes are noise next to a bigger one's and
+  never overturn its finding. When a series stalls, start a new series. At 200 followers, use Trial Reels to test.
+- 2026-12-18 (misterwhatif, long cut): checking every second of a 9:16 Short shown in 16:9 `Wide` mode found 6 kinds of
+  breakage, each fixed once in shared code: (1) full-screen overlays (flashes, blackouts, colour backgrounds) drawn with
+  `AbsoluteFill` only cover the phone column -> use `Fill` (`v2/vertical.tsx`); (2) the top-centre HUD counter covers
+  signs and faces -> top-left corner in wide mode; (3) right-corner tags (REC, LIVE, clocks) land on faces -> mark them
+  `data-r=""`, the long cut pushes them to the frame edge; (4) wide close-ups cut heads -> `fit` shifts the camera up;
+  (5) scene titles collide with in-scene banners -> top-left under the counter, short enough to fit; (6) a label that
+  repeats what a prop already shows (Part 4 "SOLD n/100" over the TV) -> hide it in wide mode. Name tags placed for the
+  vertical crop can sit on a face in the wide close-up: check every Tag at its zoomed shot.
