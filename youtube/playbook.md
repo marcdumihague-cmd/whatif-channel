@@ -53,6 +53,18 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Don't end a line on a weak short word; emotional lines get a `say` with "!" / CAPS.
 - [ ] No `act` on recurring characters. 3-6 `hit` lines in a Short.
 
+- [ ] **The payoff beat (user feedback 2026-12-18, own2; every hidden-power / revenge / reveal story).** The reveal and
+      the revenge ARE the video: plan them first, give them 6-10 s, and make them better than anything else in it.
+      1. Show the reveal happen on screen, slowly: hold the face back (chair turn, mask, door), then a close-up on the
+         hero's calm face, then a crash zoom on the villain.
+      2. The villain PAYS before any mercy, even when the vote says "save him": his own insult said back to him
+         word for word ("You said I can't afford her dinner. I sign your paycheck."), then visible humiliation
+         (he drops what he holds, stammers, apologises or begs on his knees, others in the room see it).
+      3. Every emotion the voice names, the picture shows (pale face, sweat, shaking hands, knees), never a word card
+         doing the acting.
+      4. Mercy (if voted) comes AFTER he has paid, and costs him something.
+      5. Sound-off test: watch the payoff muted. If a stranger can't tell who won and how the villain feels, redo it.
+
 ## C. Picture
 - [ ] Frame 1 = the payoff image already happening + a 3-5 word text hook on a solid box (+ PART badge); no setup.
       The crush is on screen in frame 1 and SHE says line 1 to "you" (offer, threat or dare). lockedin 2026-12-05/07:
@@ -116,6 +128,13 @@ Quality gate, every video, before ANY post (trial or main):
       638K; GHOST Parts 6-11 (same kit, same edit pace, needed the backstory) got 4-29K.
 
 ## F. Learn after every video (the loop)
+**Small numbers are noise (user, 2026-12-18), read this before every change below.** On a reel with a few hundred
+views, percentages (watch %, likes/reach, saves) swing a lot from one viewer more or less: 1 like out of 127 reach is
+0.8%, 3 likes would be 2.4%. Don't change a rule, a format or a working habit because of one small reel's percentages.
+Under ~1,000 reach, judge mostly by the total views against our other posts, and call any cause a hypothesis, not a
+finding. Change something only when the same pattern repeats across several posts, or on large-scale data (a reel with
+tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach lines in item 8 were measured at
+4K-386K reach; they don't apply to a 200-reach reel.
 0. Series accounts post daily (user 2026-12-08). **Posting time (slot test result, 2026-12-15, misterwhatif12):**
    post the main part at **12:00-14:00 UTC**; if the part isn't through the quality gate by 14:00, post at
    **18:00-20:00 UTC**; never between 22:00 and 09:00 UTC. Lifetime views by slot (one part each, so content is mixed

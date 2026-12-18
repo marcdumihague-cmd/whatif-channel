@@ -1,88 +1,24 @@
 {
- "title": "My Crush Is Paying Me $1,000 to Be Her Fake Boyfriend (Part 1)",
- "series": "fake",
- "part": 1,
- "pace": {
-  "gap": 0.18,
-  "scene_gap": 0.3
- },
- "cast": {
-  "NARRATOR": "narrator",
-  "YOU": "you",
-  "MIA": "lily",
-  "BRAD": "rich",
-  "BDAD": "older"
- },
+ "title": "My Crush Pays Me $500 a Week to Be Her Fake Boyfriend (Part 1)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "CHLOE": "lily", "TYLER": "rich3"},
  "facts": [],
  "lines": [
-  {
-   "scene": "party",
-   "who": "BRAD",
-   "text": "You're dating HIM? Bro can't even afford the parking.",
-   "hit": true
-  },
-  {
-   "scene": "party",
-   "who": "NARRATOR",
-   "text": "He has no idea she's paying you 1,000 dollars to pretend."
-  },
-  {
-   "scene": "deal",
-   "who": "MIA",
-   "text": "One night. Act like you love me. Make Brad jealous."
-  },
-  {
-   "scene": "deal",
-   "who": "NARRATOR",
-   "text": "Easy. You've liked her since 4th grade. She has no idea."
-  },
-  {
-   "scene": "yacht",
-   "who": "NARRATOR",
-   "text": "Saturday. Brad's yacht party. 200 people."
-  },
-  {
-   "scene": "yacht",
-   "who": "MIA",
-   "text": "Hold my hand. He's looking."
-  },
-  {
-   "scene": "dance",
-   "who": "NARRATOR",
-   "text": "So you slow-dance with her. In front of everyone."
-  },
-  {
-   "scene": "dance",
-   "who": "BRAD",
-   "text": "500 dollars says she dumps you by midnight."
-  },
-  {
-   "scene": "dance",
-   "who": "NARRATOR",
-   "text": "You bet all 1,000.",
-   "hit": true
-  },
-  {
-   "scene": "deck",
-   "who": "NARRATOR",
-   "text": "11:58. Mia pulls you close.",
-   "say": "Eleven fifty-eight. Mia pulls you close."
-  },
-  {
-   "scene": "deck",
-   "who": "MIA",
-   "text": "Brad wants me back. Should I go?"
-  },
-  {
-   "scene": "check",
-   "who": "NARRATOR",
-   "text": "Then Brad's dad walks over. With a check. 10,000 dollars. If you leave. Right now.",
-   "hit": true
-  },
-  {
-   "scene": "end",
-   "who": "NARRATOR",
-   "text": "Take the 10,000, or tell her the truth? The most liked comment decides what happens next."
-  }
+  {"scene": "hook", "who": "CHLOE", "text": "500 dollars a week to be my fake boyfriend. Don't fall for me.", "say": "Five hundred dollars a week to be my fake boyfriend. Don't fall for me.", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "Too late. You've liked her since 7th grade.", "say": "Too late. You've liked her since seventh grade.", "hit": true},
+  {"scene": "hook", "who": "YOU", "text": "Deal. Cash up front."},
+  {"scene": "hook", "who": "CHLOE", "text": "It's just to make my ex jealous. Nothing more."},
+  {"scene": "week1", "who": "NARRATOR", "text": "Week 1. She holds your hand in front of the whole school.", "say": "Week one. She holds your hand in front of the whole school."},
+  {"scene": "week1", "who": "CHLOE", "text": "Smile. He's looking."},
+  {"scene": "week1", "who": "TYLER", "text": "Chloe's dating HIM? That's embarrassing."},
+  {"scene": "week3", "who": "NARRATOR", "text": "Week 3. She laughs at your jokes. Even when Tyler isn't looking.", "say": "Week three. She laughs at your jokes. Even when Tyler isn't looking."},
+  {"scene": "week3", "who": "CHLOE", "text": "Why are you actually... nice?"},
+  {"scene": "bribe", "who": "TYLER", "text": "Bro. 5,000 dollars. Dump her at prom. In front of everyone.", "say": "Bro. Five thousand dollars. Dump her at prom. In front of everyone.", "hit": true},
+  {"scene": "bribe", "who": "YOU", "text": "Why would you pay that?"},
+  {"scene": "bribe", "who": "TYLER", "text": "So she comes crawling back to me."},
+  {"scene": "prom", "who": "NARRATOR", "text": "Prom night. Chloe pulls you aside."},
+  {"scene": "prom", "who": "CHLOE", "text": "Tyler wants me back. So... our deal is over.", "hit": true},
+  {"scene": "prom", "who": "NARRATOR", "text": "She hands you your last 500 dollars. Tyler's 5,000 is in your other pocket.", "say": "She hands you your last five hundred dollars. Tyler's five thousand is in your other pocket.", "hit": true},
+  {"scene": "prom", "who": "NARRATOR", "text": "Tell her the truth, or take the money? The most liked comment decides. Follow for Part 2.", "say": "Tell her the truth, or take the money? The most liked comment decides. Follow for part two."}
  ]
 }
