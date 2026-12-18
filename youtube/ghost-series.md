@@ -107,4 +107,4 @@ The user asked for a last part ending the series and a long YouTube version "edi
 ## own series log
 | Part | Posted | Link | Vote / options | Numbers |
 |---|---|---|---|---|
-| 2 | trial 2026-12-18 06:46 UTC | https://www.instagram.com/reel/DhFJLJMPFAo/ (media 18189731188438722) | Part 1's top comment "Save him but show him who you are first" (14,109 likes). Options: A tell her everything / B fire her dad for real, in front of her (comments 17876652786644469 / 18113060774638454; pin both in the app) | 0.5 h: 298 views, 11 likes, 17.7 s avg watch (reach still counting) |
+| 2 | trial 2026-12-18 06:46 UTC | https://www.instagram.com/reel/DhFJLJMPFAo/ (media 18189731188438722) | Part 1's top comment "Save him but show him who you are first" (14,109 likes). Options: A tell her everything / B fire her dad for real, in front of her (comments 17876652786644469 / 18113060774638454; pin both in the app) | 0.5 h: 298 views, 11 likes, 17.7 s avg watch · 1 h: 3,998 views, reach 879, 105 likes (11.9%, mostly followers so far), 17.5 s, 9 saves; early votes lean A |
