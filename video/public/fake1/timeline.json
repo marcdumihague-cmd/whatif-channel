@@ -1,0 +1,129 @@
+{
+ "duration": 54.427,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "CHLOE",
+   "text": "500 dollars a week to be my fake boyfriend. Don't fall for me.",
+   "say": "Five hundred dollars a week to be my fake boyfriend. Don't fall for me.",
+   "hit": true,
+   "start": 0.0,
+   "end": 4.008
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Too late. You've liked her since 7th grade.",
+   "say": "Too late. You've liked her since seventh grade.",
+   "hit": true,
+   "start": 4.188,
+   "end": 6.941
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Deal. Cash up front.",
+   "start": 7.121,
+   "end": 8.349
+  },
+  {
+   "scene": "hook",
+   "who": "CHLOE",
+   "text": "It's just to make my ex jealous. Nothing more.",
+   "start": 8.529,
+   "end": 11.877
+  },
+  {
+   "scene": "week1",
+   "who": "NARRATOR",
+   "text": "Week 1. She holds your hand in front of the whole school.",
+   "say": "Week one. She holds your hand in front of the whole school.",
+   "start": 12.177,
+   "end": 15.451
+  },
+  {
+   "scene": "week1",
+   "who": "CHLOE",
+   "text": "Smile. He's looking.",
+   "start": 15.631,
+   "end": 17.741
+  },
+  {
+   "scene": "week1",
+   "who": "TYLER",
+   "text": "Chloe's dating HIM? That's embarrassing.",
+   "start": 17.921,
+   "end": 20.615
+  },
+  {
+   "scene": "week3",
+   "who": "NARRATOR",
+   "text": "Week 3. She laughs at your jokes. Even when Tyler isn't looking.",
+   "say": "Week three. She laughs at your jokes. Even when Tyler isn't looking.",
+   "start": 20.915,
+   "end": 25.06
+  },
+  {
+   "scene": "week3",
+   "who": "CHLOE",
+   "text": "Why are you actually... nice?",
+   "start": 25.24,
+   "end": 27.501
+  },
+  {
+   "scene": "bribe",
+   "who": "TYLER",
+   "text": "Bro. 5,000 dollars. Dump her at prom. In front of everyone.",
+   "say": "Bro. Five thousand dollars. Dump her at prom. In front of everyone.",
+   "hit": true,
+   "start": 27.801,
+   "end": 31.659
+  },
+  {
+   "scene": "bribe",
+   "who": "YOU",
+   "text": "Why would you pay that?",
+   "start": 31.839,
+   "end": 33.004
+  },
+  {
+   "scene": "bribe",
+   "who": "TYLER",
+   "text": "So she comes crawling back to me.",
+   "start": 33.184,
+   "end": 35.59
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "Prom night. Chloe pulls you aside.",
+   "start": 35.89,
+   "end": 38.587
+  },
+  {
+   "scene": "prom",
+   "who": "CHLOE",
+   "text": "Tyler wants me back. So... our deal is over.",
+   "hit": true,
+   "start": 38.767,
+   "end": 42.403
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "She hands you your last 500 dollars. Tyler's 5,000 is in your other pocket.",
+   "say": "She hands you your last five hundred dollars. Tyler's five thousand is in your other pocket.",
+   "hit": true,
+   "start": 42.583,
+   "end": 47.545
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "Tell her the truth, or take the money? The most liked comment decides. Follow for Part 2.",
+   "say": "Tell her the truth, or take the money? The most liked comment decides. Follow for part two.",
+   "start": 47.725,
+   "end": 53.227
+  }
+ ]
+}

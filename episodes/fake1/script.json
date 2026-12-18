@@ -1,0 +1,24 @@
+{
+ "title": "My Crush Pays Me $500 a Week to Be Her Fake Boyfriend (Part 1)",
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "kai", "CHLOE": "lily", "TYLER": "rich3"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "CHLOE", "text": "500 dollars a week to be my fake boyfriend. Don't fall for me.", "say": "Five hundred dollars a week to be my fake boyfriend. Don't fall for me.", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "Too late. You've liked her since 7th grade.", "say": "Too late. You've liked her since seventh grade.", "hit": true},
+  {"scene": "hook", "who": "YOU", "text": "Deal. Cash up front."},
+  {"scene": "hook", "who": "CHLOE", "text": "It's just to make my ex jealous. Nothing more."},
+  {"scene": "week1", "who": "NARRATOR", "text": "Week 1. She holds your hand in front of the whole school.", "say": "Week one. She holds your hand in front of the whole school."},
+  {"scene": "week1", "who": "CHLOE", "text": "Smile. He's looking."},
+  {"scene": "week1", "who": "TYLER", "text": "Chloe's dating HIM? That's embarrassing."},
+  {"scene": "week3", "who": "NARRATOR", "text": "Week 3. She laughs at your jokes. Even when Tyler isn't looking.", "say": "Week three. She laughs at your jokes. Even when Tyler isn't looking."},
+  {"scene": "week3", "who": "CHLOE", "text": "Why are you actually... nice?"},
+  {"scene": "bribe", "who": "TYLER", "text": "Bro. 5,000 dollars. Dump her at prom. In front of everyone.", "say": "Bro. Five thousand dollars. Dump her at prom. In front of everyone.", "hit": true},
+  {"scene": "bribe", "who": "YOU", "text": "Why would you pay that?"},
+  {"scene": "bribe", "who": "TYLER", "text": "So she comes crawling back to me."},
+  {"scene": "prom", "who": "NARRATOR", "text": "Prom night. Chloe pulls you aside."},
+  {"scene": "prom", "who": "CHLOE", "text": "Tyler wants me back. So... our deal is over.", "hit": true},
+  {"scene": "prom", "who": "NARRATOR", "text": "She hands you your last 500 dollars. Tyler's 5,000 is in your other pocket.", "say": "She hands you your last five hundred dollars. Tyler's five thousand is in your other pocket.", "hit": true},
+  {"scene": "prom", "who": "NARRATOR", "text": "Tell her the truth, or take the money? The most liked comment decides. Follow for Part 2.", "say": "Tell her the truth, or take the money? The most liked comment decides. Follow for part two."}
+ ]
+}
