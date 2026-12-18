@@ -566,3 +566,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   (5) scene titles collide with in-scene banners -> top-left under the counter, short enough to fit; (6) a label that
   repeats what a prop already shows (Part 4 "SOLD n/100" over the TV) -> hide it in wide mode. Name tags placed for the
   vertical crop can sit on a face in the wide close-up: check every Tag at its zoomed shot.
+- 2026-12-18 (all): `scripts/render.sh` sized its chunks with ceil(duration*30) while a composition can round its length
+  to 1 frame fewer, so the last chunk asked for a frame past the end and failed silently (chunk output goes to /dev/null)
+  after ~2 h of rendering. Fixed: the last chunk now renders `--frames=A-` (to the composition's own end). When a chunk
+  fails, re-run its `npx remotion render` by hand to see the error.
