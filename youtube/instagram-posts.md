@@ -23,3 +23,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 | 2026-12-15 | prom | 18815901202025378 | https://www.instagram.com/reel/Dg-BPWttpAh/ |
 | 2026-12-16 | pencil | 17921786352263435 | https://www.instagram.com/reel/DhAlxjezWTZ/ |
 | 2026-12-17 | rich1 | 18119759102272754 | https://www.instagram.com/reel/DhD2xpVPcYq/ |
+| 2026-12-18 | rent1 | 18084274910414595 | https://www.instagram.com/reel/DhGdSGpSu_f/ |
