@@ -116,6 +116,13 @@ Quality gate, every video, before ANY post (trial or main):
       638K; GHOST Parts 6-11 (same kit, same edit pace, needed the backstory) got 4-29K.
 
 ## F. Learn after every video (the loop)
+**Small numbers are noise (user, 2026-12-18), read this before every change below.** On a reel with a few hundred
+views, percentages (watch %, likes/reach, saves) swing a lot from one viewer more or less: 1 like out of 127 reach is
+0.8%, 3 likes would be 2.4%. Don't change a rule, a format or a working habit because of one small reel's percentages.
+Under ~1,000 reach, judge mostly by the total views against our other posts, and call any cause a hypothesis, not a
+finding. Change something only when the same pattern repeats across several posts, or on large-scale data (a reel with
+tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach lines in item 8 were measured at
+4K-386K reach; they don't apply to a 200-reach reel.
 0. Series accounts post daily (user 2026-12-08). **Posting time (slot test result, 2026-12-15, misterwhatif12):**
    post the main part at **12:00-14:00 UTC**; if the part isn't through the quality gate by 14:00, post at
    **18:00-20:00 UTC**; never between 22:00 and 09:00 UTC. Lifetime views by slot (one part each, so content is mixed
