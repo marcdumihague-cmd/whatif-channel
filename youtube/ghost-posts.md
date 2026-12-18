@@ -67,3 +67,4 @@
 | 2026-12-17 | own1-final | 18082537481768715 | https://www.instagram.com/reel/DhD7asNh5O9/ |
 | 2026-12-18 | own2-trial | 18189731188438722 | https://www.instagram.com/reel/DhFJLJMPFAo/ |
 | 2026-12-18 | ghost12-final | 17915482923575679 | https://www.instagram.com/reel/DhFzAdZhR7u/ |
+| 2026-12-18 | own2-final | 18097378274203066 | https://www.instagram.com/reel/DhGgsc_uX0k/ |
