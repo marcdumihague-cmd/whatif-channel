@@ -103,3 +103,8 @@ The user asked for a last part ending the series and a long YouTube version "edi
   Reason: its main posts still get ~30K from followers, but its trials stalled at 4-9K, and the story has a proper ending.
 - **Reach rule:** when an own part's trial is under ~10K at 24 h, the morning trial slot goes to a new Part 1 (fake1 is
   ready to animate) and that own part goes to followers only.
+
+## own series log
+| Part | Posted | Link | Vote / options | Numbers |
+|---|---|---|---|---|
+| 2 | trial 2026-12-18 06:46 UTC | https://www.instagram.com/reel/DhFJLJMPFAo/ (media 18189731188438722) | Part 1's top comment "Save him but show him who you are first" (14,109 likes). Options: A tell her everything / B fire her dad for real, in front of her (comments 17876652786644469 / 18113060774638454; pin both in the app) | |
