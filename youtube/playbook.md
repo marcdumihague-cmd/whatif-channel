@@ -53,6 +53,18 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Don't end a line on a weak short word; emotional lines get a `say` with "!" / CAPS.
 - [ ] No `act` on recurring characters. 3-6 `hit` lines in a Short.
 
+- [ ] **The payoff beat (user feedback 2026-12-18, own2; every hidden-power / revenge / reveal story).** The reveal and
+      the revenge ARE the video: plan them first, give them 6-10 s, and make them better than anything else in it.
+      1. Show the reveal happen on screen, slowly: hold the face back (chair turn, mask, door), then a close-up on the
+         hero's calm face, then a crash zoom on the villain.
+      2. The villain PAYS before any mercy, even when the vote says "save him": his own insult said back to him
+         word for word ("You said I can't afford her dinner. I sign your paycheck."), then visible humiliation
+         (he drops what he holds, stammers, apologises or begs on his knees, others in the room see it).
+      3. Every emotion the voice names, the picture shows (pale face, sweat, shaking hands, knees), never a word card
+         doing the acting.
+      4. Mercy (if voted) comes AFTER he has paid, and costs him something.
+      5. Sound-off test: watch the payoff muted. If a stranger can't tell who won and how the villain feels, redo it.
+
 ## C. Picture
 - [ ] Frame 1 = the payoff image already happening + a 3-5 word text hook on a solid box (+ PART badge); no setup.
       The crush is on screen in frame 1 and SHE says line 1 to "you" (offer, threat or dare). lockedin 2026-12-05/07:
