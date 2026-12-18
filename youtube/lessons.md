@@ -542,3 +542,4 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   4 s, a revenge-vs-mercy vote. Likes/reach (6.5% vs 2-3%) is the early signal of that; watch % is not. Every
   channel: run the eyes check and the cold-stranger test before posting (playbook E), judge trials by likes/reach (F.8).
 
+- (lockedin, 2026-12-17) Confirmed again, eyes study: pace isn't the cause. rich1 sat inside the hit band (21 cuts/min, 2 cuts in the first 3 s, 158 wpm) and still stalled at 145 views / 3 h with 28% avg watch (15.2 s of 54 s) and 1 like/126 reach (0.8%), vs pencil 1,885 views / 2 h at 67%. Full verdict at 24 h.
