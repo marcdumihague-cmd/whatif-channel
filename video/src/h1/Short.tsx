@@ -9,7 +9,7 @@ import lips from "../../public/hundred1/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, walk, Mood, Tag, YOU, THEO, AVA, MOM, extra, Look, font } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell, Wide } from "../v2/vertical";
+import { VFrame, VShell, Wide, Fill } from "../v2/vertical";
 import { PlusMoney, TopCounter, BandCard, BigWord } from "../v2/shortkit";
 import { Hallway, Bedroom, Street, Kitchen, PhoneUp, T } from "../tw/sets";
 import { Diner, DinerCounter, BillUp } from "../mi/sets";
@@ -80,7 +80,7 @@ const Restaurant: React.FC<{ t: number; youX: number; youWalk?: boolean; you: Mo
   );
 };
 const REC: React.FC<{ t: number; at: number }> = ({ t, at }) => t < at ? null : (
-  <div style={{ position: "absolute", top: 250, right: 40, padding: "6px 18px", borderRadius: 14, background: "rgba(11,14,26,0.85)", border: "4px solid #FF4B4B", fontFamily: font, fontWeight: 900, fontSize: 34, color: "#FFFFFF" }}><span style={{ color: "#FF4B4B", opacity: Math.sin(t * 6) > 0 ? 1 : 0.3 }}>●</span> REC · Jake</div>
+  <div data-r="" style={{ position: "absolute", top: 250, right: 40, padding: "6px 18px", borderRadius: 14, background: "rgba(11,14,26,0.85)", border: "4px solid #FF4B4B", fontFamily: font, fontWeight: 900, fontSize: 34, color: "#FFFFFF" }}><span style={{ color: "#FF4B4B", opacity: Math.sin(t * 6) > 0 ? 1 : 0.3 }}>●</span> REC · Jake</div>
 );
 // the text hook: readable in frame 1, before the voice lands (TikTok viewers read first)
 const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t >= until ? null : (
@@ -119,7 +119,7 @@ const Bet: React.FC<ShotProps> = ({ t, t1 }) => {
           maxPose={t >= F(7, 0.3) && t < S(8) ? "holdBoth" : t >= S(8) && t < S(9) ? "point" : t >= S(11) ? "point" : "hips"} maxTurn={t >= S(11) ? 0.5 : -0.5} bill={t >= slap} />
       </VFrame>
       <REC t={t} at={0} />
-      {t >= slap && t < slap + 0.12 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: 0.5 }} />}
+      {t >= slap && t < slap + 0.12 && <Fill style={{ background: "#FFFFFF", opacity: 0.5 }} />}
       {t >= S(8) && t < S(9) - 0.1 && <BigWord t={t} at={F(8, 0.15)} text="WIN: HIS CAR" c="#6BFFA6" top={330} size={96} />}
       {t >= S(8) && t < S(9) - 0.1 && <BigWord t={t} at={F(8, 0.45)} text="LOSE: FIRED" c="#FF8A8A" top={450} size={90} />}
       {t >= S(10) && t < S(11) && <BigWord t={t} at={S(10) + 0.05} text="DEAL." c="#FFE14A" top={330} size={160} />}

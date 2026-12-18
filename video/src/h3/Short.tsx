@@ -11,7 +11,7 @@ import lips from "../../public/hundred3/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, walk, Mood, Tag, YOU, THEO, AVA, MOM, Look, font, rnd } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell, Wide } from "../v2/vertical";
+import { VFrame, VShell, Wide, Fill } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
 import { PhoneUp, Street, Bedroom } from "../tw/sets";
 import { Diner, DinerCounter, BillUp } from "../mi/sets";
@@ -47,11 +47,11 @@ const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > u
   </div>
 );
 const Ago: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", top: 240, right: 40, padding: "8px 22px", borderRadius: 14, background: "#FFF3D6", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 44, color: "#8A5A3A", transform: "rotate(3deg)" }}>{text}</div>
+  <div data-r="" style={{ position: "absolute", top: 240, right: 40, padding: "8px 22px", borderRadius: 14, background: "#FFF3D6", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 44, color: "#8A5A3A", transform: "rotate(3deg)" }}>{text}</div>
 );
 // Jake's livestream: a red LIVE pill with a viewer count that climbs all night
 const Live: React.FC<{ t: number }> = ({ t }) => (
-  <div style={{ position: "absolute", top: 1240, right: 40, padding: "8px 22px", borderRadius: 16, background: "rgba(11,14,26,0.85)", border: "4px solid #FF3B3B", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>
+  <div data-r="" style={{ position: "absolute", top: 1240, right: 40, padding: "8px 22px", borderRadius: 16, background: "rgba(11,14,26,0.85)", border: "4px solid #FF3B3B", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>
     <span style={{ color: "#FF3B3B" }}>● LIVE</span> {live(t).toLocaleString("en-US")} watching
   </div>
 );
@@ -90,7 +90,7 @@ const BetFlash: React.FC<ShotProps> = ({ t, t1 }) => {
         </Diner>
       </VFrame>
       <Ago text="THE BET" />
-      {t >= slap && t < slap + 0.12 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: 0.5 }} />}
+      {t >= slap && t < slap + 0.12 && <Fill style={{ background: "#FFFFFF", opacity: 0.5 }} />}
       {t >= slap && t < F(1, 0.72) && <BigWord t={t} at={slap + 0.1} text="$100 → $10,000" c="#FFE14A" top={360} size={110} />}
       {t >= F(1, 0.72) && <BigWord t={t} at={F(1, 0.72)} text="LOSE: FIRED" c="#FF8A8A" top={380} size={100} />}
     </AbsoluteFill>

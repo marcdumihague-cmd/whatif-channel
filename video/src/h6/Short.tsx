@@ -11,7 +11,7 @@ import lips from "../../public/hundred6/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, Mood, YOU, THEO, AVA, font } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell, Wide } from "../v2/vertical";
+import { VFrame, VShell, Wide, Fill } from "../v2/vertical";
 import { TopCounter, BigWord, Vote, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
 import { PhoneUp, Bedroom } from "../tw/sets";
 import { Zzz } from "../fx/sets";
@@ -54,7 +54,7 @@ const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > u
   </div>
 );
 const Live: React.FC<{ t: number; top?: number }> = ({ t, top = 1240 }) => (
-  <div style={{ position: "absolute", top, right: 40, padding: "8px 22px", borderRadius: 16, background: "rgba(11,14,26,0.85)", border: "4px solid #FF3B3B", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>
+  <div data-r="" style={{ position: "absolute", top, right: 40, padding: "8px 22px", borderRadius: 16, background: "rgba(11,14,26,0.85)", border: "4px solid #FF3B3B", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>
     <span style={{ color: "#FF3B3B", opacity: Math.sin(t * 6) > -0.3 ? 1 : 0.3 }}>● LIVE</span> {live(t).toLocaleString("en-US")} watching
   </div>
 );
@@ -156,8 +156,8 @@ const Dark: React.FC<ShotProps> = ({ t, t1 }) => {
           you={out ? "laugh" : off ? "shocked" : "worried"} youP={t >= S(5) && t < S(6) ? pose("point", { turn: 0.5 }) : out ? pose("cheer", { turn: 0.5 }) : undefined}
           ava={out ? "laugh" : "shocked"} avaP={out ? pose("reach", { turn: -0.5, aR: 70 }) : undefined} avaHold={out ? <g transform="scale(1.6)"><Ring /></g> : undefined} />
       </VFrame>
-      {off && <AbsoluteFill style={{ background: light ? "radial-gradient(circle at 50% 52%, rgba(0,0,0,0) 0, rgba(0,0,0,0) 230px, rgba(5,6,14,0.78) 420px)" : "rgba(5,6,14,0.82)" }} />}
-      {t >= F(4, 0.25) && t < F(4, 0.32) && <AbsoluteFill style={{ background: "#000000" }} />}
+      {off && <Fill style={{ background: light ? "radial-gradient(circle at 50% 52%, rgba(0,0,0,0) 0, rgba(0,0,0,0) 230px, rgba(5,6,14,0.78) 420px)" : "rgba(5,6,14,0.82)" }} />}
+      {t >= F(4, 0.25) && t < F(4, 0.32) && <Fill style={{ background: "#000000" }} />}
       <Hour t={t} />
       {t >= F(4, 0.6) && t < S(5) && <Label t={t} at={F(4, 0.6)} y={1100} text="MAX'S DAD = THE LANDLORD" bg="#FF8A8A" />}
       {out && <BigWord t={t} at={F(6, 0.32)} text="STILL GOLD" c="#FFD34A" top={1300} size={130} />}

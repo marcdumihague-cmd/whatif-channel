@@ -554,3 +554,15 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   narrated emotions the picture didn't show ("his face goes white" over an unchanged face); (4) static two-shots with
   big words doing the acting. Rule: see playbook B, "The payoff beat".
 
+
+- (misterwhatif, user rule 2026-12-18) Weigh every stat by its sample: numbers from videos with more views are more
+  trustworthy (tested on more people); a small video's watch %, skip rate or likes are noise next to a bigger one's and
+  never overturn its finding. When a series stalls, start a new series. At 200 followers, use Trial Reels to test.
+- 2026-12-18 (misterwhatif, long cut): checking every second of a 9:16 Short shown in 16:9 `Wide` mode found 6 kinds of
+  breakage, each fixed once in shared code: (1) full-screen overlays (flashes, blackouts, colour backgrounds) drawn with
+  `AbsoluteFill` only cover the phone column -> use `Fill` (`v2/vertical.tsx`); (2) the top-centre HUD counter covers
+  signs and faces -> top-left corner in wide mode; (3) right-corner tags (REC, LIVE, clocks) land on faces -> mark them
+  `data-r=""`, the long cut pushes them to the frame edge; (4) wide close-ups cut heads -> `fit` shifts the camera up;
+  (5) scene titles collide with in-scene banners -> top-left under the counter, short enough to fit; (6) a label that
+  repeats what a prop already shows (Part 4 "SOLD n/100" over the TV) -> hide it in wide mode. Name tags placed for the
+  vertical crop can sit on a face in the wide close-up: check every Tag at its zoomed shot.

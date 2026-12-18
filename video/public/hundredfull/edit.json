@@ -1,1 +1,352 @@
-{"frames": 30, "clips": [{"part": 1, "at": 0, "src": 0, "len": 30}], "cards": [{"at": 0, "len": 0, "n": 1, "title": "", "prev": 0, "money": 0, "line": {"who": "NARRATOR", "text": "", "start": 0, "end": 0}}]}
+{
+ "frames": 16045,
+ "clips": [
+  {
+   "part": 12,
+   "at": 0,
+   "src": 697,
+   "len": 105
+  },
+  {
+   "part": 12,
+   "at": 105,
+   "src": 1056,
+   "len": 116
+  },
+  {
+   "part": 1,
+   "at": 335,
+   "src": 0,
+   "len": 2970
+  },
+  {
+   "part": 2,
+   "at": 3460,
+   "src": 0,
+   "len": 129
+  },
+  {
+   "part": 2,
+   "at": 3589,
+   "src": 719,
+   "len": 1604
+  },
+  {
+   "part": 3,
+   "at": 5307,
+   "src": 0,
+   "len": 135
+  },
+  {
+   "part": 3,
+   "at": 5442,
+   "src": 619,
+   "len": 1042
+  },
+  {
+   "part": 4,
+   "at": 6628,
+   "src": 0,
+   "len": 113
+  },
+  {
+   "part": 4,
+   "at": 6741,
+   "src": 470,
+   "len": 806
+  },
+  {
+   "part": 5,
+   "at": 7687,
+   "src": 0,
+   "len": 124
+  },
+  {
+   "part": 5,
+   "at": 7811,
+   "src": 280,
+   "len": 799
+  },
+  {
+   "part": 6,
+   "at": 8783,
+   "src": 0,
+   "len": 102
+  },
+  {
+   "part": 6,
+   "at": 8885,
+   "src": 344,
+   "len": 852
+  },
+  {
+   "part": 7,
+   "at": 10007,
+   "src": 0,
+   "len": 98
+  },
+  {
+   "part": 7,
+   "at": 10105,
+   "src": 352,
+   "len": 794
+  },
+  {
+   "part": 8,
+   "at": 11069,
+   "src": 0,
+   "len": 100
+  },
+  {
+   "part": 8,
+   "at": 11169,
+   "src": 298,
+   "len": 670
+  },
+  {
+   "part": 9,
+   "at": 11937,
+   "src": 0,
+   "len": 100
+  },
+  {
+   "part": 9,
+   "at": 12037,
+   "src": 298,
+   "len": 596
+  },
+  {
+   "part": 10,
+   "at": 12723,
+   "src": 0,
+   "len": 98
+  },
+  {
+   "part": 10,
+   "at": 12821,
+   "src": 250,
+   "len": 668
+  },
+  {
+   "part": 11,
+   "at": 13581,
+   "src": 0,
+   "len": 82
+  },
+  {
+   "part": 11,
+   "at": 13663,
+   "src": 215,
+   "len": 696
+  },
+  {
+   "part": 12,
+   "at": 14501,
+   "src": 0,
+   "len": 102
+  },
+  {
+   "part": 12,
+   "at": 14603,
+   "src": 191,
+   "len": 1365
+  }
+ ],
+ "cards": [
+  {
+   "at": 221,
+   "len": 114,
+   "n": 1,
+   "title": "THE BET",
+   "prev": 0,
+   "money": 100,
+   "line": {
+    "who": "NARRATOR",
+    "text": "30 days earlier, it all started with a cold burger.",
+    "start": 7.817,
+    "end": 10.657,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 3305,
+   "len": 155,
+   "n": 2,
+   "title": "ONE SPIN",
+   "prev": 100,
+   "money": 757,
+   "line": {
+    "who": "NARRATOR",
+    "text": "Flipping games is too slow. 29 days left. So you go all in.",
+    "start": 110.617,
+    "end": 114.838,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 5193,
+   "len": 114,
+   "n": 3,
+   "title": "THE BUTTON",
+   "prev": 757,
+   "money": 1514,
+   "line": {
+    "who": "NARRATOR",
+    "text": "One spin for his car. But you saw the button.",
+    "start": 173.55,
+    "end": 176.39,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 6484,
+   "len": 144,
+   "n": 4,
+   "title": "AVA'S RINGS",
+   "prev": 1514,
+   "money": 2114,
+   "line": {
+    "who": "NARRATOR",
+    "text": "You don't delete it. But you're fired, and your mom could lose the apartment.",
+    "start": 216.583,
+    "end": 220.44,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 7547,
+   "len": 140,
+   "n": 5,
+   "title": "ALL IN",
+   "prev": 2114,
+   "money": 4614,
+   "line": {
+    "who": "NARRATOR",
+    "text": "7 days until you're out. So you bet everything on one prom drop.",
+    "start": 252.017,
+    "end": 255.731,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 8610,
+   "len": 173,
+   "n": 6,
+   "title": "UNDERWATER",
+   "prev": 4614,
+   "money": 114,
+   "line": {
+    "who": "NARRATOR",
+    "text": "There's only one way to prove they're real. Live, underwater, for 24 hours.",
+    "start": 287.45,
+    "end": 292.258,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 9737,
+   "len": 270,
+   "n": 7,
+   "title": "SELL EVERYTHING",
+   "prev": 114,
+   "money": 114,
+   "line": {
+    "who": "NARRATOR",
+    "text": "You say no. And take 1,200 more orders. They cost 10,800 dollars. You have 114.",
+    "start": 325.017,
+    "end": 333.08,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 10899,
+   "len": 170,
+   "n": 8,
+   "title": "THE CASH GUY",
+   "prev": 114,
+   "money": 4314,
+   "line": {
+    "who": "NARRATOR",
+    "text": "1,200 rings by hand in 30 hours? Impossible. But Theo knows a guy.",
+    "start": 363.75,
+    "end": 368.481,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 11839,
+   "len": 98,
+   "n": 9,
+   "title": "MAX'S PARTY",
+   "prev": 4314,
+   "money": 714,
+   "line": {
+    "who": "NARRATOR",
+    "text": "So that night, you crash Max's party.",
+    "start": 395.083,
+    "end": 397.412,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 12633,
+   "len": 90,
+   "n": 10,
+   "title": "THE COPS",
+   "prev": 714,
+   "money": 4314,
+   "line": {
+    "who": "NARRATOR",
+    "text": "You could run with the cash. You stay.",
+    "start": 421.55,
+    "end": 423.587,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 13489,
+   "len": 92,
+   "n": 11,
+   "title": "THE TRUTH",
+   "prev": 4314,
+   "money": 4314,
+   "line": {
+    "who": "NARRATOR",
+    "text": "And 40,000 people are still watching.",
+    "start": 450.083,
+    "end": 452.196,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 14359,
+   "len": 142,
+   "n": 12,
+   "title": "PROM NIGHT",
+   "prev": 4314,
+   "money": 5814,
+   "line": {
+    "who": "NARRATOR",
+    "text": "So you go back to the start. Real rings. By hand.",
+    "start": 479.083,
+    "end": 482.862,
+    "scene": "card"
+   }
+  },
+  {
+   "at": 15968,
+   "len": 77,
+   "n": 13,
+   "title": "THANKS FOR WATCHING",
+   "prev": 5814,
+   "money": 10000,
+   "line": {
+    "who": "NARRATOR",
+    "text": "Subscribe for the next story.",
+    "start": 532.717,
+    "end": 534.323,
+    "scene": "card"
+   }
+  }
+ ]
+}

@@ -10,7 +10,7 @@ import lips from "../../public/hundred4/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, walk, Mood, Look, YOU, THEO, AVA, PRINCIPAL, font } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell, Wide } from "../v2/vertical";
+import { VFrame, VShell, Wide, Fill } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, Vote, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
 import { PhoneUp, Street, Bedroom, LivingRoom, Couch } from "../tw/sets";
 import { Diner, DinerCounter, BillUp } from "../mi/sets";
@@ -67,10 +67,10 @@ const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > u
   </div>
 );
 const Ago: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", top: 240, right: 40, padding: "8px 22px", borderRadius: 14, background: "#FFF3D6", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 44, color: "#8A5A3A", transform: "rotate(3deg)" }}>{text}</div>
+  <div data-r="" style={{ position: "absolute", top: 240, right: 40, padding: "8px 22px", borderRadius: 14, background: "#FFF3D6", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 44, color: "#8A5A3A", transform: "rotate(3deg)" }}>{text}</div>
 );
 const Live: React.FC<{ t: number }> = ({ t }) => t < S(5) ? null : (
-  <div style={{ position: "absolute", top: 1240, right: 40, padding: "8px 22px", borderRadius: 16, background: "rgba(11,14,26,0.85)", border: "4px solid #FF3B3B", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>
+  <div data-r="" style={{ position: "absolute", top: 1240, right: 40, padding: "8px 22px", borderRadius: 16, background: "rgba(11,14,26,0.85)", border: "4px solid #FF3B3B", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>
     <span style={{ color: "#FF3B3B" }}>● LIVE</span> {live(t).toLocaleString("en-US")} watching
   </div>
 );
@@ -119,7 +119,7 @@ const BetFlash: React.FC<ShotProps> = ({ t, t1 }) => {
         </Diner>
       </VFrame>
       <Ago text="THE BET" />
-      {t >= slap && t < slap + 0.12 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: 0.5 }} />}
+      {t >= slap && t < slap + 0.12 && <Fill style={{ background: "#FFFFFF", opacity: 0.5 }} />}
       {t >= slap && <BigWord t={t} at={slap + 0.1} text="$100 → $10,000" c="#FFE14A" top={360} size={110} />}
     </AbsoluteFill>
   );
@@ -178,7 +178,7 @@ const Drop: React.FC<ShotProps> = ({ t, t1 }) => {
     [F(7, 0.85), C(960, 600, 1.42), C(960, 600, 1.55)],
     [S(9) - 0.1, C(960, 620, 2.4), C(960, 610, 2.7)],
   ], t1);
-  const left = 100 - sold(t), out = sold(t) >= 100;
+  const left = 100 - sold(t), out = sold(t) >= 100, wide = React.useContext(Wide); // wide: the TV already shows the count
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} {...cozy}>
@@ -192,7 +192,7 @@ const Drop: React.FC<ShotProps> = ({ t, t1 }) => {
       {t < S(5) && <Label t={t} at={F(4, 0.3)} y={1150} text="AVA MAKES THESE" bg="#C9B0FF" />}
       {t >= S(5) && t < S(6) && <BigWord t={t} at={F(5, 0.2)} text="$25 EACH" c="#FFE14A" top={400} size={120} />}
       {t >= S(6) && t < S(7) && <BigWord t={t} at={F(6, 0.3)} text="9,000 WATCHING" c="#FF8A8A" top={400} size={100} />}
-      {t >= S(7) && t < F(7, 0.82) && <div style={{ position: "absolute", top: 400, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 150, color: "#FFFFFF", WebkitTextStroke: "8px #0B0E1A", paintOrder: "stroke", fontVariantNumeric: "tabular-nums", transform: `scale(${1 + 0.06 * Math.max(0, Math.sin((t - S(7)) * 14))})` }}>SOLD {sold(t)}/100</div>}
+      {!wide && t >= S(7) && t < F(7, 0.82) && <div style={{ position: "absolute", top: 400, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 150, color: "#FFFFFF", WebkitTextStroke: "8px #0B0E1A", paintOrder: "stroke", fontVariantNumeric: "tabular-nums", transform: `scale(${1 + 0.06 * Math.max(0, Math.sin((t - S(7)) * 14))})` }}>SOLD {sold(t)}/100</div>}
       {t >= S(7) && t < S(8) && <BigWord t={t} at={F(7, 0.82)} text="SOLD OUT: 9 MIN" c="#6BFFA6" top={1290} size={96} />}
       <PlusMoney t={t} at={F(8, 0.2)} text="+$2,500" y={1200} />
       <Live t={t} />

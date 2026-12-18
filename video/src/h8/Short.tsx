@@ -31,7 +31,7 @@ const Part: React.FC = () => React.useContext(Wide) ? null : ( // the long 16:9 
 );
 const Clock: React.FC<{ t: number }> = ({ t }) => {
   const h = hours(t);
-  return <div style={{ position: "absolute", top: 308, right: 36, padding: "10px 24px", borderRadius: 18, background: "rgba(11,14,26,0.88)", border: "5px solid #FF6B6B", fontFamily: font, fontWeight: 900, fontSize: 46, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>⏱ <span style={{ color: "#FF6B6B" }}>{h}</span> HOURS LEFT</div>;
+  return <div data-r="" style={{ position: "absolute", top: 308, right: 36, padding: "10px 24px", borderRadius: 18, background: "rgba(11,14,26,0.88)", border: "5px solid #FF6B6B", fontFamily: font, fontWeight: 900, fontSize: 46, color: "#FFFFFF", fontVariantNumeric: "tabular-nums" }}>⏱ <span style={{ color: "#FF6B6B" }}>{h}</span> HOURS LEFT</div>;
 };
 // the back of a dark van; its doors swing open from `open`, gold light and stacked ring boxes inside
 const Van: React.FC<{ t: number; open: number; boxes?: number }> = ({ t, open, boxes = 1 }) => {
