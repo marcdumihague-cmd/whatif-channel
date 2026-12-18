@@ -82,7 +82,7 @@ over 100,000 views. The account now posts brand-new Part 1s until one works (~20
 then continues only that series.
 
 ## Part 12, the FINAL (user, 2026-12-16) and the long YouTube cut
-Posted to followers 2026-12-18 12:52 UTC: https://www.instagram.com/reel/DhFzAdZhR7u/ (media 17915482923575679). 0.5 h: 1,815 views, reach 527, 38 likes, 16.3 s avg watch.
+Posted to followers 2026-12-18 12:52 UTC: https://www.instagram.com/reel/DhFzAdZhR7u/ (media 17915482923575679). 0.5 h: 1,815 views, reach 527, 38 likes, 16.3 s avg watch. 1 h: 4,423 views, reach 2,015, 86 likes, 19.9 s avg watch.
 The user asked for a last part ending the series and a long YouTube version "edited well, not just a compilation".
 - Part 12 (`episodes/ghost12/`, comp `Ghost12`, `video/out/ghost12.mp4`, 1:02): you unmask yourself, Dad's deal is off and
   exposed in front of 400 masks, the clip gets 30M views and $1M of brand deals, you pay Jace all $300,000, Dad becomes
