@@ -592,3 +592,9 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   1.1-1.6% likes: hollow views from people who never saw Part 1. Any part Instagram may show to strangers needs the
   cold-stranger test. LIKELY: a part's trial and follower post share one stranger pool (big trial = small follower
   post: own2 145K/38K; small trials 2-30K = follower posts 60-68K).
+- 2026-12-20 (ghost, app retention curves of own1/own2/own3/ghost12, `research/settled-stats-ghost-2026-12-19.md`):
+  NEW: every curve is flat from ~15-20 s to the last 5 s, so all the loss is the open and the close. NEW: own3's
+  10 s narrator recap (5.9-16 s) is a visible step down; the curve flattens only when action starts. DO: recap in at
+  most 2 short lines over action. CONFIRMED (3 more videos): the spoken vote line is a cliff (own3 38% -> 20% in the
+  last 6 s); options on screen early, spoken vote line ~2.5 s.
+

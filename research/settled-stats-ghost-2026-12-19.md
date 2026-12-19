@@ -52,3 +52,30 @@
    while Parts 2-5's second trials (5-15K) and Part 9's (1.6K) got views. Confirms the 2026-12-19 rule.
 5. **The own series holds when settled:** trials 59-66% watch and 5.4-7.2% likes/reach; follower posts 50-57% and
    4.7-6.6%. GHOST's late parts were ~25% and ~1.2%: same kit and edit, so the gap is the story, not the editing.
+
+## Retention curves (app screenshots from the user, 2026-12-20; read by eye, +-5 points)
+
+| Reel | Length | ~3 s | ~10 s | flat middle | end |
+|---|---|---|---|---|---|
+| own2 (Part 2 "THE BROKE KID IS HIS BOSS") | 44 s | ~85% | ~60% | **~50%** (15-40 s) | ~35% |
+| own1 (Part 1 "HE CALLED ME BROKE") | 47 s | ~75% | ~52% | ~40% (15-43 s) | ~27% |
+| own3 follower cut ("YOU VOTED: FIRE HIM") | 61 s | ~80% | ~55% | ~40% (20-55 s) | ~20% |
+| ghost12 (Part 12 FINAL "TAKE OFF THE MASK") | 61 s | **~60%** | ~42% | ~35% | ~13% |
+
+Mapped onto the scripts (timeline.json):
+1. **Every curve is flat after ~15-20 s:** whoever is still there at 20 s stays to the end. All the loss is in the
+   first 15 s and the last 5 s. The middle of the video is not the problem; the open and the close are.
+2. **The 10-second narrator recap is where own3 keeps bleeding.** own3 falls in a visible step at ~8-10 s, in the
+   recap block (5.9-16.1 s: "You're 16. You secretly own his company... He found out... You guys voted"), and only
+   flattens when the action starts (office, 16 s). own2 had the same 11 s recap but its hook (the dad recognising
+   you) already showed the story, so it flattened by ~12 s at a higher level.
+3. **The spoken vote line is a cliff:** own3 drops ~38% -> ~20% over its last 6 s, which is exactly the "A: go on TV...
+   B: find Ella first. Vote in the comments." line (54.9 s). own1 40% -> 27% on its vote line (41.8 s), own2 50% ->
+   35%. Same finding as misterwhatif's laugh Short (2026-12-05), now on 3 more videos.
+4. **ghost12 lost 40% in the first 3 s:** "PART 12 · FINAL" + a masked party a stranger can't place. Part-12-of-a-
+   series openings lose cold viewers instantly (matches the hollow views in finding 2).
+
+Rules for the next parts: (a) the recap is at most 2 short lines (~5 s), told over action (the villain already doing
+the thing), never a narrator block over still pictures; (b) the end: options appear on screen under the last
+payoff image, the spoken vote line at most ~2.5 s ("A or B? Comments."); (c) frame 1 of any part shows a situation
+a stranger understands with no "Part N" knowledge.
