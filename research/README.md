@@ -64,3 +64,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
 - `ghost-decline-2026-12-08.md`: why every GHOST part did worse (premise lost, rushed parts, filler, re-uploaded trials) and the quality gate it led to.
 - `saturation-2026-12-16-pencil.md`: saturation check for the "pencil" standalone (secret $5,000 gift to a crush, someone takes the credit): open framing, proven crush/gift demand.
 - `eyes-study-own1-2026-12-17.md`: why own1 got 638K (first eyes study): engagement of every GHOST-account trial, eyes editing DNA of 15 of our videos, the own1 beat sheet and comments, a 165-video niche title/length scan, 4 rules for every channel.
+- `settled-stats-ghost-2026-12-19.md`: every ghost-account post re-read days later: follower posts get late stranger waves (5.7x after 48 h), GHOST Parts 4-11 had ~60K hollow views (25% watch), a big trial means a small follower post.
