@@ -149,6 +149,7 @@ Daily hand-off log (user rule 2026-12-10: every day at 16:00 Spain, Claude gives
 - 2026-12-17 (later): own1 no-vote cut (`video/out/own1yt.mp4`, 46.4 s) given for TikTok + YouTube (326K -> 550K on IG). Its Part 2 cut comes next.
 - 2026-12-17: user posted own1yt and asked for another. Part 2 cut started WITHOUT asking: wrong (user: no Part 2 on a channel without Part 1; ask first). Cancelled. Series parts go only to the channel that has Part 1, in order.
 - 2026-12-18: TikTok GHOST Part 8 (`video/out/ghost8yt.mp4`). No YouTube standalone left: asked the user what to make (nothing made). 12-19 = TikTok Part 9.
+- 2026-12-19: TikTok GHOST Part 9 (`video/out/ghost9yt.mp4`). Still no YouTube standalone: asked again (nothing made). 12-20 = TikTok Part 10.
 - 2026-12-10 (lockedin) `steal` standalone ("Split or Steal With My Crush ($100,000)", 32 s, comp `Steal`): POSTED on lockedin 2026-12-10 12:56 UTC (https://www.instagram.com/reel/DgxNFcXOH7_/), A/B comments + a follow-reason comment posted (user to pin the follow one first).
 - 2026-12-11 (lockedin) `car` standalone ("Last Hand on the Car Wins It ($200,000)", 29 s, comp `Car`): POSTED on lockedin 2026-12-11 12:53 UTC (https://www.instagram.com/reel/DgzxgaSz2yl/), A/B comments posted. steal flat at 1,983.
 | number (lockedin standalone, "$10,000 or Her Number?") | posted 2026-12-12 ~12:55 UTC | https://www.instagram.com/reel/Dg2WIxmBHHO/ (media 18123238022095876); 29 s; she tests you, you win |
