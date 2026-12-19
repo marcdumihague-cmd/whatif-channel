@@ -134,6 +134,11 @@ more views gives numbers that are more accurate (tested on more people), so they
 skip rate or likes are noisy and must not overturn a finding from a bigger one. Whenever a series feels stuck or isn't
 working, just start a new series. The moment an account reaches 200 followers, post Trial Reels and use them to test.
 
+**Post more trial reels (user rule, 2026-12-19, every account that has trials):** "don't be afraid to post trial reels"; one a day is
+too few. Post 3-5 trials a day: the day's video as 2-3 trials with different frame-1 hook cards (only the first ~2 s differ,
+so copy the render chunks and re-render chunk 0) plus 1-2 new Part 1 premises; compare them at 2-3 h and log which hook won.
+Quality gate still applies to every one.
+
 **Comment replies (user rule, 2026-12-11):** every session replies to the comments on its own Instagram posts for the
 user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
 comments. **The first hours of each new video matter most**: reply to its first comments in rounds ~30 min, 1 h, 2 h
