@@ -70,6 +70,8 @@ export const Long: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#090B1C" }}>
       <Wide.Provider value={true}>
+      {/* corner tags (REC, LIVE, clocks) sit at the phone's right edge: in 16:9 move them to the frame's right edge */}
+      <style>{"[data-r]{right:-1130px !important}"}</style>
         {edit.clips.map((c, i) => {
           const P = PARTS[c.part];
           return (

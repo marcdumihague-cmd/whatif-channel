@@ -11,7 +11,7 @@ import lips from "../../public/hundred2/lips.json";
 import { pop, ease } from "../ll/kit";
 import { keys, Person, pose, walk, Mood, Tag, YOU, THEO, AVA, extra, Look, font, Layer, Grad, Bloom, Dust, rnd } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell, Wide } from "../v2/vertical";
+import { VFrame, VShell, Wide, Fill } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord } from "../v2/shortkit";
 import { Crowd, PhoneUp, T, Street, Bedroom } from "../tw/sets";
 import { Diner, DinerCounter, BillUp } from "../mi/sets";
@@ -79,7 +79,8 @@ export const WheelTop: React.FC<{ t: number; t0: number; land: number }> = ({ t,
   const bA = ((wA + rel) * Math.PI) / 180;
   const r = rest > 0.35 ? 330 : 330 - (1 - rest / 0.35) * 80 + Math.abs(Math.sin(rest * 30)) * 10;
   return (
-    <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, #237A4E 0%, #0E3A24 80%)" }}>
+    <AbsoluteFill>
+      <Fill style={{ background: "radial-gradient(ellipse at 50% 50%, #237A4E 0%, #0E3A24 80%)" }} />
       <svg viewBox="-540 -960 1080 1920" width={1080} height={1920} style={{ position: "absolute" }}>
         <g transform="scale(1.22)"><circle r={430} fill="#5A3A22" /><circle r={400} fill="#3E2716" />
         <g transform={`rotate(${wA})`}>
@@ -106,7 +107,7 @@ const HookText: React.FC<{ t: number; until: number }> = ({ t, until }) => t > u
 );
 // the catch-up wears a "29 DAYS AGO" stamp so nobody mistakes it for tonight
 const Ago: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", top: 240, right: 40, padding: "8px 22px", borderRadius: 14, background: "#FFF3D6", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 44, color: "#8A5A3A", transform: "rotate(3deg)" }}>{text}</div>
+  <div data-r="" style={{ position: "absolute", top: 240, right: 40, padding: "8px 22px", borderRadius: 14, background: "#FFF3D6", border: "5px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 44, color: "#8A5A3A", transform: "rotate(3deg)" }}>{text}</div>
 );
 export const grade = { filter: "saturate(1.12)", tint: "#FF6BC8", tintO: 0.12 };
 const past = { filter: "sepia(0.45) saturate(0.9)", tint: "#FFC27A", tintO: 0.2 };
@@ -155,7 +156,7 @@ const BetFlash: React.FC<ShotProps> = ({ t, t1 }) => {
         </Diner>
       </VFrame>
       <Ago text="29 DAYS AGO" />
-      {t >= slap && t < slap + 0.12 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: 0.5 }} />}
+      {t >= slap && t < slap + 0.12 && <Fill style={{ background: "#FFFFFF", opacity: 0.5 }} />}
       {t >= slap && t < S(2) - 0.1 && <BigWord t={t} at={slap + 0.1} text="$100 → $10,000" c="#FFE14A" top={360} size={110} />}
       {t >= S(2) && <BigWord t={t} at={F(2, 0.05)} text="WIN: HIS CAR" c="#6BFFA6" top={340} size={96} />}
       {t >= S(2) && <BigWord t={t} at={F(2, 0.5)} text="LOSE: FIRED" c="#FF8A8A" top={460} size={90} />}
@@ -226,7 +227,7 @@ const AvaShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
         <Basement t={t}>
           <People t={t} ava={1060 - (1 - w) * 260} avaMood={t >= F(10, 0.6) ? "smug" : "worried"} you={t >= S(10) ? "smug" : "shocked"} />
           <Table t={t} chips={-1} />
-          {t < S(10) && <Tag t={t} at={t0 + 0.4} x={1060} y={600} text="AVA" bg="#C9B0FF" size={40} />}
+          {t < S(10) && <Tag t={t} at={t0 + 0.4} x={1060} y={440} text="AVA" bg="#C9B0FF" size={40} />}
         </Basement>
       </VFrame>
     </AbsoluteFill>
@@ -284,7 +285,7 @@ const Win: React.FC<ShotProps> = ({ t, t1 }) => {
       </VFrame>
       <PlusMoney t={t} at={S(16) + 0.5} text="+$757" y={900} />
       {t >= S(17) && t < S(18) && <BigWord t={t} at={S(17)} text="$1,514" c="#6BFFA6" top={380} size={170} />}
-      {t >= F(18, 0.3) && t < F(18, 0.3) + 0.1 && <AbsoluteFill style={{ background: "#FFFFFF", opacity: 0.45 }} />}
+      {t >= F(18, 0.3) && t < F(18, 0.3) + 0.1 && <Fill style={{ background: "#FFFFFF", opacity: 0.45 }} />}
       {t >= F(18, 0.45) && <BigWord t={t} at={F(18, 0.45)} text="$1,514 vs HIS CAR" c="#FFE14A" top={380} size={96} />}
     </AbsoluteFill>
   );

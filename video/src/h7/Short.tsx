@@ -42,7 +42,7 @@ const Orders: React.FC<{ t: number }> = ({ t }) => {
 };
 const Clock: React.FC<{ t: number }> = ({ t }) => {
   const h = hours(t), low = h <= 30;
-  return <div style={pill(low ? "#FF6B6B" : "#FFE14A")}>⏱ <span style={{ color: low ? "#FF6B6B" : "#FFE14A" }}>{h}</span> HOURS LEFT</div>;
+  return <div data-r="" style={pill(low ? "#FF6B6B" : "#FFE14A")}>⏱ <span style={{ color: low ? "#FF6B6B" : "#FFE14A" }}>{h}</span> HOURS LEFT</div>;
 };
 const Sold: React.FC<{ t: number; at: number; x: number; y: number; o: number }> = ({ t, at, x, y, o }) => t < at ? null : (
   <g opacity={o} transform={`translate(${x} ${y}) rotate(-14) scale(${Math.min(1, pop(t, at))})`}>

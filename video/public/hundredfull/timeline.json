@@ -1,0 +1,1034 @@
+{
+ "duration": 534.8333333333334,
+ "lines": [
+  {
+   "who": "MAX",
+   "text": "Midnight, Burger Boy. Where's my 10,000?",
+   "scene": "p12",
+   "start": 0.109,
+   "end": 3.383
+  },
+  {
+   "who": "NARRATOR",
+   "text": "25 dollars short. 1 ring left. 10 seconds to midnight.",
+   "scene": "p12",
+   "start": 3.615,
+   "end": 7.243
+  },
+  {
+   "who": "NARRATOR",
+   "text": "30 days earlier, it all started with a cold burger.",
+   "start": 7.817,
+   "end": 10.657,
+   "scene": "card"
+  },
+  {
+   "who": "MAX",
+   "text": "You call this a burger? It's cold.",
+   "scene": "p1",
+   "start": 11.167,
+   "end": 14.149
+  },
+  {
+   "who": "WAITRESS",
+   "text": "I'm so sorry. It's my first day.",
+   "scene": "p1",
+   "start": 14.329,
+   "end": 16.733
+  },
+  {
+   "who": "MAX",
+   "text": "Then smile. Or is that too hard too?",
+   "scene": "p1",
+   "start": 16.913,
+   "end": 18.952
+  },
+  {
+   "who": "YOU",
+   "text": "Leave her alone, Max.",
+   "scene": "p1",
+   "start": 19.132,
+   "end": 20.518
+  },
+  {
+   "who": "MAX",
+   "text": "Excuse me? My dad owns this mall, burger boy. That includes your job.",
+   "scene": "p1",
+   "start": 20.698,
+   "end": 26.022
+  },
+  {
+   "who": "MAX",
+   "text": "You make 9 dollars an hour.",
+   "scene": "p1",
+   "start": 26.202,
+   "end": 28.528
+  },
+  {
+   "who": "YOU",
+   "text": "At least I earned mine.",
+   "scene": "p1",
+   "start": 28.708,
+   "end": 30.158
+  },
+  {
+   "who": "MAX",
+   "text": "Okay, funny guy. Let's see you earn 10,000. By prom.",
+   "scene": "p1",
+   "start": 30.458,
+   "end": 34.684
+  },
+  {
+   "who": "MAX",
+   "text": "Win, and you get my car. Lose, and my dad fires you. You serve drinks at prom.",
+   "scene": "p1",
+   "start": 34.864,
+   "end": 39.811
+  },
+  {
+   "who": "WAITRESS",
+   "text": "Don't. You need this job.",
+   "scene": "p1",
+   "start": 39.991,
+   "end": 41.885
+  },
+  {
+   "who": "YOU",
+   "text": "Deal.",
+   "scene": "p1",
+   "start": 42.065,
+   "end": 42.577
+  },
+  {
+   "who": "MAX",
+   "text": "Keep filming, Jake. He'll quit by Friday.",
+   "scene": "p1",
+   "start": 42.757,
+   "end": 45.232
+  },
+  {
+   "who": "NARRATOR",
+   "text": "That night. Your mom fell asleep at the kitchen table. Still in her work uniform.",
+   "scene": "p1",
+   "start": 45.532,
+   "end": 49.757
+  },
+  {
+   "who": "MOM",
+   "text": "Hey, sweetie. How was work?",
+   "scene": "p1",
+   "start": 49.937,
+   "end": 51.83
+  },
+  {
+   "who": "YOU",
+   "text": "Good, Mom. Really good.",
+   "scene": "p1",
+   "start": 52.01,
+   "end": 53.676
+  },
+  {
+   "who": "NARRATOR",
+   "text": "On the fridge: rent. 1,400 dollars. Your paycheck covers half.",
+   "scene": "p1",
+   "start": 53.856,
+   "end": 58.443
+  },
+  {
+   "who": "MOM",
+   "text": "Whatever happens, we'll figure it out. Okay?",
+   "scene": "p1",
+   "start": 58.623,
+   "end": 61.531
+  },
+  {
+   "who": "YOU",
+   "text": "Okay.",
+   "scene": "p1",
+   "start": 61.711,
+   "end": 62.363
+  },
+  {
+   "who": "NARRATOR",
+   "text": "You look at Max's 100 dollars. Losing is not an option.",
+   "scene": "p1",
+   "start": 62.543,
+   "end": 66.689
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Saturday. You spend all 100 dollars at a garage sale. 40 old video games.",
+   "scene": "p1",
+   "start": 66.989,
+   "end": 72.016
+  },
+  {
+   "who": "THEO",
+   "text": "Bro. You bet your job? Your mom needs that paycheck.",
+   "scene": "p1",
+   "start": 72.196,
+   "end": 75.177
+  },
+  {
+   "who": "YOU",
+   "text": "Then I can't lose.",
+   "scene": "p1",
+   "start": 75.357,
+   "end": 76.459
+  },
+  {
+   "who": "YOU",
+   "text": "This one's never been opened.",
+   "scene": "p1",
+   "start": 76.639,
+   "end": 77.882
+  },
+  {
+   "who": "NARRATOR",
+   "text": "It sells for 640 dollars. The rest bring you to 757.",
+   "scene": "p1",
+   "start": 78.182,
+   "end": 82.758
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Monday. A girl you've never really talked to stops at your locker. Ava.",
+   "scene": "p1",
+   "start": 83.058,
+   "end": 87.788
+  },
+  {
+   "who": "AVA",
+   "text": "I saw the video. You stood up to Max?",
+   "scene": "p1",
+   "start": 87.968,
+   "end": 90.381
+  },
+  {
+   "who": "YOU",
+   "text": "Somebody had to do it.",
+   "scene": "p1",
+   "start": 90.561,
+   "end": 92.014
+  },
+  {
+   "who": "AVA",
+   "text": "And now you're selling junk online?",
+   "scene": "p1",
+   "start": 92.194,
+   "end": 94.16
+  },
+  {
+   "who": "YOU",
+   "text": "657 dollars this weekend.",
+   "scene": "p1",
+   "start": 94.34,
+   "end": 96.891
+  },
+  {
+   "who": "AVA",
+   "text": "Max says you got lucky.",
+   "scene": "p1",
+   "start": 97.071,
+   "end": 98.883
+  },
+  {
+   "who": "YOU",
+   "text": "Then I'll get lucky 15 more times.",
+   "scene": "p1",
+   "start": 99.063,
+   "end": 101.466
+  },
+  {
+   "who": "NARRATOR",
+   "text": "She almost smiles. Almost.",
+   "scene": "p1",
+   "start": 101.646,
+   "end": 104.341
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then Max posts the bet. Burger Boy has 29 days. 40,000 views by lunch.",
+   "scene": "p1",
+   "start": 104.641,
+   "end": 110.025
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Flipping games is too slow. 29 days left. So you go all in.",
+   "start": 110.617,
+   "end": 114.838,
+   "scene": "card"
+  },
+  {
+   "who": "YOU",
+   "text": "757 dollars. Every dollar I have. On one spin.",
+   "scene": "p2",
+   "start": 115.333,
+   "end": 119.476
+  },
+  {
+   "who": "NARRATOR",
+   "text": "So Saturday night, you walk into Max's party. His basement has a real roulette table.",
+   "scene": "p2",
+   "start": 119.792,
+   "end": 124.522
+  },
+  {
+   "who": "MAX",
+   "text": "Burger boy actually showed up! Jake, film this!",
+   "scene": "p2",
+   "start": 124.702,
+   "end": 127.543
+  },
+  {
+   "who": "THEO",
+   "text": "Bro. 200 people are watching. If you lose, the bet's over. Tonight.",
+   "scene": "p2",
+   "start": 127.723,
+   "end": 131.883
+  },
+  {
+   "who": "YOU",
+   "text": "Then it better hit.",
+   "scene": "p2",
+   "start": 132.063,
+   "end": 133.226
+  },
+  {
+   "who": "AVA",
+   "text": "You're actually doing this?",
+   "scene": "p2",
+   "start": 133.525,
+   "end": 135.068
+  },
+  {
+   "who": "YOU",
+   "text": "You said I got lucky. Let's find out.",
+   "scene": "p2",
+   "start": 135.248,
+   "end": 137.356
+  },
+  {
+   "who": "MAX",
+   "text": "Everything? All 757?",
+   "scene": "p2",
+   "start": 137.656,
+   "end": 140.718
+  },
+  {
+   "who": "YOU",
+   "text": "All of it. On red.",
+   "scene": "p2",
+   "start": 140.898,
+   "end": 142.359
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Max spins. 18 red slots out of 38. Worse than a coin flip.",
+   "scene": "p2",
+   "start": 142.659,
+   "end": 147.461
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The ball slows down. Black. Red. Black...",
+   "scene": "p2",
+   "start": 147.641,
+   "end": 151.269
+  },
+  {
+   "who": "THEO",
+   "text": "Come on, come on, come on...",
+   "scene": "p2",
+   "start": 151.449,
+   "end": 153.415
+  },
+  {
+   "who": "THEO",
+   "text": "Red! It's red!",
+   "scene": "p2",
+   "start": 153.715,
+   "end": 155.181
+  },
+  {
+   "who": "NARRATOR",
+   "text": "1,514 dollars. In 10 seconds.",
+   "scene": "p2",
+   "start": 155.361,
+   "end": 158.633
+  },
+  {
+   "who": "MAX",
+   "text": "Fine. My car keys. Against your 1,514. One spin.",
+   "scene": "p2",
+   "start": 158.813,
+   "end": 162.967
+  },
+  {
+   "who": "NARRATOR",
+   "text": "His car. The whole bet, won in one spin. Then you see it. Under the table, by his knee. A red button.",
+   "scene": "p2",
+   "start": 163.267,
+   "end": 169.961
+  },
+  {
+   "who": "AVA",
+   "text": "He let you win the first one. So you'd bet everything.",
+   "scene": "p2",
+   "start": 170.141,
+   "end": 172.962
+  },
+  {
+   "who": "NARRATOR",
+   "text": "One spin for his car. But you saw the button.",
+   "start": 173.55,
+   "end": 176.39,
+   "scene": "card"
+  },
+  {
+   "who": "MAX",
+   "text": "My car against everything you have, burger boy. One spin.",
+   "scene": "p3",
+   "start": 176.9,
+   "end": 181.263
+  },
+  {
+   "who": "YOU",
+   "text": "Jake, keep filming. Everyone, look under his table!",
+   "scene": "p3",
+   "start": 181.539,
+   "end": 184.454
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Under the table: a red button. A wire to the wheel. Live, for everyone.",
+   "scene": "p3",
+   "start": 184.614,
+   "end": 189.92
+  },
+  {
+   "who": "AVA",
+   "text": "He's been rigging it all night. I watched him.",
+   "scene": "p3",
+   "start": 190.08,
+   "end": 192.547
+  },
+  {
+   "who": "MAX",
+   "text": "It's a joke! It's not even plugged in!",
+   "scene": "p3",
+   "start": 192.707,
+   "end": 195.097
+  },
+  {
+   "who": "THEO",
+   "text": "Bro, the live just hit 48,000. And they're sending tips.",
+   "scene": "p3",
+   "start": 195.257,
+   "end": 198.461
+  },
+  {
+   "who": "NARRATOR",
+   "text": "600 dollars in tips. And 40 people want their money back. From Max.",
+   "scene": "p3",
+   "start": 198.621,
+   "end": 203.191
+  },
+  {
+   "who": "MAX",
+   "text": "You think you won? Check your phone, burger boy.",
+   "scene": "p3",
+   "start": 203.471,
+   "end": 206.526
+  },
+  {
+   "who": "NARRATOR",
+   "text": "A text from your boss. Don't come in Monday. You're fired.",
+   "scene": "p3",
+   "start": 206.686,
+   "end": 210.101
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then a text from Max's dad. Delete the video and get 2,000 dollars. Or your mom's lease is over.",
+   "scene": "p3",
+   "start": 210.261,
+   "end": 216.008
+  },
+  {
+   "who": "NARRATOR",
+   "text": "You don't delete it. But you're fired, and your mom could lose the apartment.",
+   "start": 216.583,
+   "end": 220.44,
+   "scene": "card"
+  },
+  {
+   "who": "AVA",
+   "text": "48,000 people saw you take down Max. Let's sell them my rings.",
+   "scene": "p4",
+   "start": 220.933,
+   "end": 224.562
+  },
+  {
+   "who": "AVA",
+   "text": "My parents say my rings are a waste of time.",
+   "scene": "p4",
+   "start": 224.829,
+   "end": 226.94
+  },
+  {
+   "who": "YOU",
+   "text": "25 dollars each. 100 rings. Jake, go live.",
+   "scene": "p4",
+   "start": 227.1,
+   "end": 230.376
+  },
+  {
+   "who": "THEO",
+   "text": "Bro! 9,000 people in 2 minutes!",
+   "scene": "p4",
+   "start": 230.536,
+   "end": 233.303
+  },
+  {
+   "who": "NARRATOR",
+   "text": "10 sold. 50. All 100, gone in 9 minutes.",
+   "scene": "p4",
+   "start": 233.463,
+   "end": 237.39
+  },
+  {
+   "who": "NARRATOR",
+   "text": "2,500 dollars. You're at 4,614.",
+   "scene": "p4",
+   "start": 237.55,
+   "end": 240.607
+  },
+  {
+   "who": "AVA",
+   "text": "That's more than I made all year.",
+   "scene": "p4",
+   "start": 240.767,
+   "end": 242.528
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then the front door opens. Her dad.",
+   "scene": "p4",
+   "start": 242.809,
+   "end": 244.772
+  },
+  {
+   "who": "DAD",
+   "text": "You're done with him, Ava. And with this junk.",
+   "scene": "p4",
+   "start": 244.932,
+   "end": 247.774
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then your mom texts. A notice on your door: 7 days to leave.",
+   "scene": "p4",
+   "start": 247.934,
+   "end": 251.432
+  },
+  {
+   "who": "NARRATOR",
+   "text": "7 days until you're out. So you bet everything on one prom drop.",
+   "start": 252.017,
+   "end": 255.731,
+   "scene": "card"
+  },
+  {
+   "who": "AVA",
+   "text": "You spent all 4,614 dollars? On 500 of my rings?",
+   "scene": "p5",
+   "start": 256.233,
+   "end": 260.233
+  },
+  {
+   "who": "YOU",
+   "text": "500 rings at 25 dollars is 12,500. That wins the bet.",
+   "scene": "p5",
+   "start": 260.502,
+   "end": 264.717
+  },
+  {
+   "who": "THEO",
+   "text": "Bro, you have 114 dollars left. And 6 days till you're evicted.",
+   "scene": "p5",
+   "start": 264.857,
+   "end": 268.873
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Ava posts one video. By midnight, 480 people reserve a ring.",
+   "scene": "p5",
+   "start": 269.013,
+   "end": 274.037
+  },
+  {
+   "who": "AVA",
+   "text": "480! We're so close!",
+   "scene": "p5",
+   "start": 274.177,
+   "end": 276.011
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then Max posts a photo. A green finger. Burger boy's rings are fake.",
+   "scene": "p5",
+   "start": 276.271,
+   "end": 280.712
+  },
+  {
+   "who": "NARRATOR",
+   "text": "480. 300. 120.",
+   "scene": "p5",
+   "start": 280.852,
+   "end": 283.547
+  },
+  {
+   "who": "AVA",
+   "text": "And my dad says if I go to prom with you, I can't come home.",
+   "scene": "p5",
+   "start": 283.687,
+   "end": 286.887
+  },
+  {
+   "who": "NARRATOR",
+   "text": "There's only one way to prove they're real. Live, underwater, for 24 hours.",
+   "start": 287.45,
+   "end": 292.258,
+   "scene": "card"
+  },
+  {
+   "who": "AVA",
+   "text": "Drop it in. If it turns green on live, we're finished.",
+   "scene": "p6",
+   "start": 292.767,
+   "end": 296.039
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Hour 1: 3,000 watching. Hour 9: Theo's asleep. Hour 20: 31,000.",
+   "scene": "p6",
+   "start": 296.28,
+   "end": 302.466
+  },
+  {
+   "who": "THEO",
+   "text": "Bro, Max is in the chat. He says it's already green.",
+   "scene": "p6",
+   "start": 302.606,
+   "end": 305.734
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Hour 23. The lights go out. Max's dad owns the building.",
+   "scene": "p6",
+   "start": 305.994,
+   "end": 310.134
+  },
+  {
+   "who": "YOU",
+   "text": "Theo, your phone! Keep us live!",
+   "scene": "p6",
+   "start": 310.274,
+   "end": 312.669
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Hour 24. Ava pulls it out. Still gold. 500 orders.",
+   "scene": "p6",
+   "start": 312.809,
+   "end": 317.392
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then a DM. A company wants to buy Ava's rings. 8,000 dollars, tonight.",
+   "scene": "p6",
+   "start": 317.652,
+   "end": 322.31
+  },
+  {
+   "who": "AVA",
+   "text": "It's my brand. Not yours.",
+   "scene": "p6",
+   "start": 322.45,
+   "end": 324.417
+  },
+  {
+   "who": "NARRATOR",
+   "text": "You say no. And take 1,200 more orders. They cost 10,800 dollars. You have 114.",
+   "start": 325.017,
+   "end": 333.08,
+   "scene": "card"
+  },
+  {
+   "who": "AVA",
+   "text": "You said no to 8,000 dollars? For my brand?",
+   "scene": "p7",
+   "start": 333.567,
+   "end": 336.706
+  },
+  {
+   "who": "THEO",
+   "text": "Sell your stuff, bro. All of it.",
+   "scene": "p7",
+   "start": 336.966,
+   "end": 339.298
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Console: 300. Bike: 900. Sneakers: 600. Your gold chain: 400.",
+   "scene": "p7",
+   "start": 339.438,
+   "end": 346.93
+  },
+  {
+   "who": "NARRATOR",
+   "text": "2,314 dollars. Still 8,500 short, and 30 hours left.",
+   "scene": "p7",
+   "start": 347.07,
+   "end": 352.22
+  },
+  {
+   "who": "AVA",
+   "text": "Here. My 2,000 in savings. Don't make me regret it.",
+   "scene": "p7",
+   "start": 352.36,
+   "end": 356.727
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then the supplier texts: order cancelled. Their new owner? Max's dad.",
+   "scene": "p7",
+   "start": 356.987,
+   "end": 361.791
+  },
+  {
+   "who": "AVA",
+   "text": "Then we make them ourselves.",
+   "scene": "p7",
+   "start": 361.931,
+   "end": 363.171
+  },
+  {
+   "who": "NARRATOR",
+   "text": "1,200 rings by hand in 30 hours? Impossible. But Theo knows a guy.",
+   "start": 363.75,
+   "end": 368.481,
+   "scene": "card"
+  },
+  {
+   "who": "AVA",
+   "text": "Cash only. No questions. And keep the bag closed.",
+   "scene": "p8",
+   "start": 368.967,
+   "end": 372.176
+  },
+  {
+   "who": "GUY",
+   "text": "1,200 rings. 3 bucks each. 3,600, cash.",
+   "scene": "p8",
+   "start": 372.431,
+   "end": 375.847
+  },
+  {
+   "who": "NARRATOR",
+   "text": "You hand it over. 714 dollars left, and 1,200 rings in the trunk.",
+   "scene": "p8",
+   "start": 375.987,
+   "end": 380.801
+  },
+  {
+   "who": "THEO",
+   "text": "Bro. We're actually gonna make it!",
+   "scene": "p8",
+   "start": 380.941,
+   "end": 382.761
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Back home, Ava drops one in water. 10 seconds. It turns green.",
+   "scene": "p8",
+   "start": 383.021,
+   "end": 387.092
+  },
+  {
+   "who": "AVA",
+   "text": "They're fake. All 1,200 of them.",
+   "scene": "p8",
+   "start": 387.232,
+   "end": 389.418
+  },
+  {
+   "who": "NARRATOR",
+   "text": "His number? Disconnected. His last text: say hi to Max.",
+   "scene": "p8",
+   "start": 389.558,
+   "end": 394.502
+  },
+  {
+   "who": "NARRATOR",
+   "text": "So that night, you crash Max's party.",
+   "start": 395.083,
+   "end": 397.412,
+   "scene": "card"
+  },
+  {
+   "who": "AVA",
+   "text": "There. On Max's couch. That guy is counting our money.",
+   "scene": "p9",
+   "start": 397.9,
+   "end": 401.096
+  },
+  {
+   "who": "THEO",
+   "text": "Max is upstairs. You've got 60 seconds. Go!",
+   "scene": "p9",
+   "start": 401.348,
+   "end": 404.839
+  },
+  {
+   "who": "NARRATOR",
+   "text": "You count out only what's yours. 1,000. 2,000. 3,000. 3,600.",
+   "scene": "p9",
+   "start": 404.979,
+   "end": 410.951
+  },
+  {
+   "who": "AVA",
+   "text": "Not one dollar more. Let's go.",
+   "scene": "p9",
+   "start": 411.091,
+   "end": 413.21
+  },
+  {
+   "who": "MAX",
+   "text": "Smile, Burger Boy. You're live.",
+   "scene": "p9",
+   "start": 413.47,
+   "end": 416.171
+  },
+  {
+   "who": "NARRATOR",
+   "text": "40,000 people just watched you take cash out of Max's bag. And he already called the cops.",
+   "scene": "p9",
+   "start": 416.311,
+   "end": 420.965
+  },
+  {
+   "who": "NARRATOR",
+   "text": "You could run with the cash. You stay.",
+   "start": 421.55,
+   "end": 423.587,
+   "scene": "card"
+  },
+  {
+   "who": "AVA",
+   "text": "Show them the rings. If they believe Max, we're done.",
+   "scene": "p10",
+   "start": 424.1,
+   "end": 427.234
+  },
+  {
+   "who": "MAX",
+   "text": "He took 3,600 dollars out of my bag. It's all on my live!",
+   "scene": "p10",
+   "start": 427.481,
+   "end": 430.982
+  },
+  {
+   "who": "NARRATOR",
+   "text": "So you open the box. 1,200 rings, all green. And Theo holds up the text: say hi to Max.",
+   "scene": "p10",
+   "start": 431.122,
+   "end": 437.303
+  },
+  {
+   "who": "THEO",
+   "text": "Your guy sold us fakes, Max!",
+   "scene": "p10",
+   "start": 437.443,
+   "end": 439.63
+  },
+  {
+   "who": "COP",
+   "text": "Kid, it's your money. Keep it.",
+   "scene": "p10",
+   "start": 439.77,
+   "end": 441.372
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then a man walks down the stairs. Not Max's dad. Ava's.",
+   "scene": "p10",
+   "start": 441.632,
+   "end": 445.337
+  },
+  {
+   "who": "DAD",
+   "text": "Ava. In the car. Now. Or don't come home.",
+   "scene": "p10",
+   "start": 445.477,
+   "end": 449.475
+  },
+  {
+   "who": "NARRATOR",
+   "text": "And 40,000 people are still watching.",
+   "start": 450.083,
+   "end": 452.196,
+   "scene": "card"
+  },
+  {
+   "who": "AVA",
+   "text": "Don't tell him. He'll never let me sell another ring.",
+   "scene": "p11",
+   "start": 452.7,
+   "end": 455.32
+  },
+  {
+   "who": "YOU",
+   "text": "Sir, Max sold us the fakes. Ava's real rings sold 1,700 in one day.",
+   "scene": "p11",
+   "start": 455.549,
+   "end": 460.573
+  },
+  {
+   "who": "NARRATOR",
+   "text": "And the live goes crazy. Tips pour in. 5,000. 5,500. 5,814 dollars.",
+   "scene": "p11",
+   "start": 460.713,
+   "end": 467.912
+  },
+  {
+   "who": "DAD",
+   "text": "Ava made all that?",
+   "scene": "p11",
+   "start": 468.052,
+   "end": 469.582
+  },
+  {
+   "who": "AVA",
+   "text": "Every ring, Dad. By hand.",
+   "scene": "p11",
+   "start": 469.722,
+   "end": 471.397
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then her dad looks at you. And raises the bet.",
+   "scene": "p11",
+   "start": 471.657,
+   "end": 474.348
+  },
+  {
+   "who": "DAD",
+   "text": "10,000 by prom. Miss it, and Ava changes schools.",
+   "scene": "p11",
+   "start": 474.488,
+   "end": 478.497
+  },
+  {
+   "who": "NARRATOR",
+   "text": "So you go back to the start. Real rings. By hand.",
+   "start": 479.083,
+   "end": 482.862,
+   "scene": "card"
+  },
+  {
+   "who": "AVA",
+   "text": "1,000 real rings by Friday. We've made 12.",
+   "scene": "p12",
+   "start": 483.367,
+   "end": 486.644
+  },
+  {
+   "who": "NARRATOR",
+   "text": "So everyone comes. Theo cuts wire. Your mom sands. And the waitress Max yelled at on day 1 brings coffee.",
+   "scene": "p12",
+   "start": 486.892,
+   "end": 493.88
+  },
+  {
+   "who": "THEO",
+   "text": "Friday. 1,000 rings. I can't feel my fingers.",
+   "scene": "p12",
+   "start": 494.02,
+   "end": 498.095
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Prom. Max parked his car in the middle of the gym, under a sign: Burger Boy loses.",
+   "scene": "p12",
+   "start": 498.355,
+   "end": 503.602
+  },
+  {
+   "who": "MAX",
+   "text": "Midnight, Burger Boy. Where's my 10,000?",
+   "scene": "p12",
+   "start": 503.742,
+   "end": 507.016
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Ava goes live. 25 dollars a ring. And the money moves. 7,000. 8,500. 9,975.",
+   "scene": "p12",
+   "start": 507.276,
+   "end": 515.575
+  },
+  {
+   "who": "NARRATOR",
+   "text": "25 dollars short. 1 ring left. 10 seconds to midnight.",
+   "scene": "p12",
+   "start": 515.715,
+   "end": 519.343
+  },
+  {
+   "who": "DAD",
+   "text": "I'll buy the last one. For my daughter.",
+   "scene": "p12",
+   "start": 519.603,
+   "end": 521.861
+  },
+  {
+   "who": "NARRATOR",
+   "text": "10,000 dollars. And in front of the whole school, Max hands you his keys.",
+   "scene": "p12",
+   "start": 522.001,
+   "end": 525.634
+  },
+  {
+   "who": "MAX",
+   "text": "Take it.",
+   "scene": "p12",
+   "start": 525.774,
+   "end": 526.363
+  },
+  {
+   "who": "AVA",
+   "text": "So. Now what, Burger Boy?",
+   "scene": "p12",
+   "start": 526.503,
+   "end": 528.909
+  },
+  {
+   "who": "YOU",
+   "text": "Keep Max's car, or give it back? What would you do?",
+   "scene": "p12",
+   "start": 529.169,
+   "end": 532.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Subscribe for the next story.",
+   "start": 532.717,
+   "end": 534.323,
+   "scene": "card"
+  }
+ ]
+}

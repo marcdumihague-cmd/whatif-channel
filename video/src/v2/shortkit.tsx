@@ -2,7 +2,7 @@
 import React from "react";
 import { pop, ease } from "../ll/kit";
 import { font } from "./kit";
-import { LongCtx, OV } from "./vertical";
+import { LongCtx, OV, Wide } from "./vertical";
 
 // "+$100" that pops at `at` and floats up from (x, y)
 export const PlusMoney: React.FC<{ t: number; at: number; text: string; x?: number; y?: number; c?: string }> = ({ t, at, text, x = 540, y = 900, c = "#6BFFA6" }) => {
@@ -11,10 +11,10 @@ export const PlusMoney: React.FC<{ t: number; at: number; text: string; x?: numb
   return <div style={{ position: "absolute", left: x - 300, width: 600, top: y - up * 220, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 120, color: c, WebkitTextStroke: "16px #0B0E1A", paintOrder: "stroke fill", transform: `scale(${Math.min(1.2, k)})`, opacity: 1 - ease(t, at + 1.1, at + 1.6) }}>{text}</div>;
 };
 // the top strip: a label and a big running number
-export const TopCounter: React.FC<{ t: number; label: string; value: number; moving: boolean; c?: string; cents?: boolean; unit?: string }> = ({ label, value: v0, moving, c = "#6BFFA6", cents, unit = "$" }) => { const lc = React.useContext(LongCtx), value = v0 + (lc.on && label.includes("SUBSCRIBERS") ? lc.subs ?? 0 : 0); return (
+export const TopCounter: React.FC<{ t: number; label: string; value: number; moving: boolean; c?: string; cents?: boolean; unit?: string }> = ({ label, value: v0, moving, c = "#6BFFA6", cents, unit = "$" }) => { const lc = React.useContext(LongCtx), wide = React.useContext(Wide), value = v0 + (lc.on && label.includes("SUBSCRIBERS") ? lc.subs ?? 0 : 0); return (
   // in the long 16:9 cut: top-right corner of the screen, smaller (OV maps screen to the overlay box)
   <div style={lc.on ? { position: "absolute", top: (24 - OV.oy) / OV.s, right: 1080 - (1896 - OV.ox) / OV.s, textAlign: "right", transform: "scale(0.8)", transformOrigin: "right top", fontFamily: font, fontWeight: 900 }
-    : { position: "absolute", top: 70, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900 }}>
+    : { position: "absolute", top: 70, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, ...(wide ? { top: 50, left: -1110, right: "auto", textAlign: "left", transform: "scale(0.85)", transformOrigin: "0 0" } : {}) }}>
     <div style={{ fontSize: 34, letterSpacing: 5, color: "#FFFFFF", WebkitTextStroke: "8px #0B0E1A", paintOrder: "stroke fill" }}>{label}</div>
     <div style={{ display: "inline-block", marginTop: 10, padding: "8px 40px", borderRadius: 30, background: "rgba(11,14,26,0.9)", border: `6px solid ${moving ? "#FFE14A" : c}`, fontSize: 110, color: moving ? "#FFE14A" : c, fontVariantNumeric: "tabular-nums", transform: `scale(${moving ? 1.08 : 1})` }}>{unit}{cents ? value.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : Math.round(value).toLocaleString("en-US")}</div>
   </div>
@@ -22,7 +22,8 @@ export const TopCounter: React.FC<{ t: number; label: string; value: number; mov
 // a full-screen card (fact, bank app, question): fills the whole 9:16 screen, no bands
 export const BandCard: React.FC<{ t: number; at: number; children: React.ReactNode; bg?: string }> = ({ t, at, children, bg = "#FFF8E2" }) => {
   const k = pop(t, at);
-  return <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 1920, padding: "0 60px", background: bg, transform: `scale(${1.15 - 0.15 * Math.min(1, k)})`, opacity: Math.min(1, k * 2), fontFamily: font, fontWeight: 900, textAlign: "center", display: "flex", flexDirection: "column", justifyContent: "center", gap: 24 }}><div style={{ zoom: 1.35, display: "flex", flexDirection: "column", alignItems: "center", gap: 30 }}>{children}</div></div>;
+  const wide = React.useContext(Wide);
+  return <div style={{ position: "absolute", left: wide ? -1170 : 0, right: wide ? -1170 : 0, top: 0, height: 1920, padding: "0 60px", background: bg, transform: `scale(${1.15 - 0.15 * Math.min(1, k)})`, opacity: Math.min(1, k * 2), fontFamily: font, fontWeight: 900, textAlign: "center", display: "flex", flexDirection: "column", justifyContent: "center", gap: 24 }}><div style={{ zoom: 1.35, display: "flex", flexDirection: "column", alignItems: "center", gap: 30 }}>{children}</div></div>;
 };
 export const BigWord: React.FC<{ t: number; at: number; text: string; c?: string; top?: number; size?: number; ltop?: number }> = ({ t, at, text, c = "#FFFFFF", top: top0 = 760, size = 200, ltop }) => {
   const lc = React.useContext(LongCtx), top = lc.on && ltop ? ltop : top0; // ltop: where it sits in the 16:9 long cut

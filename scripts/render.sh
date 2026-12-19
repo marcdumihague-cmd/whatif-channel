@@ -16,7 +16,7 @@ N=$(node -e "const t=require('./public/$name/timeline.json');console.log(Math.ce
 C=out/$name-chunks; mkdir -p $C
 STEP=$(( (N + 3) / 4 )); : > $C/list.txt
 for k in 0 1 2 3; do
-  A=$(( k * STEP )); B=$(( (k + 1) * STEP - 1 )); [ $B -ge $N ] && B=$(( N - 1 ))
+  A=$(( k * STEP )); B=$(( (k + 1) * STEP - 1 )); [ $k -eq 3 ] && B=  # last chunk: to the composition's own end (its rounding can be 1 frame short of N)
   F=$C/part$k.mp4
   if [ ! -f $F.done ]; then
     npx remotion render src/index.ts "$comp" $F --frames=$A-$B --muted --concurrency 4 > /dev/null 2>&1
