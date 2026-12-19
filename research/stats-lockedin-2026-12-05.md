@@ -53,6 +53,7 @@
 | rich1 | 24 h | 145 | 127 | 15.0 s (28%) | 1 | 0 | 0 | 0 | 1 | DROPPED: flat from 2 h; likes/reach 0.8% (F.8 says under 3.5% = premise not landing) |
 | rent1 (series Part 1 #2, 51 s, 16 lines, eyes-checked; posted 2026-12-18 19:02 UTC Friday) | 2 h | 233 | 173 | 23.3 s (46%) | 2 | 1 viewer | 1 | 0 | 1 | slow start (30 min 36, 1 h 127) but still growing; likes/reach 1.2% (F.8: under 3.5%); watch 46% vs rich1 28% |
 | rent1 | 24 h | 396 | 307 | 22.4 s (44%) | 4 | 1 viewer | 1 | 0 | 1 | DROPPED: kept growing slowly all night (271 at 3 h), no breakout |
+| fake1 (series Part 1 #3, 54 s, 16 lines; posted 2026-12-19 19:02 UTC Saturday) | 2 h | 156 | 119 | 25.2 s | 0 | 0 | 0 | 0 | 1 | stalled after 1 h (92 at 30 min, 153 at 1 h, 156 at 2 h) |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but
