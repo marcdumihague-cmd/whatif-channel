@@ -577,3 +577,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   camera-shake ban were broken AGAIN in own3's first build, and the crowd stood outside the ~430 px-wide frame so
   "in front of everyone" showed nobody. Cause, again: playbook C was read after building. Read playbook C BEFORE
   writing the shots; then stills of every second caught all of it before posting.
+- 2026-12-19 (ghost, user rule): post 3-5 trial reels a day, not one ("don't be afraid to post trial reels"). Cheap way: same
+  video, a different frame-1 hook card per trial (one composition each; copy the main render's chunks, re-render only
+  chunk 0: ~4 min per variant), plus 1-2 new Part 1s. Rule in CLAUDE.md.
