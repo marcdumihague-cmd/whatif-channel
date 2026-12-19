@@ -292,3 +292,6 @@ const Main: React.FC = () => (
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
 export const Short: React.FC = () => { HOOK = ["I FIRED MY CRUSH'S DAD", "IN FRONT OF HER"]; return <Main />; };
 export const ShortFollow: React.FC = () => { HOOK = ["YOU VOTED: FIRE HIM", "SO I DID"]; return <Main />; };
+// extra trials (user, 2026-12-19: post 3-5 trials): same video, a different frame-1 card each, to test hooks
+export const ShortB: React.FC = () => { HOOK = ["HER DAD CALLED ME BROKE", "SO I FIRED HIM"]; return <Main />; };
+export const ShortC: React.FC = () => { HOOK = ["HE BEGGED ON HIS KNEES", "400 PEOPLE WATCHED"]; return <Main />; };

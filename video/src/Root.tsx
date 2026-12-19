@@ -54,7 +54,7 @@ import { Long as GhostFull, Thumb as GhostFullThumb, DURATION as GHF_DURATION } 
 import { Short as Ghost11, DURATION as GH11_DURATION, ShortYT as Ghost11YT, ShortTrial as Ghost11Trial, ShortFollow as Ghost11Follow, DURATION_YT as GH11Y_DURATION } from "./g11/Short";
 import { Short as Own1, ShortFollow as Own1Follow, ShortYT as Own1YT, DURATION as OWN1_DURATION, DURATION_YT as OWN1Y_DURATION } from "./ow/Short";
 import { Short as Own2, ShortFollow as Own2Follow, DURATION as OWN2_DURATION } from "./o2/Short";
-import { Short as Own3, ShortFollow as Own3Follow, DURATION as OWN3_DURATION } from "./o3/Short";
+import { Short as Own3, ShortFollow as Own3Follow, ShortB as Own3B, ShortC as Own3C, DURATION as OWN3_DURATION } from "./o3/Short";
 import { Short as Ghost8, DURATION as GH8_DURATION, ShortYT as Ghost8YT, ShortTrial as Ghost8Trial, ShortFollow as Ghost8Follow, DURATION_YT as GH8Y_DURATION } from "./g8/Short";
 import { Short as Ghost7, DURATION as GH7_DURATION, ShortYT as Ghost7YT, ShortTrial as Ghost7Trial, ShortFollow as Ghost7Follow, DURATION_YT as GH7Y_DURATION } from "./g7/Short";
 import { Short as Ghost6, DURATION as GH6_DURATION, ShortYT as Ghost6YT, ShortTrial as Ghost6Trial, ShortFollow as Ghost6Follow, DURATION_YT as GH6Y_DURATION } from "./g6/Short";
@@ -187,6 +187,8 @@ export const Root = () => (
     <Composition id="Own2Follow" component={Own2Follow} durationInFrames={Math.ceil(OWN2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3Follow" component={Own3Follow} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3" component={Own3} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Own3B" component={Own3B} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Own3C" component={Own3C} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost4" component={Ghost4} durationInFrames={Math.ceil(GH4_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost4Trial" component={Ghost4Trial} durationInFrames={Math.ceil(GH4_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost4YT" component={Ghost4YT} durationInFrames={Math.ceil(GH4Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
