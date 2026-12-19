@@ -570,3 +570,10 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   to 1 frame fewer, so the last chunk asked for a frame past the end and failed silently (chunk output goes to /dev/null)
   after ~2 h of rendering. Fixed: the last chunk now renders `--frames=A-` (to the composition's own end). When a chunk
   fails, re-run its `npx remotion render` by hand to see the error.
+- 2026-12-19 (ghost): own2's vote split by audience: the trial (cold strangers) voted B "fire her dad for real" 690 vs
+  301, the follower post voted A "tell her everything" 250 vs 71. Revenge wins with strangers, comfort with fans. The
+  trial is the post that grows the account, so when the two disagree, follow the trial's vote (we did: own3 = the firing).
+- 2026-12-19 (ghost, confirmed again): the vertical camera clamp (x <= 1920 - 960/zoom, logged 12-03/12-04) and the
+  camera-shake ban were broken AGAIN in own3's first build, and the crowd stood outside the ~430 px-wide frame so
+  "in front of everyone" showed nobody. Cause, again: playbook C was read after building. Read playbook C BEFORE
+  writing the shots; then stills of every second caught all of it before posting.
