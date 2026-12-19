@@ -585,3 +585,9 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   trial A (08:25 Spain) hit 76K views in 12 h; trials B and C (same video, other cards, posted 18:11 and 18:52) stayed at
   9 and 52 views after ~4 h: Instagram held them back as near-copies (evening timing alone doesn't explain 9 views).
   Extra trials must be different videos (new Part 1s, other stories). CLAUDE.md "Post more trial reels" updated.
+- 2026-12-19 (ghost, settled stats of all 41 posts, `research/settled-stats-ghost-2026-12-19.md`): NEW: judge a
+  follower post days later, not at 24-48 h: ghost3-final went 13,941 views at 48 h -> 79,678 settled, ghost1 99K at
+  37 h -> 198K. NEW: GHOST Parts 4-11 follower posts each reached ~50K strangers but held only 9-11 s (~25%) with
+  1.1-1.6% likes: hollow views from people who never saw Part 1. Any part Instagram may show to strangers needs the
+  cold-stranger test. LIKELY: a part's trial and follower post share one stranger pool (big trial = small follower
+  post: own2 145K/38K; small trials 2-30K = follower posts 60-68K).
