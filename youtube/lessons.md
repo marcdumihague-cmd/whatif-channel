@@ -581,3 +581,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   video, a different frame-1 hook card per trial (one composition each; copy the main render's chunks, re-render only
   chunk 0: ~4 min per variant), plus 1-2 new Part 1s. Rule in CLAUDE.md.
 - (lockedin, 2026-12-19) rent1 verdict: DROPPED, 396 views / 24 h (rich1 145, pencil 1,916). Small sample, so no rule changes from it (playbook F top). The one repeated pattern, now across 3 posts: both series Part 1s (rich1, rent1) got far fewer total views on lockedin than the standalones before them (pencil 1,916, prom 1,855, race 1,739). Hypothesis, not proven: on this 1-follower account, a "Part 1" of a 50 s story gets less first-hour push than a 25-30 s standalone. Watching fake1 to see if it repeats a third time.
+- 2026-12-19 (ghost): DON'T post a second/third trial that is the same video with only a new frame-1 hook card. own3
+  trial A (08:25 Spain) hit 76K views in 12 h; trials B and C (same video, other cards, posted 18:11 and 18:52) stayed at
+  9 and 52 views after ~4 h: Instagram held them back as near-copies (evening timing alone doesn't explain 9 views).
+  Extra trials must be different videos (new Part 1s, other stories). CLAUDE.md "Post more trial reels" updated.
