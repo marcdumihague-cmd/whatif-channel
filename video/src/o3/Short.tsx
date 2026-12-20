@@ -20,12 +20,12 @@ const { S, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
 
 // on both knees, hands clasped up: shins flat on the floor behind him (checked in a test still: reads as kneeling)
-const KNEEL: Partial<Pose> = { y: 106, hL: 6, kL: -100, hR: 14, kR: -104, aL: 30, eL: -140, aR: 30, eR: -140, head: 12, lean: -4 };
+export const KNEEL: Partial<Pose> = { y: 106, hL: 6, kL: -100, hR: 14, kR: -104, aL: 30, eL: -140, aR: 30, eR: -140, head: 12, lean: -4 };
 // his face drains: skin slides toward a grey-green paper white
 const hex = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
 const mixC = (a: string, b: string, k: number) => "#" + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, "0")).join("");
-const pale = (k: number): Look => ({ ...DAD, skin: mixC(DAD.skin, "#DCDCCB", k) });
-const GUARD: Look = { ...HOST, skin: "#6E4A36", hair: "#17131A", hairStyle: "buzz", top: "#15161F", under: "#2A2D3C", glasses: true, tall: 1.1 };
+export const pale = (k: number): Look => ({ ...DAD, skin: mixC(DAD.skin, "#DCDCCB", k) });
+export const GUARD: Look = { ...HOST, skin: "#6E4A36", hair: "#17131A", hairStyle: "buzz", top: "#15161F", under: "#2A2D3C", glasses: true, tall: 1.1 };
 
 const Badge: React.FC = () => (
   <g transform="rotate(-8)"><rect x={-34} y={-46} width={68} height={92} rx={8} fill="#FFFFFF" stroke="#0B0E1A" strokeWidth={4} /><rect x={-34} y={-46} width={68} height={22} rx={6} fill="#2FA39B" /><circle cx={0} cy={2} r={14} fill="#E9B694" /><rect x={-22} y={22} width={44} height={7} rx={3} fill="#3A3F52" /></g>
@@ -38,7 +38,7 @@ const Box: React.FC = () => (
 // a name plate right behind Dad (kit cameras clamp x to <= 1920 - 960/zoom, so it sits at x 1000-1250) (on: slides in, fall: drops to the floor), drawn in the main layer so it stays where the camera points;
 // crowd: the whole floor standing behind you with phones up (the vertical frame is ~430 px of world wide, so they
 // stand between x 560-1500 on a deeper floor, heads level with the cast)
-const Office: React.FC<{ t: number; children?: React.ReactNode; on?: number; fall?: number; crowd?: boolean; mood?: "shocked" | "neutral" | "laugh" }> = ({ t, children, on = 0, fall = 0, crowd, mood = "shocked" }) => (
+export const Office: React.FC<{ t: number; children?: React.ReactNode; on?: number; fall?: number; crowd?: boolean; mood?: "shocked" | "neutral" | "laugh" }> = ({ t, children, on = 0, fall = 0, crowd, mood = "shocked" }) => (
   <>
     <Layer d={0.5} blur={1.8}>
       <Grad id="oW" x={-200} y={0} w={2320} h={1000} from="#DDE3EE" to="#C3CBDA" />
