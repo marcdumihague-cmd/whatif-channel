@@ -12,6 +12,9 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Saturation: a proven family with an open exact framing is ideal (`research/series-*`, `shorts-batch-*`).
 
 ## B. Script
+- [ ] **Standalone endings (user, 2026-12-20):** a standalone ends on its payoff/twist plus at most one short line,
+      "What would you do?". Never 2 options, never "the most liked comment decides", never "Follow for Part 2": every
+      extra second at the end is time to swipe away. Vote endings belong only to series parts.
 - [ ] **A REAL STORY, not a 30-second sketch (user, 2026-12-16: "30-second videos with absolutely no story"; lockedin
       shrank 44 s -> 25 s and its views fell with it: oops 39 s 5,749, dad 37 s 2,545, steal 32 s 1,983, then 25-31 s
       at 1,700-1,900 or stalled; GHOST Part 1, 50 s, 16 lines, 5 places: 82K).** 45-60 s, 15-20 lines. "You" want

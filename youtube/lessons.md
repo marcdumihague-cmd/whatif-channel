@@ -597,3 +597,4 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   most 2 short lines over action. CONFIRMED (3 more videos): the spoken vote line is a cliff (own3 38% -> 20% in the
   last 6 s); options on screen early, spoken vote line ~2.5 s.
 
+- (lockedin, USER FEEDBACK 2026-12-20) "It makes no sense to add 2 options at the end... if it's just a standalone video... you're giving them more time to swipe away." Standalones end on the payoff + one short "What would you do?" (playbook B). Also: "stop producing so many videos and focus a lot on one video... start changing stuff until something works." The data backs it: our best lockedin Reel, oops (5,749), ended on a twist ("I wanted to see what you'd do with it") and a 3-word line, no vote; the 3 vote-ending Part 1s (rich1 145, rent1 396, fake1 156) all stalled. New mode: one video at a time, several days of work, visibly better quality each time (CLAUDE.md).
