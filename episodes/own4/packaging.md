@@ -39,4 +39,9 @@ A or B? Vote in the comments 👇 Follow for Part 5 🔥
 Option comments (pin both): "A: fight him in court ⚖️" / "B: ask her dad for help 🤝".
 
 ## Quality gate
-(filled in after the stills check)
+- Stills of every second checked. Fixes before render: the frame was too tight (TV screen text and you cut off at the
+  right edge): screen shrunk to x 752-1158, cast spaced 770/960/1140 at 0.92 scale, audience kept inside x 720-1200;
+  desk text sat under the captions (removed); the money counter showed decimals (rounded); NEVER FOR SALE overlapped
+  the screen chyron (moved to top 1250); the dad's walk-off was too fast to read (380 px, not 560).
+- eyes (final trial render): 23.7 cuts/min, median shot 2.05 s, 1 cut in the first 3 s, 168 words/min, first word at
+  0.0 s, 53.2 s, 16 lines, 6 hits. Inside the band except cuts/min (fast, like own2/own3: fine for a payoff part).
