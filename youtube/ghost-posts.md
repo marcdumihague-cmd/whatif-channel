@@ -73,3 +73,4 @@
 | 2026-12-19 | own3-trialC | 17967034755052546 | https://www.instagram.com/reel/DhI6PwDKYKx/ |
 | 2026-12-19 | own3-final | 18084762572392329 | https://www.instagram.com/reel/DhJFiQ2JtHQ/ |
 | 2026-12-20 | own4-trial | 18089770202708136 | https://www.instagram.com/reel/DhKS-t6KpOw/ |
+| 2026-12-20 | hotel1-trial | 18122808605468767 | https://www.instagram.com/reel/DhKiSeeBTeF/ |
