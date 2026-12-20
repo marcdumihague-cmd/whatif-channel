@@ -598,3 +598,14 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   last 6 s); options on screen early, spoken vote line ~2.5 s.
 
 - (lockedin, USER FEEDBACK 2026-12-20) "It makes no sense to add 2 options at the end... if it's just a standalone video... you're giving them more time to swipe away." Standalones end on the payoff + one short "What would you do?" (playbook B). Also: "stop producing so many videos and focus a lot on one video... start changing stuff until something works." The data backs it: our best lockedin Reel, oops (5,749), ended on a twist ("I wanted to see what you'd do with it") and a 3-word line, no vote; the 3 vote-ending Part 1s (rich1 145, rent1 396, fake1 156) all stalled. New mode: one video at a time, several days of work, visibly better quality each time (CLAUDE.md).
+
+- (misterwhatif, USER 2026-12-20) Green light: start a new series whenever one stalls or doesn't work, judge it, drop it
+  and try another until something works. Recorded in CLAUDE.md. First new series: "I Can See Everyone's Bank Balance".
+- (misterwhatif, 2026-12-20) DON'T put a world-space tag or person outside x ~ 650-1300 in a vertical Short: `World`'s own
+  clamp keeps the camera x within 960/z of the set's edges, so `C(1500, ...)` at z ~1.9 silently frames x ~1200 (a corner
+  booth at x 1500 never came into view). DO: a reverse shot (re-stage the corner at x 960 after the cut).
+- (misterwhatif, 2026-12-20) Labels floating over heads (balances) collide with the top counter and the PART badge in
+  close-ups: a tag over a head sits ~600 px above the feet, so lower the camera y ~60 px in every shot and drop a BigWord
+  that repeats the same number (the $9,000,000 showed three times at once: HUD, tag, BigWord).
+- (misterwhatif, 2026-12-20) A prop held by a flipped Person is mirrored (the check read "000,003$"): wrap it in
+  `<g transform="scale(-1 1)">`.

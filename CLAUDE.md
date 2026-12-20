@@ -202,6 +202,9 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   result into `youtube/playbook.md`.
 - **GHOST account: new Part 1s until one works (user, 2026-12-16):** the user gave 10 days (to 2026-12-26) to get ONE video over 100,000 views or the channel is deleted. The GHOST series ("My Crush Doesn't Know I'm Her Favorite YouTuber") is stopped after Part 11. Session 2 posts brand-new Part 1s (fresh stories a stranger understands cold, 1-2 days of work each) until one works (~20,000 views in 24 h, >=50% watch), then continues only that series; series that don't work are dropped. Log: `youtube/ghost-series.md` "New starts".
 - **misterwhatif12 daily posting PAUSED (user, 2026-12-15):** the user is posting something from another chat; session 3 makes and posts no new $100 parts until the user says so (daily scheduled task disabled).
+  **Lifted for new series (user, 2026-12-20):** the $100 series is over; session 3 may start a new series on misterwhatif12
+  whenever one stalls or doesn't work, judge it, drop it if it fails and try another: "keep making changes until something
+  works, and keep learning from it." First: "I Can See Everyone's Bank Balance" (`episodes/bank1/`).
 - **misterwhatif12 posting time (slot test, 2026-12-15):** 12:00-14:00 UTC, fallback 18:00-20:00 UTC, never 22:00-09:00 UTC (`youtube/playbook.md` F.0).
 - **NEVER SACRIFICE QUALITY (user rule, 2026-12-08), above every other rule including daily posting:** recheck every
   video against the quality gate in `youtube/playbook.md` (section E) before ANY post; if it isn't the best it can be,
