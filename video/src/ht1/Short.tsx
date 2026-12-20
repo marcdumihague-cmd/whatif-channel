@@ -74,17 +74,17 @@ let HOOK: [string, string] = ["HE CALLED ME BROKE", "I OWN THIS HOTEL"];
 // 0-1: Chad snaps at you across his table, Mia beside him; then the push-in on your face: "You already did."
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   const cam = cuts(t, [
-    [0, C(960, 600, 1.3), C(960, 590, 1.4)],
-    [S(1) - 0.1, C(780, 560, 2.3), C(780, 545, 2.5)],
+    [0, C(990, 600, 1.3), C(990, 590, 1.4)],
+    [S(1) - 0.1, C(840, 560, 2.3), C(840, 545, 2.5)],
   ], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
         <Ballroom t={t} guests="neutral">
-          <Person x={1060} y={985} s={0.92} look={CHAD} mood="smug" t={t} p={pose("point", { turn: -0.4, lean: -4 })} flip {...say(t, "CHAD")} seed={11} />
-          <Person x={1180} y={985} s={0.88} look={MIA} mood="worried" t={t} p={pose("holdBoth", { turn: -0.4 })} flip seed={12} />
-          <Table x={1110} />
-          <Person x={780} y={985} s={0.92} look={ME} mood={t >= S(1) ? "smug" : "deadpan"} t={t} p={pose("hold", { turn: 0.4, aR: 60, eR: 70 })} seed={1} hold={<Tray />} />
+          <Person x={1040} y={985} s={0.92} look={CHAD} mood="smug" t={t} p={pose("point", { turn: -0.4, lean: -4 })} flip {...say(t, "CHAD")} seed={11} />
+          <Person x={1160} y={985} s={0.88} look={MIA} mood="worried" t={t} p={pose("holdBoth", { turn: -0.4 })} flip seed={12} />
+          <Table x={1100} />
+          <Person x={840} y={985} s={0.92} look={ME} mood={t >= S(1) ? "smug" : "deadpan"} t={t} p={pose("hold", { turn: 0.4, aR: 60, eR: 70 })} seed={1} hold={<Tray />} />
         </Ballroom>
       </VFrame>
       <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#6BFFA6" until={S(1) - 0.1} top={1130} />
@@ -175,10 +175,15 @@ const Spill: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1010} y={985} s={0.92} look={CHAD} mood="laugh" t={t} p={pose("reach", { turn: -0.4, aR: 70, eR: 10 })} flip {...say(t, "CHAD")} seed={11} hold={<Glass tip={tip} />} />
           <Person x={1180} y={985} s={0.88} look={MIA} mood={t >= S(9) ? "sad" : "shocked"} t={t} p={pose("holdBoth", { turn: -0.4 })} flip seed={12} tear={t >= S(9)} />
           <Person x={800} y={985} s={0.92} look={ME} mood="deadpan" t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
-          {/* the drink: a red splash down your shirt */}
-          <path d={`M 800 640 C 790 ${640 + 120 * wet} 820 ${660 + 180 * wet} 800 ${640 + 220 * wet} L 820 ${640 + 220 * wet} C 830 ${660 + 150 * wet} 820 ${640 + 90 * wet} 812 640 Z`} fill="#C8343F" opacity={0.85 * Math.min(1, wet * 3)} />
+          {/* the drink: an arc of red from his glass onto your white shirt, a big stain that grows, drips falling */}
+          {tip > 0.3 && wet < 1 && <path d="M 930 690 Q 870 620 815 720" stroke="#C8343F" strokeWidth={14} fill="none" strokeLinecap="round" opacity={0.9} strokeDasharray={`${180 * Math.min(1, (tip - 0.3) * 2)} 400`} />}
+          {wet > 0 && <g fill="#C8343F" opacity={0.92}>
+            {[[805, 720, 34], [785, 760, 28], [825, 765, 30], [800, 805, 26], [770, 720, 18], [835, 720, 20]].map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r * Math.min(1, wet * 1.6)} />)}
+            {[0, 1, 2].map((i) => { const d = ((t - S(8) - 0.6) * 1.4 + i * 0.33) % 1; return <ellipse key={i} cx={780 + i * 22} cy={830 + 150 * d} rx={6} ry={10} opacity={1 - d} />; })}
+          </g>}
         </Ballroom>
       </VFrame>
+      {t < S(9) && <Label t={t} at={S(8) + 0.7} y={1250} text="ON PURPOSE" bg="#FF6B6B" />}
       {t < S(9) && <BigWord t={t} at={F(8, 0.5)} text="BROKE BOY" c="#FF6B6B" top={420} size={150} />}
       {t >= F(9, 0.55) && <BigWord t={t} at={F(9, 0.6)} text="MIA DOESN'T" c="#FFE14A" top={420} size={120} />}
     </AbsoluteFill>
@@ -234,10 +239,10 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
     <VFrame t={t} cam={cuts(t, [[0, C(950, 560, 1.4), C(950, 545, 1.5)]], t1)}>
       <Ballroom t={t} guests="shocked">
+        <Person x={720} y={950} s={0.84} look={MANAGER} mood="nervous" t={t} p={pose("stand", { turn: 0.4, lean: 10 })} seed={13} />
         <Person x={1060} y={985} s={0.92} look={CHAD} mood="nervous" t={t} p={pose("stand", { turn: -0.4 })} flip seed={11} sweat />
         <Person x={1180} y={985} s={0.88} look={MIA} mood="love" t={t} p={pose("stand", { turn: -0.4 })} flip seed={12} />
         <Person x={860} y={985} s={0.92} look={ME} mood="smug" t={t} p={pose("hips", { turn: 0.4 })} seed={1} />
-        <Person x={690} y={985} s={0.95} look={MANAGER} mood="nervous" t={t} p={pose("stand", { turn: 0.4, lean: 10 })} seed={13} />
       </Ballroom>
     </VFrame>
     <div style={{ position: "absolute", left: 60, right: 60, top: 330, display: "flex", gap: 24, fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, S(15), S(15) + 0.3))})` }}>
