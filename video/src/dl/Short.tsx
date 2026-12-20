@@ -73,17 +73,17 @@ const Convertible: React.FC<{ x: number; y: number; t: number; driving?: boolean
     <rect x={300} y={-110} width={30} height={20} rx={6} fill="#FFF1B8" /><Bloom x={330} y={-100} r={130} color="#FFF1B8" o={driving ? 0.7 : 0.35} />
     <rect x={-336} y={-58} width={20} height={20} rx={4} fill="#FF5C5C" />
     {[-210, 210].map((w) => <g key={w}><circle cx={w} cy={-40} r={50} fill="#1B1E2B" /><circle cx={w} cy={-40} r={30} fill="#F2F4F8" /><circle cx={w} cy={-40} r={18} fill="#C9CED8" /><line x1={w - 18} y1={-40} x2={w + 18} y2={-40} stroke="#3A3F52" strokeWidth={5} transform={`rotate(${driving ? t * 700 : 0} ${w} -40)`} /></g>)}
-    {tag && <g transform={`translate(-40 -250) rotate(${4 * Math.sin(t * 3)})`}><line x1={0} y1={0} x2={0} y2={60} stroke="#0B0E1A" strokeWidth={4} /><rect x={-110} y={-70} width={220} height={74} rx={10} fill="#FFE14A" stroke="#0B0E1A" strokeWidth={6} /><text x={0} y={-18} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={52} fill="#0B0E1A">{tag}</text></g>}
+    {tag && <g transform={`translate(0 -250) rotate(${4 * Math.sin(t * 3)})`}><line x1={0} y1={0} x2={0} y2={60} stroke="#0B0E1A" strokeWidth={4} /><rect x={-110} y={-70} width={220} height={74} rx={10} fill="#FFE14A" stroke="#0B0E1A" strokeWidth={6} /><text x={0} y={-18} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={52} fill="#0B0E1A">{tag}</text></g>}
   </g>
 );
 const Limo: React.FC<{ x: number; y: number }> = ({ x, y }) => (
   <g transform={`translate(${x} ${y})`}>
     <GroundShadow x={0} y={4} rx={520} />
-    <path d="M -520 -50 L -500 -130 L 470 -134 Q 520 -126 524 -60 L 524 -40 L -520 -40 Z" fill="#14161F" stroke="#0B0E1A" strokeWidth={6} />
-    <path d="M -440 -126 L -380 -190 L 300 -190 L 380 -130 Z" fill="#20232F" />
+    <path d="M -520 -50 L -500 -130 L 470 -134 Q 520 -126 524 -60 L 524 -40 L -520 -40 Z" fill="#F2F4F8" stroke="#0B0E1A" strokeWidth={6} />
+    <path d="M -440 -126 L -380 -190 L 300 -190 L 380 -130 Z" fill="#DADFE8" stroke="#0B0E1A" strokeWidth={5} />
     {[-360, -200, -40, 120, 280].map((wx) => <rect key={wx} x={wx} y={-180} width={130} height={44} rx={6} fill="#3B4466" />)}
     {[-380, 380].map((w) => <g key={w}><circle cx={w} cy={-40} r={46} fill="#0B0E1A" /><circle cx={w} cy={-40} r={20} fill="#C9CED8" /></g>)}
-    <text x={0} y={-75} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={34} fill="#5A6075" letterSpacing={8}>RENTAL</text>
+    <text x={0} y={-75} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={34} fill="#8A93AA" letterSpacing={8}>RENTAL</text>
   </g>
 );
 // the plant: a framed photo of Chloe on the sale table
@@ -99,11 +99,11 @@ const SaleTable: React.FC<{ t: number; x: number; y: number; card: boolean }> = 
   <g transform={`translate(${x} ${y})`}>
     <rect x={-260} y={-150} width={520} height={22} rx={6} fill="#D9D2C2" stroke="#0B0E1A" strokeWidth={4} />
     <path d="M -230 -128 L -250 0 M 230 -128 L 250 0" stroke="#5A6075" strokeWidth={10} />
-    <g transform="translate(-170 -150)"><rect x={-40} y={-50} width={80} height={50} rx={4} fill="#9A76CC" /><text x={0} y={-18} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={18} fill="#FFFFFF">TOYS</text></g>
-    <g transform="translate(-70 -150)"><path d="M -40 0 L -30 -60 L 30 -60 L 40 0 Z" fill="#5FA86A" /><circle cx={0} cy={-70} r={14} fill="#E0A53C" /></g>
-    <g transform="translate(170 -150)"><Frame s={0.8} /></g>
-    {card && <g transform={`translate(50 -175) scale(0.32)`}><RareCard t={t} /></g>}
-    <g transform="translate(-120 -125) rotate(-6)"><rect x={-34} y={-16} width={68} height={32} rx={4} fill="#FFFFFF" stroke="#0B0E1A" strokeWidth={3} /><text x={0} y={8} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={20} fill="#E2342F">$1</text></g>
+    <g transform="translate(-200 -150)"><rect x={-40} y={-50} width={80} height={50} rx={4} fill="#9A76CC" /><text x={0} y={-18} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={18} fill="#FFFFFF">TOYS</text></g>
+    <g transform="translate(-110 -150)"><path d="M -40 0 L -30 -60 L 30 -60 L 40 0 Z" fill="#5FA86A" /><circle cx={0} cy={-70} r={14} fill="#E0A53C" /></g>
+    <g transform="translate(-10 -150)"><Frame s={0.8} /></g>
+    {card && <g transform={`translate(100 -175) scale(0.32)`}><RareCard t={t} /></g>}
+    <g transform="translate(100 -125) rotate(-6)"><rect x={-34} y={-16} width={68} height={32} rx={4} fill="#FFFFFF" stroke="#0B0E1A" strokeWidth={3} /><text x={0} y={8} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={20} fill="#E2342F">$1</text></g>
   </g>
 );
 
@@ -141,13 +141,13 @@ const Yard: React.FC<{ t: number; children: React.ReactNode; far?: React.ReactNo
       <rect x={1180} y={430} width={180} height={150} rx={6} fill="#BFE4F7" stroke="#FFFFFF" strokeWidth={10} />
       <rect x={800} y={470} width={320} height={310} fill="#D9D2C2" />{Array.from({ length: 7 }, (_, i) => <rect key={i} x={800} y={480 + i * 44} width={320} height={6} fill="#B9B2A2" />)}
       {[380, 1560].map((x) => <g key={x}><rect x={x - 12} y={560} width={24} height={220} fill="#6E5038" /><circle cx={x} cy={520} r={110} fill="#4F9A4F" /><circle cx={x + 60} cy={570} r={80} fill="#5FAF5F" /></g>)}
+      <g transform={`translate(960 410) rotate(${1.5 * Math.sin(t * 2)})`}><rect x={-250} y={-50} width={500} height={100} rx={10} fill="#FFE14A" stroke="#0B0E1A" strokeWidth={6} /><text x={0} y={-4} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={44} fill="#0B0E1A">GARAGE SALE</text><text x={0} y={36} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#E2342F">EVERYTHING $1</text></g>
       {far}
       <rect x={-200} y={760} width={2320} height={40} fill="#5FAF5F" />
     </Layer>
     <Layer>
       <Grad id="ydF" x={-200} y={790} w={2320} h={320} from="#7AC46A" to="#5A9E4E" />
       {Array.from({ length: 40 }, (_, i) => <path key={i} d={`M ${-180 + i * 60} 1060 l 6 -24 l 6 24`} fill="#4F8A42" opacity={0.6} />)}
-      <g transform={`translate(1290 640) rotate(${3 * Math.sin(t * 2)})`}><rect x={-6} y={0} width={12} height={150} fill="#6E5038" /><rect x={-150} y={-90} width={300} height={100} rx={10} fill="#FFE14A" stroke="#0B0E1A" strokeWidth={6} /><text x={0} y={-50} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={42} fill="#0B0E1A">GARAGE SALE</text><text x={0} y={-8} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#E2342F">EVERYTHING $1</text></g>
       {children}
     </Layer>
     <Layer d={1.25} blur={4}><Dust t={t} n={10} o={0.3} color="#FFF6D0" /></Layer>
@@ -157,10 +157,10 @@ const CarLot: React.FC<{ t: number; children: React.ReactNode }> = ({ t, childre
   <>
     <Layer d={0.5} blur={1.4}>
       <Grad id="clSky" x={-200} y={0} w={2320} h={800} from="#F0A46A" to="#FCE0B8" />
-      <rect x={260} y={180} width={1400} height={100} rx={12} fill="#1F3E7A" stroke="#F2E6D8" strokeWidth={6} />
-      <text x={960} y={252} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={66} fill="#FFE14A">BIG AL'S USED CARS</text>
-      {Array.from({ length: 22 }, (_, i) => { const x = 200 + i * 70, y = 330 + 26 * Math.sin(i * 0.45); return <path key={i} d={`M ${x} ${y} l 30 0 l -15 ${40 + 6 * Math.sin(t * 8 + i)} Z`} fill={["#E2342F", "#FFE14A", "#4FC3FF"][i % 3]} />; })}
-      <path d={`M 200 ${330} Q 960 ${400} 1740 ${330}`} stroke="#3A3F52" strokeWidth={3} fill="none" />
+      <rect x={680} y={300} width={560} height={96} rx={12} fill="#1F3E7A" stroke="#F2E6D8" strokeWidth={6} />
+      <text x={960} y={368} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={66} fill="#FFE14A">USED CARS</text>
+      {Array.from({ length: 22 }, (_, i) => { const x = 200 + i * 70, y = 540 + 26 * Math.sin(i * 0.45); return <path key={i} d={`M ${x} ${y} l 30 0 l -15 ${40 + 6 * Math.sin(t * 8 + i)} Z`} fill={["#E2342F", "#FFE14A", "#4FC3FF"][i % 3]} />; })}
+      <path d={`M 200 ${540} Q 960 ${610} 1740 ${540}`} stroke="#3A3F52" strokeWidth={3} fill="none" />
       {[420, 1500].map((cx, i) => <g key={cx} transform={`translate(${cx} 760) scale(0.75)`}>
         <path d="M -220 -60 L -200 -120 L -120 -130 L -70 -200 L 80 -200 L 140 -130 L 210 -116 L 224 -60 Z" fill={i ? "#6B8FB8" : "#8A7A5A"} /><path d="M 140 -130 L 230 -210 L 250 -190 L 210 -116 Z" fill={i ? "#58789C" : "#76684C"} />
         {[-130, 130].map((w) => <circle key={w} cx={w} cy={-50} r={44} fill="#1B1E2B" />)}
@@ -194,13 +194,13 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
         <SchoolLot t={t}>
           <Person x={950} y={955} s={0.94} look={CHLOE} mood={at<Mood>(t, [[0, "deadpan"], [S(2), "shocked"], [F(3, 0.5), "happy"]])} t={t} p={pose(t >= S(3) ? "holdBoth" : "hips", { turn: t >= S(2) ? -0.5 : 0.5 })} flip={t >= S(2)} lookX={0.7} {...say(t, "CHLOE")} seed={4} />
-          <Person x={790} y={985} look={TYLER} mood={at<Mood>(t, [[0, "smug"], [S(3), "laugh"]])} t={t} p={pose(t < 0.45 ? "reach" : t >= S(3) ? "hips" : "point", { turn: 0.5 })} lookX={0.7} {...say(t, "TYLER")} hold={t < 0.45 ? <Dollar s={0.9} /> : undefined} seed={3} />
-          <Person x={1170} y={985} look={ME} mood={at<Mood>(t, [[0, "shocked"], [S(1), "deadpan"], [S(2), "smug"], [S(3), "happy"]])} t={t} p={pose(t >= S(2) ? "point" : t >= 0.75 ? "holdUp" : "stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "YOU")} hold={t >= 0.75 && t < S(2) ? <Dollar s={1.1} /> : undefined} seed={1} />
+          <Person x={790} y={985} look={TYLER} mood={at<Mood>(t, [[0, "smug"], [S(3), "laugh"]])} t={t} p={pose(t < 0.45 ? "reach" : t < S(1) ? "point" : "hips", { turn: 0.5 })} lookX={0.7} {...say(t, "TYLER")} hold={t < 0.45 ? <Dollar s={0.9} /> : undefined} seed={3} />
+          <Person x={1170} y={985} look={ME} mood={at<Mood>(t, [[0, "shocked"], [S(1), "deadpan"], [S(2), "smug"], [S(3), "happy"]])} t={t} p={pose(t >= S(2) ? "wave" : t >= 0.75 ? "holdUp" : "stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "YOU")} hold={t >= 0.75 && t < S(2) ? <Dollar s={1.1} /> : undefined} seed={1} />
           {flying && <g transform={`translate(${880 + 260 * k} ${600 - 160 * Math.sin(k * Math.PI)}) rotate(${k * 540})`}><Dollar s={1.1} /></g>}
         </SchoolLot>
       </VFrame>
       <Label t={t} at={F(0, 0.55)} until={S(1) - 0.1} y={1330} text="TYLER: RICH KID" bg="#FFFFFF" />
-      {t >= S(1) && t < S(2) && <BigWord t={t} at={F(1, 0.55)} text="$1" c="#8FD48A" top={430} size={200} />}
+      {t >= S(1) && t < S(2) && <BigWord t={t} at={F(1, 0.55)} text="$1" c="#8FD48A" top={1150} size={180} />}
       <Label t={t} at={F(2, 0.55)} y={1330} until={S(3) + 0.3} text="CHLOE: MY CRUSH" bg="#FFB3D1" />
     </AbsoluteFill>
   );
@@ -208,8 +208,8 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 4-5: day 1, the garage sale. The dollar buys a card; Theo knows what it is. Chloe's photo is on the table.
 const Sale: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [F(4, 0.6), C(1040, 560, 2.4), C(1040, 550, 2.6)], [S(5) - 0.1, C(820, 540, 2.5), C(820, 530, 2.7)], [F(5, 0.5), C(1080, 520, 3.0), C(1080, 510, 3.2)]], t1);
-  const theoX = keys(t, [[S(4) - 0.4, 600], [S(4) + 0.9, 800]]);
+  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [F(4, 0.33), C(1010, 830, 2.6), C(1010, 830, 2.8)], [F(4, 0.62), C(1080, 560, 2.4), C(1040, 550, 2.6)], [S(5) - 0.1, C(820, 540, 2.5), C(820, 530, 2.7)], [F(5, 0.5), C(1080, 520, 3.0), C(1080, 510, 3.2)]], t1);
+  const theoX = keys(t, [[S(4) - 0.4, 560], [S(4) + 0.9, 760]]);
   const bought = t >= F(4, 0.7);
   return (
     <AbsoluteFill>
@@ -217,10 +217,10 @@ const Sale: React.FC<ShotProps> = ({ t, t1 }) => {
         <Yard t={t}>
           <SaleTable t={t} x={960} y={1000} card={!bought} />
           <Person x={theoX} y={985} look={THEO} mood={at<Mood>(t, [[0, "happy"], [S(5), "shocked"]])} t={t} p={pose(t < S(4) + 0.9 ? "wave" : "point", { turn: 0.5 }, t < S(4) + 0.9 ? walk(t) : {})} lookX={0.7} {...say(t, "THEO")} seed={2} />
-          <Person x={1130} y={985} look={ME} mood={at<Mood>(t, [[0, "happy"], [S(5), "shocked"]])} t={t} p={pose(bought ? "holdUp" : "reach", { turn: -0.5 })} flip lookX={0.7} hold={bought ? <g transform="scale(0.42)"><RareCard t={t} /></g> : <Dollar s={0.8} />} seed={1} />
+          <Person x={1180} y={985} look={ME} mood={at<Mood>(t, [[0, "happy"], [S(5), "shocked"]])} t={t} p={pose(bought ? "holdUp" : "reach", { turn: -0.5 })} flip lookX={0.7} hold={bought ? <g transform="scale(0.42)"><RareCard t={t} /></g> : <Dollar s={0.8} />} seed={1} />
         </Yard>
       </VFrame>
-      <PlusMoney t={t} at={F(5, 0.55)} text="WORTH $400" y={1180} />
+      <Label t={t} at={F(5, 0.55)} y={1330} text="WORTH $400" bg="#8FD48A" />
     </AbsoluteFill>
   );
 };
@@ -247,9 +247,10 @@ const Fix: React.FC<ShotProps> = ({ t, t1 }) => {
           <div style={{ fontWeight: 900, fontSize: 40, color: "#0B0E1A", lineHeight: 1.1 }}>HOW TO FIX ANY CONSOLE<br /><span style={{ fontSize: 30, color: "#5A6178" }}>2.1M views</span></div>
         </div>
       </PhoneCard>}
+      {!fixed && <Label t={t} at={F(6, 0.2)} y={1330} text="BROKEN CONSOLE" bg="#FF8A8A" />}
       {fixed && t < S(7) && <Label t={t} at={F(6, 0.72)} y={1330} text="FIXED: WORTH $900" bg="#8FD48A" />}
       {outside && <Label t={t} at={S(8) + 0.2} until={F(8, 0.5)} y={420} text="CONSOLE → DIRT BIKE" bg="#FFFFFF" />}
-      {outside && <PlusMoney t={t} at={F(8, 0.6)} text="SOLD: $3,000" y={1180} />}
+      {outside && <PlusMoney t={t} at={F(8, 0.6)} text="SOLD: $3,000" y={1400} />}
     </AbsoluteFill>
   );
 };
@@ -263,45 +264,55 @@ const Lot: React.FC<ShotProps> = ({ t, t1 }) => {
       <VFrame t={t} cam={cam} filter="saturate(1.1)">
         <CarLot t={t}>
           <Convertible x={970} y={1000} t={t} tag={shake ? "SOLD" : "$12,000"} />
-          <Person x={shake ? 870 : 780} y={985} look={OWNER} mood={at<Mood>(t, [[0, "deadpan"], [S(11), "happy"]])} t={t} p={pose(shake ? "reach" : "hips", { turn: 0.5 })} lookX={0.7} {...say(t, "OWNER")} seed={5} />
-          <Person x={shake ? 1060 : 1180} y={985} look={ME} mood={at<Mood>(t, [[0, "worried"], [S(10), "determined"], [F(11, 0.55), "laugh"]])} t={t} p={pose(shake ? "reach" : t >= S(10) ? "pointL" : "stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "YOU")} seed={1} />
+          <Person x={shake ? 820 : 780} y={985} look={OWNER} mood={at<Mood>(t, [[0, "deadpan"], [S(11), "happy"]])} t={t} p={pose(shake ? "reach" : "hips", { turn: 0.5 })} lookX={0.7} {...say(t, "OWNER")} seed={5} />
+          <Person x={shake ? 1100 : 1180} y={985} look={ME} mood={at<Mood>(t, [[0, "worried"], [S(10), "determined"], [F(11, 0.55), "laugh"]])} t={t} p={pose(shake ? "reach" : t >= S(10) ? "pointL" : "stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "YOU")} seed={1} />
         </CarLot>
       </VFrame>
       {t < S(10) && <Label t={t} at={F(9, 0.5)} y={1330} text="YOU'RE $9,000 SHORT" bg="#FF4D6D" />}
       {t >= S(10) && t < S(11) && <Label t={t} at={F(10, 0.4)} y={1330} text="+ FIX 3 CARS FREE" bg="#FFE14A" />}
-      {shake && <BigWord t={t} at={F(11, 0.6)} text="DEAL!" c="#8FD48A" top={430} size={150} />}
+      {shake && <BigWord t={t} at={F(11, 0.6)} text="DEAL!" c="#8FD48A" top={1180} size={150} />}
     </AbsoluteFill>
   );
 };
 
-// 12-17: prom. The limo vs the convertible; Tyler's face; the twist; the dollar.
+// 12-17: prom. Shot A: Tyler and Chloe at his rented limo. Shot B: your convertible pulls in, you step up.
+// From line 13 the three of them (no cars): Tyler's face, the twist with the memory card, the dollar, the question.
 const PromScene: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [S(13) - 0.1, C(780, 540, 2.6), C(780, 530, 2.8)], [S(14) - 0.1, C(960, 520, 2.7), C(960, 510, 2.9)], [S(15) - 0.1, C(1170, 540, 2.7), C(1170, 530, 2.9)], [S(16) - 0.1, C(960, 540, 2.5), C(960, 530, 2.7)], [S(17) - 0.1, C(1060, 580, 1.9), C(1060, 570, 2.05)]], t1);
-  const carX = keys(t, [[S(12) + 0.3, 1900], [F(12, 0.6), 1150]]);
-  const out = t >= F(12, 0.7);
+  const b = F(12, 0.45), arrive = F(12, 0.75), trio = S(13) - 0.1;
+  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [b, C(960, 600, 1.45), C(960, 590, 1.5)], [trio, C(780, 540, 2.6), C(780, 530, 2.8)], [S(14) - 0.1, C(960, 520, 2.7), C(960, 510, 2.9)], [S(15) - 0.1, C(1170, 540, 2.7), C(1170, 530, 2.9)], [S(16) - 0.1, C(960, 540, 2.5), C(960, 530, 2.7)], [S(17) - 0.1, C(1060, 580, 1.9), C(1060, 570, 2.05)]], t1);
+  const carX = keys(t, [[b, 1900], [arrive, 960]]);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} filter="saturate(1.15)">
-        <Prom t={t}>
-          <Person x={760} y={985} look={TYLER_PROM} mood={at<Mood>(t, [[0, "smug"], [F(12, 0.6), "shocked"], [S(14), "angry"]])} t={t} p={pose(t >= S(13) ? "facepalm" : "hips", { turn: 0.5 })} lookX={0.7} {...say(t, "TYLER")} seed={3} />
-          <Person x={960} y={970} s={0.96} look={CHLOE_PROM} mood={at<Mood>(t, [[0, "neutral"], [F(12, 0.6), "shocked"], [S(14), "smug"], [S(16), "love"]])} t={t} p={pose(t >= S(16) ? "holdUp" : "holdBoth", { turn: t >= S(14) ? 0.5 : -0.5 })} flip={t < S(14)} lookX={0.7} {...say(t, "CHLOE")} hold={t >= S(16) ? <Dollar s={1.1} /> : undefined} seed={4} />
-          {out && <Person x={1170} y={960} look={ME_PROM} mood={at<Mood>(t, [[0, "smug"], [S(15), "shocked"], [S(16), "love"]])} t={t} p={pose("stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "YOU")} seed={1} />}
-          <Limo x={560} y={1090} />
-          <Convertible x={carX} y={1090} t={t} driving={t < F(12, 0.6)} />
+        <Prom t={t} banner={false}>
+          {t < b && <>
+            <Person x={790} y={850} look={CHLOE_PROM} mood="neutral" t={t} p={pose("holdBoth", { turn: 0.5 })} lookX={0.7} seed={4} />
+            <Person x={1150} y={850} look={TYLER_PROM} mood="smug" t={t} p={pose("hips", { turn: -0.5 })} flip lookX={0.7} seed={3} />
+            <Limo x={960} y={885} />
+          </>}
+          {t >= b && t < trio && <>
+            {t >= arrive && <Person x={960} y={800} look={ME_PROM} mood="smug" t={t} p={pose("wave", { turn: 0 })} seed={1} />}
+            <Convertible x={carX} y={885} t={t} driving={t < arrive} />
+          </>}
+          {t >= trio && <>
+            <Person x={760} y={985} look={TYLER_PROM} mood={at<Mood>(t, [[0, "shocked"], [S(14), "angry"]])} t={t} p={pose("facepalm", { turn: 0.5 })} lookX={0.7} {...say(t, "TYLER")} seed={3} />
+            <Person x={960} y={970} s={0.96} look={CHLOE_PROM} mood={at<Mood>(t, [[0, "shocked"], [S(14), "smug"], [S(16), "love"]])} t={t} p={pose(t >= S(16) ? "hold" : "holdBoth", { turn: t >= S(14) ? 0.5 : -0.5 })} flip={t < S(14)} lookX={0.7} {...say(t, "CHLOE")} hold={t >= S(16) ? <Dollar s={1.3} /> : undefined} seed={4} />
+            <Person x={1170} y={985} look={ME_PROM} mood={at<Mood>(t, [[0, "smug"], [S(15), "shocked"], [S(16), "love"]])} t={t} p={pose("stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "YOU")} seed={1} />
+          </>}
         </Prom>
       </VFrame>
-      {t < S(13) && <Label t={t} at={F(12, 0.15)} y={1250} text="HIS LIMO: RENTED" bg="#FFFFFF" />}
-      {t < S(13) && <Label t={t} at={F(12, 0.65)} y={1350} text="YOUR CAR: OWNED" bg="#FFE14A" />}
+      {t < b && <Label t={t} at={F(12, 0.15)} y={1330} text="HIS LIMO: RENTED" bg="#FFFFFF" />}
+      {t >= b && t < trio && <Label t={t} at={arrive} y={1330} text="YOUR CAR: OWNED" bg="#FFE14A" />}
       {/* the memory: day 1, the sale table, her photo circled */}
-      {t >= F(14, 0.35) && t < S(15) && <PhoneCard t={t} at={F(14, 0.35)} title="DAY 1 · THE GARAGE SALE" top={1000} h={380} glow="#FFB3D1">
-        <svg viewBox="-300 -230 600 260" width="100%" height={230} style={{ filter: "sepia(0.35)" }}>
+      {t >= F(14, 0.35) && t < S(15) && <PhoneCard t={t} at={F(14, 0.35)} title="DAY 1 · THE GARAGE SALE" top={1170} h={340} glow="#FFB3D1">
+        <svg viewBox="-300 -230 600 260" width="100%" height={210} style={{ filter: "sepia(0.35)" }}>
           <rect x={-300} y={-230} width={600} height={260} fill="#E6F4FD" />
           <SaleTable t={t} x={0} y={20} card />
-          <circle cx={170} cy={-130} r={70} fill="none" stroke="#FF2D55" strokeWidth={8} strokeDasharray={`${Math.min(1, (t - F(14, 0.45)) / 0.4) * 440} 440`} />
+          <circle cx={-10} cy={-130} r={70} fill="none" stroke="#FF2D55" strokeWidth={8} strokeDasharray={`${Math.max(0, Math.min(1, (t - F(14, 0.45)) / 0.4)) * 440} 440`} />
         </svg>
       </PhoneCard>}
-      {t >= S(16) && t < S(17) && <Label t={t} at={F(16, 0.35)} y={420} text="TYLER'S $1" bg="#8FD48A" />}
-      {t >= S(17) && <BigWord t={t} at={S(17) + 0.05} text="WHAT WOULD YOU DO?" c="#FFE14A" top={420} size={96} />}
+      {t >= S(16) && t < S(17) && <Label t={t} at={F(16, 0.35)} y={1300} text="TYLER'S $1" bg="#8FD48A" />}
+      {t >= S(17) && <BigWord t={t} at={S(17) + 0.05} text="WHAT WOULD YOU DO?" c="#FFE14A" top={330} size={92} />}
     </AbsoluteFill>
   );
 };
@@ -312,7 +323,7 @@ export const Short: React.FC = () => (
   <VShell titles={{ sale: "DAY 1", fix: "DAY 3", lot: "DAY 6", prom: "PROM NIGHT" }} timeline={TL} name="dollar" shots={shots} colors={{ YOU: "#8FB8FF", TYLER: "#7FCB7A", CHLOE: "#FFB3D1", THEO: "#FFC27A", OWNER: "#D9D2C2" }} bg="#1A2A40"
     hud={(t, scene) => {
       const v = keys(t, worth());
-      const c = chip(scene);
+      const c = t - (TL.lines.find((l) => l.scene === scene)?.start ?? 0) > 1.3 ? chip(scene) : undefined;
       return <>
         <TopCounter t={t} label="MY $1 TRADE-UP" value={v} moving={Math.abs(keys(t + 0.05, worth()) - v) > 0.5} c="#8FD48A" />
         {c && t > 0.8 && <Chip text={c} />}
