@@ -23,3 +23,17 @@ Time: 18:30-19:30 UTC, after fake1's 24 h verdict (2026-12-20 19:00 UTC).
 Cover words: "FROM $1?!" (shares "$1" with the title; pick "7 DAYS" if the user prefers no overlap). YouTube:
 `#shorts #animation #crush`. Demand (free, no vidIQ): the one-item trade-up format (red paperclip to a house) is a
 proven YouTube family; not re-measured today (no vidIQ credits by rule).
+
+## Checks (2026-12-20, playbook E)
+- Voice: 18 lines, 57.6 s, no WARNING (every line matched its transcript). Claude can't listen: please listen once.
+- Mix: hf-check -66.4 dB (ok).
+- Stills: every second checked in 3 rounds. Fixed: Tyler's and your arms crossing Chloe, the garage-sale sign cut off
+  (now a banner on the house), the plant photo hidden behind your legs (moved to the table's middle + a table insert at
+  ~13 s), title cards on top of the day chip (chip waits 1.3 s), the used-car banner under the counter, the prom cars
+  under the captions (now a white limo shot and a convertible shot of their own), the dollar hidden behind your shoulder
+  at the twist (now drawn in front of Chloe, below her mouth).
+- eyes: 29.2 cuts/min, median shot 1.9 s, 3% of shots over 4 s, 2 cuts in the first 3 s, last 10 s 15.8 cuts/min
+  (moving). Above the 18-21 hit band (fake1 23.1, rent1 22.3): eyes counts the label/title pops; 3 punch-ins were
+  removed (31.2 -> 29.2). Kept, since the 2026-12-17 study found pace inside 14-23 doesn't predict views; watch it.
+- Final file: 1080x1920, video + audio, 57.6 s, every second checked on a 1 fps tile.
+- Cold-stranger test: needs nothing from another video; no options, no vote, no "Part 2".

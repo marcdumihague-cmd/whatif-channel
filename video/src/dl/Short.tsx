@@ -208,7 +208,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 4-5: day 1, the garage sale. The dollar buys a card; Theo knows what it is. Chloe's photo is on the table.
 const Sale: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [F(4, 0.33), C(1010, 830, 2.6), C(1010, 830, 2.8)], [F(4, 0.62), C(1080, 560, 2.4), C(1040, 550, 2.6)], [S(5) - 0.1, C(820, 540, 2.5), C(820, 530, 2.7)], [F(5, 0.5), C(1080, 520, 3.0), C(1080, 510, 3.2)]], t1);
+  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [F(4, 0.33), C(1010, 830, 2.6), C(1010, 830, 2.8)], [F(4, 0.62), C(1080, 560, 2.4), C(1040, 550, 2.6)], [S(5) - 0.1, C(820, 540, 2.5), C(820, 530, 2.7)]], t1);
   const theoX = keys(t, [[S(4) - 0.4, 560], [S(4) + 0.9, 760]]);
   const bought = t >= F(4, 0.7);
   return (
@@ -228,7 +228,7 @@ const Sale: React.FC<ShotProps> = ({ t, t1 }) => {
 // 6-8: day 3, your room: the broken console, the tutorial, then the bike outside.
 const Fix: React.FC<ShotProps> = ({ t, t1 }) => {
   const outside = t >= S(8) - 0.1;
-  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [F(6, 0.55), C(1060, 560, 2.6), C(1060, 550, 2.8)], [S(7) - 0.1, C(800, 540, 2.5), C(800, 530, 2.7)], [S(8) - 0.1, C(960, 600, 1.5), C(960, 590, 1.6)], [F(8, 0.55), C(1100, 540, 2.5), C(1100, 530, 2.7)]], t1);
+  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.55)], [F(6, 0.55), C(1060, 560, 2.6), C(1060, 550, 2.8)], [S(7) - 0.1, C(800, 540, 2.5), C(800, 530, 2.7)], [S(8) - 0.1, C(960, 600, 1.5), C(960, 590, 1.6)]], t1);
   const fixed = t >= F(6, 0.7);
   return (
     <AbsoluteFill>
@@ -257,7 +257,7 @@ const Fix: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // 9-11: day 6, the used-car lot. $12,000; you're $9,000 short; the deal.
 const Lot: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 590, 1.6)], [F(9, 0.55), C(1000, 520, 2.4), C(1000, 510, 2.6)], [S(10) - 0.1, C(1180, 540, 2.6), C(1180, 530, 2.8)], [S(11) - 0.1, C(780, 540, 2.6), C(780, 530, 2.8)], [F(11, 0.55), C(960, 600, 1.5), C(960, 590, 1.6)]], t1);
+  const cam = cuts(t, [[0, C(960, 600, 1.45), C(960, 560, 1.75)], [S(10) - 0.1, C(1180, 540, 2.6), C(1180, 530, 2.8)], [S(11) - 0.1, C(780, 540, 2.6), C(780, 530, 2.8)], [F(11, 0.55), C(960, 600, 1.5), C(960, 590, 1.6)]], t1);
   const shake = t >= F(11, 0.55);
   return (
     <AbsoluteFill>
@@ -296,7 +296,7 @@ const PromScene: React.FC<ShotProps> = ({ t, t1 }) => {
           </>}
           {t >= trio && <>
             <Person x={760} y={985} look={TYLER_PROM} mood={at<Mood>(t, [[0, "shocked"], [S(14), "angry"]])} t={t} p={pose("facepalm", { turn: 0.5 })} lookX={0.7} {...say(t, "TYLER")} seed={3} />
-            <Person x={960} y={970} s={0.96} look={CHLOE_PROM} mood={at<Mood>(t, [[0, "shocked"], [S(14), "smug"], [S(16), "love"]])} t={t} p={pose(t >= S(16) ? "hold" : "holdBoth", { turn: t >= S(14) ? 0.5 : -0.5 })} flip={t < S(14)} lookX={0.7} {...say(t, "CHLOE")} hold={t >= S(16) ? <Dollar s={1.3} /> : undefined} seed={4} />
+            <Person x={960} y={970} s={0.96} look={CHLOE_PROM} mood={at<Mood>(t, [[0, "shocked"], [S(14), "smug"], [S(16), "love"]])} t={t} p={pose("holdBoth", { turn: t >= S(14) ? 0.5 : -0.5 })} flip={t < S(14)} lookX={0.7} {...say(t, "CHLOE")} seed={4} />
             <Person x={1170} y={985} look={ME_PROM} mood={at<Mood>(t, [[0, "smug"], [S(15), "shocked"], [S(16), "love"]])} t={t} p={pose("stand", { turn: -0.5 })} flip lookX={0.7} {...say(t, "YOU")} seed={1} />
           </>}
         </Prom>
@@ -311,7 +311,9 @@ const PromScene: React.FC<ShotProps> = ({ t, t1 }) => {
           <circle cx={-10} cy={-130} r={70} fill="none" stroke="#FF2D55" strokeWidth={8} strokeDasharray={`${Math.max(0, Math.min(1, (t - F(14, 0.45)) / 0.4)) * 440} 440`} />
         </svg>
       </PhoneCard>}
-      {t >= S(16) && t < S(17) && <Label t={t} at={F(16, 0.35)} y={1300} text="TYLER'S $1" bg="#8FD48A" />}
+      {/* she holds up Tyler's dollar, drawn in front so nobody's shoulder hides it */}
+      {t >= F(16, 0.15) && t < S(17) && <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}><g transform={`translate(540 ${1330 - 40 * Math.min(1, (t - F(16, 0.15)) / 0.3)}) rotate(${4 * Math.sin(t * 5)})`}><Dollar s={2.6} /></g></svg>}
+      {t >= S(16) && t < S(17) && <Label t={t} at={F(16, 0.35)} y={1440} text="TYLER'S $1" bg="#8FD48A" />}
       {t >= S(17) && <BigWord t={t} at={S(17) + 0.05} text="WHAT WOULD YOU DO?" c="#FFE14A" top={330} size={92} />}
     </AbsoluteFill>
   );
