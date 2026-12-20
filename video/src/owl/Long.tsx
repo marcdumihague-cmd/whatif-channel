@@ -79,7 +79,7 @@ export const Long: React.FC = () => {
 };
 
 // thumbnail: the set alone (no captions, counters or labels) frozen at a chosen second, plus the hook words
-export const Thumb: React.FC<{ at?: number }> = ({ at = 76 }) => {
+export const Thumb: React.FC<{ at?: number }> = ({ at = 125 }) => {
   const w = where(at), Part = PARTS[w.part];
   const word = (s: string, top: number, size: number, c: string) => <div style={{ position: "absolute", top, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: size, color: c, WebkitTextStroke: `${size / 7}px #0B0E1A`, paintOrder: "stroke fill", transform: "rotate(-3deg)" }}>{s}</div>;
   return (
