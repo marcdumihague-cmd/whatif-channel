@@ -18,6 +18,9 @@ import { Diner, DinerCounter } from "../mi/sets";
 const TL = timeline as Timeline;
 const { S, E, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
+// the YouTube cut (no votes on YouTube, user rule 2026-12-04): ends just after "...for help?" (Whisper: "help" ends ~43.3 s)
+export const YT_DURATION = 43.45;
+const YT = React.createContext(false);
 
 const LILY: Look = { skin: "#F3CDB0", hair: "#E8C25A", hairStyle: "pony", top: "#F28AB0", outfit: "jacket", under: "#FFF3E0", pants: "#3A4868", shoes: "#FFFFFF", iris: "#3F7FB8", lashes: true, freckles: true };
 const CHASE: Look = { skin: "#EBC0A4", hair: "#2A1D17", hairStyle: "slick", top: "#1E2A4A", outfit: "jacket", under: "#F2F2F2", pants: "#C9B48A", shoes: "#5A3A22", iris: "#4A3A2A", tall: 1.08 };
@@ -50,16 +53,16 @@ const Coffee: React.FC<{ t: number }> = ({ t }) => <g><rect x={-14} y={-26} widt
 
 // 0-1: the hook. Chase takes Lily's seat; the balances are over every head from frame 1; his: -$48,000
 const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(990, 560, 1.9), C(990, 550, 2.0)], [F(0, 0.55), C(760, 560, 2.1), C(760, 555, 2.2)], [S(1) - 0.1, C(1030, 500, 2.3), C(1030, 485, 2.55)]], t1);
+  const cam = cuts(t, [[0, C(990, 560, 1.9), C(990, 550, 2.0)], [F(0, 0.55), C(740, 560, 2.1), C(740, 555, 2.2)], [S(1) - 0.1, C(1030, 500, 2.3), C(1030, 485, 2.55)]], t1);
   const reveal = F(1, 0.72);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
         <Cafeteria t={t}>
-          <Person x={760} y={985} look={YOU} mood={t >= S(1) ? "smug" : "shocked"} t={t} p={pose("hold", { turn: 0.4 })} lookX={0.6} {...say(t, "YOU")} seed={1} hold={<Tray />} />
+          <Person x={680} y={985} look={YOU} mood={t >= S(1) ? "smug" : "shocked"} t={t} p={pose("hold", { turn: 0.4 })} lookX={0.6} {...say(t, "YOU")} seed={1} hold={<Tray />} />
           <Person x={1010} y={985} look={CHASE} mood={t >= S(1) ? "smug" : "angry"} t={t} p={t < S(1) ? pose("point", { turn: -0.4 }) : pose("hips", { turn: -0.3 })} flip lookX={0.6} {...say(t, "CHASE")} seed={5} />
           <Person x={1220} y={985} look={LILY} mood="worried" t={t} p={pose({ turn: -0.3 })} flip lookX={0.6} seed={3} />
-          <Bal t={t} x={760} y={985} v={41} />
+          <Bal t={t} x={680} y={985} v={41} />
           <Bal t={t} x={1010} y={955} v={-48000} size={t >= reveal ? 46 + 6 * Math.max(0, 1 - (t - reveal) * 2) : 40} />
           <Bal t={t} x={1220} y={1000} v={3} />
         </Cafeteria>
@@ -71,7 +74,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
 // 2: since Monday, a number over every head; then Mom at home: $212
 const Power: React.FC<ShotProps> = ({ t, t1 }) => {
   const home = F(2, 0.68);
-  const cam = cuts(t, [[0, C(960, 540, 1.45), C(1010, 540, 1.55)], [home, C(960, 510, 1.9), C(960, 500, 2.05)]], t1);
+  const cam = cuts(t, [[0, C(960, 540, 1.45), C(1010, 540, 1.55)], [F(2, 0.25), C(1080, 480, 2.4), C(1080, 470, 2.55)], [home, C(960, 510, 1.9), C(960, 500, 2.05)]], t1);
   const kids = [{ x: 640, v: 12, i: 0 }, { x: 860, v: 1250, i: 2 }, { x: 1080, v: -300, i: 4 }, { x: 1300, v: 0.5, i: 5 }];
   return (
     <AbsoluteFill>
@@ -96,7 +99,7 @@ const Power: React.FC<ShotProps> = ({ t, t1 }) => {
 };
 // 3-5: Lily ($3) at lunch: her dad sells their diner tonight
 const Cafe: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1040, 570, 1.9), C(1040, 560, 2.0)], [S(4) - 0.1, C(880, 580, 1.6), C(880, 570, 1.7)], [S(5) - 0.1, C(1040, 550, 2.3), C(1040, 540, 2.45)]], t1);
+  const cam = cuts(t, [[0, C(1040, 570, 1.9), C(1040, 560, 2.0)], [S(4) - 0.1, C(900, 540, 1.9), C(900, 530, 2.0)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
@@ -115,7 +118,7 @@ const Cafe: React.FC<ShotProps> = ({ t, t1 }) => {
 const DinerShot: React.FC<ShotProps> = ({ t, t1 }) => {
   const walkIn = Math.min(1, ease(t, 0, 1.4));
   const flip = S(8) + 0.5;
-  const cam = cuts(t, [[0, C(900, 560, 1.45), C(960, 560, 1.52)], [F(6, 0.6), C(1130, 550, 2.2), C(1130, 540, 2.3)], [S(7) - 0.1, C(1100, 580, 2.0), C(1100, 570, 2.15)], [S(8) - 0.1, C(1130, 500, 2.3), C(1130, 485, 2.55)]], t1);
+  const cam = cuts(t, [[0, C(900, 560, 1.45), C(960, 560, 1.52)], [F(6, 0.6), C(1130, 550, 2.2), C(1130, 540, 2.3)], [S(8) - 0.1, C(1130, 500, 2.3), C(1130, 485, 2.55)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
@@ -138,7 +141,7 @@ const DinerShot: React.FC<ShotProps> = ({ t, t1 }) => {
 const Sign: React.FC<ShotProps> = ({ t, t1 }) => {
   const cIn = Math.min(1, ease(t, S(10) - 0.6, S(10) + 0.6));
   const corner = S(11) - 0.1;
-  const cam = cuts(t, [[0, C(1000, 580, 2.0), C(1000, 570, 2.1)], [S(10) - 0.1, C(1000, 560, 1.5), C(1000, 550, 1.6)], [corner, C(960, 540, 1.9), C(960, 530, 2.05)], [F(11, 0.6), C(960, 500, 2.5), C(960, 485, 2.7)]], t1);
+  const cam = cuts(t, [[0, C(1000, 580, 2.0), C(1000, 570, 2.1)], [S(10) - 0.1, C(1150, 560, 2.0), C(1150, 550, 2.1)], [corner, C(960, 540, 1.9), C(960, 530, 2.05)], [F(11, 0.6), C(960, 500, 2.5), C(960, 485, 2.7)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
@@ -149,41 +152,42 @@ const Sign: React.FC<ShotProps> = ({ t, t1 }) => {
             <Person x={960} y={985} look={OLD} mood={t >= F(11, 0.6) ? "smug" : "neutral"} t={t} p={pose("hold", { turn: -0.2, eR: 60 + 10 * Math.sin(t * 2) })} flip lookX={-0.3} seed={9} hold={<Coffee t={t} />} />
             <Bal t={t} at={F(11, 0.62)} x={960} y={1000} v={9000000} size={44} />
           </>) : (<>
-          <Person x={880} y={985} look={LDAD} mood="sad" t={t} p={pose("reach", { turn: 0.4 })} lookX={0.6} {...say(t, "LDAD")} seed={6} hold={<Pen />} />
-          <Person x={1130} y={985} look={CDAD} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip lookX={0.6} seed={7} />
+          <Person x={840} y={985} look={LDAD} mood="sad" t={t} p={pose("reach", { turn: 0.4 })} lookX={0.6} {...say(t, "LDAD")} seed={6} hold={<Pen />} />
+          <Person x={1040} y={985} look={CDAD} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip lookX={0.6} seed={7} />
           <DinerCounter x={1000} y={1000} w={700}><g transform="translate(-40 -6)"><Check /></g></DinerCounter>
           <Person x={640} y={985} look={YOU} mood={t >= S(10) ? "nervous" : "worried"} t={t} p={pose({ turn: 0.5 })} lookX={0.6} seed={1} />
-          <Person x={1500 - 120 * cIn} y={985} look={CHASE} mood="angry" t={t} p={cIn < 1 ? pose(walk(t), { turn: -0.6 }) : pose("point", { turn: -0.4 })} flip lookX={0.6} {...say(t, "CHASE")} seed={5} />
-          <Bal t={t} x={880} y={965} v={1140} />
-          <Bal t={t} x={1130} y={935} v={-2000000} size={34} />
+          <Person x={1460 - 200 * cIn} y={985} look={CHASE} mood="angry" t={t} p={cIn < 1 ? pose(walk(t), { turn: -0.6 }) : pose("point", { turn: -0.4 })} flip lookX={0.6} {...say(t, "CHASE")} seed={5} />
+          <Bal t={t} x={840} y={965} v={1140} />
+          <Bal t={t} x={1040} y={935} v={-2000000} size={t >= S(10) - 0.6 ? 26 : 34} />
           <Bal t={t} x={640} y={985} v={41} />
-          {cIn > 0 && <Bal t={t} x={1500 - 120 * cIn} y={955} v={-48000} size={34} />}
+          {cIn > 0 && <Bal t={t} x={1460 - 200 * cIn} y={955} v={-48000} size={34} />}
           </>)}
         </Diner>
       </VFrame>
-      {t < S(10) && <Label t={t} at={F(9, 0.3)} y={1260} text="SIGNING TONIGHT" bg="#FF8A8A" />}
+      {t < S(10) && <Label t={t} at={F(9, 0.3)} y={1400} text="SIGNING TONIGHT" bg="#FF8A8A" />}
     </AbsoluteFill>
   );
 };
 // 12: the vote, over the diner: you between the deal and the old man
 const End: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
-    <VFrame t={t} cam={cuts(t, [[0, C(980, 560, 1.42), C(980, 555, 1.45)]], t1)}>
+    <VFrame t={t} cam={cuts(t, [[0, C(980, 560, 1.42), C(980, 555, 1.45)], [F(12, 0.45), C(995, 545, 1.55), C(995, 540, 1.62)]], t1)}>
       <Diner t={t} night>
-        <g transform="translate(1145 0)"><rect x={-130} y={760} width={260} height={230} rx={20} fill="#8A2A34" /><rect x={-115} y={820} width={230} height={24} rx={6} fill="#E9E9E9" /></g>
-        <Person x={1145} y={985} look={OLD} mood="smug" t={t} p={pose("hold", { turn: -0.4 })} flip lookX={-0.6} seed={9} hold={<Coffee t={t} />} />
-        <Person x={815} y={985} look={CDAD} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip lookX={0.6} seed={7} />
-        <DinerCounter x={790} y={1000} w={300}><g transform="translate(0 -6)"><Check /></g></DinerCounter>
-        <Person x={980} y={985} look={YOU} mood="determined" t={t} p={pose("think", { turn: 0.3 * Math.sin(t * 1.5) })} lookX={0.6 * Math.sin(t * 1.5)} seed={1} />
-        <Bal t={t} x={815} y={935} v={-2000000} size={32} />
-        <Bal t={t} x={1145} y={1000} v={9000000} size={32} />
+        <g transform="translate(1135 0)"><rect x={-130} y={760} width={260} height={230} rx={20} fill="#8A2A34" /><rect x={-115} y={820} width={230} height={24} rx={6} fill="#E9E9E9" /></g>
+        <Person x={1135} y={985} look={OLD} mood="smug" t={t} p={pose("hold", { turn: -0.4 })} flip lookX={-0.6} seed={9} hold={<Coffee t={t} />} />
+        <Person x={850} y={985} look={CDAD} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip lookX={0.6} seed={7} />
+        <DinerCounter x={820} y={1000} w={280} />
+        <Person x={995} y={985} look={YOU} mood="determined" t={t} p={pose("think", { turn: 0.3 * Math.sin(t * 1.5) })} lookX={0.6 * Math.sin(t * 1.5)} seed={1} />
+        <Bal t={t} x={850} y={935} v={-2000000} size={32} />
+        <Bal t={t} x={1135} y={1000} v={9000000} size={32} />
       </Diner>
     </VFrame>
     <div style={{ position: "absolute", top: 1180, left: 50, right: 50, display: "flex", gap: 30, fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, pop(t, 0.3))})` }}>
       {([["EXPOSE THEM", "#FF6B6B"], ["ASK THE MILLIONAIRE", "#FFD86B"]] as const).map(([l, c]) => <div key={l} style={{ flex: 1, padding: "22px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: `6px solid ${c}`, textAlign: "center", fontSize: 54, color: "#FFFFFF", lineHeight: 1.0 }}>{l}</div>)}
     </div>
-    <Pill t={t} at={F(12, 0.45)} text="MOST LIKED COMMENT DECIDES 👇" top={1430} c="#FFE14A" size={44} />
-    <Follow t={t} at={F(12, 0.7)} text="+ Follow for Part 2" top={110} />
+    {React.useContext(YT)
+      ? <><Pill t={t} at={F(12, 0.3)} text="WHICH ONE WOULD YOU PICK? 👇" top={1430} c="#FFE14A" size={44} /><Follow t={t} at={F(12, 0.35)} text="Subscribe for Part 2" top={110} /></>
+      : <><Pill t={t} at={F(12, 0.45)} text="MOST LIKED COMMENT DECIDES 👇" top={1430} c="#FFE14A" size={44} /><Follow t={t} at={F(12, 0.7)} text="+ Follow for Part 2" top={110} /></>}
   </AbsoluteFill>
 );
 
@@ -207,3 +211,4 @@ export const Short: React.FC = () => (
       return <TopCounter t={t} label={label} value={Math.abs(v) * roll} unit={v < 0 && Math.abs(v) * roll >= 0.5 ? "-$" : "$"} moving={roll < 1} c={v < 0 ? "#FF5C5C" : v >= 1e6 ? "#FFD86B" : "#6BFFA6"} />;
     }} />
 );
+export const ShortYT: React.FC = () => <YT.Provider value><Short /></YT.Provider>;

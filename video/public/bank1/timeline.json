@@ -1,0 +1,106 @@
+{
+ "duration": 47.219,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "CHASE",
+   "text": "Move, broke boy. Lily sits with me now.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.34
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "He has no idea you can see his bank balance. Minus 48,000.",
+   "say": "He has no idea you can see his bank balance. Minus forty-eight thousand.",
+   "hit": true,
+   "start": 3.46,
+   "end": 7.318
+  },
+  {
+   "scene": "power",
+   "who": "NARRATOR",
+   "text": "Since Monday, a number floats over every head. Real money. Your mom: 212 dollars.",
+   "say": "Since Monday, a number floats over every head. Real money. Your mom: two hundred and twelve dollars.",
+   "start": 7.538,
+   "end": 13.722
+  },
+  {
+   "scene": "cafe",
+   "who": "LILY",
+   "text": "Ignore him. I can't do drama today.",
+   "start": 13.942,
+   "end": 16.916
+  },
+  {
+   "scene": "cafe",
+   "who": "YOU",
+   "text": "What happened?",
+   "start": 17.036,
+   "end": 17.916
+  },
+  {
+   "scene": "cafe",
+   "who": "LILY",
+   "text": "My dad's selling our diner. Tonight. It's all we have.",
+   "start": 18.036,
+   "end": 21.454
+  },
+  {
+   "scene": "diner",
+   "who": "NARRATOR",
+   "text": "So after school, you go to the diner. And the buyer is Chase's dad.",
+   "hit": true,
+   "start": 21.674,
+   "end": 25.376
+  },
+  {
+   "scene": "diner",
+   "who": "CDAD",
+   "text": "300,000 cash. Sign tonight, or I build next door and bury you.",
+   "say": "Three hundred thousand, cash. Sign tonight, or I build next door and bury you.",
+   "start": 25.496,
+   "end": 28.912
+  },
+  {
+   "scene": "diner",
+   "who": "NARRATOR",
+   "text": "But over his head: minus 2 million. That check will bounce.",
+   "say": "But over his head: minus two million. That check will bounce.",
+   "hit": true,
+   "start": 29.032,
+   "end": 32.899
+  },
+  {
+   "scene": "sign",
+   "who": "LDAD",
+   "text": "Where do I sign?",
+   "start": 33.119,
+   "end": 34.579
+  },
+  {
+   "scene": "sign",
+   "who": "CHASE",
+   "text": "Dad, that's the broke boy. Get him out.",
+   "start": 34.699,
+   "end": 36.885
+  },
+  {
+   "scene": "sign",
+   "who": "NARRATOR",
+   "text": "Then you see the old man in the corner. Over his head: 9 million.",
+   "say": "Then you see the old man in the corner. Over his head: nine million.",
+   "hit": true,
+   "start": 37.005,
+   "end": 40.706
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Expose them, or ask the millionaire for help? The most liked comment decides what happens next.",
+   "start": 40.926,
+   "end": 46.019
+  }
+ ]
+}

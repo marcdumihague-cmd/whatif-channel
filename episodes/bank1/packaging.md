@@ -32,3 +32,12 @@ Title: `I Can See Everyone's Bank Balance. My Crush Has $3` (50 chars: the searc
 287-view titles from the saturation search; "(Part 1)" left out as a test, since "Part 1" on a new channel's Short tells
 a searcher it's unfinished).
 Description: "He called me broke. Over his head: -$48,000. Which one would you pick? 👇 #shorts #animation #crush"
+
+## Quality gate (2026-12-20)
+- Every second of `video/out/bank1.mp4` checked (stills before the render, 1 fps frames of the final file after).
+- eyes dna (final): 47.2 s, 22 shots, 26.7 cuts/min, median shot 1.97 s, 0% of shots over 4 s, 171 words/min while
+  talking, first word at 0.0 s, a cut at 1.8 s, last 10 s moving (punch-in on the vote), -19.4 LUFS. Faster than the
+  hits' band (18-21 cuts/min, 2.3-3.0 s): the first pass was 1.65 s median with a static 6.4 s ending; 3 mid-line cuts
+  were removed and the vote got a punch-in. Part of the remaining count is the balance tags popping (counted as cuts).
+- Cold-stranger test: Part 1, nothing needs an earlier video.
+- High-pitch check: music + effects above 3 kHz -66.9 dB (ok).
