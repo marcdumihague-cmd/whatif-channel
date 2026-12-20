@@ -614,3 +614,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   ~850. A prop held in a crowded close-up can vanish behind the next person's shoulder: draw the payoff prop as an
   overlay in front, below the speaker's mouth. A scene's title card covers the top chip: show the chip 1.3 s after the
   scene starts. Far-layer signs at world y 170-280 sit under the counter: keep them at y >= 300 and <= 560 wide.
+- (misterwhatif, 2026-12-20) A brand-new Part 1 (bank1, cold premise, own1 engine) beat every $100 part from 7 on at 3 h
+  (1,971 views / 49% watch vs 240-1,692) with no backstory, matching the series' peak (hundred6 2,221). Confirms the
+  cold-stranger rule on this account. Still 0 shares and 0 new follows: the views don't convert yet.
