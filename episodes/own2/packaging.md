@@ -34,3 +34,13 @@ The user posts them (YouTube cut has no vote: its own end line, CLAUDE.md YouTub
 ## eyes check (2026-12-17, after re-render with the vote staged as beats)
 22.8 cuts/min (band 18-21: slightly faster, fine for a twist-heavy part), median shot 2.45 s, 6% of shots over 4 s,
 169 words/min, 2 cuts in the first 3 s, last 10 s at 25.4 cuts/min (was 0 before the fix). Every second re-checked.
+
+## TikTok cut (`video/out/own2yt.mp4`, comp `Own2YT`, 2026-12-20, user asked for Part 2 on TikTok)
+No vote wording (YouTube/TikTok rule): the recap's "You guys said: save him" became "So you save him. But first, you
+show him who you are." (the Part 1 top-comment card swapped for "SAVE HIM? / BUT FIRST..."), and the end line asks
+"Tell her everything right now, or fire her dad for real, in front of her? Which one would you pick?". Only those 2
+lines re-voiced (episodes/own2yt). 44.9 s. Every second checked.
+```
+My Crush's Dad Doesn't Know I Own His Company (Part 2) 💸 I saved his job and showed him who I really am. The next morning he told his daughter to date me, or he loses everything. Now she thinks I bought her dad. Tell her everything, or fire him for real? Which one would you pick? Follow for Part 3
+#animation #crush #storytime
+```

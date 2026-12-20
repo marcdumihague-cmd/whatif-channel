@@ -654,13 +654,18 @@ elif name in ("ghost11", "ghost11yt"):  # cues mirror video/src/g11/Short.tsx; e
     for k in range(5):
         place(sfx, beat_, S(8) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(6) - 0.3, S(6))]
-elif name == "ghostfull":  # the long cut: each part's own effects (its sfx.wav stem, `mix.py <part> --stem`), laid where
+elif name in ("ghostfull", "ownfull"):  # the long cut: each part's own effects (its sfx.wav stem, `mix.py <part> --stem`), laid where
     # video/src/gl/Long.tsx shows that part's picture (each line owns half the pause on either side), + a swoosh per chapter
     stems = {}
     for j, l in enumerate(L):
         part, base = (l["src"][0], l["src"][2]) if "src" in l else l["vis"]
         if part not in stems:
-            stems[part] = sf.read(ROOT / "video/public" / ("ghost12" if part == 12 else f"ghost{part}yt") / "sfx.wav", dtype="float32")[0]
+            if name == "ghostfull":
+                stems[part] = sf.read(ROOT / "video/public" / ("ghost12" if part == 12 else f"ghost{part}yt") / "sfx.wav", dtype="float32")[0]
+            else:  # own parts keep stem.wav = voice + effects: the effects are the difference
+                d = ROOT / "video/public" / ("own1yt" if part == 1 else f"own{part}")
+                st, vo = sf.read(d / "stem.wav", dtype="float32")[0], sf.read(d / "voice.wav", dtype="float32")[0]
+                stems[part] = st[:len(vo)] - vo[:len(st)]
         a = 0 if j == 0 else (E(j - 1) + S(j)) / 2
         b = n / SR if j == len(L) - 1 else (E(j) + S(j + 1)) / 2
         src0 = int(max(0, base + a - S(j)) * SR)

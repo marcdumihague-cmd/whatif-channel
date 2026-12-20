@@ -9,7 +9,7 @@ import lips from "../../public/own3/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, font, Layer, Grad, Bloom, Shafts, Dust, extra, HOST, Look, Pose } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { TopCounter, BigWord, HookCard, Follow, Label, Vote } from "../v2/shortkit";
 import { T, Crowd, LivingRoom, Couch } from "../tw/sets";
 import { LawOffice } from "../me/sets";
@@ -92,7 +92,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
         </Office>
       </VFrame>
       <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#FF6B6B" until={S(1) - 0.1} top={1130} />
-      <div style={{ position: "absolute", top: 1020, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 3</div>
+      {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 1020, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 3</div>}
       {t >= S(1) && <BigWord t={t} at={F(1, 0.4)} text="IN FRONT OF" c="#FFFFFF" top={420} size={120} />}
       {t >= S(1) && <BigWord t={t} at={F(1, 0.6)} text="EVERYONE" c="#FF6B6B" top={560} size={150} />}
       {t >= S(1) && <Label t={t} at={S(1) + 0.3} y={1250} text="HER DAD · ON HIS KNEES" bg="#FFE14A" />}

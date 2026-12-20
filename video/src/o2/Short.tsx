@@ -6,17 +6,24 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import timeline from "../../public/own2/timeline.json";
 import lips from "../../public/own2/lips.json";
+import timelineYT from "../../public/own2yt/timeline.json";
+import lipsYT from "../../public/own2yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, font } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { TopCounter, BigWord, HookCard, Follow, Label, Vote } from "../v2/shortkit";
 import { LawOffice } from "../me/sets";
 import { ME, ELLA, DAD, LAWYER, Porch, Board, List, Will } from "../ow/Short";
 
-const TL = timeline as Timeline;
-const { S, F, say } = lines(TL, lips);
-export const DURATION = TL.duration;
+const TL = timeline as Timeline, TLY = timelineYT as Timeline;
+const IG = lines(TL, lips), YTL = lines(TLY, lipsYT);
+// the TikTok/YouTube cut (no vote wording) has its own recording: every lookup follows the cut being rendered
+let YT = false;
+const cur = () => (YT ? YTL : IG);
+const S = (i: number) => cur().S(i), F = (i: number, f: number) => cur().F(i, f);
+const say: typeof IG.say = (...a) => cur().say(...a);
+export const DURATION = TL.duration, DURATION_YT = TLY.duration;
 
 // 0-1: the chair turns around: it's you. Her dad steps back, pointing
 let HOOK: [string, string] = ["HE BEGGED THE NEW OWNER", "IT WAS ME"];
@@ -35,7 +42,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
         </Board>
       </VFrame>
       <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#FFE14A" until={S(1) - 0.1} top={390} />
-      <div style={{ position: "absolute", top: 300, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 2</div>
+      {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 300, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 2</div>}
       {t >= S(1) && <BigWord t={t} at={F(1, 0.45)} text="THE BROKE KID" c="#FFFFFF" top={420} size={120} />}
       {t >= S(1) && <BigWord t={t} at={F(1, 0.7)} text="OWNS IT" c="#6BFFA6" top={560} size={150} />}
       {t >= S(1) && <Label t={t} at={S(1) + 0.3} y={1250} text="HER DAD · VANCE MOTORS" bg="#FFE14A" />}
@@ -78,14 +85,16 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={1100} y={985} look={DAD} mood="cry" t={t} p={pose("holdBoth", { turn: -0.4, head: -6 })} flip seed={5} tear />
         </Board>
       </VFrame>
-      <div style={{ position: "absolute", left: 70, right: 70, top: 380, borderRadius: 40, background: "#FFFFFF", border: "10px solid #0B0E1A", transform: `scale(${Math.min(1, ease(t, S(4), S(4) + 0.3))}) rotate(-2deg)`, fontFamily: font, fontWeight: 900, overflow: "hidden" }}>
+      {YT && <BigWord t={t} at={F(4, 0.1)} text="SAVE HIM?" c="#6BFFA6" top={420} size={140} />}
+      {YT && <BigWord t={t} at={F(4, 0.5)} text="BUT FIRST..." c="#FFE14A" top={1000} size={120} />}
+      {!YT && <div style={{ position: "absolute", left: 70, right: 70, top: 380, borderRadius: 40, background: "#FFFFFF", border: "10px solid #0B0E1A", transform: `scale(${Math.min(1, ease(t, S(4), S(4) + 0.3))}) rotate(-2deg)`, fontFamily: font, fontWeight: 900, overflow: "hidden" }}>
         <div style={{ padding: "18px 28px", fontSize: 36, color: "#0B0E1A", borderBottom: "4px solid #E8E8F0" }}>Top comment · Part 1</div>
         <div style={{ display: "flex", alignItems: "center", gap: 16, padding: "22px 28px", background: hi ? "#FFF0A8" : "transparent" }}>
           <div style={{ flex: 1 }}><div style={{ fontSize: 30, color: "#8A90A8" }}>@idontknowimataloss</div><div style={{ fontSize: 52, color: "#D9434F", lineHeight: 1.1 }}>Save him but show him who you are first</div></div>
           <div style={{ fontSize: 40, color: "#E0245E" }}>♥ 384</div>
         </div>
-      </div>
-      {hi && <BigWord t={t} at={F(4, 0.45)} text="YOU SAID IT" c="#FFE14A" top={1000} size={120} />}
+      </div>}
+      {hi && !YT && <BigWord t={t} at={F(4, 0.45)} text="YOU SAID IT" c="#FFE14A" top={1000} size={120} />}
     </AbsoluteFill>
   );
 };
@@ -161,9 +170,10 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
 const worth = (t: number) => 2400000000 * ease(t, 0.2, 1.6);
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, reveal: Reveal, porch: Door, end: End };
 const Main: React.FC = () => (
-  <VShell titles={{ recap: "PREVIOUSLY", porch: "NEXT MORNING" }} timeline={TL} name="own2" shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD" }} bg="#1E2236"
+  <VShell titles={{ recap: "PREVIOUSLY", porch: "NEXT MORNING" }} timeline={YT ? TLY : TL} name={YT ? "own2yt" : "own2"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD" }} bg="#1E2236"
     hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={Math.round(worth(t))} moving={t > 0.2 && t < 1.6} c="#6BFFA6" />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
-export const Short: React.FC = () => { HOOK = ["HE BEGGED THE NEW OWNER", "IT WAS ME"]; return <Main />; };
-export const ShortFollow: React.FC = () => { HOOK = ["THE BROKE KID", "IS HIS BOSS"]; return <Main />; };
+export const Short: React.FC = () => { YT = false; HOOK = ["HE BEGGED THE NEW OWNER", "IT WAS ME"]; return <Main />; };
+export const ShortYT: React.FC = () => { YT = true; HOOK = ["HE BEGGED THE NEW OWNER", "IT WAS ME"]; return <Main />; };
+export const ShortFollow: React.FC = () => { YT = false; HOOK = ["THE BROKE KID", "IS HIS BOSS"]; return <Main />; };

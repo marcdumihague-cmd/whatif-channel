@@ -12,7 +12,7 @@ import lipsYT from "../../public/own1yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, extra, font, Layer, Grad, Dust, Bloom, Shafts, YOU, HOST, TEACHER, Look } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { TopCounter, BigWord, HookCard, Follow, Label } from "../v2/shortkit";
 import { T, Bedroom } from "../tw/sets";
 import { LawOffice } from "../me/sets";
@@ -133,7 +133,7 @@ const Door1: React.FC<ShotProps> = ({ t, t1 }) => {
         </Porch>
       </VFrame>
       <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#FFE14A" until={S(1) - 0.1} top={390} />
-      <div style={{ position: "absolute", top: 300, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 1</div>
+      {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 300, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 1</div>}
       {t >= S(1) && <BigWord t={t} at={S(1) + 0.3} text="HE WORKS FOR ME" c="#6BFFA6" top={430} size={120} />}
       {t >= S(1) && <Label t={t} at={F(1, 0.5)} y={1250} text="HER DAD · VANCE MOTORS" bg="#FFE14A" />}
     </AbsoluteFill>
@@ -254,7 +254,7 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
     </VFrame>
     <BigWord t={t} at={S(12) + 0.2} text="FIRE HIM?" c="#FF6B6B" top={330} size={120} />
     <BigWord t={t} at={F(12, 0.25)} text="SAVE HIM?" c="#6BFFA6" top={480} size={120} />
-    <Label t={t} at={F(12, 0.55)} y={1250} text={YT ? "WHICH ONE WOULD YOU PICK?" : "MOST LIKED COMMENT DECIDES"} bg="#FFE14A" />
+    {!React.useContext(LongCtx).on && <Label t={t} at={F(12, 0.55)} y={1250} text={YT ? "WHICH ONE WOULD YOU PICK?" : "MOST LIKED COMMENT DECIDES"} bg="#FFE14A" />}
     <Follow t={t} at={F(12, 0.7)} text={YT ? "Subscribe for Part 2" : "+ Follow for Part 2"} top={1430} />
   </AbsoluteFill>
 );

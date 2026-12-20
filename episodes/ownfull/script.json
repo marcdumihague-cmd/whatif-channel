@@ -1,0 +1,691 @@
+{
+ "title": "My Crush's Dad Doesn't Know I Own His Company (The Full Story)",
+ "series": "own",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ELLA": "lily",
+  "DAD": "older",
+  "ASSIST": "woman2",
+  "HOST": "woman2",
+  "UNCLE": "man"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "p4:hook",
+   "who": "DAD",
+   "text": "He's a thief! That money isn't his!",
+   "take": "episodes/ownfull/takes/p4_0.wav",
+   "speed": 1,
+   "src": [
+    4,
+    0,
+    0.0
+   ]
+  },
+  {
+   "scene": "p4:hook",
+   "who": "NARRATOR",
+   "text": "Live TV. 2 million watching. And he's sitting right next to you.",
+   "take": "episodes/ownfull/takes/p4_1.wav",
+   "speed": 1,
+   "src": [
+    4,
+    1,
+    2.876
+   ]
+  },
+  {
+   "scene": "p1:new2",
+   "who": "NARRATOR",
+   "text": "How does a 16 year old end up on live TV with her dad? 1 month ago, you were just the broke kid on her porch.",
+   "vis": [
+    1,
+    0.0
+   ]
+  },
+  {
+   "scene": "p1:porch",
+   "who": "DAD",
+   "text": "You want to date my daughter? Kid, you can't even afford her dinner.",
+   "take": "episodes/ownfull/takes/p1_0.wav",
+   "speed": 1,
+   "src": [
+    1,
+    0,
+    0.0
+   ],
+   "chapter": "PART 1 · THE SECRET"
+  },
+  {
+   "scene": "p1:porch",
+   "who": "NARRATOR",
+   "text": "He has no idea you own the company he works for.",
+   "take": "episodes/ownfull/takes/p1_1.wav",
+   "speed": 1,
+   "src": [
+    1,
+    1,
+    3.895
+   ]
+  },
+  {
+   "scene": "p1:will",
+   "who": "NARRATOR",
+   "text": "Last month, your grandpa left you everything. 4,000 workers. 2.4 billion dollars.",
+   "take": "episodes/ownfull/takes/p1_2.wav",
+   "speed": 1,
+   "src": [
+    1,
+    2,
+    6.89
+   ]
+  },
+  {
+   "scene": "p1:will",
+   "who": "NARRATOR",
+   "text": "You're 16. So nobody knows. Not even her.",
+   "take": "episodes/ownfull/takes/p1_3.wav",
+   "speed": 1,
+   "src": [
+    1,
+    3,
+    12.465
+   ]
+  },
+  {
+   "scene": "p1:porch2",
+   "who": "ELLA",
+   "text": "Dad! Be nice. He's my best friend.",
+   "take": "episodes/ownfull/takes/p1_4.wav",
+   "speed": 1,
+   "src": [
+    1,
+    4,
+    16.608
+   ]
+  },
+  {
+   "scene": "p1:porch2",
+   "who": "DAD",
+   "text": "Friend. Good. Keep it that way.",
+   "take": "episodes/ownfull/takes/p1_5.wav",
+   "speed": 1,
+   "src": [
+    1,
+    5,
+    19.489
+   ]
+  },
+  {
+   "scene": "p1:board",
+   "who": "NARRATOR",
+   "text": "Monday. Your first board meeting. You show up in a hoodie.",
+   "take": "episodes/ownfull/takes/p1_6.wav",
+   "speed": 1,
+   "src": [
+    1,
+    6,
+    22.161
+   ]
+  },
+  {
+   "scene": "p1:board",
+   "who": "ASSIST",
+   "text": "Sir, sign the layoff list. 300 names. Today.",
+   "take": "episodes/ownfull/takes/p1_7.wav",
+   "speed": 1,
+   "src": [
+    1,
+    7,
+    25.894
+   ]
+  },
+  {
+   "scene": "p1:board",
+   "who": "NARRATOR",
+   "text": "Name number 1.",
+   "take": "episodes/ownfull/takes/p1_8.wav",
+   "speed": 1,
+   "src": [
+    1,
+    8,
+    29.714
+   ]
+  },
+  {
+   "scene": "p1:call",
+   "who": "ELLA",
+   "text": "If my dad loses his job, we lose the house.",
+   "take": "episodes/ownfull/takes/p1_9.wav",
+   "speed": 1,
+   "src": [
+    1,
+    9,
+    31.307
+   ]
+  },
+  {
+   "scene": "p1:door",
+   "who": "NARRATOR",
+   "text": "Then the door opens. It's her dad. Here to beg the new owner.",
+   "take": "episodes/ownfull/takes/p1_10.wav",
+   "speed": 1,
+   "src": [
+    1,
+    10,
+    34.629
+   ]
+  },
+  {
+   "scene": "p1:door",
+   "who": "DAD",
+   "text": "Please. Whoever you are. I have a daughter.",
+   "take": "episodes/ownfull/takes/p1_11.wav",
+   "speed": 1,
+   "src": [
+    1,
+    11,
+    38.592
+   ]
+  },
+  {
+   "scene": "p1:new15",
+   "who": "NARRATOR",
+   "text": "One signature, and he's gone. So you save his job. But first, you show him who you are.",
+   "vis": [
+    1,
+    38.592
+   ]
+  },
+  {
+   "scene": "p2:hook",
+   "who": "DAD",
+   "text": "You?! The kid from my porch?!",
+   "take": "episodes/ownfull/takes/p2_0.wav",
+   "speed": 1,
+   "src": [
+    2,
+    0,
+    0.0
+   ],
+   "chapter": "PART 2 · THE DEAL"
+  },
+  {
+   "scene": "p2:hook",
+   "who": "NARRATOR",
+   "text": "Yep. The broke kid owns his company.",
+   "take": "episodes/ownfull/takes/p2_1.wav",
+   "speed": 1,
+   "src": [
+    2,
+    1,
+    2.658
+   ]
+  },
+  {
+   "scene": "p2:reveal",
+   "who": "YOU",
+   "text": "Sit down, sir. You're not fired.",
+   "take": "episodes/ownfull/takes/p2_5.wav",
+   "speed": 1,
+   "src": [
+    2,
+    5,
+    16.879
+   ]
+  },
+  {
+   "scene": "p2:reveal",
+   "who": "NARRATOR",
+   "text": "His face goes white. Then he smiles. Way too wide.",
+   "take": "episodes/ownfull/takes/p2_6.wav",
+   "speed": 1,
+   "src": [
+    2,
+    6,
+    19.352
+   ]
+  },
+  {
+   "scene": "p2:reveal",
+   "who": "DAD",
+   "text": "Anything you need. Son.",
+   "take": "episodes/ownfull/takes/p2_7.wav",
+   "speed": 1,
+   "src": [
+    2,
+    7,
+    23.393
+   ]
+  },
+  {
+   "scene": "p2:porch",
+   "who": "NARRATOR",
+   "text": "Next morning, Ella's at your door. Crying.",
+   "take": "episodes/ownfull/takes/p2_8.wav",
+   "speed": 1,
+   "src": [
+    2,
+    8,
+    25.372
+   ]
+  },
+  {
+   "scene": "p2:porch",
+   "who": "ELLA",
+   "text": "My dad says you're a billionaire. And I have to date you, or he loses his job.",
+   "take": "episodes/ownfull/takes/p2_9.wav",
+   "speed": 1,
+   "src": [
+    2,
+    9,
+    29.044
+   ]
+  },
+  {
+   "scene": "p2:porch",
+   "who": "NARRATOR",
+   "text": "He used your secret. On her.",
+   "take": "episodes/ownfull/takes/p2_10.wav",
+   "speed": 1,
+   "src": [
+    2,
+    10,
+    34.034
+   ]
+  },
+  {
+   "scene": "p2:porch",
+   "who": "ELLA",
+   "text": "Is it true? Did you buy my dad?",
+   "take": "episodes/ownfull/takes/p2_11.wav",
+   "speed": 1,
+   "src": [
+    2,
+    11,
+    36.193
+   ]
+  },
+  {
+   "scene": "p2:new25",
+   "who": "NARRATOR",
+   "text": "You never answer her. Because now you know what he is. And you're done.",
+   "vis": [
+    2,
+    36.193
+   ]
+  },
+  {
+   "scene": "p3:hook",
+   "who": "DAD",
+   "text": "Please! Not in front of my daughter!",
+   "take": "episodes/ownfull/takes/p3_0.wav",
+   "speed": 1,
+   "src": [
+    3,
+    0,
+    0.0
+   ],
+   "chapter": "PART 3 · FIRED"
+  },
+  {
+   "scene": "p3:hook",
+   "who": "NARRATOR",
+   "text": "Too late. You're firing him. In front of everyone.",
+   "take": "episodes/ownfull/takes/p3_1.wav",
+   "speed": 1,
+   "src": [
+    3,
+    1,
+    2.44
+   ]
+  },
+  {
+   "scene": "p3:office",
+   "who": "NARRATOR",
+   "text": "Monday. He struts into the office like he owns it.",
+   "take": "episodes/ownfull/takes/p3_5.wav",
+   "speed": 1,
+   "src": [
+    3,
+    5,
+    16.129
+   ]
+  },
+  {
+   "scene": "p3:office",
+   "who": "DAD",
+   "text": "My daughter's dating the owner. Nobody can touch me.",
+   "take": "episodes/ownfull/takes/p3_6.wav",
+   "speed": 1,
+   "src": [
+    3,
+    6,
+    19.663
+   ]
+  },
+  {
+   "scene": "p3:office",
+   "who": "NARRATOR",
+   "text": "He even puts his name on the corner office.",
+   "take": "episodes/ownfull/takes/p3_7.wav",
+   "speed": 1,
+   "src": [
+    3,
+    7,
+    22.966
+   ]
+  },
+  {
+   "scene": "p3:meeting",
+   "who": "NARRATOR",
+   "text": "So you call everyone in. 400 workers. And Ella.",
+   "take": "episodes/ownfull/takes/p3_8.wav",
+   "speed": 1,
+   "src": [
+    3,
+    8,
+    25.463
+   ]
+  },
+  {
+   "scene": "p3:meeting",
+   "who": "DAD",
+   "text": "Son! Tell them who's family!",
+   "take": "episodes/ownfull/takes/p3_9.wav",
+   "speed": 1,
+   "src": [
+    3,
+    9,
+    29.138
+   ]
+  },
+  {
+   "scene": "p3:meeting",
+   "who": "YOU",
+   "text": "You said I can't even afford her dinner.",
+   "take": "episodes/ownfull/takes/p3_10.wav",
+   "speed": 1,
+   "src": [
+    3,
+    10,
+    31.497
+   ]
+  },
+  {
+   "scene": "p3:meeting",
+   "who": "YOU",
+   "text": "I can. I just can't afford you. You're fired.",
+   "take": "episodes/ownfull/takes/p3_11.wav",
+   "speed": 1,
+   "src": [
+    3,
+    11,
+    33.787
+   ]
+  },
+  {
+   "scene": "p3:payoff",
+   "who": "NARRATOR",
+   "text": "Security takes his badge. His name comes off the door.",
+   "take": "episodes/ownfull/takes/p3_12.wav",
+   "speed": 1,
+   "src": [
+    3,
+    12,
+    37.438
+   ]
+  },
+  {
+   "scene": "p3:payoff",
+   "who": "DAD",
+   "text": "Ella... tell him. Please.",
+   "take": "episodes/ownfull/takes/p3_13.wav",
+   "speed": 1,
+   "src": [
+    3,
+    13,
+    40.763
+   ]
+  },
+  {
+   "scene": "p3:payoff",
+   "who": "ELLA",
+   "text": "You used me, Dad.",
+   "take": "episodes/ownfull/takes/p3_14.wav",
+   "speed": 1,
+   "src": [
+    3,
+    14,
+    42.768
+   ]
+  },
+  {
+   "scene": "p3:payoff",
+   "who": "NARRATOR",
+   "text": "He walks out with a box. Past 400 phones.",
+   "take": "episodes/ownfull/takes/p3_15.wav",
+   "speed": 1,
+   "src": [
+    3,
+    15,
+    45.131
+   ]
+  },
+  {
+   "scene": "p3:news",
+   "who": "NARRATOR",
+   "text": "That night, he's on the news.",
+   "take": "episodes/ownfull/takes/p3_16.wav",
+   "speed": 1,
+   "src": [
+    3,
+    16,
+    48.787
+   ]
+  },
+  {
+   "scene": "p3:news",
+   "who": "DAD",
+   "text": "That kid fired me. Ask him where his money really came from.",
+   "take": "episodes/ownfull/takes/p3_17.wav",
+   "speed": 1,
+   "src": [
+    3,
+    17,
+    51.08
+   ]
+  },
+  {
+   "scene": "p3:new41",
+   "who": "NARRATOR",
+   "text": "So you say yes to the TV show. Which brings us back to right now.",
+   "vis": [
+    3,
+    51.08
+   ]
+  },
+  {
+   "scene": "p4:hook",
+   "who": "DAD",
+   "text": "He's a thief! That money isn't his!",
+   "take": "episodes/ownfull/takes/p4_0.wav",
+   "speed": 1,
+   "src": [
+    4,
+    0,
+    0.0
+   ],
+   "chapter": "PART 4 · LIVE TV"
+  },
+  {
+   "scene": "p4:studio",
+   "who": "HOST",
+   "text": "So. Where does a 16-year-old get 2 billion dollars?",
+   "take": "episodes/ownfull/takes/p4_4.wav",
+   "speed": 1,
+   "src": [
+    4,
+    4,
+    15.286
+   ]
+  },
+  {
+   "scene": "p4:studio",
+   "who": "DAD",
+   "text": "Ask him. He's a broke kid in a borrowed suit.",
+   "take": "episodes/ownfull/takes/p4_5.wav",
+   "speed": 1,
+   "src": [
+    4,
+    5,
+    18.745
+   ]
+  },
+  {
+   "scene": "p4:studio",
+   "who": "YOU",
+   "text": "Sure. Can you play my video?",
+   "take": "episodes/ownfull/takes/p4_6.wav",
+   "speed": 1,
+   "src": [
+    4,
+    6,
+    21.984
+   ]
+  },
+  {
+   "scene": "p4:clip",
+   "who": "DAD",
+   "text": "Date him. Or we lose the house.",
+   "take": "episodes/ownfull/takes/p4_7.wav",
+   "speed": 1,
+   "src": [
+    4,
+    7,
+    24.103
+   ]
+  },
+  {
+   "scene": "p4:clip",
+   "who": "NARRATOR",
+   "text": "His own voice. On the big screen. In front of 2 million people.",
+   "take": "episodes/ownfull/takes/p4_8.wav",
+   "speed": 1,
+   "src": [
+    4,
+    8,
+    26.03
+   ]
+  },
+  {
+   "scene": "p4:payoff",
+   "who": "HOST",
+   "text": "You used your own daughter? For money?",
+   "take": "episodes/ownfull/takes/p4_9.wav",
+   "speed": 1,
+   "src": [
+    4,
+    9,
+    30.108
+   ]
+  },
+  {
+   "scene": "p4:payoff",
+   "who": "ELLA",
+   "text": "It's true, Dad. I recorded you.",
+   "take": "episodes/ownfull/takes/p4_10.wav",
+   "speed": 1,
+   "src": [
+    4,
+    10,
+    32.404
+   ]
+  },
+  {
+   "scene": "p4:payoff",
+   "who": "YOU",
+   "text": "You said I can't afford her. She was never for sale.",
+   "take": "episodes/ownfull/takes/p4_11.wav",
+   "speed": 1,
+   "src": [
+    4,
+    11,
+    35.727
+   ]
+  },
+  {
+   "scene": "p4:payoff",
+   "who": "NARRATOR",
+   "text": "The whole studio boos him off his own interview.",
+   "take": "episodes/ownfull/takes/p4_12.wav",
+   "speed": 1,
+   "src": [
+    4,
+    12,
+    39.112
+   ]
+  },
+  {
+   "scene": "p4:twist",
+   "who": "NARRATOR",
+   "text": "Backstage, a man in a suit is waiting for you.",
+   "take": "episodes/ownfull/takes/p4_13.wav",
+   "speed": 1,
+   "src": [
+    4,
+    13,
+    42.033
+   ]
+  },
+  {
+   "scene": "p4:twist",
+   "who": "UNCLE",
+   "text": "I'm your grandpa's son. That will is fake. The company is mine.",
+   "take": "episodes/ownfull/takes/p4_14.wav",
+   "speed": 1,
+   "src": [
+    4,
+    14,
+    44.614
+   ]
+  },
+  {
+   "scene": "p4:new54",
+   "who": "NARRATOR",
+   "text": "Fake will? The company, the money, Ella. All of it, gone? Would you fight him in court, or ask her dad for help? Tell me in the comments.",
+   "vis": [
+    4,
+    44.614
+   ]
+  },
+  {
+   "scene": "p4:new55",
+   "who": "NARRATOR",
+   "text": "Want another story like this? It's right here.",
+   "vis": [
+    4,
+    44.614
+   ],
+   "endcard": true
+  },
+  {
+   "scene": "p4:new55",
+   "who": "NARRATOR",
+   "text": "",
+   "vis": [
+    4,
+    47.614
+   ],
+   "endcard": true,
+   "take": "episodes/ownfull/takes/hold.wav",
+   "speed": 1
+  }
+ ]
+}

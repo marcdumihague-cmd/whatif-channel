@@ -11,7 +11,7 @@ import lips from "../../public/own4/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, font, Layer, Grad, Bloom, Dust, extra, HOST, TEACHER, Look } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { TopCounter, BigWord, HookCard, Follow, Label, Vote } from "../v2/shortkit";
 import { T } from "../tw/sets";
 import { ME, ELLA, DAD } from "../ow/Short";
@@ -143,7 +143,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
         </TalkShow>
       </VFrame>
       <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#FF6B6B" until={S(1) - 0.1} top={1130} />
-      <div style={{ position: "absolute", top: 1020, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 4</div>
+      {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 1020, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 4</div>}
       {t >= S(1) && <Label t={t} at={S(1) + 0.2} y={1250} text={`LIVE · ${(2 + 0.4 * ease(t, S(1), t1)).toFixed(1)} MILLION WATCHING`} bg="#FF6B6B" />}
       {t >= S(1) && <BigWord t={t} at={F(1, 0.62)} text="HER DAD" c="#FFE14A" top={420} size={140} />}
     </AbsoluteFill>
