@@ -44,7 +44,7 @@ const Hearts: React.FC<{ t: number; x: number; y: number }> = ({ t, x, y }) => (
   <g>{[0, 1, 2].map((i) => { const k = ((t * 0.8 + i / 3) % 1); return <text key={i} x={x + (i - 1) * 60 + Math.sin(t * 3 + i) * 14} y={y - k * 160} textAnchor="middle" fontSize={56} opacity={1 - k} fill="#FF4D6D">♥</text>; })}</g>
 );
 // the prom: a dark gym, string lights, a mirror ball and a banner
-const Prom: React.FC<{ t: number; children: React.ReactNode }> = ({ t, children }) => (
+export const Prom: React.FC<{ t: number; children: React.ReactNode }> = ({ t, children }) => (
   <>
     <Layer d={0.6} blur={1.6}>
       <Grad id="promW" x={-200} y={0} w={2320} h={800} from="#1A1240" to="#3A1F6A" />
