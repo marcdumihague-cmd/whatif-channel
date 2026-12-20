@@ -25,3 +25,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 | 2026-12-17 | rich1 | 18119759102272754 | https://www.instagram.com/reel/DhD2xpVPcYq/ |
 | 2026-12-18 | rent1 | 18084274910414595 | https://www.instagram.com/reel/DhGdSGpSu_f/ |
 | 2026-12-19 | fake1 | 18105433445093720 | https://www.instagram.com/reel/DhJCC7sBn1C/ |
+| 2026-12-20 | dollar | 18016218005771713 | https://www.instagram.com/reel/DhLm34-B4Ee/ |
