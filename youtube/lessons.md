@@ -609,3 +609,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   that repeats the same number (the $9,000,000 showed three times at once: HUD, tag, BigWord).
 - (misterwhatif, 2026-12-20) A prop held by a flipped Person is mirrored (the check read "000,003$"): wrap it in
   `<g transform="scale(-1 1)">`.
+- (lockedin, 2026-12-20) Vertical framing, found in dollar's stills: a car or any long prop placed at the people's feet
+  line (world y ~1000) lands under the captions at low zoom; give it its own shot at y ~885 with people behind it at
+  ~850. A prop held in a crowded close-up can vanish behind the next person's shoulder: draw the payoff prop as an
+  overlay in front, below the speaker's mouth. A scene's title card covers the top chip: show the chip 1.3 s after the
+  scene starts. Far-layer signs at world y 170-280 sit under the counter: keep them at y >= 300 and <= 560 wide.

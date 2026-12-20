@@ -1,0 +1,143 @@
+{
+ "duration": 57.573,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "TYLER",
+   "text": "Here's a dollar, broke boy. Take her to prom with that.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.12
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Prom is in 7 days. You have 1 dollar.",
+   "say": "Prom is in seven days. You have one dollar.",
+   "hit": true,
+   "start": 3.3,
+   "end": 6.059
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Bet. I'll pick you up in a convertible, Chloe.",
+   "start": 6.239,
+   "end": 8.346
+  },
+  {
+   "scene": "hook",
+   "who": "CHLOE",
+   "text": "Wait. You're serious?",
+   "start": 8.526,
+   "end": 10.928
+  },
+  {
+   "scene": "sale",
+   "who": "NARRATOR",
+   "text": "Day 1. Theo finds a garage sale. Your dollar buys an old trading card.",
+   "say": "Day one. Theo finds a garage sale. Your dollar buys an old trading card.",
+   "start": 11.228,
+   "end": 15.817
+  },
+  {
+   "scene": "sale",
+   "who": "THEO",
+   "text": "Bro. That's a first edition. That's 400 dollars.",
+   "say": "Bro. That's a first edition. That's four hundred dollars.",
+   "start": 15.997,
+   "end": 18.55
+  },
+  {
+   "scene": "fix",
+   "who": "NARRATOR",
+   "text": "Day 3. You trade it for a broken game console. And fix it.",
+   "say": "Day three. You trade it for a broken game console. And fix it.",
+   "start": 18.85,
+   "end": 22.548
+  },
+  {
+   "scene": "fix",
+   "who": "THEO",
+   "text": "You fixed that with a YouTube tutorial?",
+   "start": 22.728,
+   "end": 24.773
+  },
+  {
+   "scene": "fix",
+   "who": "NARRATOR",
+   "text": "Console for a dirt bike. Dirt bike for 3,000 dollars.",
+   "say": "Console for a dirt bike. Dirt bike for three thousand dollars.",
+   "start": 24.953,
+   "end": 28.809
+  },
+  {
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "Day 6. The convertible costs 12,000. You're 9,000 short.",
+   "say": "Day six. The convertible costs twelve thousand. You're nine thousand short.",
+   "hit": true,
+   "start": 29.109,
+   "end": 33.55
+  },
+  {
+   "scene": "lot",
+   "who": "YOU",
+   "text": "3,000 now. And I fix your other 3 cars. Free.",
+   "say": "Three thousand now. And I fix your other three cars. Free.",
+   "start": 33.73,
+   "end": 37.293
+  },
+  {
+   "scene": "lot",
+   "who": "OWNER",
+   "text": "Kid... you've got yourself a deal.",
+   "start": 37.473,
+   "end": 39.449
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "Prom night. Tyler rented a limo. You pull up in a convertible.",
+   "hit": true,
+   "start": 39.749,
+   "end": 43.606
+  },
+  {
+   "scene": "prom",
+   "who": "TYLER",
+   "text": "From one dollar? No way.",
+   "start": 43.786,
+   "end": 47.07
+  },
+  {
+   "scene": "prom",
+   "who": "CHLOE",
+   "text": "Who do you think told Theo about that garage sale?",
+   "hit": true,
+   "start": 47.25,
+   "end": 49.665
+  },
+  {
+   "scene": "prom",
+   "who": "YOU",
+   "text": "Wait. That was YOUR garage sale?",
+   "start": 49.845,
+   "end": 51.808
+  },
+  {
+   "scene": "prom",
+   "who": "CHLOE",
+   "text": "I priced that card at a dollar. Just for you.",
+   "start": 51.988,
+   "end": 55.318
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "What would you do?",
+   "start": 55.498,
+   "end": 56.373
+  }
+ ]
+}
