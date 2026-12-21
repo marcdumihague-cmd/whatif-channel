@@ -114,6 +114,11 @@ nudge in every video and caption, series parts that make people want the next on
 **lockedin DEADLINE (user, 2026-12-16): one lockedin Reel over 100,000 views by 2026-12-26, or the user deletes the
 channel.** Quality has gone down and recent Reels did badly. Do NOT use vidIQ credits (user, 2026-12-16). Plan and daily
 log: `research/100k-plan-2026-12-16.md`.
+**lockedin: ONE video at a time, quality first (user, 2026-12-20, replaces the daily Part 1s):** "stop producing so
+many videos and focus a lot on one video... start changing stuff until something works." Three Part 1s in a row stalled
+at 145-396 views (rich1, rent1, fake1). Each new lockedin video gets several days of work and visible changes in quality,
+and differs from the last in what we're testing. **Standalones never end on 2 options or "the comments decide"** (user,
+2026-12-20): end on the payoff and one short "What would you do?"; a long vote ending gives viewers time to swipe away.
 **lockedin may post series Part 1s again (user, 2026-12-16, replaces "standalones only"):** "post new Part 1's until one
 works and then keep going with that one, stop making the series that don't work." Each new premise gets a Part 1
 built on GHOST Part 1's engine (`research/ghost1-why-it-worked-2026-12-05.md`); the first one that breaks out gets Part 2,
@@ -197,6 +202,9 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   result into `youtube/playbook.md`.
 - **GHOST account: new Part 1s until one works (user, 2026-12-16):** the user gave 10 days (to 2026-12-26) to get ONE video over 100,000 views or the channel is deleted. The GHOST series ("My Crush Doesn't Know I'm Her Favorite YouTuber") is stopped after Part 11. Session 2 posts brand-new Part 1s (fresh stories a stranger understands cold, 1-2 days of work each) until one works (~20,000 views in 24 h, >=50% watch), then continues only that series; series that don't work are dropped. Log: `youtube/ghost-series.md` "New starts".
 - **misterwhatif12 daily posting PAUSED (user, 2026-12-15):** the user is posting something from another chat; session 3 makes and posts no new $100 parts until the user says so (daily scheduled task disabled).
+  **Lifted for new series (user, 2026-12-20):** the $100 series is over; session 3 may start a new series on misterwhatif12
+  whenever one stalls or doesn't work, judge it, drop it if it fails and try another: "keep making changes until something
+  works, and keep learning from it." First: "I Can See Everyone's Bank Balance" (`episodes/bank1/`).
 - **misterwhatif12 posting time (slot test, 2026-12-15):** 12:00-14:00 UTC, fallback 18:00-20:00 UTC, never 22:00-09:00 UTC (`youtube/playbook.md` F.0).
 - **NEVER SACRIFICE QUALITY (user rule, 2026-12-08), above every other rule including daily posting:** recheck every
   video against the quality gate in `youtube/playbook.md` (section E) before ANY post; if it isn't the best it can be,

@@ -1,0 +1,23 @@
+{
+ "title": "I Can See Everyone's Bank Balance. My Crush Has $3 (Part 1)",
+ "pace": {"gap": 0.12, "scene_gap": 0.22},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "LILY": "lily", "CHASE": "rich", "CDAD": "man", "LDAD": "dad"},
+ "facts": [
+  {"fact": "New misterwhatif series, Part 1 (user green light 2026-12-20: start new series until one works). Engine of own1 (638K) and GHOST Part 1 (191K): insult at 0.0 s, the secret by 4 s, a money number on screen from frame 1, the crush's own stake, two escalations in the last 20 s, 'the most liked comment decides'. A bounced check: a check written on an account without the money is returned unpaid.", "source": "research/eyes-study-own1-2026-12-17.md; research/series-bank-2026-12-20.md"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "CHASE", "text": "Move, broke boy. Lily sits with me now.", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "He has no idea you can see his bank balance. Minus 48,000.", "say": "He has no idea you can see his bank balance. Minus forty-eight thousand.", "hit": true},
+  {"scene": "power", "who": "NARRATOR", "text": "Since Monday, a number floats over every head. Real money. Your mom: 212 dollars.", "say": "Since Monday, a number floats over every head. Real money. Your mom: two hundred and twelve dollars."},
+  {"scene": "cafe", "who": "LILY", "text": "Ignore him. I can't do drama today."},
+  {"scene": "cafe", "who": "YOU", "text": "What happened?"},
+  {"scene": "cafe", "who": "LILY", "text": "My dad's selling our diner. Tonight. It's all we have."},
+  {"scene": "diner", "who": "NARRATOR", "text": "So after school, you go to the diner. And the buyer is Chase's dad.", "hit": true},
+  {"scene": "diner", "who": "CDAD", "text": "300,000 cash. Sign tonight, or I build next door and bury you.", "say": "Three hundred thousand, cash. Sign tonight, or I build next door and bury you."},
+  {"scene": "diner", "who": "NARRATOR", "text": "But over his head: minus 2 million. That check will bounce.", "say": "But over his head: minus two million. That check will bounce.", "hit": true},
+  {"scene": "sign", "who": "LDAD", "text": "Where do I sign?"},
+  {"scene": "sign", "who": "CHASE", "text": "Dad, that's the broke boy. Get him out."},
+  {"scene": "sign", "who": "NARRATOR", "text": "Then you see the old man in the corner. Over his head: 9 million.", "say": "Then you see the old man in the corner. Over his head: nine million.", "hit": true},
+  {"scene": "end", "who": "NARRATOR", "text": "Expose them, or ask the millionaire for help? The most liked comment decides what happens next."}
+ ]
+}

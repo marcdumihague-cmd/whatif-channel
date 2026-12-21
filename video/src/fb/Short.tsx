@@ -44,13 +44,13 @@ const Hearts: React.FC<{ t: number; x: number; y: number }> = ({ t, x, y }) => (
   <g>{[0, 1, 2].map((i) => { const k = ((t * 0.8 + i / 3) % 1); return <text key={i} x={x + (i - 1) * 60 + Math.sin(t * 3 + i) * 14} y={y - k * 160} textAnchor="middle" fontSize={56} opacity={1 - k} fill="#FF4D6D">♥</text>; })}</g>
 );
 // the prom: a dark gym, string lights, a mirror ball and a banner
-const Prom: React.FC<{ t: number; children: React.ReactNode }> = ({ t, children }) => (
+export const Prom: React.FC<{ t: number; children: React.ReactNode; banner?: boolean }> = ({ t, children, banner = true }) => (
   <>
     <Layer d={0.6} blur={1.6}>
       <Grad id="promW" x={-200} y={0} w={2320} h={800} from="#1A1240" to="#3A1F6A" />
       {Array.from({ length: 24 }, (_, i) => { const x = -150 + i * 95, y = 330 + 40 * Math.sin(i * 0.9); return <g key={i}><circle cx={x} cy={y} r={9} fill={["#FFD24A", "#FF7AB6", "#7FD8FF"][i % 3]} opacity={0.6 + 0.4 * Math.sin(t * 5 + i)} /><Bloom x={x} y={y} r={60} color="#FFE6A8" o={0.25} /></g>; })}
-      <rect x={680} y={170} width={560} height={100} rx={14} fill="#FF4D9A" stroke="#0B0E1A" strokeWidth={6} />
-      <text x={960} y={242} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={66} fill="#FFFFFF">PROM NIGHT</text>
+      {banner && <><rect x={680} y={170} width={560} height={100} rx={14} fill="#FF4D9A" stroke="#0B0E1A" strokeWidth={6} />
+      <text x={960} y={242} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={66} fill="#FFFFFF">PROM NIGHT</text></>}
       <circle cx={1250} cy={120} r={50} fill="#C9D2E8" stroke="#0B0E1A" strokeWidth={4} />
       {Array.from({ length: 6 }, (_, i) => <line key={i} x1={1250 + 50 * Math.cos(t + i)} y1={78} x2={1250 + 50 * Math.cos(t + i)} y2={162} stroke="#8A93AA" strokeWidth={3} />)}
       <Bloom x={1250} y={120} r={420} color="#B48CFF" o={0.3 + 0.08 * Math.sin(t * 4)} />

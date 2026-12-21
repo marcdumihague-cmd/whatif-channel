@@ -42,3 +42,8 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-15 | hundred11 | 18127508041908146 | https://www.instagram.com/reel/Dg9-zj8i3-K/ |
 | 2026-12-15 | hundred11 stats @3 h | 928 views / 667 reach / 19.9 s (49%) / 9 likes / 0 viewer comments / 3 saves / 0 shares; vote so far A 2 likes / B 0; followers 25 |
 | 2026-12-16 | hundred11 stats @12 h | 1,409 views / 1,083 reach / 20.3 s (50%) / 15 likes / 0 viewer comments / 3 saves / 1 share; vote A 5 likes / B 0; followers 25 |
+| 2026-12-20 | bank1 | 17936789868164850 | https://www.instagram.com/reel/DhK3LPIIcQ1/ |
+| 2026-12-20 | bank1 posted 12:05 UTC (new series Part 1, "I Can See Everyone's Bank Balance"); vote comments A 18072781427647907 / B 17960388504344972, each posted once | judge vs $100 later parts (400-2,900 views) at 3 h and 24 h |
+| 2026-12-20 | bank1 @1 h | 1,366 views / 778 reach / 20.7 s of 47.2 s (44%) / 23 likes / 1 save / 0 shares; 2 viewer comments (both answered); vote A 1 / B 1 (+ "A then B", "B then A") |
+| 2026-12-20 | bank1 stats @3 h | 1,971 views / 1,462 reach / 22.9 s of 47.2 s (49%) / 31 likes / 1 save / 0 shares / 2 viewer comments (answered); vote A 2 / B 1 (+ "A then B" 4 likes); followers 25 (no new). 2nd-best 3 h on the account (hundred6 2,221); slowing (+166 in hour 3) |
+| 2026-12-21 | bank1 stats @12 h | 2,117 views / 1,569 reach / 22.9 s (49%) / 33 likes / 3 saves / 0 shares / no new comments; vote A 2 / B 1 (+ "A then B" 4); followers 24. Nearly flat since 3 h (+146) |

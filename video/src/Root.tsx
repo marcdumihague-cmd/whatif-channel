@@ -81,6 +81,7 @@ import { Short as PencilShort, DURATION as PENCIL_DURATION } from "./pc/Short";
 import { Short as Rich1Short, DURATION as RICH1_DURATION } from "./wn/Short";
 import { Short as Rent1Short, DURATION as RENT1_DURATION } from "./rn/Short";
 import { Short as Fake1Short, DURATION as FAKE1_DURATION } from "./fb/Short";
+import { Short as DollarShort, DURATION as DOLLAR_DURATION } from "./dl/Short";
 import { Short as Mall1Short, DURATION as ML_DURATION, Avatar as LockedAvatar } from "./ml/Short";
 import { Short as Hundred2Short, DURATION as H2_DURATION } from "./h2/Short";
 import { Short as Hundred3Short, DURATION as H3_DURATION } from "./h3/Short";
@@ -93,6 +94,7 @@ import { Short as Hundred9Short, DURATION as H9_DURATION } from "./h9/Short";
 import { Short as Hundred10Short, DURATION as H10_DURATION } from "./h10/Short";
 import { Short as Hundred11Short, DURATION as H11_DURATION } from "./h11/Short";
 import { Short as Hundred12Short, DURATION as H12_DURATION } from "./h12/Short";
+import { Short as Bank1Short, ShortYT as Bank1YTShort, DURATION as BK1_DURATION, YT_DURATION as BK1YT_DURATION } from "./bk/Short";
 import { Long as HundredFull, DURATION as HF_DURATION } from "./hf/Long";
 import { Thumb as HundredFullThumb } from "./hf/Thumb";
 import timeline from "../public/test-scene/timeline.json";
@@ -222,6 +224,7 @@ export const Root = () => (
     <Composition id="Prom" component={PromShort} durationInFrames={Math.ceil(PROM_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Rent1" component={Rent1Short} durationInFrames={Math.ceil(RENT1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Fake1" component={Fake1Short} durationInFrames={Math.ceil(FAKE1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Dollar" component={DollarShort} durationInFrames={Math.ceil(DOLLAR_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Rich1" component={Rich1Short} durationInFrames={Math.ceil(RICH1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Pencil" component={PencilShort} durationInFrames={Math.ceil(PENCIL_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Mall1" component={Mall1Short} durationInFrames={Math.ceil(ML_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
@@ -236,6 +239,8 @@ export const Root = () => (
     <Composition id="Hundred10" component={Hundred10Short} durationInFrames={Math.ceil(H10_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred11" component={Hundred11Short} durationInFrames={Math.ceil(H11_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hundred12" component={Hundred12Short} durationInFrames={Math.ceil(H12_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Bank1" component={Bank1Short} durationInFrames={Math.ceil(BK1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Bank1YT" component={Bank1YTShort} durationInFrames={Math.round(BK1YT_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="HundredFull" component={HundredFull} durationInFrames={Math.round(HF_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Still id="HundredFullThumb" component={HundredFullThumb} width={1280} height={720} />
     <Still id="LockedAvatar" component={LockedAvatar} width={1080} height={1080} />
