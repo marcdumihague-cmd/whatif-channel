@@ -25,7 +25,6 @@ export const Restaurant: React.FC<SetProps> = ({ t, children, fg, far }) => (
         {Array.from({ length: 6 }, (_, k) => <rect key={k} x={x + 30 + k * 70} y={330 - (k % 3) * 50} width={46} height={184 + (k % 3) * 50} fill="#16204A" />)}
         {Array.from({ length: 12 }, (_, k) => <rect key={k} x={x + 40 + (k % 6) * 70} y={360 + Math.floor(k / 6) * 60 - (k % 3) * 30} width={10} height={12} fill="#FFD98A" opacity={0.5 + 0.5 * Math.sin(t * 2 + k)} />)}</g>)}
       {[340, 900, 1460].map((x) => <g key={x}><rect x={x + 220} y={200} width={20} height={44} rx={6} fill="#C9A24A" /><Bloom x={x + 230} y={200} r={110} color="#FFC46A" o={0.45} /></g>)}
-      <g transform="translate(960 64)"><rect x={-240} y={-40} width={480} height={80} rx={12} fill="#1A1210" stroke="#E8C46A" strokeWidth={5} /><T x={0} y={14} s={44} w={900} c="#E8C46A" ls={6}>LE GRAND</T></g>
       {far}
     </Layer>
     <Layer>

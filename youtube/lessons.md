@@ -621,3 +621,9 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   (own1-3 trials moved +0.1-2% after day 2), so judge trials at 48 h and follower posts at 3-4 days. NEW: the own
   series' trial reach halves every part (790K -> 146K -> 81K -> ~40K at 24 h) while avg watch rises (31 -> 38 s) and
   likes/reach stays 5.4-7.3%: a later part keeps followers but can't bring reach; reach must come from new Part 1s.
+- 2026-12-21 (misterwhatif): `scripts/render.sh <name> <OtherComp>` silently reuses `out/<name>-chunks` from the first
+  comp (the `.done` files), so the YouTube cut came out as a copy of the IG cut. For a second cut, copy the unchanged
+  chunks into a new dir and re-render only the chunk that differs (the end card): 1 minute instead of 9.
+- 2026-12-21 (misterwhatif): removing a cut to slow the pace can break the staging it carried: tip1's bank shot
+  without its "Tyler walks in" cut left Tyler half off-frame or covering his dad's face. Before dropping a cut, render
+  a still of the shot's last second; keep the cuts that bring a new person in.

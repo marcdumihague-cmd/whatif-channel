@@ -86,7 +86,7 @@ const Check: React.FC<ShotProps> = ({ t }) => {
 };
 // 3-5: Mia shows you Tyler's text; "you make 2 dollars an hour"
 const Mia: React.FC<ShotProps> = ({ t, t1 }) => {
-  const cam = cuts(t, [[0, C(1040, 560, 1.9), C(1040, 550, 2.0)], [F(3, 0.5), C(920, 560, 1.6), C(920, 550, 1.7)], [S(4) - 0.1, C(900, 560, 1.75), C(900, 550, 1.85)], [S(5) - 0.1, C(1040, 530, 2.3), C(1040, 520, 2.45)]], t1);
+  const cam = cuts(t, [[0, C(1040, 560, 1.9), C(1040, 550, 2.0)], [S(4) - 0.1, C(900, 560, 1.75), C(900, 550, 1.85)]], t1);
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam} tint="#FFB46A" tintO={0.15}>
@@ -151,7 +151,7 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => {
   const yt = React.useContext(YT);
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cuts(t, [[0, C(960, 560, 1.5), C(960, 550, 1.62)], [F(11, 0.5), C(990, 540, 1.62), C(990, 530, 1.72)]], t1)}>
+      <VFrame t={t} cam={cuts(t, [[0, C(960, 560, 1.5), C(960, 550, 1.62)]], t1)}>
         <BankLobby t={t} alarm={1}>
           <Person x={1180} y={985} look={TDAD} mood="worried" t={t} p={pose("phone", { turn: -0.3 })} flip lookX={0.4} seed={7} />
           <Person x={800} y={985} look={WAITER} mood="determined" t={t} p={pose("holdUp", { turn: 0.3 * Math.sin(t * 1.5), aR: 120 })} lookX={0.6 * Math.sin(t * 1.5)} {...say(t, "YOU")} seed={1} hold={<g transform="translate(10 -46)"><CheckProp s={0.9} /></g>} />

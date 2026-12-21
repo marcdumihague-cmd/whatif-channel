@@ -32,3 +32,13 @@ he picked. Neither wins Mia or ends the bet.
 Title: `A Stranger Tipped Me $1,000,000` (31 chars; MSA's 24.5M title shape "Someone Gave Me A 1 Million Dollar Tip",
 the searched phrase first; no "(Part 1)", the same test as bank1 on YouTube).
 Description: "He tipped me 1 penny. The old man at table 9 tipped me $1,000,000. Which one would you pick? 👇 #shorts #animation #crush"
+
+## Posted
+Instagram misterwhatif12, 2026-12-21 12:48 UTC (12:00-14:00 slot): media 18098944064672232,
+https://www.instagram.com/reel/DhNhGFJBIlP/. Vote comments A 18367032124216675, B 18039144893854100 (once each).
+
+## Eyes check (final file)
+40.0 s, 18 shots, 25.5 cuts/min (above own1's 18-21; 3 cuts removed from 30; the rest carry new people or the
+check reveals), median shot 1.67 s, 22% of shots 4-8 s, 1 cut in the first 3 s, 183 wpm while talking, speech 93%
+of runtime, first word at 0.0 s, text on screen 99%, -19.7 LUFS. Last 10 s: the twist insert, the dad's close-up, the
+end card with the alarm lights (not static).
