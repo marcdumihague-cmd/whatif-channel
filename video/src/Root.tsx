@@ -58,6 +58,7 @@ import { Short as Own2, ShortFollow as Own2Follow, ShortYT as Own2YT, DURATION a
 import { Short as Car1, DURATION as CAR1_DURATION } from "./cr1/Short";
 import { Short as Hotel1, DURATION as HOTEL1_DURATION } from "./ht1/Short";
 import { Short as Own4, ShortFollow as Own4Follow, DURATION as OWN4_DURATION } from "./o4/Short";
+import { Short as Own5, ShortFollow as Own5Follow, DURATION as OWN5_DURATION } from "./o5/Short";
 import { Short as Own3, ShortFollow as Own3Follow, ShortB as Own3B, ShortC as Own3C, DURATION as OWN3_DURATION } from "./o3/Short";
 import { Short as Ghost8, DURATION as GH8_DURATION, ShortYT as Ghost8YT, ShortTrial as Ghost8Trial, ShortFollow as Ghost8Follow, DURATION_YT as GH8Y_DURATION } from "./g8/Short";
 import { Short as Ghost7, DURATION as GH7_DURATION, ShortYT as Ghost7YT, ShortTrial as Ghost7Trial, ShortFollow as Ghost7Follow, DURATION_YT as GH7Y_DURATION } from "./g7/Short";
@@ -198,6 +199,8 @@ export const Root = () => (
     <Composition id="Hotel1" component={Hotel1} durationInFrames={Math.ceil(HOTEL1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own4" component={Own4} durationInFrames={Math.ceil(OWN4_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own4Follow" component={Own4Follow} durationInFrames={Math.ceil(OWN4_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Own5" component={Own5} durationInFrames={Math.ceil(OWN5_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Own5Follow" component={Own5Follow} durationInFrames={Math.ceil(OWN5_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3Follow" component={Own3Follow} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3" component={Own3} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3B" component={Own3B} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
