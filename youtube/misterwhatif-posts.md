@@ -49,3 +49,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-21 | bank1 stats @12 h | 2,117 views / 1,569 reach / 22.9 s (49%) / 33 likes / 3 saves / 0 shares / no new comments; vote A 2 / B 1 (+ "A then B" 4); followers 24. Nearly flat since 3 h (+146) |
 | 2026-12-21 | bank1 stats @24 h (verdict) | 2,136 views / 1,578 reach / 22.9 s (49%) / 33 likes / 3 saves / 0 shares; vote A 2 / B 1; followers 24. Flat (+19 in 12 h), inside the $100 range: DROPPED. Next: tip1 (research/series-tip-2026-12-21.md) |
 | 2026-12-21 | tip1 | 18098944064672232 | https://www.instagram.com/reel/DhNhGFJBIlP/ |
+| 2026-12-21 | tip1 stats @1 h | 1,684 views / 132 reach (lags) / 20.0 s of 40.0 s (50%) / 24 likes / 1 save / 0 shares / 3 viewer comments (answered); vote A 3 likes + 2 comments, B 1 comment; followers 24. Best first hour since the $100 series (bank1 1,366): slow first 30 min (92), then a burst |
