@@ -632,3 +632,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   ("I can see everyone's bank balance") 1,971 / 49% / 1 save / +0. tip1 also cut the setup line and ran 40 s vs 47 s,
   so it's not only the premise. Its first 30 min were slower (92 views vs a fast bank1 start): don't judge before 1 h.
   Small samples (2-4K); confirm at 24 h before turning it into a rule.
+- 2026-12-21 (lockedin): across all 15 lockedin reels, 0 of 4 reels over 50 s got past Instagram's first batch
+  (rich1 54 s, rent1 51 s, fake1 54 s, dollar 58 s: 145-396 views, watch 28-46%), against 5 of 9 reels at 29-39 s
+  (1,693-2,162 at 2 h, watch 51-60%). dollar had the most polish of any lockedin reel and still stalled at 184, so
+  polish alone doesn't move the first batch. The 45-60 s story rule (2026-12-16) is under test: next reel keeps a real
+  story but in ~40 s (`research/100k-plan-2026-12-16.md`).
