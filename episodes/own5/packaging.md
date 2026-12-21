@@ -35,3 +35,4 @@ Option comments (pin both): "A: have her dad arrested, right now 🚔" / "B: get
 ## Posted
 - Trial 2026-12-21 06:48 UTC (TRIAL=MANUAL), media 18139823036505819, https://www.instagram.com/reel/DhM4DsUPBH8/
 - Follower cut rendered (55.5 s), first/last frames checked; post ~19:30 UTC.
+- Followers 2026-12-21 19:30 UTC, media 18099443402703539, https://www.instagram.com/reel/DhOPGLFhWl-/
