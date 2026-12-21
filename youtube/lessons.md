@@ -617,3 +617,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - (misterwhatif, 2026-12-20) A brand-new Part 1 (bank1, cold premise, own1 engine) beat every $100 part from 7 on at 3 h
   (1,971 views / 49% watch vs 240-1,692) with no backstory, matching the series' peak (hundred6 2,221). Confirms the
   cold-stranger rule on this account. Still 0 shares and 0 new follows: the views don't convert yet.
+- 2026-12-21 (ghost, settled re-read, `research/settled-stats-ghost-2026-12-19.md`): NEW: a trial is done at ~48 h
+  (own1-3 trials moved +0.1-2% after day 2), so judge trials at 48 h and follower posts at 3-4 days. NEW: the own
+  series' trial reach halves every part (790K -> 146K -> 81K -> ~40K at 24 h) while avg watch rises (31 -> 38 s) and
+  likes/reach stays 5.4-7.3%: a later part keeps followers but can't bring reach; reach must come from new Part 1s.

@@ -79,3 +79,24 @@ Rules for the next parts: (a) the recap is at most 2 short lines (~5 s), told ov
 the thing), never a narrator block over still pictures; (b) the end: options appear on screen under the last
 payoff image, the spoken vote line at most ~2.5 s ("A or B? Comments."); (c) frame 1 of any part shows a situation
 a stranger understands with no "Part N" knowledge.
+
+## Re-read 2026-12-21 (posts 3-5 days old)
+
+| Post | 12-19 reading | 12-21 (settled) | likes/reach | avg watch |
+|---|---|---|---|---|
+| own1-trial (12-17) | 774,095 | 790,100 | 7.3% | 31.2 s |
+| own1-final (12-17) | 206K | 213,826 | 4.7% | 23.9 s |
+| own2-trial (12-18) | 145,518 | 146,018 | 6.9% | 29.6 s |
+| own2-final (12-18) | 37,789 | **48,286** (+28%) | 6.0% | 25.8 s |
+| own3-trial (12-19) | 79,828 (2 d) | 81,343 | 5.4% | 36.2 s |
+| own3-final (12-19) | 9,940 (3 h) | 33,556 | 5.8% | 30.4 s |
+| own4-trial (12-20) | | 37,856 at 24 h | 6.4% | 38.1 s (72%) |
+| ghost12-final (12-18) | 27,050 | 32,785 | 2.3% | 20.2 s |
+
+New findings:
+1. **Trials are done at ~48 h; follower posts are not.** Trials moved +0.1-2% after day 2; own2's follower post grew
+   28% from day 2 to day 3 and own3's tripled after its 3 h reading. Judge a trial at 48 h, a follower post at 3-4 days.
+2. **The own series' trial reach halves every part while its quality goes up.** Trials: 790K -> 146K -> 81K -> ~40K
+   (Part 4 at 24 h), but avg watch climbs 31 -> 30 -> 36 -> 38 s and likes/reach stays 5.4-7.3%. Instagram shows each
+   new part to fewer strangers (they need the earlier parts) even though the people who see it like it more. A series
+   part is a follower-keeper, not a reach engine: the reach has to come from new Part 1s (own1 790K was a Part 1).
