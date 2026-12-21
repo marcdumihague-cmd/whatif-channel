@@ -627,3 +627,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-21 (misterwhatif): removing a cut to slow the pace can break the staging it carried: tip1's bank shot
   without its "Tyler walks in" cut left Tyler half off-frame or covering his dad's face. Before dropping a cut, render
   a still of the shot's last second; keep the cuts that bring a new person in.
+- 2026-12-21 (misterwhatif): a grounded money event beat a superpower premise on the same account in the same slot:
+  tip1 ("a stranger tipped me $1,000,000") had 3,607 views / 54% watch / 10 saves / +4 followers at 3 h vs bank1
+  ("I can see everyone's bank balance") 1,971 / 49% / 1 save / +0. tip1 also cut the setup line and ran 40 s vs 47 s,
+  so it's not only the premise. Its first 30 min were slower (92 views vs a fast bank1 start): don't judge before 1 h.
+  Small samples (2-4K); confirm at 24 h before turning it into a rule.
