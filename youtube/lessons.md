@@ -642,3 +642,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   premises: a believable money event a viewer can picture happening to them beats a power; keep Part 1s near 40 s.
   Vote comments with a reason ("A because the old man said tell no one", 6 likes) beat the bare A/B count: read them
   for what the audience wants in Part 2.
+- 2026-12-22 (ghost, settled re-read): the own series' trial decline stopped halving at Part 4-5 (790K -> 146K -> 81K ->
+  38K -> 35K at 24 h): a long series settles on a floor of the viewers already following the story (~35-40K here)
+  while watch keeps rising (72% on Part 5). Refines 2026-12-21: later parts don't shrink forever; they plateau.
