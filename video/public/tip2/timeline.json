@@ -1,0 +1,102 @@
+{
+ "duration": 38.649,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Cash it. All 1 million.",
+   "say": "Cash it. All one million!",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.731
+  },
+  {
+   "scene": "hook",
+   "who": "TDAD",
+   "text": "Over my dead body, waiter boy.",
+   "start": 1.851,
+   "end": 4.255
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Last night, an old man tipped you 1 million dollars. Tyler's grandpa. He owns this bank.",
+   "say": "Last night, an old man tipped you one million dollars. Tyler's grandpa. He owns this bank.",
+   "start": 4.375,
+   "end": 9.98
+  },
+  {
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Then the bank phone rings.",
+   "start": 10.2,
+   "end": 11.789
+  },
+  {
+   "scene": "call",
+   "who": "WALTER",
+   "text": "Pay the boy. Every cent.",
+   "hit": true,
+   "start": 11.909,
+   "end": 13.726
+  },
+  {
+   "scene": "call",
+   "who": "TDAD",
+   "text": "Yes... Dad.",
+   "start": 13.846,
+   "end": 15.161
+  },
+  {
+   "scene": "pay",
+   "who": "NARRATOR",
+   "text": "So he counts it out. In front of everyone.",
+   "start": 15.381,
+   "end": 17.929
+  },
+  {
+   "scene": "pay",
+   "who": "YOU",
+   "text": "Here's your tip, rich boy.",
+   "hit": true,
+   "start": 18.049,
+   "end": 19.578
+  },
+  {
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "Next morning, the whole school knows.",
+   "start": 19.798,
+   "end": 22.5
+  },
+  {
+   "scene": "school",
+   "who": "MIA",
+   "text": "You're rich? Like, actually rich?",
+   "start": 22.62,
+   "end": 26.258
+  },
+  {
+   "scene": "school",
+   "who": "TYLER",
+   "text": "Enjoy it. You won't keep it.",
+   "start": 26.378,
+   "end": 28.425
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then every phone buzzes. Walter Price is missing. And the last person who saw him... is you.",
+   "hit": true,
+   "start": 28.645,
+   "end": 33.88
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Hide the money, or find the old man? You decide.",
+   "start": 34.1,
+   "end": 37.449
+  }
+ ]
+}
