@@ -20,8 +20,8 @@ const TL = timeline as Timeline;
 const { S, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
 
-const JUDGE: Look = { ...TEACHER, top: "#15161F", outfit: "blouse", under: "#F2F4F8", hairStyle: "bob", hair: "#3A2A24", glasses: true };
-const UNCLE: Look = { ...HOST, skin: "#E2B08F", hair: "#B8BCC6", hairStyle: "slick", top: "#24242C", under: "#8E1F2A", tall: 1.14, glasses: true };
+export const JUDGE: Look = { ...TEACHER, top: "#15161F", outfit: "blouse", under: "#F2F4F8", hairStyle: "bob", hair: "#3A2A24", glasses: true };
+export const UNCLE: Look = { ...HOST, skin: "#E2B08F", hair: "#B8BCC6", hairStyle: "slick", top: "#24242C", under: "#8E1F2A", tall: 1.14, glasses: true };
 const hex = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
 const mixC = (a: string, b: string, k: number) => "#" + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - v) * Math.max(0, Math.min(1, k))).toString(16).padStart(2, "0")).join("");
 const paleU = (k: number): Look => ({ ...UNCLE, skin: mixC(UNCLE.skin, "#DCDCCB", k) });
