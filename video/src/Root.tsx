@@ -61,6 +61,7 @@ import { Short as Own4, ShortFollow as Own4Follow, DURATION as OWN4_DURATION } f
 import { Short as Own5, ShortFollow as Own5Follow, DURATION as OWN5_DURATION } from "./o5/Short";
 import { Short as Own6, ShortFollow as Own6Follow, DURATION as OWN6_DURATION } from "./o6/Short";
 import { Short as Lotto1, DURATION as LOTTO1_DURATION } from "./lt/Short";
+import { Short as Lotto, DURATION as LOTTO_DURATION } from "./ls/Short";
 import { Short as Own3, ShortFollow as Own3Follow, ShortB as Own3B, ShortC as Own3C, DURATION as OWN3_DURATION } from "./o3/Short";
 import { Short as Ghost8, DURATION as GH8_DURATION, ShortYT as Ghost8YT, ShortTrial as Ghost8Trial, ShortFollow as Ghost8Follow, DURATION_YT as GH8Y_DURATION } from "./g8/Short";
 import { Short as Ghost7, DURATION as GH7_DURATION, ShortYT as Ghost7YT, ShortTrial as Ghost7Trial, ShortFollow as Ghost7Follow, DURATION_YT as GH7Y_DURATION } from "./g7/Short";
@@ -207,6 +208,7 @@ export const Root = () => (
     <Composition id="Own6" component={Own6} durationInFrames={Math.ceil(OWN6_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own6Follow" component={Own6Follow} durationInFrames={Math.ceil(OWN6_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Lotto1" component={Lotto1} durationInFrames={Math.ceil(LOTTO1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Lotto" component={Lotto} durationInFrames={Math.ceil(LOTTO_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3Follow" component={Own3Follow} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3" component={Own3} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3B" component={Own3B} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />

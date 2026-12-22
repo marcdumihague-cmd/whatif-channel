@@ -17,12 +17,12 @@ const TL = timeline as Timeline;
 const { S, F, say } = lines(TL, lips);
 export const DURATION = TL.duration;
 
-const ME: Look = { ...YOU, outfit: "apron", top: "#C8343F", under: "#2E3F73" };
-const MIA: Look = { ...YOU, skin: "#F1C6A8", hair: "#E0A33A", hairStyle: "pony", top: "#FF7FB0", outfit: "jacket", under: "#FFFFFF", lashes: true, iris: "#4E7A4A", pants: "#3A3F5C" };
-const CHAD: Look = { ...THEO, skin: "#E9B694", hair: "#C9A24A", hairStyle: "slick", top: "#F2F4F8", outfit: "jacket", under: "#1B1E2B", glasses: false, tall: 1.1, pants: "#2A2F45" };
+export const ME: Look = { ...YOU, outfit: "apron", top: "#C8343F", under: "#2E3F73" };
+export const MIA: Look = { ...YOU, skin: "#F1C6A8", hair: "#E0A33A", hairStyle: "pony", top: "#FF7FB0", outfit: "jacket", under: "#FFFFFF", lashes: true, iris: "#4E7A4A", pants: "#3A3F5C" };
+export const CHAD: Look = { ...THEO, skin: "#E9B694", hair: "#C9A24A", hairStyle: "slick", top: "#F2F4F8", outfit: "jacket", under: "#1B1E2B", glasses: false, tall: 1.1, pants: "#2A2F45" };
 const NUMS = [7, 14, 22, 31, 45, 9];
 
-const TICKET = <g transform="rotate(-10)"><rect x={-40} y={-24} width={80} height={48} rx={4} fill="#FFE9F2" stroke="#0B0E1A" strokeWidth={3} /><rect x={-40} y={-24} width={80} height={12} fill="#FF5CA8" />{[0, 1, 2].map((i) => <rect key={i} x={-30} y={-4 + i * 8} width={60} height={4} fill="#8A8FA3" />)}</g>;
+export const TICKET = <g transform="rotate(-10)"><rect x={-40} y={-24} width={80} height={48} rx={4} fill="#FFE9F2" stroke="#0B0E1A" strokeWidth={3} /><rect x={-40} y={-24} width={80} height={12} fill="#FF5CA8" />{[0, 1, 2].map((i) => <rect key={i} x={-30} y={-4 + i * 8} width={60} height={4} fill="#8A8FA3" />)}</g>;
 // the tip jar on the counter; ticket = 0 (empty) .. 1 (in the jar)
 const Jar: React.FC<{ ticket: number; glow?: number }> = ({ ticket, glow = 0 }) => (
   <g transform="translate(110 0)">
@@ -34,7 +34,7 @@ const Jar: React.FC<{ ticket: number; glow?: number }> = ({ ticket, glow = 0 }) 
   </g>
 );
 // the TV on the wall: lottery balls, or the news line
-const TV: React.FC<{ t: number; mode: "balls" | "news" | "off" }> = ({ t, mode }) => mode === "off" ? null : (
+const TV: React.FC<{ t: number; mode: "balls" | "news" | "off" | "cam" }> = ({ t, mode }) => mode === "off" ? null : mode === "cam" ? <Cam t={t} /> : (
   <g transform="translate(960 250)">
     <rect x={-190} y={-110} width={380} height={220} rx={14} fill="#11131E" />
     <rect x={-176} y={-96} width={352} height={192} rx={6} fill={mode === "balls" ? "#2A3A8A" : "#8A1F2A"} />
@@ -54,8 +54,23 @@ const TV: React.FC<{ t: number; mode: "balls" | "news" | "off" }> = ({ t, mode }
     )}
   </g>
 );
+// the security camera replay: grey screen, REC, a pink figure flicking a ticket into the jar (loops)
+const Cam: React.FC<{ t: number }> = ({ t }) => {
+  const k = (t * 0.8) % 1;
+  return (
+    <g transform="translate(960 250)">
+      <rect x={-190} y={-110} width={380} height={220} rx={14} fill="#11131E" />
+      <rect x={-176} y={-96} width={352} height={192} rx={6} fill="#5E6A62" />
+      <text x={-160} y={-66} fontFamily={font} fontWeight={900} fontSize={22} fill="#FFFFFF">CAM 1 · FRI 9:14 PM</text>
+      <circle cx={150} cy={-74} r={9} fill="#FF4A4A" opacity={Math.sin(t * 8) > 0 ? 1 : 0.2} /><text x={136} y={-66} textAnchor="end" fontFamily={font} fontWeight={900} fontSize={20} fill="#FF4A4A">REC</text>
+      <rect x={-150} y={30} width={170} height={56} fill="#8A6A4A" /><rect x={-40} y={0} width={26} height={30} rx={4} fill="#BFE6F5" opacity={0.7} />
+      <g transform="translate(80 -20)"><circle r={16} fill="#E0A33A" /><rect x={-16} y={14} width={32} height={60} rx={8} fill="#FF7FB0" /><line x1={-14} y1={30} x2={-44} y2={20} stroke="#FF7FB0" strokeWidth={10} strokeLinecap="round" /></g>
+      <rect x={-50 + 30 * (1 - k)} y={-10 + 22 * k} width={16} height={10} fill="#FFE9F2" transform={`rotate(${-20 + 40 * k})`} />
+    </g>
+  );
+};
 // the store: shelves, the sign, the TV, the counter (you behind it, the jar on it)
-const Mart: React.FC<{ t: number; tv?: "balls" | "news" | "off"; jar?: number; glow?: number; behind?: React.ReactNode; children?: React.ReactNode }> = ({ t, tv = "off", jar = 0, glow = 0, behind, children }) => (
+export const Mart: React.FC<{ t: number; tv?: "balls" | "news" | "off" | "cam"; jar?: number; glow?: number; behind?: React.ReactNode; children?: React.ReactNode }> = ({ t, tv = "off", jar = 0, glow = 0, behind, children }) => (
   <>
     <Layer d={0.55} blur={2}>
       <Grad id="martW" x={-200} y={0} w={2320} h={1000} from="#2E3A58" to="#465A80" />
