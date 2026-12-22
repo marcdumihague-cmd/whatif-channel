@@ -637,3 +637,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   (1,693-2,162 at 2 h, watch 51-60%). dollar had the most polish of any lockedin reel and still stalled at 184, so
   polish alone doesn't move the first batch. The 45-60 s story rule (2026-12-16) is under test: next reel keeps a real
   story but in ~40 s (`research/100k-plan-2026-12-16.md`).
+- 2026-12-22 (ghost, settled re-read): the own series' trial decline stopped halving at Part 4-5 (790K -> 146K -> 81K ->
+  38K -> 35K at 24 h): a long series settles on a floor of the viewers already following the story (~35-40K here)
+  while watch keeps rising (72% on Part 5). Refines 2026-12-21: later parts don't shrink forever; they plateau.

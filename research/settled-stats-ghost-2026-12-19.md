@@ -100,3 +100,23 @@ New findings:
    (Part 4 at 24 h), but avg watch climbs 31 -> 30 -> 36 -> 38 s and likes/reach stays 5.4-7.3%. Instagram shows each
    new part to fewer strangers (they need the earlier parts) even though the people who see it like it more. A series
    part is a follower-keeper, not a reach engine: the reach has to come from new Part 1s (own1 790K was a Part 1).
+
+## Re-read 2026-12-22
+
+| Post | earlier | 12-22 | likes/reach | avg watch |
+|---|---|---|---|---|
+| own1-trial (12-17) | 790,100 | 804,645 | 7.3% | 31.2 s |
+| own1-final (12-17) | 213,826 | 221,708 | 4.6% | 23.9 s |
+| own2-final (12-18) | 48,286 | 54,400 | 5.8% | 26.5 s |
+| own3-final (12-19) | 33,556 | 39,452 | 5.6% | 31.3 s |
+| own4-trial (12-20, 48 h) | 37,856 (24 h) | 38,448 | 6.4% | 38.1 s |
+| own4-followers (12-20, 36 h) | 5,647 (~10 h) | 13,623 | 4.7% | 31.3 s |
+| hotel1-trial (12-20, 48 h) | 22,793 (24 h) | 23,861 | 4.2% | 29.8 s |
+| car1-trial (12-20, 48 h) | 10,882 (24 h) | 11,479 | 4.8% | 28.4 s |
+| own5-trial (12-21, 24 h) | 11,856 (3 h) | 34,886 | 6.4% | 39.8 s (72%) |
+| own5-followers (12-21, 11 h) | 5,800 (3 h) | 9,125 | 5.8% | 26.8 s |
+
+New finding: **the own trial decline has stopped halving.** Part 4's trial settled at 38.4K and Part 5's is at 34.9K at
+24 h (Part 4 at 24 h: 37.9K), against 790K -> 146K -> 81K -> 38K before. The floor for a later own part looks like
+~35-40K trial views (the people who already follow the story), with watch still rising (72% on Part 5). Follower posts
+keep doubling after day 1 (own4-followers 5.6K -> 13.6K, own3-final still +18% on day 3).
