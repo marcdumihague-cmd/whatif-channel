@@ -56,6 +56,7 @@
 | fake1 (series Part 1 #3, 54 s, 16 lines; posted 2026-12-19 19:02 UTC Saturday) | 2 h | 156 | 119 | 25.2 s | 0 | 0 | 0 | 0 | 1 | stalled after 1 h (92 at 30 min, 153 at 1 h, 156 at 2 h) |
 | fake1 | 24 h | 156 | 119 | 25.0 s (46%) | 0 | 0 | 0 | 0 | 1 | DROPPED: no view after hour 2; third Part 1 in a row under 400 |
 | dollar (standalone, 58 s, 18 lines, 3 rounds of stills; posted 2026-12-20 19:03 UTC Sunday) | 2 h | 182 | 142 | 24.8 s (43%) | 2 | 0 | 0 | 0 | 1 | stalled after 1 h like fake1 (98 at 30 min, 177 at 1 h, 182 at 2 h); likes/reach 1.4% |
+| dollar | 24 h | 184 | 144 | 24.8 s (43%) | 2 | 0 | 0 | 0 | 1 | DROPPED: flat since hour 1; 4th reel in a row stuck in the first batch |
 
 Read at 4 h: bg1 starts slower than mall1 (142 in 4 h vs 268 in 1 h). Likely the posting hour: bg1 went up at 05:18 UTC
 (06:18 Spain, night in the Americas); mall1 at 14:47 UTC. Watch time per view is a little higher (18.3 s vs 16 s) but

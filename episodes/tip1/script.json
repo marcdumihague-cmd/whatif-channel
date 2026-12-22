@@ -1,0 +1,23 @@
+{
+ "title": "A Stranger Tipped Me $1,000,000. Her Rich Boyfriend Laughed (Part 1)",
+ "pace": {"gap": 0.12, "scene_gap": 0.22},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "MIA": "lily", "TYLER": "rich3", "TDAD": "older"},
+ "facts": [
+  {"fact": "In the US, a tipped worker's employer may pay a cash wage of just $2.13 an hour (federal minimum for tipped employees).", "source": "U.S. Department of Labor, Minimum Wages for Tipped Employees (FLSA section 3(m))"},
+  {"fact": "New misterwhatif series Part 1, testing a grounded money event (MSA's million-dollar-tip family, 24.5M) after bank1's superpower premise stalled at 2,136 views.", "source": "research/series-tip-2026-12-21.md"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "TYLER", "text": "Here's your tip, waiter boy.", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "He has no idea the old man at table 9 just tipped you 1 million dollars.", "say": "He has no idea the old man at table nine just tipped you one million dollars.", "hit": true},
+  {"scene": "check", "who": "NARRATOR", "text": "A real check. And a note: cash it tonight. Tell no one."},
+  {"scene": "mia", "who": "MIA", "text": "Tyler asked me to prom. My mom says say yes. He's rich."},
+  {"scene": "mia", "who": "YOU", "text": "What if I was rich?"},
+  {"scene": "mia", "who": "MIA", "text": "You make 2 dollars an hour.", "say": "You make two dollars an hour."},
+  {"scene": "bank", "who": "NARRATOR", "text": "So at closing, you run to the only bank still open. Tyler's dad's bank.", "hit": true},
+  {"scene": "bank", "who": "TDAD", "text": "A million-dollar check from a waiter? It's stolen. Call the police."},
+  {"scene": "bank", "who": "TYLER", "text": "Told you, Dad. Broke boy's a thief."},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then he reads the signature. Walter Price. The man who owns this bank.", "hit": true},
+  {"scene": "twist", "who": "TDAD", "text": "That's my father."},
+  {"scene": "end", "who": "NARRATOR", "text": "Cash it, or find the old man? You decide."}
+ ]
+}
