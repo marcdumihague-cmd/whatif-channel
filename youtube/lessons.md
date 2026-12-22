@@ -637,3 +637,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   (1,693-2,162 at 2 h, watch 51-60%). dollar had the most polish of any lockedin reel and still stalled at 184, so
   polish alone doesn't move the first batch. The 45-60 s story rule (2026-12-16) is under test: next reel keeps a real
   story but in ~40 s (`research/100k-plan-2026-12-16.md`).
+- 2026-12-22 (misterwhatif): confirmed at 24 h: tip1 (grounded money event, 40 s, no setup line) 6,767 views / 55% watch
+  / 3.0% likes per reach / 5 shares / +8 followers vs bank1 (superpower) 2,136 / 49% / +0. Rule for misterwhatif
+  premises: a believable money event a viewer can picture happening to them beats a power; keep Part 1s near 40 s.
+  Vote comments with a reason ("A because the old man said tell no one", 6 likes) beat the bare A/B count: read them
+  for what the audience wants in Part 2.
