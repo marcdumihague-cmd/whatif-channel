@@ -35,3 +35,8 @@ Option comments (pin both): "A: pay his bail, for Ella 💳" / "B: leave him in 
   shot end, not the line) and covered his face (moved to the bottom); the hook close-up was too tight; the $1,000,000
   bail card came after the line (now at 25%); the JUDGE plate sat under the "But you do" caption (camera raised).
 - Voiced 51.4 s, no warnings; lips 70% moving; mix hf -66.8 dB ok.
+- eyes (final trial render): 24.5 cuts/min, median shot 2.17 s, 0 cuts in the first 3 s (the hook line runs 3.1 s on one
+  shot), 192 words/min while talking, first word at 0.0 s, 51.4 s, 16 lines, 5 hits.
+
+## Posted
+- Trial 2026-12-22 06:42 UTC (TRIAL=MANUAL), media 18108240395373324, https://www.instagram.com/reel/DhPb_Vzvlli/
