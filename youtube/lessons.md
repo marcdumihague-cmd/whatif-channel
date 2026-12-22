@@ -654,3 +654,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   followers + Part 1 viewers) but only 58% at 3 h (2,105 vs 3,607): the stranger push of hours 2-3 is what a later
   part loses, the same pattern as the ghost series' halving trial reach. Watch held (53% vs 54%). Reach for this
   account still has to come from new Part 1s; parts keep the followers (+2).
+- 2026-12-22 (lockedin, USER DECISION): length stays 45-60 s: "45 to 60 seconds, if not it loses quality." Don't
+  shorten stories to chase the first batch; the 2026-12-21 length finding stays a note, not a rule. Next lockedin
+  video changes the first 3 seconds instead (see `research/100k-plan-2026-12-16.md`).
