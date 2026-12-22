@@ -286,4 +286,4 @@ const Main: React.FC = () => (
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
 export const Short: React.FC = () => { HOOK = ["HER DAD PAID HIM", "TO STEAL MY $2.4B"]; return <Main />; };
-export const ShortFollow: React.FC = () => { HOOK = ["YOU VOTED: ARREST HIM", "BUT FIRST..."]; return <Main />; };
+export const ShortFollow: React.FC = () => { HOOK = ["YOU VOTED: ARREST", "BUT FIRST, PROOF"]; return <Main />; };

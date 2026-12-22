@@ -20,7 +20,7 @@ No vidIQ (user rule 2026-12-16).
 
 ## Cuts
 - Trial `video/out/own6.mp4`: "HER DAD PAID HIM / TO STEAL MY $2.4B".
-- Follower `video/out/own6f.mp4`: "YOU VOTED: ARREST HIM / BUT FIRST...".
+- Follower `video/out/own6f.mp4`: "YOU VOTED: ARREST / BUT FIRST, PROOF".
 
 ## Instagram caption (both cuts)
 ```
@@ -40,3 +40,4 @@ Option comments (pin both): "A: pay his bail, for Ella 💳" / "B: leave him in 
 
 ## Posted
 - Trial 2026-12-22 06:42 UTC (TRIAL=MANUAL), media 18108240395373324, https://www.instagram.com/reel/DhPb_Vzvlli/
+- Follower cut: first render wrapped "HIM" onto its own line on the frame-1 card; card shortened, only chunk 0 re-rendered (the misterwhatif chunk lesson), checked.
