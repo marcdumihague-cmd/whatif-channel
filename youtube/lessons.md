@@ -645,3 +645,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-22 (ghost, settled re-read): the own series' trial decline stopped halving at Part 4-5 (790K -> 146K -> 81K ->
   38K -> 35K at 24 h): a long series settles on a floor of the viewers already following the story (~35-40K here)
   while watch keeps rising (72% on Part 5). Refines 2026-12-21: later parts don't shrink forever; they plateau.
+- 2026-12-22 (ghost): a third new Part 1 missed: lotto1 ("My crush threw away a $10M lottery ticket", a new found-money
+  engine, 36.6 s) had 3.4% likes/reach at 3 h, like hotel1 3.7% and car1 3.9% (own1's engine in new settings), against
+  own1's 6.5%. So neither copying own1 nor a new money engine nor a shorter cut closed the likes gap; whatever made own1
+  liked is not the premise type. lotto1 drew 35 comments and 28 saves at 3 h (people engaged) but few likes. A viewer
+  also spotted a logic hole ("if he won, why was he at work the next day?"): check every Part 1 for one before posting.
