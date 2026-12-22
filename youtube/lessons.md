@@ -650,3 +650,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   own1's 6.5%. So neither copying own1 nor a new money engine nor a shorter cut closed the likes gap; whatever made own1
   liked is not the premise type. lotto1 drew 35 comments and 28 saves at 3 h (people engaged) but few likes. A viewer
   also spotted a logic hole ("if he won, why was he at work the next day?"): check every Part 1 for one before posting.
+- 2026-12-22 (misterwhatif): a Part 2 posted 25 h after its Part 1 kept 87% of Part 1's first hour (1,462 vs 1,684,
+  followers + Part 1 viewers) but only 58% at 3 h (2,105 vs 3,607): the stranger push of hours 2-3 is what a later
+  part loses, the same pattern as the ghost series' halving trial reach. Watch held (53% vs 54%). Reach for this
+  account still has to come from new Part 1s; parts keep the followers (+2).
