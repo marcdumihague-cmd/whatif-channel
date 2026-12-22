@@ -650,3 +650,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   own1's 6.5%. So neither copying own1 nor a new money engine nor a shorter cut closed the likes gap; whatever made own1
   liked is not the premise type. lotto1 drew 35 comments and 28 saves at 3 h (people engaged) but few likes. A viewer
   also spotted a logic hole ("if he won, why was he at work the next day?"): check every Part 1 for one before posting.
+- 2026-12-22 (lockedin, USER DECISION): length stays 45-60 s: "45 to 60 seconds, if not it loses quality." Don't
+  shorten stories to chase the first batch; the 2026-12-21 length finding stays a note, not a rule. Next lockedin
+  video changes the first 3 seconds instead (see `research/100k-plan-2026-12-16.md`).
