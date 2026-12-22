@@ -79,3 +79,4 @@
 | 2026-12-21 | own5-trial | 18139823036505819 | https://www.instagram.com/reel/DhM4DsUPBH8/ |
 | 2026-12-21 | own5-followers | 18099443402703539 | https://www.instagram.com/reel/DhOPGLFhWl-/ |
 | 2026-12-22 | own6-trial | 18108240395373324 | https://www.instagram.com/reel/DhPb_Vzvlli/ |
+| 2026-12-22 | lotto1-trial | 18118032032227376 | https://www.instagram.com/reel/DhPyo6DpPJa/ |

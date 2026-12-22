@@ -1,0 +1,86 @@
+{
+ "duration": 36.591,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MIA",
+   "text": "A cashier? You'll be broke forever. Here. Keep my trash.",
+   "hit": true,
+   "start": 0.0,
+   "end": 4.224
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "That trash just won 10 million dollars.",
+   "hit": true,
+   "start": 4.404,
+   "end": 6.582
+  },
+  {
+   "scene": "check",
+   "who": "NARRATOR",
+   "text": "Every number. You check it 3 times.",
+   "start": 6.882,
+   "end": 9.13
+  },
+  {
+   "scene": "check",
+   "who": "NARRATOR",
+   "text": "She has no idea. And it's in your tip jar.",
+   "start": 9.31,
+   "end": 12.371
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "Next morning, she's back. With her boyfriend.",
+   "start": 12.671,
+   "end": 16.161
+  },
+  {
+   "scene": "back",
+   "who": "CHAD",
+   "text": "Babe, the store kid is staring at you again.",
+   "start": 16.341,
+   "end": 18.814
+  },
+  {
+   "scene": "back",
+   "who": "MIA",
+   "text": "Ignore him. He'll still be stocking shelves at 40.",
+   "start": 18.994,
+   "end": 22.195
+  },
+  {
+   "scene": "tv",
+   "who": "NARRATOR",
+   "text": "Then the TV says it. The 10 million dollar ticket was sold right here.",
+   "hit": true,
+   "start": 22.495,
+   "end": 26.281
+  },
+  {
+   "scene": "tv",
+   "who": "MIA",
+   "text": "Wait. I bought my ticket here.",
+   "start": 26.461,
+   "end": 28.866
+  },
+  {
+   "scene": "tv",
+   "who": "MIA",
+   "text": "Leo? Did you see a ticket? In your jar?",
+   "hit": true,
+   "start": 29.046,
+   "end": 32.112
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Tell her the truth, or cash it in yourself? A or B?",
+   "start": 32.412,
+   "end": 35.391
+  }
+ ]
+}
