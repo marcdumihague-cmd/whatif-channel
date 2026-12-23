@@ -67,3 +67,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
 - `settled-stats-ghost-2026-12-19.md`: every ghost-account post re-read days later: follower posts get late stranger waves (5.7x after 48 h), GHOST Parts 4-11 had ~60K hollow views (25% watch), a big trial means a small follower post.
 - `series-bank-2026-12-20.md`: misterwhatif new series "I Can See Everyone's Bank Balance": saturation (310K/141K long videos, no animated short), the own1 engine borrowed, judge plan. Result: 2,136 views at 24 h, dropped.
 - `series-tip-2026-12-21.md`: bank1's verdict and the next misterwhatif premise "A Stranger Tipped Me $1,000,000": grounded money stories (MSA 18-47M) vs superpower ideas (141-310K); test variables: grounded event, 2.5 s vote line, no setup line.
+- `series-crane-2026-12-23.md`: new misterwhatif Part 1 (homeless man was a billionaire, Dhar Mann family 7-28M): saturation, test variable, judge plan.

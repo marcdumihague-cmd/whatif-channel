@@ -1,0 +1,90 @@
+{
+ "duration": 42.418,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "CHASE",
+   "text": "You gave your lunch to a bum again? Pathetic.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.349
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "For 200 days, you fed the old man at the school gate. Today, a limo stops in front of him.",
+   "say": "For two hundred days, you fed the old man at the school gate. Today, a limo stops in front of him.",
+   "hit": true,
+   "start": 3.469,
+   "end": 8.638
+  },
+  {
+   "scene": "limo",
+   "who": "DRIVER",
+   "text": "Mr. Crane. Your car, sir.",
+   "start": 8.858,
+   "end": 11.181
+  },
+  {
+   "scene": "limo",
+   "who": "LENA",
+   "text": "Victor Crane? The billionaire?",
+   "start": 11.301,
+   "end": 13.998
+  },
+  {
+   "scene": "limo",
+   "who": "CHASE",
+   "text": "No way. My dad works for Victor Crane.",
+   "start": 14.118,
+   "end": 17.396
+  },
+  {
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "Next morning, you're called to the principal's office. Crane is sitting in his chair.",
+   "start": 17.616,
+   "end": 22.28
+  },
+  {
+   "scene": "office",
+   "who": "CRANE",
+   "text": "I sat at that gate for 200 days, looking for one kind person. You're it.",
+   "say": "I sat at that gate for two hundred days, looking for one kind person. You're it.",
+   "start": 22.4,
+   "end": 26.842
+  },
+  {
+   "scene": "office",
+   "who": "CRANE",
+   "text": "So here's 1 million dollars.",
+   "say": "So here's one million dollars!",
+   "hit": true,
+   "start": 26.962,
+   "end": 29.223
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then Chase walks in. With his dad.",
+   "start": 29.443,
+   "end": 31.629
+  },
+  {
+   "scene": "twist",
+   "who": "CRANE",
+   "text": "Your son threw food at me for 200 days. So you decide, kid. Does his dad keep his job?",
+   "say": "Your son threw food at me for two hundred days. So you decide, kid. Does his dad keep his job?",
+   "hit": true,
+   "start": 31.749,
+   "end": 37.715
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Save his dad, or fire him? You decide.",
+   "start": 37.935,
+   "end": 41.218
+  }
+ ]
+}
