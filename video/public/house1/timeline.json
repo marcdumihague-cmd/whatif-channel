@@ -1,0 +1,86 @@
+{
+ "duration": 44.031,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "Off my porch, broke kid. My buyer gets here at 5.",
+   "hit": true,
+   "start": 0.0,
+   "end": 4.0
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You're the buyer. 900,000 dollars. Cash.",
+   "hit": true,
+   "start": 4.18,
+   "end": 8.396
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "You're 17. Your crypto from 6th grade is worth 6 million now. Nobody knows. Not even Chloe.",
+   "start": 8.696,
+   "end": 15.91
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "Her dad lost his job. The house has to go.",
+   "start": 16.09,
+   "end": 19.073
+  },
+  {
+   "scene": "back",
+   "who": "CHLOE",
+   "text": "Dad, please. It's the only home I've ever had.",
+   "start": 19.253,
+   "end": 22.305
+  },
+  {
+   "scene": "back",
+   "who": "DAD",
+   "text": "Go inside. And stop talking to the bus kid.",
+   "start": 22.485,
+   "end": 25.321
+  },
+  {
+   "scene": "five",
+   "who": "NARRATOR",
+   "text": "5 o'clock. The agent pulls up. And walks right past him. To you.",
+   "start": 25.621,
+   "end": 29.985
+  },
+  {
+   "scene": "five",
+   "who": "AGENT",
+   "text": "Mr. Carter? Your 900,000 is ready. Sign here.",
+   "hit": true,
+   "start": 30.165,
+   "end": 34.248
+  },
+  {
+   "scene": "five",
+   "who": "DAD",
+   "text": "Him?! The kid from my porch?!",
+   "hit": true,
+   "start": 34.428,
+   "end": 36.609
+  },
+  {
+   "scene": "five",
+   "who": "CHLOE",
+   "text": "You're buying my house?",
+   "start": 36.789,
+   "end": 38.751
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Kick them out Friday, or rent it back to them for 1 dollar? A or B?",
+   "start": 39.051,
+   "end": 42.831
+  }
+ ]
+}

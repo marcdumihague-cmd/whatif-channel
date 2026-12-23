@@ -26,8 +26,8 @@ const CELL = <g transform="rotate(-8)"><rect x={-24} y={-46} width={48} height={
 const PAPERS = <g transform="rotate(-6)"><rect x={-44} y={-58} width={88} height={112} rx={4} fill="#F7F3EA" stroke="#0B0E1A" strokeWidth={4} />{[0, 1, 2, 3].map((i) => <rect key={i} x={-32} y={-42 + i * 16} width={64} height={6} fill="#8A8FA3" />)}</g>;
 
 // the yard sign, subject plane; "SOLD" slaps on when sold > 0
-const Sign: React.FC<{ sold?: number }> = ({ sold = 0 }) => (
-  <g transform="translate(1250 960)">
+const Sign: React.FC<{ sold?: number; x?: number }> = ({ sold = 0, x = 1190 }) => (
+  <g transform={`translate(${x} 960) scale(0.9)`}>
     <rect x={-6} y={-200} width={12} height={200} fill="#5A3A22" /><rect x={-80} y={-200} width={160} height={10} fill="#5A3A22" />
     <rect x={-74} y={-186} width={148} height={96} rx={6} fill="#FFFFFF" stroke="#D9434F" strokeWidth={8} />
     <text x={0} y={-150} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#D9434F">FOR</text>
@@ -106,7 +106,7 @@ const Back: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[S(5) - 0.1, C(1000, 570, 1.6), C(1000, 560, 1.7)]], t1)}>
-        <Porch t={t} day><Me t={t} x={790} mood="sad" /><Chloe t={t} x={1000} mood="sad" p={pose("stand", { turn: 0.4 })} /><Dad t={t} x={1150} mood="angry" p={pose("point", { turn: -0.4 })} /></Porch>
+        <Porch t={t} day><Me t={t} x={790} mood="sad" /><Chloe t={t} x={1000} mood="sad" p={pose("stand", { turn: 0.4 })} /><Dad t={t} x={1150} mood="angry" p={pose("hips", { turn: -0.4 })} /></Porch>
       </VFrame>
       <BigWord t={t} at={F(5, 0.5)} text="BUS KID" c="#FF6B6B" top={420} size={170} />
     </AbsoluteFill>
@@ -128,8 +128,8 @@ const Five: React.FC<ShotProps> = ({ t, t1 }) => {
   }
   if (t < S(8) - 0.1) return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cuts(t, [[S(7) - 0.1, C(840, 530, 2.0), C(840, 515, 2.15)]], t1)}>
-        <Porch t={t} day><Me t={t} x={790} mood="smug" /><Person x={890} y={985} look={AGENT} mood="happy" t={t} p={pose("holdUp", { turn: -0.4 })} flip {...say(t, "AGENT")} seed={14} hold={PAPERS} /></Porch>
+      <VFrame t={t} cam={cuts(t, [[S(7) - 0.1, C(880, 540, 1.9), C(880, 525, 2.05)]], t1)}>
+        <Porch t={t} day><Me t={t} x={790} mood="smug" /><Person x={1010} y={985} look={AGENT} mood="happy" t={t} p={pose("reach", { turn: -0.4 })} flip {...say(t, "AGENT")} seed={14} hold={PAPERS} /></Porch>
       </VFrame>
       <Card t={t} at={F(7, 0.45)} top={380}>
         <div style={{ fontSize: 34, color: "#6B7390", letterSpacing: 2 }}>SALE CONTRACT · 14 OAK ST</div>
@@ -158,12 +158,12 @@ const Five: React.FC<ShotProps> = ({ t, t1 }) => {
 // 10: the vote rides the last story shot: the sign goes SOLD, you with the papers, the two of them
 const End: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
-    <VFrame t={t} cam={cuts(t, [[0, C(1000, 590, 1.45), C(1000, 580, 1.55)]], t1)}>
+    <VFrame t={t} cam={cuts(t, [[0, C(1020, 590, 1.45), C(1020, 580, 1.55)]], t1)}>
       <Porch t={t} day>
-        <Sign sold={ease(t, S(10) + 0.2, S(10) + 0.6)} />
+        <Sign x={1250} sold={ease(t, S(10) + 0.2, S(10) + 0.6)} />
         <Me t={t} x={790} mood="deadpan" p={pose("hold", { turn: 0.4 })} hold={PAPERS} />
-        <Chloe t={t} x={1000} mood="worried" p={pose("stand", { turn: -0.4 })} />
-        <Dad t={t} x={1130} mood="nervous" p={pose("stand", { turn: -0.4 })} sweat />
+        <Chloe t={t} x={960} mood="worried" p={pose("stand", { turn: -0.4 })} />
+        <Dad t={t} x={1100} mood="nervous" p={pose("stand", { turn: -0.4 })} sweat />
       </Porch>
     </VFrame>
     <Vote t={t} at={S(10) - 0.1} a={["KICK THEM OUT", "by Friday"]} b={["RENT IT BACK", "for $1"]} top={330} />
