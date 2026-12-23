@@ -657,3 +657,7 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-22 (lockedin, USER DECISION): length stays 45-60 s: "45 to 60 seconds, if not it loses quality." Don't
   shorten stories to chase the first batch; the 2026-12-21 length finding stays a note, not a rule. Next lockedin
   video changes the first 3 seconds instead (see `research/100k-plan-2026-12-16.md`).
+- 2026-12-23 (ghost, settled): the 3 h likes cut drops premises the algorithm keeps pushing. lotto1, "dropped" at 3 h
+  (3.4%, 8,182 views), reached 35,324 views in 20 h (4.3x; hotel1 grew 2.5x) and beat that day's own trial (31,252);
+  likes rose to 4.1% as reach widened. Rule change: 3 h is a warning only; judge a new Part 1 at 24 h on views AND
+  likes (Part 2 bar stays 5%+ and 20K+).
