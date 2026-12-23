@@ -1,0 +1,78 @@
+{
+ "title": "My Crush's Dad Doesn't Know I'm Buying His House (Part 1)",
+ "series": "house",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "CHLOE": "waitress",
+  "DAD": "dad",
+  "AGENT": "woman2"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "Off my porch, broke kid. My buyer gets here at 5.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You're the buyer. 900,000 dollars. Cash.",
+   "hit": true
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "You're 17. Your crypto from 6th grade is worth 6 million now. Nobody knows. Not even Chloe."
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "Her dad lost his job. The house has to go."
+  },
+  {
+   "scene": "back",
+   "who": "CHLOE",
+   "text": "Dad, please. It's the only home I've ever had."
+  },
+  {
+   "scene": "back",
+   "who": "DAD",
+   "text": "Go inside. And stop talking to the bus kid."
+  },
+  {
+   "scene": "five",
+   "who": "NARRATOR",
+   "text": "5 o'clock. The agent pulls up. And walks right past him. To you."
+  },
+  {
+   "scene": "five",
+   "who": "AGENT",
+   "text": "Mr. Carter? Your 900,000 is ready. Sign here.",
+   "hit": true
+  },
+  {
+   "scene": "five",
+   "who": "DAD",
+   "text": "Him?! The kid from my porch?!",
+   "hit": true
+  },
+  {
+   "scene": "five",
+   "who": "CHLOE",
+   "text": "You're buying my house?"
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Kick them out Friday, or rent it back to them for 1 dollar? A or B?"
+  }
+ ]
+}
