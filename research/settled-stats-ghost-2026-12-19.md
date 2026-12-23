@@ -120,3 +120,21 @@ New finding: **the own trial decline has stopped halving.** Part 4's trial settl
 24 h (Part 4 at 24 h: 37.9K), against 790K -> 146K -> 81K -> 38K before. The floor for a later own part looks like
 ~35-40K trial views (the people who already follow the story), with watch still rising (72% on Part 5). Follower posts
 keep doubling after day 1 (own4-followers 5.6K -> 13.6K, own3-final still +18% on day 3).
+
+## Re-read 2026-12-23
+
+| Post | earlier | 12-23 | likes/reach | avg watch |
+|---|---|---|---|---|
+| own3-final (12-19, 4 d) | 39,452 | 44,849 | 5.2% | 31.4 s |
+| own4-followers (12-20, 2.5 d) | 13,623 | 20,157 | 4.4% | 30.5 s |
+| own5-followers (12-21, 1.5 d) | 9,125 | 20,603 | 5.4% | 28.0 s |
+| own6-trial (12-22, 24 h) | 10,135 (3 h) | 31,252 | 6.1% | 35.0 s (68%) |
+| own6-followers (12-22, 11 h) | 5,130 (3 h) | 9,708 | 6.3% | 25.3 s |
+| lotto1-trial (12-22, 20 h) | 8,182 (3 h, 3.4%) | **35,324** | 4.1% | 24.9 s (68%) |
+
+New: lotto1, dropped at 3 h on likes (3.4%), kept growing to 35,324 views in 20 h, 4.3x its 3 h count (hotel1 grew
+2.5x, car1 less) and MORE than own6's trial (31,252) the same day. Its likes rose to 4.1% as reach widened. So the 3 h
+likes cut alone drops premises the algorithm keeps pushing: judge a new Part 1 at 24 h on views AND likes, and treat
+3 h as a warning only. lotto1 still misses the Part 2 bar (5%+), and its full story already went to TikTok/YouTube as
+the standalone `lotto` (2026-12-22), so it gets no IG Part 2. Follower posts confirmed again: own5-followers doubled
+between 11 h and 36 h (late stranger wave).

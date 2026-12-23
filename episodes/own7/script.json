@@ -1,0 +1,104 @@
+{
+ "title": "My Crush's Dad Doesn't Know I Own His Company (Part 7)",
+ "series": "own",
+ "part": 7,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ELLA": "lily",
+  "DAD": "older"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "Kid! Pay my bail! I'll give you anything!",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Yesterday he called you a thief. Today he's begging. Through glass.",
+   "hit": true
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own his company. He paid a man to steal it."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys voted: leave him in jail. But Ella gets a say."
+  },
+  {
+   "scene": "visit",
+   "who": "DAD",
+   "text": "Ella, baby. Tell him to pay. I'm your dad."
+  },
+  {
+   "scene": "visit",
+   "who": "YOU",
+   "text": "This is 1 million dollars. Your bail."
+  },
+  {
+   "scene": "visit",
+   "who": "DAD",
+   "text": "Yes! Give it to me! Slide it under!"
+  },
+  {
+   "scene": "payoff",
+   "who": "YOU",
+   "text": "You said I can't even afford her dinner. So it's hers.",
+   "hit": true
+  },
+  {
+   "scene": "payoff",
+   "who": "ELLA",
+   "text": "It's for my own place, Dad. Far away from you.",
+   "hit": true
+  },
+  {
+   "scene": "payoff",
+   "who": "NARRATOR",
+   "text": "The guard drags him back. Past every laughing inmate."
+  },
+  {
+   "scene": "payoff",
+   "who": "DAD",
+   "text": "Ella! Ella, wait!"
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "That night, your phone buzzes."
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "He's out. Somebody paid his bail.",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Who would pay a million dollars for him?"
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "The bank says it came from your company. Your own account.",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: find who in your company did it. B: go to her dad and make him talk."
+  }
+ ]
+}
