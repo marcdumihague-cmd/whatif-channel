@@ -60,3 +60,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-23 | crane1 | 18142450693663135 | https://www.instagram.com/reel/DhTPCMIyt8e/ |
 | 2026-12-23 | crane1 vote comments | A save his dad 18090832505322731, B fire him 18126689786061510 (posted 18:06 UTC; tip1 7,955 / tip2 2,668 at post time) |
 | 2026-12-23 | crane1 stats @1 h | 955 views (57% of tip1's 1,684, 65% of tip2's 1,462) / 140 reach (lagging) / 13.6 s of 42.4 s (32%, tip1 55%) / 13 likes / 1 save / 0 shares / 3 viewer comments, all A (answered); 36 followers |
+| 2026-12-23 | crane1 stats @3 h | 1,763 views (49% of tip1's 3,607, 84% of tip2's 2,105) / 1,345 reach / 17.6 s of 42.4 s (41%, tip1 ~55%) / 20 likes / 1 save / 0 shares / 13 comments (vote so far: B 7 incl. 6 from one user, A 3; top viewer comment objects 'it was Chase's mistake not his dad's'); 36 followers |
