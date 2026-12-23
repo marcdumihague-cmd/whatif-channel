@@ -12,6 +12,7 @@ anyway, from your own company's account. Options both lead on: A find the traito
 Cut inside the hook line (Part 6's eyes check: 0 cuts in the first 3 s).
 
 ## Cuts
+- Trial posted 2026-12-23 06:47 UTC (TRIAL=MANUAL), media 18665214079008454, https://www.instagram.com/reel/DhSBcbuxevF/
 - Trial `video/out/own7.mp4` (53.6 s): card "HE TRIED TO STEAL MY $2.4B / NOW HE NEEDS MY MONEY".
 - Follower cut `video/out/own7f.mp4`: card "YOU VOTED: JAIL / ELLA GETS A SAY".
 

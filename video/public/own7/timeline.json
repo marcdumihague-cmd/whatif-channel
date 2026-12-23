@@ -1,0 +1,123 @@
+{
+ "duration": 53.643,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "Kid! Pay my bail! I'll give you anything!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.331
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Yesterday he called you a thief. Today he's begging. Through glass.",
+   "hit": true,
+   "start": 2.511,
+   "end": 6.735
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own his company. He paid a man to steal it.",
+   "start": 7.035,
+   "end": 11.996
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys voted: leave him in jail. But Ella gets a say.",
+   "start": 12.176,
+   "end": 15.888
+  },
+  {
+   "scene": "visit",
+   "who": "DAD",
+   "text": "Ella, baby. Tell him to pay. I'm your dad.",
+   "start": 16.188,
+   "end": 19.672
+  },
+  {
+   "scene": "visit",
+   "who": "YOU",
+   "text": "This is 1 million dollars. Your bail.",
+   "start": 19.852,
+   "end": 22.184
+  },
+  {
+   "scene": "visit",
+   "who": "DAD",
+   "text": "Yes! Give it to me! Slide it under!",
+   "start": 22.364,
+   "end": 25.061
+  },
+  {
+   "scene": "payoff",
+   "who": "YOU",
+   "text": "You said I can't even afford her dinner. So it's hers.",
+   "hit": true,
+   "start": 25.361,
+   "end": 28.859
+  },
+  {
+   "scene": "payoff",
+   "who": "ELLA",
+   "text": "It's for my own place, Dad. Far away from you.",
+   "hit": true,
+   "start": 29.039,
+   "end": 32.385
+  },
+  {
+   "scene": "payoff",
+   "who": "NARRATOR",
+   "text": "The guard drags him back. Past every laughing inmate.",
+   "start": 32.565,
+   "end": 35.896
+  },
+  {
+   "scene": "payoff",
+   "who": "DAD",
+   "text": "Ella! Ella, wait!",
+   "start": 36.076,
+   "end": 37.825
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "That night, your phone buzzes.",
+   "start": 38.125,
+   "end": 39.942
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "He's out. Somebody paid his bail.",
+   "hit": true,
+   "start": 40.122,
+   "end": 42.752
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Who would pay a million dollars for him?",
+   "start": 42.932,
+   "end": 45.184
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "The bank says it came from your company. Your own account.",
+   "hit": true,
+   "start": 45.364,
+   "end": 47.918
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: find who in your company did it. B: go to her dad and make him talk.",
+   "start": 48.218,
+   "end": 52.443
+  }
+ ]
+}
