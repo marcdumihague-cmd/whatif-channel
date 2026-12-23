@@ -664,3 +664,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-23 (ghost, mistake): I wrote a new Short into `video/src/h1/Short.tsx` without checking it existed: it was the
   $100 series' file (session 3). Caught before it reached main, restored. Rule for every session: before creating a
   `video/src/<xx>/` folder, `ls video/src/<xx>` first; pick an unused name.
+- 2026-12-23 (misterwhatif): a Part 2 revives its Part 1: tip1 gained +1,030 views in the 24 h after tip2 went up
+  (vs +610 in the 12 h before, slowing), while tip2 itself got 39% of tip1's 24 h views (2,623 vs 6,767). Count a
+  part's value as its own views + the lift on Part 1; and post the next part while Part 1 is still slowly climbing.
