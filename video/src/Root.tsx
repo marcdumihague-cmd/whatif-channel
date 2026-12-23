@@ -61,6 +61,7 @@ import { Short as Own4, ShortFollow as Own4Follow, DURATION as OWN4_DURATION } f
 import { Short as Own5, ShortFollow as Own5Follow, DURATION as OWN5_DURATION } from "./o5/Short";
 import { Short as Own6, ShortFollow as Own6Follow, DURATION as OWN6_DURATION } from "./o6/Short";
 import { Short as Own7, ShortFollow as Own7Follow, DURATION as OWN7_DURATION } from "./o7/Short";
+import { Short as Bill1, DURATION as BILL1_DURATION } from "./b1/Short";
 import { Short as Lotto1, DURATION as LOTTO1_DURATION } from "./lt/Short";
 import { Short as Lotto, DURATION as LOTTO_DURATION } from "./ls/Short";
 import { Short as Own3, ShortFollow as Own3Follow, ShortB as Own3B, ShortC as Own3C, DURATION as OWN3_DURATION } from "./o3/Short";
@@ -211,6 +212,7 @@ export const Root = () => (
     <Composition id="Own6Follow" component={Own6Follow} durationInFrames={Math.ceil(OWN6_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own7" component={Own7} durationInFrames={Math.ceil(OWN7_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own7Follow" component={Own7Follow} durationInFrames={Math.ceil(OWN7_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Bill1" component={Bill1} durationInFrames={Math.ceil(BILL1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Lotto1" component={Lotto1} durationInFrames={Math.ceil(LOTTO1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Lotto" component={Lotto} durationInFrames={Math.ceil(LOTTO_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3Follow" component={Own3Follow} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
