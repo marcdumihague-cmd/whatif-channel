@@ -1,0 +1,79 @@
+{
+ "duration": 27.654,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Walter didn't vanish. Someone took him.",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.401
+  },
+  {
+   "scene": "hook",
+   "who": "TYLER",
+   "text": "Cops think it was you, waiter boy.",
+   "start": 2.521,
+   "end": 4.631
+  },
+  {
+   "scene": "clue",
+   "who": "NARRATOR",
+   "text": "Then Mia shows you a video from last night. Tyler's dad, pulling an old man into the bank.",
+   "hit": true,
+   "start": 4.851,
+   "end": 9.288
+  },
+  {
+   "scene": "clue",
+   "who": "MIA",
+   "text": "That's Walter. We have to go. Now.",
+   "start": 9.408,
+   "end": 11.66
+  },
+  {
+   "scene": "vault",
+   "who": "NARRATOR",
+   "text": "Midnight. The back door is open.",
+   "start": 11.88,
+   "end": 14.062
+  },
+  {
+   "scene": "vault",
+   "who": "TDAD",
+   "text": "Sign it, Dad. Give me the bank.",
+   "start": 14.182,
+   "end": 16.665
+  },
+  {
+   "scene": "vault",
+   "who": "WALTER",
+   "text": "Never. When I die, it all goes to the waiter boy.",
+   "hit": true,
+   "start": 16.785,
+   "end": 19.914
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then Mia's phone rings. Loud.",
+   "start": 20.134,
+   "end": 22.168
+  },
+  {
+   "scene": "twist",
+   "who": "TDAD",
+   "text": "Who's there?",
+   "hit": true,
+   "start": 22.288,
+   "end": 23.104
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Run for help, or save Walter now? You decide.",
+   "start": 23.324,
+   "end": 26.454
+  }
+ ]
+}

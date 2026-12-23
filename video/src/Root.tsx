@@ -84,6 +84,7 @@ import { Short as Bank1Short, ShortYT as Bank1YTShort, DURATION as BK1_DURATION,
 import { Short as Tip1Short, ShortYT as Tip1YTShort, DURATION as TIP1_DURATION } from "./tp/Short";
 import { Short as Tip2Short, ShortYT as Tip2YTShort, DURATION as TIP2_DURATION } from "./tp/Part2";
 import { Short as Crane1Short, ShortYT as Crane1YTShort, DURATION as CRANE1_DURATION } from "./cn/Short";
+import { Short as Tip3Short, ShortYT as Tip3YTShort, DURATION as TIP3_DURATION } from "./tp/Part3";
 import { Long as HundredFull, DURATION as HF_DURATION } from "./hf/Long";
 import { Thumb as HundredFullThumb } from "./hf/Thumb";
 import timeline from "../public/test-scene/timeline.json";
@@ -197,6 +198,8 @@ export const Root = () => (
     <Composition id="Tip2YT" component={Tip2YTShort} durationInFrames={Math.ceil(TIP2_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Crane1" component={Crane1Short} durationInFrames={Math.ceil(CRANE1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Crane1YT" component={Crane1YTShort} durationInFrames={Math.ceil(CRANE1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Tip3" component={Tip3Short} durationInFrames={Math.ceil(TIP3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Tip3YT" component={Tip3YTShort} durationInFrames={Math.ceil(TIP3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="HundredFull" component={HundredFull} durationInFrames={Math.round(HF_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Still id="HundredFullThumb" component={HundredFullThumb} width={1280} height={720} />
     <Still id="LockedAvatar" component={LockedAvatar} width={1080} height={1080} />
