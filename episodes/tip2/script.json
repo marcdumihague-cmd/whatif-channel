@@ -1,0 +1,23 @@
+{
+ "title": "A Stranger Tipped Me $1,000,000 (Part 2)",
+ "pace": {"gap": 0.12, "scene_gap": 0.22},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "MIA": "lily", "TYLER": "rich3", "TDAD": "older", "WALTER": "grandpa"},
+ "facts": [
+  {"fact": "Part 2 of the tip series; the vote on Part 1 (Instagram misterwhatif12) chose 'cash it': 10 likes + 14 comments vs 5 for 'find the old man'.", "source": "youtube/misterwhatif-posts.md, tip1 24 h row"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "YOU", "text": "Cash it. All 1 million.", "say": "Cash it. All one million!", "hit": true},
+  {"scene": "hook", "who": "TDAD", "text": "Over my dead body, waiter boy."},
+  {"scene": "hook", "who": "NARRATOR", "text": "Last night, an old man tipped you 1 million dollars. Tyler's grandpa. He owns this bank.", "say": "Last night, an old man tipped you one million dollars. Tyler's grandpa. He owns this bank."},
+  {"scene": "call", "who": "NARRATOR", "text": "Then the bank phone rings."},
+  {"scene": "call", "who": "WALTER", "text": "Pay the boy. Every cent.", "hit": true},
+  {"scene": "call", "who": "TDAD", "text": "Yes... Dad."},
+  {"scene": "pay", "who": "NARRATOR", "text": "So he counts it out. In front of everyone."},
+  {"scene": "pay", "who": "YOU", "text": "Here's your tip, rich boy.", "hit": true},
+  {"scene": "school", "who": "NARRATOR", "text": "Next morning, the whole school knows."},
+  {"scene": "school", "who": "MIA", "text": "You're rich? Like, actually rich?"},
+  {"scene": "school", "who": "TYLER", "text": "Enjoy it. You won't keep it."},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then every phone buzzes. Walter Price is missing. And the last person who saw him... is you.", "hit": true},
+  {"scene": "end", "who": "NARRATOR", "text": "Hide the money, or find the old man? You decide."}
+ ]
+}

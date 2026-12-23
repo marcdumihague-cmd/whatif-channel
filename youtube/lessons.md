@@ -638,3 +638,23 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   (1,693-2,162 at 2 h, watch 51-60%). dollar had the most polish of any lockedin reel and still stalled at 184, so
   polish alone doesn't move the first batch. The 45-60 s story rule (2026-12-16) is under test: next reel keeps a real
   story but in ~40 s (`research/100k-plan-2026-12-16.md`).
+- 2026-12-22 (misterwhatif): confirmed at 24 h: tip1 (grounded money event, 40 s, no setup line) 6,767 views / 55% watch
+  / 3.0% likes per reach / 5 shares / +8 followers vs bank1 (superpower) 2,136 / 49% / +0. Rule for misterwhatif
+  premises: a believable money event a viewer can picture happening to them beats a power; keep Part 1s near 40 s.
+  Vote comments with a reason ("A because the old man said tell no one", 6 likes) beat the bare A/B count: read them
+  for what the audience wants in Part 2.
+- 2026-12-22 (ghost, settled re-read): the own series' trial decline stopped halving at Part 4-5 (790K -> 146K -> 81K ->
+  38K -> 35K at 24 h): a long series settles on a floor of the viewers already following the story (~35-40K here)
+  while watch keeps rising (72% on Part 5). Refines 2026-12-21: later parts don't shrink forever; they plateau.
+- 2026-12-22 (ghost): a third new Part 1 missed: lotto1 ("My crush threw away a $10M lottery ticket", a new found-money
+  engine, 36.6 s) had 3.4% likes/reach at 3 h, like hotel1 3.7% and car1 3.9% (own1's engine in new settings), against
+  own1's 6.5%. So neither copying own1 nor a new money engine nor a shorter cut closed the likes gap; whatever made own1
+  liked is not the premise type. lotto1 drew 35 comments and 28 saves at 3 h (people engaged) but few likes. A viewer
+  also spotted a logic hole ("if he won, why was he at work the next day?"): check every Part 1 for one before posting.
+- 2026-12-22 (misterwhatif): a Part 2 posted 25 h after its Part 1 kept 87% of Part 1's first hour (1,462 vs 1,684,
+  followers + Part 1 viewers) but only 58% at 3 h (2,105 vs 3,607): the stranger push of hours 2-3 is what a later
+  part loses, the same pattern as the ghost series' halving trial reach. Watch held (53% vs 54%). Reach for this
+  account still has to come from new Part 1s; parts keep the followers (+2).
+- 2026-12-22 (lockedin, USER DECISION): length stays 45-60 s: "45 to 60 seconds, if not it loses quality." Don't
+  shorten stories to chase the first batch; the 2026-12-21 length finding stays a note, not a rule. Next lockedin
+  video changes the first 3 seconds instead (see `research/100k-plan-2026-12-16.md`).
