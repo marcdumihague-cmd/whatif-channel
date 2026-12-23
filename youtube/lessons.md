@@ -661,3 +661,6 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   (3.4%, 8,182 views), reached 35,324 views in 20 h (4.3x; hotel1 grew 2.5x) and beat that day's own trial (31,252);
   likes rose to 4.1% as reach widened. Rule change: 3 h is a warning only; judge a new Part 1 at 24 h on views AND
   likes (Part 2 bar stays 5%+ and 20K+).
+- 2026-12-23 (ghost, mistake): I wrote a new Short into `video/src/h1/Short.tsx` without checking it existed: it was the
+  $100 series' file (session 3). Caught before it reached main, restored. Rule for every session: before creating a
+  `video/src/<xx>/` folder, `ls video/src/<xx>` first; pick an unused name.
