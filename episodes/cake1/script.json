@@ -1,0 +1,21 @@
+{
+ "title": "My Crush's Mom Doesn't Know I Own This Restaurant (Part 1)",
+ "series": "cake",
+ "part": 1,
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "MIA": "waitress", "MOM": "mom", "BOB": "man"},
+ "facts": [],
+ "lines": [
+  {"scene": "hook", "who": "MOM", "text": "Busboy! Get away from my daughter. You can't even afford the bread here.", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "You're not the busboy. You own the restaurant.", "hit": true},
+  {"scene": "back", "who": "NARRATOR", "text": "You're 17. You built it with your YouTube money. On Saturdays you clear tables, so nobody knows."},
+  {"scene": "back", "who": "NARRATOR", "text": "Tonight her mom is here to sell her cakes. If this place buys them, her family's bakery survives."},
+  {"scene": "back", "who": "MIA", "text": "Mom, stop. He's nice to me."},
+  {"scene": "back", "who": "MOM", "text": "Nice doesn't pay rent. Now where is the owner?"},
+  {"scene": "boss", "who": "NARRATOR", "text": "The manager walks right past her. To you."},
+  {"scene": "boss", "who": "BOB", "text": "Boss? Your 8 o'clock is here. The cake lady.", "hit": true},
+  {"scene": "boss", "who": "MOM", "text": "Boss?! The busboy?!", "hit": true},
+  {"scene": "boss", "who": "MIA", "text": "Wait. You own this place?"},
+  {"scene": "end", "who": "NARRATOR", "text": "Buy her cakes, or make her clear the table first? A or B?"}
+ ]
+}
