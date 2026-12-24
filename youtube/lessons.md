@@ -658,3 +658,14 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-22 (lockedin, USER DECISION): length stays 45-60 s: "45 to 60 seconds, if not it loses quality." Don't
   shorten stories to chase the first batch; the 2026-12-21 length finding stays a note, not a rule. Next lockedin
   video changes the first 3 seconds instead (see `research/100k-plan-2026-12-16.md`).
+- 2026-12-23 (ghost, settled): the 3 h likes cut drops premises the algorithm keeps pushing. lotto1, "dropped" at 3 h
+  (3.4%, 8,182 views), reached 35,324 views in 20 h (4.3x; hotel1 grew 2.5x) and beat that day's own trial (31,252);
+  likes rose to 4.1% as reach widened. Rule change: 3 h is a warning only; judge a new Part 1 at 24 h on views AND
+  likes (Part 2 bar stays 5%+ and 20K+).
+- 2026-12-23 (ghost, mistake): I wrote a new Short into `video/src/h1/Short.tsx` without checking it existed: it was the
+  $100 series' file (session 3). Caught before it reached main, restored. Rule for every session: before creating a
+  `video/src/<xx>/` folder, `ls video/src/<xx>` first; pick an unused name.
+- 2026-12-23 (misterwhatif): a Part 2 revives its Part 1: tip1 gained +1,030 views in the 24 h after tip2 went up
+  (vs +610 in the 12 h before, slowing), while tip2 itself got 39% of tip1's 24 h views (2,623 vs 6,767). Count a
+  part's value as its own views + the lift on Part 1; and post the next part while Part 1 is still slowly climbing.
+- 2026-12-23 (misterwhatif, crane1 at 3 h, 1,763 views, small sample): a new Part 1 on a fresh premise (homeless man was a billionaire) got only 49% of tip1's 3 h views and 41% watch (tip1 ~55%) on the same account and slot family. Two likely causes to test next: (1) a 5 s narrator set-up line right after the hook (3.5-8.6 s) where nothing new happens; keep the 3-9 s window on action or a new character, (2) the vote punished an innocent bystander (the bully's dad): the top viewer comment was "it was Chase's mistake, not his dad's". A villain-fate vote must target the villain himself, or viewers argue with the premise instead of picking.

@@ -1,0 +1,21 @@
+{
+ "title": "I Fed A Homeless Man For 200 Days. He Was A Billionaire (Part 1)",
+ "pace": {"gap": 0.12, "scene_gap": 0.22},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "LENA": "waitress", "CHASE": "rich", "CRANE": "dad", "DRIVER": "man"},
+ "facts": [
+  {"fact": "New misterwhatif Part 1 (2026-12-23), the 'homeless man was secretly rich' family: Dhar Mann 'Homeless Man's LIFE IS CHANGED' 27.9M, 'CEO Catches A Homeless Man Stealing Pizza' 23.3M, MSA 'I turned a homeless into a billionaire' 24.5M; no short animated version near the top.", "source": "research/series-crane-2026-12-23.md"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "CHASE", "text": "You gave your lunch to a bum again? Pathetic.", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "For 200 days, you fed the old man at the school gate. Today, a limo stops in front of him.", "say": "For two hundred days, you fed the old man at the school gate. Today, a limo stops in front of him.", "hit": true},
+  {"scene": "limo", "who": "DRIVER", "text": "Mr. Crane. Your car, sir."},
+  {"scene": "limo", "who": "LENA", "text": "Victor Crane? The billionaire?"},
+  {"scene": "limo", "who": "CHASE", "text": "No way. My dad works for Victor Crane."},
+  {"scene": "office", "who": "NARRATOR", "text": "Next morning, you're called to the principal's office. Crane is sitting in his chair."},
+  {"scene": "office", "who": "CRANE", "text": "I sat at that gate for 200 days, looking for one kind person. You're it.", "say": "I sat at that gate for two hundred days, looking for one kind person. You're it."},
+  {"scene": "office", "who": "CRANE", "text": "So here's 1 million dollars.", "say": "So here's one million dollars!", "hit": true},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then Chase walks in. With his dad."},
+  {"scene": "twist", "who": "CRANE", "text": "Your son threw food at me for 200 days. So you decide, kid. Does his dad keep his job?", "say": "Your son threw food at me for two hundred days. So you decide, kid. Does his dad keep his job?", "hit": true},
+  {"scene": "end", "who": "NARRATOR", "text": "Save his dad, or fire him? You decide."}
+ ]
+}

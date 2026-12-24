@@ -1,0 +1,20 @@
+{
+ "title": "A Stranger Tipped Me $1,000,000 (Part 3)",
+ "pace": {"gap": 0.12, "scene_gap": 0.22},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "MIA": "lily", "TYLER": "rich3", "TDAD": "older", "WALTER": "grandpa"},
+ "facts": [
+  {"fact": "Part 3 of the tip series; the vote on Part 2 (Instagram misterwhatif12) chose 'find the old man': 10 likes + 5 comments vs 1 like + 1 comment for 'hide the money'. Viewers guessed Tyler's family was behind it.", "source": "youtube/misterwhatif-posts.md, tip2 24 h row"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "YOU", "text": "Walter didn't vanish. Someone took him.", "hit": true},
+  {"scene": "hook", "who": "TYLER", "text": "Cops think it was you, waiter boy."},
+  {"scene": "clue", "who": "NARRATOR", "text": "Then Mia shows you a video from last night. Tyler's dad, pulling an old man into the bank.", "hit": true},
+  {"scene": "clue", "who": "MIA", "text": "That's Walter. We have to go. Now."},
+  {"scene": "vault", "who": "NARRATOR", "text": "Midnight. The back door is open."},
+  {"scene": "vault", "who": "TDAD", "text": "Sign it, Dad. Give me the bank."},
+  {"scene": "vault", "who": "WALTER", "text": "Never. When I die, it all goes to the waiter boy.", "hit": true},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then Mia's phone rings. Loud."},
+  {"scene": "twist", "who": "TDAD", "text": "Who's there?", "hit": true},
+  {"scene": "end", "who": "NARRATOR", "text": "Run for help, or save Walter now? You decide."}
+ ]
+}
