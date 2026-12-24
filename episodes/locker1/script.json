@@ -1,0 +1,19 @@
+{
+ "title": "I Found $1,000,000 In My Locker (Part 1)",
+ "pace": {"gap": 0.12, "scene_gap": 0.22},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "LENA": "waitress", "BRAD": "rich", "PRINCIPAL": "man"},
+ "facts": [
+  {"fact": "Premise family: found money / a rich kid steals credit; the vote targets the villain himself (crane1 lesson 2026-12-23).", "source": "research/next-part1-plan-2026-12-24.md"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "BRAD", "text": "Move, broke boy.", "hit": true},
+  {"scene": "hook", "who": "LENA", "text": "Wait... is that money?"},
+  {"scene": "hook", "who": "NARRATOR", "text": "1 million dollars. And a note with your name on it.", "say": "One million dollars. And a note with your name on it.", "hit": true},
+  {"scene": "note", "who": "YOU", "text": "To the kindest kid in school. It's mine!"},
+  {"scene": "claim", "who": "BRAD", "text": "That's my dad's money. He stole it!"},
+  {"scene": "claim", "who": "PRINCIPAL", "text": "Brad's family pays for this school. Hand it over."},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then Brad rips up your note."},
+  {"scene": "twist", "who": "BRAD", "text": "Thanks for the million, broke boy.", "hit": true},
+  {"scene": "end", "who": "NARRATOR", "text": "Steal it back, or expose him? You decide."}
+ ]
+}

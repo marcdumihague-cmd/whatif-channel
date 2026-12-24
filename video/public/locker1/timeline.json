@@ -1,0 +1,72 @@
+{
+ "duration": 23.165,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "BRAD",
+   "text": "Move, broke boy.",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.814
+  },
+  {
+   "scene": "hook",
+   "who": "LENA",
+   "text": "Wait... is that money?",
+   "start": 1.934,
+   "end": 3.752
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "1 million dollars. And a note with your name on it.",
+   "say": "One million dollars. And a note with your name on it.",
+   "hit": true,
+   "start": 3.872,
+   "end": 7.292
+  },
+  {
+   "scene": "note",
+   "who": "YOU",
+   "text": "To the kindest kid in school. It's mine!",
+   "start": 7.512,
+   "end": 9.693
+  },
+  {
+   "scene": "claim",
+   "who": "BRAD",
+   "text": "That's my dad's money. He stole it!",
+   "start": 9.913,
+   "end": 12.167
+  },
+  {
+   "scene": "claim",
+   "who": "PRINCIPAL",
+   "text": "Brad's family pays for this school. Hand it over.",
+   "start": 12.287,
+   "end": 14.841
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then Brad rips up your note.",
+   "start": 15.061,
+   "end": 16.518
+  },
+  {
+   "scene": "twist",
+   "who": "BRAD",
+   "text": "Thanks for the million, broke boy.",
+   "hit": true,
+   "start": 16.638,
+   "end": 18.317
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Steal it back, or expose him? You decide.",
+   "start": 18.537,
+   "end": 21.965
+  }
+ ]
+}
