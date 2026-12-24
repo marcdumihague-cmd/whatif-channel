@@ -63,3 +63,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-23 | crane1 stats @3 h | 1,763 views (49% of tip1's 3,607, 84% of tip2's 2,105) / 1,345 reach / 17.6 s of 42.4 s (41%, tip1 ~55%) / 20 likes / 1 save / 0 shares / 13 comments (vote so far: B 7 incl. 6 from one user, A 3; top viewer comment objects 'it was Chase's mistake not his dad's'); 36 followers |
 | 2026-12-24 | tip3 | 18121217177597144 | https://www.instagram.com/reel/DhVKooYofC1/ |
 | 2026-12-24 | tip3 vote comments | A run for help 17876861496647027, B save Walter now 17889143460629253 (posted 12:07 UTC; crane1 1,826 flat since 3 h, tip2 2,721 at post time) |
+| 2026-12-24 | tip3 stats @1 h | 240 views (16% of tip2's 1,462 at 1 h, 14% of tip1's 1,684) / 113 reach / 9.1 s of 27.7 s (33%) / 0 likes / 0 saves / 0 shares / 0 viewer comments; Christmas Eve 12:07 UTC; 36 followers |
