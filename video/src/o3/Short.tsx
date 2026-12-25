@@ -6,6 +6,8 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import timeline from "../../public/own3/timeline.json";
 import lips from "../../public/own3/lips.json";
+import timelineYT from "../../public/own3yt/timeline.json";
+import lipsYT from "../../public/own3yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, font, Layer, Grad, Bloom, Shafts, Dust, extra, HOST, Look, Pose } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
@@ -15,9 +17,14 @@ import { T, Crowd, LivingRoom, Couch } from "../tw/sets";
 import { LawOffice } from "../me/sets";
 import { ME, ELLA, DAD, LAWYER, Porch, Will } from "../ow/Short";
 
-const TL = timeline as Timeline;
-const { S, F, say } = lines(TL, lips);
-export const DURATION = TL.duration;
+const TL = timeline as Timeline, TLY = timelineYT as Timeline;
+const IG = lines(TL, lips), YTL = lines(TLY, lipsYT);
+// shortcut: module-level cut switch (YT = the TikTok/YouTube cut, no vote card), set by each export before it renders; fine while each render shows one composition
+let YT = false;
+const cur = () => (YT ? YTL : IG);
+const S = (i: number) => cur().S(i), F = (i: number, k: number) => cur().F(i, k);
+const say = (t: number, who: string) => cur().say(t, who);
+export const DURATION = TL.duration, DURATION_YT = TLY.duration;
 
 // on both knees, hands clasped up: shins flat on the floor behind him (checked in a test still: reads as kneeling)
 export const KNEEL: Partial<Pose> = { y: 106, hL: 6, kL: -100, hR: 14, kR: -104, aL: 30, eL: -140, aR: 30, eR: -140, head: 12, lean: -4 };
@@ -134,7 +141,7 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={820} y={985} look={ELLA} mood="sad" t={t} p={pose("slump", { turn: 0.4 })} seed={3} />
         </Porch>
       </VFrame>
-      <div style={{ position: "absolute", left: 70, right: 70, top: 380, borderRadius: 40, background: "#FFFFFF", border: "10px solid #0B0E1A", transform: `scale(${Math.min(1, ease(t, S(4), S(4) + 0.3))}) rotate(-2deg)`, fontFamily: font, fontWeight: 900, padding: "24px 30px" }}>
+      {!YT && <div style={{ position: "absolute", left: 70, right: 70, top: 380, borderRadius: 40, background: "#FFFFFF", border: "10px solid #0B0E1A", transform: `scale(${Math.min(1, ease(t, S(4), S(4) + 0.3))}) rotate(-2deg)`, fontFamily: font, fontWeight: 900, padding: "24px 30px" }}>
         <div style={{ fontSize: 38, color: "#6B7390" }}>YOUR VOTE · PART 2</div>
         {([["A  TELL HER", 551, "#9FD3F0"], ["B  FIRE HIM", 761, "#FF6B6B"]] as const).map(([l, n, c]) => (
           <div key={l} style={{ marginTop: 16 }}>
@@ -142,7 +149,8 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
             <div style={{ height: 34, borderRadius: 17, background: "#E8E8F0" }}><div style={{ width: bar(n), height: 34, borderRadius: 17, background: c }} /></div>
           </div>
         ))}
-      </div>
+      </div>}
+      {YT && <BigWord t={t} at={S(4) + 0.1} text="FOR REAL." c="#FFE14A" top={420} size={150} />}
       {t > S(4) + 1.2 && <BigWord t={t} at={S(4) + 1.2} text="FIRE HIM" c="#FF6B6B" top={1000} size={150} />}
     </AbsoluteFill>
   );
@@ -286,12 +294,13 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
 const worth = (t: number) => 2400000000 * ease(t, 0.2, 1.6);
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, office: Strut, meeting: Meeting, payoff: Payoff, news: Night, end: End };
 const Main: React.FC = () => (
-  <VShell titles={{ recap: "PREVIOUSLY", office: "MONDAY", news: "THAT NIGHT" }} timeline={TL} name="own3" shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD" }} bg="#1E2236"
+  <VShell titles={{ recap: "PREVIOUSLY", office: "MONDAY", news: "THAT NIGHT" }} timeline={YT ? TLY : TL} name={YT ? "own3yt" : "own3"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD" }} bg="#1E2236"
     hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={Math.round(worth(t))} moving={t > 0.2 && t < 1.6} c="#6BFFA6" />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
-export const Short: React.FC = () => { HOOK = ["I FIRED MY CRUSH'S DAD", "IN FRONT OF HER"]; return <Main />; };
-export const ShortFollow: React.FC = () => { HOOK = ["YOU VOTED: FIRE HIM", "SO I DID"]; return <Main />; };
+export const ShortYT: React.FC = () => { YT = true; HOOK = ["I FIRED MY CRUSH'S DAD", "IN FRONT OF HER"]; return <Main />; };
+export const Short: React.FC = () => { YT = false; HOOK = ["I FIRED MY CRUSH'S DAD", "IN FRONT OF HER"]; return <Main />; };
+export const ShortFollow: React.FC = () => { YT = false; HOOK = ["YOU VOTED: FIRE HIM", "SO I DID"]; return <Main />; };
 // extra trials (user, 2026-12-19: post 3-5 trials): same video, a different frame-1 card each, to test hooks
-export const ShortB: React.FC = () => { HOOK = ["HER DAD CALLED ME BROKE", "SO I FIRED HIM"]; return <Main />; };
-export const ShortC: React.FC = () => { HOOK = ["HE BEGGED ON HIS KNEES", "400 PEOPLE WATCHED"]; return <Main />; };
+export const ShortB: React.FC = () => { YT = false; HOOK = ["HER DAD CALLED ME BROKE", "SO I FIRED HIM"]; return <Main />; };
+export const ShortC: React.FC = () => { YT = false; HOOK = ["HE BEGGED ON HIS KNEES", "400 PEOPLE WATCHED"]; return <Main />; };
