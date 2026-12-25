@@ -1,0 +1,23 @@
+{
+ "title": "My Crush's Dad Doesn't Know I Own His Bank (Part 1)",
+ "series": "vault",
+ "part": 1,
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "NOVA": "waitress", "DAD": "dad", "ASSIST": "woman2"},
+ "facts": [],
+ "lines": [
+  {"scene": "porch", "who": "DAD", "text": "Prom? With my daughter? Kid, you can't even afford a suit.", "hit": true},
+  {"scene": "porch", "who": "NARRATOR", "text": "He has no idea you own the bank that holds his house.", "hit": true},
+  {"scene": "will", "who": "NARRATOR", "text": "Last month, your grandma left you her bank. 3 billion dollars."},
+  {"scene": "will", "who": "NARRATOR", "text": "You're 17. So nobody knows. Not even her."},
+  {"scene": "porch2", "who": "NOVA", "text": "Dad! Stop. He's my best friend."},
+  {"scene": "porch2", "who": "DAD", "text": "Friend. Keep it that way."},
+  {"scene": "bank", "who": "NARRATOR", "text": "Monday. Your first day at the bank. You show up in a hoodie."},
+  {"scene": "bank", "who": "ASSIST", "text": "Sir, sign the house seizures. 200 homes. Today."},
+  {"scene": "bank", "who": "NARRATOR", "text": "Home number 1.", "hit": true},
+  {"scene": "call", "who": "NOVA", "text": "If the bank takes our house, we have to move away. Forever."},
+  {"scene": "door", "who": "NARRATOR", "text": "Then the door opens. It's her dad. Here to beg the new owner."},
+  {"scene": "door", "who": "DAD", "text": "Please. Whoever you are. My daughter grew up in that house.", "hit": true},
+  {"scene": "end", "who": "NARRATOR", "text": "Take his house, or save it? A or B?"}
+ ]
+}
