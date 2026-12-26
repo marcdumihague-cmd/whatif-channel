@@ -69,3 +69,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-24 | tip3 stats @24 h | 1,041 views (40% of tip2's 2,623) / 804 reach / 12.0 s of 27.7 s (43%) / 7 likes / 0 saves / 0 shares / 3 viewer comments, all B save Walter (answered); 37 followers. Series PAUSED: each part keeps ~40% of the last. |
 | 2026-12-26 | locker1 | 18186137518446143 | https://www.instagram.com/reel/DhaULMqqPrm/ |
 | 2026-12-26 | locker1 vote comments | A 18161207131532866 steal it back, B 18466636117124465 expose him (media 18186137518446143). tip3 at ~48 h: 1,080. |
+| 2026-12-26 | locker1 stats @1 h | 179 views / 127 reach / 9.3 s of 23.2 s (40%) / 1 like / 0 saves / 0 shares / 0 viewer comments; vote B 1 like. Slow start (tip1 1,684, crane1 955 at 1 h; tip1 also had a slow first 30 min). |
