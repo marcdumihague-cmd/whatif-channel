@@ -30,7 +30,10 @@ Walmart After Closing 1 Year (Full Story)"; "The Full Story (All 6 Parts)" compi
 `research/series-ghost-2026-12-04.md`). No vidIQ scoring this time (user, 2026-12-16: no vidIQ credits).
 Alternative to A/B test in Studio: `I'm Secretly My Crush's Favorite YouTuber (Full Story)`.
 
-## Thumbnail
+## Thumbnail (v2, 2026-12-26, use this one: `video/out/ghostfull-thumb2.png`, comp `GhostFullThumb2`)
+User asked for a better one. v1 was a crowd of 15 small faces, and the secret did not read. v2: 2 big faces only, you smirking with the GHOST mask in your hand, Zoe with heart eyes over GHOST on her phone, "SHE HAS NO IDEA" + "4M SUBS". The whole premise in one look, readable at 320x180.
+
+### v1 (old)
 You (hoodie) in the white GHOST mask in the school cafeteria, the whole school and Zoe staring in shock (the Part 2 unmasking, 1:16; it read clearer than the prom shots, which are busy and dark at feed size); 3 words "SHE HAS NO IDEA"
 + a "$300,000" tag. Why: one face reveal = the series' premise in a picture; the winners' thumbnails in
 `research/what-wins-2026-12-03.md` are a character, a big emotion and 2-4 words. Checked at feed size.

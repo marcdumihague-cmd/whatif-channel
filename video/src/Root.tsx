@@ -50,7 +50,7 @@ import { Short as Ghost5, DURATION as GH5_DURATION, ShortYT as Ghost5YT, ShortTr
 import { Short as Ghost9, DURATION as GH9_DURATION, ShortYT as Ghost9YT, ShortTrial as Ghost9Trial, ShortFollow as Ghost9Follow, DURATION_YT as GH9Y_DURATION } from "./g9/Short";
 import { Short as Ghost10, DURATION as GH10_DURATION, ShortYT as Ghost10YT, ShortTrial as Ghost10Trial, ShortFollow as Ghost10Follow, DURATION_YT as GH10Y_DURATION } from "./g10/Short";
 import { Short as Ghost12, DURATION as GH12_DURATION } from "./g12/Short";
-import { Long as GhostFull, Thumb as GhostFullThumb, DURATION as GHF_DURATION } from "./gl/Long";
+import { Long as GhostFull, Thumb2 as GhostFullThumb2, Thumb as GhostFullThumb, DURATION as GHF_DURATION } from "./gl/Long";
 import { Long as OwnFull, Thumb as OwnFullThumb, DURATION as OWNF_DURATION } from "./owl/Long";
 import { Short as Ghost11, DURATION as GH11_DURATION, ShortYT as Ghost11YT, ShortTrial as Ghost11Trial, ShortFollow as Ghost11Follow, DURATION_YT as GH11Y_DURATION } from "./g11/Short";
 import { Short as Own1, ShortFollow as Own1Follow, ShortYT as Own1YT, DURATION as OWN1_DURATION, DURATION_YT as OWN1Y_DURATION } from "./ow/Short";
@@ -199,6 +199,7 @@ export const Root = () => (
     <Composition id="Ghost11Follow" component={Ghost11Follow} durationInFrames={Math.ceil(GH11_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="GhostFull" component={GhostFull} durationInFrames={Math.ceil(GHF_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Still id="GhostFullThumb" component={GhostFullThumb} width={1280} height={720} />
+    <Still id="GhostFullThumb2" component={GhostFullThumb2} width={1280} height={720} />
     <Composition id="OwnFull" component={OwnFull} durationInFrames={Math.ceil(OWNF_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Still id="OwnFullThumb" component={OwnFullThumb} width={1280} height={720} />
     <Composition id="Ghost12" component={Ghost12} durationInFrames={Math.ceil(GH12_DURATION * FPS)} fps={FPS} width={1080} height={1920} />

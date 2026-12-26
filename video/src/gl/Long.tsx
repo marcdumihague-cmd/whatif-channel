@@ -8,7 +8,8 @@ import React from "react";
 import { AbsoluteFill, Audio, Freeze, staticFile } from "remotion";
 import timeline from "../../public/ghostfull/timeline.json";
 import { useT, pop, ease } from "../ll/kit";
-import { Captions, font } from "../v2/kit";
+import { Captions, font, Person, pose } from "../v2/kit";
+import { ME, ZOE, MaskHeld, Mask } from "../gh/Short";
 import { LongCtx, OV } from "../v2/vertical";
 import { ShortYT as P1 } from "../gh/Short";
 import { ShortYT as P2 } from "../g2/Short";
@@ -101,3 +102,23 @@ export const Thumb: React.FC<{ at?: number }> = ({ at = 76 }) => {
     </AbsoluteFill>
   );
 };
+
+// Thumbnail v2 (2026-12-26, user: "give me a better thumbnail"): 2 big faces instead of a crowd. Zoe swoons over GHOST
+// on her phone; you stand behind her with the mask in your hand, smirking. The secret reads at feed size in one look.
+export const Thumb2: React.FC = () => (
+  <AbsoluteFill style={{ background: "radial-gradient(circle at 70% 40%, #FF7BB0 0%, #8C2F6B 45%, #1A0F2E 100%)", overflow: "hidden" }}>
+    <svg viewBox="0 0 1280 720" style={{ position: "absolute", inset: 0 }}>
+      {[...Array(14)].map((_, i) => <path key={i} d={`M 900 330 L ${900 + 1400 * Math.cos(i / 14 * 6.283)} ${330 + 1400 * Math.sin(i / 14 * 6.283)} L ${900 + 1400 * Math.cos((i + 0.45) / 14 * 6.283)} ${330 + 1400 * Math.sin((i + 0.45) / 14 * 6.283)} Z`} fill="#FFFFFF" opacity={0.07} />)}
+      <Person x={330} y={1180} look={ME} mood="smug" t={1} s={1.75} p={pose("holdUp", { turn: 0.3 })} hold={<MaskHeld />} shadow={false} />
+      <Person x={900} y={1230} look={ZOE} mood="love" t={1} s={1.9} p={pose("holdBoth", { turn: -0.3 })} flip shadow={false} />
+    </svg>
+    <div style={{ position: "absolute", left: 30, top: 28, fontFamily: font, fontWeight: 900, fontSize: 104, lineHeight: 0.95, color: "#FFFFFF", WebkitTextStroke: "14px #0B0E1A", paintOrder: "stroke", transform: "rotate(-3deg)" }}>SHE HAS<br /><span style={{ color: "#FFE14A" }}>NO IDEA</span></div>
+    <div style={{ position: "absolute", left: 700, top: 455, width: 210, height: 300, borderRadius: 30, background: "#14172A", border: "8px solid #0B0E1A", transform: "rotate(-10deg)", boxShadow: "0 0 50px #FFFFFF88", overflow: "hidden" }}>
+      <div style={{ position: "absolute", inset: 10, borderRadius: 20, background: "linear-gradient(#2B3160, #151936)" }} />
+      <svg viewBox="-150 -150 300 300" style={{ position: "absolute", left: 35, top: 22, width: 140, height: 140 }}><Mask /></svg>
+      <div style={{ position: "absolute", top: 165, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 40, color: "#FFFFFF" }}>GHOST ✓</div>
+      <div style={{ position: "absolute", top: 212, left: 0, right: 0, textAlign: "center", fontSize: 44 }}>❤️❤️</div>
+    </div>
+    <div style={{ position: "absolute", right: 34, top: 40, padding: "8px 22px", borderRadius: 16, background: "#E0353F", border: "7px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 52, color: "#FFFFFF", transform: "rotate(5deg)" }}>4M SUBS</div>
+  </AbsoluteFill>
+);
