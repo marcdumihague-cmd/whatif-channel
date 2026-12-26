@@ -1,0 +1,117 @@
+{
+ "title": "My Crush's Dad Doesn't Know I Own His Company (Part 3) (YouTube/TikTok cut)",
+ "series": "own",
+ "part": 3,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ELLA": "lily",
+  "DAD": "older"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "Please! Not in front of my daughter!",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Too late. You're firing him. In front of everyone."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own his company."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "He found out. Then told Ella to date you, or they lose the house."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you fire him. For real."
+  },
+  {
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "Monday. He struts into the office like he owns it."
+  },
+  {
+   "scene": "office",
+   "who": "DAD",
+   "text": "My daughter's dating the owner. Nobody can touch me."
+  },
+  {
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "He even puts his name on the corner office."
+  },
+  {
+   "scene": "meeting",
+   "who": "NARRATOR",
+   "text": "So you call everyone in. 400 workers. And Ella."
+  },
+  {
+   "scene": "meeting",
+   "who": "DAD",
+   "text": "Son! Tell them who's family!"
+  },
+  {
+   "scene": "meeting",
+   "who": "YOU",
+   "text": "You said I can't even afford her dinner.",
+   "hit": true
+  },
+  {
+   "scene": "meeting",
+   "who": "YOU",
+   "text": "I can. I just can't afford you. You're fired.",
+   "hit": true
+  },
+  {
+   "scene": "payoff",
+   "who": "NARRATOR",
+   "text": "Security takes his badge. His name comes off the door."
+  },
+  {
+   "scene": "payoff",
+   "who": "DAD",
+   "text": "Ella... tell him. Please."
+  },
+  {
+   "scene": "payoff",
+   "who": "ELLA",
+   "text": "You used me, Dad.",
+   "hit": true
+  },
+  {
+   "scene": "payoff",
+   "who": "NARRATOR",
+   "text": "He walks out with a box. Past 400 phones."
+  },
+  {
+   "scene": "news",
+   "who": "NARRATOR",
+   "text": "That night, he's on the news."
+  },
+  {
+   "scene": "news",
+   "who": "DAD",
+   "text": "That kid fired me. Ask him where his money really came from."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Go on TV and tell your side, or find Ella first? Which one would you pick?"
+  }
+ ]
+}

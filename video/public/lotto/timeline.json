@@ -1,0 +1,95 @@
+{
+ "duration": 38.745,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MIA",
+   "text": "A cashier? You'll be broke forever. Keep my trash.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.572
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "That trash just won 10 million dollars.",
+   "hit": true,
+   "start": 3.752,
+   "end": 5.933
+  },
+  {
+   "scene": "check",
+   "who": "NARRATOR",
+   "text": "You check it 3 times. The claim office opens Monday.",
+   "start": 6.233,
+   "end": 9.368
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "Saturday, she's back. With her boyfriend.",
+   "start": 9.668,
+   "end": 12.795
+  },
+  {
+   "scene": "back",
+   "who": "CHAD",
+   "text": "Babe, the broke kid is staring at you again.",
+   "start": 12.975,
+   "end": 15.072
+  },
+  {
+   "scene": "tv",
+   "who": "NARRATOR",
+   "text": "Then the TV says it. The winning ticket was sold right here.",
+   "start": 15.372,
+   "end": 18.504
+  },
+  {
+   "scene": "tv",
+   "who": "MIA",
+   "text": "Leo? Did you see a ticket? In your jar?",
+   "hit": true,
+   "start": 18.684,
+   "end": 21.748
+  },
+  {
+   "scene": "payoff",
+   "who": "YOU",
+   "text": "You said keep your trash. So I did.",
+   "hit": true,
+   "start": 22.048,
+   "end": 24.682
+  },
+  {
+   "scene": "payoff",
+   "who": "MIA",
+   "text": "That's my ticket! I'll sue you!",
+   "start": 24.862,
+   "end": 26.902
+  },
+  {
+   "scene": "payoff",
+   "who": "YOU",
+   "text": "You threw it in my tip jar. On camera.",
+   "hit": true,
+   "start": 27.082,
+   "end": 29.629
+  },
+  {
+   "scene": "payoff",
+   "who": "CHAD",
+   "text": "You threw away 10 million dollars? We're done.",
+   "hit": true,
+   "start": 29.809,
+   "end": 33.446
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Monday, you cash it. 10 million dollars. What would you do?",
+   "start": 33.746,
+   "end": 37.545
+  }
+ ]
+}

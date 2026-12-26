@@ -142,7 +142,7 @@ for i, line in enumerate(script["lines"]):
         gap = SCENE_GAP if line["scene"] != script["lines"][i - 1]["scene"] else GAP
         chunks.append(np.zeros(int(gap * SR), dtype=np.float32))
         t += gap
-    audio = faster(cached(line))
+    audio = faster(cached(line), line.get("speed"))  # "speed": 1 keeps a take as recorded
     chunks.append(audio)
     timeline.append({**line, "start": round(t, 3), "end": round(t + len(audio) / SR, 3)})
     t += len(audio) / SR

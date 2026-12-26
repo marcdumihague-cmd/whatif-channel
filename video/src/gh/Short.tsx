@@ -10,7 +10,7 @@ import lipsYT from "../../public/ghost1yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, Mood, Look, YOU, MOM, extra, font, World, Layer } from "../v2/kit";
 import { lines, at, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Follow, PhoneCard, Bubble, Label } from "../v2/shortkit";
 import { Cafeteria, LunchTable, Bedroom, Hallway, Street } from "../tw/sets";
 
@@ -34,7 +34,7 @@ export const MaskHeld: React.FC = () => <g transform="translate(0 -40) scale(0.5
 const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean) => {
 const { S, E, F, say } = lines(TL, lp);
 const subs = (t: number) => Math.round(4012000 + t * 420);
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => React.useContext(LongCtx).on || t > S(1) ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 1</div>
 );
 // GHOST's video, as it looks on a phone (an inline SVG thumbnail)
@@ -150,7 +150,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
         <Bubble t={t} at={S(14)}>I know it's you.</Bubble>
         <Bubble t={t} at={F(14, 0.4)}>Play along, or everyone sees your face.</Bubble>
       </PhoneCard>}
-      {t >= S(15) - 0.1 && <div style={{ position: "absolute", top: 380, left: 60, right: 60, padding: "22px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 60, color: "#FFFFFF", lineHeight: 1.1 }}>{yt ? "WHAT WOULD YOU DO?" : "WHAT DO I DO?"}<div style={{ fontSize: 40, color: "#FFE14A", marginTop: 8 }}>{yt ? "PART 2 IS NEXT" : "TOP COMMENT DECIDES"}</div></div>}
+      {!React.useContext(LongCtx).on && t >= S(15) - 0.1 && <div style={{ position: "absolute", top: 380, left: 60, right: 60, padding: "22px 10px", borderRadius: 30, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 60, color: "#FFFFFF", lineHeight: 1.1 }}>{yt ? "WHAT WOULD YOU DO?" : "WHAT DO I DO?"}<div style={{ fontSize: 40, color: "#FFE14A", marginTop: 8 }}>{yt ? "PART 2 IS NEXT" : "TOP COMMENT DECIDES"}</div></div>}
       <Follow t={t} at={S(15) + 0.6} text={yt ? "Subscribe for Part 2" : "+ Follow for Part 2"} />
     </AbsoluteFill>
   );

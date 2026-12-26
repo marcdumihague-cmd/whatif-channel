@@ -35,6 +35,7 @@
 | 2026-12-09 18:05 (10.7 h, trial) | ghost5-trialB | 7,415 | 4,674 | 199 | 37 | | | 34.3 s of 56.6 s | |
 | 2026-12-10 21:35 (14 h, trial) | ghost6-trialA (I PAID $2,000,000 IN TAXES) | 6,141 | 3,954 | 110 | 30 | 18 | 7 | 27.4 s of 46.4 s | 2,566 |
 | 2026-12-10 21:35 (14 h, trial) | ghost6-trialB (I WENT FROM $2,000,000 TO $0) | 216 | 158 | 5 | 5 | 1 | 0 | 21.3 s of 46.4 s | |
+| 2026-12-11 06:20 (8.3 h) | ghost5-follow (I SUED MY BULLY FOR $1M IN COURT) | 4,586 | 2,855 | | 17 | | | 27.8 s of 56.6 s | 2,584 |
 | 2026-12-06 | ghost3-trialA | 18005745831000974 | https://www.instagram.com/reel/DgmfMezhaqM/ |
 | 2026-12-06 | ghost3-trialB | 18032164796866122 | https://www.instagram.com/reel/DgmfaEUPnXv/ |
 | 2026-12-06 | ghost3-final | 18122604323587481 | https://www.instagram.com/reel/DgnmB7MtWyc/ |
@@ -46,3 +47,44 @@
 | 2026-12-10 | ghost6-trialA | 18120576215138764 | https://www.instagram.com/reel/DgwmWp2umlj/ |
 | 2026-12-10 | ghost6-trialB | 18158030029535004 | https://www.instagram.com/reel/DgwmirfBNfb/ |
 | 2026-12-10 | ghost5-follow | 18038561867855057 | https://www.instagram.com/reel/DgyLYFKpagO/ |
+| 2026-12-11 | ghost6-final | 18124422410073717 | https://www.instagram.com/reel/Dg00wlzyite/ |
+| 2026-12-12 | ghost7-trialA | 18065381135798881 | https://www.instagram.com/reel/Dg1t_4svh8Q/ |
+| 2026-12-12 | ghost7-trialB | 18243582157321476 | https://www.instagram.com/reel/Dg1uKMcME5-/ |
+| 2026-12-12 | ghost7-final | 18137385298689580 | https://www.instagram.com/reel/Dg3D4vMuItH/ |
+| 2026-12-13 | ghost8t-trial-b | 18059101550810490 | https://www.instagram.com/reel/Dg4USpUBYdd/ |
+| 2026-12-13 | ghost8-trial-a | 18159794284615233 | https://www.instagram.com/reel/Dg4X9YcJM12/ |
+| 2026-12-13 | ghost8-final | 18123786491076483 | https://www.instagram.com/reel/Dg5ovujp9Rt/ |
+| 2026-12-14 | ghost9t-trial-b | 18113132297290865 | https://www.instagram.com/reel/Dg65ztiKOf9/ |
+| 2026-12-14 | ghost9-trial-a | 18077500034491089 | https://www.instagram.com/reel/Dg69oKpSCpS/ |
+| 2026-12-14 | ghost9-final | 18128316322728923 | https://www.instagram.com/reel/Dg8NmiuNud5/ |
+| 2026-12-15 | ghost10t-trial-b | 18154423060552511 | https://www.instagram.com/reel/Dg9a4l-AAx4/ |
+| 2026-12-15 | ghost10-trial-a | 17968341069238282 | https://www.instagram.com/reel/Dg9gQKez1D-/ |
+| 2026-12-15 | ghost10-final | 18348248065259272 | https://www.instagram.com/reel/Dg-ybfehEXX/ |
+| 2026-12-16 | ghost11-trial-a | 18113873501312215 | https://www.instagram.com/reel/DhAAKDNgUUs/ |
+| 2026-12-16 | ghost11t-trial-b | 18103003787111477 | https://www.instagram.com/reel/DhAD_Hjh786/ |
+| 2026-12-16 | ghost11-final | 18120945539599809 | https://www.instagram.com/reel/DhBWikihsnm/ |
+| 2026-12-17 | own1-trial | 17970731463212696 | https://www.instagram.com/reel/DhCkW-8gJg1/ |
+| 2026-12-17 | own1-final | 18082537481768715 | https://www.instagram.com/reel/DhD7asNh5O9/ |
+| 2026-12-18 | own2-trial | 18189731188438722 | https://www.instagram.com/reel/DhFJLJMPFAo/ |
+| 2026-12-18 | ghost12-final | 17915482923575679 | https://www.instagram.com/reel/DhFzAdZhR7u/ |
+| 2026-12-18 | own2-final | 18097378274203066 | https://www.instagram.com/reel/DhGgsc_uX0k/ |
+| 2026-12-19 | own3-trial | 18185355694433377 | https://www.instagram.com/reel/DhHyR1WPvqc/ |
+| 2026-12-19 | own3-trialB | 18105713783650354 | https://www.instagram.com/reel/DhI1mMEQlgE/ |
+| 2026-12-19 | own3-trialC | 17967034755052546 | https://www.instagram.com/reel/DhI6PwDKYKx/ |
+| 2026-12-19 | own3-final | 18084762572392329 | https://www.instagram.com/reel/DhJFiQ2JtHQ/ |
+| 2026-12-20 | own4-trial | 18089770202708136 | https://www.instagram.com/reel/DhKS-t6KpOw/ |
+| 2026-12-20 | hotel1-trial | 18122808605468767 | https://www.instagram.com/reel/DhKiSeeBTeF/ |
+| 2026-12-20 | car1-trial | 18459754426122478 | https://www.instagram.com/reel/DhKpkWgBnWF/ |
+| 2026-12-20 | own4-followers | 17944721676404130 | https://www.instagram.com/reel/DhLqGbRTTgH/ |
+| 2026-12-21 | own5-trial | 18139823036505819 | https://www.instagram.com/reel/DhM4DsUPBH8/ |
+| 2026-12-21 | own5-followers | 18099443402703539 | https://www.instagram.com/reel/DhOPGLFhWl-/ |
+| 2026-12-22 | own6-trial | 18108240395373324 | https://www.instagram.com/reel/DhPb_Vzvlli/ |
+| 2026-12-22 | lotto1-trial | 18118032032227376 | https://www.instagram.com/reel/DhPyo6DpPJa/ |
+| 2026-12-22 | own6-followers | 18472749595141524 | https://www.instagram.com/reel/DhQz6nTBj3N/ |
+| 2026-12-23 | own7-trial | 18665214079008454 | https://www.instagram.com/reel/DhSBcbuxevF/ |
+| 2026-12-23 | bill1-trial | 18149834350608946 | https://www.instagram.com/reel/DhSFSGjIs-l/ |
+| 2026-12-23 | house1-trial | 17961089469294696 | https://www.instagram.com/reel/DhSmwIgNiwQ/ |
+| 2026-12-23 | own7-followers | 18157885744537105 | https://www.instagram.com/reel/DhTYtzeBdoD/ |
+| 2026-12-24 | cake1-trial | 17888727111528569 | https://www.instagram.com/reel/DhUlmrTMtK9/ |
+| 2026-12-25 | vault1-trial | 18121786772047303 | https://www.instagram.com/reel/DhXJ2pWMb20/ |
+| 2026-12-26 | school1-trial | 18104777798081300 | https://www.instagram.com/reel/DhZuha9BaiJ/ |

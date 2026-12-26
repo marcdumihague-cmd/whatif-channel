@@ -1,0 +1,122 @@
+{
+ "duration": 51.371,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "Ella, don't listen to him! I never paid anyone!",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.122
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "He just paid a man to steal your 2.4 billion dollars. In front of his own daughter.",
+   "start": 3.302,
+   "end": 8.249
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own his company. You guys voted: arrest him.",
+   "start": 8.549,
+   "end": 13.49
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "But first, make him say it.",
+   "start": 13.67,
+   "end": 15.21
+  },
+  {
+   "scene": "ask",
+   "who": "YOU",
+   "text": "Is it true? Did you pay him?",
+   "start": 15.51,
+   "end": 17.391
+  },
+  {
+   "scene": "ask",
+   "who": "DAD",
+   "text": "Prove it, kid. You can't prove anything.",
+   "start": 17.571,
+   "end": 20.193
+  },
+  {
+   "scene": "proof",
+   "who": "UNCLE",
+   "text": "I can. 50,000 dollars. From Rick Dawson.",
+   "hit": true,
+   "start": 20.493,
+   "end": 23.765
+  },
+  {
+   "scene": "proof",
+   "who": "NARRATOR",
+   "text": "His name. His bank. His signature.",
+   "start": 23.945,
+   "end": 26.92
+  },
+  {
+   "scene": "proof",
+   "who": "YOU",
+   "text": "You called me a thief on live TV. You're the thief.",
+   "hit": true,
+   "start": 27.1,
+   "end": 30.242
+  },
+  {
+   "scene": "proof",
+   "who": "ELLA",
+   "text": "You made me date him. So you could rob him?",
+   "start": 30.422,
+   "end": 33.556
+  },
+  {
+   "scene": "proof",
+   "who": "DAD",
+   "text": "Ella, I did it for us!",
+   "start": 33.736,
+   "end": 35.711
+  },
+  {
+   "scene": "cuff",
+   "who": "NARRATOR",
+   "text": "The officers cuff him. In front of his daughter. In front of every camera.",
+   "start": 36.011,
+   "end": 40.169
+  },
+  {
+   "scene": "bail",
+   "who": "JUDGE",
+   "text": "Bail is set at 1 million dollars.",
+   "hit": true,
+   "start": 40.469,
+   "end": 42.302
+  },
+  {
+   "scene": "bail",
+   "who": "ELLA",
+   "text": "I don't have a million dollars.",
+   "start": 42.482,
+   "end": 44.748
+  },
+  {
+   "scene": "bail",
+   "who": "NARRATOR",
+   "text": "But you do.",
+   "hit": true,
+   "start": 44.928,
+   "end": 45.727
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: pay his bail, for Ella. B: let him stay in jail.",
+   "start": 46.027,
+   "end": 50.171
+  }
+ ]
+}
