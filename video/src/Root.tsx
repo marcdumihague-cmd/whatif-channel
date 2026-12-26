@@ -65,6 +65,7 @@ import { Short as Bill1, DURATION as BILL1_DURATION } from "./b1/Short";
 import { Short as House1, DURATION as HOUSE1_DURATION } from "./hs/Short";
 import { Short as Cake1, DURATION as CAKE1_DURATION } from "./ck/Short";
 import { Short as Vault1, DURATION as VAULT1_DURATION } from "./vk/Short";
+import { Short as School1, DURATION as SCHOOL1_DURATION } from "./sc/Short";
 import { Short as Lotto1, DURATION as LOTTO1_DURATION } from "./lt/Short";
 import { Short as Lotto, DURATION as LOTTO_DURATION } from "./ls/Short";
 import { Short as Own3, ShortFollow as Own3Follow, ShortB as Own3B, ShortC as Own3C, ShortYT as Own3YT, DURATION as OWN3_DURATION, DURATION_YT as OWN3Y_DURATION } from "./o3/Short";
@@ -222,6 +223,7 @@ export const Root = () => (
     <Composition id="House1" component={House1} durationInFrames={Math.ceil(HOUSE1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Cake1" component={Cake1} durationInFrames={Math.ceil(CAKE1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Vault1" component={Vault1} durationInFrames={Math.ceil(VAULT1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="School1" component={School1} durationInFrames={Math.ceil(SCHOOL1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Lotto1" component={Lotto1} durationInFrames={Math.ceil(LOTTO1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Lotto" component={Lotto} durationInFrames={Math.ceil(LOTTO_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3Follow" component={Own3Follow} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
