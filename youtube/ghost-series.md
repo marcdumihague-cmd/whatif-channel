@@ -29,7 +29,7 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
   Since Part 9 (2026-12-14): one vote per person (two accounts posted 40 and 30 "B" comments each on Part 9).
 - Follow nudge: "+ Follow for Part N+1" pill near the end question; caption line "Follow so you don't miss Part N+1".
 - 50-65 s per part. A new place every 6-8 s.
-- After 4-6 parts: "The Full Story (All Parts)".
+- The Full Story (All Parts) only once the series is FINISHED, the whole series in one video (user, 2026-12-26: a Parts 1-4 video makes no sense when the full one comes later).
 
 ## Account profile (proposed 2026-12-04; the user sets it, the API can't)
 - Name (the field Instagram search matches): **GHOST | Animated Crush Story** (28/30). Same pattern as
