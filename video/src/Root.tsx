@@ -57,7 +57,7 @@ import { Short as Own1, ShortFollow as Own1Follow, ShortYT as Own1YT, DURATION a
 import { Short as Own2, ShortFollow as Own2Follow, ShortYT as Own2YT, DURATION as OWN2_DURATION, DURATION_YT as OWN2Y_DURATION } from "./o2/Short";
 import { Short as Car1, DURATION as CAR1_DURATION } from "./cr1/Short";
 import { Short as Hotel1, DURATION as HOTEL1_DURATION } from "./ht1/Short";
-import { Short as Own4, ShortFollow as Own4Follow, DURATION as OWN4_DURATION } from "./o4/Short";
+import { Short as Own4, ShortFollow as Own4Follow, ShortYT as Own4YT, DURATION as OWN4_DURATION, DURATION_YT as OWN4Y_DURATION } from "./o4/Short";
 import { Short as Own5, ShortFollow as Own5Follow, DURATION as OWN5_DURATION } from "./o5/Short";
 import { Short as Own6, ShortFollow as Own6Follow, DURATION as OWN6_DURATION } from "./o6/Short";
 import { Short as Own7, ShortFollow as Own7Follow, DURATION as OWN7_DURATION } from "./o7/Short";
@@ -212,6 +212,7 @@ export const Root = () => (
     <Composition id="Car1" component={Car1} durationInFrames={Math.ceil(CAR1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Hotel1" component={Hotel1} durationInFrames={Math.ceil(HOTEL1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own4" component={Own4} durationInFrames={Math.ceil(OWN4_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Own4YT" component={Own4YT} durationInFrames={Math.ceil(OWN4Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own4Follow" component={Own4Follow} durationInFrames={Math.ceil(OWN4_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own5" component={Own5} durationInFrames={Math.ceil(OWN5_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own5Follow" component={Own5Follow} durationInFrames={Math.ceil(OWN5_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
