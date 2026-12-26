@@ -67,3 +67,5 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-24 | tip3 stats @3 h | 430 views (20% of tip2's 2,105 at 3 h) / 340 reach / 10.8 s of 27.7 s (39%) / 1 like / 0 saves / 0 shares / 1 viewer comment (B, answered); crane1 1,847 (flat); Christmas Eve |
 | 2026-12-24 | crane1 stats @24 h | 1,868 views (28% of tip1's 6,767) / 1,423 reach / 17.5 s of 42.4 s (41%) / 21 likes / 1 save / 0 shares / 16 comments; vote: real viewers mostly 'save his dad' (5 A-type vs 1 B, plus one user posting B 6 times); 3 comments argue the dad is innocent. DROPPED (below 2,136). |
 | 2026-12-24 | tip3 stats @24 h | 1,041 views (40% of tip2's 2,623) / 804 reach / 12.0 s of 27.7 s (43%) / 7 likes / 0 saves / 0 shares / 3 viewer comments, all B save Walter (answered); 37 followers. Series PAUSED: each part keeps ~40% of the last. |
+| 2026-12-26 | locker1 | 18186137518446143 | https://www.instagram.com/reel/DhaULMqqPrm/ |
+| 2026-12-26 | locker1 vote comments | A 18161207131532866 steal it back, B 18466636117124465 expose him (media 18186137518446143). tip3 at ~48 h: 1,080. |
