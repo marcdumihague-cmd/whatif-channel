@@ -125,7 +125,7 @@ built on GHOST Part 1's engine (`research/ghost1-why-it-worked-2026-12-05.md`); 
 3...; a Part 1 that doesn't work is dropped, never continued.
 
 **Money goal (set in stone, user 2026-12-04):** Instagram pays nothing per view, so the money engine is the YouTube
-Partner Program on ONE YouTube channel: every vertical part also goes up there as a Short, and after every 4-6 parts a
+Partner Program on ONE YouTube channel: every vertical part also goes up there as a Short, and once a series is finished (user, 2026-12-26: never a partial "Parts 1-4" video) a
 long "The Full Story (All Parts)" video (8+ min) earns the long-form ads (10-30x Shorts per view). Milestones: 1,000
 subs -> YPP (4,000 watch hours or 10M Shorts views/90 days) -> first €100 month -> €1,000/month. Extras: Facebook Page
 cross-posts, IG Gifts/brand deals. TikTok Creator Rewards isn't open in Spain: growth only. Plan + sources:
