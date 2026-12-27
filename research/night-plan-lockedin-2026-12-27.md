@@ -13,9 +13,10 @@ Shared drawing kit (one skeleton, three looks): `video/src/nk/kit.tsx`. New face
 framings (elevator: only safety videos 0.9-7M; party: two 1.1-1.2M fan animations, nothing with the best friend cancelling it; auction: none).
 
 Steps for each: [ ] voice [ ] film [ ] stills [ ] mouths [ ] mix + hf-check [ ] render [ ] every second [ ] eyes [ ] packaging [ ] push
-- lift:
+- lift: ALL DONE (`video/out/lift.mp4`, on the `media` branch as `lift.mp4`)
 - auction:
 - party:
 
 ## Needs the user
-- Approve or reject each of the 3 before posting.
+- Approve or reject each of the 3. New (user, 21:45 UTC): ghost runs them as trial reels first and the numbers decide what lockedin posts.
+- Open question: Instagram blocks near copies, so a trial's winner may need visible changes before lockedin posts it too.
