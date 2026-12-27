@@ -1,7 +1,7 @@
 // Preview of the character rig. Scenes: line-up, every pose, run / walk cycles, a pose change, hands close up.
 import React from "react";
 import { AbsoluteFill, Composition, registerRoot, useCurrentFrame } from "remotion";
-import { Actor, ActorProps, POSES, PoseName } from "../body";
+import { Actor, ActorProps, TouchHand, POSES, PoseName } from "../body";
 import { DAY, INK, NIGHT, Plane, Stage, Who } from "../core";
 
 const Bg = ({ c = "#8C86A8", c2 = "#5B5378" }) => <AbsoluteFill style={{ background: `linear-gradient(${c}, ${c2})` }} />;
@@ -25,6 +25,10 @@ export const SCENES: Record<string, (t: number) => React.ReactNode> = {
   doc: (t) => <Sheet z={1.4} y={1100}>{A({ t, x: 540, who: "DOCTOR", face: 0.2, pose: "holdPhone", emo: "worried" })}</Sheet>,
   bed: (t) => <Sheet z={1.3} y={1000}><g>{A({ t, x: 540, who: "HALE", face: 0.4, pose: "bed", emo: "sad", inBed: true, y: 1500 })}</g></Sheet>,
   pair: (t) => <Sheet z={1.25} y={1130}>{A({ t, x: 720, who: "BRETT", face: -0.4, emo: "smug" })}{A({ t, x: 400, who: "HALE", face: 0.4, pose: "hug", emo: "cry", tears: true, outfit: "home" })}</Sheet>,
+  around: (t) => { const B = { who: "BRETT" as Who, t, x: 680, pose: "armAround" as PoseName, emo: "smug" as const, face: -0.2 }; return <Sheet z={1.45} y={850} x={560}><Actor {...B} />{A({ t, x: 400, who: "IVY", face: 0.35, turn: 0.5, pose: "handOnChest", emo: "love" })}<TouchHand {...B} /></Sheet>; },
+  homehug: (t) => { const H = { who: "HALE" as Who, t, x: 560, outfit: "home" as const, pose: "hug" as PoseName, emo: "happy" as const, face: 0.2 }; return <Sheet z={1.25} y={940} x={650}><Actor {...H} />{A({ t, x: 880, who: "BRETT", face: -0.3, pose: "crossArms", emo: "smug" })}<TouchHand {...H} /></Sheet>; },
+  shrug: (t) => <Sheet>{[0, 1, 2, 3, 4, 5].map((i) => <g key={i}>{A({ t: t + 1.08 + i * 0.06, x: 190 + (i % 3) * 350, y: 860 + Math.floor(i / 3) * 900, s: 0.66, who: "IVY", face: -0.35, pose: [[0, "handsClasped"], [1, "shrug"]] })}</g>)}</Sheet>,
+  beds: (t) => <Sheet>{(["bed", "pointAt", "reachOut"] as PoseName[]).map((n, i) => <g key={n}>{A({ t, x: 330, y: 640 + i * 620, s: 0.9, who: "HALE", face: 0.45, pose: n, inBed: true })}<rect x={0} y={560 + i * 620} width={700} height={130} fill="#6DB4B4" /></g>)}</Sheet>,
   legs: (t) => <Sheet z={1.5} y={1420}>{A({ t, x: 330, who: "ME", face: 0.3 })}{A({ t, x: 760, who: "HALE", face: -0.4 })}</Sheet>,
   hands: (t) => <Sheet z={1}>{(["stand", "handsOnHips", "fists", "handsClasped", "pointAt", "holdPhone", "reachOut", "thumbToSelf", "crossArms"] as PoseName[]).map((n, i) => { const c = [[-160, -430], [-150, -560], [-200, -450], [0, -640], [440, -790], [-40, -610], [480, -740], [-20, -650], [0, -650]][i]; return <svg key={n} x={(i % 3) * 360} y={Math.floor(i / 3) * 640} width={356} height={636} viewBox={`${c[0] - 100} ${c[1] - 178} 200 357`}><rect x={-1000} y={-2000} width={3000} height={3000} fill="#8C86A8" />{A({ t: t + i, x: 0, y: 0, face: 0.3, pose: n, who: i % 2 ? "IVY" : "ME" })}</svg>; })}</Sheet>,
 };

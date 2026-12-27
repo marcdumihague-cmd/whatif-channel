@@ -70,7 +70,7 @@ const Cel: React.FC<{ d: string | string[]; c: string; lit: Lit; line?: string; 
 };
 
 // ---------- hands: wrist at 0,0, fingers toward +y, thumb toward +x ----------
-export type HandShape = "relaxed" | "open" | "fist" | "point" | "thumb" | "phone" | "chest" | "grip" | "flat" | "type" | "clasp" | "pocket" | "none";
+export type HandShape = "relaxed" | "open" | "fist" | "point" | "thumb" | "phone" | "chest" | "grip" | "flat" | "type" | "clasp" | "wrap" | "pocket" | "none";
 type Part = { p?: P[]; w?: number[]; blob?: P[]; bare?: boolean };
 const fin = (x: number, y: number, a: number, l: number, w: number, curl = 0, curl2 = curl): Part => { const p0: P = [x, y], p1 = add(p0, dir(a), l * 0.42), p2 = add(p1, dir(a + curl), l * 0.32), p3 = add(p2, dir(a + curl + curl2), l * 0.26); return { p: [p0, p1, p2, p3], w: [w, w * 1.02, w * 0.93, w * 0.74] }; };
 const PALM: P[] = [[-14, -10], [-17, 8], [-25, 30], [-28, 48], [-18, 57], [2, 60], [21, 56], [26, 42], [23, 22], [15, 6], [14, -10]];
@@ -87,6 +87,7 @@ const HANDS: Record<Exclude<HandShape, "pocket" | "none">, { parts: Part[]; ink?
   point: { parts: [fin(18, 48, 0, 64, 10, 1, 2), { blob: FIST, bare: true }, ...knuck(1), { blob: [[10, 30], [10, 52], [20, 60], [28, 50], [29, 30]], bare: true }, { p: [[22, 12], [25, 30], [10, 44], [-6, 45]], w: [9, 9.6, 8.6, 7] }] },
   thumb: { parts: [{ p: [[14, 22], [38, 20], [56, 14], [68, 6]], w: [11, 9.8, 9.6, 7.6] }, { blob: FIST, bare: true }, ...knuck()], ink: blade([22, 34], [16, 14], 3, 1.6) },
   phone: { parts: [{ blob: [[-13, -10], [-14, 6], [-12, 26], [4, 34], [14, 84], [30, 84], [35, 62], [32, 32], [22, 8], [13, -10]], bare: true }, ...[82, 68, 54, 40].map((y, i): Part => ({ p: [[28, y - 4], [8, y], [-10, y + 2], [-23 + i * 2 + (i === 0 ? 4 : 0), y - 1]], w: [8, 8.2, 7.8, 6.4] }))] },
+  wrap: { parts: [{ blob: [[-27, -12], [-31, 0], [-28, 14], [0, 18], [28, 14], [31, 0], [26, -13], [0, -17]], bare: true }, fin(-22, 2, -5, 44, 7.6, 4), fin(-8, 4, -2, 53, 8.2, 3), fin(7, 4, 2, 53, 8.4, 1), fin(21, 1, 6, 46, 8.2, -2)] }, // fingers coming round an arm from behind
   clasp: { parts: [{ blob: [[-15, 110], [-20, 92], [-29, 74], [-27, 52], [0, 46], [27, 52], [28, 74], [18, 92], [15, 110]], bare: true }, { blob: [[-15, -10], [-20, 8], [-29, 24], [-28, 46], [0, 54], [27, 48], [28, 26], [18, 8], [15, -10]], bare: true },
     ...[20, 7, -7, -20].flatMap((x, i): Part[] => [{ p: [[x - 6, 60], [x - 6, 42], [x - 5, 27 + i * 2]], w: [7, 7.6, 6.4] }, { p: [[x, 42], [x + 1, 62], [x + 1, 77 - i * 2]], w: [7, 7.6, 6.4] }]), { p: [[24, 74], [34, 58], [32, 40]], w: [8.5, 9, 7] }, { p: [[25, 24], [38, 38], [39, 56]], w: [8.5, 9, 7] }] },
 };
@@ -109,7 +110,7 @@ const Hand: React.FC<{ at: P; h: number; s: HandShape; k: number; c: string; lit
 // ---------- poses ----------
 // Wrist targets in the chest frame of an average build: 0,0 = neck joint, shoulders near (-+128, 58), hips near y 370, x + = facing side.
 // R is the arm on the left of the screen (near arm when turned), L the other. Lengths u / f < 1 = foreshortened.
-export type Arm = { x: number; y: number; h: number; s: HandShape; z?: -1 | 1 | 2; b?: 1 | -1; u?: number; f?: number; hs?: number; w?: number; fl?: boolean }; // z: behind the body, in front, in front of the face; b = -1: elbow inward; w = how much it swings when walking, fl = the other side of the hand toward us
+export type Arm = { x: number; y: number; h: number; s: HandShape; z?: -1 | 1 | 2; b?: 1 | -1; u?: number; f?: number; hs?: number; w?: number; fl?: boolean; touch?: "hand" | "arm" }; // z: behind the body, in front, in front of the face; b = -1: elbow inward; w = how much it swings when walking, fl = the other side of the hand toward us, touch = what <TouchHand> repeats on top of the person being touched
 export type Pose = { lean: number; hip: number; crouch: number; sh: number; tilt: number; head: number; hx: number; feet: [number, number]; R: Arm; L: Arm };
 const HANG: Arm = { x: -150, y: 438, h: -2, s: "relaxed", w: 1 }, m = (a: Arm): Arm => ({ ...a, x: -a.x, h: -a.h });
 const B0: Pose = { lean: 0, hip: 8, crouch: 4, sh: 0, tilt: 1.5, head: 0, hx: 0, feet: [-66, 64], R: HANG, L: m(HANG) };
@@ -128,7 +129,8 @@ export const POSES = {
   holdPhone: mk({ lean: 2, sh: 2, head: 6, hx: 6, R: { x: -52, y: 226, h: 166, s: "phone", u: 0.92, f: 0.95 }, hip: 12 }),
   cheer: mk({ lean: -4, sh: 26, hip: 0, crouch: -2, head: -6, feet: [-104, 100], R: { x: -246, y: -262, h: 190, s: "fist", z: 2 }, L: { x: 284, y: -236, h: -196, s: "fist", z: 2 } }),
   reachOut: mk({ lean: 9, hip: 16, sh: 6, head: 2, hx: 12, feet: [-108, 96], R: { ...HANG, x: -186, y: 420 }, L: { x: 418, y: 128, h: 84, s: "open", z: 1, f: 1, fl: true } }),
-  hug: mk({ lean: 9, hip: 14, sh: 14, head: 10, hx: 18, R: { x: 178, y: 168, h: 78, s: "chest", z: 2, f: 1.05 }, L: { x: 296, y: 104, h: 64, s: "chest", z: -1, fl: true } }),
+  hug: mk({ lean: 7, hip: 14, sh: 12, head: 8, hx: 14, R: { x: 104, y: 44, h: 74, s: "chest", z: 2, touch: "arm" }, L: { x: 236, y: 130, h: 64, s: "chest", z: -1, fl: true } }),
+  armAround: mk({ lean: 3, hip: 16, tilt: -3, head: 6, hx: 6, sh: 4, R: { x: -104, y: 330, h: 30, s: "pocket", u: 0.92, f: 0.92 }, L: { x: 332, y: 206, h: -76, s: "wrap", z: -1, touch: "hand" } }),
   wipeTears: mk({ lean: 3, sh: 12, head: 8, hx: 4, feet: [-60, 56], R: { x: -76, y: -36, h: 150, s: "fist", z: 2, u: 0.76, f: 1.22, hs: 0.95 }, L: { ...m(HANG), x: 146 } }),
   leanPush: mk({ lean: 23, hip: -26, crouch: 26, sh: 8, head: -14, hx: 6, feet: [-190, 70], R: { x: 238, y: 214, h: 66, s: "grip", z: 1 }, L: { x: 292, y: 196, h: 66, s: "grip", z: -1, fl: true } }),
   typing: mk({ lean: 4, sh: 4, head: 6, hx: 8, R: { x: -66, y: 316, h: 22, s: "type", u: 0.88, f: 0.84 }, L: { x: 66, y: 316, h: -22, s: "type", u: 0.88, f: 0.84 } }),
@@ -139,6 +141,13 @@ export const POSES = {
   bed: mk({ lean: -10, sh: -4, hip: 0, head: 8, hx: 6, R: { x: -142, y: 366, h: 34, s: "flat", u: 0.88, f: 0.84 }, L: { x: 134, y: 362, h: -40, s: "flat", u: 0.88, f: 0.84 } }),
 } satisfies Record<string, Pose>;
 export type PoseName = keyof typeof POSES;
+// in bed the blanket hides everything below the stomach: idle arms rest on it, and gestures aim up at whoever stands beside the bed
+const REST: Record<"R" | "L", Arm> = { R: { x: -58, y: 246, h: 80, s: "flat", u: 0.86, f: 0.88 }, L: { x: 44, y: 254, h: -78, s: "flat", u: 0.78, f: 0.86 } };
+const BED: Partial<Record<PoseName, Partial<Pose>>> = {
+  bed: REST,
+  pointAt: { lean: -4, head: 4, hx: 10, sh: 8, tilt: -3, R: REST.R, L: { x: 212, y: 26, h: 116, s: "point", z: 1, u: 0.56, f: 0.6, hs: 1.45, fl: true } },
+  reachOut: { lean: 2, head: 4, hx: 10, sh: 6, R: REST.R, L: { x: 262, y: 92, h: 104, s: "open", z: 1, u: 0.9, f: 0.9, fl: true } },
+};
 
 // ---------- builds and clothes ----------
 type Build = { sw: number; cw: number; ww: number; hw: number; sp: number; leg: P; arm: P; k: number; nw: number };
@@ -159,7 +168,7 @@ const FIT: Record<Who, Fit> = {
   NURSE: { kind: "scrubs", top: "#4A79C4", sleeve: "#4A79C4", rib: "#3E69AE", under: "#4A79C4", pants: "#446FB6", shoe: "#EDF0F5", sole: "#FFFFFF", short: true },
   DOCTOR: { kind: "scrubs", top: "#2E9C96", sleeve: "#2E9C96", rib: "#268681", under: "#2E9C96", pants: "#2A8F8A", shoe: "#EDF0F5", sole: "#FFFFFF", short: true, glove: "#B9D8F2" },
 };
-const CARDI: Fit = { kind: "cardigan", top: "#8A2F41", sleeve: "#8A2F41", rib: "#75263A", under: "#E9E6F0", pants: "#5D5148", shoe: "#5A3826", sole: "#2E2230" };
+const CARDI: Fit = { kind: "cardigan", top: "#2F6249", sleeve: "#2F6249", rib: "#25503C", under: "#E9E6F0", pants: "#5D5148", shoe: "#5A3826", sole: "#2E2230" };
 
 // ---------- motion ----------
 // how far along a pose change is, `s` seconds after it started: a small move the wrong way, a fast start, an overshoot, a settle
@@ -170,17 +179,18 @@ const wave = (keys: P[], p: number) => { p -= Math.floor(p); let i = 0; while (i
 const RUN = { x: [[0, 128], [0.17, 0], [0.36, -168], [0.5, -205], [0.64, -84], [0.8, 92], [0.92, 158], [1, 128]] as P[], y: [[0, 0], [0.17, 0], [0.36, 8], [0.5, 128], [0.64, 172], [0.8, 128], [0.92, 40], [1, 0]] as P[], r: [[0, -14], [0.12, 0], [0.24, 6], [0.36, 42], [0.5, 82], [0.64, 62], [0.8, 14], [0.92, -16], [1, -14]] as P[] };
 const WALK = { x: [[0, 104], [0.3, 0], [0.6, -112], [0.74, -70], [0.88, 60], [1, 104]] as P[], y: [[0, 0], [0.3, 0], [0.6, 6], [0.74, 46], [0.88, 24], [1, 0]] as P[], r: [[0, -16], [0.12, 0], [0.4, 2], [0.6, 34], [0.74, 38], [0.88, -6], [1, -16]] as P[] };
 
-type ArmJ = { S: P; E: P; W: P; h: number; s: HandShape; z: number; hs: number; fl: boolean; bend: number; side: 1 | -1 };
+type ArmJ = { S: P; E: P; W: P; h: number; s: HandShape; z: number; hs: number; fl: boolean; touch?: "hand" | "arm"; bend: number; side: 1 | -1 };
 type LegJ = { H: P; K: P; A: P; r: number; dx: number; lift: number };
 type Skel = { bed: boolean; pocket: boolean;  P: P; N: P; tp: number; tc: number; head: number; f: number; R: ArmJ; L: ArmJ; lr: LegJ; ll: LegJ; B: Build; c: (x: number, y: number) => P; p: (x: number, y: number) => P };
 type Opt = { who: Who; pose: Keyed<PoseName | Partial<Pose>>; face: number; walk: number; run: number; seed: number; bed: boolean; hood: boolean };
-const full = (p: PoseName | Partial<Pose>): Pose => (typeof p === "string" ? POSES[p] : { ...B0, ...p });
+const full = (p: PoseName | Partial<Pose>, bed = false): Pose => { const q: Pose = typeof p === "string" ? { ...POSES[p], ...(bed ? BED[p] : {}) } : { ...B0, ...p };
+  return bed ? { ...q, R: q.R.y > 300 ? REST.R : q.R, L: q.L.y > 300 ? REST.L : q.L } : q; };
 const ik = (A: P, B: P, l1: number, l2: number): number => { const d = clamp(dist(A, B), Math.abs(l1 - l2) + 1, l1 + l2 - 1); return Math.acos(clamp((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1)) / rad; };
 const angleTo = (A: P, B: P) => Math.atan2(B[0] - A[0], B[1] - A[1]) / rad;
 
 const thick = (B: Build) => Math.sqrt(B.k) * lerp(1, B.hw / 104, 0.5); // leg width
 const solve = (t: number, o: Opt): Skel => {
-  const B = BUILD[o.who], f = Math.abs(o.face), K = keyed<PoseName | Partial<Pose>>(t, o.pose), a = full(K.a), b = full(K.b), first = K.k === 1 && K.since > 1e8, at = (delay: number, dur = 0.5) => (first || K.a === K.b ? 1 : arrive(K.since, delay, dur));
+  const B = BUILD[o.who], f = Math.abs(o.face), K = keyed<PoseName | Partial<Pose>>(t, o.pose), a = full(K.a, o.bed), b = full(K.b, o.bed), first = K.k === 1 && K.since > 1e8, at = (delay: number, dur = 0.5) => (first || K.a === K.b ? 1 : arrive(K.since, delay, dur));
   const kb = at(0, 0.46), kh = at(0.07, 0.5), q = (g: (p: Pose) => number, k = kb) => lerp(g(a), g(b), k), ph = t * (o.run ? o.run * 1.45 : o.walk * 0.95) + o.seed * 0.13, gait = o.run ? 1 : o.walk ? 0.45 : 0, G = o.run ? RUN : WALK;
   const br = Math.sin(t * 1.9 + o.seed * 2.1) + 0.35 * Math.sin(t * 0.83 + o.seed), n = (r: number, i: number) => noise(t * r + i * 3.1, o.seed + i);
   const bob = o.run ? 30 + 24 * Math.cos(4 * Math.PI * (ph - 0.13)) : o.walk ? 4 + 6 * Math.cos(4 * Math.PI * (ph - 0.03)) : 0, tw = gait * Math.cos(2 * Math.PI * ph); // tw = 1 when the R foot is forward
@@ -191,13 +201,14 @@ const solve = (t: number, o: Opt): Skel => {
   const tilt = q((x) => x.tilt) + n(0.27, 3) * 0.8 - (1 - f) * tw * 3, up = q((x) => x.sh) * 0.9 + br * 2.6, shoulder = (s: 1 | -1): P => rot([s * (B.sw - 20) * (s < 0 ? 1 - 0.1 * f : 1 - 0.3 * f) - s * tw * 20 * f + 5 * f, 80 * sc - up], tilt);
   const arm = (s: 1 | -1): ArmJ => {
     const S = shoulder(s), sol = (A0: Arm) => { const A = o.hood && A0.s === "pocket" ? { ...A0, x: s * 50, y: 340, h: -s * 40 } : A0.s === "pocket" ? { ...A0, x: s * B.hw * 0.72 } : A0; /* a hoodie has one pocket in front */ const l1 = B.arm[0] * (A.u ?? 1), l2 = B.arm[1] * (A.f ?? 1), W: P = [A.x * (Math.abs(A.x) > 60 && A.s !== "pocket" ? B.sw / 126 : 1) * (1 - 0.1 * f) + 20 * f, A.y * sc], th = angleTo(S, W), i = ik(S, W, l1, l2), pick = (e: number) => add(S, dir(e), l1), x = [th + i, th - i].sort((g, h) => s * 0.6 * (pick(h)[0] - pick(g)[0]) + pick(h)[1] - pick(g)[1])[A.b === -1 ? 1 : 0], E = pick(x), a1 = wrap(x, s * 50), a2 = angleTo(E, W);
-      return { a1, r: wrap(a2 - a1, -s * 90), h: wrap(A.h - a2, 0), l1, l2, hs: A.hs ?? 1, w: A.w ?? 0 }; };
+      return { a1, r: wrap(a2 - a1, -s * 78), h: wrap(A.h - a2, 0), l1, l2, hs: A.hs ?? 1, w: A.w ?? 0 }; };
     const A = s < 0 ? a.R : a.L, C = s < 0 ? b.R : b.L, g = sol(A), h = sol(C), d0 = s < 0 ? 0.03 : 0.07, k1 = at(d0, 0.56), k2 = at(d0 + 0.05, 0.6), k3 = at(d0 + 0.1, 0.62), w = lerp(g.w, h.w, clamp(k1)) * gait, sw = s * tw; // the arm swings against its leg
     const free = o.run ? { a1: lerp(s * (30 - s * tw * 8), 4 + sw * 50, f), r: lerp(-s * (84 + s * tw * 62), 88 + sw * 16, f), h: 6 } : { a1: lerp(s * 9, 3 + sw * 46, f), r: lerp(-s * 10, 16 + sw * 26, f), h: 4 };
     const a1 = lerp(lerp(g.a1, h.a1, k1), free.a1, Math.min(1, w * (o.run ? 1 : 2.2))) + n(0.5, 5 + s) * 1.3 + br * s * 0.5, r = lerp(lerp(g.r, h.r, k2), free.r, Math.min(1, w * (o.run ? 1 : 2.2))) + n(0.62, 9 + s) * 1.8, hh = lerp(g.h, h.h, k3) + n(0.8, 13 + s) * 2.5;
-    const now = k1 > 0.45 ? C : A, E = add(S, dir(a1), lerp(g.l1, h.l1, k1)), W = add(E, dir(a1 + r), lerp(g.l2, h.l2, k2) * (o.run && w ? 0.9 : 1)), shp = now.s === "relaxed" && o.run ? "fist" : now.s;
-    const press = shp === "type" || now === POSES.pressKey.R ? Math.max(0, noise(t * 7 + s * 40, o.seed)) * 9 : 0;
-    return { S: c(...S), E: c(...E), W: add(c(...W), [0, press]), h: a1 + r + hh - tc, s: shp, z: now.z ?? (s > 0 && now.w ? (gait && f > 0.4 ? -1 : 1) : 1), hs: lerp(g.hs, h.hs, k2), fl: !!now.fl, bend: r, side: s };
+    const thru = g.r * h.r < 0 && !w ? clamp((Math.abs(g.r - h.r) - 80) / 60) * Math.sin(Math.PI * clamp(k2)) : 0; // swinging from inward to outward it passes toward the camera, not down over the hips
+    const now = k1 > 0.45 ? C : A, E = add(S, dir(a1), lerp(g.l1, h.l1, k1)), W = add(E, dir(a1 + r), lerp(g.l2, h.l2, k2) * (o.run && w ? 0.9 : 1) * (1 - 0.88 * thru)), shp = now.s === "relaxed" && o.run ? "fist" : now.s;
+    const press = shp === "type" || now.s === "point" && now.y > 300 ? Math.max(0, noise(t * 7 + s * 40, o.seed)) * 9 : 0;
+    return { S: c(...S), E: c(...E), W: add(c(...W), [0, press]), h: a1 + r + hh - tc, s: shp, z: now.z ?? (s > 0 && now.w ? (gait && f > 0.4 ? -1 : 1) : 1), hs: lerp(g.hs, h.hs, k2), fl: !!now.fl, touch: now.touch, bend: r, side: s };
   };
   const leg = (s: 1 | -1): LegJ => {
     const H = p(s * (B.hw * 0.96 - 54 * thick(B)) * (1 - 0.32 * f) - (s * tw * 12 * f), 8), pf = ph + (s < 0 ? 0 : 0.5), sn = s < 0 ? 0 : 1, depth = (s < 0 ? 6 : -10) * f, st = [q((x) => x.feet[0]), q((x) => x.feet[1])][sn] * (B.hw / 104) * (1 - 0.12 * f);
@@ -215,24 +226,24 @@ type Geo = { up: ReturnType<typeof seg>; lo: ReturnType<typeof seg>; line: strin
 const armGeo = (j: ArmJ, k: number, puff: number): Geo => {
   // puff 0 = bare arm, 1 = sleeve. "out" = the elbow side
   const z = lerp(1, j.hs, 0.75), o = Math.sign(j.bend) * -1 || 1, fx = clamp(Math.abs(j.bend) / 110), w = (a: number, b: number) => lerp(a, b, puff) * k, sd = (out: number, inn: number): P => (o > 0 ? [out, inn] : [inn, out]);
-  const up = seg(j.S, j.E, [[0, ...sd(w(29, 40), w(29, 40))], [0.3, ...sd(w(31, 43), w(29, 40))], [0.68, ...sd(w(25, 39), w(26, 37))], [1, ...sd(w(22, 36), w(21, 31))]], w(29, 38), w(21, lerp(33, 25, fx)));
-  const lo = seg(j.E, j.W, [[0, ...sd(w(22, 36), w(19, 27))], [0.22, ...sd(w(26, 37.5), w(25, 34 - fx * 3))], [0.6, ...sd(w(22, 34) * lerp(1, z, 0.6), w(22, 34) * lerp(1, z, 0.6))], [0.9, ...sd(w(16, 30) * z, w(15.5, 30) * z)], [1, ...sd(w(15, 24) * z, w(15, 24) * z)]], w(22, lerp(34, 29, fx)), puff ? 5 : 0);
+  const up = seg(j.S, j.E, [[0, ...sd(w(33, 40), w(33, 40))], [0.3, ...sd(w(36, 43), w(35, 40))], [0.68, ...sd(w(31, 39), w(32, 37))], [1, ...sd(w(26, 36), w(25, 31))]], w(29, 38), w(25, lerp(33, 25, fx)));
+  const lo = seg(j.E, j.W, [[0, ...sd(w(26, 36), w(22, 27))], [0.22, ...sd(w(30, 37.5), w(29, 34 - fx * 3))], [0.6, ...sd(w(25, 34) * lerp(1, z, 0.6), w(24, 34) * lerp(1, z, 0.6))], [0.9, ...sd(w(16, 30) * z, w(15.5, 30) * z)], [1, ...sd(w(15, 24) * z, w(15, 24) * z)]], w(26, lerp(34, 29, fx)), puff ? 5 : 0);
   const top_ = up.start, outer = j.side > 0 ? up.R : up.L, inner = j.side > 0 ? up.L : up.R, cap = [top_[1], j.side > 0 ? top_[0] : top_[2]];
   const line = open([...cap.slice(0, 2), ...outer]) + open([mid(inner[1], inner[2], 0.1), ...inner.slice(2)]) + up.end + lo.d;
   return { up, lo, line, seam: open([top_[1], j.side > 0 ? top_[2] : top_[0], inner[0], mid(inner[1], inner[2], 0.2)]), edge: open(lo.L.slice(1)) + open(lo.R.slice(1)) };
 };
 const ArmV: React.FC<{ j: ArmJ; o: Opt; fit: Fit; lit: Lit; B: Build; skin: string; mirror: number; prop?: React.ReactNode }> = ({ j, fit, lit, B, skin, mirror, prop }) => {
   const g = armGeo(j, B.k, 1), bare = fit.short ? armGeo(j, B.k, 0) : null, bn = Math.abs(j.bend), fx = clamp((bn - 15) / 90), o = Math.sign(j.bend) * -1 || 1, f = folds(), k = B.k, d = dir(angleTo(j.E, j.W)), hand = fit.glove ?? skin;
-  const H = <Hand at={j.W} h={j.h} s={j.s} k={k * 0.98 * j.hs} c={hand} lit={lit} side={(j.side < 0) !== j.fl ? 1 : -1} mirror={mirror} prop={prop} />;
+  const H = <Hand at={j.W} h={j.h} s={j.s === "wrap" ? "none" : j.s} k={k * 0.98 * j.hs} c={hand} lit={lit} side={(j.side < 0) !== j.fl ? 1 : -1} mirror={mirror} prop={prop} />;
   if (bare) {
-    const sl = seg(j.S, j.E, [[0, 47 * k, 47 * k], [0.4, 46 * k, 46 * k], [0.74, 47 * k, 47 * k], [0.8, 45 * k, 45 * k]], 40 * k, 0), out = j.side > 0 ? sl.R : sl.L, inn = j.side > 0 ? sl.L : sl.R, u = sl.at, el = bare.up.at(1, 0);
+    const sl = seg(j.S, j.E, [[0, 43 * k, 43 * k], [0.4, 45 * k, 45 * k], [0.66, 47 * k, 47 * k], [0.72, 47 * k, 47 * k]], 38 * k, 0), out = j.side > 0 ? sl.R : sl.L, inn = j.side > 0 ? sl.L : sl.R, u = sl.at, el = bare.up.at(1, 0);
     crease(f, u(0.12, 0.2 * j.side), u(0.62, 0.55 * j.side), 7, 9); crease(f, u(0.3, -0.9), u(0.72, -0.35), -6, 10); crease(f, u(0.5, 0.95), u(0.76, 0.5), 4, 7);
-    const m0 = mid(j.S, j.E, 0.8), rim = open([sl.L[3], add(m0, dir(angleTo(j.S, j.E)), 9 * k), sl.R[3]]);
-    return <g>{H}
+    const m0 = mid(j.S, j.E, 0.72), ud = dir(angleTo(j.S, j.E)), rim = open([sl.L[3], add(mid(m0, sl.L[3]), ud, -3 * k), add(m0, ud, -5 * k), add(mid(m0, sl.R[3]), ud, -3 * k), sl.R[3]]), hole = shut([sl.L[3], add(mid(m0, sl.L[3], 0.8), ud, 9 * k), add(m0, ud, 15 * k), add(mid(m0, sl.R[3], 0.8), ud, 9 * k), sl.R[3]], [sl.R[3], sl.L[3]]); // hole = the inside of the sleeve seen past the arm
+    return <g><path d={hole} fill={tones(fit.sleeve, lit.l).deep} stroke={INK} strokeWidth={7} strokeLinejoin="round" />{H}
       <Cel d={[bare.up.d, bare.lo.d]} c={skin} lit={lit} line={bare.line} sh={11} li={30} rim={4}>{(T) => <g><path d={blade(bare.up.at(0.97, -0.8 * o), add(el, d, 14 * k), 4 * o, 5 + fx * 5)} fill={T.sh} /><path d={bare.edge} fill="none" stroke={T.deep} strokeWidth={fx > 0.15 ? 2.6 : 0} /></g>}</Cel>
       {fit.glove && <Cel d={seg(add(j.W, d, -34 * k), add(j.W, d, 4), [[0, 20 * k, 20 * k], [0.3, 18 * k, 18 * k], [1, 16 * k, 16 * k]], 0, 0).d} c={fit.glove} lit={lit} sh={8} li={20} rim={3} ink={6} />}
       {fit.kind === "gown" && j.side > 0 && <Cel d={seg(add(j.W, d, -24 * k), add(j.W, d, -8), [[0, 18 * k * lerp(1, j.hs, 0.7), 18 * k * lerp(1, j.hs, 0.7)], [1, 17 * k * lerp(1, j.hs, 0.7), 17 * k * lerp(1, j.hs, 0.7)]], 4, 4).d} c="#F4F6FA" lit={lit} sh={7} li={18} rim={2} ink={5}>{() => <path d={blade(add(j.W, d, -16 * k), add(j.W, d, -15 * k + 4), 0, 5)} fill="#5B8FD0" />}</Cel>}
-      <Cel d={sl.d + `M${pt(sl.L[3])}L${pt(add(m0, dir(angleTo(j.S, j.E)), 9 * k))}L${pt(sl.R[3])}Z`} c={fit.sleeve} lit={lit} line={open([sl.start[1], j.side > 0 ? sl.start[0] : sl.start[2], ...out]) + open(inn.slice(1)) + rim} f={f} joint={top(j.S, j.E, 0.3, 56 * k)}>{(T) => <g>{fit.kind === "gown" && <Dots at={(a, b) => u(b * 0.8, a)} n={3} m={5} />}<path d={open([sl.start[1], j.side > 0 ? sl.start[2] : sl.start[0], inn[0], mid(inn[0], inn[1], 0.7)])} fill="none" stroke={T.deep} strokeWidth={3.2} /><path d={rim} transform={`translate(${pt(dir(angleTo(j.S, j.E)).map((x) => x * -9) as P)})`} fill="none" stroke={T.sh} strokeWidth={3} /></g>}</Cel>
+      <Cel d={sl.d} c={fit.sleeve} lit={lit} line={open([sl.start[1], j.side > 0 ? sl.start[0] : sl.start[2], ...out]) + open(inn.slice(1)) + rim} f={f} joint={top(j.S, j.E, 0.3, 56 * k)}>{(T) => <g>{fit.kind === "gown" && <Dots at={(a, b) => u(b * 0.8, a)} n={3} m={5} />}<path d={open([sl.start[1], j.side > 0 ? sl.start[2] : sl.start[0], inn[0], mid(inn[0], inn[1], 0.7)])} fill="none" stroke={T.deep} strokeWidth={3.2} /><path d={rim} transform={`translate(${pt(dir(angleTo(j.S, j.E)).map((x) => x * -9) as P)})`} fill="none" stroke={T.sh} strokeWidth={3} /></g>}</Cel>
     </g>;
   }
   const U = g.up.at, W = g.lo.at, s = j.side, A = (v: number) => v * o; // A(+) = elbow side
@@ -373,11 +384,13 @@ const Pocket: React.FC<{ T: (u: number, v: number) => P; c: string; lit: Lit; fu
   return <Cel d={shut([T(-0.32, 0.66), T(0.32, 0.66)], [T(0.32, 0.66), add(T(0.5, 0.76), [w, 0]), T(0.64, 0.87)], [T(0.64, 0.87), T(0.63, 0.97)], [T(0.63, 0.97), T(0, 0.975), T(-0.63, 0.97)], [T(-0.63, 0.97), T(-0.64, 0.87)], [T(-0.64, 0.87), add(T(-0.5, 0.76), [-w, 0]), T(-0.32, 0.66)])} c={c} lit={lit} f={g} sh={14} li={60} ink={6}>{(t) => <path d={open([T(-0.36, 0.68), T(-0.53, 0.78), T(-0.6, 0.88)]) + open([T(0.36, 0.68), T(0.53, 0.78), T(0.6, 0.88)])} fill="none" stroke={t.deep} strokeWidth={2} />}</Cel>; };
 const Pelvis: React.FC<{ S: Skel; fit: Fit; lit: Lit }> = ({ S, fit, lit }) => { const { p, B, f } = S, w = B.hw, g = folds(), cx = 12 * f;
   crease(g, p(cx + 6, 66), p(-w * 0.62, 38), 7, 10); crease(g, p(cx + 6, 62), p(w * 0.66, 36), -7, 10); crease(g, p(cx + 4, 80), p(-w * 0.4, 62), 4, 7, 1.6);
-  return <Cel d={shut([p(-w * (0.98 - 0.12 * f), -40), p(-w * (0.95 - 0.16 * f), 20), p(-w * (0.8 - 0.1 * f), 56), p(cx - 4, 92), p(w * 0.72, 56), p(w * (0.92 - 0.14 * f), 20), p(w * (0.92 - 0.12 * f), -40)])} c={fit.pants} lit={lit} f={g} li={70} rim={0} line={open([p(-w * (0.98 - 0.12 * f), -30), p(-w * (0.95 - 0.16 * f), 24)]) + open([p(w * (0.91 - 0.14 * f), -30), p(w * (0.92 - 0.14 * f), 24)])}>{(t) => <path d={open([p(cx, -20), p(cx + 9, 40), p(cx + 1, 82)])} fill="none" stroke={t.deep} strokeWidth={3} />}</Cel>; };
+  return <Cel d={shut([p(-w * (0.86 - 0.12 * f), -24), p(-w * (0.95 - 0.16 * f), 20), p(-w * (0.8 - 0.1 * f), 56), p(cx - 4, 92), p(w * 0.72, 56), p(w * (0.92 - 0.14 * f), 20), p(w * (0.86 - 0.12 * f), -24)])} c={fit.pants} lit={lit} f={g} li={70} rim={0} line={open([p(-w * (0.88 - 0.12 * f), -20), p(-w * (0.95 - 0.16 * f), 24)]) + open([p(w * (0.86 - 0.12 * f), -20), p(w * (0.92 - 0.14 * f), 24)])}>{(t) => <path d={open([p(cx, -20), p(cx + 9, 40), p(cx + 1, 82)])} fill="none" stroke={t.deep} strokeWidth={3} />}</Cel>; };
 
 // ---------- the actor ----------
-export type ActorProps = { who: Who; t: number; x: number; y?: number; s?: number; face?: number; pose: Keyed<PoseName | Partial<Pose>>; emo: Keyed<Emo>; turn?: Keyed<number>; look?: { x: number; y: number }; lip?: Lip; talk?: boolean; light?: Light; tears?: boolean; seed?: number; outfit?: "home" | "gown" | "default"; walk?: number; run?: number; inBed?: boolean; holdR?: React.ReactNode; holdL?: React.ReactNode; shadow?: boolean };
-export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face = 0, pose, emo, turn = face, look, lip, talk, light = DAY, tears, seed = who.length * 3 + who.charCodeAt(0), outfit = "default", walk = 0, run = 0, inBed = false, holdR, holdL, shadow = true }) => {
+export type ActorProps = { who: Who; t: number; x: number; y?: number; s?: number; face?: number; pose: Keyed<PoseName | Partial<Pose>>; emo: Keyed<Emo>; turn?: Keyed<number>; look?: { x: number; y: number }; lip?: Lip; talk?: boolean; light?: Light; tears?: boolean; seed?: number; outfit?: "home" | "gown" | "default"; walk?: number; run?: number; inBed?: boolean; holdR?: React.ReactNode; holdL?: React.ReactNode; shadow?: boolean; part?: "touch" };
+// The touching hand (armAround) or arm (hug) alone: same props as the Actor, drawn after the person being touched.
+export const TouchHand: React.FC<ActorProps> = (p) => <Actor {...p} part="touch" />;
+export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face = 0, pose, emo, turn = face, look, lip, talk, light = DAY, tears, seed = who.length * 3 + who.charCodeAt(0), outfit = "default", walk = 0, run = 0, inBed = false, holdR, holdL, shadow = true, part }) => {
   const id = "s" + React.useId().replace(/:/g, ""), mirror = face < 0 ? -1 : 1, fit = who === "HALE" && outfit === "home" ? CARDI : FIT[who], o: Opt = { who, pose, face, walk, run, seed, bed: inBed, hood: fit.kind === "hoodie" };
   const S = solve(t, o), S1 = solve(t - 0.07, o), S2 = solve(t - 0.15, o), v = (a: Skel, b: Skel): P => [b.N[0] - a.N[0], b.N[1] - a.N[1]], v1 = v(S, S1), v2 = v(S1, S2), nz = noise(t * 0.7, seed) * 3; // loose cloth trails where the chest was
   const lag: P = [clamp(v1[0] * 0.55 + v2[0] * 0.45 + nz - S.tc * 0.5, -46, 46), clamp(v1[1] * 0.6 + v2[1] * 0.4, -40, 40)], lit: Lit = { dx: light.side * mirror * 0.86, dy: -0.52, l: light }, skin = "@" + who;
@@ -389,6 +402,7 @@ export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face 
   const H = (C: typeof Head) => <g transform={`translate(${pt(S.N)}) rotate(${F(S.head)}) scale(${mirror} 1)`}><C {...headP} /></g>;
   const tor = (layer: "back" | "body" | "neck") => <Torso S={S} lag={lag} fit={fit} lit={lit} cast={cast} mirror={mirror} layer={layer} skin={skin} seed={seed} />;
   const at = (z: number) => <>{S.L.z === z && Arm(S.L, holdL)}{S.R.z === z && Arm(S.R, holdR)}</>;
+  if (part === "touch") return <g transform={`translate(${F(x)} ${F(y)}) scale(${s * mirror} ${s})`}>{[S.R, S.L].map((a) => a.touch && <g key={a.side}>{a.touch === "arm" ? Arm(a) : <Hand at={a.W} h={a.h} s={a.s} k={S.B.k * 0.98 * a.hs} c={fit.glove ?? skin} lit={lit} side={(a.side < 0) !== a.fl ? 1 : -1} mirror={mirror} />}</g>)}</g>;
   return (
     <g transform={`translate(${F(x)} ${F(y)}) scale(${s * mirror} ${s})`}>
       {shadow && !inBed && <g><radialGradient id={id}><stop offset="0" stopColor="#0A0820" stopOpacity={0.5} /><stop offset="0.55" stopColor="#0A0820" stopOpacity={0.24} /><stop offset="1" stopColor="#0A0820" stopOpacity={0} /></radialGradient>

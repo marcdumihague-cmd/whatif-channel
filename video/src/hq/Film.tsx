@@ -5,7 +5,7 @@ import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
 import tl from "../../public/hearthq/timeline.json";
 import lips from "../../public/hearthq/lips.json";
 import { Stage, Plane, Cam, Light, DAY, NIGHT, camMove, ease, easeOut, lerp } from "./core";
-import { Actor } from "./body";
+import { Actor, TouchHand } from "./body";
 import { Corridor, CorridorSide, Gurney, Ward, FlatlineInsert, WARD_LIGHT, BED_X, BED_HIP_Y } from "./hospital";
 import { Bedroom, Hall, PayInsert, BillInsert } from "./home";
 import * as FX from "./fx";
@@ -20,7 +20,7 @@ const say = (t: number, who: string) => {
   return on ? { talk: true, lip: lips.shape[k] ? { o: Number(lips.open[k]) / 9, v: lips.shape[k] } : undefined } : { talk: false };
 };
 const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
-export const duration = tl.duration;
+export const duration = e("vote") + 0.55; // no dead tail after "A or B?"
 
 const face = (x: number, y: number, z: number, r = 0) => C(x, y + 150 / z, z, r); // a framing with a face at (x, y) a little above the middle
 const low = (x: number, y: number, z: number, r = 0) => C(x, y - 80 / z, z, r); // the same with the face below the middle: room for a slammed word above it
@@ -61,26 +61,26 @@ const TRASH = f("insult", 0.78);
 const Insult: React.FC<P> = ({ t, a, b }) => {
   const c1 = f("insult", 0.34), c2 = f("insult", 0.7), me = t >= c2;
   return <>
-    <Stage cam={FX.kick(t, cuts(t, b, [[a, C(640, 1010, 1.05, -1), C(650, 990, 1.14, 0)], [c1, face(430, 770, 2.0, -2), face(430, 765, 2.3, -3)], [c2, low(925, 700, 1.75, 2), low(925, 700, 1.95, 3)]], 1.4), [s("insult") + 0.05, TRASH])}>
+    <Stage cam={FX.kick(t, cuts(t, b, [[a, C(640, 1010, 1.05, -1), C(650, 990, 1.14, 0)], [c1, face(500, 780, 1.75, -2), face(500, 775, 1.95, -3)], [c2, low(925, 700, 1.75, 2), low(925, 700, 1.95, 3)]], 1.4), [s("insult") + 0.05, TRASH])}>
       <Ward t={t} patient={<Actor who="HALE" outfit="gown" inBed t={t} x={BED_X} y={BED_HIP_Y} pose={[[0, "bed"], [s("insult") - 0.05, "pointAt"]]} emo="furious" face={0.45} turn={0.4} light={WARD_LIGHT} {...say(t, "DAD")} />}
         behind={<Actor who="ME" t={t} x={925} pose={[[0, "stand"], [c1, "slump"]]} emo={[[0, "worried"], [s("insult") + 0.4, "shocked"], [c2, "sad"], [TRASH + 0.15, "cry"]]} face={-0.35} turn={me ? -0.15 : -0.45} light={WARD_LIGHT} tears={me} />} />
       <Plane><FX.ImpactLines x={me ? 925 : 430} y={me ? 710 : 780} t={t} at={me ? TRASH : c1} c={me ? "#FF5266" : "#FFE9C4"} dur={me ? 1.2 : 0.5} r={260} /></Plane>
     </Stage>
     <FX.Grade mood={me ? "cold" : "sunset"} o={me ? 0.6 : 0.5} />
     <FX.ImpactFrame t={t} at={TRASH} />
-    <FX.TimeCard t={t} at={a + 0.05} until={a + 0.75} text="THE NEXT DAY" />
+    <FX.TimeCard t={t} at={a + 0.05} until={a + 0.75} text="THE NEXT DAY" y={1220} />
     <FX.Slam t={t} at={TRASH} until={b - 0.2} text="TRASH" c="#FF5266" y={420} />
   </>;
 };
 const App: React.FC<P> = ({ t, a, b }) => {
   const c = f("app", 0.56);
   return <>
-    <Stage cam={cuts(t, b, [[a, C(540, 960, 1.02), C(540, 890, 1.16, 1)], [c, face(540, 700, 1.7, -1), face(540, 695, 2.0, 0)]])}>
+    <Stage cam={cuts(t, b, [[a, C(540, 800, 1.02), C(540, 770, 1.12, 1)], [c, face(540, 700, 1.7, -1), face(540, 695, 2.0, 0)]])}>
       <Bedroom t={t} mode="cash"><Actor who="ME" t={t} x={540} pose={[[0, "holdPhone"], [a + 0.35, "cheer"], [c - 0.05, "handsPockets"]]} emo={[[0, "shocked"], [a + 0.4, "laugh"], [c, "smug"]]} turn={[[0, 0.1], [c, 0.35]]} light={{ ...NIGHT, key: "#FFE2A0", rim: "#8CFFB4" }} /></Bedroom>
     </Stage>
     <FX.Grade mood="night" o={0.6} />
-    <FX.TimeCard t={t} at={a + 0.05} until={a + 0.75} text="2 YEARS AGO" />
-    <FX.Slam t={t} at={f("app", 0.32)} until={c - 0.1} text="$3,000,000" c="#6BFFA6" y={470} />
+    <FX.TimeCard t={t} at={a + 0.05} until={a + 0.75} text="2 YEARS AGO" y={1220} />
+    <FX.Slam t={t} at={f("app", 0.32)} until={c - 0.1} text="$3,000,000" c="#6BFFA6" y={390} />
   </>;
 };
 const Marry: React.FC<P> = ({ t, a, b }) => {
@@ -125,19 +125,23 @@ const NoCheck: React.FC<P> = ({ t, a, b }) => <>
   </Stage>
   <FX.Grade mood="cold" o={0.75} />
 </>;
-const Prom: React.FC<P> = ({ t, a, b }) => <>
+const Prom: React.FC<P> = ({ t, a, b }) => {
+  const hale: React.ComponentProps<typeof Actor> = { who: "HALE", outfit: "home", t, x: 560, pose: [[0, "stand"], [a + 0.2, "hug"]], emo: "happy", face: 0.2, turn: [[0, -0.4], [f("prom", 0.6), 0.4]], light: DAY, ...say(t, "DAD") };
+  return <>
   <Stage cam={cuts(t, b, [[a, C(560, 1010, 1.12, 1), C(560, 960, 1.32, 0)]])}>
-    <Hall t={t} behind={<Actor who="HALE" outfit="home" t={t} x={560} pose={[[0, "stand"], [a + 0.2, "hug"]]} emo="happy" face={0.2} turn={[[0, -0.4], [f("prom", 0.6), 0.4]]} light={DAY} {...say(t, "DAD")} />}>
+    <Hall t={t} behind={<Actor {...hale} />}>
       <Actor who="IVY" t={t} x={250} pose="handsClasped" emo={[[0, "worried"], [f("prom", 0.55), "happy"]]} face={0.35} turn={0.45} light={DAY} />
       <Actor who="BRETT" t={t} x={880} pose="crossArms" emo="smug" face={-0.3} turn={-0.35} light={DAY} />
+      <TouchHand {...hale} />
     </Hall>
   </Stage>
   <FX.Grade mood="golden" o={0.5} />
 </>;
+};
 const Hero: React.FC<P> = ({ t, a, b }) => {
   const c = f("hero", 0.8);
   return <>
-    <Stage cam={cuts(t, b, [[a, face(700, 780, 1.6, -1), face(700, 770, 1.8, 0)], [c, face(330, 700, 1.9, 2), face(330, 700, 2.15, 1)]])}>
+    <Stage cam={cuts(t, b, [[a, face(535, 760, 1.32, -1), face(545, 755, 1.45, 0)], [c, face(330, 700, 1.9, 2), face(330, 700, 2.15, 1)]])}>
       <Hall t={t}>
         <Actor who="ME" t={t} x={330} pose="slump" emo={[[0, "worried"], [c, "cry"]]} face={0.35} turn={0.35} light={DAY} tears={t > c} />
         <Actor who="IVY" t={t} x={710} pose={[[0, "handsClasped"], [f("hero", 0.35), "shrug"]]} emo={[[0, "sad"], [f("hero", 0.6), "love"]]} face={-0.35} turn={[[0, -0.45], [f("hero", 0.62), 0.3]]} light={DAY} {...say(t, "IVY")} />
@@ -154,31 +158,35 @@ const Alone: React.FC<P> = ({ t, a, b }) => <>
   </Stage>
   <FX.Grade mood="night" />
 </>;
-const GetsIvy: React.FC<P> = ({ t, a, b }) => <>
-  <Stage cam={cuts(t, b, [[a, face(560, 730, 1.45, -3), face(560, 720, 1.75, -1)]])}>
-    <Hall t={t}><Actor who="IVY" t={t} x={400} pose="handOnChest" emo="love" face={0.35} turn={0.5} light={DAY} /><Actor who="BRETT" t={t} x={680} pose="hug" emo="smug" face={-0.2} turn={[[0, -0.4], [a + 0.5, 0.1]]} light={DAY} /></Hall>
-  </Stage>
-  <FX.Grade mood="cold" o={0.9} />
-</>;
+const GetsIvy: React.FC<P> = ({ t, a, b }) => {
+  const brett: React.ComponentProps<typeof Actor> = { who: "BRETT", t, x: 680, pose: "armAround", emo: "smug", face: -0.2, turn: [[0, -0.4], [a + 0.5, 0.1]], light: DAY };
+  return <>
+    <Stage cam={cuts(t, b, [[a, face(560, 730, 1.45, -3), face(560, 720, 1.75, -1)]])}>
+      <Hall t={t}><Actor {...brett} /><Actor who="IVY" t={t} x={400} pose="handOnChest" emo="love" face={0.35} turn={0.5} light={DAY} /><TouchHand {...brett} /></Hall>
+    </Stage>
+    <FX.Grade mood="cold" o={0.9} />
+  </>;
+};
 const Vote: React.FC<P> = ({ t, a, b }) => <>
-  <Stage cam={cuts(t, b, [[a, C(540, 800, 1.04, 0), C(540, 765, 1.14, 0)]], 0.7)}>
+  <Stage cam={cuts(t, b, [[a, C(540, 770, 1.04, 0), C(560, 740, 1.12, 0)], [f("vote", 0.13), C(850, 610, 1.75, 2), C(850, 610, 1.95, 3)], [f("vote", 0.47), C(400, 700, 1.5, -1), C(400, 700, 1.7, 0)], [f("vote", 0.8), C(540, 750, 1.06, 0), C(540, 735, 1.14, 0)]], 0.7)}>
     <Corridor t={t}>
-      <Actor who="IVY" t={t} x={545} pose="handsClasped" emo={[[0, "love"], [f("vote", 0.5), "worried"]]} face={0.2} turn={[[0, 0.45], [f("vote", 0.42), -0.4]]} light={DAY} />
-      <Actor who="ME" t={t} x={215} pose="fists" emo="determined" face={0.3} turn={[[0, 0.45], [f("vote", 0.65), 0]]} light={DAY} />
-      <Actor who="BRETT" t={t} x={880} pose="crossArms" emo={[[0, "smug"], [f("vote", 0.12), "worried"], [f("vote", 0.45), "smug"]]} face={-0.3} turn={-0.35} light={DAY} />
+      <Actor who="IVY" t={t} x={545} pose="handsClasped" emo={[[0, "love"], [f("vote", 0.55), "shocked"], [f("vote", 0.78), "worried"]]} face={0.2} turn={[[0, 0.45], [f("vote", 0.5), -0.5]]} light={DAY} />
+      <Actor who="ME" t={t} x={215} pose="fists" emo="determined" face={0.3} turn={[[0, 0.45], [f("vote", 0.8), 0]]} light={DAY} />
+      <Actor who="BRETT" t={t} x={880} pose="crossArms" emo={[[0, "smug"], [f("vote", 0.17), "scared"], [f("vote", 0.45), "smug"]]} face={-0.3} turn={-0.35} light={DAY} />
     </Corridor>
   </Stage>
   <FX.Grade mood="sunset" o={0.5} />
-  <FX.VoteCards t={t} at={s("vote") + 0.05} a={["EXPOSE BRETT", "in front of everyone"]} b={["TELL ONLY IVY", "the truth"]} />
+  <FX.VoteCards t={t} at={s("vote") + 0.05} a={["EXPOSE BRETT", "in public"]} b={["TELL ONLY IVY", "the truth"]} />
   <FX.FollowPill t={t} at={f("vote", 0.55)} text="Follow for Part 2" />
 </>;
 
+const HOOK = f("dying", 0.36); // the opening title is gone before the monitor
 const LIST: [number, React.FC<P>][] = [
-  [0, Rush], [f("dying", 0.42), Flat], [f("dying", 0.68), Watch], [pre("paid"), Pay], [pre("insult"), Insult], [pre("app"), App], [pre("marry"), Marry],
+  [0, Rush], [HOOK + 0.35, Flat], [f("dying", 0.68), Watch], [pre("paid"), Pay], [pre("insult"), Insult], [pre("app"), App], [pre("marry"), Marry],
   [pre("enter"), Lie], [pre("hug"), Hug], [pre("nocheck"), NoCheck], [pre("prom"), Prom], [pre("hero"), Hero], [pre("call"), Bill], [f("call", 0.8), Alone],
   [f("pay", 0.64), GetsIvy], [pre("vote"), Vote],
 ];
-const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter"][] = [["insult", "flash"], ["app", "iris"], ["marry", "whip"], ["prom", "whip"], ["call", "shatter"], ["vote", "flash"]];
+const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter"][] = [["insult", "flash"], ["app", "iris"], ["marry", "whip"], ["call", "shatter"], ["vote", "flash"]];
 const COLORS = { NARRATOR: "#FFFFFF", IVY: "#D3C2FF", DAD: "#FFC08A", BRETT: "#FF9A9A" };
 
 // the counter steps aside while a slammed word owns the top of the screen
@@ -187,15 +195,15 @@ const QUIET: [number, number][] = [[TRASH - 0.1, pre("app")], [f("app", 0.3), f(
 export const Film: React.FC = () => {
   const t = useCurrentFrame() / 30;
   let k = 0; LIST.forEach((l, i) => { if (t >= l[0]) k = i; });
-  const Shot = LIST[k][1], b = k + 1 < LIST.length ? LIST[k + 1][0] : tl.duration;
+  const Shot = LIST[k][1], b = k + 1 < LIST.length ? LIST[k + 1][0] : duration;
   return (
     <AbsoluteFill style={{ background: "#0B0918" }}>
       <Shot t={t} a={LIST[k][0]} b={b} />
-      {t < s("vote") && !QUIET.some(([p, q]) => t > p && t < q) && <FX.Hud t={t} amount={t >= PRESS + 0.15 ? 200000 : 0} label="WHAT I SECRETLY PAID" paidAt={PRESS + 0.15} />}
-      <FX.PartBadge t={t} text="PART 1" until={3} />
-      <FX.HookTitle t={t} l1="I SAVED HIS LIFE" l2="HE CALLS ME TRASH" until={f("dying", 0.4)} />
+      {t > f("dying", 0.68) && t < s("vote") && !QUIET.some(([p, q]) => t > p && t < q) && <FX.Hud t={t} amount={t >= PRESS + 0.15 ? 200000 : 0} label="WHAT I SECRETLY PAID" paidAt={PRESS + 0.15} />}
+      <FX.PartBadge t={t} text="PART 1" at={HOOK + 0.4} until={pre("paid") - 0.4} />
+      {t < HOOK + 0.35 && <FX.HookTitle t={t} l1="I SAVED HIS LIFE" l2="HE CALLS ME TRASH" until={HOOK} y={335} />}
       <FX.Captions t={t} lines={L} colors={COLORS} />
-      {CUTS.map(([id, kind]) => <FX.Transition key={id} t={t} at={pre(id)} kind={kind} />)}
+      {CUTS.map(([id, kind]) => <FX.Transition key={id} t={t} at={pre(id)} kind={kind} c={kind === "flash" ? "#FFE7B0" : undefined} />)}
       <Audio src={staticFile("hearthq/mix.wav")} />
     </AbsoluteFill>
   );

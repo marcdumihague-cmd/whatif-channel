@@ -665,7 +665,7 @@ export const PayInsert: React.FC<{ t: number; from: number; press: number }> = (
           <path d="M916 384V372A19 19 0 0 1 954 372V384" fill="none" stroke="#DDF5FF" strokeWidth={8} /><rect x={906} y={384} width={58} height={42} rx={8} fill="#DDF5FF" />
           {row(556, "PATIENT", "MR. HALE", 0.08)}
           <path d="M100 590H980" stroke="#C9D6EE" strokeWidth={4} />
-          <text x={110} y={652} fontSize={40} fontWeight={700} fill="#6B7A9C" letterSpacing={1}>SURGERY TOTAL</text>
+          <text x={110} y={652} fontSize={56} fontWeight={900} fill="#5B2FD0" letterSpacing={0}>PAYMENT 1 OF 2</text>
           <rect x={84} y={676} width={912} height={236} rx={34} fill="#E2ECFF" stroke="#A9C0EE" strokeWidth={5} /><rect x={84} y={676} width={912} height={60} rx={30} fill="#fff" opacity={0.5} />
           <text x={540} y={860} textAnchor="middle" fontSize={184} fontWeight={900} fill="#141C48" letterSpacing={-7} transform={`translate(540 800) scale(${(0.9 + 0.1 * spring(t, from + 0.1, 0.5)).toFixed(3)}) translate(-540 -800)`}>{usd(200000 * easeOut(u, 0.02, 0.5))}</text>
           {/* donor */}
@@ -681,8 +681,8 @@ export const PayInsert: React.FC<{ t: number; from: number; press: number }> = (
           {/* paid screen wipes out from the button */}
           {paid > 0 ? <g><circle cx={BXc} cy={BYc} r={paid * 1250} fill="url(#hp-ok)" /><g opacity={ease(p, 0.26, 0.42)}>
             <circle cx={540} cy={560} r={132 * spring(t, press + 0.24, 0.5)} fill="#fff" stroke={INK} strokeWidth={6} /><path d="M474 562L522 612L612 506" fill="none" stroke="#12A874" strokeWidth={34} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - ck} opacity={ck > 0.02 ? 1 : 0} />
-            <g transform={`translate(540 850) scale(${(0.7 + 0.3 * spring(t, press + 0.3, 0.5)).toFixed(3)})`}><text y={0} textAnchor="middle" fontSize={150} fontWeight={900} fill="#fff" letterSpacing={14}>PAID</text><text y={208} textAnchor="middle" fontSize={186} fontWeight={900} fill="#FFF2A8" stroke="#07514C" strokeWidth={16} paintOrder="stroke" letterSpacing={-7}>$200,000</text></g>
-            <g opacity={ease(p, 0.6, 0.85)}><rect x={190} y={1168} width={700} height={104} rx={52} fill="#07514C" opacity={0.65} /><text x={540} y={1240} textAnchor="middle" fontSize={56} fontWeight={800} fill="#D8FFF0">DONOR: ANONYMOUS</text></g>
+            <g transform={`translate(540 850) scale(${(0.7 + 0.3 * spring(t, press + 0.3, 0.5)).toFixed(3)})`}><text y={0} textAnchor="middle" fontSize={150} fontWeight={900} fill="#fff" letterSpacing={14}>PAID</text><text y={208} textAnchor="middle" fontSize={186} fontWeight={900} fill="#FFF2A8" stroke="#07514C" strokeWidth={16} paintOrder="stroke" letterSpacing={-7}>$200,000</text><text y={318} textAnchor="middle" fontSize={66} fontWeight={900} fill="#D8FFF0" letterSpacing={1}>PAYMENT 1 OF 2</text></g>
+            <g opacity={ease(p, 0.6, 0.85)}><rect x={190} y={1194} width={700} height={92} rx={46} fill="#07514C" opacity={0.65} /><text x={540} y={1259} textAnchor="middle" fontSize={54} fontWeight={800} fill="#D8FFF0">DONOR: ANONYMOUS</text></g>
           </g></g> : null}
           <path d={`M${F1(sweep * 1400)} 316h170l-420 1040h-170Z`} fill="#fff" opacity={0.13} /><path d="M24 316H330L24 900Z" fill="#fff" opacity={0.1} />
           {p > 0 && p < 0.4 ? <Glow x={BXc} y={BYc} rx={900 * easeOut(p, 0, 0.18)} f="hm-white" o={1 - easeOut(p, 0.08, 0.4)} /> : null}
@@ -749,13 +749,14 @@ export const BillInsert: React.FC<{ t: number; from: number; notice?: number }> 
           </g>
           {/* notice */}
           {n > 0 ? <g transform={`translate(0 ${F1((1 - card) * -760)})`}>
-            <rect x={PX + 46} y={574} width={PW - 92} height={700} rx={52} fill="#06142E" opacity={0.6} /><rect x={PX + 42} y={556} width={PW - 84} height={700} rx={52} fill="#FFF6F0" stroke={INK} strokeWidth={8} />
-            <path d={`M${PX + 42} 720V608Q${PX + 42} 556 ${PX + 94} 556H${PX + PW - 94}Q${PX + PW - 42} 556 ${PX + PW - 42} 608V720Z`} fill="url(#hc-red)" stroke={INK} strokeWidth={8} /><path d={`M${PX + 80} 582H${PX + 440}`} stroke="#FFC9C4" strokeWidth={9} />
-            <g transform={`translate(${PX + 116} 640) rotate(${F1(Math.sin(n * 16) * 12 * Math.exp(-n * 1.6))})`}><path d="M0 -42L44 36H-44Z" fill="#FFE08A" stroke={INK} strokeWidth={7} /><path d="M0 -14V10" stroke={INK} strokeWidth={10} /><circle cy={24} r={5.5} fill={INK} /></g>
-            <text x={PX + 176} y={664} fontSize={71} fontWeight={900} fill="#fff" letterSpacing={0}>PAYMENT 2</text>
-            <text x={540} y={800} textAnchor="middle" fontSize={44} fontWeight={800} fill="#8A6A80" letterSpacing={3}>AMOUNT DUE</text>
-            <text x={540} y={950} textAnchor="middle" fontSize={136} fontWeight={900} fill="#B3163A" letterSpacing={-5} transform={`translate(540 905) scale(${(1 + 0.16 * Math.exp(-n * 5) + 0.012 * Math.sin(t * 6)).toFixed(3)}) translate(-540 -905)`}>$100,000</text>
-            <rect x={PX + 88} y={1032} width={PW - 176} height={150} rx={38} fill="#2A1840" stroke={INK} strokeWidth={6} /><text x={540} y={1133} textAnchor="middle" fontSize={82} fontWeight={900} fill="#FFE08A" letterSpacing={0} opacity={0.8 + 0.2 * Math.sin(t * 8)}>DUE FRIDAY</text>
+            <rect x={PX + 46} y={512} width={PW - 92} height={786} rx={52} fill="#06142E" opacity={0.6} /><rect x={PX + 42} y={494} width={PW - 84} height={786} rx={52} fill="#FFF6F0" stroke={INK} strokeWidth={8} />
+            <path d={`M${PX + 42} 640V546Q${PX + 42} 494 ${PX + 94} 494H${PX + PW - 94}Q${PX + PW - 42} 494 ${PX + PW - 42} 546V640Z`} fill="url(#hc-red)" stroke={INK} strokeWidth={8} /><path d={`M${PX + 88} 516H${PX + 440}`} stroke="#FFC9C4" strokeWidth={8} />
+            <g transform={`translate(${PX + 106} 574) scale(0.86) rotate(${F1(Math.sin(n * 16) * 12 * Math.exp(-n * 1.6))})`}><path d="M0 -42L44 36H-44Z" fill="#FFE08A" stroke={INK} strokeWidth={7} /><path d="M0 -14V10" stroke={INK} strokeWidth={10} /><circle cy={24} r={5.5} fill={INK} /></g>
+            <text x={PX + 154} y={595} fontSize={64} fontWeight={900} fill="#fff" letterSpacing={-1}>PAYMENT 2 OF 2</text>
+            <text x={540} y={810} textAnchor="middle" fontSize={140} fontWeight={900} fill="#B3163A" letterSpacing={-6} transform={`translate(540 760) scale(${(1 + 0.1 * Math.exp(-n * 5) + 0.01 * Math.sin(t * 6)).toFixed(3)}) translate(-540 -760)`}>$100,000</text>
+            <rect x={PX + 82} y={868} width={PW - 164} height={134} rx={36} fill="#2A1840" stroke={INK} strokeWidth={6} /><text x={540} y={964} textAnchor="middle" fontSize={84} fontWeight={900} fill="#FFE08A">DUE FRIDAY</text>
+            {/* what happens otherwise: lands a beat later, starts clear of the thumb */}
+            {(() => { const k = spring(n, 0.3, 0.45); return k > 0 ? <g transform={`translate(556 1138) scale(${(0.8 + 0.2 * k).toFixed(3)})`} opacity={clamp(k * 2)} fontSize={68} fontWeight={900} fill="#D4142E" textAnchor="middle" letterSpacing={-1}><text y={-14}>OR TREATMENT</text><text y={76} fontSize={98}>STOPS</text></g> : null; })()}
           </g> : null}
           <path d={`M${PX} ${PY}H${PX + 360}L${PX} ${PY + 860}Z`} fill="#fff" opacity={0.08} /><path d={`M${PX + 470} ${PY}h70L${PX + 40} ${PY + PH}h-70Z`} fill="#fff" opacity={0.05} /><rect x={452} y={PY + 44} width={176} height={42} rx={21} fill="#05040F" />
         </g>

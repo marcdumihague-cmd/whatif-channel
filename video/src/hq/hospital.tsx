@@ -836,13 +836,16 @@ export const Ward: React.FC<{ t: number; bedX?: number; showBed?: boolean; patie
 };
 
 // ================================================================ FLATLINE
-const BEATS = (() => { const pre: [number, number][] = [], post: [number, number][] = []; let x = -0.12; for (let i = 0; i < 60; i++) { pre.push([x, 0.55 + rnd(i * 3) * 0.7]); x -= 0.26 + rnd(i * 7 + 2) * 0.34; } let y = 0.16, a = 0.62; for (let i = 0; i < 4; i++) { post.push([y, a]); y += 0.32 + i * 0.12; a *= 0.45; } return [...pre, ...post]; })();
-const dying = (t: number) => { const alive = 1 - clamp((t + 0.1) / 1.6), fib = (noise(t * 13, 101) * 0.09 + noise(t * 27, 102) * 0.05) * (0.25 + 0.75 * alive); let v = fib; for (const [b, a] of BEATS) { const x = t - b; if (x > -0.25 && x < 0.45) v += a * beatShape(x); } return v; };
+const BEATS = (() => { let x = -0.12; return range(60).map((i): [number, number] => { const b: [number, number] = [x, 0.55 + rnd(i * 3) * 0.7]; x -= 0.26 + rnd(i * 7 + 2) * 0.34; return b; }); })();
+const dying = (t: number) => { let v = noise(t * 13, 101) * 0.09 + noise(t * 27, 102) * 0.05; for (const [b, a] of BEATS) { const x = t - b; if (x > -0.25 && x < 0.45) v += a * beatShape(x); } return v; };
 
-/** Full-frame close-up of the monitor. `from` = the moment the heart gives in: erratic before, near flat and full alarm after. */
+/** Full-frame close-up of the monitor. `from` = the moment the heart gives in: erratic beats, then the pen wipes them
+ *  into one flat line and the number hits 0 by from + 0.35 s. Text stays inside y 340..1450 (counter above, captions below). */
 export const FlatlineInsert: React.FC<{ t: number; from: number }> = ({ t, from }) => {
-  const id = useUid(), u = t - from, bad = u > 0.12, on = bad && (u * 3.4) % 1 < 0.6, k = clamp(u / 0.7), hr = Math.round(u < 0 ? 148 + noise(t * 4, 110) * 16 : lerp(148, 0, k ** 0.7)), G = bad ? "#FF4A55" : "#58FF9C";
-  const e = sweep(u + 40 * 1.6, 940, 1.6, 235, (v) => dying(v - 40 * 1.6), 4), pl = sweep(u + 76, 640, 2.2, 70, (v) => { const w = v - 76, x = (((w % 0.5) + 0.5) % 0.5) / 0.5; return (gauss(x, 0.3, 0.13) + 0.35 * gauss(x, 0.62, 0.1)) * (1 - clamp((w + 0.05) / 0.9)) * 1 + noise(w * 9, 111) * 0.05; }, 5), rs = sweep(u + 80, 640, 4, 42, (v) => Math.sin((v - 80) * 3.4) * (1 - clamp((v - 80) / 1.4)), 6);
+  const id = useUid(), u = t - from, bad = u > 0.12, on = bad && (u * 3.4) % 1 < 0.6, k = clamp(u / 0.33), hr = Math.round(u < 0 ? 148 + noise(t * 4, 110) * 16 : lerp(148, 0, k)), G = bad ? "#FF4A55" : "#58FF9C";
+  // the old beats stand still while the pen races over them once; what it leaves behind is flat
+  const SWW = 1100, wipe = clamp((u - 0.05) / 0.28) * SWW, e = sweep(Math.min(u, 0) + 64, SWW, 1.6, 255, (v) => dying(v - 64), 4), pulse = 0.5 + 0.5 * Math.cos(u * 21);
+  const bx = u < 0.05 ? e.pen : wipe < SWW ? wipe : ((u - 0.33) * 1500) % 1500, flat = u >= 0.05;
   const z = 1 + clamp((t - from + 2) / 6) * 0.07, shx = bad ? noise(t * 14, 112) * 5 * (1 - clamp(u / 2)) : 0;
   const breathe = noise(t * 0.8, 113) * 22;
   return (
@@ -859,27 +862,29 @@ export const FlatlineInsert: React.FC<{ t: number; from: number }> = ({ t, from 
           <rect x={-90} y={60} width={1260} height={1800} rx={90} fill={`url(#${id}bz)`} stroke={INK} strokeWidth={12} /><rect x={-74} y={76} width={1228} height={1768} rx={78} fill="none" stroke="#C9D3EE" strokeWidth={7} opacity={0.5} />
           <rect x={-20} y={150} width={1120} height={1440} rx={34} fill={`url(#${id}bg)`} stroke="#05040F" strokeWidth={18} /><rect x={-10} y={160} width={1100} height={1420} rx={26} fill={`url(#${id}gr)`} />
           {/* alarm bar */}
-          <rect x={10} y={182} width={1060} height={168} rx={18} fill={bad ? (on ? "#FF2F42" : "#6E1230") : "#123F4C"} stroke={bad ? "#FFB0A8" : "#2C7C84"} strokeWidth={5} />
-          <path d="M96 318 L150 216 L204 318 Z" fill={bad ? "#FFE45C" : "#2C7C84"} stroke={INK} strokeWidth={6} /><path d="M150 250 v32 M150 301 v2" stroke={INK} strokeWidth={14} /><text x={620} y={300} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={bad ? 98 : 80} letterSpacing={bad ? 5 : 2} fill={bad ? "#FFF6EE" : "#7FD8D0"}>{bad ? "NO PULSE" : "HEART MONITOR"}</text>
-          {/* the big trace */}
-          <text x={84} y={440} fontFamily={FONT} fontWeight={700} fontSize={56} fill={G}>ECG</text>
-          <g transform="translate(70 760)"><path d={e.d} fill="none" stroke={G} strokeWidth={34} opacity={0.16} /><path d={e.d} fill="none" stroke={G} strokeWidth={17} opacity={0.4} /><path d={e.d} fill="none" stroke={lite(G, 0.55)} strokeWidth={8} /><circle cx={e.pen} cy={e.y} r={30} fill={G} opacity={0.4} /><circle cx={e.pen} cy={e.y} r={13} fill="#fff" /></g>
-          <path d="M10 930 H1070 M700 930 V1560 M10 1250 H700" stroke={bad ? "#8C3350" : "#1F5F6C"} strokeWidth={5} />
+          <g transform="translate(0 50)">
+          <rect x={14} y={404} width={1052} height={168} rx={20} fill={bad ? (on ? "#FF2F42" : "#8A1434") : "#123F4C"} stroke={bad ? "#FFB0A8" : "#2C7C84"} strokeWidth={6} />
+          <path d="M96 544 L154 434 L212 544 Z" fill={bad ? "#FFE45C" : "#2C7C84"} stroke={INK} strokeWidth={6} /><path d="M154 472 v32 M154 525 v2" stroke={INK} strokeWidth={14} /><text x={630} y={526} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={bad ? 112 : 84} letterSpacing={bad ? 6 : 2} fill={bad ? "#FFF6EE" : "#7FD8D0"}>{bad ? "NO PULSE" : "HEART MONITOR"}</text>
+          </g>
+          {/* the big trace: spikes ahead of the pen, a dead flat line behind it */}
+          <clipPath id={id + "old"}><rect x={wipe + (flat ? 26 : 0)} y={-420} width={SWW} height={700} /></clipPath>
+          <g transform="translate(-10 905)">
+            {wipe < SWW && <g clipPath={`url(#${id}old)`} fill="none"><path d={e.d} stroke={G} strokeWidth={46} opacity={0.18} /><path d={e.d} stroke={G} strokeWidth={24} opacity={0.4} /><path d={e.d} stroke={lite(G, 0.6)} strokeWidth={11} /></g>}
+            {flat && <g fill="none">{([[150, 0.1 + pulse * 0.06], [84, 0.2], [44, 0.42]] as const).map(([w, o]) => <path key={w} d={`M0 0 H${f1(wipe)}`} stroke="#FF2F45" strokeWidth={w} opacity={o} />)}<path d={`M0 0 H${f1(wipe)}`} stroke="#FF6A70" strokeWidth={34} /><path d={`M0 0 H${f1(wipe)}`} stroke="#FFF7F2" strokeWidth={18} /></g>}
+            <circle cx={bx} cy={flat ? 0 : e.y} r={52} fill={G} opacity={0.45} /><circle cx={bx} cy={flat ? 0 : e.y} r={22} fill="#fff" />
+          </g>
           {/* heart rate */}
-          <g transform={`translate(890 1010) scale(${1 + (dying(u) > 0.3 ? 0.18 : 0)})`}><path d="M0 62 Q-84 4 -64 -40 Q-36 -70 0 -28 Q36 -70 64 -40 Q84 4 0 62 Z" fill={on || !bad ? "#FF4A55" : "#7A1C38"} stroke={INK} strokeWidth={6} /></g>
-          <text x={885} y={1346} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={hr > 99 ? 172 : 260} fill={G} opacity={bad && !on ? 0.55 : 1}>{hr}</text><text x={885} y={1420} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={54} fill={G} opacity={0.8}>BPM</text>
-          <rect x={740} y={1452} width={300} height={82} rx={14} fill={on ? "#FF2F42" : "#2A1036"} opacity={bad ? 1 : 0} /><text x={890} y={1514} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={56} fill="#FFF6EE" opacity={bad ? 1 : 0}>ALARM</text>
-          <text x={46} y={1000} fontFamily={FONT} fontWeight={700} fontSize={46} fill="#6FDCFF">SpO₂  {bad ? Math.round(lerp(88, 61, k)) : 93}%</text><g transform="translate(36 1190)"><path d={pl.d} fill="none" stroke="#6FDCFF" strokeWidth={18} opacity={0.22} /><path d={pl.d} fill="none" stroke="#A9ECFF" strokeWidth={7} /></g>
-          <text x={46} y={1320} fontFamily={FONT} fontWeight={700} fontSize={46} fill="#FFD75C">BP  {bad ? `${Math.round(lerp(88, 41, k))}/${Math.round(lerp(52, 20, k))}` : "94/58"}</text><g transform="translate(36 1450)"><path d={rs.d} fill="none" stroke="#FFD75C" strokeWidth={16} opacity={0.2} /><path d={rs.d} fill="none" stroke="#FFE9A0" strokeWidth={7} /></g>
+          <g transform={`translate(250 1240) scale(${1.75 + (u < 0.05 && dying(u) > 0.3 ? 0.3 : 0)})`}><path d="M0 62 Q-84 4 -64 -40 Q-36 -70 0 -28 Q36 -70 64 -40 Q84 4 0 62 Z" fill={bad ? "#5E1634" : "#FF4A55"} stroke={bad ? "#FF4A55" : INK} strokeWidth={5} />{bad && <path d="M2 -26 L-14 -6 L10 12 L-4 32 L2 58" fill="none" stroke="#FF8A8A" strokeWidth={6} />}</g>
+          <text x={600} y={1368} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={hr > 99 ? 250 : 380} fill={G} stroke={G} strokeWidth={34} opacity={0.2}>{hr}</text><text x={600} y={1368} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={hr > 99 ? 250 : 380} fill={bad ? "#FF5A62" : G}>{hr}</text>
+          <text x={905} y={1366} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={92} fill={G}>BPM</text>
           <rect x={-10} y={160} width={1100} height={1420} rx={26} fill={`url(#${id}sc)`} /><rect x={-10} y={160 + ((t * 620) % 1420)} width={1100} height={90} fill="#fff" opacity={0.045} />
           {/* bezel: keys, alarm lamp, screws */}
           {range(5).map((i) => <g key={i} transform={`translate(${130 + i * 150} 1716)`}><rect x={-54} y={-40} width={108} height={80} rx={18} fill="#5C648C" stroke={INK} strokeWidth={7} /><rect x={-47} y={-34} width={94} height={30} rx={12} fill="#98A3C8" opacity={0.7} /><path d={["M-16 4 h32 M0 -12 v32", "M-16 4 h32", "M-14 16 l14 -26 l14 26 Z", "M-18 4 l10 0 l6 -16 l8 28 l6 -12 h8", "M0 -14 a18 18 0 1 0 1 0"][i]} stroke="#E9EEFF" strokeWidth={7} fill="none" /></g>)}
           <circle cx={960} cy={1716} r={56} fill="#5C648C" stroke={INK} strokeWidth={8} /><circle cx={960} cy={1716} r={38} fill={on ? "#FF5A5A" : "#7A2438"} stroke={INK} strokeWidth={6} /><path d="M936 1702 a28 28 0 0 1 22 -16" stroke="#FFD9D0" strokeWidth={7} fill="none" />
-          <text x={540} y={128} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={36} letterSpacing={10} fill="#D3DBF2" opacity={0.7}>PATIENT MONITOR</text>
         </g>
       </Plane>
       {/* reflection in the glass: someone with both hands on their head, and the ceiling lights */}
-      <Plane d={1.04} blur={10} o={0.24} blend="screen">
+      <Plane d={1.04} blur={10} o={0.12} blend="screen">
         <g transform={`translate(${430 + breathe} 0)`} fill={bad ? "#C08AD0" : "#7FB4CC"}><path d="M-420 1640 Q-410 1330 -230 1270 L-86 1220 V1120 H96 V1220 L240 1270 Q420 1330 430 1640 Z" /><path d="M-160 960 Q-190 820 -110 760 Q-130 720 -60 720 Q20 670 90 726 Q170 740 168 840 Q190 890 160 960 Q160 1070 80 1140 Q0 1190 -76 1140 Q-156 1070 -160 960 Z" /></g>
       </Plane>
       <Plane d={1.08}>

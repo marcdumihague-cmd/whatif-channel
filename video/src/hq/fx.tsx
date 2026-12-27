@@ -211,7 +211,7 @@ const Shatter = ({ kin, kout: g, full, c }: T) => {
 };
 const KINDS = { whip: [Whip, "#7B4DFF"], ink: [InkSplash, "#5B2BD9"], flash: [Flash, "#FFD84A"], iris: [Iris, "#FF5C8A"], shatter: [Shatter, "#5FA8FF"] } as const;
 export const Transition: React.FC<{ t: number; at: number; kind: keyof typeof KINDS; c?: string }> = ({ t, at, kind, c }) => {
-  const u = t - at, HOLD = 0.036, half = 0.23; // full cover for a bit more than one frame on each side of the cut
+  const u = t - at, HOLD = 0.018, half = 0.23; // full cover for a bit more than one frame on each side of the cut
   if (Math.abs(u) >= half) return null;
   const [draw, c0] = KINDS[kind];
   return <Screen>{draw({ u, half, kin: clamp((u + half) / (half - HOLD)), kout: clamp((u - HOLD) / (half - HOLD)), s: twos(t), full: Math.abs(u) <= HOLD, c: c ?? c0 })}</Screen>;
@@ -543,8 +543,8 @@ export const VoteCards: React.FC<{ t: number; at: number; a: [string, string]; b
   <Screen>{([[a, "A", "#22B573", 278], [b, "B", "#F0384F", 802]] as [[string, string], string, string, number][]).map(([txt, L, c, cx], n) => {
     const st = at + n * 0.32, u = t - st; if (u < 0) return null;
     const e = 1 - Math.pow(1 - clamp(u / 0.42), 2.2), ang = Math.PI * (1 - e) * 1.5, sx = u < 0.42 ? Math.cos(ang) : 1 + 0.06 * Math.exp(-(u - 0.42) * 9) * Math.cos((u - 0.42) * 24), back = sx < 0;
-    const turn = Math.pow(Math.max(0, Math.sin(t * 2.6 + n * Math.PI)), 3), y = 470 - 260 * (1 - e) * (1 - e) + noise(t * 0.9, n * 5) * 6 - turn * 9, rot = (n ? 2.2 : -2.2) + noise(t * 0.7, n * 5 + 2) * 0.9;
-    const rows = rowsOf(txt[0], 62, 400), sz = Math.min(...rows.map((r) => fit(r, 74, 410))), sub = fit(txt[1] || " ", 41, 410), top = -8 - ((rows.length - 1) * sz) / 2 + (txt[1] ? 0 : 22);
+    const turn = Math.pow(Math.max(0, Math.sin(t * 2.6 + n * Math.PI)), 3), y = 385 - 260 * (1 - e) * (1 - e) + noise(t * 0.9, n * 5) * 6 - turn * 9, rot = (n ? 2.2 : -2.2) + noise(t * 0.7, n * 5 + 2) * 0.9;
+    const rows = rowsOf(txt[0], 62, 400), sz = Math.min(...rows.map((r) => fit(r, 74, 410))), sub = fit(txt[1] || " ", 58, 410), top = -8 - ((rows.length - 1) * sz) / 2 + (txt[1] ? 0 : 22);
     const card: P[] = n ? [[-232, -138], [236, -144], [228, 140], [-238, 134]] : [[-236, -144], [230, -136], [238, 136], [-230, 142]], id = `vote${L}`;
     return (
       <g key={L} transform={`translate(${cx} ${n1(y)}) rotate(${n1(rot)}) skewY(${n1(u < 0.42 ? Math.sin(ang) * 9 : 0)}) scale(${n3((Math.abs(sx) < 0.03 ? 0.03 : sx) * (0.96 + turn * 0.025))} ${n3(1 + turn * 0.025)})`} strokeLinejoin="round">
