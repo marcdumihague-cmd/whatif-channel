@@ -17,7 +17,7 @@ One shared rig `video/src/rig/kit.tsx` with three looks. One person per shot, on
 - [x] dog1: film, mix, stills, render, every second checked, packaging, push
 - [x] scholar1: same
 - [x] fire1: same (finished, kept as a spare)
-- [ ] quiz1: same, takes fire1's place
+- [x] quiz1: same, takes fire1's place
 - [ ] send the 3 files + text to the user, delete the hourly scheduled task "Night work: 3 new Part 1s"
 Also: texts1 posts 2026-12-28 12:04 UTC (own scheduled task).
 

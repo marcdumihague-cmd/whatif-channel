@@ -1,6 +1,7 @@
 # I Gave Her My $200,000 Scholarship. He Said It Was Him (Part 1): packaging
 
 NOT posted: waits for the user's approval (night work 2026-12-27). Look: soft and matte. Cast: Eli = you, Zoe, Grant, the college office.
+Trial copy ready on the `media` branch: `scholar1.mp4` (not posted).
 Engine: hidden good deed + a liar who takes the credit + the crush believes him (heart1 144K, kidney1). New here: a midnight deadline, and the liar needs you.
 Vote: A = SHOW HER (she won't live on your money and wants to drop out), B = SIGN IT (Grant now owns your secret and comes back for more).
 
