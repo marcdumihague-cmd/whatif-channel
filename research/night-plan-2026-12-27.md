@@ -1,0 +1,34 @@
+# Night plan, 2026-12-27 -> 28 (ghost session)
+
+User (asleep): "make 5 completely new and different trial reels to have for tomorrow and look at other videos to get animation style ideas."
+Hourly wake-up: trig_01NPbzQRCefD7wRNT3XGhMS6 (minute 16). **Nothing here is posted until the user approves it.**
+
+## Rules for all 5
+One person per shot, one overlay, calm background, matte (`youtube/hq-animation.md` "Easy to follow"). `tts/visemes.py` + mouth frames checked.
+Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; both lead to more parts. 35-50 s. Every second checked.
+
+## The five
+| # | Name | Story | Look |
+|---|---|---|---|
+| 1 | song1 | best friend stole the song you wrote for your crush, 20,000 people sing it | soft, concert light |
+| 2 | fire1 | you ran into the fire for your crush's little brother; the quarterback took the medal | comic ink, orange the only colour |
+| 3 | twin1 | she fell for you in a dark elevator; your twin says it was him | two-colour print, blue you / orange him |
+| 4 | clock1 | only you see the countdown over people's heads; your crush has 24 hours | night silhouettes, glowing numbers |
+| 5 | deal1 | her mom paid you $50,000 to disappear, and tells her you sold her | cut paper |
+
+## Steps (tick when done)
+- [x] Hourly wake-up, briefs to lockedin (3 standalones) and misterwhatif (3 series), daily task updated
+- [ ] Style study of other videos -> `research/style-study-2026-12-27.md`
+- [ ] Scripts for fire1, twin1, clock1, deal1 (song1 is voiced)
+- [ ] Voices, lips, visemes, mix for all
+- [ ] Looks built in `video/src/sf/kit.tsx`
+- [ ] song1 finished
+- [ ] fire1 finished
+- [ ] twin1 finished
+- [ ] clock1 finished
+- [ ] deal1 finished
+- [ ] Learnings to main, summary + 5 files + captions for the user
+
+## Needs the user
+- OK to post each of the 5.
+- kidney1: 225,220 views, 4.4% likes/reach, 1,112 comments at 8 h: make Part 2?
