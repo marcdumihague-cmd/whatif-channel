@@ -853,6 +853,26 @@ elif name == "kidney1":  # cues mirror video/src/kd/Film.tsx; soft and low
     for k in range(4): place(sfx, beat_, S(I["ivy"]) + k * 0.6, 0.35)  # the blood spreads
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["ivy"]) - 0.2, E(I["ivy"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name in ("medal1", "twin1", "clock1", "deal1"):  # cues mirror video/src/sf/<film>.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    if name == "medal1":
+        for a, b in (("medal", "medal"), ("eli", "got")):  # the fire, a low rumble
+            d = E(I[b]) - S(I[a]) if a != b else 2.4
+            place(sfx, flyby(d), S(I[a]), 0.22)
+        place(sfx, impact(), F("prize", 0.05), 0.2); place(sfx, impact(), F("prize", 0.22), 0.2)  # medal, cheque
+    if name == "twin1":
+        place(sfx, thump(), S(I["lift"]) + 0.65, 0.5)  # the doors close
+        for k in range(5): place(sfx, beat_, S(I["hand"]) + k * 0.8, 0.3)
+        place(sfx, click(), F("bet", 0.2), 0.3)
+    if name == "clock1":
+        for k in range(int((E(I["me"]) - F("drop", 0.62)) / 1.0)): place(sfx, beat_, F("drop", 0.62) + k, 0.32)  # her clock runs
+        place(sfx, es("car_engine/start"), S(I["ride"]) - 0.1, 0.18)
+    if name == "deal1":
+        place(sfx, thump(), F("take", 0.75), 0.35); place(sfx, whoosh(0.7), F("cut", 0.55), 0.3); place(sfx, thump(), F("paid", 0.5), 0.5)  # cheque, torn photo, stamp
+    for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
