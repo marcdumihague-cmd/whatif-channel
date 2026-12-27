@@ -46,3 +46,4 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - Final five (corrected word times) checked, on the media branch and sent to the user. Waiting for the OK.
 - 00:35 Spain time: misterwhatif's final dog1, scholar1, quiz1 checked (every half second, clean, captions on the words). lockedin asked to re-measure lift, auction, party with the fixed wordtimes.py.
 - 00:50 Spain time: lockedin's new lift, auction, party checked (timing fixed). auction final; lift and party: white captions hard to read on light things, asked lockedin to put a dark box behind them (day 3, no hurry). 9 of 11 final.
+- 00:55 Spain time: lift and party final (dark caption box). ALL 11 FINAL on the media branch. Only the user's OK is missing.
