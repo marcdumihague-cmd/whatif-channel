@@ -1,0 +1,96 @@
+{
+ "title": "My Twin Stole My Crush With My Own Face (Part 1)",
+ "series": "twin",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "waitress",
+  "JACE": "rich"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "open",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "Your crush is falling in love with your twin. She thinks he's you.",
+   "hit": true
+  },
+  {
+   "id": "lift",
+   "scene": "lift",
+   "who": "NARRATOR",
+   "text": "Last night, the elevator stopped. 4 hours in the dark. Just you and Zoe."
+  },
+  {
+   "id": "hand",
+   "scene": "lift",
+   "who": "ZOE",
+   "text": "I've never told anyone that. Don't let go of my hand."
+  },
+  {
+   "id": "name",
+   "scene": "lift",
+   "who": "NARRATOR",
+   "text": "She never saw your face. She only knows your last name. Reed."
+  },
+  {
+   "id": "was",
+   "scene": "hall",
+   "who": "ZOE",
+   "text": "Reed! Was it you? In the elevator?"
+  },
+  {
+   "id": "me",
+   "scene": "hall",
+   "who": "JACE",
+   "text": "Of course it was me, beautiful.",
+   "hit": true
+  },
+  {
+   "id": "truth",
+   "scene": "room",
+   "who": "YOU",
+   "text": "Jace. Tell her it was me."
+  },
+  {
+   "id": "face",
+   "scene": "room",
+   "who": "JACE",
+   "text": "Same face, little brother. But look at us. Which one would she pick?",
+   "hit": true
+  },
+  {
+   "id": "bet",
+   "scene": "room",
+   "who": "NARRATOR",
+   "text": "And it's a bet. 5,000 dollars if she falls for him by Friday.",
+   "hit": true
+  },
+  {
+   "id": "dance",
+   "scene": "dance",
+   "who": "NARRATOR",
+   "text": "Friday. The school dance. You walk in. Same face. Same suit."
+  },
+  {
+   "id": "two",
+   "scene": "dance",
+   "who": "ZOE",
+   "text": "Wait. Why are there 2 of you?",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "dance",
+   "who": "NARRATOR",
+   "text": "Expose his bet in front of everyone? Or turn off the lights, and take her hand? A or B?"
+  }
+ ]
+}

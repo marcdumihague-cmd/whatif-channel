@@ -33,6 +33,25 @@ hearthq) 2.8% and 4.0%. The glossy film look did worst so far; the comic page di
 4. One hand gesture per sentence, one slow camera push per shot. No shake or speed lines except on the biggest hit.
 5. Skin and clothes matte: no white shine marks, rim light, glossy lettering or black outlines.
 
+## The simple kit: one set of characters, five looks (`video/src/sf/`, 2026-12-27)
+Made after the "too glossy, too busy" feedback. Same bodies, mouths and poses; `look` changes how everything is painted. Not proven on
+views yet: the five films are trials waiting for approval.
+
+| `look.kind` | What it looks like | Film |
+|---|---|---|
+| `soft` | matte round people, blurred warm sets | `song.tsx` |
+| `ink` | black and white, thin line, ONE colour (`spot`) that only touches what matters | `medal.tsx` (orange = fire, burns, medal) |
+| `print` | flat shapes, no outline, one bold background; give each person their own `spot` with `LookCtx.Provider` | `twin.tsx` |
+| `night` | dark figures with light eyes on one strong colour; background colour = mood | `clock.tsx` |
+| `paper` | cream cut edges + shadows; bodies move 12 steps a second, mouths stay smooth (`mt`) | `deal.tsx` |
+
+A film is one file: `registerRoot(makeFilm({ id, ep, tl, look, title, vote, shots }))` (`film.tsx`). Every shot starts on a word: `s("line id")`
+or `f("line id", 0.6)`, so it survives a new voice take. Render: `scripts/render-hq.sh <episode> src/sf/<film>.tsx <Id>`.
+- Build before the voices exist: `scripts/estimate-timeline.py <name>` + stand-in lips, check 18 stills, then swap in the real voice.
+- Mistakes already made: things held in both hands get covered by the arms (hands at the outer edges, number in the middle); red clock on a red
+  background can't be read (white number, red glow); twins need the SAME hair or the premise is lost; props under y 1400 sit behind the caption.
+- **A render and a voice job together run out of memory** (voice model 8 GB + 4 render parts): run one at a time.
+
 ## Lip-sync: `tts/visemes.py` (required)
 
 Run it after `lipsync.py` (`scripts/voice-chain.sh` does): `.venv-qwen/bin/python tts/visemes.py <name>`. It finds every letter of the script in

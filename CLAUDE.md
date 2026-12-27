@@ -153,6 +153,9 @@ Compare them at 2-3 h and log what won. Quality gate still applies to every one.
 **Trials must be pretty different from each other (user, 2026-12-27):** Instagram blocked a trial for looking like one already
 posted (5 views). Versions of one series are fine only with several big changes at once: storyline AND drawing style, plus
 opening, words, voice takes and music. Then see which one works.
+**The ghost account tests series ideas for both series channels (user, 2026-12-27):** session 2 posts the trials on ghost. The best
+one stays on ghost; the second best goes to misterwhatif12, where session 3 rebuilds it with its own cast, look and voices
+(a near copy gets blocked). Hand over only after 24 h of numbers.
 
 **Comment replies (user rule, 2026-12-11):** every session replies to the comments on its own Instagram posts for the
 user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive

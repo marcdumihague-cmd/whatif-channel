@@ -1,0 +1,103 @@
+{
+ "title": "I Saved My Crush's Brother. He Took the Medal (Part 1)",
+ "series": "fire",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "RUBY": "lily",
+  "DEAN": "kai",
+  "ELI": "theo"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "medal",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "You ran into a fire for your crush's little brother. He got the medal.",
+   "hit": true
+  },
+  {
+   "id": "eli",
+   "scene": "street",
+   "who": "RUBY",
+   "text": "Eli's still inside! Somebody help him!"
+  },
+  {
+   "id": "run",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "Dean, the quarterback, doesn't move. You run in."
+  },
+  {
+   "id": "smoke",
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "You carry Eli through the smoke. Then your legs give out. 10 feet from the door."
+  },
+  {
+   "id": "grab",
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "Dean pulls the boy out of your arms. And leaves you there.",
+   "hit": true
+  },
+  {
+   "id": "got",
+   "scene": "street",
+   "who": "DEAN",
+   "text": "I got him! I saved him!"
+  },
+  {
+   "id": "prize",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "He gets a medal. A 100,000 dollar scholarship. And Ruby. You get 2 burned hands."
+  },
+  {
+   "id": "coward",
+   "scene": "stage",
+   "who": "DEAN",
+   "text": "Hey, where were you that night? Hiding? Coward.",
+   "hit": true
+  },
+  {
+   "id": "mic",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Then little Eli takes the microphone."
+  },
+  {
+   "id": "hands",
+   "scene": "stage",
+   "who": "ELI",
+   "text": "That's not him. The one who saved me burned his hands.",
+   "hit": true
+  },
+  {
+   "id": "clean",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Everyone looks at Dean's hands. Not 1 scratch."
+  },
+  {
+   "id": "threat",
+   "scene": "stage",
+   "who": "DEAN",
+   "text": "Say 1 word, and I tell them you started the fire.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Expose Dean right now? Or stay quiet and find out who really started it? A or B?"
+  }
+ ]
+}

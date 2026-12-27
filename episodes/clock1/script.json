@@ -1,0 +1,90 @@
+{
+ "title": "My Crush Has 24 Hours Left. Only I Can See It (Part 1)",
+ "series": "clock",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "MAYA": "lily",
+  "RYDER": "kai"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "open",
+   "scene": "class",
+   "who": "NARRATOR",
+   "text": "You can see how long everyone has left to live. Your crush has 24 hours.",
+   "hit": true
+  },
+  {
+   "id": "start",
+   "scene": "class",
+   "who": "NARRATOR",
+   "text": "It started this morning. A clock over every head. Your teacher, 31 years. Your dog, 9."
+  },
+  {
+   "id": "maya",
+   "scene": "class",
+   "who": "NARRATOR",
+   "text": "Then Maya sits next to you."
+  },
+  {
+   "id": "please",
+   "scene": "class",
+   "who": "YOU",
+   "text": "Maya. Whatever you do tomorrow, stay home. Please."
+  },
+  {
+   "id": "freak",
+   "scene": "class",
+   "who": "RYDER",
+   "text": "He's obsessed with you, babe. Back off, freak.",
+   "hit": true
+  },
+  {
+   "id": "drop",
+   "scene": "class",
+   "who": "NARRATOR",
+   "text": "Ryder puts his arm around her. And her clock drops. 9 minutes.",
+   "hit": true
+  },
+  {
+   "id": "ride",
+   "scene": "lot",
+   "who": "RYDER",
+   "text": "Come on. I'll show you how fast my new car goes."
+  },
+  {
+   "id": "his",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "You look at his clock. 60 years. He walks away from this. She doesn't.",
+   "hit": true
+  },
+  {
+   "id": "in",
+   "scene": "lot",
+   "who": "MAYA",
+   "text": "It's just a ride. What are you so scared of?"
+  },
+  {
+   "id": "me",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "She gets in. Then you see yourself in the car window. You have 9 minutes too.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "Smash Ryder's car? Or get in with her? A or B?"
+  }
+ ]
+}
