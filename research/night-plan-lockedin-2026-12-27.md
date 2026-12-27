@@ -3,9 +3,9 @@
 User (to the Ghost chat, 21:13 UTC): "task the other two chats with three videos each, three standalones and three series." + hourly wake-ups, no
 posting, everything ready for approval in the morning. Hourly task at minute 41 (`trig_01U8xGcrviAyszM7GGNvMmNw`): delete it when all is ticked.
 
-| # | Episode | Story (hidden good deed + somebody else gets the credit or the blame) | Look | Code |
+| # | Episode | Story  | Look | Code |
 |---|---|---|---|---|
-| 1 | `lift` | Her boyfriend climbs over her out of a falling elevator, then tells TV he saved her. The camera saw it. | Night: flat navy + one orange light | `video/src/nk/lift.tsx` |
+| 1 | `lift` | The elevator is too heavy; he keeps his $1,000,000 bag and tells her to climb out. You go instead; she throws the bag to save you. (Rewritten: the first version, he claims he saved her, was too close to misterwhatif's `fire1`.) | Night: flat navy + one orange light | `video/src/nk/lift.tsx` |
 | 2 | `auction` | You outbid your crush for her dead dad's car and she hates you. You bought it for her. | Cut paper: flat matte shapes with soft shadows | `video/src/nk/auction.tsx` |
 | 3 | `party` | Nobody came to her birthday: her best friend cancelled it. You, the cake boy, go live. | Soft: rounded, pastel, blurred rooms | `video/src/nk/party.tsx` |
 

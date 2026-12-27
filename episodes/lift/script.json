@@ -1,5 +1,5 @@
 {
- "title": "He Said He Saved Her",
+ "title": "Him, Her or $1,000,000",
  "pace": {
   "gap": 0.16,
   "scene_gap": 0.26,
@@ -11,127 +11,138 @@
   "MAYA": "lily",
   "DEREK": "rich3",
   "YOU": "you",
-  "HOST": "woman2"
+  "VOICE": "woman2"
  },
- "facts": [],
+ "facts": [
+  {
+   "claim": "$1,000,000 in $20 bills weighs about 110 pounds",
+   "source": "50,000 notes x 1 gram each (U.S. Bureau of Engraving and Printing: every note weighs about 1 gram) = 50 kg = 110 lb"
+  }
+ ],
  "lines": [
   {
    "id": "hook",
    "scene": "hook",
    "who": "NARRATOR",
-   "text": "The elevator is about to fall. And her boyfriend just climbed out over her.",
+   "text": "This elevator is about to fall. And he'd rather lose her than his money.",
    "hit": true
   },
   {
    "id": "stuck",
    "scene": "stuck",
    "who": "NARRATOR",
-   "text": "You're trapped 40 floors up, with your crush, Maya, and her boyfriend, Derek."
+   "text": "You're stuck 40 floors up, with your crush, Maya. Her boyfriend, Derek. And his bag. 1 million dollars."
   },
   {
-   "id": "gap",
+   "id": "heavy",
+   "scene": "stuck",
+   "who": "VOICE",
+   "text": "You're too heavy! Lose 100 pounds, now!"
+  },
+  {
+   "id": "fact",
    "scene": "stuck",
    "who": "NARRATOR",
-   "text": "The doors open just enough for one person."
+   "text": "A million dollars in twenties weighs 110."
   },
   {
-   "id": "move",
+   "id": "throw",
+   "scene": "stuck",
+   "who": "MAYA",
+   "text": "Derek! Throw the bag!"
+  },
+  {
+   "id": "crazy",
    "scene": "stuck",
    "who": "DEREK",
-   "text": "Move. I'm going first."
+   "text": "Are you crazy? There's a ladder out there. You go."
   },
   {
-   "id": "hand",
+   "id": "fall",
    "scene": "stuck",
    "who": "MAYA",
-   "text": "Derek! Give me your hand!"
+   "text": "I'll fall!"
   },
   {
-   "id": "gone",
+   "id": "prob",
    "scene": "stuck",
-   "who": "NARRATOR",
-   "text": "He doesn't look back. Then the first cable snaps.",
-   "hit": true
-  },
-  {
-   "id": "climb",
-   "scene": "lift",
-   "who": "YOU",
-   "text": "Stand on my shoulders. Go!"
-  },
-  {
-   "id": "what",
-   "scene": "lift",
-   "who": "MAYA",
-   "text": "What about you?"
-  },
-  {
-   "id": "behind",
-   "scene": "lift",
-   "who": "YOU",
-   "text": "I'm right behind you."
-  },
-  {
-   "id": "not",
-   "scene": "lift",
-   "who": "NARRATOR",
-   "text": "You're not. She gets out. And the elevator drops.",
-   "hit": true
-  },
-  {
-   "id": "wake",
-   "scene": "ward",
-   "who": "NARRATOR",
-   "text": "The brakes catch you, 6 floors down. You wake up in the hospital. And Derek is on TV."
-  },
-  {
-   "id": "hero",
-   "scene": "tv",
    "who": "DEREK",
-   "text": "I lifted her out with my own hands. Anyone would've done it."
-  },
-  {
-   "id": "prize",
-   "scene": "tv",
-   "who": "HOST",
-   "text": "For our hero, 50,000 dollars!"
-  },
-  {
-   "id": "quiet",
-   "scene": "tv",
-   "who": "NARRATOR",
-   "text": "Maya is sitting right next to him. And she says nothing."
-  },
-  {
-   "id": "mic",
-   "scene": "tv",
-   "who": "NARRATOR",
-   "text": "Until they hand her the microphone."
-  },
-  {
-   "id": "camera",
-   "scene": "tv",
-   "who": "MAYA",
-   "text": "Elevators have cameras, Derek.",
+   "text": "Probably not.",
    "hit": true
   },
   {
-   "id": "watch",
-   "scene": "tv",
+   "id": "igo",
+   "scene": "climb",
+   "who": "YOU",
+   "text": "I'll go."
+  },
+  {
+   "id": "out",
+   "scene": "climb",
    "who": "NARRATOR",
-   "text": "And the whole city watches him step on her to get out."
+   "text": "So you climb out. In the dark. 40 floors up."
   },
   {
-   "id": "said",
-   "scene": "end",
+   "id": "holds",
+   "scene": "climb",
+   "who": "NARRATOR",
+   "text": "The elevator holds. They're safe. Then your hand slips.",
+   "hit": true
+  },
+  {
+   "id": "help",
+   "scene": "climb",
    "who": "MAYA",
-   "text": "You said you were right behind me."
+   "text": "Derek, help me pull him up!"
   },
   {
-   "id": "lied",
+   "id": "bag",
+   "scene": "climb",
+   "who": "DEREK",
+   "text": "I can't. I'm holding the bag."
+  },
+  {
+   "id": "so",
+   "scene": "throw",
+   "who": "NARRATOR",
+   "text": "So Maya takes the bag. And throws it down the shaft.",
+   "hit": true
+  },
+  {
+   "id": "money",
+   "scene": "throw",
+   "who": "DEREK",
+   "text": "My money!"
+  },
+  {
+   "id": "rain",
+   "scene": "throw",
+   "who": "NARRATOR",
+   "text": "And she grabs you with both hands."
+  },
+  {
+   "id": "safe",
+   "scene": "lobby",
+   "who": "NARRATOR",
+   "text": "An hour later, you're all out."
+  },
+  {
+   "id": "gofind",
+   "scene": "lobby",
+   "who": "MAYA",
+   "text": "It's 40 floors down, Derek. Go get it."
+  },
+  {
+   "id": "hood",
    "scene": "end",
    "who": "YOU",
-   "text": "I lied."
+   "text": "One landed in my hood."
+  },
+  {
+   "id": "dinner",
+   "scene": "end",
+   "who": "MAYA",
+   "text": "Good. Then dinner's on you."
   },
   {
    "id": "end",
