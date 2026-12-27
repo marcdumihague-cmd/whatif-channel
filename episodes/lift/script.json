@@ -1,0 +1,143 @@
+{
+ "title": "He Said He Saved Her",
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.22,
+  "speed": 1.12
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "MAYA": "lily",
+  "DEREK": "rich3",
+  "YOU": "you",
+  "HOST": "woman2"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "The elevator is about to fall. And her boyfriend just climbed out over her.",
+   "hit": true
+  },
+  {
+   "id": "stuck",
+   "scene": "stuck",
+   "who": "NARRATOR",
+   "text": "You're trapped 40 floors up, with your crush, Maya, and her boyfriend, Derek."
+  },
+  {
+   "id": "gap",
+   "scene": "stuck",
+   "who": "NARRATOR",
+   "text": "The doors open just enough for one person."
+  },
+  {
+   "id": "move",
+   "scene": "stuck",
+   "who": "DEREK",
+   "text": "Move. I'm going first."
+  },
+  {
+   "id": "hand",
+   "scene": "stuck",
+   "who": "MAYA",
+   "text": "Derek! Give me your hand!"
+  },
+  {
+   "id": "gone",
+   "scene": "stuck",
+   "who": "NARRATOR",
+   "text": "He doesn't look back. Then the first cable snaps.",
+   "hit": true
+  },
+  {
+   "id": "climb",
+   "scene": "lift",
+   "who": "YOU",
+   "text": "Stand on my shoulders. Go!"
+  },
+  {
+   "id": "what",
+   "scene": "lift",
+   "who": "MAYA",
+   "text": "What about you?"
+  },
+  {
+   "id": "behind",
+   "scene": "lift",
+   "who": "YOU",
+   "text": "I'm right behind you."
+  },
+  {
+   "id": "not",
+   "scene": "lift",
+   "who": "NARRATOR",
+   "text": "You're not. She gets out. And the elevator drops.",
+   "hit": true
+  },
+  {
+   "id": "wake",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "The brakes catch you, 6 floors down. You wake up in the hospital. And Derek is on TV."
+  },
+  {
+   "id": "hero",
+   "scene": "tv",
+   "who": "DEREK",
+   "text": "I lifted her out with my own hands. Anyone would've done it."
+  },
+  {
+   "id": "prize",
+   "scene": "tv",
+   "who": "HOST",
+   "text": "For our hero, 50,000 dollars!"
+  },
+  {
+   "id": "quiet",
+   "scene": "tv",
+   "who": "NARRATOR",
+   "text": "Maya is sitting right next to him. And she says nothing."
+  },
+  {
+   "id": "mic",
+   "scene": "tv",
+   "who": "NARRATOR",
+   "text": "Until they hand her the microphone."
+  },
+  {
+   "id": "camera",
+   "scene": "tv",
+   "who": "MAYA",
+   "text": "Elevators have cameras, Derek.",
+   "hit": true
+  },
+  {
+   "id": "watch",
+   "scene": "tv",
+   "who": "NARRATOR",
+   "text": "And the whole city watches him step on her to get out."
+  },
+  {
+   "id": "said",
+   "scene": "end",
+   "who": "MAYA",
+   "text": "You said you were right behind me."
+  },
+  {
+   "id": "lied",
+   "scene": "end",
+   "who": "YOU",
+   "text": "I lied."
+  },
+  {
+   "id": "end",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "What would you do?"
+  }
+ ]
+}

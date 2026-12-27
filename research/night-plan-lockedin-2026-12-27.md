@@ -1,0 +1,21 @@
+# Night plan, lockedin (2026-12-27 to 28): 3 standalones for the user's approval
+
+User (to the Ghost chat, 21:13 UTC): "task the other two chats with three videos each, three standalones and three series." + hourly wake-ups, no
+posting, everything ready for approval in the morning. Hourly task at minute 41 (`trig_01U8xGcrviAyszM7GGNvMmNw`): delete it when all is ticked.
+
+| # | Episode | Story (hidden good deed + somebody else gets the credit or the blame) | Look | Code |
+|---|---|---|---|---|
+| 1 | `lift` | Her boyfriend climbs over her out of a falling elevator, then tells TV he saved her. The camera saw it. | Night: flat navy + one orange light | `video/src/nk/lift.tsx` |
+| 2 | `auction` | You outbid your crush for her dead dad's car and she hates you. You bought it for her. | Cut paper: flat matte shapes with soft shadows | `video/src/nk/auction.tsx` |
+| 3 | `party` | Nobody came to her birthday: her best friend cancelled it. You, the cake boy, go live. | Soft: rounded, pastel, blurred rooms | `video/src/nk/party.tsx` |
+
+Shared drawing kit (one skeleton, three looks): `video/src/nk/kit.tsx`. New faces for each story. Saturation 2026-12-27: no animated story with these
+framings (elevator: only safety videos 0.9-7M; party: two 1.1-1.2M fan animations, nothing with the best friend cancelling it; auction: none).
+
+Steps for each: [ ] voice [ ] film [ ] stills [ ] mouths [ ] mix + hf-check [ ] render [ ] every second [ ] eyes [ ] packaging [ ] push
+- lift:
+- auction:
+- party:
+
+## Needs the user
+- Approve or reject each of the 3 before posting.

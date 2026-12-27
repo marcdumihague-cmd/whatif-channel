@@ -1,0 +1,142 @@
+{
+ "title": "Nobody Came to Her Party",
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.22,
+  "speed": 1.12
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "LILA": "roommate",
+  "PAIGE": "lily",
+  "YOU": "you"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "She invited 200 people to her birthday. Nobody came.",
+   "hit": true
+  },
+  {
+   "id": "cake",
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You weren't even invited. You're just here to deliver the cake."
+  },
+  {
+   "id": "late",
+   "scene": "door",
+   "who": "LILA",
+   "text": "They're probably just late. My best friend's bringing everyone."
+  },
+  {
+   "id": "three",
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "They're 3 hours late. And then you see why."
+  },
+  {
+   "id": "msg",
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "Her best friend, Paige, told the whole school the party was cancelled.",
+   "hit": true
+  },
+  {
+   "id": "mine",
+   "scene": "paige",
+   "who": "PAIGE",
+   "text": "Forget Lila's. Everybody's at my house!"
+  },
+  {
+   "id": "know",
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "Lila doesn't know. You do. You could tell her. Instead, you go live."
+  },
+  {
+   "id": "live",
+   "scene": "live",
+   "who": "YOU",
+   "text": "Hey. It's my friend's birthday, and nobody came. Who wants cake?"
+  },
+  {
+   "id": "views",
+   "scene": "live",
+   "who": "NARRATOR",
+   "text": "12 people watching. Then 900. Then 40,000."
+  },
+  {
+   "id": "candle",
+   "scene": "wait",
+   "who": "LILA",
+   "text": "I should just blow out the candles."
+  },
+  {
+   "id": "dont",
+   "scene": "wait",
+   "who": "YOU",
+   "text": "Wait. 5 more minutes."
+  },
+  {
+   "id": "lights",
+   "scene": "wait",
+   "who": "NARRATOR",
+   "text": "Then, headlights. One car. Then 10. Then the whole street.",
+   "hit": true
+  },
+  {
+   "id": "bus",
+   "scene": "band",
+   "who": "NARRATOR",
+   "text": "And behind them, a tour bus."
+  },
+  {
+   "id": "band",
+   "scene": "band",
+   "who": "LILA",
+   "text": "That's the band from my wall!"
+  },
+  {
+   "id": "empty",
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "Across town, Paige's house is empty. So she comes running."
+  },
+  {
+   "id": "let",
+   "scene": "back",
+   "who": "PAIGE",
+   "text": "Let me in! I'm her best friend!"
+  },
+  {
+   "id": "cancel",
+   "scene": "back",
+   "who": "LILA",
+   "text": "Sorry, Paige. Didn't you hear? It's cancelled.",
+   "hit": true
+  },
+  {
+   "id": "invited",
+   "scene": "end",
+   "who": "LILA",
+   "text": "You weren't even invited."
+  },
+  {
+   "id": "brought",
+   "scene": "end",
+   "who": "YOU",
+   "text": "I know. But I brought the cake."
+  },
+  {
+   "id": "end",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "What would you do?"
+  }
+ ]
+}
