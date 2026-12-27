@@ -185,7 +185,7 @@ export const Person: React.FC<{ who: Name; t: number; x: number; y: number; s?: 
 // ---------- stage: a blurred room behind, one crisp person, a soft vignette and paper grain ----------
 export const Shot: React.FC<{ t: number; a: number; b: number; from?: [number, number, number]; to?: [number, number, number]; back: React.ReactNode; children: React.ReactNode; blur?: number }> = ({ t, a, b, from = [540, 960, 1], to = [540, 940, 1.06], back, children, blur = 9 }) => {
   const k = ease(t, a - 0.6, b + 0.6), [x, y, z] = [0, 1, 2].map((i) => lerp(from[i], to[i], k)), hx = noise(t * 0.5, 1) * 4, hy = noise(t * 0.45, 2) * 5;
-  const L = (d: number, c: React.ReactNode, bl = 0) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", filter: bl ? `blur(${bl}px)` : undefined }}><g transform={`translate(540 960) scale(${1 + (z - 1) * d}) translate(${-540 - (x - 540 + hx) * d} ${-960 - (y - 960 + hy) * d})`}>{c}</g></svg>;
+  const L = (d: number, c: React.ReactNode, bl = 0) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", filter: bl ? `blur(${bl}px)` : undefined, transform: bl ? "scale(1.05)" : undefined /* the faded blur edge stays off screen */ }}><g transform={`translate(540 960) scale(${1 + (z - 1) * d}) translate(${-540 - (x - 540 + hx) * d} ${-960 - (y - 960 + hy) * d})`}>{c}</g></svg>;
   return <AbsoluteFill style={{ overflow: "hidden", background: "#C9B8B0" }}>{L(0.45, back, blur)}{L(1, children)}
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 40% 30%, rgba(255,226,180,0.20), transparent 55%), radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(60,28,60,0.34) 105%)" }} /></AbsoluteFill>;
 };

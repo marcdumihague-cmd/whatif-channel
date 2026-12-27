@@ -14,6 +14,7 @@ import librosa
 import numpy as np
 import soundfile as sf
 import torch
+from huggingface_hub import snapshot_download
 from num2words import num2words
 from torchaudio.functional import forced_align
 from transformers import AutoProcessor, Wav2Vec2ForCTC
@@ -27,6 +28,14 @@ L = json.loads((pub / "timeline.json").read_text())["lines"]
 lips = json.loads((pub / "lips.json").read_text())
 n = len(lips["open"])
 ID = "facebook/wav2vec2-base-960h"
+def local(repo):  # the copy on disk when there is one: no request to Hugging Face (they limit us when several sessions start)
+    try:
+        return snapshot_download(repo, local_files_only=True)
+    except Exception:
+        return repo
+
+
+ID = local(ID)
 proc, net = AutoProcessor.from_pretrained(ID), Wav2Vec2ForCTC.from_pretrained(ID).eval()
 vocab = proc.tokenizer.get_vocab()
 # two letters that make one sound come first; the second letter then adds nothing ("-")
