@@ -221,7 +221,7 @@ export const Shot: React.FC<{ t: number; a: number; b: number; from?: [number, n
 };
 
 // ---------- text: one thing at a time ----------
-type Line = { start: number; end: number; text: string; who: string; id: string };
+type Line = { start: number; end: number; text: string; who: string; id: string; at?: number[] };
 export const Captions: React.FC<{ t: number; lines: Line[]; from?: number }> = ({ t, lines, from = 0 }) => { // plain, 2-4 words; hidden while the opening title is up
   const L = useLook(), l = [...lines].reverse().find((q) => t >= q.start && t < q.end + 0.12); if (!l || t < from) return null;
   const gs = captionGroups(l as any), g = [...gs].reverse().find((q: any) => t >= q[0].a - 1e-6) ?? gs[0]; if (!g) return null;

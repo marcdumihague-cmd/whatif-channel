@@ -7,7 +7,18 @@
    "who": "GRANT",
    "text": "You're welcome, Zoe. I paid for your whole college.",
    "start": 0.0,
-   "end": 3.545
+   "end": 3.545,
+   "at": [
+    0.0,
+    0.9,
+    1.2,
+    2.08,
+    2.16,
+    2.3,
+    2.5,
+    2.6,
+    2.76
+   ]
   },
   {
    "id": "lying",
@@ -16,7 +27,17 @@
    "text": "He's lying. It was your scholarship. 200,000 dollars.",
    "hit": true,
    "start": 3.705,
-   "end": 7.423
+   "end": 7.423,
+   "at": [
+    3.71,
+    4.08,
+    4.95,
+    5.04,
+    5.14,
+    5.29,
+    6.13,
+    6.73
+   ]
   },
   {
    "id": "why",
@@ -24,7 +45,27 @@
    "who": "NARRATOR",
    "text": "Her dad lost his job. She was about to drop out. So you gave her yours. In secret.",
    "start": 7.683,
-   "end": 13.857
+   "end": 13.857,
+   "at": [
+    7.68,
+    7.98,
+    8.26,
+    8.5,
+    8.82,
+    9.72,
+    9.8,
+    9.9,
+    10.12,
+    10.3,
+    10.5,
+    11.58,
+    11.7,
+    11.84,
+    12.02,
+    12.18,
+    13.15,
+    13.2
+   ]
   },
   {
    "id": "sign",
@@ -32,7 +73,22 @@
    "who": "YOU",
    "text": "Put her name on it. And please, never tell her it was me.",
    "start": 14.017,
-   "end": 16.859
+   "end": 16.859,
+   "at": [
+    14.02,
+    14.18,
+    14.3,
+    14.46,
+    14.66,
+    14.78,
+    14.94,
+    15.63,
+    15.78,
+    16.06,
+    16.22,
+    16.34,
+    16.44
+   ]
   },
   {
    "id": "joy",
@@ -40,7 +96,17 @@
    "who": "ZOE",
    "text": "Somebody paid for everything! I'm going to college!",
    "start": 17.119,
-   "end": 20.688
+   "end": 20.688,
+   "at": [
+    17.12,
+    17.76,
+    17.98,
+    18.2,
+    19.38,
+    19.52,
+    19.68,
+    19.8
+   ]
   },
   {
    "id": "hand",
@@ -48,7 +114,14 @@
    "who": "NARRATOR",
    "text": "And Grant raised his hand.",
    "start": 20.848,
-   "end": 22.382
+   "end": 22.382,
+   "at": [
+    20.85,
+    21.17,
+    21.39,
+    21.69,
+    21.93
+   ]
   },
   {
    "id": "guilty",
@@ -56,7 +129,16 @@
    "who": "GRANT",
    "text": "Guilty. I just couldn't watch you cry.",
    "start": 22.542,
-   "end": 25.167
+   "end": 25.167,
+   "at": [
+    22.54,
+    23.64,
+    23.68,
+    23.8,
+    24.1,
+    24.26,
+    24.44
+   ]
   },
   {
    "id": "burger",
@@ -64,7 +146,21 @@
    "who": "NARRATOR",
    "text": "Now she's at college with him. And you bring them their burgers.",
    "start": 25.427,
-   "end": 29.421
+   "end": 29.421,
+   "at": [
+    25.43,
+    26.15,
+    26.41,
+    26.49,
+    26.71,
+    26.97,
+    28.01,
+    28.05,
+    28.15,
+    28.29,
+    28.47,
+    28.61
+   ]
   },
   {
    "id": "change",
@@ -72,7 +168,20 @@
    "who": "GRANT",
    "text": "Keep the change, burger boy. Some of us have a future.",
    "start": 29.581,
-   "end": 32.85
+   "end": 32.85,
+   "at": [
+    29.58,
+    29.96,
+    30.12,
+    30.6,
+    30.72,
+    31.81,
+    31.86,
+    32.0,
+    32.14,
+    32.26,
+    32.36
+   ]
   },
   {
    "id": "too",
@@ -80,7 +189,17 @@
    "who": "ZOE",
    "text": "Didn't you want to go to college too?",
    "start": 33.01,
-   "end": 34.828
+   "end": 34.828,
+   "at": [
+    33.01,
+    33.35,
+    33.45,
+    33.59,
+    33.67,
+    33.79,
+    33.87,
+    34.13
+   ]
   },
   {
    "id": "calls",
@@ -88,7 +207,16 @@
    "who": "NARRATOR",
    "text": "Then her phone rings. It's the school.",
    "start": 35.088,
-   "end": 37.416
+   "end": 37.416,
+   "at": [
+    35.09,
+    35.27,
+    35.41,
+    35.65,
+    36.63,
+    36.71,
+    36.79
+   ]
   },
   {
    "id": "office",
@@ -97,7 +225,23 @@
    "text": "Whoever gave you that money has to sign again by midnight. Or you're out.",
    "hit": true,
    "start": 37.576,
-   "end": 41.723
+   "end": 41.723,
+   "at": [
+    37.58,
+    37.8,
+    38.16,
+    38.32,
+    38.46,
+    38.7,
+    39.14,
+    39.18,
+    39.42,
+    39.66,
+    39.88,
+    40.8,
+    40.88,
+    41.12
+   ]
   },
   {
    "id": "match",
@@ -105,7 +249,16 @@
    "who": "NARRATOR",
    "text": "Grant's signature won't match. Only yours will.",
    "start": 41.883,
-   "end": 44.791
+   "end": 44.791,
+   "at": [
+    41.88,
+    42.28,
+    42.56,
+    43.04,
+    43.96,
+    44.08,
+    44.32
+   ]
   },
   {
    "id": "under",
@@ -113,7 +266,17 @@
    "who": "GRANT",
    "text": "Sign it, burger boy. Or she loses everything.",
    "start": 44.951,
-   "end": 48.091
+   "end": 48.091,
+   "at": [
+    44.95,
+    45.45,
+    45.81,
+    45.97,
+    46.59,
+    46.67,
+    46.91,
+    47.15
+   ]
   },
   {
    "id": "vote",
@@ -121,7 +284,27 @@
    "who": "NARRATOR",
    "text": "Show her whose name is on it? Or sign, and let him be the hero? A or B?",
    "start": 48.351,
-   "end": 53.447
+   "end": 53.447,
+   "at": [
+    48.35,
+    49.11,
+    49.29,
+    49.43,
+    49.67,
+    49.83,
+    49.95,
+    50.73,
+    50.77,
+    51.01,
+    51.31,
+    51.47,
+    51.53,
+    51.65,
+    51.71,
+    52.5,
+    52.61,
+    52.87
+   ]
   }
  ]
 }

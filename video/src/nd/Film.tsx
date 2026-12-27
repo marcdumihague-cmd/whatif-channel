@@ -63,7 +63,7 @@ const End: React.FC<S> = ({ t, a, b }) => <>{t < V1 ? <Shot t={t} a={a} b={V1} f
   : <Shot t={t} a={V2} b={b} from={[540, 780, 1.0]} to={[540, 760, 1.1]} back={<MyRoom t={t} />}><Pn who="FINN" t={t} x={600} y={990} s={1.06} fit={{ kind: "sweater", top: "#C98A3C" }} mood="worry" look={[-0.2, 0.7]} L={[-190, 560, 0]} R={[60, 330, -14]} over={<g transform="translate(66 250) rotate(6)"><Vol c="#26243A" d={rr(-62, -120, 124, 220, 22)} /><rect x={-48} y={-104} width={96} height={188} rx={12} fill="#7FB89A" /></g>} /><DogFront t={t} x={250} y={1060} s={0.85} mood="sad" /></Shot>}
   <Vote t={t} at={a + 0.08} b2={V1 - 0.02} a={["PLAY THE VIDEO", "everyone sees"]} b={["PROTECT HIM", "keep his secret"]} ca="#D8433F" cb="#2F8F83" follow={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} fat={V2 + 0.1} /></>;
 
-const SP = f("river", 0.52), MB = f("mud", 0.5), KW = f("kiss", 0.42), GJ = f("growl", 0.52);
+const SP = f("river", 0.64), MB = f("mud", 0.5), KW = f("kiss", 0.42), GJ = f("growl", 0.52);
 const LIST: [number, React.FC<S>][] = [[0, Give], [pre("river"), Search], [SP, Pull], [pre("mud"), Fall], [MB, Bell], [pre("saved"), Saved], [pre("swam"), Swam], [pre("money"), Money], [pre("kiss"), Kiss], [KW, Watch], [pre("growl"), Growl], [GJ, Jump], [pre("door"), Door], [pre("back"), Back], [pre("follow"), Follow], [pre("why"), Why], [pre("thief"), Thief], [pre("cam"), CamS], [pre("brother"), Bro], [pre("vote"), End]];
 export const CUTS = LIST.map((x) => x[0]);
 export const Film: React.FC = () => {

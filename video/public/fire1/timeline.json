@@ -7,7 +7,19 @@
    "who": "KYLE",
    "text": "I just ran into the fire. I didn't even think.",
    "start": 0.0,
-   "end": 3.217
+   "end": 3.217,
+   "at": [
+    0.0,
+    0.58,
+    0.7,
+    0.96,
+    1.16,
+    1.45,
+    2.2,
+    2.24,
+    2.48,
+    2.6
+   ]
   },
   {
    "id": "lying",
@@ -16,7 +28,23 @@
    "text": "He's lying. You ran in. You carried your crush out, with your hands burning.",
    "hit": true,
    "start": 3.377,
-   "end": 8.175
+   "end": 8.175,
+   "at": [
+    3.38,
+    3.76,
+    4.7,
+    4.74,
+    4.9,
+    5.66,
+    5.8,
+    6.04,
+    6.22,
+    6.48,
+    7.1,
+    7.14,
+    7.24,
+    7.48
+   ]
   },
   {
    "id": "wake",
@@ -24,7 +52,15 @@
    "who": "YOU",
    "text": "Ruby! Wake up! Stay with me!",
    "start": 8.335,
-   "end": 10.45
+   "end": 10.45,
+   "at": [
+    8.34,
+    9.2,
+    9.3,
+    9.81,
+    9.92,
+    10.12
+   ]
   },
   {
    "id": "cat",
@@ -32,7 +68,27 @@
    "who": "NARRATOR",
    "text": "Then you went back in for her cat. And when Ruby opened her eyes, Kyle was holding her.",
    "start": 10.61,
-   "end": 15.263
+   "end": 15.263,
+   "at": [
+    10.61,
+    10.79,
+    10.91,
+    11.03,
+    11.21,
+    11.39,
+    11.55,
+    11.67,
+    12.59,
+    12.65,
+    12.79,
+    12.97,
+    13.35,
+    13.53,
+    14.15,
+    14.29,
+    14.55,
+    14.81
+   ]
   },
   {
    "id": "me",
@@ -40,7 +96,12 @@
    "who": "RUBY",
    "text": "You saved me?",
    "start": 15.523,
-   "end": 16.76
+   "end": 16.76,
+   "at": [
+    15.52,
+    16.02,
+    16.26
+   ]
   },
   {
    "id": "course",
@@ -48,7 +109,13 @@
    "who": "KYLE",
    "text": "Of course I did.",
    "start": 16.92,
-   "end": 18.52
+   "end": 18.52,
+   "at": [
+    16.92,
+    17.56,
+    17.8,
+    18.1
+   ]
   },
   {
    "id": "reward",
@@ -56,7 +123,19 @@
    "who": "MAYOR",
    "text": "My daughter is alive because of you. Here's 100,000 dollars.",
    "start": 18.78,
-   "end": 22.789
+   "end": 22.789,
+   "at": [
+    18.78,
+    19.16,
+    19.38,
+    19.62,
+    19.88,
+    20.18,
+    20.4,
+    21.02,
+    21.34,
+    22.02
+   ]
   },
   {
    "id": "crowd",
@@ -64,7 +143,19 @@
    "who": "NARRATOR",
    "text": "You're in the crowd. Hiding your burns in your pockets.",
    "start": 22.949,
-   "end": 26.224
+   "end": 26.224,
+   "at": [
+    22.95,
+    23.45,
+    23.53,
+    23.61,
+    24.59,
+    24.75,
+    24.99,
+    25.21,
+    25.45,
+    25.53
+   ]
   },
   {
    "id": "threat",
@@ -73,7 +164,18 @@
    "text": "One word, and I'll tell everyone you started it.",
    "hit": true,
    "start": 26.384,
-   "end": 29.223
+   "end": 29.223,
+   "at": [
+    26.38,
+    26.84,
+    27.64,
+    27.68,
+    27.8,
+    28.0,
+    28.34,
+    28.6,
+    28.8
+   ]
   },
   {
    "id": "knows",
@@ -81,7 +183,20 @@
    "who": "NARRATOR",
    "text": "Because Kyle knows how that fire started. And so do you.",
    "start": 29.483,
-   "end": 32.616
+   "end": 32.616,
+   "at": [
+    29.48,
+    29.76,
+    30.02,
+    30.4,
+    30.64,
+    30.78,
+    31.0,
+    31.76,
+    31.8,
+    32.06,
+    32.2
+   ]
   },
   {
    "id": "lighter",
@@ -90,7 +205,22 @@
    "text": "You found this on her floor. His lighter. With his name on it.",
    "hit": true,
    "start": 32.776,
-   "end": 36.543
+   "end": 36.543,
+   "at": [
+    32.78,
+    33.42,
+    33.6,
+    33.78,
+    33.92,
+    34.0,
+    34.72,
+    34.86,
+    35.75,
+    35.8,
+    35.94,
+    36.1,
+    36.3
+   ]
   },
   {
    "id": "hands",
@@ -98,7 +228,15 @@
    "who": "RUBY",
    "text": "Wait. What happened to your hands?",
    "start": 36.803,
-   "end": 38.62
+   "end": 38.62,
+   "at": [
+    36.8,
+    37.63,
+    37.68,
+    37.88,
+    38.06,
+    38.16
+   ]
   },
   {
    "id": "vote",
@@ -106,7 +244,24 @@
    "who": "NARRATOR",
    "text": "Show her the lighter? Or hide your burns, and catch him yourself? A or B?",
    "start": 38.78,
-   "end": 44.675
+   "end": 44.675,
+   "at": [
+    38.78,
+    39.34,
+    39.46,
+    39.56,
+    40.54,
+    40.6,
+    40.78,
+    40.98,
+    41.94,
+    41.98,
+    42.16,
+    42.34,
+    43.67,
+    43.78,
+    44.08
+   ]
   }
  ]
 }

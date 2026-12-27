@@ -501,12 +501,13 @@ export const NameTag: React.FC<{ t: number; at: number; until: number; text: str
 };
 
 // ---------- captions ----------
-type Line = { start: number; end: number; text: string; who: string };
+type Line = { start: number; end: number; text: string; who: string; at?: number[] };
 type Word = { w: string; a: number; b: number };
 const STOP = /[.!?…]["”']?$/, PAUSE = /[.!?,:;…]["”']?$/;
 export const captionGroups = (l: Line): Word[][] => { // 2-4 words at a time, never across a full stop; each word lasts its share of the characters
   const ws = l.text.split(/\s+/).filter(Boolean), cost = (w: string) => w.length + (PAUSE.test(w) ? 2 : 0), tot = ws.reduce((a, w) => a + cost(w), 0) || 1;
   let at = l.start; const all = ws.map((w) => { const a = at; at += ((l.end - l.start) * cost(w)) / tot; return { w, a, b: at }; });
+  if (l.at) all.forEach((w, i) => { w.a = l.at![i]; w.b = l.at![i + 1] ?? l.end; }); // real word times from tts/wordtimes.py
   const out: Word[][] = []; let g: Word[] = [];
   all.forEach((w, i) => {
     const chars = g.reduce((a, q) => a + q.w.length + 1, 0), prev = g[g.length - 1];
