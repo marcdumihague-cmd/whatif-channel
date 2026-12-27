@@ -695,3 +695,4 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   paid for his surgery", then the app backstory at 7-12 s); once the liar enters, nobody leaves. 93% of views came
   from the Reels tab (stranger push). So: don't fear 45 s if the middle has a villain; cut or delay backstory in the
   first 10 s. Tested the same day: heart2b/c/e open on the liar or on Ivy and push the app line later or drop it.
+- 2026-12-27 (ghost, thumbnails): a thumbnail must show a MOMENT, not a pose: someone in trouble in a real place, one object that carries the secret, 0-4 words as a speech bubble. Two characters posing on a sunburst got 1 click in 125 impressions (small sample). Compare every thumbnail at 320x180 in a grid beside current winners. Details and checklist: `research/thumbnails-2026-12-27.md`.
