@@ -21,6 +21,7 @@ registerRoot(makeFilm({
   vote: { line: "vote", at: [0.02, 0.5], a: "Smash Ryder's car", b: "Get in with her" },
   shots: [
     [-1, (t, a, b) => <Shot t={t} a={0} b={b} from={[540, 960, 1]} to={[540, 950, 1.12]} back={V} blur={0}><Person who="MAYA" t={t} x={540} y={1130} s={1.22} mood="joy" turn={0.1} outfit="jacket" L={down} R={[210, 190, 10, true]} /><Glow x={540} y={640} z={180}>{hms(86400 - t)}</Glow></Shot>],
+    [f("open", 0.6), (t, a, b) => <Shot t={t} a={a} b={b} from={[540, 850, 1.42]} to={[540, 830, 1.62]} back={V} blur={0}><Person who="MAYA" t={t} x={540} y={1010} s={1.2} mood="joy" turn={-0.15} outfit="jacket" L={down} R={downR} /><Glow x={540} y={560} z={118}>{hms(86400 - t)}</Glow></Shot>],
     [s("start") - 0.05, (t, a, b) => <Shot t={t} a={a} b={b} from={[540, 960, 1]} to={[560, 950, 1.06]} back={T} blur={0}>
       {[[225, 900, "41 YEARS"], [540, 1010, "8 YEARS"], [850, 880, "66 YEARS"]].map(([x, y, n], i) => <g key={i}><Crowd t={t + i} y={-5000} c="#0B1030" n={1} up={0} /><g transform={`translate(${x} ${y}) scale(2)`} fill="#0B2A3E"><circle r={66} /><path d="M-105 900C-125 160 -90 84 0 80C90 84 125 160 105 900Z" /></g><Glow x={x as number} y={(y as number) - 180} z={60}>{n as string}</Glow></g>)}</Shot>],
     [f("start", 0.52), (t, a, b) => <Shot t={t} a={a} b={b} from={[540, 960, 1.02]} to={[540, 950, 1.1]} back={T} blur={0}><Person who="TEACH" t={t} x={540} y={1080} s={1.2} mood="calm" outfit="blazer" L={down} R={downR} /><Glow x={540} y={610} z={140}>31 YEARS</Glow></Shot>],
