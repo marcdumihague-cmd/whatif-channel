@@ -772,6 +772,36 @@ elif name == "texts1":  # cues mirror video/src/tx/Film.tsx; soft and low
     for k in range(6): place(sfx, beat_, S(I["last"]) + k * 0.7, 0.32)
     for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["last"]) - 0.1, E(I["last"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name in ("dog1", "scholar1", "fire1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr}/Film.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    air = np.convolve(np.random.default_rng(4).standard_normal(n + 400), np.ones(60) / 60, mode="same")[:n].astype(np.float32)  # low rush of air: rain, fire
+    def bed(a, b, g):
+        k = np.zeros(n, dtype=np.float32); k[int(a * SR):int(b * SR)] = 1
+        sfx[:] += air * np.convolve(k, np.ones(int(0.3 * SR)) / int(0.3 * SR), mode="same")[:n] * g
+    for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+    if name == "dog1":
+        bed(0, F("mud", 0.5), 0.16); bed(F("kiss", 0.42), E(I["kiss"]), 0.16)
+        place(sfx, thump(), S(I["mud"]) + 0.42, 0.5)
+        for q in (0.45, 0.95): place(sfx, bell(0.4), F("mud", 0.5) + q, 0.12)
+        place(sfx, whoosh(0.8), F("growl", 0.52), 0.3)
+        for k in range(8): place(sfx, thump(), S(I["door"]) + 0.2 + k * 0.17, 0.22)
+        place(sfx, whoosh(0.8), F("brother", 0.05), 0.2)
+        quiets += [(S(I["door"]) - 0.2, E(I["door"])), (S(I["brother"]) - 0.1, E(I["brother"]))]
+    elif name == "scholar1":
+        place(sfx, thump(), F("lying", 0.3), 0.4); place(sfx, whoosh(0.6), F("why", 0.6), 0.25)
+        for q in (0.45, 0.62, 0.8): place(sfx, thump(), F("change", 0.12) + q, 0.22)
+        for q in (0, 1.1): place(sfx, es("phone/vibrate"), S(I["calls"]) + q, 0.4)
+        place(sfx, thump(), S(I["match"]) + 0.65, 0.35); place(sfx, thump(), F("match", 0.62) + 0.35, 0.35); place(sfx, thump(), S(I["under"]) + 0.3, 0.45)
+        quiets += [(S(I["office"]) - 0.1, E(I["office"])), (S(I["under"]) - 0.1, E(I["under"]))]
+    else:
+        bed(0, F("cat", 0.42), 0.17); bed(S(I["knows"]), F("knows", 0.6), 0.17)
+        for k in range(6): place(sfx, thump(), F("lying", 0.2) + k * 0.28, 0.26)
+        place(sfx, whoosh(0.7), F("lying", 0.2), 0.3); place(sfx, thump(), F("lighter", 0.5) + 0.1, 0.4)
+        for k in range(4): place(sfx, beat_, S(I["threat"]) + k * 0.7, 0.3)
+        quiets += [(S(I["threat"]) - 0.1, E(I["threat"])), (S(I["hands"]) - 0.1, E(I["hands"]))]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
@@ -780,6 +810,9 @@ sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effe
 BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [164.81, 196.0, 246.94]]),  # Am F Dm Em
         "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),
         "texts1": (112, [[174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [220.0, 261.63, 329.63]]),  # F G Em Am; kidney1 = Em C G D: each version its own bed
+        "dog1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
+        "scholar1": (100, [[130.81, 164.81, 196.0], [110.0, 130.81, 164.81], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]]),  # C Am F G
+        "fire1": (122, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]])}  # F C Dm Bb: each version its own bed
 music = beat(n, *BEDS.get(name, ()))
 # duck the music under speech, and drop it out for the quiet climax moments

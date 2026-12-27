@@ -18,3 +18,9 @@ One shared rig `video/src/rig/kit.tsx` with three looks. One person per shot, on
 - [ ] fire1: same
 - [ ] send the 3 files + text to the user, delete the hourly scheduled task "Night work: 3 new Part 1s"
 Also: texts1 posts 2026-12-28 12:04 UTC (own scheduled task).
+
+## Is it already out there? (YouTube search with `scripts/saturation.sh`, 2026-12-27, no vidIQ credits)
+- "my crush lost dog animated story", "i found her dog animation": nothing with a crush + reward story; the big results are films and unrelated.
+- "he took credit for saving my crush animation": closest is Ifique, "What If You Saved Your Crush but Someone Else Took the Credit?", 4,854.
+- "i paid her scholarship animated story": no direct match; MSA "Someone Gave Me A 1 Million Dollar Tip" 24.5M shows big secret gifts pull.
+- "saved her from fire animated story": kids' cartoons and fantasy only.
