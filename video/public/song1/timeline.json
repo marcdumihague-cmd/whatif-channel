@@ -1,0 +1,107 @@
+{
+ "duration": 44.382,
+ "lines": [
+  {
+   "id": "crowd",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "20,000 people are screaming your song. Nobody knows you wrote it.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.498
+  },
+  {
+   "id": "thief",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "That's Cole. Your best friend. He stole it.",
+   "hit": true,
+   "start": 3.678,
+   "end": 6.306
+  },
+  {
+   "id": "wrote",
+   "scene": "garage",
+   "who": "YOU",
+   "text": "I wrote it for Mia. Please don't show anyone.",
+   "start": 6.606,
+   "end": 9.146
+  },
+  {
+   "id": "swear",
+   "scene": "garage",
+   "who": "COLE",
+   "text": "Bro. I would never.",
+   "start": 9.326,
+   "end": 11.004
+  },
+  {
+   "id": "post",
+   "scene": "phone",
+   "who": "NARRATOR",
+   "text": "He posted it that night. 40 million views. 900,000 dollars.",
+   "hit": true,
+   "start": 11.304,
+   "end": 15.891
+  },
+  {
+   "id": "mia",
+   "scene": "hall",
+   "who": "MIA",
+   "text": "He wrote it about me. Nobody has ever done that for me.",
+   "start": 16.191,
+   "end": 19.683
+  },
+  {
+   "id": "ask",
+   "scene": "hall",
+   "who": "YOU",
+   "text": "Cole. Tell her the truth.",
+   "start": 19.863,
+   "end": 21.322
+  },
+  {
+   "id": "nobody",
+   "scene": "hall",
+   "who": "COLE",
+   "text": "You're a nobody with a broken guitar. Who's going to believe you?",
+   "hit": true,
+   "start": 21.502,
+   "end": 25.357
+  },
+  {
+   "id": "date",
+   "scene": "garage",
+   "who": "NARRATOR",
+   "text": "But Cole forgot 1 thing. You recorded the night you wrote it. The date is on the video.",
+   "hit": true,
+   "start": 25.657,
+   "end": 30.612
+  },
+  {
+   "id": "tonight",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Tonight, Mia is in the front row. And you got a job running the big screen.",
+   "start": 30.912,
+   "end": 34.77
+  },
+  {
+   "id": "finger",
+   "scene": "booth",
+   "who": "NARRATOR",
+   "text": "Cole starts singing. Your finger is on play.",
+   "hit": true,
+   "start": 35.07,
+   "end": 37.771
+  },
+  {
+   "id": "vote",
+   "scene": "booth",
+   "who": "NARRATOR",
+   "text": "Expose Cole in front of 20,000 people? Or show only Mia? A or B?",
+   "start": 37.951,
+   "end": 43.182
+  }
+ ]
+}
