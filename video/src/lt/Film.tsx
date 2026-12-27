@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
 import tl from "../../public/letters/timeline.json";
 import lips from "../../public/letters/lips.json";
-import { Stage, Plane, Cam, Light, DAY, NIGHT, camMove, easeOut, lerp } from "../hq/core";
+import { Stage, Plane, Cam, Light, DAY, NIGHT, camMove, easeOut, lerp, lipAt } from "../hq/core";
 import { Actor } from "../hq/body";
 import { Bedroom, Money } from "../hq/home";
 import * as FX from "../hq/fx";
@@ -16,7 +16,7 @@ const s = (id: string) => li(id).start, e = (id: string) => li(id).end, f = (id:
 const pre = (id: string) => { const i = L.indexOf(li(id)); return i ? (L[i - 1].end + L[i].start) / 2 : 0; }; // the cut before a line
 const say = (t: number, who: string) => {
   const on = L.some((l) => l.who === who && t >= l.start && t <= l.end), k = Math.round(t * 30);
-  return on ? { talk: true, lip: (lips as any).shape?.[k] ? { o: Number((lips as any).open[k]) / 9, v: (lips as any).shape[k] as string } : undefined } : { talk: false };
+  return on ? { talk: true, lip: lipAt(lips, k) } : { talk: false };
 };
 const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
 export const duration = e("end") + 0.55;
@@ -38,7 +38,7 @@ const FAV = ["You laugh before you", "finish the joke.", "That's my favorite par
 const Hook: React.FC<P> = ({ t, a, b }) => <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 850, 1.04, -2), C(520, 860, 1.24, 1)]], 2), [0.03])}>
     <Stage2 t={t} spot={420} gasp={1}>
-      <Actor who="NORA" outfit="prom" t={t} x={810} pose="handOnChest" emo="shocked" face={-0.4} turn={-0.5} light={SPOT} />
+      <Actor who="LNORA" outfit="prom" t={t} x={810} pose="handOnChest" emo="shocked" face={-0.4} turn={-0.5} light={SPOT} />
       <Actor who="TANNER" outfit="prom" t={t} x={400} pose="holdPhone" emo="shocked" face={-0.15} turn={0.1} look={{ x: 0, y: 0.6 }} light={SPOT} />
       <MicStand x={300} h={800} />
     </Stage2>
@@ -68,7 +68,7 @@ const Deal: React.FC<P> = ({ t, a, b }) => { const c1 = f("deal", 0.26), c2 = f(
 const Love: React.FC<P> = ({ t, a, b }) => { const c = f("love", 0.5);
   return <>
     <Stage cam={cuts(t, b, [[a, face(540, 800, 1.35, -1), face(540, 760, 1.65, 1)], [c, face(540, 730, 1.9, 1), face(540, 725, 2.15, 0)]])}>
-      <Hallway t={t}>{t < c ? <Actor who="NORA" t={t} x={540} pose="holdPhone" emo={[[0, "neutral"], [a + 0.5, "happy"]]} face={0.12} turn={[[0, -0.4], [a + 0.45, 0.15]]} walk={0.8} light={DAY} />
+      <Hallway t={t}>{t < c ? <Actor who="LNORA" t={t} x={540} pose="holdPhone" emo={[[0, "neutral"], [a + 0.5, "happy"]]} face={0.12} turn={[[0, -0.4], [a + 0.45, 0.15]]} walk={0.8} light={DAY} />
         : <Actor who="MILO" t={t} x={540} pose="handOnChest" emo="love" face={-0.2} turn={-0.25} light={DAY} />}</Hallway>
       <Plane d={1.1}><FX.HeartBits x={540} y={t < c ? 560 : 640} t={t} at={t < c ? a + 0.4 : c + 0.1} n={14} /></Plane>
     </Stage>
@@ -84,7 +84,7 @@ const Read: React.FC<P> = ({ t, a, b }) => { const c1 = f("read", 0.42), c2 = f(
   return <>
     <Stage cam={cuts(t, b, [[a, C(490, 960, 1.2, 1), C(500, 920, 1.32, 0)], [c1, face(290, 740, 1.95, -2), face(290, 735, 2.2, -1)], [c2, face(690, 800, 1.8, 2), face(690, 795, 1.95, 1)]])}>
       <Courtyard t={t}>
-        <Actor who="NORA" t={t} x={690} pose="holdPhone" emo={[[0, "happy"], [c1, "love"]]} face={-0.3} turn={[[0, -0.45], [f("read", 0.25), -0.1], [c2 + 0.3, -0.45]]} look={{ x: 0, y: t < c2 ? 0.7 : 0 }} light={GOLD} {...say(t, "NORA")} />
+        <Actor who="LNORA" t={t} x={690} pose="holdPhone" emo={[[0, "happy"], [c1, "love"]]} face={-0.3} turn={[[0, -0.45], [f("read", 0.25), -0.1], [c2 + 0.3, -0.45]]} look={{ x: 0, y: t < c2 ? 0.7 : 0 }} light={GOLD} {...say(t, "NORA")} />
         <Actor who="MILO" t={t} x={290} pose="handsPockets" emo={[[0, "neutral"], [c1 - 0.1, "shocked"], [c1 + 0.8, "love"]]} face={0.35} turn={[[0, 0.45], [c1 + 0.7, 0.1]]} light={GOLD} />
       </Courtyard>
     </Stage>
@@ -95,7 +95,7 @@ const Fall: React.FC<P> = ({ t, a, b }) => { const c = f("fall", 0.66);
   return <>
     <Stage cam={cuts(t, b, [[a, face(690, 800, 2.0, 0), face(690, 795, 2.3, -1)], [c, face(290, 740, 1.7, 0), face(290, 745, 1.95, 2)]])}>
       <Courtyard t={t}>
-        <Actor who="NORA" t={t} x={690} pose="handsClasped" emo="love" face={-0.3} turn={[[0, -0.35], [a + 0.4, 0.2]]} light={GOLD} {...say(t, "NORA")} />
+        <Actor who="LNORA" t={t} x={690} pose="handsClasped" emo="love" face={-0.3} turn={[[0, -0.35], [a + 0.4, 0.2]]} light={GOLD} {...say(t, "NORA")} />
         <Actor who="MILO" t={t} x={290} pose="slump" emo={[[0, "love"], [c, "sad"]]} face={0.35} turn={0.3} light={GOLD} />
       </Courtyard>
       <Plane d={1.05}>{t < c ? <FX.HeartBits x={690} y={640} t={t} at={a + 0.35} n={12} /> : <FX.CrackedHeart x={300} y={1040} t={t} at={c + 0.12} s={0.85} />}</Plane>
@@ -122,7 +122,7 @@ const Rainy: React.FC<P> = ({ t, a, b }) => { const give = f("rain", 0.62), k = 
   return <>
     <Stage cam={cuts(t, b, [[a, C(560, 1130, 1.25, -1), C(560, 1110, 1.38, 0)], [c, face(560, 960, 2.0, 1), face(585, 960, 2.2, 0)]])}>
       <RainStreet t={t}>
-        <Actor who="NORA" t={t} x={735} s={0.72} pose="handsClasped" emo={[[0, "sad"], [give, "shocked"], [give + 0.5, "love"]]} face={-0.3} turn={-0.4} light={WET} />
+        <Actor who="LNORA" t={t} x={735} s={0.72} pose="handsClasped" emo={[[0, "sad"], [give, "shocked"], [give + 0.5, "love"]]} face={-0.3} turn={-0.4} light={WET} />
         <Umbrella x={lerp(405, 690, k)} y={1310} s={0.82} r={lerp(-5, 7, k) + sway} />
         <Actor who="MILO" t={t} x={390} s={0.72} pose={[[0, "handOnChest"], [give - 0.2, "reachOut"]]} emo={[[0, "worried"], [give, "happy"]]} face={0.35} turn={0.4} light={WET} />
       </RainStreet>
@@ -140,7 +140,7 @@ const Prom: React.FC<P> = ({ t, a, b }) => { const c1 = f("prom", 0.4), c2 = f("
   return <>
     <Stage cam={cuts(t, b, [[a, C(560, 940, 1.04, 0), C(600, 900, 1.2, -1)], [c1, face(790, 800, 1.8, 2), face(785, 795, 2.0, 1)], [c2, face(400, 670, 1.7, -1), face(400, 665, 2.0, -3)]])}>
       <Stage2 t={t} spot={600}>
-        <Actor who="NORA" outfit="prom" t={t} x={800} pose="handsClasped" emo={[[0, "happy"], [c1, "love"]]} face={-0.35} turn={[[0, -0.5], [c1, -0.25]]} light={SPOT} {...say(t, "NORA")} />
+        <Actor who="LNORA" outfit="prom" t={t} x={800} pose="handsClasped" emo={[[0, "happy"], [c1, "love"]]} face={-0.35} turn={[[0, -0.5], [c1, -0.25]]} light={SPOT} {...say(t, "NORA")} />
         <Actor who="TANNER" outfit="prom" t={t} x={400} pose={[[0, "handsPockets"], [c2, "slump"]]} emo={[[0, "smug"], [c1, "shocked"], [c2 + 0.1, "scared"]]} face={0.25} turn={[[0, 0.4], [c2, 0.1]]} light={SPOT} />
         <MicStand x={590} h={690} />
       </Stage2>
@@ -164,7 +164,7 @@ const Mic: React.FC<P> = ({ t, a, b }) => { const c2 = f("mic", 0.66), c3 = f("m
   </> : <>
     <Stage cam={FX.kick(t, cuts(t, b, [[a, C(480, 890, 1.08, 0), C(450, 860, 1.24, 1)], [OOPS, face(400, 660, 1.85, -2), face(400, 655, 2.15, -4)], [c2, C(540, 930, 1.0, 1), C(520, 910, 1.1, 0)]]), [OOPS, c2])}>
       <Stage2 t={t} spot={420} gasp={t > c2 ? 1 : 0}>
-        <Actor who="NORA" outfit="prom" t={t} x={810} pose="handsClasped" emo="neutral" face={-0.4} turn={-0.5} light={SPOT} />
+        <Actor who="LNORA" outfit="prom" t={t} x={810} pose="handsClasped" emo="neutral" face={-0.4} turn={-0.5} light={SPOT} />
         <Actor who="TANNER" outfit="prom" t={t} x={400} pose="holdPhone" emo={[[0, "smug"], [OOPS - 0.1, "worried"], [c2 - 0.1, "shocked"]]} face={-0.15} turn={0.08} look={{ x: 0, y: t < c2 ? 0.7 : 0 }} light={SPOT} {...say(t, "TANNER")} />
         <MicStand x={300} h={800} />
       </Stage2>
@@ -180,7 +180,7 @@ const Knew: React.FC<P> = ({ t, a, b }) => { const c1 = f("knew", 0.27), c2 = f(
       <Stage2 t={t} spot={690} gasp={0.4}>
         <Actor who="TANNER" outfit="prom" t={t} x={330} pose="slump" emo="scared" face={0.25} turn={0.35} light={SPOT} />
         <Umbrella x={590} y={1150} s={0.95} open={0} r={-13 + Math.sin(t * 2) * 1.2} />
-        <Actor who="NORA" outfit="prom" t={t} x={710} pose={{ L: { x: 122, y: 250, h: -60, s: "fist", z: 1 } }} emo={[[0, "smug"], [c1, "happy"]]} face={-0.15} turn={[[0, 0], [c1 + 0.2, -0.4], [f("knew", 0.6), 0.2]]} light={SPOT} {...say(t, "NORA")} />
+        <Actor who="LNORA" outfit="prom" t={t} x={710} pose={{ L: { x: 122, y: 250, h: -60, s: "fist", z: 1 } }} emo="happy" face={-0.15} turn={[[0, 0], [c1 + 0.2, -0.4], [f("knew", 0.6), 0.2]]} light={SPOT} {...say(t, "NORA")} />
       </Stage2>
     </Stage>
     <FX.Grade mood="sunset" o={0.35} />
@@ -196,7 +196,7 @@ const Wait: React.FC<P> = ({ t, a, b }) => { const c1 = f("wait", 0.6), E = s("e
       <PromDoor t={t}>
         <Umbrella x={596} y={1090} s={1.36} open={easeOut(t, POP, POP + 0.25)} r={Math.sin(t * 2) * 1.6} />
         <Actor who="MILO" t={t} x={330} pose={[[0, "handOnChest"], [E - 0.1, "handsPockets"]]} emo={[[0, "shocked"], [f("wait", 0.45), "love"], [E, "happy"]]} face={0.3} turn={[[0, 0.45], [E - 0.05, 0.05]]} light={PARTY} />
-        <Actor who="NORA" outfit="prom" t={t} x={740} pose={{ L: { x: 150, y: 190, h: -120, s: "fist", z: 1 } }} emo="love" face={-0.3} turn={[[0, -0.45], [E - 0.05, -0.05]]} light={PARTY} {...say(t, "NORA")} />
+        <Actor who="LNORA" outfit="prom" t={t} x={740} pose={{ L: { x: 150, y: 190, h: -120, s: "fist", z: 1 } }} emo="love" face={-0.3} turn={[[0, -0.45], [E - 0.05, -0.05]]} light={PARTY} {...say(t, "NORA")} />
       </PromDoor>
       <Plane d={1.1}><FX.HeartBits x={540} y={640} t={t} at={f("wait", 0.55)} n={16} /><Confetti t={t} at={POP - 1.5} n={46} /></Plane>
     </Stage>

@@ -159,7 +159,7 @@ const BUILD: Record<Who, Build> = {
   NURSE: { sw: 138, cw: 122, ww: 112, hw: 112, sp: 388, leg: [262, 240], arm: [202, 186], k: 1.08, nw: 37 },
   DOCTOR: { sw: 112, cw: 98, ww: 90, hw: 98, sp: 346, leg: [244, 220], arm: [182, 170], k: 0.92, nw: 27 },
   MILO: { sw: 122, cw: 106, ww: 98, hw: 102, sp: 366, leg: [246, 224], arm: [190, 178], k: 0.98, nw: 31 },
-  NORA: { sw: 102, cw: 89, ww: 76, hw: 88, sp: 330, leg: [236, 212], arm: [174, 162], k: 0.83, nw: 25 },
+  LNORA: { sw: 102, cw: 89, ww: 76, hw: 88, sp: 330, leg: [236, 212], arm: [174, 162], k: 0.83, nw: 25 },
   TANNER: { sw: 142, cw: 122, ww: 106, hw: 108, sp: 394, leg: [274, 250], arm: [206, 190], k: 1.06, nw: 37 },
 };
 type Fit = { kind: "dress" | "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string };
@@ -171,10 +171,10 @@ export const FIT: Record<Who, Fit> = {
   NURSE: { kind: "scrubs", top: "#4A79C4", sleeve: "#4A79C4", rib: "#3E69AE", under: "#4A79C4", pants: "#446FB6", shoe: "#EDF0F5", sole: "#FFFFFF", short: true },
   DOCTOR: { kind: "scrubs", top: "#2E9C96", sleeve: "#2E9C96", rib: "#268681", under: "#2E9C96", pants: "#2A8F8A", shoe: "#EDF0F5", sole: "#FFFFFF", short: true, glove: "#B9D8F2" },
   MILO: { kind: "hoodie", top: "#E39A2B", sleeve: "#E39A2B", rib: "#C27E1C", under: "#E39A2B", pants: "#3B4A6B", shoe: "#D9483B", sole: "#FFFFFF" },
-  NORA: { kind: "jacket", top: "#2F8C86", sleeve: "#2F8C86", rib: "#24736E", under: "#FBF3E4", pants: "#3A3550", shoe: "#FFFFFF", sole: "#E8E4F0" },
+  LNORA: { kind: "jacket", top: "#2F8C86", sleeve: "#2F8C86", rib: "#24736E", under: "#FBF3E4", pants: "#3A3550", shoe: "#FFFFFF", sole: "#E8E4F0" },
   TANNER: { kind: "cardigan", top: "#2B3A78", sleeve: "#2B3A78", rib: "#22306A", under: "#F7F5FA", pants: "#D8C6A4", shoe: "#5A3826", sole: "#2E2230" },
 };
-const PROM: Partial<Record<Who, Fit>> = { NORA: { kind: "dress", top: "#3F6FE0", sleeve: "#3F6FE0", rib: "#3F6FE0", under: "#3F6FE0", pants: "#3F6FE0", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, TANNER: { ...FIT.TANNER, top: "#8E1F3A", sleeve: "#8E1F3A", rib: "#7A1830", pants: "#1E1B2C" } }; // outfit="prom"
+const PROM: Partial<Record<Who, Fit>> = { LNORA: { kind: "dress", top: "#3F6FE0", sleeve: "#3F6FE0", rib: "#3F6FE0", under: "#3F6FE0", pants: "#3F6FE0", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, TANNER: { ...FIT.TANNER, top: "#8E1F3A", sleeve: "#8E1F3A", rib: "#7A1830", pants: "#1E1B2C" } }; // outfit="prom"
 const CARDI: Fit = { kind: "cardigan", top: "#2F6249", sleeve: "#2F6249", rib: "#25503C", under: "#E9E6F0", pants: "#5D5148", shoe: "#5A3826", sole: "#2E2230" };
 
 // ---------- motion ----------

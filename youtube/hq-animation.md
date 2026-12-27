@@ -52,7 +52,9 @@ Results go in the `youtube/ghost-series.md` "New starts" table (rows 13 and 14).
 - **Emotions:** neutral, happy, love, smug, angry, furious, sad, cry, shocked, scared, worried, determined, laugh, asleep.
 - `face` / `turn` from -1 (left) to 1 (right). `outfit="gown"` puts anyone in a hospital gown. `run={1}` runs. Feet stand at `FLOOR` (1690);
   faces of a standing teen are near y 690-740.
-- `say(t, who)` (copy it from `Film.tsx`) feeds the mouth from `lips.json`.
+- `say(t, who)` (copy it from `video/src/lt/Film.tsx`, NOT from `hq/Film.tsx`) feeds the mouth from `lips.json` through `lipAt()` in `core.tsx`.
+  **Bug found 2026-12-27:** `hq/Film.tsx` and `kd/Film.tsx` pass the letters straight through, and `A` means "open" in `lips.json` but "closed"
+  in `head.tsx`, so mouths stay shut on most vowels. In any new film use `lip: lipAt(lips, k)`.
 
 **New character:** add the name to `Who` in `core.tsx`, then an entry to `CAST` (`head.tsx`) and `FIT` plus the body-size table next to it
 (`body.tsx`). Hair is drawn per person in `head.tsx`, so a new hairstyle is a new drawing. TypeScript lists whatever is missing.
@@ -115,6 +117,9 @@ One shared contract (`core.tsx` + `BRIEF.md`) was written first. Then five speci
 bodies, hospital, home, effects. The director (main session) wrote `Film.tsx`. Last, a **cold viewer** agent who knew nothing about the story
 watched the stills. It found a missing forearm, a tangled hug, an unclear second payment, a cluttered first second and a weak ending.
 Agents only when the user asks for them.
+
+- Too long? `"pace": {"max_pause": 0.2}` in `script.json` cuts the silences inside the lines (letters: 65 s -> 56.6 s with speed 1.13, no
+  re-recording; about 150-175 words fit 45-60 s).
 
 ## Mistakes to skip
 
