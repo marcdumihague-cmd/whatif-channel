@@ -1,0 +1,118 @@
+{
+ "title": "I Let Her Win $1,000,000. He Took the Credit (Part 1)",
+ "facts": [
+  {
+   "text": "The capital of Australia is Canberra, not Sydney",
+   "source": "https://www.australia.gov.au (Australian Government)"
+  }
+ ],
+ "series": "quiz",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "theo",
+  "LUNA": "waitress",
+  "DREW": "rich3",
+  "HOST": "max",
+  "BOSS": "woman2"
+ },
+ "lines": [
+  {
+   "id": "wrong",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "This answer is worth 1 million dollars. And you're about to get it wrong. On purpose.",
+   "hit": true
+  },
+  {
+   "id": "crush",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "Because if you lose, your crush wins. And tomorrow, her family loses their house."
+  },
+  {
+   "id": "ask",
+   "scene": "s1",
+   "who": "HOST",
+   "text": "What is the capital of Australia?"
+  },
+  {
+   "id": "know",
+   "scene": "s1",
+   "who": "NARRATOR",
+   "text": "You know it."
+  },
+  {
+   "id": "sydney",
+   "scene": "s1",
+   "who": "YOU",
+   "text": "Um... Sydney?"
+  },
+  {
+   "id": "wins",
+   "scene": "s1",
+   "who": "HOST",
+   "text": "Wrong! Luna wins 1 million dollars!"
+  },
+  {
+   "id": "saved",
+   "scene": "s1",
+   "who": "LUNA",
+   "text": "We can keep our house!"
+  },
+  {
+   "id": "fixed",
+   "scene": "s2",
+   "who": "DREW",
+   "text": "That was me, Luna. I made sure you'd win.",
+   "hit": true
+  },
+  {
+   "id": "really",
+   "scene": "s2",
+   "who": "LUNA",
+   "text": "You did that for me?"
+  },
+  {
+   "id": "dumb",
+   "scene": "s2",
+   "who": "DREW",
+   "text": "Thanks for being so dumb, loser."
+  },
+  {
+   "id": "tape",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "Then the boss of the show walks in. She watched the tape."
+  },
+  {
+   "id": "boss",
+   "scene": "s3",
+   "who": "BOSS",
+   "text": "Somebody fixed this game. Give me a name by midnight. Or Luna pays it all back.",
+   "hit": true
+  },
+  {
+   "id": "him",
+   "scene": "s3",
+   "who": "DREW",
+   "text": "It was him! He's the cheater!"
+  },
+  {
+   "id": "tell",
+   "scene": "s4",
+   "who": "LUNA",
+   "text": "Please. Tell me it wasn't you."
+  },
+  {
+   "id": "vote",
+   "scene": "s5",
+   "who": "NARRATOR",
+   "text": "Tell her why you lost? Or take the blame, so she keeps her house? A or B?"
+  }
+ ]
+}

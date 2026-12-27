@@ -1,6 +1,6 @@
 # I Carried Her Out of the Fire. He Took the Credit (Part 1): packaging
 
-NOT posted: waits for the user's approval (night work 2026-12-27). Look: black and white, only the fire has colour. Cast: Jay = you, Ruby, Kyle, the mayor.
+**Spare: nearly the same story as ghost's `medal1`. Never post it in the same days as medal1.** Finished 2026-12-27, not posted. Look: black and white, only the fire has colour. Cast: Jay = you, Ruby, Kyle, the mayor.
 Engine: hidden good deed + a liar who takes the credit + the crush believes him (heart1 144K, kidney1). New here: the hero started the fire.
 Vote: A = SHOW HER (your prints are on the lighter: now you're the suspect), B = HIDE IT (you join Kyle's crew to catch him).
 
