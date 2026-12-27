@@ -113,7 +113,7 @@ const Truck: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s: z = 1 
 // ---------- the pages ----------
 const me = { who: "ME" as const, light: WARD_LIGHT }, hale = { who: "HALE" as const, light: WARD_LIGHT };
 const Scar: React.FC<P> = ({ t }) => <>
-  <Panel t={t} at={0} x={34} y={330} w={1012} h={760} r={-1} full={f("scar", 0.42)}><Stage cam={drift(t, 0, C(440, 820, 1.35, -2), C(430, 760, 1.55, 1))}>
+  <Panel t={t} at={0} x={34} y={330} w={1012} h={760} r={-1} full={f("scar", 0.42)}><Stage cam={drift(t, 0, C(440, 820, 1.35, -2), C(430, lerp(790, 610, easeOut(t, f("scar", 0.38), f("scar", 0.5))), 1.4, 1))}>
     <Ward t={t} patient={<Actor {...me} outfit="gown" inBed t={t} x={BED_X} y={BED_HIP_Y} pose="bed" emo={[[0, "worried"], [f("scar", 0.6), "cry"]]} face={0.2} tears />} /></Stage></Panel>
   <Panel t={t} at={f("scar", 0.42)} x={34} y={1120} w={1012} h={620} r={1.2} from={[1, 0]}><Stage cam={drift(t, 0, C(430, 760, 1.9, 2), C(430, 760, 2.2, 0))}>
     <Ward t={t} patient={<Actor {...hale} inBed t={t} x={BED_X} y={BED_HIP_Y} pose="bed" emo="furious" face={0.3} />} /></Stage></Panel>
@@ -142,7 +142,7 @@ const Brett: React.FC<P> = ({ t, a }) => <>
 </>;
 const Lie: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={860} r={-1} full={f("lie", 0.5)}><Stage cam={drift(t, a, C(600, 650, 1.8, 2), C(600, 620, 2.05))}><Ward t={t} behind={<Actor who="BRETT" t={t} x={600} pose="handOnChest" emo="smug" face={-0.2} light={WARD_LIGHT} {...say(t, "BRETT")} />} showBed={false} /></Stage></Panel>
-  <Panel t={t} at={f("lie", 0.5)} x={34} y={1220} w={490} h={520} r={1.4} from={[-1, 0]}><Stage cam={drift(t, a, C(540, 760, 2), C(540, 750, 2.2))}><Corridor t={t}><Actor who="IVY" t={t} x={540} pose="handOnChest" emo="love" light={DAY} /></Corridor></Stage></Panel>
+  <Panel t={t} at={f("lie", 0.5)} x={34} y={1220} w={lerp(1012, 490, easeOut(t, f("lie", 0.68) - 0.04, f("lie", 0.68) + 0.2))} h={520} r={1.4} from={[-1, 0]}><Stage cam={drift(t, a, C(540, 760, 2), C(540, 750, 2.2))}><Corridor t={t}><Actor who="IVY" t={t} x={540} pose="handOnChest" emo="love" light={DAY} /></Corridor></Stage></Panel>
   <Panel t={t} at={f("lie", 0.68)} x={556} y={1220} w={490} h={520} r={-1} from={[1, 0]}><Stage cam={drift(t, a, C(430, 740, 2), C(430, 740, 2.2))}><Ward t={t} patient={<Actor {...hale} inBed t={t} x={BED_X} y={BED_HIP_Y} pose="bed" emo="cry" tears face={0.2} />} /></Stage></Panel>
 </>;
 const FAKE = f("fake", 0.24);
@@ -155,7 +155,7 @@ const Prize: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={700} r={-0.8} from={[1, 0]} full={f("truck", 0.34)}><Stage cam={drift(t, a, C(560, 1230, 0.95), C(540, 1200, 1.05))}><Lot t={t} /></Stage></Panel>
   <div style={{ position: "absolute", inset: 0, transform: `translateX(${(1 - easeOut(t, a, a + 0.45)) * 1100}px)` }}><S><Truck x={540} y={lerp(1130, 700, easeOut(t, f("truck", 0.34) - 0.04, f("truck", 0.34) + 0.22))} s={0.84} /></S></div>
   <Panel t={t} at={f("truck", 0.34)} x={34} y={1060} w={1012} h={680} r={1} from={[0, 1]}><Stage cam={drift(t, a, C(570, 720, 1.4), C(570, 690, 1.55))}><Lot t={t}><Plane><Actor who="BRETT" t={t} x={790} pose="thumbToSelf" emo="smug" face={-0.3} light={DAY} /><Actor {...hale} outfit="home" t={t} x={360} pose="reachOut" emo="happy" face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
-  <Tag t={t} at={a + 0.1} x={60} y={470} text="ONE WEEK LATER" bg="#FFF" c={INK} size={50} /><Tag t={t} at={f("truck", 0.55)} x={560} y={930} text="+ $500,000" bg={RED} size={76} r={4} />
+  <Tag t={t} at={a + 0.1} x={60} y={610} text="ONE WEEK LATER" bg="#FFF" c={INK} size={50} /><Tag t={t} at={f("truck", 0.55)} x={560} y={930} text="+ $500,000" bg={RED} size={76} r={4} />
 </>;
 const Fall: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={620} h={1410} r={-0.8} from={[-1, 0]} full={f("fall", 0.45)}><Stage cam={drift(t, a, C(540, 1010, 1.15, 3), C(540, 1000, 1.25, -3))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose={{ lean: 16, crouch: 50, sh: 14, head: 14, feet: [-120, 96], R: { x: 30, y: 300, h: 100, s: "chest" } }} emo="worried" face={0.2} /></Plane></Lot></Stage></Panel>
@@ -164,9 +164,9 @@ const Fall: React.FC<P> = ({ t, a }) => <>
 const LOSER = f("lazy", 0.17);
 const Lazy: React.FC<P> = ({ t, a }) => { const c = f("lazy", 0.52), d = f("lazy", 0.76); return <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={860} r={-1} full={c} over={<S><Focus t={t} x={490} y={760} r={820} /></S>}><Stage cam={drift(t, a, C(470, 830, 1.35, -3), C(480, 800, 1.7, 1))}><Lot t={t}><Plane><Actor {...hale} outfit="home" t={t} x={400} pose="pointAt" emo="furious" face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
-  <Panel t={t} at={c} x={34} y={1220} w={400} h={520} r={1.2} from={[-1, 0]}><Stage cam={drift(t, a, C(540, 590, 1.7), C(540, 580, 1.9))}><Lot t={t}><Plane><Actor who="BRETT" t={t} x={540} pose="crossArms" emo="smug" light={DAY} /></Plane></Lot></Stage></Panel>
+  <Panel t={t} at={c} x={34} y={1220} w={lerp(1012, 400, easeOut(t, d - 0.04, d + 0.2))} h={520} r={1.2} from={[-1, 0]}><Stage cam={drift(t, a, C(540, 590, 1.7), C(540, 580, 1.9))}><Lot t={t}><Plane><Actor who="BRETT" t={t} x={540} pose="crossArms" emo="smug" light={DAY} /></Plane></Lot></Stage></Panel>
   <Panel t={t} at={d} x={464} y={1220} w={582} h={520} r={-1} from={[1, 0]}><Stage cam={drift(t, a, C(540, 800, 1.7), C(540, 780, 2))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose="slump" emo="cry" tears /></Plane></Lot></Stage></Panel>
-  <FX.Slam t={t} at={LOSER} until={c - 0.1} text="LOSER" c={RED} y={1240} />
+  <FX.Slam t={t} at={LOSER} until={c - 0.5} text="LOSER" c={RED} y={1240} />
 </>; };
 const STAIN = `M${Array.from({ length: 40 }, (_, i) => { const a = i * 0.15708, r = 44 + 8 * Math.sin(a * 3 + 1) + 5 * Math.sin(a * 7) + rnd(i + 3) * 7; return `${(Math.cos(a) * r * 1.1).toFixed(1)} ${(Math.sin(a) * r * 0.9).toFixed(1)}`; }).join("L")}Z`;
 // the first red on your own body: the only thing on the page that is not black and white
@@ -177,10 +177,14 @@ const Blood: React.FC<P> = ({ t, a }) => <>
       {[[-14, 60], [22, 34]].map(([x, l], i) => { const q = 40 + l * ease(t, a + 0.7 + i * 0.3, a + 2.7); return <path key={x} d={`M${x - 7} 20L${x - 5} ${q}Q${x} ${q + 14} ${x + 6} ${q}L${x + 8} 20Z`} fill={RED} stroke="#8C0014" strokeWidth={2} />; })}</g></Plane></Lot></Stage></Panel>
 </>;
 const Vote: React.FC<P> = ({ t, a }) => { const b = f("vote", 0.45); return <>
-  <Panel t={t} at={a} x={34} y={330} w={490} h={1410} r={-1} from={[-1, 0]} color><Belly t={t} scar z={0.74} /></Panel>
-  <Panel t={t} at={a + 0.12} x={556} y={330} w={490} h={1410} r={1} from={[1, 0]} color><Belly t={t} varsity z={0.74} peel={0.55 * easeOut(t, b, b + 0.7) + 0.05 * Math.sin(t * 7)} /></Panel>
+  <Panel t={t} at={a} x={34} y={330} w={490} h={850} r={-1} from={[-1, 0]} color><Belly t={t} scar z={0.74} dy={190} /></Panel>
+  <Panel t={t} at={a + 0.12} x={556} y={330} w={490} h={850} r={1} from={[1, 0]} color><Belly t={t} varsity z={0.74} dy={190} peel={0.55 * easeOut(t, b, b + 0.7) + 0.05 * Math.sin(t * 7)} /></Panel>
+  <Panel t={t} at={a + 0.22} x={34} y={1210} w={1012} h={530} r={-0.6}><Stage cam={drift(t, a, C(550, 800, 1.05), C(550, 805, 1.1))}><Lot t={t}><Plane>
+    <Actor who="IVY" t={t} x={550} pose="handOnChest" emo="shocked" light={DAY} />
+    <Actor {...me} t={t} x={270} pose="fists" emo="determined" face={0.35} /><Actor who="BRETT" t={t} x={840} pose="handsOnHips" emo={[[0, "smug"], [b, "scared"]]} face={-0.35} light={DAY} /></Plane></Lot></Stage></Panel>
+  <Tag t={t} at={a + 0.3} x={60} y={1035} text="YOU" bg="#FFF" c={INK} size={46} /><Tag t={t} at={a + 0.36} x={830} y={1035} text="BRETT" bg="#FFF" c={INK} size={46} r={3} />
   <FX.VoteCards t={t} at={s("vote") + 0.1} a={["LIFT YOUR SHIRT", "show the scar"]} b={["RIP IT OFF", "expose Brett"]} />
-  <FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 2" />
+  <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 2" /></AbsoluteFill>
 </>; };
 
 const LIST: [number, React.FC<P>][] = [[0, Scar], ...([["why", Why], ["sign", Sign], ["wake", Wake], ["brett", Brett], ["lie", Lie], ["fake", Fake], ["truck", Prize], ["fall", Fall], ["lazy", Lazy], ["ivy", Blood], ["vote", Vote]] as [string, React.FC<P>][]).map(([id, c]): [number, React.FC<P>] => [pre(id), c])];
