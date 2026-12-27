@@ -98,7 +98,7 @@ const HairPiece: React.FC<{ D: Cast; t: number; back?: boolean; fx: number }> = 
   const balls = (q: number[][], cc = c) => q.map(([x, y, r], i) => <Vol key={i} c={cc} d={el(x, y, r)} line={0.8} />);
   if (back) switch (D.style) {
     case "puff": return <>{balls([[-128 + s, -122, 74], [128 + s, -122, 74]])}</>;
-    case "braid": return <Vol c={mix(c, SH, 0.18)} d="M-116 -70C-140 20 -134 90 -104 140H104C134 90 140 20 116 -70Z" />;
+    case "braid": return <Vol c={mix(c, SH, 0.18)} d="M-116 -70C-144 10 -126 78 -70 104Q0 118 70 104C126 78 144 10 116 -70Z" />;
     case "bob": return <Vol c={mix(c, "#000000", 0.2)} d={`M-124 -80C-150 20 ${-150 + s} 100 ${-134 + s} 168Q0 200 ${134 + s} 168C${150 + s} 100 150 20 124 -80Z`} />;
     case "bun": return <>{balls([[10, -212, 56]])}</>;
     default: return null;
@@ -214,7 +214,7 @@ type Line = { start: number; end: number; text: string; who: string; id: string 
 export const Captions: React.FC<{ t: number; lines: Line[]; from?: number }> = ({ t, lines, from = 0 }) => { // plain, 2-4 words; hidden while the opening title is up
   const L = useLook(), l = [...lines].reverse().find((q) => t >= q.start && t < q.end + 0.12); if (!l || t < from) return null;
   const gs = captionGroups(l as any), g = [...gs].reverse().find((q: any) => t >= q[0].a - 1e-6) ?? gs[0]; if (!g) return null;
-  const k = easeOut(t, Math.max(from, g[0].a) - 0.04, Math.max(from, g[0].a) + 0.12), txt = g.map((q: any) => q.w).join(" "), box: React.CSSProperties = L === "paper" ? { background: "#FFF8EA", color: "#2B1B3A", padding: "12px 30px 16px", boxShadow: "6px 9px 0 rgba(43,27,58,0.28)", transform: "rotate(-1.2deg)" } : L === "ink" ? { background: "#FFF", color: BLK, padding: "8px 28px 14px", border: `8px solid ${BLK}` } : { color: "#FFF9F0", textShadow: "0 3px 22px rgba(50,20,45,0.8), 0 2px 6px rgba(50,20,45,0.7)" };
+  const k = easeOut(t, Math.max(from, g[0].a) - 0.04, Math.max(from, g[0].a) + 0.12), txt = g.map((q: any) => q.w).join(" "), box: React.CSSProperties = L === "paper" ? { background: "#FFF8EA", color: "#2B1B3A", padding: "12px 30px 16px", boxShadow: "6px 9px 0 rgba(43,27,58,0.28)", transform: "rotate(-1.2deg)" } : L === "ink" ? { background: "#FFF", color: BLK, padding: "8px 28px 14px", border: `8px solid ${BLK}` } : { color: "#FFF9F0", background: "rgba(62,30,56,0.66)", borderRadius: 30, padding: "8px 32px 16px" };
   return <div style={{ position: "absolute", left: 60, right: 60, top: 1450, height: 170, display: "flex", alignItems: "center", justifyContent: "center", opacity: clamp(k * 2), transform: `translateY(${(1 - k) * 12}px)` }}><div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 72, lineHeight: 1.08, letterSpacing: -1, textAlign: "center", maxWidth: 900, ...box }}>{txt}</div></div>;
 };
 export const Title: React.FC<{ t: number; until: number; a: string; b: string; c: string; y?: number }> = ({ t, until, a, b, c, y = 150 }) => { // the promise, readable on frame 1

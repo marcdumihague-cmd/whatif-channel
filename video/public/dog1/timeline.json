@@ -1,0 +1,136 @@
+{
+ "duration": 51.992,
+ "lines": [
+  {
+   "id": "give",
+   "scene": "s0",
+   "who": "CHASE",
+   "text": "Give me that dog, loser!",
+   "start": 0.0,
+   "end": 1.675
+  },
+  {
+   "id": "river",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "You searched 3 nights for your crush's dog. You pulled him out of the river.",
+   "start": 1.835,
+   "end": 6.057
+  },
+  {
+   "id": "mud",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "And Chase just pushed you in the mud, and rang her bell.",
+   "hit": true,
+   "start": 6.217,
+   "end": 9.284
+  },
+  {
+   "id": "saved",
+   "scene": "s1",
+   "who": "MIA",
+   "text": "Biscuit! You saved him? Oh my gosh!",
+   "start": 9.544,
+   "end": 12.386
+  },
+  {
+   "id": "swam",
+   "scene": "s1",
+   "who": "CHASE",
+   "text": "I swam for him. Anything for you, Mia.",
+   "start": 12.546,
+   "end": 15.529
+  },
+  {
+   "id": "money",
+   "scene": "s1",
+   "who": "DAD",
+   "text": "50,000 dollars, son. You earned it.",
+   "start": 15.689,
+   "end": 18.168
+  },
+  {
+   "id": "kiss",
+   "scene": "s1",
+   "who": "NARRATOR",
+   "text": "She kisses him. You watch through the gate.",
+   "start": 18.328,
+   "end": 20.949
+  },
+  {
+   "id": "growl",
+   "scene": "s2",
+   "who": "NARRATOR",
+   "text": "But Biscuit won't stop growling. That night, he jumps out of the window.",
+   "start": 21.209,
+   "end": 25.135
+  },
+  {
+   "id": "door",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "2 a.m. Something scratches at your door.",
+   "start": 25.395,
+   "end": 27.725
+  },
+  {
+   "id": "back",
+   "scene": "s3",
+   "who": "YOU",
+   "text": "Biscuit? You came back to me?",
+   "start": 27.885,
+   "end": 29.692
+  },
+  {
+   "id": "follow",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "And Mia followed him, with her little brother.",
+   "start": 29.852,
+   "end": 32.406
+  },
+  {
+   "id": "why",
+   "scene": "s3",
+   "who": "MIA",
+   "text": "Why does my dog know where you live?",
+   "start": 32.566,
+   "end": 34.678
+  },
+  {
+   "id": "thief",
+   "scene": "s3",
+   "who": "CHASE",
+   "text": "Because he's the thief! He stole your dog for the reward!",
+   "hit": true,
+   "start": 34.838,
+   "end": 38.259
+  },
+  {
+   "id": "cam",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "But there's a camera on Biscuit's collar. It saw everything.",
+   "start": 38.519,
+   "end": 41.591
+  },
+  {
+   "id": "brother",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Even who left the gate open that night. Her little brother. And he's begging you: don't.",
+   "hit": true,
+   "start": 41.751,
+   "end": 46.995
+  },
+  {
+   "id": "vote",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Play the video? Or protect her brother? A or B?",
+   "start": 47.155,
+   "end": 50.792
+  }
+ ]
+}

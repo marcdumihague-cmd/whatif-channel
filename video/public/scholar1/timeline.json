@@ -1,0 +1,127 @@
+{
+ "duration": 54.647,
+ "lines": [
+  {
+   "id": "paid",
+   "scene": "s0",
+   "who": "GRANT",
+   "text": "You're welcome, Zoe. I paid for your whole college.",
+   "start": 0.0,
+   "end": 3.545
+  },
+  {
+   "id": "lying",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "He's lying. It was your scholarship. 200,000 dollars.",
+   "hit": true,
+   "start": 3.705,
+   "end": 7.423
+  },
+  {
+   "id": "why",
+   "scene": "s1",
+   "who": "NARRATOR",
+   "text": "Her dad lost his job. She was about to drop out. So you gave her yours. In secret.",
+   "start": 7.683,
+   "end": 13.857
+  },
+  {
+   "id": "sign",
+   "scene": "s1",
+   "who": "YOU",
+   "text": "Put her name on it. And please, never tell her it was me.",
+   "start": 14.017,
+   "end": 16.859
+  },
+  {
+   "id": "joy",
+   "scene": "s2",
+   "who": "ZOE",
+   "text": "Somebody paid for everything! I'm going to college!",
+   "start": 17.119,
+   "end": 20.688
+  },
+  {
+   "id": "hand",
+   "scene": "s2",
+   "who": "NARRATOR",
+   "text": "And Grant raised his hand.",
+   "start": 20.848,
+   "end": 22.382
+  },
+  {
+   "id": "guilty",
+   "scene": "s2",
+   "who": "GRANT",
+   "text": "Guilty. I just couldn't watch you cry.",
+   "start": 22.542,
+   "end": 25.167
+  },
+  {
+   "id": "burger",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "Now she's at college with him. And you bring them their burgers.",
+   "start": 25.427,
+   "end": 29.421
+  },
+  {
+   "id": "change",
+   "scene": "s3",
+   "who": "GRANT",
+   "text": "Keep the change, burger boy. Some of us have a future.",
+   "start": 29.581,
+   "end": 32.85
+  },
+  {
+   "id": "too",
+   "scene": "s3",
+   "who": "ZOE",
+   "text": "Didn't you want to go to college too?",
+   "start": 33.01,
+   "end": 34.828
+  },
+  {
+   "id": "calls",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Then her phone rings. It's the school.",
+   "start": 35.088,
+   "end": 37.416
+  },
+  {
+   "id": "office",
+   "scene": "s4",
+   "who": "OFFICE",
+   "text": "Whoever gave you that money has to sign again by midnight. Or you're out.",
+   "hit": true,
+   "start": 37.576,
+   "end": 41.723
+  },
+  {
+   "id": "match",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Grant's signature won't match. Only yours will.",
+   "start": 41.883,
+   "end": 44.791
+  },
+  {
+   "id": "under",
+   "scene": "s4",
+   "who": "GRANT",
+   "text": "Sign it, burger boy. Or she loses everything.",
+   "start": 44.951,
+   "end": 48.091
+  },
+  {
+   "id": "vote",
+   "scene": "s5",
+   "who": "NARRATOR",
+   "text": "Show her whose name is on it? Or sign, and let him be the hero? A or B?",
+   "start": 48.351,
+   "end": 53.447
+  }
+ ]
+}
