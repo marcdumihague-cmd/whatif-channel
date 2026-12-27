@@ -22,12 +22,12 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - [x] Scripts for medal1, twin1, clock1, deal1 (song1 is voiced)
 - [ ] Voices, lips, visemes, mix for all
 - [x] Looks built in `video/src/sf/kit.tsx`
-- [ ] song1 finished (rendered + checked; needs ONE re-render: the blur edge fix in sf/kit.tsx)
+- [x] song1 finished (video/out/song1.mp4, checked)
 - [ ] medal1 finished (drawn, mixed; needs a boy's voice for ELI, then render)
 - [ ] twin1 finished (drawn; voice queued)
-- [ ] clock1 finished (drawn, voiced, mixed; render)
-- [ ] deal1 finished (drawn; voice running)
-- [ ] Learnings to main, summary + 5 files + captions for the user
+- [ ] clock1 finished (re-render queued: hook cut)
+- [ ] deal1 finished (re-render queued: cheque fix)
+- [ ] Final learnings to main, summary + 5 files + captions for the user
 
 ## Needs the user
 - OK to post each of the 5.
