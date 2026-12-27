@@ -123,7 +123,7 @@ const Phone: React.FC<P> = ({ t, a, b }) => { const c = f("phone", 0.5); return 
 </>; };
 const B1 = f("bet", 0.22), B2 = f("bet", 0.62), B3 = f("bet", 0.8);
 const Bet: React.FC<P> = ({ t, a }) => <>
-  <Chat t={t} from={a - 0.1} title="THE BET" sub="Cole + 4 teammates" head="#C2283F" size={88} bubs={[{ at: a, rows: ["$10,000 if she"] .concat(["says I LOVE YOU", "by midnight"]) }, { at: f("bet", 0.5), me: true, rows: ["Easy money"] }, { at: B3 - 0.1, rows: ["2 hours left"] }]} />
+  <Chat t={t} from={a - 0.1} title="THE BET" sub="Cole + 4 teammates" head="#C2283F" size={88} bubs={[{ at: a, rows: ["$10,000 if she"] .concat(["says I LOVE YOU", "by midnight"]) }, { at: f("bet", 0.36), me: true, rows: ["Easy money"] }, { at: B3 - 0.1, rows: ["2 hours left"] }]} />
   <FX.Grade mood="emergency" o={0.35} />
 </>;
 const React1: React.FC<P> = ({ t, a, b }) => <>
@@ -158,7 +158,7 @@ const Waits: React.FC<P> = ({ t, a, b }) => <>
   </Stage>
   <FX.Grade mood="night" o={0.4} />
 </>;
-const Blank: React.FC<P> = ({ t, a }) => <Chat t={t} from={a - 0.05} title="NORA" sub="You're texting as COLE" size={86} bubs={[{ at: a - 0.1, rows: ["By the lights.", "I have to tell", "you something"] }]} draft={{ from: 1e6, to: 1e6 + 1, rows: ["", ""] }} />;
+const Blank: React.FC<P> = ({ t, a }) => <Chat t={t} from={a - 0.05} title="NORA" sub="You're texting as COLE" size={86} bubs={[{ at: a - 0.1, rows: ["By the lights.", "I have to tell", "you something"] }]} draft={t < a + 1.55 ? { from: a + 0.45, to: a + 1.2, rows: ["It was me.", ""] } : { from: a + 2.1, to: a + 1.6, rows: ["It was me.", ""] }} />;
 const Vote: React.FC<P> = ({ t, b, a }) => { const p = f("vote", 0.1), q = f("vote", 0.4), r = f("vote", 0.82); return <>
   <Stage cam={cuts(t, b, [[a, C(540, 790, 1.04, 0), C(545, 770, 1.1, 0)], [p, C(850, 560, 1.6, 2), C(850, 560, 1.8, 3)], [q, C(330, 660, 1.5, -1), C(345, 660, 1.7, 0)], [r, C(540, 780, 1.04, 0), C(540, 770, 1.1, 0)]], 0.7)}>
     <Field t={t}>

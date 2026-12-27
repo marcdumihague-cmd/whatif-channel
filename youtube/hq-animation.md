@@ -1,8 +1,8 @@
 # The advanced animation styles (2026-12-27, ghost session): how to use them
 
-> **Living guide (user rule, 2026-12-27):** "keep editing and improving that constantly every time you learn something new, and just
-> put your information there." Every session that makes a video in these styles updates THIS file the same day: new sets, props, poses,
-> mistakes and numbers. Fix or replace what is wrong instead of adding a second version. Newest additions: "What misterwhatif added" below.
+**Living guide (user rule, 2026-12-27): "keep editing and improving that constantly every time you learn something new."** After every
+video made in these styles, and after its numbers come in, improve this file the same day and push it to `main`: fix the section the
+lesson belongs to (don't just append), delete what proved wrong, and add one line to "What changed" at the bottom.
 
 The user asked for "a more advanced animation style... like it was made by a whole team of animators" and gave free rein on the
 picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pure React + SVG, no images, no new packages.
@@ -130,5 +130,20 @@ Agents only when the user asks for them.
 - Text painted in a set (a banner, a scoreboard) fights with name tags, the counter and slams: switch it off in shots that use those.
 - The money counter covers y 90-330: start phones and other inserts below y 340.
 - The opening title needs the camera a little higher (`y` ~885 instead of 950), so heads clear it at 0 and 1 s.
+- A phone screen held for more than ~1.5 s with nothing changing reads as frozen: type a draft and delete it again (a `draft` with `to` earlier
+  than `from` deletes), or land the next bubble sooner.
+- A badge on an open jacket has a narrow visible strip: the sleeve hides one side, the shirt opening the other. Check it in a close-up.
+- Captions: the spoken word grows, but never by more than the gap beside it (fixed in `Captions`: "her everything" ran together).
 - Rows of a crowd: draw the back row first, or each row hides the one in front.
+- Captions are about 500 px wide in the middle of a panel: in a small panel, put a single face to one SIDE (aim the camera ~170 px past the
+  person) or the caption covers the expression that sells the joke.
+- A render can freeze at "Bundling 100%" with no error (once in ~20 chunks). Compare the chunk logs; if one stops moving while the rest
+  finish, stop it and render only that chunk again.
+- Changed one shot? Re-render only the chunk that holds it (`--frames=`) and join again: about 1-2 min instead of 5.
 - Speed: no feTurbulence, feMorphology or large SVG filters, and blur on at most 2 layers per set.
+
+## What changed
+
+- 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
+- 2026-12-27 (misterwhatif, `texts1`): own cast, how to add a cast in ~10 min, new sets (school, bedroom, stadium, phone chat), framing rules
+  for titles, slams and the money counter, frozen-phone fix, caption gap fix.
