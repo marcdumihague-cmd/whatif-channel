@@ -1,5 +1,9 @@
 # The advanced animation styles (2026-12-27, ghost session): how to use them
 
+**Living guide (user rule, 2026-12-27): "keep editing and improving that constantly every time you learn something new."** After every
+video made in these styles, and after its numbers come in, improve this file the same day and push it to `main`: fix the section the
+lesson belongs to (don't just append), delete what proved wrong, and add one line to "What changed" at the bottom.
+
 The user asked for "a more advanced animation style... like it was made by a whole team of animators" and gave free rein on the
 picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pure React + SVG, no images, no new packages.
 
@@ -99,4 +103,13 @@ Agents only when the user asks for them.
 - Label people in scenes that show only a body part ("YOU", "BRETT").
 - Speed lines need a wide empty centre, or they cover the actor.
 - Look at the finished file at 2 frames a second over its whole length: transitions and leftovers don't show in stills.
+- Captions are about 500 px wide in the middle of a panel: in a small panel, put a single face to one SIDE (aim the camera ~170 px past the
+  person) or the caption covers the expression that sells the joke.
+- A render can freeze at "Bundling 100%" with no error (once in ~20 chunks). Compare the chunk logs; if one stops moving while the rest
+  finish, stop it and render only that chunk again.
+- Changed one shot? Re-render only the chunk that holds it (`--frames=`) and join again: about 1-2 min instead of 5.
 - Speed: no feTurbulence, feMorphology or large SVG filters, and blur on at most 2 layers per set.
+
+## What changed
+
+- 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.

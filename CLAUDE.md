@@ -46,7 +46,8 @@ environment, which allows the Hugging Face hosts the models download from.
    `timeline.json`. Contact sheet: `node sheet.mjs <Comp> <everySec> <outDir>` (in `video/`). Render stills to check layout before a full render:
    `REMOTION_CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell npx remotion still|render src/index.ts <Composition> out/...`
    **Advanced styles (2026-12-27):** animated-film look (`video/src/hq/`) and black-and-white comic look (`video/src/kd/`) for vertical
-   videos: read `youtube/hq-animation.md` first (own cast per channel; not proven on views yet).
+   videos: read `youtube/hq-animation.md` first (own cast per channel; not proven on views yet). **Every session that learns something
+   new about these styles improves that guide the same day and pushes it to `main`** (user rule, 2026-12-27).
 4. Sound: `.venv-qwen/bin/python tts/mix.py <name>` mixes voice + a generated music bed + generated
    phone/knock effects into `mix.wav` (all synthesised, nothing to license; cues mirror the shots).
 5. Thumbnail: a `<Name>Thumb` still composition (1280x720), checked at feed size.
