@@ -7,7 +7,20 @@
    "who": "COLE",
    "text": "50 dollars a text. Make Nora fall in love with me.",
    "start": 0.0,
-   "end": 3.413
+   "end": 3.413,
+   "at": [
+    0.0,
+    0.21,
+    0.96,
+    1.32,
+    2.04,
+    2.12,
+    2.63,
+    2.68,
+    2.84,
+    2.98,
+    3.12
+   ]
   },
   {
    "id": "crush",
@@ -16,7 +29,18 @@
    "text": "Nora is your best friend. And your secret crush.",
    "hit": true,
    "start": 3.573,
-   "end": 6.63
+   "end": 6.63,
+   "at": [
+    3.57,
+    3.91,
+    4.17,
+    4.29,
+    4.47,
+    5.43,
+    5.55,
+    5.67,
+    5.91
+   ]
   },
   {
    "id": "insult",
@@ -24,7 +48,19 @@
    "who": "COLE",
    "text": "Come on. You've got the words. I've got the face.",
    "start": 6.79,
-   "end": 10.427
+   "end": 10.427,
+   "at": [
+    6.79,
+    7.21,
+    8.17,
+    8.37,
+    8.53,
+    8.67,
+    9.36,
+    9.59,
+    9.73,
+    10.03
+   ]
   },
   {
    "id": "yes",
@@ -32,7 +68,20 @@
    "who": "NARRATOR",
    "text": "You say yes. Because now you can finally tell her everything.",
    "start": 10.687,
-   "end": 14.539
+   "end": 14.539,
+   "at": [
+    10.69,
+    11.25,
+    11.41,
+    12.5,
+    12.63,
+    12.85,
+    13.05,
+    13.15,
+    13.45,
+    13.79,
+    13.89
+   ]
   },
   {
    "id": "text1",
@@ -40,7 +89,17 @@
    "who": "YOU",
    "text": "Mondays are only good because you walk in.",
    "start": 14.699,
-   "end": 17.014
+   "end": 17.014,
+   "at": [
+    14.7,
+    15.26,
+    15.44,
+    15.58,
+    16.12,
+    16.18,
+    16.4,
+    16.6
+   ]
   },
   {
    "id": "melts",
@@ -48,7 +107,15 @@
    "who": "NORA",
    "text": "Oh my gosh. Cole wrote this?",
    "start": 17.274,
-   "end": 20.547
+   "end": 20.547,
+   "at": [
+    17.27,
+    18.01,
+    18.19,
+    19.44,
+    19.59,
+    19.89
+   ]
   },
   {
    "id": "money",
@@ -56,7 +123,21 @@
    "who": "NARRATOR",
    "text": "30 texts. 1,500 dollars. And every night she falls harder. For him.",
    "start": 20.707,
-   "end": 25.934
+   "end": 25.934,
+   "at": [
+    20.71,
+    20.95,
+    21.77,
+    22.41,
+    23.43,
+    23.49,
+    23.65,
+    23.89,
+    24.07,
+    24.27,
+    25.34,
+    25.39
+   ]
   },
   {
    "id": "getsme",
@@ -64,7 +145,17 @@
    "who": "NORA",
    "text": "It's like he knows me better than anyone.",
    "start": 26.194,
-   "end": 28.592
+   "end": 28.592,
+   "at": [
+    26.19,
+    26.49,
+    26.83,
+    26.87,
+    27.13,
+    27.35,
+    27.55,
+    27.75
+   ]
   },
   {
    "id": "yeah",
@@ -72,7 +163,11 @@
    "who": "YOU",
    "text": "Yeah. Weird.",
    "start": 28.752,
-   "end": 30.352
+   "end": 30.352,
+   "at": [
+    28.75,
+    29.8
+   ]
   },
   {
    "id": "phone",
@@ -80,7 +175,20 @@
    "who": "NARRATOR",
    "text": "Then, on Friday night, Cole's phone lights up next to you.",
    "start": 30.612,
-   "end": 33.89
+   "end": 33.89,
+   "at": [
+    30.61,
+    31.24,
+    31.33,
+    31.57,
+    32.41,
+    32.61,
+    32.81,
+    33.01,
+    33.21,
+    33.39,
+    33.61
+   ]
   },
   {
    "id": "bet",
@@ -89,7 +197,22 @@
    "text": "It's a bet. 10,000 dollars if she says I love you by midnight.",
    "hit": true,
    "start": 34.15,
-   "end": 38.01
+   "end": 38.01,
+   "at": [
+    34.15,
+    34.47,
+    34.53,
+    35.39,
+    35.63,
+    35.91,
+    36.33,
+    36.47,
+    36.63,
+    36.83,
+    37.01,
+    37.19,
+    37.35
+   ]
   },
   {
    "id": "dump",
@@ -97,7 +220,19 @@
    "who": "COLE",
    "text": "Then I dump her. In front of the whole school.",
    "start": 38.27,
-   "end": 40.898
+   "end": 40.898,
+   "at": [
+    38.27,
+    38.45,
+    38.57,
+    38.79,
+    39.45,
+    39.49,
+    39.67,
+    39.79,
+    40.12,
+    40.17
+   ]
   },
   {
    "id": "tell",
@@ -105,7 +240,12 @@
    "who": "YOU",
    "text": "I'm telling her.",
    "start": 41.058,
-   "end": 41.932
+   "end": 41.932,
+   "at": [
+    41.06,
+    41.28,
+    41.5
+   ]
   },
   {
    "id": "threat",
@@ -114,7 +254,20 @@
    "text": "Tell her what? That you got paid to lie to her?",
    "hit": true,
    "start": 42.092,
-   "end": 44.567
+   "end": 44.567,
+   "at": [
+    42.09,
+    42.33,
+    42.45,
+    43.1,
+    43.15,
+    43.27,
+    43.41,
+    43.63,
+    43.83,
+    43.99,
+    44.15
+   ]
   },
   {
    "id": "last",
@@ -122,7 +275,21 @@
    "who": "NARRATOR",
    "text": "She's waiting under the lights. One last text, and she'll say it.",
    "start": 44.727,
-   "end": 48.292
+   "end": 48.292,
+   "at": [
+    44.73,
+    45.33,
+    45.47,
+    45.69,
+    45.87,
+    46.63,
+    46.67,
+    46.85,
+    47.47,
+    47.59,
+    47.81,
+    47.99
+   ]
   },
   {
    "id": "vote",
@@ -130,7 +297,19 @@
    "who": "NARRATOR",
    "text": "Expose his bet? Or sign the text with your name?",
    "start": 48.552,
-   "end": 51.826
+   "end": 51.826,
+   "at": [
+    48.55,
+    49.13,
+    49.37,
+    50.36,
+    50.41,
+    50.65,
+    50.83,
+    51.07,
+    51.27,
+    51.39
+   ]
   }
  ]
 }
