@@ -4,7 +4,7 @@ import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
 import tl from "../../public/kidney1/timeline.json";
 import lips from "../../public/kidney1/lips.json";
-import { Stage, Plane, Cam, DAY, INK, camMove, clamp, ease, easeOut, lerp, rnd, spring, noise } from "../hq/core";
+import { Stage, Plane, Cam, DAY, INK, camMove, clamp, ease, easeOut, lerp, rnd, spring, noise, lipAt } from "../hq/core";
 import { Actor } from "../hq/body";
 import { Ward, CorridorSide, Corridor, Gurney, FlatlineInsert, WARD_LIGHT, BED_X, BED_HIP_Y } from "../hq/hospital";
 import * as FX from "../hq/fx";
@@ -16,7 +16,7 @@ const s = (id: string) => li(id).start, e = (id: string) => li(id).end, f = (id:
 const pre = (id: string) => { const i = L.indexOf(li(id)); return i ? (L[i - 1].end + L[i].start) / 2 : 0; };
 const say = (t: number, who: string) => {
   const on = L.some((l) => l.who === who && t >= l.start && t <= l.end), k = Math.round(t * 30);
-  return on ? { talk: true, lip: lips.shape[k] ? { o: Number(lips.open[k]) / 9, v: lips.shape[k] } : undefined } : { talk: false };
+  return on ? { talk: true, lip: lipAt(lips, k) } : { talk: false };
 };
 const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
 const RED = "#F01530";

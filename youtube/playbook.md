@@ -103,6 +103,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 A part that isn't the best it can be doesn't get posted: it gets fixed, even if that means posting late or skipping
 a slot. GHOST lost about half its views with every rushed part (`research/ghost-decline-2026-12-08.md`).
 Quality gate, every video, before ANY post (trial or main):
+- [ ] Lip-sync: `tts/visemes.py` was run, its score is about 0.5 or more, and mouth frames were looked at against the words (closed on m/b/p and in silence, open on vowels).
 - [ ] Script scored against the best video of its account (GHOST: Part 1) point by point: conflict or insult in
       line 1, the premise / secret on screen by ~5 s, the hook card's promise paid off in the first 10-15 s, a new
       beat every ~3 s, two escalations in the last 20 s, short ending. Worse on any point = rewrite before voicing.

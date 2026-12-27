@@ -14,9 +14,36 @@ picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pu
 
 **More examples:** `episodes/letters` (lockedin, `video/src/lt/`): the film style with a new cast and six new sets, made by one session alone.
 
-**Not proven yet:** as of 2026-12-27 13:15 UTC hearthq has just been posted as a trial (8 views) and kidney1 is not posted. The surgery
-reel that passed 100K (heart1) used the OLDER style (`video/src/hr/`), so its story and its two end options did that, not this look.
-Results go in the `youtube/ghost-series.md` "New starts" table (rows 13 and 14). Judge the styles there before moving a whole channel.
+**User verdict (2026-12-27): the HQ film look is "too glossy, too dry, very much a drawing... a lot going on, hard to keep track of".
+The idea is good.** So a third look exists, waiting for the user's OK on a 10 s sample:
+
+| Style | Code | Example | Looks like |
+|---|---|---|---|
+| **Soft** | `video/src/sf/kit.tsx` | `video/src/sf/Sample.tsx` (comp `SoftSample`) | matte rounded people, no ink lines, no shine, blurred warm rooms |
+
+**Numbers, 2026-12-27 16:15 UTC (3 h after posting, different stories, so not a clean test):** kidney1 (comic page) 24,691 views, reach 11,784,
+**5.3% likes/reach**, 25.7 s watched; hearthq (HQ film) 1,832 views, reach 1,324, 1.4%, 19.6 s. heart2a/b (older style, ~same story as
+hearthq) 2.8% and 4.0%. The glossy film look did worst so far; the comic page did best.
+
+## Easy to follow (rules from that feedback, for every style)
+
+1. **One person per shot**, big, with the thing that matters in the middle. A second person only when the line is about both.
+2. **One thing on top of the picture at a time**: the plain caption. No permanent title, counter, name tag and word slam together.
+3. Background blurred and pale; the person is the only sharp, saturated thing.
+4. One hand gesture per sentence, one slow camera push per shot. No shake or speed lines except on the biggest hit.
+5. Skin and clothes matte: no white shine marks, rim light, glossy lettering or black outlines.
+
+## Lip-sync: `tts/visemes.py` (required)
+
+Run it after `lipsync.py` (`scripts/voice-chain.sh` does): `.venv-qwen/bin/python tts/visemes.py <name>`. It finds every letter of the script in
+the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (how open) to `lips.json`.
+
+- In the film: `lip: lipAt(lips, k)` (`hq/core.tsx`). It uses `vis`/`amt` when they are there, else the old guess (right letters, rough timing).
+- **What was wrong in hearthq, kidney1 and texts1:** `lipsync.py` writes the letters X M F O E A, but the HQ `Head` reads X A B C D E F G H. "A" means
+  *open* in one and *closed* in the other, so mouths shut on the loud vowels. It also guessed letter times by spreading them evenly over each word.
+- The script prints how well the mouth follows the voice. Old 0.20-0.32, new 0.53-0.63. **Below about 0.5: look at the frames before rendering.**
+- Lips must really touch on m, b, p, and stay shut while the voice is silent. Check both on real frames, not only the number.
+- The older kits (`hr`, `v2`...) read `open`/`shape` and still have the guessed timing; not converted.
 
 ## Before you use it on your channel
 
@@ -53,9 +80,7 @@ Results go in the `youtube/ghost-series.md` "New starts" table (rows 13 and 14).
 - **Emotions:** neutral, happy, love, smug, angry, furious, sad, cry, shocked, scared, worried, determined, laugh, asleep.
 - `face` / `turn` from -1 (left) to 1 (right). `outfit="gown"` puts anyone in a hospital gown. `run={1}` runs. Feet stand at `FLOOR` (1690);
   faces of a standing teen are near y 690-740.
-- `say(t, who)` (copy it from `video/src/lt/Film.tsx`, NOT from `hq/Film.tsx`) feeds the mouth from `lips.json` through `lipAt()` in `core.tsx`.
-  **Bug found 2026-12-27:** `hq/Film.tsx` and `kd/Film.tsx` pass the letters straight through, and `A` means "open" in `lips.json` but "closed"
-  in `head.tsx`, so mouths stay shut on most vowels. In any new film use `lip: lipAt(lips, k)`.
+- `say(t, who)` (copy it from `video/src/lt/Film.tsx`) feeds the mouth through `lipAt()` in `core.tsx`: see "Lip-sync" above.
 
 **New character:** add the name to `Who` in `core.tsx`, then an entry to `CAST` (`head.tsx`) and `FIT` plus the body-size table next to it
 (`body.tsx`). Hair is drawn per person in `head.tsx`, so a new hairstyle is a new drawing. TypeScript lists whatever is missing.
@@ -179,6 +204,7 @@ Agents only when the user asks for them.
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
 - 2026-12-27 (misterwhatif, `texts1`): own cast, how to add a cast in ~10 min, new sets (school, bedroom, stadium, phone chat), framing rules
   for titles, slams and the money counter, frozen-phone fix, caption gap fix.
-- 2026-12-27 (lockedin, `letters`): own cast incl. a dress, six sets, `lipAt()` mouth fix (texts1, hearthq and kidney1 still have the bug),
+- 2026-12-27 (lockedin, `letters`): own cast incl. a dress, six sets, `lipAt()` mouth fix (texts1 still has the bug; hearthq and kidney1 fixed in code),
   `max_pause`. eyes reads 45 cuts/min on this style because transitions, impact frames and cards count as cuts; aim for longer shots next time.
 - Person ids are shared by all channels: prefix yours if the name is taken (`LNORA`), and pull before adding a cast.
+- 2026-12-27 (evening): user feedback on the look; soft style, "Easy to follow" rules, real lip-sync, first numbers.
