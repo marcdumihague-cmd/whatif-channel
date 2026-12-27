@@ -198,6 +198,10 @@ lockedin's own kit and cast. Not proven on views yet.
 - `film.tsx` holds everything the films share: `registerRoot(film(id, episode, look, timeline, beats, [title 1, title 2], titleEnd))`. A **beat** is
   `[start, (t, a, b) => <Shot ...>]`; starts come from the words (`s("id")`, `f("id", 0.6)`, `pre("id")` = middle of the gap before the line), so a new
   voice take never breaks a cut. It throws if two beats are in the wrong order.
+- **Captions and cuts on the real words: `tts/wordtimes.py <name>`** (last step of `scripts/voice-chain.sh`) stores when every word is really said (`at` in
+  `timeline.json`). Timed by letters, captions were up to 0.6 s off (digits, pauses). In `nk`, `w("id", 5)` = the moment word 5 is said: use it for cuts,
+  gestures and sound cues instead of guessing `f("id", 0.6)`. `captionGroups` in `hq/fx.tsx` still times by letters; copy `groups()` from `nk/film.tsx`.
+- The payoff picture needs at least ~0.8 s: start it on the word ("It's cancelled" = the door), never in the gap after the line.
 - `Shot` moves the camera from `from=[x, y, zoom]` to `to`, blurs `back` and keeps the children sharp. `Person` neck at (x, y); hands
   `[x, y, turn, "fist" | "open" | "point" | "hold"]` relative to the neck; hands hanging down = `[±186, 578]` (less than that bends the elbows out).
 - One film = about 30 beats. All three were written in one sitting on an estimated timeline while the voices recorded, then checked at 12-20 stills.

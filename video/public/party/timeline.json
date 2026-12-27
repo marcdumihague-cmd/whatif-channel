@@ -1,166 +1,369 @@
 {
- "duration": 64.4,
- "estimated": true,
+ "duration": 55.998,
  "lines": [
   {
+   "id": "hook",
    "scene": "hook",
    "who": "NARRATOR",
    "text": "She invited 200 people to her birthday. Nobody came.",
+   "hit": true,
    "start": 0.0,
-   "end": 3.36,
-   "id": "hook"
+   "end": 3.163,
+   "at": [
+    0.0,
+    0.32,
+    0.58,
+    0.92,
+    1.44,
+    1.6,
+    1.7,
+    2.62,
+    2.62
+   ]
   },
   {
+   "id": "cake",
    "scene": "hook",
    "who": "NARRATOR",
    "text": "You weren't even invited. You're just here to deliver the cake.",
-   "start": 3.52,
-   "end": 7.56,
-   "id": "cake"
+   "start": 3.323,
+   "end": 6.19,
+   "at": [
+    3.32,
+    3.6,
+    3.84,
+    3.96,
+    4.68,
+    4.84,
+    5.0,
+    5.22,
+    5.3,
+    5.52,
+    5.68
+   ]
   },
   {
+   "id": "late",
    "scene": "door",
    "who": "LILA",
    "text": "They're probably just late. My best friend's bringing everyone.",
-   "start": 7.82,
-   "end": 11.18,
-   "id": "late"
+   "start": 6.45,
+   "end": 9.55,
+   "at": [
+    6.45,
+    6.63,
+    6.89,
+    7.21,
+    7.87,
+    7.99,
+    8.17,
+    8.47,
+    8.75
+   ]
   },
   {
+   "id": "three",
    "scene": "door",
    "who": "NARRATOR",
    "text": "They're 3 hours late. And then you see why.",
-   "start": 11.34,
-   "end": 14.7,
-   "id": "three"
+   "start": 9.71,
+   "end": 12.065,
+   "at": [
+    9.71,
+    10.03,
+    10.07,
+    10.35,
+    11.09,
+    11.23,
+    11.37,
+    11.45,
+    11.61
+   ]
   },
   {
+   "id": "msg",
    "scene": "door",
    "who": "NARRATOR",
    "text": "Her best friend, Paige, told the whole school the party was cancelled.",
-   "start": 14.86,
-   "end": 19.25,
-   "id": "msg"
+   "hit": true,
+   "start": 12.225,
+   "end": 15.024,
+   "at": [
+    12.22,
+    12.37,
+    12.53,
+    12.77,
+    13.08,
+    13.45,
+    13.58,
+    13.68,
+    13.92,
+    14.12,
+    14.3,
+    14.47
+   ]
   },
   {
+   "id": "mine",
    "scene": "paige",
    "who": "PAIGE",
    "text": "Forget Lila's. Everybody's at my house!",
-   "start": 19.51,
-   "end": 21.84,
-   "id": "mine"
+   "start": 15.284,
+   "end": 17.763,
+   "at": [
+    15.28,
+    15.62,
+    16.5,
+    17.04,
+    17.14,
+    17.22
+   ]
   },
   {
+   "id": "know",
    "scene": "door",
    "who": "NARRATOR",
    "text": "Lila doesn't know. You do. You could tell her. Instead, you go live.",
-   "start": 22.1,
-   "end": 26.83,
-   "id": "know"
+   "start": 18.023,
+   "end": 22.176,
+   "at": [
+    18.02,
+    18.46,
+    18.78,
+    19.3,
+    19.44,
+    20.0,
+    20.08,
+    20.18,
+    20.36,
+    20.92,
+    21.3,
+    21.4,
+    21.54
+   ]
   },
   {
+   "id": "live",
    "scene": "live",
    "who": "YOU",
    "text": "Hey. It's my friend's birthday, and nobody came. Who wants cake?",
-   "start": 27.09,
-   "end": 31.14,
-   "id": "live"
+   "start": 22.436,
+   "end": 25.913,
+   "at": [
+    22.44,
+    23.02,
+    23.18,
+    23.3,
+    23.58,
+    23.9,
+    24.26,
+    24.56,
+    25.22,
+    25.28,
+    25.44
+   ]
   },
   {
+   "id": "views",
    "scene": "live",
    "who": "NARRATOR",
    "text": "12 people watching. Then 900. Then 40,000.",
-   "start": 31.3,
-   "end": 33.97,
-   "id": "views"
+   "say": "Twelve people watching. Then nine hundred. Then forty thousand.",
+   "start": 26.073,
+   "end": 29.367,
+   "at": [
+    26.07,
+    26.29,
+    26.59,
+    27.27,
+    27.39,
+    28.21,
+    28.39
+   ]
   },
   {
+   "id": "candle",
    "scene": "wait",
    "who": "LILA",
    "text": "I should just blow out the candles.",
-   "start": 34.23,
-   "end": 36.9,
-   "id": "candle"
+   "start": 29.627,
+   "end": 31.417,
+   "at": [
+    29.63,
+    29.85,
+    29.99,
+    30.19,
+    30.45,
+    30.61,
+    30.71
+   ]
   },
   {
+   "id": "dont",
    "scene": "wait",
    "who": "YOU",
    "text": "Wait. 5 more minutes.",
-   "start": 37.06,
-   "end": 38.7,
-   "id": "dont"
+   "start": 31.577,
+   "end": 32.869,
+   "at": [
+    31.58,
+    32.14,
+    32.26,
+    32.44
+   ]
   },
   {
+   "id": "lights",
    "scene": "wait",
    "who": "NARRATOR",
    "text": "Then, headlights. One car. Then 10. Then the whole street.",
-   "start": 38.86,
-   "end": 42.56,
-   "id": "lights"
+   "hit": true,
+   "start": 33.029,
+   "end": 37.373,
+   "at": [
+    33.03,
+    33.31,
+    34.35,
+    34.49,
+    35.21,
+    35.64,
+    35.97,
+    36.17,
+    36.31,
+    36.53
+   ]
   },
   {
+   "id": "bus",
    "scene": "band",
    "who": "NARRATOR",
    "text": "And behind them, a tour bus.",
-   "start": 42.82,
-   "end": 45.15,
-   "id": "bus"
+   "start": 37.633,
+   "end": 39.563,
+   "at": [
+    37.63,
+    37.91,
+    38.13,
+    38.71,
+    38.75,
+    38.93
+   ]
   },
   {
+   "id": "band",
    "scene": "band",
    "who": "LILA",
    "text": "That's the band from my wall!",
-   "start": 45.31,
-   "end": 47.64,
-   "id": "band"
+   "start": 39.723,
+   "end": 41.349,
+   "at": [
+    39.72,
+    40.02,
+    40.12,
+    40.33,
+    40.54,
+    40.68
+   ]
   },
   {
+   "id": "empty",
    "scene": "back",
    "who": "NARRATOR",
    "text": "Across town, Paige's house is empty. So she comes running.",
-   "start": 47.9,
-   "end": 51.6,
-   "id": "empty"
+   "start": 41.609,
+   "end": 44.896,
+   "at": [
+    41.61,
+    41.87,
+    42.43,
+    42.77,
+    42.93,
+    43.09,
+    43.79,
+    44.01,
+    44.13,
+    44.31
+   ]
   },
   {
+   "id": "let",
    "scene": "back",
    "who": "PAIGE",
    "text": "Let me in! I'm her best friend!",
-   "start": 51.76,
-   "end": 54.43,
-   "id": "let"
+   "start": 45.056,
+   "end": 47.28,
+   "at": [
+    45.06,
+    45.34,
+    45.48,
+    46.06,
+    46.28,
+    46.4,
+    46.6
+   ]
   },
   {
+   "id": "cancel",
    "scene": "back",
    "who": "LILA",
    "text": "Sorry, Paige. Didn't you hear? It's cancelled.",
-   "start": 54.59,
-   "end": 57.26,
-   "id": "cancel"
+   "hit": true,
+   "start": 47.44,
+   "end": 50.277,
+   "at": [
+    47.44,
+    47.92,
+    48.62,
+    49.0,
+    49.1,
+    49.28,
+    49.68
+   ]
   },
   {
+   "id": "invited",
    "scene": "end",
    "who": "LILA",
    "text": "You weren't even invited.",
-   "start": 57.52,
-   "end": 59.17,
-   "id": "invited"
+   "start": 50.537,
+   "end": 51.893,
+   "at": [
+    50.54,
+    50.86,
+    51.08,
+    51.2
+   ]
   },
   {
+   "id": "brought",
    "scene": "end",
    "who": "YOU",
    "text": "I know. But I brought the cake.",
-   "start": 59.33,
-   "end": 62.0,
-   "id": "brought"
+   "start": 52.053,
+   "end": 53.798,
+   "at": [
+    52.05,
+    52.33,
+    52.77,
+    52.97,
+    53.05,
+    53.19,
+    53.35
+   ]
   },
   {
+   "id": "end",
    "scene": "end",
    "who": "NARRATOR",
    "text": "What would you do?",
-   "start": 62.16,
-   "end": 63.8,
-   "id": "end"
+   "start": 53.958,
+   "end": 54.798,
+   "at": [
+    53.96,
+    54.24,
+    54.36,
+    54.48
+   ]
   }
  ]
 }
