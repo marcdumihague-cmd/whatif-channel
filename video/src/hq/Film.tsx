@@ -98,7 +98,7 @@ const Marry: React.FC<P> = ({ t, a, b }) => {
 const Lie: React.FC<P> = ({ t, a, b }) => {
   const k = ease(t, a - 0.5, s("lie") - 0.2), bx = lerp(1330, 880, k), c = s("lie") - 0.05, liar = f("lie", 0.62);
   return <>
-    <Stage cam={FX.kick(t, cuts(t, b, [[a, C(740, 1000, 1.15, 0), C(780, 960, 1.3, 1)], [c, low(880, 630, 1.75, 3), low(880, 630, 1.95, 5)]]), [c, liar])}>
+    <Stage cam={FX.kick(t, cuts(t, b, [[a, C(700, 850, 1.05, 0), C(730, 850, 1.12, 1)], [c, low(880, 630, 1.75, 3), low(880, 630, 1.95, 5)]]), [c, liar])}>
       <Ward t={t} patient={<Actor who="HALE" outfit="gown" inBed t={t} x={BED_X} y={BED_HIP_Y} pose="bed" emo={[[0, "happy"], [c, "shocked"]]} face={0.5} light={WARD_LIGHT} />}
         behind={<Actor who="IVY" t={t} x={620} pose="handsClasped" emo={[[0, "neutral"], [f("lie", 0.4), "love"]]} face={0.35} turn={0.5} light={WARD_LIGHT} />}>
         <Actor who="BRETT" t={t} x={bx} pose={k < 1 ? "handsPockets" : [[0, "handsPockets"], [c, "thumbToSelf"]]} emo="smug" face={-0.35} turn={-0.3} walk={k < 1 ? 1 : 0} light={WARD_LIGHT} {...say(t, "BRETT")} />
@@ -106,7 +106,7 @@ const Lie: React.FC<P> = ({ t, a, b }) => {
       <Plane><FX.ImpactLines x={880} y={650} t={t} at={c} c="#FFE14A" dur={1} r={280} /></Plane>
     </Stage>
     <FX.Grade mood="sunset" o={0.5} />
-    <FX.NameTag t={t} at={f("enter", 0.4)} until={c} text="BRETT · THE BULLY" x={700} y={400} c="#FF8A8A" />
+    <FX.NameTag t={t} at={f("enter", 0.4)} until={c} text="BRETT · THE BULLY" x={690} y={400} c="#FF8A8A" />
     <FX.Slam t={t} at={liar} until={b - 0.15} text="LIAR" c="#FF5266" y={420} />
   </>;
 };

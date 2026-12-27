@@ -1,0 +1,123 @@
+{
+ "estimated": true,
+ "duration": 49.224,
+ "lines": [
+  {
+   "id": "dying",
+   "scene": "rush",
+   "who": "NARRATOR",
+   "text": "Your crush's dad is dying. The surgery costs 200,000 dollars.",
+   "hit": true,
+   "start": 0,
+   "end": 4.0
+  },
+  {
+   "id": "paid",
+   "scene": "pay",
+   "who": "NARRATOR",
+   "text": "You pay it. In secret.",
+   "hit": true,
+   "start": 4.3,
+   "end": 6.1
+  },
+  {
+   "id": "insult",
+   "scene": "hosp",
+   "who": "DAD",
+   "text": "Get out, charity case. My daughter will never date trash like you.",
+   "hit": true,
+   "start": 6.4,
+   "end": 10.547
+  },
+  {
+   "id": "app",
+   "scene": "app",
+   "who": "NARRATOR",
+   "text": "At 15, you sold an app for 3 million dollars. Nobody knows. Not even her.",
+   "start": 10.847,
+   "end": 16.047
+  },
+  {
+   "id": "marry",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "A stranger saved my dad. I'd marry whoever that is.",
+   "start": 16.347,
+   "end": 19.476
+  },
+  {
+   "id": "enter",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Then Brett walks in.",
+   "start": 19.656,
+   "end": 20.817
+  },
+  {
+   "id": "lie",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "It was me. I paid for it.",
+   "hit": true,
+   "start": 20.997,
+   "end": 22.751
+  },
+  {
+   "id": "hug",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "Son. You saved my life.",
+   "start": 22.931,
+   "end": 25.488
+  },
+  {
+   "id": "nocheck",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "He's lying. But the donor is anonymous. Nobody can check.",
+   "start": 25.668,
+   "end": 29.234
+  },
+  {
+   "id": "prom",
+   "scene": "prom",
+   "who": "DAD",
+   "text": "Brett's taking you to prom. He earned it.",
+   "start": 29.534,
+   "end": 31.789
+  },
+  {
+   "id": "hero",
+   "scene": "prom",
+   "who": "IVY",
+   "text": "Sorry. He's kind of a hero.",
+   "start": 31.969,
+   "end": 34.877
+  },
+  {
+   "id": "call",
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Then the hospital calls. The second payment is due Friday. 100,000 dollars.",
+   "start": 35.177,
+   "end": 39.617
+  },
+  {
+   "id": "pay",
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Pay it, and Brett gets the credit again. And he gets Ivy.",
+   "hit": true,
+   "start": 39.797,
+   "end": 43.078
+  },
+  {
+   "id": "vote",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Expose Brett in front of everyone, or tell only Ivy the truth? A or B?",
+   "start": 43.378,
+   "end": 48.024
+  }
+ ]
+}
