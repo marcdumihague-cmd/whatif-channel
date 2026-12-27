@@ -40,7 +40,7 @@ export const Plane: React.FC<{ d?: number; blur?: number; o?: number; blend?: Re
 };
 
 // ---------- acting ----------
-export type Who = "ME" | "IVY" | "HALE" | "BRETT" | "NURSE" | "DOCTOR";
+export type Who = "ME" | "IVY" | "HALE" | "BRETT" | "NURSE" | "DOCTOR" | "MILO" | "NORA" | "TANNER"; // the last three = lockedin's own cast (2026-12-27)
 export type Emo = "neutral" | "happy" | "love" | "smug" | "angry" | "furious" | "sad" | "cry" | "shocked" | "scared" | "worried" | "determined" | "laugh" | "asleep";
 export type Lip = { o: number; v: string }; // mouth opening 0..1 and mouth shape for this frame, from lips.json: X rest, A closed (m/b/p), B teeth, C open, D wide open, E round, F pucker, G f/v, H l
 export type Light = { side: -1 | 1; key: string; rim: string; amb: string; dim?: number }; // side = where the key light comes from; amb = colour of the shadow side; dim 0..1 darkens everything

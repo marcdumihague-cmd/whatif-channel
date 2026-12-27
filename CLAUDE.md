@@ -47,6 +47,8 @@ environment, which allows the Hugging Face hosts the models download from.
    `REMOTION_CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell npx remotion still|render src/index.ts <Composition> out/...`
    **Advanced styles (2026-12-27):** animated-film look (`video/src/hq/`) and black-and-white comic look (`video/src/kd/`) for vertical
    videos: read `youtube/hq-animation.md` first (own cast per channel; not proven on views yet).
+   **Living guide (user rule, 2026-12-27):** keep improving `youtube/hq-animation.md` constantly: every time any session learns something
+   about making videos in these styles (a trick, a mistake, a new set or character, a result), it goes in there the same day.
 4. Sound: `.venv-qwen/bin/python tts/mix.py <name>` mixes voice + a generated music bed + generated
    phone/knock effects into `mix.wav` (all synthesised, nothing to license; cues mirror the shots).
 5. Thumbnail: a `<Name>Thumb` still composition (1280x720), checked at feed size.
@@ -116,6 +118,9 @@ nudge in every video and caption, series parts that make people want the next on
 **lockedin DEADLINE (user, 2026-12-16): one lockedin Reel over 100,000 views by 2026-12-26, or the user deletes the
 channel.** Quality has gone down and recent Reels did badly. Do NOT use vidIQ credits (user, 2026-12-16). Plan and daily
 log: `research/100k-plan-2026-12-16.md`.
+**lockedin rebrand (user, 2026-12-27):** new videos use the HQ animated-film style with the account's own cast (Milo, Nora, Tanner), and the
+account gets a new name and picture not tied to the mall series: "Nobody Knows" (`youtube/nobodyknows-profile.md`; the user sets it in the
+app). The 2026-12-26 deadline above passed without a 100K Reel; the user chose to go on with the new style.
 **lockedin: ONE video at a time, quality first (user, 2026-12-20, replaces the daily Part 1s):** "stop producing so
 many videos and focus a lot on one video... start changing stuff until something works." Three Part 1s in a row stalled
 at 145-396 views (rich1, rent1, fake1). Each new lockedin video gets several days of work and visible changes in quality,

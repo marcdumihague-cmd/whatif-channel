@@ -8,6 +8,11 @@ picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pu
 | **HQ film** | `video/src/hq/` | `episodes/hearthq` (55.6 s, 16 shots) | animated film: inked outlines, 3-tone shading, rim light, deep detailed sets, acted faces and hands |
 | **Comic page** | `video/src/kd/` (built on the HQ cast and sets) | `episodes/kidney1` (42.6 s, 12 pages) | black-and-white comic panels that fly onto a page; red is the main colour |
 
+**Living guide (user rule, 2026-12-27):** this page is never finished. Whenever you learn something about these styles, edit the section it
+belongs to (don't just append), the same day, and push.
+
+**More examples:** `episodes/letters` (lockedin, `video/src/lt/`): the film style with a new cast and six new sets, made by one session alone.
+
 **Not proven yet:** as of 2026-12-27 13:15 UTC hearthq has just been posted as a trial (8 views) and kidney1 is not posted. The surgery
 reel that passed 100K (heart1) used the OLDER style (`video/src/hr/`), so its story and its two end options did that, not this look.
 Results go in the `youtube/ghost-series.md` "New starts" table (rows 13 and 14). Judge the styles there before moving a whole channel.
@@ -52,6 +57,27 @@ Results go in the `youtube/ghost-series.md` "New starts" table (rows 13 and 14).
 **New character:** add the name to `Who` in `core.tsx`, then an entry to `CAST` (`head.tsx`) and `FIT` plus the body-size table next to it
 (`body.tsx`). Hair is drawn per person in `head.tsx`, so a new hairstyle is a new drawing. TypeScript lists whatever is missing.
 
+**Recipe that worked first time (lockedin, 2026-12-27; 3 characters in about 10 minutes):**
+- Make people tell apart by SILHOUETTE first: big curls + round glasses, a blunt bob, slicked-back hair. Then one clothes colour each that
+  no set uses as its main colour (mustard, teal, navy).
+- Curls = many short hooked `Locks` (`curl()` in `head.tsx`); bangs = 8 straight locks ending at brow height; slicked hair = `HALE_ALL` recoloured.
+- A blazer over a shirt = `kind: "cardigan"` in a dark colour. `kind: "dress"` (fitted waist, wide skirt) and `outfit="prom"` are new.
+- Check them with a cast sheet before writing any shot: `ENTRY=src/lt/cast.tsx ... node sheet.mjs Cast 0.1,1.1,2.1 <outDir>`.
+- Taken casts: ghost = Ivy, Brett, Mr. Hale; lockedin = `MILO`, `NORA`, `TANNER`.
+- `face` below 0 MIRRORS the whole body: the `R` arm lands on the other side of the screen. For a hand on the left of the screen on
+  somebody facing left, pose the `L` arm.
+
+### New sets
+
+- `video/src/lt/sets.tsx` has `Hallway` (lockers), `Courtyard` (golden hour), `RainStreet`, `Stage2` (prom stage + crowd from behind),
+  `PromDoor`, `RentNote`, `Phone` (a chat close-up with typing, landing bubbles and "Seen"), and the props `Umbrella`, `MicStand`,
+  `Confetti`, `Note` (a paper label). Reuse the way they are built, recolour and rearrange them for your channel.
+- One projection does it all: `v(x, y, z)` in centimetres (eye 140 cm high, actor 220 cm away = 6 px per cm). Lay floors, walls and lockers
+  with it and the perspective is right by itself.
+- A set reads as "made by a team" when it has: one light source with a glow, a 3-colour gradient sky or wall, ink outlines, something moving
+  (leaves, rain, bulbs, balloons, dust) and a dark vignette.
+- `Phone` tells a texting story without a word of narration: header = who, tag above = whose phone it is.
+
 ### Shots
 
 - A film is a `LIST` of `[start, Shot]`; starts come from line ids (`s("trash")`, `f("trash", 0.78)` = 78% into that line), so re-voicing
@@ -91,6 +117,10 @@ watched the stills. It found a missing forearm, a tangled hug, an unclear second
 Agents only when the user asks for them.
 
 ## Mistakes to skip
+
+- Words in a set (a banner, an EXIT sign) fight the name tags and slammed words: keep set text out of y 150-420 or behind heads.
+- An emotion change triggers a blink, so a still right at the change has closed eyes. Never change emotion in the first 1.5 s of the hook.
+- Give `estimate-timeline.py`'s timeline the script's `id`s and you can check stills while the voice is still being made.
 
 - Title over a face in the first second: check stills at 0, 0.5, 1.0 and 1.5 s, not just frame 0.
 - A slammed word must be gone BEFORE the cut: its letters keep falling for 0.45 s after `until`, so end it 0.5 s early.

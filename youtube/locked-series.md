@@ -28,7 +28,7 @@ the two biggest story engines this month; few vertical series of it).
 |---|---|---|
 | 1 | open: the top comment decides | (pending) |
 
-## Account profile (proposed 2026-12-04; the user sets it, the API can't)
+## Account profile (OLD, replaced 2026-12-27 by `youtube/nobodyknows-profile.md`)
 - Name (searchable on Instagram): **Locked In | Animated Stories**
 - Username: **@lockedin.animatedstories** (set by the user 2026-12-04). The API account id is unchanged.
 - Bio: "Animated POV stories 🔒 / Locked in the mall overnight with my crush / New parts often · YOU vote what happens next 👇"
