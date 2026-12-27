@@ -134,6 +134,9 @@ Agents only when the user asks for them.
   than `from` deletes), or land the next bubble sooner.
 - A badge on an open jacket has a narrow visible strip: the sleeve hides one side, the shirt opening the other. Check it in a close-up.
 - Captions: the spoken word grows, but never by more than the gap beside it (fixed in `Captions`: "her everything" ran together).
+- `VoteCards`: the text now stays inside the card (it was centred 26 px too far right, so long options touched the edge).
+- This machine has 4 cores: `--concurrency` above 4 makes the render fail at once. A YouTube ending: read `getInputProps().yt` in the Film,
+  render only the last chunk again with `--props='{"yt":true}'` and join it with the other three (~1.5 min).
 - Rows of a crowd: draw the back row first, or each row hides the one in front.
 - Captions are about 500 px wide in the middle of a panel: in a small panel, put a single face to one SIDE (aim the camera ~170 px past the
   person) or the caption covers the expression that sells the joke.
