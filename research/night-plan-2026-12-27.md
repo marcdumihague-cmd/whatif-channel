@@ -20,14 +20,14 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - [x] Hourly wake-up, briefs to lockedin (3 standalones) and misterwhatif (3 series), daily task updated
 - [x] Style study of other videos -> `research/style-study-2026-12-27.md`
 - [x] Scripts for medal1, twin1, clock1, deal1 (song1 is voiced)
-- [ ] Voices, lips, visemes, mix for all
+- [x] Voices, lips, visemes, mix for all
 - [x] Looks built in `video/src/sf/kit.tsx`
 - [x] song1 finished (video/out/song1.mp4, checked)
-- [ ] medal1 finished (drawn, mixed; needs a boy's voice for ELI, then render)
-- [ ] twin1 finished (drawn; voice queued)
-- [ ] clock1 finished (re-render queued: hook cut)
-- [ ] deal1 finished (re-render queued: cheque fix)
-- [ ] Final learnings to main, summary + 5 files + captions for the user
+- [x] medal1 finished (video/out/medal1.mp4 + media branch, every half second and mouths checked)
+- [x] twin1 finished (video/out/twin1.mp4 + media branch, every half second and mouths checked)
+- [x] clock1 finished (video/out/clock1.mp4 + media branch, every half second and mouths checked)
+- [x] deal1 finished (video/out/deal1.mp4 + media branch, every half second and mouths checked)
+- [x] Learnings to main, 5 files + captions sent to the user
 
 ## Needs the user
 - OK to post each of the 5.
@@ -35,3 +35,5 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - misterwhatif's fire1 is nearly the same story as medal1: don't let both go out the same days.
 - Never render while voice.py runs (out of memory).
 - **User, 22:45 Spain time:** make all videos, post none yet. Ghost then runs trial reels for ALL 11 (5 ghost, 3 lockedin standalones, 3 misterwhatif Part 1s): best series stays on ghost, second best to misterwhatif, standalone results to lockedin. Files come through the `media` branch. In the morning ask for the OK to start the trials (3-5 a day, ~1 h apart).
+- 23:20 Spain time: all 5 ghost reels done and sent. Hourly wake-up off. Numbers now: kidney1 252,955 views, reach 136,032, 5,782 likes, 1,174 comments; heart1 175,222; heart2b 86,938.
+- Next: the user's OK, then trials (ours + files the other chats push to `media`).
