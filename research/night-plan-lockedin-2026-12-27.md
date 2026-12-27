@@ -14,7 +14,7 @@ framings (elevator: only safety videos 0.9-7M; party: two 1.1-1.2M fan animation
 
 Steps for each: [ ] voice [ ] film [ ] stills [ ] mouths [ ] mix + hf-check [ ] render [ ] every second [ ] eyes [ ] packaging [ ] push
 - lift: ALL DONE (`video/out/lift.mp4`, on the `media` branch as `lift.mp4`)
-- auction:
+- auction: ALL DONE (`video/out/auction.mp4`, on the `media` branch as `auction.mp4`)
 - party:
 
 ## Needs the user
