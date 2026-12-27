@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Render a film that has its own entry file (HQ and comic styles), in 4 parallel chunks, joined with the episode's mix.
 #   scripts/render-hq.sh <episode> <entry.ts> <Composition>     e.g. scripts/render-hq.sh kidney1 src/kd/index.ts Kidney1
+# A chunk that hangs at "Bundling 100%" (seen once) is stopped after 20 min and reported.
 # Length = end of the last line + 0.55 s, the same formula as `duration` in the Film files. Writes video/out/<episode>.mp4.
 set -euo pipefail
 cd "$(dirname "$0")/../video"
@@ -12,7 +13,7 @@ Q=$(( (N + 3) / 4 )); pids=()
 for k in 0 1 2 3; do
   B=$(( (k + 1) * Q - 1 )); [ $B -ge "$N" ] && B=$((N - 1))
   mkdir -p "$T/$k"
-  TMPDIR=$T/$k npx remotion render "$entry" "$comp" "$O/p$k.mp4" --frames=$((k * Q))-$B --muted --concurrency 3 --crf 16 \
+  TMPDIR=$T/$k timeout 1200 npx remotion render "$entry" "$comp" "$O/p$k.mp4" --frames=$((k * Q))-$B --muted --concurrency 3 --crf 16 \
     --browser-executable="${REMOTION_CHROME:-/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell}" > "$O/p$k.log" 2>&1 &
   pids+=($!)
 done
