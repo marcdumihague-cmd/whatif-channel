@@ -45,3 +45,4 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - 00:25 Spain time: misterwhatif fixed wordtimes.py (first word after a pause was up to ~1 s early); our five are rendering once more with it, then check, media branch, send again. misterwhatif is redoing dog1, scholar1, quiz1; don't use the old copies.
 - Final five (corrected word times) checked, on the media branch and sent to the user. Waiting for the OK.
 - 00:35 Spain time: misterwhatif's final dog1, scholar1, quiz1 checked (every half second, clean, captions on the words). lockedin asked to re-measure lift, auction, party with the fixed wordtimes.py.
+- 00:50 Spain time: lockedin's new lift, auction, party checked (timing fixed). auction final; lift and party: white captions hard to read on light things, asked lockedin to put a dark box behind them (day 3, no hurry). 9 of 11 final.
