@@ -111,6 +111,7 @@ Quality gate, every video, before ANY post (trial or main):
 - [ ] Stills of EVERY second of the final render (not ~20 frames): every character fully in frame, nothing overlapping,
       every shot obvious with the sound off, motion in every shot. Fix and re-render the changed part.
 - [ ] Re-read the whole video once more as a viewer before posting: would I watch to the end? If not, fix it.
+- [ ] Pretty different from everything already posted on this account, trials included: no shared scenes, voice recordings or script (heart2c was blocked as "already posted", 2026-12-27)
 - [ ] Never upload a file that is already live as a trial as the follower post (likely unoriginal-content hit): graduate
       the trial in the app ("Share to profile", the user) or post a new cut.
 - [ ] Trial reels (any account that can post them): render THREE files, 2 trials + 1 follower cut that differs from both
