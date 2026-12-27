@@ -1,0 +1,96 @@
+{
+ "title": "My Crush's Mom Paid Me $50,000 to Disappear (Part 1)",
+ "series": "deal",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "MOM": "woman2",
+  "CLARA": "waitress"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "offer",
+   "scene": "door",
+   "who": "MOM",
+   "text": "50,000 dollars. Never speak to my daughter again.",
+   "hit": true
+  },
+  {
+   "id": "price",
+   "scene": "door",
+   "who": "MOM",
+   "text": "Boys like you always have a price."
+  },
+  {
+   "id": "take",
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "You've loved Clara for 3 years. And you take the money.",
+   "hit": true
+  },
+  {
+   "id": "sold",
+   "scene": "home",
+   "who": "MOM",
+   "text": "He sold you, darling. It took him 10 seconds."
+  },
+  {
+   "id": "cut",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "Clara sees your signature. She cuts your photo in half."
+  },
+  {
+   "id": "dream",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "What she doesn't know? Her mom said no to music school. Too expensive for a silly dream."
+  },
+  {
+   "id": "paid",
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "So you paid for it. All 50,000 dollars. In secret.",
+   "hit": true
+  },
+  {
+   "id": "who",
+   "scene": "home",
+   "who": "CLARA",
+   "text": "Somebody paid for my school! Mom, was it you?"
+  },
+  {
+   "id": "lie",
+   "scene": "home",
+   "who": "MOM",
+   "text": "Of course it was me.",
+   "hit": true
+  },
+  {
+   "id": "concert",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Her first concert. 2,000 people. She thanks her mother. You're at the back, with the receipt."
+  },
+  {
+   "id": "double",
+   "scene": "stage",
+   "who": "MOM",
+   "text": "1 word to her, and you pay me back double.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Expose her mom right now? Or hide the receipt in Clara's violin case? A or B?"
+  }
+ ]
+}
