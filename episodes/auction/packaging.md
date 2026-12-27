@@ -1,0 +1,19 @@
+# auction: "I Outbid My Crush for Her Dad's Car" (lockedin standalone, 2026-12-28)
+
+File: `video/out/auction.mp4` (@LEN@, 1080x1920). Cover: `video/out/auction-cover.png` (0.8 s). Code `video/src/nk/auction.tsx`, look "paper" (cut paper, daylight).
+**NOT POSTED: waiting for the user's OK (trial on ghost first).**
+
+## Instagram
+Caption: `caption.txt` (caption.py READY, 3 hashtags). Window 10:00-21:00 UTC.
+
+## YouTube / TikTok (the user, if it does well)
+| Title | title.py |
+|---|---|
+| **I Spent $9,400 on My Crush's Dead Dad's Car** | 98 |
+| I Outbid My Crush for Her Dad's Car | 94 (no number) |
+
+`#shorts #animation #crush`. Saturation (`scripts/saturation.sh`, 2026-12-27): no animated story with this framing. No vidIQ (user rule), so no search-volume number.
+
+## Checks
+@CHECKS@
+- Cold-stranger test: a crying girl, a red car, "you bought her dead dad's car" in the first sentence; no other video needed.
