@@ -22,6 +22,7 @@ import numpy as np
 import soundfile as sf
 import torch
 from faster_whisper import WhisperModel
+from huggingface_hub import snapshot_download
 from qwen_tts import Qwen3TTSModel
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,7 +39,14 @@ out = ROOT / "video" / "public" / script_path.parent.name
 out.mkdir(parents=True, exist_ok=True)
 
 refs = json.loads((ROOT / "voices/voices.json").read_text())
-tts = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
+def local(repo):  # the copy on disk when there is one: no request to Hugging Face (they limit us when several sessions start)
+    try:
+        return snapshot_download(repo, local_files_only=True)
+    except Exception:
+        return repo
+
+
+tts = Qwen3TTSModel.from_pretrained(local("Qwen/Qwen3-TTS-12Hz-1.7B-Base"), device_map="cpu", dtype=torch.float32)
 cast = script.get("cast", {})  # speaker label -> voice in voices/ (default: the label itself)
 voice_of = lambda who: cast.get(who, who)
 prompts = {v: tts.create_voice_clone_prompt(ref_audio=str(ROOT / f"voices/{v}.wav"), ref_text=refs[v]["text"])
@@ -101,6 +109,26 @@ def faster(audio: np.ndarray, speed: float = None) -> np.ndarray:
     return np.frombuffer(out, dtype=np.float32).copy()
 
 
+def tighten(audio: np.ndarray, most: float) -> np.ndarray:
+    """Cut silences longer than `most` seconds down to it (pace.max_pause); lead-in and tail count too."""
+    hop = SR // 100
+    loud = np.array([np.sqrt(np.mean(audio[i:i + hop] ** 2)) for i in range(0, len(audio), hop)])
+    quiet, keep, i = loud < loud.max() * 0.02, np.ones(len(audio), dtype=bool), 0
+    while i < len(quiet):
+        j = i
+        while j < len(quiet) and quiet[j]: j += 1
+        extra = (j - i) - round(most * 100)
+        if extra > 0:
+            mid = (i + j - extra) // 2
+            keep[mid * hop:(mid + extra) * hop] = False
+        i = max(j, i + 1)
+    return audio[keep]
+
+
+_t = np.concatenate([np.ones(SR), np.zeros(SR), np.ones(SR)]).astype(np.float32)
+assert abs(len(tighten(_t, 0.2)) / SR - 2.2) < 0.03
+
+
 def cached(line: dict) -> np.ndarray:
     key = hashlib.sha1(json.dumps([voice_of(line["who"]), line.get("say", line["text"]), line.get("lang"), line.get("take")]).encode()).hexdigest()[:12]
     path = cache / f"{key}.wav"
@@ -119,7 +147,7 @@ def voice(line: dict) -> np.ndarray:
     for attempt in range(3):
         torch.manual_seed(attempt)
         lang = line.get("lang", "English")
-        wavs, sr = tts.generate_voice_clone(text=line.get("say", line["text"]), language=lang, voice_clone_prompt=prompts[voice_of(line["who"])], max_new_tokens=300)  # ~24 s: a rambling take ends and is retried
+        wavs, sr = tts.generate_voice_clone(text=line.get("say", line["text"]), language=lang, voice_clone_prompt=prompts[voice_of(line["who"])])
         assert sr == SR, sr
         audio = np.asarray(wavs[0], dtype=np.float32)
         if lang != "English":  # the Whisper check is English-only
@@ -142,7 +170,9 @@ for i, line in enumerate(script["lines"]):
         gap = SCENE_GAP if line["scene"] != script["lines"][i - 1]["scene"] else GAP
         chunks.append(np.zeros(int(gap * SR), dtype=np.float32))
         t += gap
-    audio = faster(cached(line), line.get("speed"))  # "speed": 1 keeps a take as recorded
+    audio = faster(cached(line))
+    if "max_pause" in script.get("pace", {}):
+        audio = tighten(audio, script["pace"]["max_pause"])
     chunks.append(audio)
     timeline.append({**line, "start": round(t, 3), "end": round(t + len(audio) / SR, 3)})
     t += len(audio) / SR
