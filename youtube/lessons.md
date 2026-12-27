@@ -690,3 +690,8 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
   option A = expose/punish the villain who wronged you (short, 2-3 words, one hot verb), option B = the noble or
   secret path that keeps the story going (and lets the villain win a bit longer, which feeds the anger). Both must
   still lead to more parts.
+- 2026-12-27 (ghost, heart1 retention curve, user screenshot, ~42K views): ~100% -> ~70% at 4 s -> ~55% at 10 s,
+  then FLAT at ~50% from 12 s to 43 s and ~40% at the end (46 s). All the loss is in the first 10 s (the insult, "you
+  paid for his surgery", then the app backstory at 7-12 s); once the liar enters, nobody leaves. 93% of views came
+  from the Reels tab (stranger push). So: don't fear 45 s if the middle has a villain; cut or delay backstory in the
+  first 10 s. Tested the same day: heart2b/c/e open on the liar or on Ivy and push the app line later or drop it.
