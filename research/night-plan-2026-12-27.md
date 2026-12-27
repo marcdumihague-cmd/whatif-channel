@@ -18,17 +18,19 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 
 ## Steps (tick when done)
 - [x] Hourly wake-up, briefs to lockedin (3 standalones) and misterwhatif (3 series), daily task updated
-- [ ] Style study of other videos -> `research/style-study-2026-12-27.md`
-- [ ] Scripts for medal1, twin1, clock1, deal1 (song1 is voiced)
+- [x] Style study of other videos -> `research/style-study-2026-12-27.md`
+- [x] Scripts for medal1, twin1, clock1, deal1 (song1 is voiced)
 - [ ] Voices, lips, visemes, mix for all
-- [ ] Looks built in `video/src/sf/kit.tsx`
-- [ ] song1 finished
-- [ ] medal1 finished
-- [ ] twin1 finished
-- [ ] clock1 finished
-- [ ] deal1 finished
+- [x] Looks built in `video/src/sf/kit.tsx`
+- [ ] song1 finished (rendered + checked; needs ONE re-render: the blur edge fix in sf/kit.tsx)
+- [ ] medal1 finished (drawn, mixed; needs a boy's voice for ELI, then render)
+- [ ] twin1 finished (drawn; voice queued)
+- [ ] clock1 finished (drawn, voiced, mixed; render)
+- [ ] deal1 finished (drawn; voice running)
 - [ ] Learnings to main, summary + 5 files + captions for the user
 
 ## Needs the user
 - OK to post each of the 5.
 - kidney1: 225,220 views, 4.4% likes/reach, 1,112 comments at 8 h: make Part 2?
+- misterwhatif's fire1 is nearly the same story as medal1: don't let both go out the same days.
+- Never render while voice.py runs (out of memory).
