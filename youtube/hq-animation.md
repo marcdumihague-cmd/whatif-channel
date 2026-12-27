@@ -180,6 +180,27 @@ One character rig that draws the same person in three ways. Wrap the film in `<L
 - Look for a new story: make the sets with `Vol` and `rr`/`el`, about 15 lines each, and every look draws them right.
 - `nd/dog.tsx` has a dog (sitting, held, running; happy, growling, sad, alert).
 
+## Three looks, one film file (`video/src/nk/`, 2026-12-28, lockedin: `lift`, `auction`, `party`)
+
+lockedin's own kit and cast. Not proven on views yet.
+
+| `look` | What it looks like | Film |
+|---|---|---|
+| `noir` | flat navy night, no outline, one warm lamp colour, half of every face in shadow | `lift.tsx` |
+| `paper` | cut paper in daylight: cream, red, green, soft drop shadows, caption on a paper strip | `auction.tsx` |
+| `soft` | round matte pastel volumes, blurred rooms | `party.tsx` |
+
+- `film.tsx` holds everything the films share: `registerRoot(film(id, episode, look, timeline, beats, [title 1, title 2], titleEnd))`. A **beat** is
+  `[start, (t, a, b) => <Shot ...>]`; starts come from the words (`s("id")`, `f("id", 0.6)`, `pre("id")` = middle of the gap before the line), so a new
+  voice take never breaks a cut. It throws if two beats are in the wrong order.
+- `Shot` moves the camera from `from=[x, y, zoom]` to `to`, blurs `back` and keeps the children sharp. `Person` neck at (x, y); hands
+  `[x, y, turn, "fist" | "open" | "point" | "hold"]` relative to the neck; hands hanging down = `[±186, 578]` (less than that bends the elbows out).
+- One film = about 30 beats. All three were written in one sitting on an estimated timeline while the voices recorded, then checked at 12-20 stills.
+- Rendering 50 s takes about 2 minutes when nothing else runs.
+- Mistakes already made: a hand drawn without its forearm looks cut off; a paddle or sign beside a face covers it (hold it at x ±262); a
+  listener in `shock` has an open mouth and looks like the speaker (use `sad` or `worry` while somebody else talks); a car interior needs a seat and a dashboard or
+  it reads as a floating frame; people in a car must be clipped at the door; windows must be dark once the story says it's night.
+
 ## Commands
 
 Voice, lips and mix are the same as for every other video. Then:
@@ -260,3 +281,4 @@ Agents only when the user asks for them.
 - 2026-12-27 (evening): user feedback on the look; soft style, "Easy to follow" rules, real lip-sync, first numbers.
 - 2026-12-27 (misterwhatif, evening): texts1 re-synced (mouth score 0.15 -> 0.64) and calmed down after the user's verdict; blur edge fix.
 - 2026-12-27 (misterwhatif, night): one rig with three looks (`video/src/rig/`), six new mistakes to skip.
+- 2026-12-28 (lockedin, `lift`, `auction`, `party`): own kit `nk` with three looks and a shared film shell; its mistakes are in that section.
