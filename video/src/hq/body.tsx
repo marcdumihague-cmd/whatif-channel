@@ -160,7 +160,7 @@ const BUILD: Record<Who, Build> = {
   DOCTOR: { sw: 112, cw: 98, ww: 90, hw: 98, sp: 346, leg: [244, 220], arm: [182, 170], k: 0.92, nw: 27 },
 };
 type Fit = { kind: "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string };
-const FIT: Record<Who, Fit> = {
+export const FIT: Record<Who, Fit> = {
   ME: { kind: "hoodie", top: "#2C4273", sleeve: "#2C4273", rib: "#243762", under: "#2C4273", pants: "#2A3350", shoe: "#ECEEF4", sole: "#FFFFFF" },
   IVY: { kind: "jacket", top: "#7A55B8", sleeve: "#7A55B8", rib: "#66459E", under: "#F6C6D0", pants: "#34456E", shoe: "#F4DCE2", sole: "#FFFFFF" },
   HALE: { kind: "gown", top: "#A9CBE3", sleeve: "#A9CBE3", rib: "#A9CBE3", under: "#A9CBE3", pants: "#A9CBE3", shoe: "#8E9BB0", sole: "#7D8AA0", short: true },

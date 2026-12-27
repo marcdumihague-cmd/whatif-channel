@@ -30,7 +30,10 @@ Walmart After Closing 1 Year (Full Story)"; "The Full Story (All 6 Parts)" compi
 `research/series-ghost-2026-12-04.md`). No vidIQ scoring this time (user, 2026-12-16: no vidIQ credits).
 Alternative to A/B test in Studio: `I'm Secretly My Crush's Favorite YouTuber (Full Story)`.
 
-## Thumbnail (v2, 2026-12-26, use this one: `video/out/ghostfull-thumb2.png`, comp `GhostFullThumb2`)
+## Thumbnail (v3, 2026-12-27, USE THIS ONE: `video/out/ghostfull-thumb3.png`)
+Zoe: "I'LL MARRY HIM!", GHOST on her phone, you panicking with the mask in your hand. Why: `research/thumbnails-2026-12-27.md`.
+
+### v2 (old, 2026-12-26: `video/out/ghostfull-thumb2.png`, comp `GhostFullThumb2`)
 User asked for a better one. v1 was a crowd of 15 small faces, and the secret did not read. v2: 2 big faces only, you smirking with the GHOST mask in your hand, Zoe with heart eyes over GHOST on her phone, "SHE HAS NO IDEA" + "4M SUBS". The whole premise in one look, readable at 320x180.
 
 ### v1 (old)

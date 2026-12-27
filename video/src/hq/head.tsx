@@ -71,7 +71,7 @@ const VIS: Record<string, Partial<Vis>> = { X: {}, A: { w: 0.94 }, B: { w: 1.1, 
 
 // ---------- cast ----------
 type D = { skin: string; hair: string; iris: string; lips: number; out: P[]; ex: number; ey: number; ew: number; eH: number; eL: number; ir: number; tilt: number; lash: number; bw: number; bg: number; ba: number; brow: string; arch?: number; lid?: number; st?: number; ny: number; nw: number; nz: number; my: number; hw: number; age: number };
-const CAST: Record<Who, D> = {
+export const CAST: Record<Who, D> = {
   ME: { skin: "#F5C6A2", hair: "#4A2C22", iris: "#3FA562", lips: 0, out: [[0, -246], [48, -236], [80, -200], [87, -160], [84, -124], [79, -92], [62, -58], [33, -30], [12, -21]], ex: 41, ey: -115, ew: 53, eH: 28, eL: 12, ir: 19.5, tilt: 2, lash: 0.35, bw: 10, bg: 39, ba: 0, brow: "#3A2019", ny: -77, nw: 8, nz: 18, my: -51, hw: 21, age: 0 },
   IVY: { skin: "#FCD2B6", hair: "#A8432A", iris: "#1FA39B", lips: 1, out: [[0, -244], [48, -234], [79, -200], [86, -160], [85, -122], [83, -94], [66, -59], [30, -28], [8, -20]], ex: 43, ey: -112, ew: 59, eH: 33, eL: 13, ir: 22.5, tilt: 4, lash: 1, bw: 7.5, bg: 42, ba: 1, brow: "#8A3322", ny: -74, nw: 6, nz: 15, my: -49, hw: 17, age: 0 },
   HALE: { skin: "#C88E62", hair: "#A9A8B4", iris: "#8A5A2E", lips: 0, out: [[0, -246], [50, -238], [82, -204], [90, -164], [88, -126], [90, -92], [80, -52], [48, -24], [18, -15]], ex: 39, ey: -122, ew: 48, eH: 24, eL: 10, ir: 17, tilt: -2, lash: 0, bw: 14, bg: 32, ba: -1, brow: "#8C8A97", ny: -84, nw: 15, nz: 27, my: -47, hw: 24, age: 1 },

@@ -69,3 +69,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
 - `series-tip-2026-12-21.md`: bank1's verdict and the next misterwhatif premise "A Stranger Tipped Me $1,000,000": grounded money stories (MSA 18-47M) vs superpower ideas (141-310K); test variables: grounded event, 2.5 s vote line, no setup line.
 - `series-crane-2026-12-23.md`: new misterwhatif Part 1 (homeless man was a billionaire, Dhar Mann family 7-28M): saturation, test variable, judge plan.
 - `next-part1-plan-2026-12-24.md`: misterwhatif, the next Part 1 after the tip series and crane1 (locker1 premise, what to keep and change).
+- `thumbnails-2026-12-27.md`: thumbnail research: how to read an early click rate, two big studies, what 23 animated-story winners (10M-59M) do, checklist for our long videos
