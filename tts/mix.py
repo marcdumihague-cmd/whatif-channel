@@ -772,7 +772,7 @@ elif name == "texts1":  # cues mirror video/src/tx/Film.tsx; soft and low
     for k in range(6): place(sfx, beat_, S(I["last"]) + k * 0.7, 0.32)
     for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["last"]) - 0.1, E(I["last"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("dog1", "scholar1", "fire1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr}/Film.tsx; soft and low
+elif name in ("dog1", "scholar1", "fire1", "quiz1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr,qz}/Film.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -790,6 +790,13 @@ elif name in ("dog1", "scholar1", "fire1"):  # night work 2026-12-27; cues mirro
         for k in range(8): place(sfx, thump(), S(I["door"]) + 0.2 + k * 0.17, 0.22)
         place(sfx, whoosh(0.8), F("brother", 0.05), 0.2)
         quiets += [(S(I["door"]) - 0.2, E(I["door"])), (S(I["brother"]) - 0.1, E(I["brother"]))]
+    elif name == "quiz1":
+        place(sfx, whoosh(0.5), F("wrong", 0.56) + 0.25, 0.25); place(sfx, thump(), F("crush", 0.72) + 0.2, 0.5)
+        for k in range(4): place(sfx, beat_, F("ask", 0.7) + k * 0.6, 0.3)
+        place(sfx, thump(), S(I["wins"]) + 0.08, 0.5)
+        for k, q in enumerate((0, 0.14, 0.28)): place(sfx, bell(0.4), F("wins", 0.36) + q, 0.12)
+        place(sfx, whoosh(0.5), F("tape", 0.56) + 0.5, 0.2); place(sfx, thump(), S(I["him"]) + 0.08, 0.45)
+        quiets += [(E(I["ask"]), S(I["wins"])), (S(I["dumb"]) - 0.1, E(I["dumb"])), (S(I["tell"]) - 0.1, E(I["tell"]))]
     elif name == "scholar1":
         place(sfx, thump(), F("lying", 0.3), 0.4); place(sfx, whoosh(0.6), F("why", 0.6), 0.25)
         for q in (0.45, 0.62, 0.8): place(sfx, thump(), F("change", 0.12) + q, 0.22)
@@ -845,6 +852,7 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "dog1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "scholar1": (100, [[130.81, 164.81, 196.0], [110.0, 130.81, 164.81], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]]),  # C Am F G
         "fire1": (122, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
+        "quiz1": (126, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),
         "lift": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
         "auction": (104, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C

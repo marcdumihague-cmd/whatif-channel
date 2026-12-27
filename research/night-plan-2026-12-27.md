@@ -8,14 +8,16 @@ One shared rig `video/src/rig/kit.tsx` with three looks. One person per shot, on
 |---|---|---|---|---|---|---|
 | dog1 | paper cut-out | you find her dog, Chase takes him and the $50,000 | PLAY THE VIDEO | PROTECT HER BROTHER | Mia's dad throws her brother out / Chase says the video is edited | Chase has the police at your door, only the kid knows |
 | scholar1 | soft, matte | you give her your $200,000 scholarship, Grant says it was him | SHOW HER MY NAME | SIGN IN SECRET | she refuses your money and drops out | Grant now owns your secret and wants more signatures |
-| fire1 | black and white, only fire is orange | you carry her out of the fire, Kyle is the hero on TV | SHOW THE LIGHTER | HIDE MY BURNS | your fingerprints are on it: you are the suspect | you go undercover in Kyle's crew |
+| quiz1 | TV cartoon, thick plum outline | you lose a TV quiz on purpose so she wins $1,000,000 and keeps her house, Drew says he fixed it | TELL HER | TAKE THE BLAME | the boss hears it and wants the million back | she hates you, Drew moves in on her |
+| fire1 (spare: same story as ghost's medal1) | black and white, only fire is orange | you carry her out of the fire, Kyle is the hero on TV | SHOW THE LIGHTER | HIDE MY BURNS | your fingerprints are on it: you are the suspect | you go undercover in Kyle's crew |
 
 ## Steps
-- [ ] scripts (done) and voices: `for n in dog1 scholar1 fire1; do scripts/voice-chain.sh $n; done`
-- [ ] rig + looks, model sheet
-- [ ] dog1: film, mix, stills, render, every second checked, packaging, push
-- [ ] scholar1: same
-- [ ] fire1: same
+- [x] scripts (done) and voices: `for n in dog1 scholar1 fire1; do scripts/voice-chain.sh $n; done`
+- [x] rig + looks, model sheet
+- [x] dog1: film, mix, stills, render, every second checked, packaging, push
+- [x] scholar1: same
+- [x] fire1: same (finished, kept as a spare)
+- [ ] quiz1: same, takes fire1's place
 - [ ] send the 3 files + text to the user, delete the hourly scheduled task "Night work: 3 new Part 1s"
 Also: texts1 posts 2026-12-28 12:04 UTC (own scheduled task).
 
@@ -23,4 +25,5 @@ Also: texts1 posts 2026-12-28 12:04 UTC (own scheduled task).
 - "my crush lost dog animated story", "i found her dog animation": nothing with a crush + reward story; the big results are films and unrelated.
 - "he took credit for saving my crush animation": closest is Ifique, "What If You Saved Your Crush but Someone Else Took the Credit?", 4,854.
 - "i paid her scholarship animated story": no direct match; MSA "Someone Gave Me A 1 Million Dollar Tip" 24.5M shows big secret gifts pull.
+- "i lost a game show on purpose for my crush": nothing with this premise; nearest are lost-a-bet crush stories (21K).
 - "saved her from fire animated story": kids' cartoons and fantasy only.

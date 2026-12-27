@@ -9,11 +9,11 @@ import { clamp, ease, easeOut, Keyed, keyed, lerp, lite, mix, noise, rnd, spring
 export { clamp, ease, easeOut, keyed, lerp, lite, mix, noise, rnd, spring };
 
 export type P = [number, number];
-export type Look = "soft" | "paper" | "ink";
+export type Look = "soft" | "paper" | "ink" | "toon"; // toon = TV cartoon: plum outline, flat colour, one hard shadow
 export const LookCtx = React.createContext<Look>("soft");
 export const useLook = () => React.useContext(LookCtx);
 export const FIRE = ["#FF7A1A", "#FFB02E", "#FFE27A", "#E2470F"]; // the only colours the ink look keeps
-const SH = "#5B2F55", BLK = "#17141C";
+const SH = "#5B2F55", BLK = "#17141C", PLUM = "#2A1433";
 const lum = (c: string) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); return (r * 0.3 + g * 0.59 + b * 0.11) / 255; };
 const GREY = ["#1E1B22", "#4A474F", "#86838B", "#BDBBC0", "#E4E3E5", "#FFFFFF"];
 export const tone = (L: Look, c: string) => (L !== "ink" || !c.startsWith("#") || FIRE.includes(c) ? c : GREY[Math.min(5, Math.round(Math.pow(lum(c), 1.15) * 5.6))]);
@@ -24,7 +24,7 @@ export const Vol: React.FC<{ d: string; c: string; k?: number; children?: React.
   const L = useLook(), id = uid(), T = tone(L, c);
   const inner = children && <><clipPath id={id + "c"}><path d={d} /></clipPath><g clipPath={`url(#${id}c)`}>{children}</g></>;
   if (L === "paper") return <g transform={tf}><path d={d} transform="translate(7 11)" fill="#2B1B3A" stroke="#2B1B3A" strokeWidth={9 * line} strokeLinejoin="round" opacity={0.2} /><path d={d} fill={T} stroke="#FFF8EA" strokeWidth={9 * line} strokeLinejoin="round" /><path d={d} fill={T} />{inner}</g>;
-  if (L === "ink") { const base = FIRE.includes(c) ? c : tone(L, mix(c, "#000000", 0.3)); return <g transform={tf}><path d={d} fill={base} stroke={BLK} strokeWidth={13 * line} strokeLinejoin="round" /><clipPath id={id}><path d={d} /></clipPath><g clipPath={`url(#${id})`}><path d={d} fill={T} transform={`translate(${-16 * k} ${-9 * k})`} /></g>{inner}</g>; }
+  if (L === "ink" || L === "toon") { const base = L === "toon" ? mix(c, "#4A1F5C", 0.3) : FIRE.includes(c) ? c : tone(L, mix(c, "#000000", 0.3)); return <g transform={tf}><path d={d} fill={base} stroke={L === "toon" ? PLUM : BLK} strokeWidth={13 * line} strokeLinejoin="round" /><clipPath id={id}><path d={d} /></clipPath><g clipPath={`url(#${id})`}><path d={d} fill={T} transform={`translate(${-16 * k} ${-9 * k})`} /></g>{inner}</g>; }
   return <g transform={tf}><radialGradient id={id} cx="0.36" cy="0.24" r="0.95"><stop offset="0" stopColor={lite(c, 0.17 * k)} /><stop offset="0.45" stopColor={c} /><stop offset="1" stopColor={mix(c, SH, 0.46 * k)} /></radialGradient><path d={d} fill={`url(#${id})`} />{inner}</g>;
 };
 export const Blob: React.FC<{ x: number; y: number; rx: number; ry: number; c: string; o?: number; all?: boolean }> = ({ x, y, rx, ry, c, o = 0.5, all }) => { // a soft patch of colour (soft look only, unless `all`)
@@ -34,7 +34,7 @@ export const Blob: React.FC<{ x: number; y: number; rx: number; ry: number; c: s
 export const Tube: React.FC<{ p: [P, P, P]; w: number; c: string }> = ({ p: [a, b, e], w, c }) => { // a limb
   const L = useLook(), T = tone(L, c), d = (x = 0, y = 0) => `M${a[0] + x} ${a[1] + y}Q${b[0] + x} ${b[1] + y} ${e[0] + x} ${e[1] + y}`;
   if (L === "paper") return <g fill="none" strokeLinecap="round"><path d={d(7, 11)} stroke="#2B1B3A" strokeWidth={w + 9} opacity={0.2} /><path d={d()} stroke="#FFF8EA" strokeWidth={w + 9} /><path d={d()} stroke={T} strokeWidth={w} /></g>;
-  if (L === "ink") return <g fill="none" strokeLinecap="round"><path d={d()} stroke={BLK} strokeWidth={w + 13} /><path d={d()} stroke={tone(L, mix(c, "#000000", 0.3))} strokeWidth={w} /><path d={d(-w * 0.09, -w * 0.09)} stroke={T} strokeWidth={w * 0.78} /></g>;
+  if (L === "ink" || L === "toon") return <g fill="none" strokeLinecap="round"><path d={d()} stroke={L === "toon" ? PLUM : BLK} strokeWidth={w + 13} /><path d={d()} stroke={L === "toon" ? mix(c, "#4A1F5C", 0.3) : tone(L, mix(c, "#000000", 0.3))} strokeWidth={w} /><path d={d(-w * 0.09, -w * 0.09)} stroke={T} strokeWidth={w * 0.78} /></g>;
   return <g fill="none" strokeLinecap="round">{Array.from({ length: 16 }, (_, i) => i / 15).map((q) => <path key={q} d={d(-q * w * 0.1, -q * w * 0.13)} stroke={mix(mix(c, SH, 0.3), lite(c, 0.05), Math.sqrt(q))} strokeWidth={w * (1 - q * 0.66)} />)}</g>;
 };
 export const rr = (x: number, y: number, w: number, h: number, r = 20) => `M${x + r} ${y}H${x + w - r}Q${x + w} ${y} ${x + w} ${y + r}V${y + h - r}Q${x + w} ${y + h} ${x + w - r} ${y + h}H${x + r}Q${x} ${y + h} ${x} ${y + h - r}V${y + r}Q${x} ${y} ${x + r} ${y}Z`;
@@ -71,7 +71,7 @@ const Mouth: React.FC<{ x: number; y: number; f: Face; m: M & { on: number }; sq
 };
 
 // ---------- cast (misterwhatif only) ----------
-type Hair = "beanie" | "puff" | "quiff" | "beard" | "bowl" | "mop" | "braid" | "curtain" | "bun" | "flat" | "bob" | "spiky" | "grey";
+type Hair = "pony" | "slick" | "tuft" | "beanie" | "puff" | "quiff" | "beard" | "bowl" | "mop" | "braid" | "curtain" | "bun" | "flat" | "bob" | "spiky" | "grey";
 type Cast = { skin: string; hair: string; iris: string; jaw: number; chin: number; bw: number; style: Hair; lash?: boolean; glass?: string; hat?: string; freckle?: boolean; nose?: number };
 export const CAST = {
   // dog1
@@ -90,6 +90,12 @@ export const CAST = {
   RUBY: { skin: "#F4D8C4", hair: "#1F1A22", iris: "#4A4450", jaw: 84, chin: 6, bw: 10, style: "bob", lash: true },
   KYLE: { skin: "#F2D2BC", hair: "#EDE6D8", iris: "#7A8C9C", jaw: 99, chin: 14, bw: 14, style: "spiky" },
   MAYOR: { skin: "#E9C3A6", hair: "#C9C6CC", iris: "#5C5560", jaw: 106, chin: 16, bw: 19, style: "grey", nose: 1.6 },
+  // quiz1
+  OTIS: { skin: "#D99A6C", hair: "#2C3A6B", iris: "#4A6B3A", jaw: 90, chin: 6, bw: 14, style: "tuft" },
+  LUNA: { skin: "#F7D3B8", hair: "#D8503A", iris: "#3C8C7A", jaw: 84, chin: 6, bw: 10, style: "pony", lash: true, freckle: true, hat: "#FFD23F" },
+  DREW: { skin: "#F3C39A", hair: "#E8B64C", iris: "#5A7FB8", jaw: 100, chin: 16, bw: 15, style: "slick" },
+  HOST: { skin: "#7E4A32", hair: "#2A1D26", iris: "#3E2616", jaw: 104, chin: 14, bw: 18, style: "beard", nose: 1.4 },
+  BOSS: { skin: "#E3B08C", hair: "#EDEAF2", iris: "#4F5A86", jaw: 90, chin: 8, bw: 10, style: "bun", lash: true, glass: "#E23B5A" },
 } satisfies Record<string, Cast>;
 export type Name = keyof typeof CAST;
 
@@ -101,6 +107,7 @@ const HairPiece: React.FC<{ D: Cast; t: number; back?: boolean; fx: number }> = 
     case "braid": return <Vol c={mix(c, SH, 0.18)} d="M-116 -70C-144 10 -126 78 -70 104Q0 118 70 104C126 78 144 10 116 -70Z" />;
     case "bob": return <Vol c={mix(c, "#000000", 0.2)} d={`M-124 -80C-150 20 ${-150 + s} 100 ${-134 + s} 168Q0 200 ${134 + s} 168C${150 + s} 100 150 20 124 -80Z`} />;
     case "bun": return <>{balls([[10, -212, 56]])}</>;
+    case "pony": return <Vol c={mix(c, SH, 0.12)} d={`M60 -190C190 -230 ${236 + s * 3} -90 ${206 + s * 5} 60C${196 + s * 5} 110 ${150 + s * 4} 130 ${150 + s * 4} 70C150 -20 120 -90 50 -130Z`} />;
     default: return null;
   }
   switch (D.style) {
@@ -116,6 +123,9 @@ const HairPiece: React.FC<{ D: Cast; t: number; back?: boolean; fx: number }> = 
     case "flat": return <Vol c={c} d="M-112 -40C-122 -90 -120 -170 -104 -196Q0 -220 104 -196C120 -170 122 -90 112 -40C108 -70 104 -92 94 -104Q0 -122 -94 -104C-104 -92 -108 -70 -112 -40Z" />;
     case "bob": return <Vol c={c} d={`M-126 60C-146 -40 -130 -200 0 -202C130 -200 146 -40 ${126 + s} 60C112 20 108 -20 104 -54Q0 -78 -104 -54C-108 -20 -112 20 -126 60Z`}>{S(["M-60 -70C-64 -110 -50 -150 -20 -176", "M50 -70C56 -110 50 -140 30 -170"])}</Vol>;
     case "spiky": return <Vol c={c} d="M-110 -34C-124 -84 -120 -120 -110 -146L-140 -176L-92 -176L-92 -224L-44 -196L-14 -244L22 -202L70 -232L76 -186L128 -190L108 -146C122 -120 122 -84 110 -34C106 -70 100 -92 88 -104L56 -84L34 -112L4 -86L-22 -112L-50 -84L-84 -106C-100 -90 -106 -70 -110 -34Z" />;
+    case "pony": return <><Vol c={c} d="M-116 0C-138 -110 -96 -200 6 -202C104 -200 138 -110 116 0C110 -50 100 -84 72 -108C20 -92 -40 -100 -72 -122C-96 -90 -108 -50 -116 0Z">{S(["M-64 -128C-40 -160 0 -180 50 -184", "M70 -112C40 -140 20 -160 -10 -184"])}</Vol><Vol c={D.hat!} d={el(84, -178, 24, 20)} line={0.8} /></>;
+    case "slick": return <Vol c={c} d="M-114 -24C-128 -110 -104 -206 10 -214C116 -214 136 -120 114 -24C110 -72 104 -104 84 -132C30 -152 -30 -152 -82 -130C-102 -104 -110 -72 -114 -24Z">{S(["M-70 -138C-50 -176 0 -196 50 -198", "M-30 -146C-10 -174 30 -188 74 -184", "M16 -148C36 -166 60 -174 90 -168"])}</Vol>;
+    case "tuft": return <Vol c={c} d={`M-114 -20C-130 -100 -122 -170 -70 -186C-80 -210 ${-50 + s} -238 ${-14 + s} -226C${10 + s} -262 ${70 + s} -254 ${66 + s} -216C120 -206 136 -110 114 -20C108 -64 102 -86 88 -100L52 -78L30 -108L-4 -80L-30 -110L-62 -80L-88 -102C-102 -84 -108 -64 -114 -20Z`}>{S(["M-60 -170C-30 -190 10 -196 40 -186"])}</Vol>;
     case "grey": return <><Vol c={c} d="M-118 -20C-140 -100 -120 -180 -30 -196C60 -210 130 -170 122 -80C124 -56 122 -40 118 -20C112 -60 104 -90 80 -108C40 -130 -30 -110 -80 -104C-104 -86 -112 -56 -118 -20Z">{S(["M-80 -112C-40 -150 20 -170 80 -156"])}</Vol></>;
   }
   return fx ? null : null;
@@ -126,7 +136,7 @@ export const Head: React.FC<{ who: Name; t: number; mood: Keyed<Mood>; turn?: nu
   const f: Face = { brow: g("brow"), ang: g("ang"), lid: g("lid"), smile: g("smile"), wide: g("wide") > 0.5 ? 1 : 0, tear: g("tear"), blush: g("blush") }, m = mouthAt(lips, t);
   const bt = (t + seed * 1.7) % 3.7, blink = bt < 0.16 ? Math.sin((bt / 0.16) * Math.PI) : 0, lid = clamp(f.lid + blink * 1.1, -0.2, 1), T = turn + noise(t * 0.5, seed) * 0.06;
   const jaw = m.o * 0.42, fx = T * 34, e = (S: number) => ({ x: S * 50 + fx, k: 1 - Math.max(0, T * S) * 0.22 }), dart: P = [noise(Math.floor(t * 1.3), seed) * 3 + T * 7 + look[0] * 10, noise(Math.floor(t * 1.1), seed + 5) * 2 + look[1] * 9];
-  const w = D.jaw, line = ink ? BLK : "#4A2633", browC = tone(L, mix(D.hair, "#2A1822", 0.3)), skin = tone(L, D.skin);
+  const w = D.jaw, line = ink ? BLK : L === "toon" ? PLUM : "#4A2633", browC = tone(L, mix(D.hair, "#2A1822", 0.3)), skin = tone(L, D.skin);
   const face = `M0 -176C78 -176 114 -122 112 -50C111 0 ${w + 2} 34 ${w * 0.78} ${72 + jaw * 0.7}C${w * 0.5} ${102 + jaw + D.chin} ${w * 0.24} ${112 + jaw + D.chin} 0 ${112 + jaw + D.chin}C${-w * 0.24} ${112 + jaw + D.chin} ${-w * 0.5} ${102 + jaw + D.chin} ${-w * 0.78} ${72 + jaw * 0.7}C${-w - 2} 34 -111 0 -112 -50C-114 -122 -78 -176 0 -176Z`;
   return <g>
     <HairPiece D={D} t={t} back fx={fx} />
@@ -167,6 +177,7 @@ export type Outfit = { top: string; sleeve?: string; kind: "rain" | "polo" | "su
 export const FIT: Record<Name, Outfit> = {
   FINN: { top: "#F0B429", kind: "rain", pants: "#3D4E7A" }, MIA: { top: "#C65BA0", kind: "sweater", pants: "#5B4A8C" }, CHASE: { top: "#4B3A78", kind: "puffer", sleeve: "#D9D4E8", pants: "#2E2A3E" }, MDAD: { top: "#27506B", kind: "suit", pants: "#27506B" }, TOBY: { top: "#5FB4D9", kind: "tee", bare: true, pants: "#3D4E7A" },
   ELI: { top: "#D9573F", kind: "apron", sleeve: "#F4ECDD", bare: true, pants: "#3A3F55" }, ZOE: { top: "#7FB28A", kind: "sweater", pants: "#4F6A94" }, GRANT: { top: "#2F3E63", kind: "blazer", pants: "#B7A78C" }, CLERK: { top: "#8E5A78", kind: "blazer", pants: "#4B3A4E" },
+  OTIS: { top: "#2FA79B", kind: "hoodie", pants: "#3A2F5C" }, LUNA: { top: "#FFB43A", kind: "sweater", pants: "#5A3F8C" }, DREW: { top: "#E23B5A", kind: "blazer", pants: "#3A2F5C" }, HOST: { top: "#6B3FC4", kind: "suit", pants: "#6B3FC4" }, BOSS: { top: "#2D4A8C", kind: "blazer", pants: "#2D4A8C" },
   JAY: { top: "#6F6B78", kind: "hoodie", pants: "#2C2A33" }, RUBY: { top: "#F1EEF2", kind: "sweater", pants: "#55515C" }, KYLE: { top: "#2A2730", kind: "polo", bare: true, pants: "#8B8892" }, MAYOR: { top: "#3B3842", kind: "suit", pants: "#3B3842" },
 };
 export type PersonProps = { who: Name; t: number; x: number; y: number; s?: number; mood: Keyed<Mood>; turn?: number; lips?: Lips; L?: Keyed<HandAt>; R?: Keyed<HandAt>; lean?: number; look?: P; legs?: "stand" | "run"; fit?: Partial<Outfit>; soot?: boolean; burn?: boolean; hold?: React.ReactNode; over?: React.ReactNode; flip?: boolean; bounce?: number };
@@ -201,7 +212,7 @@ export const Person: React.FC<PersonProps> = ({ who, t, x, y, s = 1, mood, turn 
 // ---------- stage ----------
 export const Paper12 = (t: number, L: Look) => (L === "paper" ? Math.floor(t * 15) / 15 : t); // stop motion: figures move on twos
 export const Shot: React.FC<{ t: number; a: number; b: number; from?: [number, number, number]; to?: [number, number, number]; back: React.ReactNode; children: React.ReactNode; front?: React.ReactNode; blur?: number; jolt?: number }> = ({ t, a, b, from = [540, 960, 1], to = [540, 940, 1.06], back, children, front, blur, jolt }) => {
-  const L = useLook(), k = ease(t, a - 0.6, b + 0.6), j = jolt === undefined || t < jolt ? 0 : Math.exp(-(t - jolt) * 9) * Math.sin((t - jolt) * 50) * 22, [x, y, z] = [0, 1, 2].map((i) => lerp(from[i], to[i], k)), hx = noise(t * 0.5, 1) * 4 + j, hy = noise(t * 0.45, 2) * 5 + j * 0.6, bl = blur ?? (L === "soft" ? 8 : L === "paper" ? 0 : 3);
+  const L = useLook(), k = ease(t, a - 0.6, b + 0.6), j = jolt === undefined || t < jolt ? 0 : Math.exp(-(t - jolt) * 9) * Math.sin((t - jolt) * 50) * 22, [x, y, z] = [0, 1, 2].map((i) => lerp(from[i], to[i], k)), hx = noise(t * 0.5, 1) * 4 + j, hy = noise(t * 0.45, 2) * 5 + j * 0.6, bl = blur ?? (L === "soft" ? 8 : L === "paper" ? 0 : L === "toon" ? 4 : 3);
   const P = (d: number, c: React.ReactNode, q = 0) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", filter: q ? `blur(${q}px)` : undefined, transform: q ? "scale(1.03)" : undefined }}><g transform={`translate(540 960) scale(${1 + (z - 1) * d}) translate(${-540 - (x - 540 + hx) * d} ${-960 - (y - 960 + hy) * d})`}>{c}</g></svg>;
   return <AbsoluteFill style={{ overflow: "hidden", background: L === "ink" ? "#FFF" : "#C9B8B0" }}>{P(0.45, back, bl)}{P(1, children)}{front && P(1.3, front)}
     {L === "soft" && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 40% 30%, rgba(255,226,180,0.20), transparent 55%), radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(60,28,60,0.34) 105%)" }} />}
@@ -214,17 +225,17 @@ type Line = { start: number; end: number; text: string; who: string; id: string 
 export const Captions: React.FC<{ t: number; lines: Line[]; from?: number }> = ({ t, lines, from = 0 }) => { // plain, 2-4 words; hidden while the opening title is up
   const L = useLook(), l = [...lines].reverse().find((q) => t >= q.start && t < q.end + 0.12); if (!l || t < from) return null;
   const gs = captionGroups(l as any), g = [...gs].reverse().find((q: any) => t >= q[0].a - 1e-6) ?? gs[0]; if (!g) return null;
-  const k = easeOut(t, Math.max(from, g[0].a) - 0.04, Math.max(from, g[0].a) + 0.12), txt = g.map((q: any) => q.w).join(" "), box: React.CSSProperties = L === "paper" ? { background: "#FFF8EA", color: "#2B1B3A", padding: "12px 30px 16px", boxShadow: "6px 9px 0 rgba(43,27,58,0.28)", transform: "rotate(-1.2deg)" } : L === "ink" ? { background: "#FFF", color: BLK, padding: "8px 28px 14px", border: `8px solid ${BLK}` } : { color: "#FFF9F0", background: "rgba(62,30,56,0.66)", borderRadius: 30, padding: "8px 32px 16px" };
+  const k = easeOut(t, Math.max(from, g[0].a) - 0.04, Math.max(from, g[0].a) + 0.12), txt = g.map((q: any) => q.w).join(" "), box: React.CSSProperties = L === "paper" ? { background: "#FFF8EA", color: "#2B1B3A", padding: "12px 30px 16px", boxShadow: "6px 9px 0 rgba(43,27,58,0.28)", transform: "rotate(-1.2deg)" } : L === "ink" ? { background: "#FFF", color: BLK, padding: "8px 28px 14px", border: `8px solid ${BLK}` } : L === "toon" ? { background: PLUM, color: "#FFFFFF", padding: "10px 32px 16px", borderRadius: 18, border: "6px solid #FFFFFF" } : { color: "#FFF9F0", background: "rgba(62,30,56,0.66)", borderRadius: 30, padding: "8px 32px 16px" };
   return <div style={{ position: "absolute", left: 60, right: 60, top: 1450, height: 170, display: "flex", alignItems: "center", justifyContent: "center", opacity: clamp(k * 2), transform: `translateY(${(1 - k) * 12}px)` }}><div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 72, lineHeight: 1.08, letterSpacing: -1, textAlign: "center", maxWidth: 900, ...box }}>{txt}</div></div>;
 };
 export const Title: React.FC<{ t: number; until: number; a: string; b: string; c: string; y?: number }> = ({ t, until, a, b, c, y = 150 }) => { // the promise, readable on frame 1
   const L = useLook(), out = ease(t, until - 0.2, until); if (t > until) return null;
-  const row = (s: string, bg: string, fg: string, size: number, r: number) => <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 1.02, letterSpacing: -2, color: fg, background: bg, padding: "10px 32px 16px", transform: `rotate(${r}deg)`, whiteSpace: "nowrap", borderRadius: L === "soft" ? 26 : 0, border: L === "ink" ? `8px solid ${BLK}` : undefined, boxShadow: L === "paper" ? "7px 11px 0 rgba(43,27,58,0.3)" : L === "soft" ? "0 12px 34px rgba(60,28,60,0.28)" : undefined }}>{s}</div>;
-  return <div style={{ position: "absolute", left: 0, right: 0, top: y, display: "flex", flexDirection: "column", alignItems: "center", gap: 14, opacity: 1 - out, transform: `translateY(${-out * 60}px)` }}>{row(a, "#FFFAF0", "#2B1B3A", 82, L === "soft" ? 0 : -1.5)}{row(b, c, L === "ink" ? BLK : "#FFFFFF", 98, L === "soft" ? 0 : 1)}</div>;
+  const row = (s: string, bg: string, fg: string, size: number, r: number) => <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 1.02, letterSpacing: -2, color: fg, background: bg, padding: "10px 32px 16px", transform: `rotate(${r}deg)`, whiteSpace: "nowrap", borderRadius: L === "soft" ? 26 : L === "toon" ? 18 : 0, border: L === "ink" ? `8px solid ${BLK}` : L === "toon" ? `9px solid ${PLUM}` : undefined, boxShadow: L === "paper" ? "7px 11px 0 rgba(43,27,58,0.3)" : L === "soft" ? "0 12px 34px rgba(60,28,60,0.28)" : undefined }}>{s}</div>;
+  return <div style={{ position: "absolute", left: 0, right: 0, top: y, display: "flex", flexDirection: "column", alignItems: "center", gap: 14, opacity: 1 - out, transform: `translateY(${-out * 60}px)` }}>{row(a, "#FFFAF0", "#2B1B3A", 82, L === "soft" ? 0 : -1.5)}{row(b, c, L === "ink" ? BLK : "#FFFFFF", L === "toon" ? 88 : 98, L === "soft" ? 0 : 1)}</div>;
 };
-export const Tag: React.FC<{ t: number; at: number; until: number; x: number; y: number; text: string; c: string }> = ({ t, at, until, x, y, text, c }) => { if (t < at || t > until) return null; const L = useLook(), k = spring(t, at, 0.35) * (1 - ease(t, until - 0.15, until)); return <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) scale(${k}) rotate(-2deg)`, fontFamily: FONT, fontWeight: 900, fontSize: 64, letterSpacing: -1, color: "#FFF", background: tone(L, c), padding: "4px 26px 10px", borderRadius: L === "soft" ? 22 : 0, border: L === "ink" ? `7px solid ${BLK}` : L === "paper" ? "7px solid #FFF8EA" : undefined }}>{text}</div>; };
+export const Tag: React.FC<{ t: number; at: number; until: number; x: number; y: number; text: string; c: string }> = ({ t, at, until, x, y, text, c }) => { if (t < at || t > until) return null; const L = useLook(), k = spring(t, at, 0.35) * (1 - ease(t, until - 0.15, until)); return <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) scale(${k}) rotate(-2deg)`, fontFamily: FONT, fontWeight: 900, fontSize: 64, letterSpacing: -1, color: "#FFF", background: tone(L, c), padding: "4px 26px 10px", borderRadius: L === "soft" ? 22 : 0, border: L === "ink" ? `7px solid ${BLK}` : L === "paper" ? "7px solid #FFF8EA" : L === "toon" ? `7px solid ${PLUM}` : undefined }}>{text}</div>; };
 export const Vote: React.FC<{ t: number; at: number; b2: number; a: [string, string]; b: [string, string]; ca: string; cb: string; follow: string; fat: number }> = ({ t, at, b2, a, b, ca, cb, follow, fat }) => {
-  const L = useLook(), card = (T: [string, string], l: string, c: string, x: number, st: number, r: number) => { const k = spring(t, st, 0.45); return t < st ? null : <div key={l} style={{ position: "absolute", left: x, top: 210, width: 468, height: 330, transform: `scale(${k}) rotate(${r + noise(t * 0.7, x) * 0.7}deg)`, background: c, borderRadius: L === "soft" ? 40 : L === "ink" ? 0 : 8, border: L === "ink" ? `10px solid ${BLK}` : L === "paper" ? "10px solid #FFF8EA" : undefined, boxShadow: L === "paper" ? "9px 13px 0 rgba(43,27,58,0.3)" : L === "soft" ? "0 16px 40px rgba(50,20,50,0.35)" : undefined, boxSizing: "border-box", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", color: L === "ink" && c === "#FFFFFF" ? BLK : "#FFF", fontFamily: FONT, textAlign: "center", gap: 6 }}><div style={{ fontWeight: 900, fontSize: 92, lineHeight: 0.9 }}>{l}</div><div style={{ fontWeight: 900, fontSize: 58, lineHeight: 1, letterSpacing: -1.5, padding: "0 14px" }}>{T[0]}</div><div style={{ fontWeight: 700, fontSize: 38, opacity: 0.92 }}>{T[1]}</div></div>; };
+  const L = useLook(), card = (T: [string, string], l: string, c: string, x: number, st: number, r: number) => { const k = spring(t, st, 0.45); return t < st ? null : <div key={l} style={{ position: "absolute", left: x, top: 210, width: 468, height: 330, transform: `scale(${k}) rotate(${r + noise(t * 0.7, x) * 0.7}deg)`, background: c, borderRadius: L === "soft" ? 40 : L === "toon" ? 28 : L === "ink" ? 0 : 8, border: L === "ink" ? `10px solid ${BLK}` : L === "toon" ? `11px solid ${PLUM}` : L === "paper" ? "10px solid #FFF8EA" : undefined, boxShadow: L === "paper" ? "9px 13px 0 rgba(43,27,58,0.3)" : L === "soft" ? "0 16px 40px rgba(50,20,50,0.35)" : undefined, boxSizing: "border-box", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", color: L === "ink" && c === "#FFFFFF" ? BLK : "#FFF", fontFamily: FONT, textAlign: "center", gap: 6 }}><div style={{ fontWeight: 900, fontSize: 92, lineHeight: 0.9 }}>{l}</div><div style={{ fontWeight: 900, fontSize: 58, lineHeight: 1, letterSpacing: -1.5, padding: "0 14px" }}>{T[0]}</div><div style={{ fontWeight: 700, fontSize: 38, opacity: 0.92 }}>{T[1]}</div></div>; };
   const k = easeOut(t, fat, fat + 0.3);
-  return <>{card(a, "A", ca, 50, at, -1.6)}{card(b, "B", cb, 562, b2, 1.6)}{t > fat && <div style={{ position: "absolute", left: 0, right: 0, top: 575, textAlign: "center", opacity: k }}><span style={{ fontFamily: FONT, fontWeight: 800, fontSize: 48, color: "#2B1B3A", background: "#FFFAF0", padding: "10px 30px 14px", borderRadius: L === "ink" ? 0 : 40, border: L === "ink" ? `6px solid ${BLK}` : undefined }}>{follow}</span></div>}</>;
+  return <>{card(a, "A", ca, 50, at, -1.6)}{card(b, "B", cb, 562, b2, 1.6)}{t > fat && <div style={{ position: "absolute", left: 0, right: 0, top: 575, textAlign: "center", opacity: k }}><span style={{ fontFamily: FONT, fontWeight: 800, fontSize: 48, color: "#2B1B3A", background: "#FFFAF0", padding: "10px 30px 14px", borderRadius: L === "ink" ? 0 : 40, border: L === "ink" ? `6px solid ${BLK}` : L === "toon" ? `6px solid ${PLUM}` : undefined }}>{follow}</span></div>}</>;
 };

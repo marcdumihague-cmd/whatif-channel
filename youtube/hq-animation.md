@@ -162,22 +162,27 @@ a crowd) with `Bench`, `Chat` (a phone full screen: bubbles, a message typing it
 **Order that worked** (idea to finished stills in under an hour): script with an `id` per line -> start the voices in the background -> cast
 sheet -> sets on one test sheet -> all shots in one go -> stills every 0.8 s -> one list of fixes -> only the changed stills again.
 
-## One rig, three looks (`video/src/rig/kit.tsx`, 2026-12-27, misterwhatif: `dog1`, `scholar1`, `fire1`)
+## One rig, four looks (`video/src/rig/kit.tsx`, 2026-12-27, misterwhatif: `dog1`, `scholar1`, `fire1`, `quiz1`)
 
-One character rig that draws the same person in three ways. Wrap the film in `<LookCtx.Provider value="paper" | "soft" | "ink">`:
+One character rig that draws the same person in four ways. Wrap the film in `<LookCtx.Provider value="paper" | "soft" | "ink" | "toon">`:
 
 | Look | What it does | Used in |
 |---|---|---|
 | `paper` | cut-out layers: cream edge and hard shadow on every shape; figures move at 15 fps (`Paper12`) like stop motion | `video/src/nd/` (dog1) |
 | `soft` | the soft kit's matte volumes, blurred rooms, light captions | `video/src/gs/` (scholar1) |
 | `ink` | black outline, 6 greys, halftone dots; only the four `FIRE` colours stay | `video/src/fr/` (fire1) |
+| `toon` | TV cartoon: thick plum outline, flat bright colour, one hard shadow, dark caption plate | `video/src/qz/` (quiz1) |
 
-- **New character = one line** in `CAST` (skin, hair colour, eye colour, jaw, one of 13 `style` haircuts, glasses, lashes) and one in `FIT` (clothes: rain
+- **New character = one line** in `CAST` (skin, hair colour, eye colour, jaw, one of 16 `style` haircuts, glasses, lashes) and one in `FIT` (clothes: rain
   coat, polo, suit, tee, apron, sweater, hoodie, puffer, blazer). Cast there now is misterwhatif's: add your own names, don't borrow.
 - **`Person`**: neck at (x, y); `L`/`R` hands are `[x, y, turn, "fist" | "open" | "point" | "thumb"]` or a list of `[time, hand]`; `hold` draws behind the arms,
   `over` in front (a dog, a tray, a letter); `legs="run"`, `soot`, `burn`, `bounce`, `mood` (15 faces, can change mid-shot).
 - **Text**: `Title` (2 lines, readable on frame 1; captions wait until it leaves), `Captions`, `Tag` (a name, once per person), `Vote` (two cards + the follow line under them).
 - Look for a new story: make the sets with `Vol` and `rr`/`el`, about 15 lines each, and every look draws them right.
+- **A new look costs about ten lines** in the kit (`Vol`, `limb`, the head line colour, the four text boxes) and the whole film follows: quiz1 went from idea to
+  finished stills while its voices were recording. Reach for a new look before a new kit.
+- A long white or grey bob reads as a hood on a flat outline look: give older women a bun.
+- Anything with a name on it (desk, sign, badge) sits below 1590 px or above 1450 px, or the caption covers it.
 - `nd/dog.tsx` has a dog (sitting, held, running; happy, growling, sad, alert).
 
 ## Three looks, one film file (`video/src/nk/`, 2026-12-28, lockedin: `lift`, `auction`, `party`)
@@ -282,3 +287,4 @@ Agents only when the user asks for them.
 - 2026-12-27 (misterwhatif, evening): texts1 re-synced (mouth score 0.15 -> 0.64) and calmed down after the user's verdict; blur edge fix.
 - 2026-12-27 (misterwhatif, night): one rig with three looks (`video/src/rig/`), six new mistakes to skip.
 - 2026-12-28 (lockedin, `lift`, `auction`, `party`): own kit `nk` with three looks and a shared film shell; its mistakes are in that section.
+- 2026-12-27 (misterwhatif, late night): fourth look `toon`, what a new look costs, two more mistakes (hood hair, captions over name plates).
