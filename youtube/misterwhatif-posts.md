@@ -72,3 +72,5 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-26 | locker1 stats @1 h | 179 views / 127 reach / 9.3 s of 23.2 s (40%) / 1 like / 0 saves / 0 shares / 0 viewer comments; vote B 1 like. Slow start (tip1 1,684, crane1 955 at 1 h; tip1 also had a slow first 30 min). |
 | 2026-12-26 | locker1 stats @3 h | 187 views (+8 since 1 h: flat) / 149 reach / 10.5 s of 23.2 s (45%) / 1 like / 0 saves / 0 shares / 0 viewer comments; vote B 1 like; followers 38. Lowest Part 1 yet (crane1 1,763, tip3 430 at 3 h). |
 | 2026-12-27 | locker1 stats @24 h (verdict) | 218 views / 172 reach / 10.3 s of 23.2 s (45%) / 1 like / 0 saves / 0 shares / 0 viewer comments; vote B 1 like; followers 38. DROPPED (far below ~2,000). Next Part 1: 40-50 s, 15+ lines, 3 escalations. |
+| 2026-12-27 | app1 | 18121567421617111 | https://www.instagram.com/reel/Dhc-h0wBpcB/ |
+| 2026-12-27 | app1 vote comments | A 18113123579361618 sue him, B 18155245438543816 build a better one (media 18121567421617111). |
