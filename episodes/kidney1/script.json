@@ -1,0 +1,96 @@
+{
+ "title": "I Secretly Gave My Crush's Dad My Kidney (Part 1)",
+ "series": "heart",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "IVY": "lily",
+  "DAD": "older",
+  "BRETT": "kai"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "scar",
+   "scene": "surgery",
+   "who": "NARRATOR",
+   "text": "This morning, you gave your kidney to a man who hates you.",
+   "hit": true
+  },
+  {
+   "id": "why",
+   "scene": "surgery",
+   "who": "NARRATOR",
+   "text": "He's your crush's dad. He had 3 days to live. You were the only match."
+  },
+  {
+   "id": "sign",
+   "scene": "desk",
+   "who": "YOU",
+   "text": "Please don't tell them it was me."
+  },
+  {
+   "id": "wake",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "I'm alive! Who did this? I'll give him everything I have."
+  },
+  {
+   "id": "brett",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "And Brett lifts his shirt. There's a bandage.",
+   "hit": true
+  },
+  {
+   "id": "lie",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "It was me, sir. Anything for Ivy."
+  },
+  {
+   "id": "fake",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "It's fake. There's nothing under it.",
+   "hit": true
+  },
+  {
+   "id": "truck",
+   "scene": "lot",
+   "who": "DAD",
+   "text": "The truck is yours, son. And the 500,000 dollars I saved for Ivy's wedding."
+  },
+  {
+   "id": "fall",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "You can barely stand. And her dad looks right at you."
+  },
+  {
+   "id": "lazy",
+   "scene": "lot",
+   "who": "DAD",
+   "text": "Look at this loser. Can't even stand up straight. Brett gave a kidney. What did you ever give?",
+   "hit": true
+  },
+  {
+   "id": "ivy",
+   "scene": "lot",
+   "who": "IVY",
+   "text": "Wait. Why are you bleeding?",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "Lift your shirt in front of everyone? Or rip off Brett's bandage? A or B?"
+  }
+ ]
+}

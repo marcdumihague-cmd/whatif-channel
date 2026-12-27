@@ -1,0 +1,108 @@
+{
+ "title": "I Secretly Paid for My Crush's Dad's Surgery (Part 1, HQ animation)",
+ "series": "heart",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "IVY": "lily",
+  "DAD": "older",
+  "BRETT": "kai"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "dying",
+   "scene": "rush",
+   "who": "NARRATOR",
+   "text": "Your crush's dad is dying. The surgery costs 200,000 dollars.",
+   "hit": true
+  },
+  {
+   "id": "paid",
+   "scene": "pay",
+   "who": "NARRATOR",
+   "text": "You pay it. In secret.",
+   "hit": true
+  },
+  {
+   "id": "insult",
+   "scene": "hosp",
+   "who": "DAD",
+   "text": "Look at you. No money. No future. My daughter is not dating trash like you.",
+   "hit": true
+  },
+  {
+   "id": "app",
+   "scene": "app",
+   "who": "NARRATOR",
+   "text": "At 15, you sold an app for 3 million dollars. Nobody knows. Not even her."
+  },
+  {
+   "id": "marry",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "Somebody paid for Dad's surgery. If I ever find him, I'm marrying him."
+  },
+  {
+   "id": "enter",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "And that's when Brett shows up."
+  },
+  {
+   "id": "lie",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "Yeah, that was me. I paid.",
+   "hit": true
+  },
+  {
+   "id": "hug",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "You're the reason I'm alive, son."
+  },
+  {
+   "id": "nocheck",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Brett never paid a cent. But you signed it anonymous. So nobody knows it was you."
+  },
+  {
+   "id": "prom",
+   "scene": "prom",
+   "who": "DAD",
+   "text": "Brett is taking you to prom. That boy deserves it."
+  },
+  {
+   "id": "hero",
+   "scene": "prom",
+   "who": "IVY",
+   "text": "I'm sorry. He saved my dad's life."
+  },
+  {
+   "id": "call",
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "That night, the hospital calls. There's a second payment. 100,000 dollars, by Friday."
+  },
+  {
+   "id": "pay",
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "If you pay, Brett looks like a hero twice. And he gets Ivy.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "So, do you expose Brett in front of everyone? Or tell only Ivy? A or B?"
+  }
+ ]
+}

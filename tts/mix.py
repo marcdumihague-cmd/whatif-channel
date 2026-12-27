@@ -129,11 +129,11 @@ def hype_kit():  # swoosh on every scene change; riser into and impact on every 
 
 # ---------- upbeat bed (user 2026-12-03: the slow pad made videos "sleepy"): 116 bpm, four-on-the-floor kick,
 # bouncing bass, plucked major-key chord stabs on the off-beats, a soft clap on 2 and 4. All low-passed (no highs).
-def beat(total, bpm=116):
+def beat(total, bpm=116, prog=None):
     from scipy.signal import butter, sosfilt
     out = np.zeros(total, dtype=np.float32)
     b = 60 / bpm
-    prog = [[261.63, 329.63, 392.0], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63]]  # C G Am F
+    prog = prog or [[261.63, 329.63, 392.0], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63]]  # C G Am F
     def put(clip, at):
         i = int(at * SR)
         if i < total:
@@ -726,12 +726,34 @@ elif name == "fake":  # cues mirror video/src/fk/Short.tsx; earshot foley, soft 
     for k in range(6):
         place(sfx, beat_, S(13) + k * 0.7, 0.3)  # a heartbeat under the last scene
     quiets = [(S(15) - 0.2, E(15) + 0.4)]
+elif name == "hearthq":  # cues mirror video/src/hq/Film.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    for k in range(10): place(sfx, beat_, k * 0.42, 0.35)  # her dad's heart, racing on the gurney
+    place(sfx, impact(), F("paid", 0.5), 0.3)  # the PAY button
+    place(sfx, es("door/opening"), S(I["enter"]) - 0.2, 0.2)  # Brett walks in
+    place(sfx, es("phone/vibrate"), S(I["call"]) - 0.1, 0.35)
+    for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(0.0, E(I["dying"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name == "kidney1":  # cues mirror video/src/kd/Film.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    for k in range(5): place(sfx, beat_, F("why", 0.35) + k * 0.6, 0.35)  # 3 days left
+    place(sfx, impact(), F("scar", 0.42), 0.25)  # his panel lands
+    place(sfx, es("car_engine/start"), S(I["truck"]) - 0.1, 0.18)
+    for k in range(4): place(sfx, beat_, S(I["ivy"]) + k * 0.6, 0.35)  # the blood spreads
+    for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(S(I["ivy"]) - 0.2, E(I["ivy"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
 sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
-music = beat(n)
+BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [164.81, 196.0, 246.94]]),  # Am F Dm Em
+        "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]])}  # Em C G D: each version its own bed
+music = beat(n, *BEDS.get(name, ()))
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)
 for l in L:

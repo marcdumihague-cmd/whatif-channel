@@ -6,7 +6,7 @@ import { renderStill, selectComposition } from "@remotion/renderer";
 import path from "node:path";
 
 const [id, every = "3", out = "out/sheet", from = "0", to = "1e9"] = process.argv.slice(2);
-const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
+const serveUrl = await bundle({ entryPoint: path.resolve(process.env.ENTRY ?? "src/index.ts") });
 const browserExecutable = process.env.REMOTION_CHROME;
 const comp = await selectComposition({ serveUrl, id, browserExecutable });
 const end = Math.min(comp.durationInFrames - 1, Math.round(Number(to) * comp.fps));
