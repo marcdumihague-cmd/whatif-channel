@@ -147,7 +147,8 @@ def voice(line: dict) -> np.ndarray:
     for attempt in range(3):
         torch.manual_seed(attempt)
         lang = line.get("lang", "English")
-        wavs, sr = tts.generate_voice_clone(text=line.get("say", line["text"]), language=lang, voice_clone_prompt=prompts[voice_of(line["who"])])
+        wavs, sr = tts.generate_voice_clone(text=line.get("say", line["text"]), language=lang, voice_clone_prompt=prompts[voice_of(line["who"])],
+                                             max_new_tokens=400)  # ~32 s of audio: a runaway take (default 2048) blocked the queue for 25 minutes
         assert sr == SR, sr
         audio = np.asarray(wavs[0], dtype=np.float32)
         if lang != "English":  # the Whisper check is English-only

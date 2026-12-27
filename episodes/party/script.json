@@ -68,7 +68,8 @@
    "id": "views",
    "scene": "live",
    "who": "NARRATOR",
-   "text": "12 people watching. Then 900. Then 40,000."
+   "text": "12 people watching. Then 900. Then 40,000.",
+   "say": "Twelve people watching. Then nine hundred. Then forty thousand."
   },
   {
    "id": "candle",
