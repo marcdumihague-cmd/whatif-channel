@@ -17,7 +17,7 @@ const s = (id: string) => li(id).start, e = (id: string) => li(id).end, f = (id:
 const pre = (id: string) => { const i = L.indexOf(li(id)); return i ? (L[i - 1].end + L[i].start) / 2 : 0; }; // the cut before a line
 const say = (t: number, who: string) => {
   const on = L.some((l) => l.who === who && t >= l.start && t <= l.end), k = Math.round(t * 30);
-  return on ? { talk: true, lip: lips.shape[k] ? { o: Number(lips.open[k]) / 9, v: lips.shape[k] } : undefined } : { talk: false };
+  return on ? { talk: true, lip: { o: Number(lips.amt[k] ?? 0) / 9, v: lips.vis[k] ?? "X" } } : { talk: false };
 };
 const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
 export const duration = e("vote") + 0.55; // no dead tail after "A or B?"

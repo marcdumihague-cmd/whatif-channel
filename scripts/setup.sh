@@ -8,7 +8,7 @@ export PATH="$HOME/.local/bin:$PATH"
 
 # Voices (Qwen3-TTS) + pronunciation check (faster-whisper). Qwen needs Python 3.12.
 [ -d .venv-qwen ] || uv venv -q -p 3.12 .venv-qwen
-VIRTUAL_ENV=.venv-qwen uv pip install -q qwen-tts faster-whisper
+VIRTUAL_ENV=.venv-qwen uv pip install -q qwen-tts faster-whisper num2words
 # earshot: sound effects rendered by code (MIT). Pinned to the commit we reviewed; its numpy/scipy/numba are already here.
 VIRTUAL_ENV=.venv-qwen uv pip install -q --no-deps "earshot @ git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"
 export PATH="$HOME/.local/bin:$PATH"
@@ -23,7 +23,7 @@ if ! command -v whisper-cli >/dev/null; then
 fi
 [ -f "$HOME/.cache/eyes/models/ggml-base.en.bin" ] || eyes setup --download-model base.en >/dev/null
 # Download the voice model ahead of the first episode (about 4 GB).
-.venv-qwen/bin/python -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-Base'); d('Systran/faster-whisper-base.en')"
+.venv-qwen/bin/python -c "from huggingface_hub import snapshot_download as d; d('facebook/wav2vec2-base-960h', allow_patterns=['*.json', '*.txt', 'model.safetensors']); d('Qwen/Qwen3-TTS-12Hz-1.7B-Base'); d('Systran/faster-whisper-base.en')"
 
 # Acted takes (optional, tts/act.py): the VoiceDesign model, and a second venv for the speaker-similarity check.
 .venv-qwen/bin/python -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign')"
