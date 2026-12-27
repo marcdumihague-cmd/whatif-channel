@@ -797,7 +797,7 @@ elif name in ("dog1", "scholar1", "fire1"):  # night work 2026-12-27; cues mirro
         place(sfx, thump(), S(I["match"]) + 0.65, 0.35); place(sfx, thump(), F("match", 0.62) + 0.35, 0.35); place(sfx, thump(), S(I["under"]) + 0.3, 0.45)
         quiets += [(S(I["office"]) - 0.1, E(I["office"])), (S(I["under"]) - 0.1, E(I["under"]))]
     else:
-        bed(0, F("cat", 0.42), 0.17); bed(S(I["knows"]), F("knows", 0.6), 0.17)
+        bed(0, F("cat", 0.36), 0.17); bed(S(I["knows"]), F("knows", 0.6), 0.17)
         for k in range(6): place(sfx, thump(), F("lying", 0.2) + k * 0.28, 0.26)
         place(sfx, whoosh(0.7), F("lying", 0.2), 0.3); place(sfx, thump(), F("lighter", 0.5) + 0.1, 0.4)
         for k in range(4): place(sfx, beat_, S(I["threat"]) + k * 0.7, 0.3)
