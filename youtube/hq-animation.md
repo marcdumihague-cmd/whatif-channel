@@ -200,9 +200,10 @@ lockedin's own kit and cast. Not proven on views yet.
   voice take never breaks a cut. It throws if two beats are in the wrong order.
 - **Captions and cuts on the real words: `tts/wordtimes.py <name>`** (last step of `scripts/voice-chain.sh`) stores when every word is really said (`at` in
   `timeline.json`). Timed by letters, captions were up to 0.6 s off (digits, pauses). In `nk`, `w("id", 5)` = the moment word 5 is said: use it for cuts,
-  gestures and sound cues instead of guessing `f("id", 0.6)`. `captionGroups` in `hq/fx.tsx` still times by letters; copy `groups()` from `nk/film.tsx`.
+  gestures and sound cues instead of guessing `f("id", 0.6)`.
   Since 2026-12-27 (late) the shared `captionGroups` in `hq/fx.tsx` uses `at` by itself: no film needs its own mapping, just run `wordtimes.py` and re-render.
   It also corrects Whisper, which often starts the first word after a pause inside the pause (up to 0.8 s early): the voice's own loudness decides.
+  gestures and sound cues instead of guessing `f("id", 0.6)`.(`sf/film.tsx` has it too since 2026-12-28; it changes captions only, so check cuts made with `f()` against the printed word times).
 - The payoff picture needs at least ~0.8 s: start it on the word ("It's cancelled" = the door), never in the gap after the line.
 - `Shot` moves the camera from `from=[x, y, zoom]` to `to`, blurs `back` and keeps the children sharp. `Person` neck at (x, y); hands
   `[x, y, turn, "fist" | "open" | "point" | "hold"]` relative to the neck; hands hanging down = `[±186, 578]` (less than that bends the elbows out).
