@@ -143,6 +143,8 @@ working, just start a new series. The moment an account reaches 200 followers, p
 too few. Post 3-5 trials a day, each a DIFFERENT video (the day's part + new Part 1 premises / other stories). Not hook-card
 copies of the same video: tested 2026-12-19 (ghost), Instagram never pushed them (9 and 52 views vs 76K for the original).
 Compare them at 2-3 h and log what won. Quality gate still applies to every one.
+**Trials must be pretty different from each other (user, 2026-12-27):** Instagram blocked a trial for looking like one already
+posted (5 views). Never post variants of one video: each trial is its own story, or has all-new pictures, voice takes, words and music.
 
 **Comment replies (user rule, 2026-12-11):** every session replies to the comments on its own Instagram posts for the
 user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
