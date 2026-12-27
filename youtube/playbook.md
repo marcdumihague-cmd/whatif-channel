@@ -165,3 +165,5 @@ tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach l
 9. (2026-12-17) Niche read for titles (YouTube Shorts, this month, 156 videos): first-person titles ("My Crush…",
    "I…") median 74K vs 1.8K; one emoji helps; "Part N" in the TITLE goes with low medians (keep it in the video,
    test dropping it from YouTube titles); on YouTube the crush hits run 96-140 s.
+
+- **End options that get comments (ghost, 2026-12-27):** A = expose/punish the villain who wronged you (2-3 words, one hot verb: "Expose Brett"), B = the noble or secret path that keeps the story going. A one-sided vote (heart1 411:15) is GOOD for comments: viewers pile on. heart1: 303 comments in 3 h.

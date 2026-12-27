@@ -682,3 +682,11 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - 2026-12-26 (misterwhatif): the 2026-12-16 "real story, not a 30-second sketch" rule confirmed again on this account. locker1 (23 s, 9 lines) stalled at 187 views at 3 h with 45% watch, while the longer Part 1s went further: bank1 22.9 s watched → 2,136; tip1 ~21 s → 6,767; crane1 17.5 s → 1,868; locker1 10.5 s → 187. Ranked by SECONDS watched, not watch %, they come out in the same order, so a short video with a fine percentage still loses. Our mistake: I cut locker1 to 23 s on purpose as "the shortest yet". Next misterwhatif Part 1: 40-50 s, 15+ lines, 3 escalations.
 - 2026-12-26 (all channels, user rule): a long "Full Story" YouTube video is made only once a series is FINISHED, with the whole series in one video. Never a "Parts 1-4" long video: the user will upload the full one and a partial one makes no sense (the user did not post ownfull, Parts 1-4).
 - 2026-12-27 (ghost, 24 h): copying the same template on one account wears out fast. school1 (own1 shot for shot for the third time in 4 days, after vault1 and cake1) got 4,126 views and 1.4% likes, against vault1's 27.8K and 2.3% the day before, and a viewer wrote "Same story bro be original". Change the ENGINE between Part 1s (the reason you hold the secret, who the villain is), not just the setting.
+- 2026-12-27 (ghost, user insight): the END OPTIONS drive the comments. heart1 (A "expose Brett" / B "pay in secret
+  again") got 303 comments in 3 h (vault1 76 in 24 h, school1 29). Why: option A lets the viewer PUNISH a hateable liar
+  (Brett stole the credit for your good deed), so typing "A" feels like justice and costs one letter; the vote was 411
+  to 15, and that one-sided pull is the point: everyone piles on and argues with the few B's. Correction to the
+  2026-12-24 note "lopsided vote = no real dilemma": that holds for LIKES, not for comments. For every series part:
+  option A = expose/punish the villain who wronged you (short, 2-3 words, one hot verb), option B = the noble or
+  secret path that keeps the story going (and lets the villain win a bit longer, which feeds the anger). Both must
+  still lead to more parts.
