@@ -33,7 +33,7 @@ export const Stage: React.FC<{ cam: Cam; children: React.ReactNode }> = ({ cam, 
 export const Plane: React.FC<{ d?: number; blur?: number; o?: number; blend?: React.CSSProperties["mixBlendMode"]; children: React.ReactNode }> = ({ d = 1, blur = 0, o = 1, blend, children }) => {
   const c = React.useContext(CamCtx), z = 1 + (c.z - 1) * d, x = 540 + (c.x - 540) * d, y = 960 + (c.y - 960) * d;
   return (
-    <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, overflow: "hidden", opacity: o, mixBlendMode: blend, filter: blur ? `blur(${blur}px)` : undefined }}>
+    <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, overflow: "hidden", opacity: o, mixBlendMode: blend, filter: blur ? `blur(${blur}px)` : undefined, transform: blur ? "scale(1.03)" : undefined /* pushes the faded blur edge off screen */ }}>
       <g transform={`translate(540 960) rotate(${(c.r ?? 0) * d}) scale(${z}) translate(${-x} ${-y})`}>{children}</g>
     </svg>
   );

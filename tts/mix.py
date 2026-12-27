@@ -763,11 +763,11 @@ elif name == "texts1":  # cues mirror video/src/tx/Film.tsx; soft and low
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_, buzz = es("heart/beat"), es("phone/vibrate")
     place(sfx, impact(), F("offer", 0.4), 0.2)  # his face
-    place(sfx, thump(), E(I["text1"]) + 0.1, 0.4)  # send
+    place(sfx, thump(), F("text1", 0.93), 0.4)  # send
     for k in range(8): place(sfx, thump(), S(I["money"]) + k * 0.26, 0.2)  # the texts pile up
     place(sfx, impact(), F("money", 0.8), 0.22)  # for him
     place(sfx, buzz, F("phone", 0.62), 0.4)
-    place(sfx, thump(), F("bet", 0.5), 0.3); place(sfx, buzz, F("bet", 0.76), 0.2)
+    place(sfx, thump(), F("bet", 0.36), 0.3); place(sfx, buzz, F("bet", 0.76), 0.2)
     place(sfx, impact(), F("dump", 0.42), 0.2)
     for k in range(6): place(sfx, beat_, S(I["last"]) + k * 0.7, 0.32)
     for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)

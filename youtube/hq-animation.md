@@ -194,6 +194,9 @@ Agents only when the user asks for them.
 - `VoteCards`: the text now stays inside the card (it was centred 26 px too far right, so long options touched the edge).
 - This machine has 4 cores: `--concurrency` above 4 makes the render fail at once. A YouTube ending: read `getInputProps().yt` in the Film,
   render only the last chunk again with `--props='{"yt":true}'` and join it with the other three (~1.5 min).
+- **Calming a finished HQ film down took ~20 min** (texts1): `blur={5}` on every set plane behind the actors, no slammed word where the
+  caption already says it, one label at a time, the counter only while money moves. `Plane` hides the dark blur edge itself now.
+- Before calling a film finished, `git fetch` and re-read this guide: the lip-sync fix and the user's verdict landed while texts1 rendered.
 - Rows of a crowd: draw the back row first, or each row hides the one in front.
 - Captions are about 500 px wide in the middle of a panel: in a small panel, put a single face to one SIDE (aim the camera ~170 px past the
   person) or the caption covers the expression that sells the joke.
@@ -207,7 +210,8 @@ Agents only when the user asks for them.
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
 - 2026-12-27 (misterwhatif, `texts1`): own cast, how to add a cast in ~10 min, new sets (school, bedroom, stadium, phone chat), framing rules
   for titles, slams and the money counter, frozen-phone fix, caption gap fix.
-- 2026-12-27 (lockedin, `letters`): own cast incl. a dress, six sets, `lipAt()` mouth fix (texts1 still has the bug; hearthq and kidney1 fixed in code),
+- 2026-12-27 (lockedin, `letters`): own cast incl. a dress, six sets, `lipAt()` mouth fix (texts1, hearthq and kidney1 fixed too),
   `max_pause`. eyes reads 45 cuts/min on this style because transitions, impact frames and cards count as cuts; aim for longer shots next time.
 - Person ids are shared by all channels: prefix yours if the name is taken (`LNORA`), and pull before adding a cast.
 - 2026-12-27 (evening): user feedback on the look; soft style, "Easy to follow" rules, real lip-sync, first numbers.
+- 2026-12-27 (misterwhatif, evening): texts1 re-synced (mouth score 0.15 -> 0.64) and calmed down after the user's verdict; blur edge fix.
