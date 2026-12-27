@@ -34,3 +34,4 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - kidney1: 225,220 views, 4.4% likes/reach, 1,112 comments at 8 h: make Part 2?
 - misterwhatif's fire1 is nearly the same story as medal1: don't let both go out the same days.
 - Never render while voice.py runs (out of memory).
+- **User, 22:45 Spain time:** make all videos, post none yet. Ghost then runs trial reels for ALL 11 (5 ghost, 3 lockedin standalones, 3 misterwhatif Part 1s): best series stays on ghost, second best to misterwhatif, standalone results to lockedin. Files come through the `media` branch. In the morning ask for the OK to start the trials (3-5 a day, ~1 h apart).

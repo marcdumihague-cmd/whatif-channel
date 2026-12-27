@@ -1,102 +1,106 @@
 {
- "duration": 50.79,
- "estimated": true,
+ "duration": 43.414,
  "lines": [
   {
    "id": "offer",
    "scene": "door",
    "who": "MOM",
    "text": "50,000 dollars. Never speak to my daughter again.",
+   "hit": true,
    "start": 0.0,
-   "end": 3.07
+   "end": 2.817
   },
   {
    "id": "price",
    "scene": "door",
    "who": "MOM",
    "text": "Boys like you always have a price.",
-   "start": 3.23,
-   "end": 5.95
+   "start": 2.977,
+   "end": 4.653
   },
   {
    "id": "take",
    "scene": "door",
    "who": "NARRATOR",
    "text": "You've loved Clara for 3 years. And you take the money.",
-   "start": 6.11,
-   "end": 10.23
+   "hit": true,
+   "start": 4.813,
+   "end": 8.152
   },
   {
    "id": "sold",
    "scene": "home",
    "who": "MOM",
    "text": "He sold you, darling. It took him 10 seconds.",
-   "start": 10.49,
-   "end": 13.91
+   "start": 8.412,
+   "end": 11.107
   },
   {
    "id": "cut",
    "scene": "home",
    "who": "NARRATOR",
    "text": "Clara sees your signature. She cuts your photo in half.",
-   "start": 14.07,
-   "end": 17.84
+   "start": 11.267,
+   "end": 14.69
   },
   {
    "id": "dream",
    "scene": "home",
    "who": "NARRATOR",
    "text": "What she doesn't know? Her mom said no to music school. Too expensive for a silly dream.",
-   "start": 18.0,
-   "end": 24.21
+   "start": 14.85,
+   "end": 20.229
   },
   {
    "id": "paid",
    "scene": "school",
    "who": "NARRATOR",
    "text": "So you paid for it. All 50,000 dollars. In secret.",
-   "start": 24.47,
-   "end": 28.24
+   "hit": true,
+   "start": 20.489,
+   "end": 23.624
   },
   {
    "id": "who",
    "scene": "home",
    "who": "CLARA",
    "text": "Somebody paid for my school! Mom, was it you?",
-   "start": 28.5,
-   "end": 31.92
+   "start": 23.884,
+   "end": 27.734
   },
   {
    "id": "lie",
    "scene": "home",
    "who": "MOM",
    "text": "Of course it was me.",
-   "start": 32.08,
-   "end": 34.1
+   "hit": true,
+   "start": 27.894,
+   "end": 29.131
   },
   {
    "id": "concert",
    "scene": "stage",
    "who": "NARRATOR",
    "text": "Her first concert. 2,000 people. She thanks her mother. You're at the back, with the receipt.",
-   "start": 34.36,
-   "end": 40.23
+   "start": 29.391,
+   "end": 34.346
   },
   {
    "id": "double",
    "scene": "stage",
    "who": "MOM",
    "text": "1 word to her, and you pay me back double.",
-   "start": 40.39,
-   "end": 44.16
+   "hit": true,
+   "start": 34.506,
+   "end": 36.826
   },
   {
    "id": "vote",
    "scene": "stage",
    "who": "NARRATOR",
    "text": "Expose her mom right now? Or hide the receipt in Clara's violin case? A or B?",
-   "start": 44.32,
-   "end": 50.19
+   "start": 36.986,
+   "end": 42.214
   }
  ]
 }
