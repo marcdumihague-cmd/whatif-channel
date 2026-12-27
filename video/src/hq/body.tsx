@@ -91,7 +91,7 @@ const HANDS: Record<Exclude<HandShape, "pocket" | "none">, { parts: Part[]; ink?
   clasp: { parts: [{ blob: [[-15, 110], [-20, 92], [-29, 74], [-27, 52], [0, 46], [27, 52], [28, 74], [18, 92], [15, 110]], bare: true }, { blob: [[-15, -10], [-20, 8], [-29, 24], [-28, 46], [0, 54], [27, 48], [28, 26], [18, 8], [15, -10]], bare: true },
     ...[20, 7, -7, -20].flatMap((x, i): Part[] => [{ p: [[x - 6, 60], [x - 6, 42], [x - 5, 27 + i * 2]], w: [7, 7.6, 6.4] }, { p: [[x, 42], [x + 1, 62], [x + 1, 77 - i * 2]], w: [7, 7.6, 6.4] }]), { p: [[24, 74], [34, 58], [32, 40]], w: [8.5, 9, 7] }, { p: [[25, 24], [38, 38], [39, 56]], w: [8.5, 9, 7] }] },
 };
-const Hand: React.FC<{ at: P; h: number; s: HandShape; k: number; c: string; lit: Lit; side: 1 | -1; prop?: React.ReactNode; mirror: number; glove?: boolean }> = ({ at, h, s, k, c, lit, side, prop, mirror }) => {
+export const Hand: React.FC<{ at: P; h: number; s: HandShape; k: number; c: string; lit: Lit; side: 1 | -1; prop?: React.ReactNode; mirror: number; glove?: boolean }> = ({ at, h, s, k, c, lit, side, prop, mirror }) => {
   if (s === "none" || s === "pocket") return null;
   const H = HANDS[s], T = tones(c, lit.l), L = rot([lit.dx * side, lit.dy], h * side), all = H.parts.map((q) => (q.p ? tube(q.p, q.w!) : shut(q.blob!))), line = mix(T.deep, INK, 0.55);
   const inner = H.parts.map((q) => q.p ? tube(q.p.map((x) => add(x, L, 1.9)), q.w!.map((w) => w * 0.7)) : (() => { const b = q.blob!, m = b.reduce((a, x) => add(a, x, 1 / b.length), [0, 0] as P); return shut(b.map((x) => add(add(m, [x[0] - m[0], x[1] - m[1]], 0.84), L, 3.4))); })());
@@ -157,17 +157,30 @@ const BUILD: Record<Who, Build> = {
   HALE: { sw: 150, cw: 140, ww: 142, hw: 134, sp: 394, leg: [258, 238], arm: [204, 188], k: 1.14, nw: 45 },
   BRETT: { sw: 152, cw: 132, ww: 112, hw: 112, sp: 400, leg: [274, 250], arm: [208, 192], k: 1.12, nw: 42 },
   NURSE: { sw: 138, cw: 122, ww: 112, hw: 112, sp: 388, leg: [262, 240], arm: [202, 186], k: 1.08, nw: 37 },
+  NOAH: { sw: 122, cw: 106, ww: 96, hw: 100, sp: 370, leg: [252, 230], arm: [194, 180], k: 0.98, nw: 31 },
+  NORA: { sw: 106, cw: 92, ww: 80, hw: 90, sp: 336, leg: [240, 216], arm: [176, 164], k: 0.85, nw: 25 },
+  COLE: { sw: 150, cw: 130, ww: 112, hw: 112, sp: 398, leg: [272, 248], arm: [207, 191], k: 1.1, nw: 41 },
   DOCTOR: { sw: 112, cw: 98, ww: 90, hw: 98, sp: 346, leg: [244, 220], arm: [182, 170], k: 0.92, nw: 27 },
+  MILO: { sw: 122, cw: 106, ww: 98, hw: 102, sp: 366, leg: [246, 224], arm: [190, 178], k: 0.98, nw: 31 },
+  LNORA: { sw: 102, cw: 89, ww: 76, hw: 88, sp: 330, leg: [236, 212], arm: [174, 162], k: 0.83, nw: 25 },
+  TANNER: { sw: 142, cw: 122, ww: 106, hw: 108, sp: 394, leg: [274, 250], arm: [206, 190], k: 1.06, nw: 37 },
 };
-type Fit = { kind: "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string };
+type Fit = { kind: "dress" | "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string; letter?: string };
 export const FIT: Record<Who, Fit> = {
   ME: { kind: "hoodie", top: "#2C4273", sleeve: "#2C4273", rib: "#243762", under: "#2C4273", pants: "#2A3350", shoe: "#ECEEF4", sole: "#FFFFFF" },
   IVY: { kind: "jacket", top: "#7A55B8", sleeve: "#7A55B8", rib: "#66459E", under: "#F6C6D0", pants: "#34456E", shoe: "#F4DCE2", sole: "#FFFFFF" },
   HALE: { kind: "gown", top: "#A9CBE3", sleeve: "#A9CBE3", rib: "#A9CBE3", under: "#A9CBE3", pants: "#A9CBE3", shoe: "#8E9BB0", sole: "#7D8AA0", short: true },
   BRETT: { kind: "varsity", top: "#C22F3B", sleeve: "#F1EADF", rib: "#B02833", under: "#F4F3F6", pants: "#4C6390", shoe: "#D8404A", sole: "#FFFFFF" },
   NURSE: { kind: "scrubs", top: "#4A79C4", sleeve: "#4A79C4", rib: "#3E69AE", under: "#4A79C4", pants: "#446FB6", shoe: "#EDF0F5", sole: "#FFFFFF", short: true },
+  NOAH: { kind: "hoodie", top: "#E0812B", sleeve: "#E0812B", rib: "#B9611A", under: "#E0812B", pants: "#39465E", shoe: "#F2EEE4", sole: "#FFFFFF" },
+  NORA: { kind: "jacket", top: "#F0708F", sleeve: "#F0708F", rib: "#CF5475", under: "#FFF3E0", pants: "#3F5C8C", shoe: "#FFFFFF", sole: "#FFFFFF" },
+  COLE: { kind: "varsity", top: "#1E5BB8", sleeve: "#F3EFE6", rib: "#174890", under: "#2A2D3A", pants: "#2F3648", shoe: "#F2F2F6", sole: "#FFFFFF", letter: "M24 -13Q17 -32 0 -32Q-26 -32 -26 0Q-26 33 0 33Q18 33 25 13L10 6Q7 16 0 16Q-9 16 -9 0Q-9 -15 0 -15Q6 -15 9 -7Z" },
   DOCTOR: { kind: "scrubs", top: "#2E9C96", sleeve: "#2E9C96", rib: "#268681", under: "#2E9C96", pants: "#2A8F8A", shoe: "#EDF0F5", sole: "#FFFFFF", short: true, glove: "#B9D8F2" },
+  MILO: { kind: "hoodie", top: "#E39A2B", sleeve: "#E39A2B", rib: "#C27E1C", under: "#E39A2B", pants: "#3B4A6B", shoe: "#D9483B", sole: "#FFFFFF" },
+  LNORA: { kind: "jacket", top: "#2F8C86", sleeve: "#2F8C86", rib: "#24736E", under: "#FBF3E4", pants: "#3A3550", shoe: "#FFFFFF", sole: "#E8E4F0" },
+  TANNER: { kind: "cardigan", top: "#2B3A78", sleeve: "#2B3A78", rib: "#22306A", under: "#F7F5FA", pants: "#D8C6A4", shoe: "#5A3826", sole: "#2E2230" },
 };
+const PROM: Partial<Record<Who, Fit>> = { LNORA: { kind: "dress", top: "#3F6FE0", sleeve: "#3F6FE0", rib: "#3F6FE0", under: "#3F6FE0", pants: "#3F6FE0", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, TANNER: { ...FIT.TANNER, top: "#8E1F3A", sleeve: "#8E1F3A", rib: "#7A1830", pants: "#1E1B2C" } }; // outfit="prom"
 const CARDI: Fit = { kind: "cardigan", top: "#2F6249", sleeve: "#2F6249", rib: "#25503C", under: "#E9E6F0", pants: "#5D5148", shoe: "#5A3826", sole: "#2E2230" };
 
 // ---------- motion ----------
@@ -262,7 +275,7 @@ const ArmV: React.FC<{ j: ArmJ; o: Opt; fit: Fit; lit: Lit; B: Build; skin: stri
 
 // shoe: ankle at 0,0, sole at y 58; dx = how far the toe points sideways
 const Shoe: React.FC<{ l: LegJ; fit: Fit; lit: Lit; k: number }> = ({ l, fit, lit, k }) => {
-  const g = Math.sign(l.dx) || 1, q = Math.abs(l.dx), x = (n: number) => 22 + n * q, L = { ...lit, dx: lit.dx * g }, lace = fit.kind !== "cardigan" && fit.kind !== "gown", tx = 34 + 66 * q, d1 = 6 * (1 - q);
+  const g = Math.sign(l.dx) || 1, q = Math.abs(l.dx), x = (n: number) => 22 + n * q, L = { ...lit, dx: lit.dx * g }, lace = fit.kind !== "cardigan" && fit.kind !== "gown" && fit.kind !== "dress", tx = 34 + 66 * q, d1 = 6 * (1 - q);
   const up = shut([[-25, -22], [-27, 6], [-31 - 7 * q, 26], [-30 - 6 * q, 50]], [[-30 - 6 * q, 50], [tx, 50 + d1]], [[tx, 50 + d1], [tx + 1, 34 + d1], [tx - 14, 18 + d1], [x(30), 8], [x(8), -12], [22, -24]]), so = shut([[-34 - 7 * q, 44], [-36 - 7 * q, 55], [-24, 60], [tx - 12, 61 + d1], [tx + 5, 54 + d1], [tx + 5, 43 + d1], [tx - 14, 46 + d1], [0, 46]]);
   const f = folds(); crease(f, [-22, 8], [6, 20], 4, 7, 1.5);
   return <g transform={`translate(${pt(l.A)}) rotate(${F(l.r)}) scale(${g * k} ${k})`}>
@@ -275,7 +288,7 @@ const Shoe: React.FC<{ l: LegJ; fit: Fit; lit: Lit; k: number }> = ({ l, fit, li
   </g>;
 };
 const LegV: React.FC<{ l: LegJ; s: 1 | -1; fit: Fit; lit: Lit; S: Skel; skin: string }> = ({ l, s, fit, lit, S, skin }) => {
-  const B = S.B, k = thick(B), bare = fit.kind === "gown", wide = fit.kind === "scrubs" || fit.kind === "cardigan" ? 1.16 : 1, f = folds(), bend = wrap(angleTo(l.K, l.A) - angleTo(l.H, l.K), 0), fx = clamp(Math.abs(bend) / 90), o = Math.sign(bend) * -1 || 1, w = (n: number) => n * k * (n > 46 ? 1 : wide) * (bare ? 0.72 : 1); // wide trousers flare below the thigh
+  const B = S.B, k = thick(B), bare = fit.kind === "gown" || fit.kind === "dress", wide = fit.kind === "scrubs" || fit.kind === "cardigan" ? 1.16 : 1, f = folds(), bend = wrap(angleTo(l.K, l.A) - angleTo(l.H, l.K), 0), fx = clamp(Math.abs(bend) / 90), o = Math.sign(bend) * -1 || 1, w = (n: number) => n * k * (n > 46 ? 1 : wide) * (bare ? 0.72 : 1); // wide trousers flare below the thigh
   const hem = mid(l.K, l.A, 0.96), sd = (o0: number, i0: number): P => (s > 0 ? [i0, o0] : [o0, i0]), up = seg(l.H, l.K, [[0, ...sd(w(54), w(66))], [0.16, ...sd(w(54), w(62))], [0.42, ...sd(w(49), w(49))], [0.75, w(41), w(41)], [1, w(37), w(37)]], w(20), w(36)), lo = seg(l.K, hem, [[0, w(37), w(37)], [0.3, w(39), w(38)], [0.7, w(33), w(33)], [0.92, w(bare ? 22 : 34), w(bare ? 22 : 34)], [1, w(bare ? 20 : 33), w(bare ? 20 : 33)]], w(36), 5);
   const out = s > 0 ? up.R : up.L, inn = s > 0 ? up.L : up.R, U = up.at, D = lo.at, A = (v: number) => v * o;
   if (!bare) {
@@ -301,6 +314,8 @@ const Torso: React.FC<{ S: Skel; lag: P; fit: Fit; lit: Lit; cast: string; mirro
   const ER: P[] = [c(sr - 6, 58 * sc), c(B.cw * (1 - 0.2 * f), 158 * sc), mid(c(B.ww * (1 - 0.12 * f), 262 * sc), p(B.ww * (1 - 0.12 * f), -108 * sc)), p(B.hw * (1.02 - 0.12 * f) * flare, -28), p(B.hw * (1 - 0.12 * f) * flare, drop - 14)];
   if (kd === "gown") { const bed = S.bed, a = mid(S.lr.K, S.lr.A, 0.12), b = mid(S.ll.K, S.ll.A, 0.12); // one loose piece down to the knees
     EL.splice(2, 3, p(-B.hw * 1.08, -90), bed ? p(-B.hw * 1.12, 10) : add(p(-B.hw * 1.14, 60), a, 0), bed ? p(-B.hw * 1.12, 90) : add(a, [-70, 0])); ER.splice(2, 3, p(B.hw * 0.98, -90), p(B.hw * 1.04, bed ? 10 : 60), bed ? p(B.hw, 90) : add(b, [70, 0])); }
+  if (kd === "dress") { const a = mid(S.lr.K, S.lr.A, 0.2), b = mid(S.ll.K, S.ll.A, 0.2), y = Math.max(a[1], b[1]), sw = lag[0] * 0.8; // fitted waist, wide skirt to under the knee
+    EL.splice(3, 2, p(-B.hw * 1.32, 30), [Math.min(a[0], b[0]) - 104 + sw, y]); ER.splice(3, 2, p(B.hw * 1.28, 30), [Math.max(a[0], b[0]) + 104 + sw, y]); }
   const edge = (e: P[], v: number): P => { const q = clamp(v, 0, 1.2) * 4, i = Math.min(3, Math.floor(q)), k = q - i, g = (j: number) => e[clamp(j, 0, 4)], h = (d: 0 | 1) => { const [a, b, cc, d2] = [g(i - 1)[d], g(i)[d], g(i + 1)[d], g(i + 2)[d]]; return 0.5 * (2 * b + (cc - a) * k + (2 * a - 5 * b + 4 * cc - d2) * k * k + (3 * b - a - 3 * cc + d2) * k ** 3); }; return [h(0), h(1)]; };
   const T = (u: number, v: number): P => { const w = u + 0.24 * f * (1 - u * u), a = edge(EL, v), b = edge(ER, v), q = mid(a, b, (w + 1) / 2); return [q[0], q[1] + (1 - u * u) * 10 * v]; };
   const trap = (s: 1 | -1): P[] => [c(s < 0 ? sl + 8 : sr - 6, 58 * sc), c((s < 0 ? sl : sr) * 0.7, 30 * sc), c(s * (nw + 16) + cx * 0.4, Math.max(12, y0)), c(s * (nw + 2) + cx * 0.4, y0)];
@@ -352,6 +367,11 @@ const Torso: React.FC<{ S: Skel; lag: P; fit: Fit; lit: Lit; cast: string; mirro
     <path d={blade(T(-0.72, 0.72), T(-0.7, 0.92), 3, 3) + blade(T(0.74, 0.72), T(0.72, 0.92), -3, 3)} fill={t.deep} /></g>}</Cel>
     <g transform={`translate(${pt(T(-0.42, 0.27))}) rotate(${F(S.tc + lag[0] * 0.4)}) scale(${mirror} 1)`}><rect x={-23} y={-6} width={46} height={62} rx={6} fill={INK} /><rect x={-19.5} y={-2.5} width={39} height={55} rx={4} fill={tones("#F4F6FB", lit.l).mid} /><rect x={-19.5} y={-2.5} width={39} height={11} fill="#3C6FC4" /><rect x={-13} y={13} width={17} height={20} rx={3} fill="#C9A48C" /><path d="M8 16h8M8 23h8M-13 40h28M-13 46h18" stroke="#8B93A8" strokeWidth={2.6} /><path d="M0 -14V-2" stroke={INK} strokeWidth={7} /></g>
     {fit.glove && <g fill="none" strokeLinecap="round">{[[INK, 14], [dark("#3A3F58", lit.l.dim ?? 0), 8.5], ["#7E88A8", 2.5]].map(([q, w]) => <path key={w} d={open([c(-nw - 14, -8), c(-nw - 22, 50), c(-34 + cx, 120), add(c(-30 + cx, 176), lag, 0.5)]) + open([c(nw + 14, -8), c(nw + 24, 50), c(48 + cx, 118), add(c(54 + cx, 168), lag, 0.5)])} stroke={q as string} strokeWidth={w as number} />)}<circle cx={add(c(-30 + cx, 184), lag, 0.5)[0]} cy={add(c(-30 + cx, 184), lag, 0.5)[1]} r={15} fill="#C6CCDC" stroke={INK} strokeWidth={5} /></g>}</g>;
+  if (kd === "dress") return <g>{neck}<Cel d={body(74)} c={fit.top} lit={lit} f={G()} hi={glow()} sh={28}>{(t) => <g><path d={G().sh} fill={t.sh} opacity={0.6} /><g opacity={0.8}><Cast t={t} />{chin(t)}</g>
+    {[-0.62, -0.28, 0.08, 0.44, 0.76].map((u, i) => <path key={u} d={blade(T(u * 0.62, 0.5), T(u, 1.03), (i % 2 ? -6 : 6), 15)} fill={i % 2 ? t.sh : t.deep} opacity={i % 2 ? 0.9 : 0.4} />)}
+    <path d={open(...nk(80))} fill="none" stroke={t.hi} strokeWidth={5} />
+    {Array.from({ length: 26 }, (_, i) => { const q = T(((i * 0.618) % 1) * 1.8 - 0.9, 0.56 + ((i * 0.37) % 1) * 0.44); return <circle key={i} cx={q[0]} cy={q[1]} r={2 + (i % 3)} fill="#EAF2FF" opacity={0.85} />; })}</g>}</Cel>
+    <Cel d={shut([T(-1.0, 0.46), T(0, 0.475), T(1.0, 0.46)], [T(1.0, 0.505), T(0, 0.52), T(-1.0, 0.505)])} c="#F4D27A" lit={lit} sh={8} li={30} ink={6} /></g>;
   if (kd === "gown") return <g>{neck}<Cel d={body(50)} c={fit.top} lit={lit} f={G()} hi={glow()} sh={30}>{(t) => <g><Dots at={(u, v) => T(u, v * 1.02)} n={8} m={S.bed ? 11 : 17} /><path d={G().sh} fill={t.sh} opacity={0.6} /><g opacity={0.72}><Cast t={t} />{chin(t)}</g>
     <path d={open(...nk(57))} fill="none" stroke={tones("#7FA9CC", lit.l).mid} strokeWidth={12} /><path d={open(...nk(66))} fill="none" stroke={t.deep} strokeWidth={2} />
     <path d={open([T(0.44, 0.02), T(0.52, 0.3), T(0.5, 0.65), T(0.56, 1.02)])} fill="none" stroke={t.deep} strokeWidth={2.6} /></g>}</Cel>
@@ -362,10 +382,10 @@ const Torso: React.FC<{ S: Skel; lag: P; fit: Fit; lit: Lit; cast: string; mirro
     {kd !== "cardigan" && <path d={open(...nk(kd === "jacket" ? 74 : 49))} fill="none" stroke={t.sh} strokeWidth={3} />}
     {kd === "cardigan" && <g><path d={open([T(0.0, 0.06), T(0.02, 0.5), T(0.02, 1.05)])} fill="none" stroke={t.deep} strokeWidth={2.4} /><path d={open([T(-0.13, 0.1), T(-0.12, 0.5), T(-0.12, 1.05)])} fill="none" stroke={t.sh} strokeWidth={2.4} />{[0.16, 0.31, 0.46, 0.61, 0.76].map((v) => <circle key={v} cx={T(-0.055, v)[0]} cy={T(-0.055, v)[1]} r={4.6} fill="#fff" stroke={t.deep} strokeWidth={2} />)}</g>}</g>}</Cel>;
   if (kd === "varsity") {
-    const B1 = "M-17 -26H4Q19 -26 19 -13Q19 -4 11 -1Q22 2 22 13Q22 27 5 27H-17ZM-5 -16V-5H2Q8 -5 8 -10.500Q8 -16 2 -16ZM-5 5V17H3Q10 17 10 11Q10 5 3 5Z";
+    const B1 = fit.letter ?? "M-17 -26H4Q19 -26 19 -13Q19 -4 11 -1Q22 2 22 13Q22 27 5 27H-17ZM-5 -16V-5H2Q8 -5 8 -10.500Q8 -16 2 -16ZM-5 5V17H3Q10 17 10 11Q10 5 3 5Z";
     return <g>{neck}{under}
       {front(1, 0.3, 0.36, 0.46, (t, at) => <g>{slit(t, at(0.72, 0.66), at(0.64, 0.88))}{[0.2, 0.42, 0.64, 0.86].map((v) => { const q = add(at(lerp(0.32, 0.46, v) + 0.07, v), [lag[0] * v * v, 0]); return <g key={v}><circle cx={q[0]} cy={q[1]} r={8} fill={INK} /><circle cx={q[0]} cy={q[1]} r={5.6} fill="#F4EDE2" /></g>; })}
-        <g transform={`translate(${pt(at(0.68, 0.27))}) rotate(${F(S.tc)}) scale(${mirror * (1 - 0.15 * f) * 1.12} 1.12)`}><path d={B1} fill={INK} stroke={INK} strokeWidth={12} strokeLinejoin="round" /><path d={B1} fill="none" stroke={tones("#F6E9CF", lit.l).mid} strokeWidth={7} strokeLinejoin="round" /><path d={B1} fillRule="evenodd" fill={tones("#26345F", lit.l).mid} /></g></g>, true)}
+        <g transform={`translate(${pt(at(fit.letter ? 0.5 : 0.68, 0.27))}) rotate(${F(S.tc)}) scale(${mirror * (1 - 0.15 * f) * (fit.letter ? 0.85 : 1.12)} ${fit.letter ? 0.85 : 1.12})`}><path d={B1} fill={INK} stroke={INK} strokeWidth={12} strokeLinejoin="round" /><path d={B1} fill="none" stroke={tones("#F6E9CF", lit.l).mid} strokeWidth={7} strokeLinejoin="round" /><path d={B1} fillRule="evenodd" fill={tones(fit.letter ? "#FFE27A" : "#26345F", lit.l).mid} /></g></g>, true)}
       {front(-1, -0.2, -0.26, -0.36, (t, at) => slit(t, at(-0.72, 0.66), at(-0.62, 0.88)), true)}
       {[1, -1].map((s) => { const a = s < 0 ? [c(-nw - 14, -14), c(-nw - 14 + cx * 0.4, 30), c(-0.2 * B.cw + cx * 0.8 + 0, 74)] : [c(nw + 14, -14), c(nw + 16 + cx * 0.4, 30), c(0.3 * B.cw + cx * 0.6, 74)], b = [c(s * (nw - 6) + cx * 0.4, -12), c(s * (nw - 8) + cx * 0.6, 24), c((s < 0 ? -0.1 : 0.22) * B.cw + cx * 0.8, 66)], mm = (k: number) => a.map((q, i) => mid(q, b[i], k)); return <Cel key={s} d={shut(a, b.slice().reverse())} c={fit.rib} lit={lit} sh={8} li={30} ink={7}>{(t) => <g><path d={open(mm(0.32)) + open(mm(0.68))} fill="none" stroke="#F4EDE2" strokeWidth={5} /><path d={open(mm(0.96))} fill="none" stroke={t.deep} strokeWidth={3} /></g>}</Cel>; })}</g>;
   }
@@ -387,11 +407,11 @@ const Pelvis: React.FC<{ S: Skel; fit: Fit; lit: Lit }> = ({ S, fit, lit }) => {
   return <Cel d={shut([p(-w * (0.86 - 0.12 * f), -24), p(-w * (0.95 - 0.16 * f), 20), p(-w * (0.8 - 0.1 * f), 56), p(cx - 4, 92), p(w * 0.72, 56), p(w * (0.92 - 0.14 * f), 20), p(w * (0.86 - 0.12 * f), -24)])} c={fit.pants} lit={lit} f={g} li={70} rim={0} line={open([p(-w * (0.88 - 0.12 * f), -20), p(-w * (0.95 - 0.16 * f), 24)]) + open([p(w * (0.86 - 0.12 * f), -20), p(w * (0.92 - 0.14 * f), 24)])}>{(t) => <path d={open([p(cx, -20), p(cx + 9, 40), p(cx + 1, 82)])} fill="none" stroke={t.deep} strokeWidth={3} />}</Cel>; };
 
 // ---------- the actor ----------
-export type ActorProps = { who: Who; t: number; x: number; y?: number; s?: number; face?: number; pose: Keyed<PoseName | Partial<Pose>>; emo: Keyed<Emo>; turn?: Keyed<number>; look?: { x: number; y: number }; lip?: Lip; talk?: boolean; light?: Light; tears?: boolean; seed?: number; outfit?: "home" | "gown" | "default"; walk?: number; run?: number; inBed?: boolean; holdR?: React.ReactNode; holdL?: React.ReactNode; shadow?: boolean; part?: "touch" };
+export type ActorProps = { who: Who; t: number; x: number; y?: number; s?: number; face?: number; pose: Keyed<PoseName | Partial<Pose>>; emo: Keyed<Emo>; turn?: Keyed<number>; look?: { x: number; y: number }; lip?: Lip; talk?: boolean; light?: Light; tears?: boolean; seed?: number; outfit?: "home" | "gown" | "prom" | "default"; walk?: number; run?: number; inBed?: boolean; holdR?: React.ReactNode; holdL?: React.ReactNode; shadow?: boolean; part?: "touch" };
 // The touching hand (armAround) or arm (hug) alone: same props as the Actor, drawn after the person being touched.
 export const TouchHand: React.FC<ActorProps> = (p) => <Actor {...p} part="touch" />;
 export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face = 0, pose, emo, turn = face, look, lip, talk, light = DAY, tears, seed = who.length * 3 + who.charCodeAt(0), outfit = "default", walk = 0, run = 0, inBed = false, holdR, holdL, shadow = true, part }) => {
-  const id = "s" + React.useId().replace(/:/g, ""), mirror = face < 0 ? -1 : 1, fit = who === "HALE" && outfit === "home" ? CARDI : outfit === "gown" ? FIT.HALE : FIT[who], o: Opt = { who, pose, face, walk, run, seed, bed: inBed, hood: fit.kind === "hoodie" };
+  const id = "s" + React.useId().replace(/:/g, ""), mirror = face < 0 ? -1 : 1, fit = who === "HALE" && outfit === "home" ? CARDI : outfit === "gown" ? FIT.HALE : (outfit === "prom" && PROM[who]) || FIT[who], o: Opt = { who, pose, face, walk, run, seed, bed: inBed, hood: fit.kind === "hoodie" };
   const S = solve(t, o), S1 = solve(t - 0.07, o), S2 = solve(t - 0.15, o), v = (a: Skel, b: Skel): P => [b.N[0] - a.N[0], b.N[1] - a.N[1]], v1 = v(S, S1), v2 = v(S1, S2), nz = noise(t * 0.7, seed) * 3; // loose cloth trails where the chest was
   const lag: P = [clamp(v1[0] * 0.55 + v2[0] * 0.45 + nz - S.tc * 0.5, -46, 46), clamp(v1[1] * 0.6 + v2[1] * 0.4, -40, 40)], lit: Lit = { dx: light.side * mirror * 0.86, dy: -0.52, l: light }, skin = "@" + who;
   const pocketed = [S.R, S.L].filter((a) => a.s === "pocket"), hoodie = fit.kind === "hoodie";
@@ -409,7 +429,7 @@ export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face 
         <ellipse cx={S.P[0] - lit.dx * 36} cy={4} rx={250} ry={38} fill={`url(#${id})`} />{[S.lr, S.ll].map((l, i) => <ellipse key={i} cx={l.A[0] + 28 * l.dx} cy={2 + (l.A[1] + 58 + l.lift) * 0.9} rx={76 - l.lift * 0.15} ry={11} fill="#0A0820" opacity={clamp(0.5 - l.lift / 260)} />)}</g>}
       {at(-1)}
       {H(HeadBack as typeof Head)}
-      {!inBed && <g>{fit.kind !== "gown" && <Pelvis S={S} fit={fit} lit={lit} />}<LegV l={S.ll} s={1} fit={fit} lit={lit} S={S} skin={skin} /><LegV l={S.lr} s={-1} fit={fit} lit={lit} S={S} skin={skin} /></g>}
+      {!inBed && <g>{fit.kind !== "gown" && fit.kind !== "dress" && <Pelvis S={S} fit={fit} lit={lit} />}<LegV l={S.ll} s={1} fit={fit} lit={lit} S={S} skin={skin} /><LegV l={S.lr} s={-1} fit={fit} lit={lit} S={S} skin={skin} /></g>}
       {tor("back")}
       {tor("body")}
       {at(1)}{tor("neck")}

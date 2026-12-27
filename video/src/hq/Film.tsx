@@ -4,7 +4,7 @@ import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
 import tl from "../../public/hearthq/timeline.json";
 import lips from "../../public/hearthq/lips.json";
-import { Stage, Plane, Cam, Light, DAY, NIGHT, camMove, ease, easeOut, lerp } from "./core";
+import { Stage, Plane, Cam, Light, DAY, NIGHT, camMove, ease, easeOut, lerp, lipAt } from "./core";
 import { Actor, TouchHand } from "./body";
 import { Corridor, CorridorSide, Gurney, Ward, FlatlineInsert, WARD_LIGHT, BED_X, BED_HIP_Y } from "./hospital";
 import { Bedroom, Hall, PayInsert, BillInsert } from "./home";
@@ -17,7 +17,7 @@ const s = (id: string) => li(id).start, e = (id: string) => li(id).end, f = (id:
 const pre = (id: string) => { const i = L.indexOf(li(id)); return i ? (L[i - 1].end + L[i].start) / 2 : 0; }; // the cut before a line
 const say = (t: number, who: string) => {
   const on = L.some((l) => l.who === who && t >= l.start && t <= l.end), k = Math.round(t * 30);
-  return on ? { talk: true, lip: { o: Number(lips.amt[k] ?? 0) / 9, v: lips.vis[k] ?? "X" } } : { talk: false };
+  return on ? { talk: true, lip: lipAt(lips, k) } : { talk: false };
 };
 const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
 export const duration = e("vote") + 0.55; // no dead tail after "A or B?"

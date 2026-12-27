@@ -1,0 +1,136 @@
+{
+ "duration": 53.026,
+ "lines": [
+  {
+   "id": "offer",
+   "scene": "school",
+   "who": "COLE",
+   "text": "50 dollars a text. Make Nora fall in love with me.",
+   "start": 0.0,
+   "end": 3.413
+  },
+  {
+   "id": "crush",
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "Nora is your best friend. And your secret crush.",
+   "hit": true,
+   "start": 3.573,
+   "end": 6.63
+  },
+  {
+   "id": "insult",
+   "scene": "school",
+   "who": "COLE",
+   "text": "Come on. You've got the words. I've got the face.",
+   "start": 6.79,
+   "end": 10.427
+  },
+  {
+   "id": "yes",
+   "scene": "room",
+   "who": "NARRATOR",
+   "text": "You say yes. Because now you can finally tell her everything.",
+   "start": 10.687,
+   "end": 14.539
+  },
+  {
+   "id": "text1",
+   "scene": "room",
+   "who": "YOU",
+   "text": "Mondays are only good because you walk in.",
+   "start": 14.699,
+   "end": 17.014
+  },
+  {
+   "id": "melts",
+   "scene": "hers",
+   "who": "NORA",
+   "text": "Oh my gosh. Cole wrote this?",
+   "start": 17.274,
+   "end": 20.547
+  },
+  {
+   "id": "money",
+   "scene": "hers",
+   "who": "NARRATOR",
+   "text": "30 texts. 1,500 dollars. And every night she falls harder. For him.",
+   "start": 20.707,
+   "end": 25.934
+  },
+  {
+   "id": "getsme",
+   "scene": "school2",
+   "who": "NORA",
+   "text": "It's like he knows me better than anyone.",
+   "start": 26.194,
+   "end": 28.592
+  },
+  {
+   "id": "yeah",
+   "scene": "school2",
+   "who": "YOU",
+   "text": "Yeah. Weird.",
+   "start": 28.752,
+   "end": 30.352
+  },
+  {
+   "id": "phone",
+   "scene": "field",
+   "who": "NARRATOR",
+   "text": "Then, on Friday night, Cole's phone lights up next to you.",
+   "start": 30.612,
+   "end": 33.89
+  },
+  {
+   "id": "bet",
+   "scene": "bet",
+   "who": "NARRATOR",
+   "text": "It's a bet. 10,000 dollars if she says I love you by midnight.",
+   "hit": true,
+   "start": 34.15,
+   "end": 38.01
+  },
+  {
+   "id": "dump",
+   "scene": "field",
+   "who": "COLE",
+   "text": "Then I dump her. In front of the whole school.",
+   "start": 38.27,
+   "end": 40.898
+  },
+  {
+   "id": "tell",
+   "scene": "field",
+   "who": "YOU",
+   "text": "I'm telling her.",
+   "start": 41.058,
+   "end": 41.932
+  },
+  {
+   "id": "threat",
+   "scene": "field",
+   "who": "COLE",
+   "text": "Tell her what? That you got paid to lie to her?",
+   "hit": true,
+   "start": 42.092,
+   "end": 44.567
+  },
+  {
+   "id": "last",
+   "scene": "field",
+   "who": "NARRATOR",
+   "text": "She's waiting under the lights. One last text, and she'll say it.",
+   "start": 44.727,
+   "end": 48.292
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Expose his bet? Or sign the text with your name?",
+   "start": 48.552,
+   "end": 51.826
+  }
+ ]
+}

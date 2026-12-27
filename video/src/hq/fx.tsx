@@ -530,7 +530,7 @@ export const Captions: React.FC<{ t: number; lines: Line[]; colors: Record<strin
           const items = ws.map((w, i) => { const q = g[n++], x = X + wd[i] / 2; X += wd[i] + sp; return { w, x, on: t >= q.a && (t < q.b || q === g[g.length - 1]), k: spring(t, q.a, 0.28) }; });
           const Y = (ri - (rows.length - 1)) * size * 1.08; // the last row always sits at 1560, a second row goes above it: nothing falls under Instagram's bar
           return <g key={ri} transform={`translate(0 ${n1(Y)})`}>{items.sort((a, b) => Number(a.on) - Number(b.on)).map((q) => (
-            <g key={q.x} transform={`translate(${n1(q.x)} ${n1(q.on ? -5 * q.k : 0)}) scale(${n3(q.on ? 1 + 0.1 * q.k : 1)}) rotate(${n1(q.on ? -2.2 * q.k : 0)})`}><Letters g={layout(q.w, size)} size={size} c={q.on ? c : "#FFFFFF"} line={0.23} depth={0.06} /></g>
+            <g key={q.x} transform={`translate(${n1(q.x)} ${n1(q.on ? -5 * q.k : 0)}) scale(${n3(q.on ? 1 + Math.min(0.1, sp / width(q.w, size)) * q.k : 1)}) rotate(${n1(q.on ? -2.2 * q.k : 0)})`}><Letters g={layout(q.w, size)} size={size} c={q.on ? c : "#FFFFFF"} line={0.23} depth={0.06} /></g>
           ))}</g>;
         })}
       </g>

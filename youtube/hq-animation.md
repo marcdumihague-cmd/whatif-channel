@@ -12,6 +12,8 @@ picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pu
 | **HQ film** | `video/src/hq/` | `episodes/hearthq` (55.6 s, 16 shots) | animated film: inked outlines, 3-tone shading, rim light, deep detailed sets, acted faces and hands |
 | **Comic page** | `video/src/kd/` (built on the HQ cast and sets) | `episodes/kidney1` (42.6 s, 12 pages) | black-and-white comic panels that fly onto a page; red is the main colour |
 
+**More examples:** `episodes/letters` (lockedin, `video/src/lt/`): the film style with a new cast and six new sets, made by one session alone.
+
 **User verdict (2026-12-27): the HQ film look is "too glossy, too dry, very much a drawing... a lot going on, hard to keep track of".
 The idea is good.** So a third look exists, waiting for the user's OK on a 10 s sample:
 
@@ -36,7 +38,8 @@ hearthq) 2.8% and 4.0%. The glossy film look did worst so far; the comic page di
 Run it after `lipsync.py` (`scripts/voice-chain.sh` does): `.venv-qwen/bin/python tts/visemes.py <name>`. It finds every letter of the script in
 the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (how open) to `lips.json`.
 
-- **What was wrong in hearthq and kidney1:** `lipsync.py` writes the letters X M F O E A, but the HQ `Head` reads X A B C D E F G H. "A" means
+- In the film: `lip: lipAt(lips, k)` (`hq/core.tsx`). It uses `vis`/`amt` when they are there, else the old guess (right letters, rough timing).
+- **What was wrong in hearthq, kidney1 and texts1:** `lipsync.py` writes the letters X M F O E A, but the HQ `Head` reads X A B C D E F G H. "A" means
   *open* in one and *closed* in the other, so mouths shut on the loud vowels. It also guessed letter times by spreading them evenly over each word.
 - The script prints how well the mouth follows the voice. Old 0.20-0.32, new 0.53-0.63. **Below about 0.5: look at the frames before rendering.**
 - Lips must really touch on m, b, p, and stay shut while the voice is silent. Check both on real frames, not only the number.
@@ -77,10 +80,31 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 - **Emotions:** neutral, happy, love, smug, angry, furious, sad, cry, shocked, scared, worried, determined, laugh, asleep.
 - `face` / `turn` from -1 (left) to 1 (right). `outfit="gown"` puts anyone in a hospital gown. `run={1}` runs. Feet stand at `FLOOR` (1690);
   faces of a standing teen are near y 690-740.
-- `say(t, who)` (copy it from `Film.tsx`) feeds the mouth from `lips.vis` + `lips.amt` (needs `tts/visemes.py`).
+- `say(t, who)` (copy it from `video/src/lt/Film.tsx`) feeds the mouth through `lipAt()` in `core.tsx`: see "Lip-sync" above.
 
 **New character:** add the name to `Who` in `core.tsx`, then an entry to `CAST` (`head.tsx`) and `FIT` plus the body-size table next to it
 (`body.tsx`). Hair is drawn per person in `head.tsx`, so a new hairstyle is a new drawing. TypeScript lists whatever is missing.
+
+**Recipe that worked first time (lockedin, 2026-12-27; 3 characters in about 10 minutes):**
+- Make people tell apart by SILHOUETTE first: big curls + round glasses, a blunt bob, slicked-back hair. Then one clothes colour each that
+  no set uses as its main colour (mustard, teal, navy).
+- Curls = many short hooked `Locks` (`curl()` in `head.tsx`); bangs = 8 straight locks ending at brow height; slicked hair = `HALE_ALL` recoloured.
+- A blazer over a shirt = `kind: "cardigan"` in a dark colour. `kind: "dress"` (fitted waist, wide skirt) and `outfit="prom"` are new.
+- Check them with a cast sheet before writing any shot: `ENTRY=src/lt/cast.tsx ... node sheet.mjs Cast 0.1,1.1,2.1 <outDir>`.
+- Taken casts: ghost = Ivy, Brett, Mr. Hale; misterwhatif = `NOAH`, `NORA`, `COLE`; lockedin = `MILO`, `LNORA` (its own Nora), `TANNER`.
+- `face` below 0 MIRRORS the whole body: the `R` arm lands on the other side of the screen. For a hand on the left of the screen on
+  somebody facing left, pose the `L` arm.
+
+### New sets
+
+- `video/src/lt/sets.tsx` has `Hallway` (lockers), `Courtyard` (golden hour), `RainStreet`, `Stage2` (prom stage + crowd from behind),
+  `PromDoor`, `RentNote`, `Phone` (a chat close-up with typing, landing bubbles and "Seen"), and the props `Umbrella`, `MicStand`,
+  `Confetti`, `Note` (a paper label). Reuse the way they are built, recolour and rearrange them for your channel.
+- One projection does it all: `v(x, y, z)` in centimetres (eye 140 cm high, actor 220 cm away = 6 px per cm). Lay floors, walls and lockers
+  with it and the perspective is right by itself.
+- A set reads as "made by a team" when it has: one light source with a glow, a 3-colour gradient sky or wall, ink outlines, something moving
+  (leaves, rain, bulbs, balloons, dust) and a dark vignette.
+- `Phone` tells a texting story without a word of narration: header = who, tag above = whose phone it is.
 
 ### Shots
 
@@ -96,6 +120,28 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
   `full={time}` = the panel owns the whole screen until then, then shrinks as the next one lands. **Always use it**: half-empty pages looked unfinished.
 - `Tag` = label, `Focus` = manga speed lines, `Belly`, `Truck`, `Lot`, `Form` = drawings made for that story.
 - Red only for what matters: the scar, the lie, the money, the blood.
+
+## What misterwhatif added (2026-12-27, `video/src/tx/`, episode `texts1`)
+
+**Cast** (misterwhatif only): `NOAH` (you: curls, glasses, orange hoodie), `NORA` (crush: long black hair, fringe, pink jacket),
+`COLE` (villain: copper slicked-back hair, blue varsity with a C). `Fit.letter` = the letter path on a varsity jacket.
+
+**A new cast in about 10 minutes**, without drawing everything again:
+1. Copy the nearest person's line in `CAST`, change skin, hair, iris, brow, and nudge a few points of `out` (the skull).
+2. Hair: reuse a lock table in a new colour (COLE = Mr. Hale's sweep in copper), or write one short table (`NORA_BANGS`, `NOAH_CURLS`).
+   Long hair also needs the back (`HeadBack`) and the hair shadow (`fringe` in `Head`).
+3. One strong accessory (glasses) and one clear clothes colour each do more for recognition than face details. Pick three colours that differ
+   from each other AND from the walls (orange / pink / blue against teal lockers).
+4. Check them on a model sheet with 3 emotions each before writing any shot: `ENTRY=src/tx/cast.tsx node sheet.mjs Cast 0.6,1.5,2.5 <dir>`.
+
+**Sets in `tx/sets.tsx`** (import them, or copy the approach): `School` (locker hall), `HerRoom` (bedroom at dusk), `Field` (night stadium with
+a crowd) with `Bench`, `Chat` (a phone full screen: bubbles, a message typing itself, a finger pressing send), `Cash` (bills for a hand).
+- A corridor is one function: `p3(x, y, z) = centre + (x, y) / z`. Draw far to near, mix colours towards the light with depth (`haze`).
+- Props in a hand: `holdR` / `holdL` on the `Actor`. With `holdPhone`, `holdR` replaces the phone (used for the cash).
+- `Chat` text: 72-88 px, at most ~15 characters a row at 86. If a message types itself on screen, turn the caption off for that line.
+
+**Order that worked** (idea to finished stills in under an hour): script with an `id` per line -> start the voices in the background -> cast
+sheet -> sets on one test sheet -> all shots in one go -> stills every 0.8 s -> one list of fixes -> only the changed stills again.
 
 ## Commands
 
@@ -120,7 +166,14 @@ bodies, hospital, home, effects. The director (main session) wrote `Film.tsx`. L
 watched the stills. It found a missing forearm, a tangled hug, an unclear second payment, a cluttered first second and a weak ending.
 Agents only when the user asks for them.
 
+- Too long? `"pace": {"max_pause": 0.2}` in `script.json` cuts the silences inside the lines (letters: 65 s -> 56.6 s with speed 1.13, no
+  re-recording; about 150-175 words fit 45-60 s).
+
 ## Mistakes to skip
+
+- Words in a set (a banner, an EXIT sign) fight the name tags and slammed words: keep set text out of y 150-420 or behind heads.
+- An emotion change triggers a blink, so a still right at the change has closed eyes. Never change emotion in the first 1.5 s of the hook.
+- Give `estimate-timeline.py`'s timeline the script's `id`s and you can check stills while the voice is still being made.
 
 - Title over a face in the first second: check stills at 0, 0.5, 1.0 and 1.5 s, not just frame 0.
 - A slammed word must be gone BEFORE the cut: its letters keep falling for 0.45 s after `until`, so end it 0.5 s early.
@@ -129,6 +182,16 @@ Agents only when the user asks for them.
 - Label people in scenes that show only a body part ("YOU", "BRETT").
 - Speed lines need a wide empty centre, or they cover the actor.
 - Look at the finished file at 2 frames a second over its whole length: transitions and leftovers don't show in stills.
+- Hearts, sparks and other bursts go BEHIND the person (`behind` on the set), or they cover the eyes on the most emotional frame.
+- A slammed word over a close-up: frame it with `low()` and zoom 1.75 or less, so the ink stays in the empty top half.
+- Text painted in a set (a banner, a scoreboard) fights with name tags, the counter and slams: switch it off in shots that use those.
+- The money counter covers y 90-330: start phones and other inserts below y 340.
+- The opening title needs the camera a little higher (`y` ~885 instead of 950), so heads clear it at 0 and 1 s.
+- A phone screen held for more than ~1.5 s with nothing changing reads as frozen: type a draft and delete it again (a `draft` with `to` earlier
+  than `from` deletes), or land the next bubble sooner.
+- A badge on an open jacket has a narrow visible strip: the sleeve hides one side, the shirt opening the other. Check it in a close-up.
+- Captions: the spoken word grows, but never by more than the gap beside it (fixed in `Captions`: "her everything" ran together).
+- Rows of a crowd: draw the back row first, or each row hides the one in front.
 - Captions are about 500 px wide in the middle of a panel: in a small panel, put a single face to one SIDE (aim the camera ~170 px past the
   person) or the caption covers the expression that sells the joke.
 - A render can freeze at "Bundling 100%" with no error (once in ~20 chunks). Compare the chunk logs; if one stops moving while the rest
@@ -139,4 +202,9 @@ Agents only when the user asks for them.
 ## What changed
 
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
+- 2026-12-27 (misterwhatif, `texts1`): own cast, how to add a cast in ~10 min, new sets (school, bedroom, stadium, phone chat), framing rules
+  for titles, slams and the money counter, frozen-phone fix, caption gap fix.
+- 2026-12-27 (lockedin, `letters`): own cast incl. a dress, six sets, `lipAt()` mouth fix (texts1 still has the bug; hearthq and kidney1 fixed in code),
+  `max_pause`. eyes reads 45 cuts/min on this style because transitions, impact frames and cards count as cuts; aim for longer shots next time.
+- Person ids are shared by all channels: prefix yours if the name is taken (`LNORA`), and pull before adding a cast.
 - 2026-12-27 (evening): user feedback on the look; soft style, "Easy to follow" rules, real lip-sync, first numbers.
