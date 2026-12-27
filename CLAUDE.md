@@ -161,6 +161,9 @@ competition, what titles/thumbnails are winning in the niche right now (vidIQ), 
 results. Say where each choice came from; no "sounds good" picks. Save it in the episode's
 `packaging.md`.
 
+**misterwhatif: no TikTok hand-overs (user, 2026-12-27):** "Stop giving me tiktok videos, I will do it myself." Session 3 no longer
+sends TikTok files, captions or upload reminders, and leaves TikTok out of `packaging.md`. YouTube hand-overs continue.
+
 **Reuse research, don't redo it.** All research is in `research/` (index: `research/README.md`).
 Read it before researching anything. Reuse the lasting findings (format rules, thumbnail patterns,
 what separates hits from flops). Only re-run what goes stale or is new: a new video's own keywords
