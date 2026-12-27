@@ -15,7 +15,8 @@ type S = { t: number; a: number; b: number };
 const TITLE = 1.9;
 const Phone: React.FC = () => <Vol c="#2F2A3A" d={rr(-34, -78, 68, 150, 16)} />;
 
-const Paid: React.FC<S> = ({ t, a, b }) => <Shot t={t} a={a} b={b} from={[540, 890, 1.06]} to={[540, 860, 1.22]} back={<Hall />}>
+const ZA = f("paid", 0.52), ZB = f("paid", 0.82); // she believes him: a cut inside the first 3 s
+const Paid: React.FC<S> = ({ t, a, b }) => t > ZA && t < ZB ? <Shot t={t} a={ZA} b={ZB} from={[540, 850, 1.2]} to={[540, 830, 1.32]} back={<Hall />}><Pn who="ZOE" t={t} x={540} y={930} s={1.12} mood={[[0, "shock"], [ZA + 0.35, "love"]]} turn={-0.2} look={[-0.4, 0]} L={[[0, [-110, 200, 30, "open"]], [ZA + 0.4, [-50, 280, 40, "open"]]]} R={[[0, [110, 200, -30, "open"]], [ZA + 0.4, [60, 300, -40, "open"]]]} /></Shot> : <Shot t={t} a={a} b={b} from={[540, 890, 1.06]} to={[540, 860, 1.22]} back={<Hall />}>
   <Pn who="GRANT" say="GRANT" t={t} x={540} y={890} s={1.18} mood={[[0, "smug"], [f("paid", 0.45), "fake"]]} turn={-0.12} L={[[0, [-250, 200, -20, "open"]], [f("paid", 0.4), [-40, 330, 40, "open"]]]} R={[190, 380, -10]} over={<Letter t={t} x={250} y={300} r={8} s={0.42} name="ZOE" />} /></Shot>;
 const Lying: React.FC<S> = ({ t, a, b }) => { const m = f("lying", 0.3); return t < m ? <Shot t={t} a={a} b={m} from={[540, 860, 1.15]} to={[540, 840, 1.26]} back={<Hall />}><Pn who="ELI" t={t} x={540} y={910} s={1.16} mood={[[0, "hurt"], [a + 0.25, "doubt"]]} turn={0.35} look={[0.8, 0]} L={[-190, 500, 0]} R={[190, 500, 0]} /></Shot>
   : <Shot t={t} a={m} b={b} from={[540, 960, 1.0]} to={[540, 970, 1.14]} back={<Bedroom />}><Letter t={t} x={540} y={900} r={-3} s={1.5} name="ELI" /></Shot>; };
