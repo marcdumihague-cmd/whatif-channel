@@ -18,6 +18,7 @@ with this framing. No vidIQ (user rule), so no search-volume number.
 ## Checks
 - Every word transcribed from the final voice and correct, including the one line voice.py flagged ("In twenties, a million dollars weighs 110 pounds").
 - hf-check -68.1 dB (ok). Every half second of the final file looked at. Mouths follow the voice 0.56 (old method 0.17).
+- Captions, cuts and sounds sit on the real words (`tts/wordtimes.py`; second render, the first one had captions up to 0.6 s off).
 - eyes: 32.1 cuts/min, median shot 1.8 s; -19.5 LUFS.
 - Fact: 50,000 $20 bills at about 1 gram each (U.S. Bureau of Engraving and Printing) = 110 lb.
 - Cold-stranger test: the danger, the bag and the choice are in the first 2.5 s; no other video needed.
