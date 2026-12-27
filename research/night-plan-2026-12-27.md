@@ -37,3 +37,5 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - **User, 22:45 Spain time:** make all videos, post none yet. Ghost then runs trial reels for ALL 11 (5 ghost, 3 lockedin standalones, 3 misterwhatif Part 1s): best series stays on ghost, second best to misterwhatif, standalone results to lockedin. Files come through the `media` branch. In the morning ask for the OK to start the trials (3-5 a day, ~1 h apart).
 - 23:20 Spain time: all 5 ghost reels done and sent. Hourly wake-up off. Numbers now: kidney1 252,955 views, reach 136,032, 5,782 likes, 1,174 comments; heart1 175,222; heart2b 86,938.
 - Next: the user's OK, then trials (ours + files the other chats push to `media`).
+- misterwhatif's three are in (media branch: dog1 51 s, scholar1 54 s, quiz1 44 s; one frame a second looked at, clean; mouths not checked by me). fire1 = spare, never near medal1.
+- Suggested trial order after the OK, ~1 h apart, looks alternating: day 1 medal1, quiz1, deal1, clock1; day 2 scholar1, twin1, dog1, song1; day 3 lockedin's lift, auction, party.
