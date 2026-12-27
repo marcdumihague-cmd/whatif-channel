@@ -22,6 +22,7 @@ import numpy as np
 import soundfile as sf
 import torch
 from faster_whisper import WhisperModel
+from huggingface_hub import snapshot_download
 from qwen_tts import Qwen3TTSModel
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,7 +39,14 @@ out = ROOT / "video" / "public" / script_path.parent.name
 out.mkdir(parents=True, exist_ok=True)
 
 refs = json.loads((ROOT / "voices/voices.json").read_text())
-tts = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
+def local(repo):  # the copy on disk when there is one: no request to Hugging Face (they limit us when several sessions start)
+    try:
+        return snapshot_download(repo, local_files_only=True)
+    except Exception:
+        return repo
+
+
+tts = Qwen3TTSModel.from_pretrained(local("Qwen/Qwen3-TTS-12Hz-1.7B-Base"), device_map="cpu", dtype=torch.float32)
 cast = script.get("cast", {})  # speaker label -> voice in voices/ (default: the label itself)
 voice_of = lambda who: cast.get(who, who)
 prompts = {v: tts.create_voice_clone_prompt(ref_audio=str(ROOT / f"voices/{v}.wav"), ref_text=refs[v]["text"])
