@@ -156,6 +156,9 @@ opening, words, voice takes and music. Then see which one works.
 **The ghost account tests series ideas for both series channels (user, 2026-12-27):** session 2 posts the trials on ghost. The best
 one stays on ghost; the second best goes to misterwhatif12, where session 3 rebuilds it with its own cast, look and voices
 (a near copy gets blocked). Hand over only after 24 h of numbers.
+**Ghost also trials the other chats' videos (user, 2026-12-27):** sessions 1 and 3 make their videos but don't post them first. They push the
+finished mp4 to the `media` branch, session 2 runs it as a trial on ghost, and the numbers decide which ones get posted where. The
+night videos of 2026-12-27 wait for the user's OK before any trial.
 
 **Comment replies (user rule, 2026-12-11):** every session replies to the comments on its own Instagram posts for the
 user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
