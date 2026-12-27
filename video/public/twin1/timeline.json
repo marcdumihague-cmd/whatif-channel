@@ -1,0 +1,102 @@
+{
+ "duration": 52.19,
+ "estimated": true,
+ "lines": [
+  {
+   "id": "open",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "Your crush is falling in love with your twin. She thinks he's you.",
+   "start": 0.0,
+   "end": 4.82
+  },
+  {
+   "id": "lift",
+   "scene": "lift",
+   "who": "NARRATOR",
+   "text": "Last night, the elevator stopped. 4 hours in the dark. Just you and Zoe.",
+   "start": 5.08,
+   "end": 10.25
+  },
+  {
+   "id": "hand",
+   "scene": "lift",
+   "who": "ZOE",
+   "text": "I've never told anyone that. Don't let go of my hand.",
+   "start": 10.41,
+   "end": 14.52
+  },
+  {
+   "id": "name",
+   "scene": "lift",
+   "who": "NARRATOR",
+   "text": "She never saw your face. She only knows your last name. Reed.",
+   "start": 14.68,
+   "end": 19.15
+  },
+  {
+   "id": "was",
+   "scene": "hall",
+   "who": "ZOE",
+   "text": "Reed! Was it you? In the elevator?",
+   "start": 19.41,
+   "end": 22.13
+  },
+  {
+   "id": "me",
+   "scene": "hall",
+   "who": "JACE",
+   "text": "Of course it was me, beautiful.",
+   "start": 22.29,
+   "end": 24.66
+  },
+  {
+   "id": "truth",
+   "scene": "room",
+   "who": "YOU",
+   "text": "Jace. Tell her it was me.",
+   "start": 24.92,
+   "end": 27.29
+  },
+  {
+   "id": "face",
+   "scene": "room",
+   "who": "JACE",
+   "text": "Same face, little brother. But look at us. Which one would she pick?",
+   "start": 27.45,
+   "end": 32.27
+  },
+  {
+   "id": "bet",
+   "scene": "room",
+   "who": "NARRATOR",
+   "text": "And it's a bet. 5,000 dollars if she falls for him by Friday.",
+   "start": 32.43,
+   "end": 37.25
+  },
+  {
+   "id": "dance",
+   "scene": "dance",
+   "who": "NARRATOR",
+   "text": "Friday. The school dance. You walk in. Same face. Same suit.",
+   "start": 37.51,
+   "end": 41.63
+  },
+  {
+   "id": "two",
+   "scene": "dance",
+   "who": "ZOE",
+   "text": "Wait. Why are there 2 of you?",
+   "start": 41.79,
+   "end": 44.51
+  },
+  {
+   "id": "vote",
+   "scene": "dance",
+   "who": "NARRATOR",
+   "text": "Expose his bet in front of everyone? Or turn off the lights, and take her hand? A or B?",
+   "start": 44.67,
+   "end": 51.59
+  }
+ ]
+}

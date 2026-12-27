@@ -1,0 +1,102 @@
+{
+ "duration": 50.79,
+ "estimated": true,
+ "lines": [
+  {
+   "id": "offer",
+   "scene": "door",
+   "who": "MOM",
+   "text": "50,000 dollars. Never speak to my daughter again.",
+   "start": 0.0,
+   "end": 3.07
+  },
+  {
+   "id": "price",
+   "scene": "door",
+   "who": "MOM",
+   "text": "Boys like you always have a price.",
+   "start": 3.23,
+   "end": 5.95
+  },
+  {
+   "id": "take",
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "You've loved Clara for 3 years. And you take the money.",
+   "start": 6.11,
+   "end": 10.23
+  },
+  {
+   "id": "sold",
+   "scene": "home",
+   "who": "MOM",
+   "text": "He sold you, darling. It took him 10 seconds.",
+   "start": 10.49,
+   "end": 13.91
+  },
+  {
+   "id": "cut",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "Clara sees your signature. She cuts your photo in half.",
+   "start": 14.07,
+   "end": 17.84
+  },
+  {
+   "id": "dream",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "What she doesn't know? Her mom said no to music school. Too expensive for a silly dream.",
+   "start": 18.0,
+   "end": 24.21
+  },
+  {
+   "id": "paid",
+   "scene": "school",
+   "who": "NARRATOR",
+   "text": "So you paid for it. All 50,000 dollars. In secret.",
+   "start": 24.47,
+   "end": 28.24
+  },
+  {
+   "id": "who",
+   "scene": "home",
+   "who": "CLARA",
+   "text": "Somebody paid for my school! Mom, was it you?",
+   "start": 28.5,
+   "end": 31.92
+  },
+  {
+   "id": "lie",
+   "scene": "home",
+   "who": "MOM",
+   "text": "Of course it was me.",
+   "start": 32.08,
+   "end": 34.1
+  },
+  {
+   "id": "concert",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Her first concert. 2,000 people. She thanks her mother. You're at the back, with the receipt.",
+   "start": 34.36,
+   "end": 40.23
+  },
+  {
+   "id": "double",
+   "scene": "stage",
+   "who": "MOM",
+   "text": "1 word to her, and you pay me back double.",
+   "start": 40.39,
+   "end": 44.16
+  },
+  {
+   "id": "vote",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Expose her mom right now? Or hide the receipt in Clara's violin case? A or B?",
+   "start": 44.32,
+   "end": 50.19
+  }
+ ]
+}

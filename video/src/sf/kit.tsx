@@ -93,7 +93,7 @@ export const CAST = {
   // fire1
   FINN: P0("#EFC6A6", "#6B4330", "#4C7F60", "curls"), DEAN: P0("#F0C09A", "#D9B36A", "#4B7FC4", "crop", { jaw: 102, chin: 14, bw: 16 }), RUBY: P0("#F3C9AE", "#8A3A2A", "#3F7F78", "pony", GIRL), ELI: P0("#F3C9AE", "#8A3A2A", "#3F7F78", "messy", { jaw: 84, chin: 0, bw: 9 }),
   // twin1: one face, two haircuts
-  REED: P0("#F2CDAE", "#2A2A3A", "#2A2A3A", "messy"), JACE: P0("#F2CDAE", "#2A2A3A", "#2A2A3A", "sweep"), ZOE: P0("#F2CDAE", "#2A2A3A", "#2A2A3A", "bun", GIRL),
+  REED: P0("#F2CDAE", "#2A2A3A", "#2A2A3A", "messy"), JACE: P0("#F2CDAE", "#2A2A3A", "#2A2A3A", "messy"), ZOE: P0("#F2CDAE", "#2A2A3A", "#2A2A3A", "bun", GIRL),
   // clock1
   THEO: P0("#D8B08C", "#30303C", "#30303C", "curls", { glasses: true }), MAYA: P0("#B98060", "#26222E", "#30303C", "braids", GIRL), RYDER: P0("#E8C0A0", "#40404C", "#30303C", "sweep", { jaw: 100, chin: 14, bw: 16 }), TEACH: P0("#E8C0A0", "#8A8A96", "#30303C", "older", { jaw: 100, chin: 12, glasses: true }),
   // deal1
