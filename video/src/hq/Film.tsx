@@ -184,7 +184,7 @@ const HOOK = f("dying", 0.36); // the opening title is gone before the monitor
 const LIST: [number, React.FC<P>][] = [
   [0, Rush], [HOOK + 0.35, Flat], [f("dying", 0.68), Watch], [pre("paid"), Pay], [pre("insult"), Insult], [pre("app"), App], [pre("marry"), Marry],
   [pre("enter"), Lie], [pre("hug"), Hug], [pre("nocheck"), NoCheck], [pre("prom"), Prom], [pre("hero"), Hero], [pre("call"), Bill], [f("call", 0.8), Alone],
-  [f("pay", 0.64), GetsIvy], [pre("vote"), Vote],
+  [f("pay", 0.71), GetsIvy], [pre("vote"), Vote],
 ];
 const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter"][] = [["insult", "flash"], ["app", "iris"], ["marry", "whip"], ["call", "shatter"], ["vote", "flash"]];
 const COLORS = { NARRATOR: "#FFFFFF", IVY: "#D3C2FF", DAD: "#FFC08A", BRETT: "#FF9A9A" };

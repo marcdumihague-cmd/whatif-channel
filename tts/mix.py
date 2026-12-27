@@ -129,11 +129,11 @@ def hype_kit():  # swoosh on every scene change; riser into and impact on every 
 
 # ---------- upbeat bed (user 2026-12-03: the slow pad made videos "sleepy"): 116 bpm, four-on-the-floor kick,
 # bouncing bass, plucked major-key chord stabs on the off-beats, a soft clap on 2 and 4. All low-passed (no highs).
-def beat(total, bpm=116):
+def beat(total, bpm=116, prog=None):
     from scipy.signal import butter, sosfilt
     out = np.zeros(total, dtype=np.float32)
     b = 60 / bpm
-    prog = [[261.63, 329.63, 392.0], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63]]  # C G Am F
+    prog = prog or [[261.63, 329.63, 392.0], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63]]  # C G Am F
     def put(clip, at):
         i = int(at * SR)
         if i < total:
@@ -850,7 +850,7 @@ sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # c
 if "--stem" in sys.argv:  # the effects alone, for the long cut (video/src/gl) to reuse
     sf.write(pub / "sfx.wav", sfx, SR)
 sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
-music = beat(n)
+music = beat(n, 104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [164.81, 196.0, 246.94]]) if name == "hearthq" else beat(n)  # Am F Dm Em: its own, darker bed
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)
 for l in L:

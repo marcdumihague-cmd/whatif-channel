@@ -33,7 +33,7 @@
    "id": "insult",
    "scene": "hosp",
    "who": "DAD",
-   "text": "Get out, charity case. My daughter will never date trash like you.",
+   "text": "Look at you. No money. No future. My daughter is not dating trash like you.",
    "hit": true
   },
   {
@@ -46,63 +46,63 @@
    "id": "marry",
    "scene": "ward",
    "who": "IVY",
-   "text": "A stranger saved my dad. I'd marry whoever that is."
+   "text": "Somebody paid for Dad's surgery. If I ever find him, I'm marrying him."
   },
   {
    "id": "enter",
    "scene": "ward",
    "who": "NARRATOR",
-   "text": "Then Brett walks in."
+   "text": "And that's when Brett shows up."
   },
   {
    "id": "lie",
    "scene": "ward",
    "who": "BRETT",
-   "text": "It was me. I paid for it.",
+   "text": "Yeah, that was me. I paid.",
    "hit": true
   },
   {
    "id": "hug",
    "scene": "ward",
    "who": "DAD",
-   "text": "Son. You saved my life."
+   "text": "You're the reason I'm alive, son."
   },
   {
    "id": "nocheck",
    "scene": "ward",
    "who": "NARRATOR",
-   "text": "He's lying. But the donor is anonymous. Nobody can check."
+   "text": "Brett never paid a cent. But you signed it anonymous. So nobody knows it was you."
   },
   {
    "id": "prom",
    "scene": "prom",
    "who": "DAD",
-   "text": "Brett's taking you to prom. He earned it."
+   "text": "Brett is taking you to prom. That boy deserves it."
   },
   {
    "id": "hero",
    "scene": "prom",
    "who": "IVY",
-   "text": "Sorry. He's kind of a hero."
+   "text": "I'm sorry. He saved my dad's life."
   },
   {
    "id": "call",
    "scene": "call",
    "who": "NARRATOR",
-   "text": "Then the hospital calls. The second payment is due Friday. 100,000 dollars."
+   "text": "That night, the hospital calls. There's a second payment. 100,000 dollars, by Friday."
   },
   {
    "id": "pay",
    "scene": "call",
    "who": "NARRATOR",
-   "text": "Pay it, and Brett gets the credit again. And he gets Ivy.",
+   "text": "If you pay, Brett looks like a hero twice. And he gets Ivy.",
    "hit": true
   },
   {
    "id": "vote",
    "scene": "end",
    "who": "NARRATOR",
-   "text": "Expose Brett in front of everyone, or tell only Ivy the truth? A or B?"
+   "text": "So, do you expose Brett in front of everyone? Or tell only Ivy? A or B?"
   }
  ]
 }
