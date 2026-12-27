@@ -162,6 +162,24 @@ a crowd) with `Bench`, `Chat` (a phone full screen: bubbles, a message typing it
 **Order that worked** (idea to finished stills in under an hour): script with an `id` per line -> start the voices in the background -> cast
 sheet -> sets on one test sheet -> all shots in one go -> stills every 0.8 s -> one list of fixes -> only the changed stills again.
 
+## One rig, three looks (`video/src/rig/kit.tsx`, 2026-12-27, misterwhatif: `dog1`, `scholar1`, `fire1`)
+
+One character rig that draws the same person in three ways. Wrap the film in `<LookCtx.Provider value="paper" | "soft" | "ink">`:
+
+| Look | What it does | Used in |
+|---|---|---|
+| `paper` | cut-out layers: cream edge and hard shadow on every shape; figures move at 15 fps (`Paper12`) like stop motion | `video/src/nd/` (dog1) |
+| `soft` | the soft kit's matte volumes, blurred rooms, light captions | `video/src/gs/` (scholar1) |
+| `ink` | black outline, 6 greys, halftone dots; only the four `FIRE` colours stay | `video/src/fr/` (fire1) |
+
+- **New character = one line** in `CAST` (skin, hair colour, eye colour, jaw, one of 13 `style` haircuts, glasses, lashes) and one in `FIT` (clothes: rain
+  coat, polo, suit, tee, apron, sweater, hoodie, puffer, blazer). Cast there now is misterwhatif's: add your own names, don't borrow.
+- **`Person`**: neck at (x, y); `L`/`R` hands are `[x, y, turn, "fist" | "open" | "point" | "thumb"]` or a list of `[time, hand]`; `hold` draws behind the arms,
+  `over` in front (a dog, a tray, a letter); `legs="run"`, `soot`, `burn`, `bounce`, `mood` (15 faces, can change mid-shot).
+- **Text**: `Title` (2 lines, readable on frame 1; captions wait until it leaves), `Captions`, `Tag` (a name, once per person), `Vote` (two cards + the follow line under them).
+- Look for a new story: make the sets with `Vol` and `rr`/`el`, about 15 lines each, and every look draws them right.
+- `nd/dog.tsx` has a dog (sitting, held, running; happy, growling, sad, alert).
+
 ## Commands
 
 Voice, lips and mix are the same as for every other video. Then:
@@ -224,6 +242,13 @@ Agents only when the user asks for them.
 - Changed one shot? Re-render only the chunk that holds it (`--frames=`) and join again: about 1-2 min instead of 5.
 - Speed: no feTurbulence, feMorphology or large SVG filters, and blur on at most 2 layers per set.
 
+- **Rendering while voices are being made ran out of memory** and killed both voice jobs. One at a time, or render single chunks with `--concurrency 2`.
+- **Bars, posts and gates cross faces.** Leave a gap wider than the face (300 between bars for a face of 250) and put the hands on the bars, on top.
+- **Someone falling: check that the face is still in the picture.** Turning a body around the feet throws the head out of the frame.
+- **A held pet or box hides the mouth** if it sits at the chest: put its neck 200 or more below the person's neck.
+- **Angry or sad eyebrows are easy to swap.** Angry = inner ends down; sad = inner ends up. Look at one still of each.
+- **A slow push-in crops anything near the edge** (a clock, a poster). Check the last frame of the shot, not only the first.
+
 ## What changed
 
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
@@ -234,3 +259,4 @@ Agents only when the user asks for them.
 - Person ids are shared by all channels: prefix yours if the name is taken (`LNORA`), and pull before adding a cast.
 - 2026-12-27 (evening): user feedback on the look; soft style, "Easy to follow" rules, real lip-sync, first numbers.
 - 2026-12-27 (misterwhatif, evening): texts1 re-synced (mouth score 0.15 -> 0.64) and calmed down after the user's verdict; blur edge fix.
+- 2026-12-27 (misterwhatif, night): one rig with three looks (`video/src/rig/`), six new mistakes to skip.
