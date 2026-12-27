@@ -4,7 +4,7 @@ import { AbsoluteFill, Composition, registerRoot, useCurrentFrame } from "remoti
 import { DAY, Emo, NIGHT, Plane, Stage, Who } from "../hq/core";
 import { Actor } from "../hq/body";
 
-const CAST: Who[] = ["MILO", "NORA", "TANNER"], EMO: Emo[] = ["neutral", "love", "smug", "shocked", "cry", "determined"];
+const CAST: Who[] = ["MILO", "LNORA", "TANNER"], EMO: Emo[] = ["neutral", "love", "smug", "shocked", "cry", "determined"];
 const Sheet: React.FC = () => {
   const p = Math.floor(useCurrentFrame() / 30), t = 1.4;
   return <Stage cam={{ x: 540, y: 960, z: 1 }}><AbsoluteFill style={{ background: p % 2 ? "linear-gradient(#4A447C,#1E1B40)" : "linear-gradient(#C98F6A,#6A5A92)" }} /><Plane>

@@ -16,4 +16,4 @@ series anymore." The old name ("Locked In") and picture came from the mall serie
 Instagram's edit screen is the real check.
 **The user sets these** (the API can't change profile fields). The API account id stays the same, so posting keeps working.
 **Cast of this account:** Milo (you: curls, round gold glasses, mustard hoodie), Nora (black bob, yellow clip), Tanner (rich kid, slicked hair).
-In `video/src/hq/` as `MILO`, `NORA`, `TANNER`; never use them on another account.
+In `video/src/hq/` as `MILO`, `LNORA`, `TANNER`; never use them on another account.
