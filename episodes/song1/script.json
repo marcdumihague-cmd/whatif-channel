@@ -1,0 +1,96 @@
+{
+ "title": "My Best Friend Stole My Song and Got Famous (Part 1)",
+ "series": "song",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "COLE": "rich",
+  "MIA": "waitress"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "crowd",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "20,000 people are screaming your song. Nobody knows you wrote it.",
+   "hit": true
+  },
+  {
+   "id": "thief",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "That's Cole. Your best friend. He stole it.",
+   "hit": true
+  },
+  {
+   "id": "wrote",
+   "scene": "garage",
+   "who": "YOU",
+   "text": "I wrote it for Mia. Please don't show anyone."
+  },
+  {
+   "id": "swear",
+   "scene": "garage",
+   "who": "COLE",
+   "text": "Bro. I would never."
+  },
+  {
+   "id": "post",
+   "scene": "phone",
+   "who": "NARRATOR",
+   "text": "He posted it that night. 40 million views. 900,000 dollars.",
+   "hit": true
+  },
+  {
+   "id": "mia",
+   "scene": "hall",
+   "who": "MIA",
+   "text": "He wrote it about me. Nobody has ever done that for me."
+  },
+  {
+   "id": "ask",
+   "scene": "hall",
+   "who": "YOU",
+   "text": "Cole. Tell her the truth."
+  },
+  {
+   "id": "nobody",
+   "scene": "hall",
+   "who": "COLE",
+   "text": "You're a nobody with a broken guitar. Who's going to believe you?",
+   "hit": true
+  },
+  {
+   "id": "date",
+   "scene": "garage",
+   "who": "NARRATOR",
+   "text": "But Cole forgot 1 thing. You recorded the night you wrote it. The date is on the video.",
+   "hit": true
+  },
+  {
+   "id": "tonight",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Tonight, Mia is in the front row. And you got a job running the big screen."
+  },
+  {
+   "id": "finger",
+   "scene": "booth",
+   "who": "NARRATOR",
+   "text": "Cole starts singing. Your finger is on play.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "booth",
+   "who": "NARRATOR",
+   "text": "Expose Cole in front of 20,000 people? Or show only Mia? A or B?"
+  }
+ ]
+}
