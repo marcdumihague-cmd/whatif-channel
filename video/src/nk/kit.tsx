@@ -31,7 +31,7 @@ export const Limb: React.FC<{ p: P[]; w: number; c: string }> = ({ p, w, c }) =>
   const look = useLook(), d = "M" + p.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join("L"), q = { d, fill: "none", strokeLinecap: "round", strokeLinejoin: "round" } as const;
   if (look === "paper") return <g>{[[5, 7, 0.16], [9, 13, 0.1]].map(([x, y, o]) => <path key={x} {...q} transform={`translate(${x} ${y})`} stroke="#3A1E2E" opacity={o} strokeWidth={w} />)}<path {...q} stroke={c} strokeWidth={w} /></g>;
   if (look === "noir") return <g><path {...q} stroke={mix(c, NAVY, 0.62)} strokeWidth={w} /><path {...q} transform={`translate(${-w * 0.12} ${-w * 0.05})`} stroke={mix(mix(c, LAMP, 0.16), NAVY, 0.1)} strokeWidth={w * 0.74} /></g>;
-  return <g>{[0, 0.25, 0.5, 0.75, 1].map((k) => <path key={k} {...q} transform={`translate(${-k * w * 0.08} ${-k * w * 0.1})`} stroke={mix(mix(c, PLUM, 0.26), lite(c, 0.05), k)} strokeWidth={w * (1 - k * 0.55)} />)}</g>;
+  return <g>{Array.from({ length: 13 }, (_, i) => i / 12).map((k) => <path key={k} {...q} transform={`translate(${-k * w * 0.08} ${-k * w * 0.1})`} stroke={mix(mix(c, PLUM, 0.26), lite(c, 0.05), k)} strokeWidth={w * (1 - k * 0.55)} />)}</g>;
 };
 
 // ---------- faces ----------

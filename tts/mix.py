@@ -802,6 +802,38 @@ elif name in ("dog1", "scholar1", "fire1"):  # night work 2026-12-27; cues mirro
         place(sfx, whoosh(0.7), F("lying", 0.2), 0.3); place(sfx, thump(), F("lighter", 0.5) + 0.1, 0.4)
         for k in range(4): place(sfx, beat_, S(I["threat"]) + k * 0.7, 0.3)
         quiets += [(S(I["threat"]) - 0.1, E(I["threat"])), (S(I["hands"]) - 0.1, E(I["hands"]))]
+elif name in ("lift", "auction", "party"):  # cues mirror video/src/nk/<name>.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_, buzz = es("heart/beat"), es("phone/vibrate")
+    place(sfx, impact(), 0.0, 0.3)
+    if name == "lift":
+        place(sfx, hum(E(I["crazy"])), 0.0, 0.05)  # the shaft
+        place(sfx, thump(), S(I["fact"]) + 0.05, 0.5)  # the bag lands on the scale
+        for k in range(7): place(sfx, thump(), S(I["out"]) + k * 0.42, 0.22)  # rungs
+        place(sfx, whoosh(1.0), F("holds", 0.62) + 0.2, 0.22)  # the slip
+        for k in range(5): place(sfx, beat_, S(I["help"]) + k * 0.6, 0.32)
+        place(sfx, whoosh(2.2), F("so", 0.5), 0.16)  # money down the shaft
+        place(sfx, impact(), S(I["rain"]) + 0.15, 0.35)  # she has you
+        quiets = [(S(I["prob"]) - 0.1, E(I["igo"])), (F("holds", 0.62), E(I["help"]))]
+    elif name == "auction":
+        for k in ("all", "five", "six", "eight", "nine"): place(sfx, swoosh(), S(I[k]) - 0.1, 0.22)  # paddles go up
+        place(sfx, impact(), F("five", 0.7), 0.2)  # the crusher
+        for k in range(9): place(sfx, thump(), F("wash", 0.45) + 0.2 + k * 0.16, 0.12)  # notes into the jar
+        place(sfx, knock() * 0.5, S(I["sold"]) + 0.08, 0.7); place(sfx, impact(), S(I["sold"]) + 0.1, 0.35)  # the gavel
+        place(sfx, whoosh(1.8), S(I["house"]) - 0.1, 0.08)  # the car rolls in
+        place(sfx, thump(), F("house", 0.5) + 0.3, 0.3)  # the key lands
+        for k in range(5): place(sfx, beat_, S(I["note"]) + k * 0.8, 0.28)
+        place(sfx, whoosh(3.0), S(I["end"]) - 0.2, 0.06)  # the road
+        quiets = [(S(I["took"]) - 0.1, E(I["took"])), (S(I["back"]) - 0.1, E(I["note"]))]
+    else:
+        for k in range(4): place(sfx, knock() * 0.5, S(I["three"]) + k * 0.5, 0.14)  # the clock
+        place(sfx, buzz, S(I["msg"]) + 0.3, 0.3); place(sfx, buzz, F("msg", 0.6), 0.25)
+        for k in range(8): place(sfx, thump(), F("views", 0.36) + k * 0.2, 0.16)  # viewers pour in
+        place(sfx, whoosh(3.2), S(I["lights"]) + 0.2, 0.07); place(sfx, whoosh(2.4), S(I["bus"]) - 0.1, 0.1)  # cars, then the bus
+        place(sfx, impact(), S(I["band"]) - 0.1, 0.25)
+        place(sfx, thump(), E(I["cancel"]) + 0.32, 0.6)  # the door
+        quiets = [(S(I["candle"]) - 0.1, E(I["dont"])), (F("cancel", 0.5), E(I["invited"]))]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
@@ -813,7 +845,10 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "dog1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "scholar1": (100, [[130.81, 164.81, 196.0], [110.0, 130.81, 164.81], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]]),  # C Am F G
         "fire1": (122, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
-        "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]])}  # F C Dm Bb: each version its own bed
+        "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),
+        "lift": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
+        "auction": (104, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
+        "party": (116, [[130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]])}  # C Am F G; letters = F C Dm Bb: each version its own bed
 music = beat(n, *BEDS.get(name, ()))
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)

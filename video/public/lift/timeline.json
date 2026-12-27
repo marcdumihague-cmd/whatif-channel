@@ -1,0 +1,177 @@
+{
+ "duration": 51.169,
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "This elevator is about to fall. And he'd rather lose her than his money.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.752
+  },
+  {
+   "id": "stuck",
+   "scene": "stuck",
+   "who": "NARRATOR",
+   "text": "You're stuck 40 floors up, with your crush, Maya. Her boyfriend, Derek. And his bag. 1 million dollars.",
+   "start": 4.012,
+   "end": 10.549
+  },
+  {
+   "id": "heavy",
+   "scene": "stuck",
+   "who": "VOICE",
+   "text": "You're too heavy! Lose 100 pounds, now!",
+   "start": 10.709,
+   "end": 13.676
+  },
+  {
+   "id": "fact",
+   "scene": "stuck",
+   "who": "NARRATOR",
+   "text": "In twenties, a million dollars weighs 110 pounds.",
+   "start": 13.836,
+   "end": 16.752
+  },
+  {
+   "id": "throw",
+   "scene": "stuck",
+   "who": "MAYA",
+   "text": "Derek! Throw the bag!",
+   "start": 16.912,
+   "end": 18.425
+  },
+  {
+   "id": "crazy",
+   "scene": "stuck",
+   "who": "DEREK",
+   "text": "Are you crazy? There's a ladder out there. You go.",
+   "start": 18.585,
+   "end": 21.607
+  },
+  {
+   "id": "fall",
+   "scene": "stuck",
+   "who": "MAYA",
+   "text": "I'll fall!",
+   "start": 21.767,
+   "end": 22.827
+  },
+  {
+   "id": "prob",
+   "scene": "stuck",
+   "who": "DEREK",
+   "text": "Probably not.",
+   "hit": true,
+   "start": 22.987,
+   "end": 23.959
+  },
+  {
+   "id": "igo",
+   "scene": "climb",
+   "who": "YOU",
+   "text": "I'll go.",
+   "start": 24.219,
+   "end": 24.875
+  },
+  {
+   "id": "out",
+   "scene": "climb",
+   "who": "NARRATOR",
+   "text": "So you climb out. In the dark. 40 floors up.",
+   "start": 25.035,
+   "end": 27.665
+  },
+  {
+   "id": "holds",
+   "scene": "climb",
+   "who": "NARRATOR",
+   "text": "The elevator holds. They're safe. Then your hand slips.",
+   "hit": true,
+   "start": 27.825,
+   "end": 31.014
+  },
+  {
+   "id": "help",
+   "scene": "climb",
+   "who": "MAYA",
+   "text": "Derek, help me pull him up!",
+   "start": 31.174,
+   "end": 32.824
+  },
+  {
+   "id": "bag",
+   "scene": "climb",
+   "who": "DEREK",
+   "text": "I can't. I'm holding the bag.",
+   "start": 32.984,
+   "end": 34.829
+  },
+  {
+   "id": "so",
+   "scene": "throw",
+   "who": "NARRATOR",
+   "text": "So Maya takes the bag. And throws it down the shaft.",
+   "hit": true,
+   "start": 35.089,
+   "end": 37.794
+  },
+  {
+   "id": "money",
+   "scene": "throw",
+   "who": "DEREK",
+   "text": "My money!",
+   "start": 37.954,
+   "end": 38.872
+  },
+  {
+   "id": "rain",
+   "scene": "throw",
+   "who": "NARRATOR",
+   "text": "And she grabs you with both hands.",
+   "start": 39.032,
+   "end": 40.75
+  },
+  {
+   "id": "safe",
+   "scene": "lobby",
+   "who": "NARRATOR",
+   "text": "An hour later, you're all out.",
+   "start": 41.01,
+   "end": 42.659
+  },
+  {
+   "id": "gofind",
+   "scene": "lobby",
+   "who": "MAYA",
+   "text": "It's 40 floors down, Derek. Go get it.",
+   "start": 42.819,
+   "end": 45.4
+  },
+  {
+   "id": "hood",
+   "scene": "end",
+   "who": "YOU",
+   "text": "One landed in my hood.",
+   "start": 45.66,
+   "end": 46.975
+  },
+  {
+   "id": "dinner",
+   "scene": "end",
+   "who": "MAYA",
+   "text": "Good. Then dinner's on you.",
+   "start": 47.135,
+   "end": 48.965
+  },
+  {
+   "id": "end",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "What would you do?",
+   "start": 49.125,
+   "end": 49.969
+  }
+ ]
+}

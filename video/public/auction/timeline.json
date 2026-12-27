@@ -1,0 +1,174 @@
+{
+ "duration": 67.62,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Your crush is crying. Because you just bought her dead dad's car.",
+   "start": 0.0,
+   "end": 4.39,
+   "id": "hook"
+  },
+  {
+   "scene": "bid",
+   "who": "SELLER",
+   "text": "The red convertible! Who wants it?",
+   "start": 4.65,
+   "end": 6.98,
+   "id": "open"
+  },
+  {
+   "scene": "bid",
+   "who": "RUBY",
+   "text": "3,000 dollars! It was my dad's. It's all I have.",
+   "start": 7.14,
+   "end": 10.84,
+   "id": "all"
+  },
+  {
+   "scene": "bid",
+   "who": "PRESTON",
+   "text": "5,000. I'm gonna crush it for my channel.",
+   "start": 11.0,
+   "end": 14.01,
+   "id": "five"
+  },
+  {
+   "scene": "bid",
+   "who": "NARRATOR",
+   "text": "Every Sunday, her dad paid you to wash that car. You saved every dollar. For college.",
+   "start": 14.17,
+   "end": 19.94,
+   "id": "wash"
+  },
+  {
+   "scene": "bid",
+   "who": "YOU",
+   "text": "6,000!",
+   "start": 20.1,
+   "end": 20.71,
+   "id": "six"
+  },
+  {
+   "scene": "bid",
+   "who": "PRESTON",
+   "text": "8,000. Go home, car wash boy.",
+   "start": 20.87,
+   "end": 23.2,
+   "id": "eight"
+  },
+  {
+   "scene": "bid",
+   "who": "YOU",
+   "text": "9,400.",
+   "start": 23.36,
+   "end": 23.97,
+   "id": "nine"
+  },
+  {
+   "scene": "bid",
+   "who": "NARRATOR",
+   "text": "That's all of it. 4 years of Sundays.",
+   "start": 24.13,
+   "end": 27.14,
+   "id": "that"
+  },
+  {
+   "scene": "bid",
+   "who": "PRESTON",
+   "text": "For that junk? Keep it.",
+   "start": 27.3,
+   "end": 29.29,
+   "id": "junk"
+  },
+  {
+   "scene": "bid",
+   "who": "SELLER",
+   "text": "Sold!",
+   "start": 29.45,
+   "end": 30.06,
+   "id": "sold"
+  },
+  {
+   "scene": "hate",
+   "who": "RUBY",
+   "text": "You knew what it meant to me. And you took it.",
+   "start": 30.32,
+   "end": 34.36,
+   "id": "took"
+  },
+  {
+   "scene": "hate",
+   "who": "NARRATOR",
+   "text": "She runs before you can say a word.",
+   "start": 34.52,
+   "end": 37.54,
+   "id": "runs"
+  },
+  {
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "So that night, you park it at her house. You leave the keys on the seat. And you walk home.",
+   "start": 37.8,
+   "end": 44.93,
+   "id": "house"
+  },
+  {
+   "scene": "visor",
+   "who": "NARRATOR",
+   "text": "She gets in. She pulls down the sun visor. And a photo falls out.",
+   "start": 45.19,
+   "end": 50.27,
+   "id": "visor"
+  },
+  {
+   "scene": "visor",
+   "who": "RUBY",
+   "text": "It's Dad. And you.",
+   "start": 50.43,
+   "end": 52.07,
+   "id": "photo"
+  },
+  {
+   "scene": "visor",
+   "who": "NARRATOR",
+   "text": "On the back, he wrote:",
+   "start": 52.23,
+   "end": 54.22,
+   "id": "back"
+  },
+  {
+   "scene": "visor",
+   "who": "RUBY",
+   "text": "Best kid I know. He's in love with my daughter. Too scared to tell her.",
+   "start": 54.38,
+   "end": 59.8,
+   "id": "note"
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "5 minutes later, there's a car outside your house.",
+   "start": 60.06,
+   "end": 63.41,
+   "id": "honk"
+  },
+  {
+   "scene": "end",
+   "who": "RUBY",
+   "text": "Get in. You're driving.",
+   "start": 63.57,
+   "end": 65.22,
+   "id": "getin"
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "What would you do?",
+   "start": 65.38,
+   "end": 67.02,
+   "id": "end"
+  }
+ ]
+}
