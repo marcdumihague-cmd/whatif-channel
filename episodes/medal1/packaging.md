@@ -1,4 +1,4 @@
-# Packaging: fire1 (Instagram trial, Ghost account)
+# Packaging: medal1 (Instagram trial, Ghost account)
 **Status: finished files wait for the user's OK. Not posted.**
 Title: I Saved My Crush's Brother. He Took the Medal (Part 1)
 Hook on screen: I SAVED HER BROTHER / HE GOT THE MEDAL

@@ -1,8 +1,8 @@
-// fire1: "I Saved My Crush's Brother. He Took the Medal". Ink look: black, white, grey, and orange only for fire, burns and the medal.
+// medal1: "I Saved My Crush's Brother. He Took the Medal". Ink look: black, white, grey, and orange only for fire, burns and the medal.
 import React from "react";
 import { registerRoot } from "remotion";
-import tl from "../../public/fire1/timeline.json";
-import lipData from "../../public/fire1/lips.json";
+import tl from "../../public/medal1/timeline.json";
+import lipData from "../../public/medal1/lips.json";
 import { lipsFor, makeFilm, useTimes } from "./film";
 import { easeOut, HandAt, lerp, Lips, LookCtx, Person, Shot, Vol } from "./kit";
 import { Bg, Cheque, Crowd, Flames, Hand, Medal, Mic, noise, rr } from "./props";
@@ -16,7 +16,7 @@ const Kid: React.FC<{ t: number; mood?: any; lips?: Lips }> = ({ t, mood = "worr
 const HANDS = (t: number, burned: boolean, skin: string, col: string) => <g>{[-1, 1].map((S) => <g key={S} transform={`translate(${540 + S * 262} ${900 + noise(t * 1.4, S + 4) * 14}) scale(${S} 1)`}><Vol c={col} d={rr(-95, 210, 190, 900, 40)} /><LookCtx.Provider value={{ kind: "ink", spot: O, lw: 2 }}><Hand x={0} y={90} r={0} c={skin} s={4.4} open /></LookCtx.Provider>{burned && <g fill={O}><path d="M-70 40C-40 -20 30 0 50 50C80 90 20 150 -20 130C-70 120 -90 80 -70 40Z" /><path d="M-90 -150Q-70 -180 -58 -140L-66 -80Q-90 -80 -90 -150ZM40 -170Q62 -200 70 -150L62 -90Q36 -90 40 -170Z" /></g>}</g>)}</g>;
 
 registerRoot(makeFilm({
-  id: "Fire1", ep: "fire1", tl, look: { kind: "ink", spot: O }, tint: O, title: ["I SAVED HER BROTHER", "HE GOT THE MEDAL"], titleUntil: 2.6,
+  id: "Medal1", ep: "medal1", tl, look: { kind: "ink", spot: O }, tint: O, title: ["I SAVED HER BROTHER", "HE GOT THE MEDAL"], titleUntil: 2.6,
   vote: { line: "vote", at: [0.02, 0.34], a: "Expose Dean right now", b: "Find out who started the fire" },
   shots: [
     [-1, (t, a, b) => <Shot t={t} a={0} b={b} from={[540, 960, 1.1]} to={[540, 930, 1.22]} back={<Inside t={t} />} blur={8}>

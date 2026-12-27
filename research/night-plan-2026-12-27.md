@@ -11,7 +11,7 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 | # | Name | Story | Look |
 |---|---|---|---|
 | 1 | song1 | best friend stole the song you wrote for your crush, 20,000 people sing it | soft, concert light |
-| 2 | fire1 | you ran into the fire for your crush's little brother; the quarterback took the medal | comic ink, orange the only colour |
+| 2 | medal1 | you ran into the fire for your crush's little brother; the quarterback took the medal | comic ink, orange the only colour |
 | 3 | twin1 | she fell for you in a dark elevator; your twin says it was him | two-colour print, blue you / orange him |
 | 4 | clock1 | only you see the countdown over people's heads; your crush has 24 hours | night silhouettes, glowing numbers |
 | 5 | deal1 | her mom paid you $50,000 to disappear, and tells her you sold her | cut paper |
@@ -19,11 +19,11 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 ## Steps (tick when done)
 - [x] Hourly wake-up, briefs to lockedin (3 standalones) and misterwhatif (3 series), daily task updated
 - [ ] Style study of other videos -> `research/style-study-2026-12-27.md`
-- [ ] Scripts for fire1, twin1, clock1, deal1 (song1 is voiced)
+- [ ] Scripts for medal1, twin1, clock1, deal1 (song1 is voiced)
 - [ ] Voices, lips, visemes, mix for all
 - [ ] Looks built in `video/src/sf/kit.tsx`
 - [ ] song1 finished
-- [ ] fire1 finished
+- [ ] medal1 finished
 - [ ] twin1 finished
 - [ ] clock1 finished
 - [ ] deal1 finished
