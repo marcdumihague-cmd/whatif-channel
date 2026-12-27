@@ -42,3 +42,4 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - lockedin's three are in too (media branch: lift 51 s, auction 56 s, party 55 s; one frame a second looked at, clean). All 11 exist.
 - 00:10 Spain time: lockedin's tip checked on our five: captions were off the voice (letter counts). Captions now use tts/wordtimes.py; all five re-rendering, then re-check, media branch, send again. The first five files sent are replaced.
 - 00:20 Spain time: the five re-rendered files are checked, on the media branch and sent to the user (these replace the first five). misterwhatif asked to do the same for dog1, scholar1, quiz1. Waiting for the user's OK to start the trials.
+- 00:25 Spain time: misterwhatif fixed wordtimes.py (first word after a pause was up to ~1 s early); our five are rendering once more with it, then check, media branch, send again. misterwhatif is redoing dog1, scholar1, quiz1; don't use the old copies.
