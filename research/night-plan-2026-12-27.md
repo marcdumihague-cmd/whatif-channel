@@ -18,7 +18,7 @@ One shared rig `video/src/rig/kit.tsx` with three looks. One person per shot, on
 - [x] scholar1: same
 - [x] fire1: same (finished, kept as a spare)
 - [x] quiz1: same, takes fire1's place
-- [ ] send the 3 files + text to the user, delete the hourly scheduled task "Night work: 3 new Part 1s"
+- [x] files + text sent to the user, hourly task deleted (22:20 UTC). Waiting for the OK, then ghost runs the trials.
 Also: texts1 posts 2026-12-28 12:04 UTC (own scheduled task).
 
 ## Is it already out there? (YouTube search with `scripts/saturation.sh`, 2026-12-27, no vidIQ credits)
@@ -27,3 +27,10 @@ Also: texts1 posts 2026-12-28 12:04 UTC (own scheduled task).
 - "i paid her scholarship animated story": no direct match; MSA "Someone Gave Me A 1 Million Dollar Tip" 24.5M shows big secret gifts pull.
 - "i lost a game show on purpose for my crush": nothing with this premise; nearest are lost-a-bet crush stories (21K).
 - "saved her from fire animated story": kids' cartoons and fantasy only.
+
+## Measured before posting (`eyes dna`, finished files)
+| | Length | Shots | Median shot | Cuts in first 3 s | Cuts/min | Words/min | Loudness |
+|---|---|---|---|---|---|---|---|
+| dog1 | 51.4 s | 30 | 1.63 s | 2 | 33.9 | 174 | -19.9 LUFS |
+| scholar1 | 54.0 s | 24 | 2.1 s | 2 | 25.6 | 169 | -19.4 |
+| quiz1 | 43.6 s | 26 | 1.43 s | 2 | 34.4 | 180 | -19.5 |

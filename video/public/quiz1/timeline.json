@@ -1,0 +1,128 @@
+{
+ "duration": 44.279,
+ "lines": [
+  {
+   "id": "wrong",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "This answer is worth 1 million dollars. And you're about to get it wrong. On purpose.",
+   "hit": true,
+   "start": 0.0,
+   "end": 4.735
+  },
+  {
+   "id": "crush",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "Because if you lose, your crush wins. And tomorrow, her family loses their house.",
+   "start": 4.895,
+   "end": 9.341
+  },
+  {
+   "id": "ask",
+   "scene": "s1",
+   "who": "HOST",
+   "text": "What is the capital of Australia?",
+   "start": 9.601,
+   "end": 11.905
+  },
+  {
+   "id": "know",
+   "scene": "s1",
+   "who": "NARRATOR",
+   "text": "You know it.",
+   "start": 12.065,
+   "end": 12.87
+  },
+  {
+   "id": "sydney",
+   "scene": "s1",
+   "who": "YOU",
+   "text": "Um... Sydney?",
+   "start": 13.03,
+   "end": 14.706
+  },
+  {
+   "id": "wins",
+   "scene": "s1",
+   "who": "HOST",
+   "text": "Wrong! Luna wins 1 million dollars!",
+   "start": 14.866,
+   "end": 18.137
+  },
+  {
+   "id": "saved",
+   "scene": "s1",
+   "who": "LUNA",
+   "text": "We can keep our house!",
+   "start": 18.297,
+   "end": 19.904
+  },
+  {
+   "id": "fixed",
+   "scene": "s2",
+   "who": "DREW",
+   "text": "That was me, Luna. I made sure you'd win.",
+   "hit": true,
+   "start": 20.165,
+   "end": 22.558
+  },
+  {
+   "id": "really",
+   "scene": "s2",
+   "who": "LUNA",
+   "text": "You did that for me?",
+   "start": 22.718,
+   "end": 23.886
+  },
+  {
+   "id": "dumb",
+   "scene": "s2",
+   "who": "DREW",
+   "text": "Thanks for being so dumb, loser.",
+   "start": 24.046,
+   "end": 25.729
+  },
+  {
+   "id": "tape",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "Then the boss of the show walks in. She watched the tape.",
+   "start": 25.989,
+   "end": 28.973
+  },
+  {
+   "id": "boss",
+   "scene": "s3",
+   "who": "BOSS",
+   "text": "Somebody fixed this game. Give me a name by midnight. Or Luna pays it all back.",
+   "hit": true,
+   "start": 29.133,
+   "end": 33.577
+  },
+  {
+   "id": "him",
+   "scene": "s3",
+   "who": "DREW",
+   "text": "It was him! He's the cheater!",
+   "start": 33.737,
+   "end": 35.848
+  },
+  {
+   "id": "tell",
+   "scene": "s4",
+   "who": "LUNA",
+   "text": "Please. Tell me it wasn't you.",
+   "start": 36.108,
+   "end": 38.592
+  },
+  {
+   "id": "vote",
+   "scene": "s5",
+   "who": "NARRATOR",
+   "text": "Tell her why you lost? Or take the blame, so she keeps her house? A or B?",
+   "start": 38.852,
+   "end": 43.079
+  }
+ ]
+}
