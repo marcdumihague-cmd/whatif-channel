@@ -1,0 +1,114 @@
+{
+ "duration": 48.216,
+ "lines": [
+  {
+   "id": "medal",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "You ran into a fire for your crush's little brother. He got the medal.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.784
+  },
+  {
+   "id": "eli",
+   "scene": "street",
+   "who": "RUBY",
+   "text": "Eli's still inside! Somebody help him!",
+   "start": 4.045,
+   "end": 7.392
+  },
+  {
+   "id": "run",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "Dean, the quarterback, doesn't move. You run in.",
+   "start": 7.552,
+   "end": 10.907
+  },
+  {
+   "id": "smoke",
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "You carry Eli through the smoke. Then your legs give out. 10 feet from the door.",
+   "start": 11.167,
+   "end": 15.609
+  },
+  {
+   "id": "grab",
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "Dean pulls the boy out of your arms. And leaves you there.",
+   "hit": true,
+   "start": 15.769,
+   "end": 18.827
+  },
+  {
+   "id": "got",
+   "scene": "street",
+   "who": "DEAN",
+   "text": "I got him! I saved him!",
+   "start": 19.087,
+   "end": 20.903
+  },
+  {
+   "id": "prize",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "He gets a medal. A 100,000 dollar scholarship. And Ruby. You get 2 burned hands.",
+   "start": 21.163,
+   "end": 27.576
+  },
+  {
+   "id": "coward",
+   "scene": "stage",
+   "who": "DEAN",
+   "text": "Hey, where were you that night? Hiding? Coward.",
+   "hit": true,
+   "start": 27.736,
+   "end": 30.208
+  },
+  {
+   "id": "mic",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Then little Eli takes the microphone.",
+   "start": 30.368,
+   "end": 32.116
+  },
+  {
+   "id": "hands",
+   "scene": "stage",
+   "who": "ELI",
+   "text": "That's not him. The one who saved me burned his hands.",
+   "hit": true,
+   "start": 32.276,
+   "end": 35.041
+  },
+  {
+   "id": "clean",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Everyone looks at Dean's hands. Not 1 scratch.",
+   "start": 35.201,
+   "end": 38.55
+  },
+  {
+   "id": "threat",
+   "scene": "stage",
+   "who": "DEAN",
+   "text": "Say 1 word, and I tell them you started the fire.",
+   "hit": true,
+   "start": 38.71,
+   "end": 41.392
+  },
+  {
+   "id": "vote",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Expose Dean right now? Or stay quiet and find out who really started it? A or B?",
+   "start": 41.552,
+   "end": 47.016
+  }
+ ]
+}

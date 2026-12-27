@@ -3,7 +3,7 @@
 // Mouths follow tts/visemes.py (`lips.vis` + `lips.amt`), eased between frames. Everything is a pure function of t.
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { clamp, dark, ease, easeOut, Keyed, keyed, lerp, lite, mix, noise, rnd, spring } from "../hq/core";
+import { clamp, dark, ease, easeOut, type Keyed, keyed, lerp, lite, mix, noise, rnd, spring } from "../hq/core";
 
 export type P = [number, number];
 export type Lips = { vis: string; amt: string };
@@ -18,7 +18,7 @@ export type Mood = keyof typeof FACE;
 // ---------- looks: the same people drawn five ways ----------
 // soft = matte volumes · ink = black, white and grey with one `spot` colour · print = flat, two inks (cream + `spot`) · night = dark figures, light eyes · paper = cut paper with an edge and a shadow
 export type LookKind = "soft" | "ink" | "print" | "night" | "paper";
-export type Look = { kind: LookKind; spot?: string; line?: string };
+export type Look = { kind: LookKind; spot?: string; line?: string; lw?: number };
 export const LookCtx = React.createContext<Look>({ kind: "soft" });
 export const luma = (c: string) => [1, 3, 5].reduce((a, i, k) => a + parseInt(c.slice(i, i + 2), 16) * [0.3, 0.59, 0.11][k], 0) / 255;
 const paint = (L: Look, c: string): string => {
@@ -35,7 +35,7 @@ const LINE: Record<LookKind, [string, number]> = { soft: ["none", 0], ink: ["#1D
 // ---------- matte volume: light from the upper left, warm shadow, never a white highlight ----------
 const SH = "#5B2F55";
 export const Vol: React.FC<{ d: string; c: string; k?: number; children?: React.ReactNode; tf?: string }> = ({ d, c, k = 1, children, tf }) => {
-  const id = "v" + React.useId().replace(/:/g, ""), L = React.useContext(LookCtx), [ln, lw] = LINE[L.kind];
+  const id = "v" + React.useId().replace(/:/g, ""), L = React.useContext(LookCtx), [ln, lw0] = LINE[L.kind], lw = L.lw ?? lw0;
   if (L.kind !== "soft") return <g transform={tf}>
     {L.kind === "paper" && <path d={d} fill="#2A1A2E" opacity={0.24} transform="translate(9 13)" />}
     <path d={d} fill={paint(L, c)} stroke={L.line ?? ln} strokeWidth={lw} strokeLinejoin="round" />{children && <><clipPath id={id + "c"}><path d={d} /></clipPath><g clipPath={`url(#${id}c)`}>{children}</g></>}
@@ -52,7 +52,7 @@ const Blob: React.FC<{ x: number; y: number; rx: number; ry: number; c: string; 
 };
 // a limb: one thick round tube, darker on its lower side
 export const Tube: React.FC<{ p: [P, P, P]; w: number; c: string }> = ({ p: [a, b, e], w, c }) => {
-  const L = React.useContext(LookCtx), [ln, lw] = LINE[L.kind], d = (x: number, y: number) => `M${a[0] + x} ${a[1] + y}Q${b[0] + x} ${b[1] + y} ${e[0] + x} ${e[1] + y}`;
+  const L = React.useContext(LookCtx), [ln, lw0] = LINE[L.kind], lw = L.lw ?? lw0, d = (x: number, y: number) => `M${a[0] + x} ${a[1] + y}Q${b[0] + x} ${b[1] + y} ${e[0] + x} ${e[1] + y}`;
   if (L.kind !== "soft") return <g fill="none" strokeLinecap="round">{L.kind === "paper" && <path d={d(8, 12)} stroke="#2A1A2E" strokeWidth={w} opacity={0.24} />}{lw > 0 && <path d={d(0, 0)} stroke={L.line ?? ln} strokeWidth={w + lw * 2 - 2} />}<path d={d(0, 0)} stroke={paint(L, c)} strokeWidth={w - 1} /></g>;
   return <g fill="none" strokeLinecap="round">{Array.from({ length: 16 }, (_, i) => i / 15).map((q) => <path key={q} d={d(-q * w * 0.1, -q * w * 0.13)} stroke={mix(mix(c, SH, 0.3), lite(c, 0.05), Math.sqrt(q))} strokeWidth={w * (1 - q * 0.66)} />)}</g>;
 };
@@ -137,7 +137,7 @@ export const Head: React.FC<{ who: Name; t: number; mood: Keyed<Mood>; turn?: nu
     </Vol>
     {[-1, 1].map((S) => { const q = e(S), R = 27, h = 31 * (f.wide ? 1.14 : 1), id = `${who}${S}`, open = 1 - lid; return <g key={S} transform={`translate(${q.x} -24) scale(${q.k * 1.22} 1.22)`}>
       <Blob x={0} y={0} rx={50} ry={48} c={SH} o={0.2} /><clipPath id={id}><path d={`M${-R - 2} ${h * 0.12}C${-R} ${-h * open * 1.15} ${R} ${-h * open * 1.15} ${R + 2} ${h * 0.12}C${R * 0.8} ${h * lerp(0.95, 0.3, clamp(lid))} ${-R * 0.8} ${h * lerp(0.95, 0.3, clamp(lid))} ${-R - 2} ${h * 0.12}Z`} /></clipPath>
-      {open > 0.1 ? <g clipPath={`url(#${id})`}><rect x={-34} y={-44} width={68} height={88} fill={nt ? "#FFFFFF" : "#FBF3EC"} /><circle cx={dart[0]} cy={dart[1] + 1} r={f.wide ? 15 : 18} fill={nt ? "#0B1030" : LK.kind === "soft" || LK.kind === "paper" ? D.iris : pt(D.iris)} /><circle cx={dart[0]} cy={dart[1] + 1} r={f.wide ? 7 : 9.5} fill="#2A1822" /><circle cx={dart[0] - 6} cy={dart[1] - 6} r={3.6} fill="#FFF" opacity={0.75} />
+      {open > 0.1 ? <g clipPath={`url(#${id})`}><rect x={-34} y={-44} width={68} height={88} fill={nt ? "#FFFFFF" : "#FBF3EC"} /><circle cx={dart[0]} cy={dart[1] + 1} r={f.wide ? 15 : 18} fill={nt ? "#0B1030" : LK.kind === "soft" || LK.kind === "paper" ? D.iris : LK.kind === "ink" ? "#1D1B22" : pt(D.iris)} /><circle cx={dart[0]} cy={dart[1] + 1} r={f.wide ? 7 : 9.5} fill="#2A1822" /><circle cx={dart[0] - 6} cy={dart[1] - 6} r={3.6} fill="#FFF" opacity={0.75} />
         <rect x={-34} y={-h * open - 8} width={68} height={17} fill={SH} opacity={0.22} /></g> : null}
       <path d={open > 0.1 ? `M${-R - 3} ${h * 0.12}C${-R} ${-h * open * 1.15} ${R} ${-h * open * 1.15} ${R + 3} ${h * 0.12}` : `M${-R} 4Q0 ${f.smile > 0 ? -8 : 14} ${R} 4`} fill="none" stroke={dkl} strokeWidth={D.lash ? 7 : 5.5} strokeLinecap="round" />
       {D.lash && <path d={`M${S * (R + 1)} 2l${S * 9} -8`} stroke={dkl} strokeWidth={5} strokeLinecap="round" />}
@@ -168,7 +168,7 @@ export const Person: React.FC<{ who: Name; t: number; x: number; y: number; s?: 
   return <g transform={`translate(${x} ${y}) scale(${s}) rotate(${lean * 0.4})`}>
     <Vol c={sk} d="M-46 -40H46L56 70H-56Z"><Blob x={0} y={-20} rx={80} ry={50} c={SH} o={0.6} /></Vol>
     <Vol c={C[0]} d={`M-52 ${26 + br}C-120 ${36 + br} -176 ${46 + br} -196 118C-214 300 -204 700 -200 1500H200C204 700 214 300 196 118C176 ${46 + br} 120 ${36 + br} 52 ${26 + br}C30 66 -30 66 -52 ${26 + br}Z`}>
-      {outfit === "varsity" && <><path d="M-62 20L-34 1500H34L62 20C30 70 -30 70 -62 20Z" fill="#F3EEE6" /><path d="M-60 24L-32 1500M60 24L32 1500" stroke="#EADFCF" strokeWidth={13} fill="none" /><text x={-112} y={190} fontSize={70} fontWeight={900} fill="#F3E3C4" fontFamily="Inter Display, Inter, sans-serif">{letter}</text></>}
+      {outfit === "varsity" && <><path d="M-62 20L-34 1500H34L62 20C30 70 -30 70 -62 20Z" fill={cp("#F3EEE6")} /><path d="M-60 24L-32 1500M60 24L32 1500" stroke={cp("#EADFCF")} strokeWidth={13} fill="none" /><text x={-112} y={190} fontSize={70} fontWeight={900} fill={cp("#F3E3C4")} fontFamily="Inter Display, Inter, sans-serif">{letter}</text></>}
       {outfit === "gown" && Array.from({ length: 34 }, (_, i) => <circle key={i} cx={-180 + (i * 67) % 370} cy={90 + (i * 83) % 560} r={6} fill="#7FA6BD" opacity={0.5} />)}
       {outfit === "hoodie" && <path d="M-22 60V190M22 60V176" stroke="#DDE3EE" strokeWidth={8} strokeLinecap="round" />}
       {(outfit === "leather" || outfit === "jacket" || outfit === "blazer") && <><path d={outfit === "blazer" ? "M-60 20L0 330L60 20Z" : "M-58 20L-26 1500H26L58 20Z"} fill={cp(outfit === "blazer" ? "#F3EADF" : "#EFE8DE")} /><path d={outfit === "blazer" ? "M-64 22L0 334L64 22M0 334V1500" : "M-60 22L-28 1500M60 22L28 1500"} fill="none" stroke={cp(mix(C[0], "#1A1020", 0.45))} strokeWidth={9} /></>}
@@ -176,7 +176,7 @@ export const Person: React.FC<{ who: Name; t: number; x: number; y: number; s?: 
       {outfit === "tee" && <path d="M-60 24Q0 90 60 24" fill="none" stroke={cp(mix(C[0], "#1A1020", 0.3))} strokeWidth={14} />}
       <Blob x={150} y={420} rx={150} ry={420} c={SH} o={0.4} /><Blob x={0} y={40} rx={120} ry={70} c={SH} o={0.4} />
     </Vol>
-    {outfit === "varsity" && <path d={`M-64 ${30 + br}Q0 ${92 + br} 64 ${30 + br}`} fill="none" stroke="#8E2C36" strokeWidth={24} strokeLinecap="round" />}
+    {outfit === "varsity" && <path d={`M-64 ${30 + br}Q0 ${92 + br} 64 ${30 + br}`} fill="none" stroke={cp("#8E2C36")} strokeWidth={24} strokeLinecap="round" />}
     <g transform={`translate(0 ${-104 + br * 0.6 + nod * 0.6}) rotate(${tilt} 0 80)`}><Head who={who} t={t} mood={mood} turn={turn} lips={lips} mt={mt} /></g>
     {front}{arm(-1, L)}{arm(1, R)}
   </g>;
@@ -200,6 +200,7 @@ export const Blanket: React.FC<{ t: number }> = ({ t }) => <><Vol c="#6F9A9A" d=
 // plain captions: 2-4 words, one weight, no outline and no jumping
 export const Caption: React.FC<{ text: string; k: number }> = ({ text, k }) => <div style={{ position: "absolute", left: 90, right: 90, top: 1470, textAlign: "center", fontFamily: "'Inter Display', Inter, sans-serif", fontWeight: 800, fontSize: 74, lineHeight: 1.08, color: "#FFF9F0", letterSpacing: -1, textShadow: "0 3px 22px rgba(50,20,45,0.75), 0 2px 6px rgba(50,20,45,0.6)", opacity: clamp(k * 2), transform: `translateY(${(1 - k) * 12}px)` }}>{text}</div>;
 export { clamp, dark, ease, easeOut, lerp, rnd };
+export type { Keyed };
 
 // a lifted shirt and what is under it: bandage (peel 0..1 = it comes off), or a real scar
 export const BellyShot: React.FC<{ t: number; at: number; who: Name; cloth: string; jacket?: string; scar?: boolean; peel?: number }> = ({ t, at, who, cloth, jacket, scar, peel = 0 }) => {

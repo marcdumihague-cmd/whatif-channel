@@ -861,7 +861,12 @@ if "--stem" in sys.argv:  # the effects alone, for the long cut (video/src/gl) t
     sf.write(pub / "sfx.wav", sfx, SR)
 sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
 BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [164.81, 196.0, 246.94]]),  # Am F Dm Em
-        "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]])}  # Em C G D: each version its own bed
+        "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
+        "song1": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
+        "fire1": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
+        "twin1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
+        "clock1": (100, [[130.81, 155.56, 196.0], [103.83, 130.81, 155.56], [116.54, 138.59, 174.61], [98.0, 123.47, 146.83]]),  # Cm Ab Bbm G
+        "deal1": (108, [[220.0, 261.63, 329.63], [146.83, 174.61, 220.0], [196.0, 246.94, 293.66], [130.81, 164.81, 196.0]])}  # Am Dm G C
 music = beat(n, *BEDS.get(name, ()))
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)

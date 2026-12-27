@@ -7,7 +7,7 @@ import { lipsFor, makeFilm, useTimes } from "./film";
 import { easeOut, HandAt, lerp, Lips, Person, Room, Shot, Tube, Vol } from "./kit";
 import { Bg, Crowd, Finger, Guitar, Mic, mix, noise, PhoneBig, rr, Txt } from "./props";
 
-const { s, e, f } = useTimes(tl), lp = lipsFor(tl, lipData as Lips);
+const { s, e, f } = useTimes(tl), lp = lipsFor(tl, lipData as unknown as Lips);
 const HOOD: [string, string] = ["#4F7A78", "#4F7A78"], TEE: [string, string] = ["#E2B94F", "#E2B94F"];
 const down: HandAt = [-190, 640, 0], downR: HandAt = [190, 640, 0];
 const Lights: React.FC<{ t: number; c?: string }> = ({ t, c = "#3B2A5E" }) => <g><Bg c={c} />{[[180, "#FF9E6B"], [540, "#FFD08A"], [900, "#E36FA0"]].map(([x, k], i) => <path key={i} d={`M${x} -200L${Number(x) - 230 + noise(t * 0.5, i) * 120} 1700H${Number(x) + 230 + noise(t * 0.5, i) * 120}Z`} fill={k as string} opacity={0.3} />)}{Array.from({ length: 14 }, (_, i) => <circle key={i} cx={(i * 211) % 1080} cy={120 + ((i * 97) % 520)} r={26 + (i % 3) * 14} fill={["#FFD08A", "#E36FA0", "#FF9E6B"][i % 3]} opacity={0.35 + 0.25 * Math.sin(t * 2 + i)} />)}</g>;
