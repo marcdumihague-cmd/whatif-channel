@@ -39,3 +39,5 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - Next: the user's OK, then trials (ours + files the other chats push to `media`).
 - misterwhatif's three are in (media branch: dog1 51 s, scholar1 54 s, quiz1 44 s; one frame a second looked at, clean; mouths not checked by me). fire1 = spare, never near medal1.
 - Suggested trial order after the OK, ~1 h apart, looks alternating: day 1 medal1, quiz1, deal1, clock1; day 2 scholar1, twin1, dog1, song1; day 3 lockedin's lift, auction, party.
+- lockedin's three are in too (media branch: lift 51 s, auction 56 s, party 55 s; one frame a second looked at, clean). All 11 exist.
+- 00:10 Spain time: lockedin's tip checked on our five: captions were off the voice (letter counts). Captions now use tts/wordtimes.py; all five re-rendering, then re-check, media branch, send again. The first five files sent are replaced.

@@ -8,7 +8,17 @@
    "text": "50,000 dollars. Never speak to my daughter again.",
    "hit": true,
    "start": 0.0,
-   "end": 2.817
+   "end": 2.817,
+   "at": [
+    0.0,
+    0.57,
+    1.32,
+    1.62,
+    1.86,
+    1.98,
+    2.1,
+    2.28
+   ]
   },
   {
    "id": "price",
@@ -16,7 +26,16 @@
    "who": "MOM",
    "text": "Boys like you always have a price.",
    "start": 2.977,
-   "end": 4.653
+   "end": 4.653,
+   "at": [
+    2.98,
+    3.2,
+    3.4,
+    3.54,
+    3.76,
+    4.06,
+    4.12
+   ]
   },
   {
    "id": "take",
@@ -25,7 +44,20 @@
    "text": "You've loved Clara for 3 years. And you take the money.",
    "hit": true,
    "start": 4.813,
-   "end": 8.152
+   "end": 8.152,
+   "at": [
+    4.81,
+    5.55,
+    5.71,
+    5.97,
+    6.39,
+    6.53,
+    7.25,
+    7.35,
+    7.41,
+    7.61,
+    7.75
+   ]
   },
   {
    "id": "sold",
@@ -33,7 +65,18 @@
    "who": "MOM",
    "text": "He sold you, darling. It took him 10 seconds.",
    "start": 8.412,
-   "end": 11.107
+   "end": 11.107,
+   "at": [
+    8.41,
+    8.77,
+    8.95,
+    9.27,
+    9.95,
+    9.95,
+    10.09,
+    10.23,
+    10.53
+   ]
   },
   {
    "id": "cut",
@@ -41,7 +84,19 @@
    "who": "NARRATOR",
    "text": "Clara sees your signature. She cuts your photo in half.",
    "start": 11.267,
-   "end": 14.69
+   "end": 14.69,
+   "at": [
+    11.27,
+    11.73,
+    12.01,
+    12.19,
+    12.53,
+    13.43,
+    13.61,
+    13.79,
+    14.03,
+    14.21
+   ]
   },
   {
    "id": "dream",
@@ -49,7 +104,26 @@
    "who": "NARRATOR",
    "text": "What she doesn't know? Her mom said no to music school. Too expensive for a silly dream.",
    "start": 14.85,
-   "end": 20.229
+   "end": 20.229,
+   "at": [
+    14.85,
+    15.15,
+    15.29,
+    15.59,
+    16.59,
+    16.63,
+    16.81,
+    17.07,
+    17.25,
+    17.43,
+    17.59,
+    18.73,
+    18.75,
+    19.11,
+    19.47,
+    19.55,
+    19.69
+   ]
   },
   {
    "id": "paid",
@@ -58,7 +132,19 @@
    "text": "So you paid for it. All 50,000 dollars. In secret.",
    "hit": true,
    "start": 20.489,
-   "end": 23.624
+   "end": 23.624,
+   "at": [
+    20.49,
+    20.73,
+    20.81,
+    20.97,
+    21.21,
+    21.59,
+    21.81,
+    22.07,
+    22.41,
+    23.09
+   ]
   },
   {
    "id": "who",
@@ -66,7 +152,18 @@
    "who": "CLARA",
    "text": "Somebody paid for my school! Mom, was it you?",
    "start": 23.884,
-   "end": 27.734
+   "end": 27.734,
+   "at": [
+    23.88,
+    24.48,
+    24.78,
+    25.04,
+    25.16,
+    26.18,
+    26.82,
+    27.16,
+    27.28
+   ]
   },
   {
    "id": "lie",
@@ -75,7 +172,14 @@
    "text": "Of course it was me.",
    "hit": true,
    "start": 27.894,
-   "end": 29.131
+   "end": 29.131,
+   "at": [
+    27.89,
+    28.15,
+    28.33,
+    28.55,
+    28.65
+   ]
   },
   {
    "id": "concert",
@@ -83,7 +187,25 @@
    "who": "NARRATOR",
    "text": "Her first concert. 2,000 people. She thanks her mother. You're at the back, with the receipt.",
    "start": 29.391,
-   "end": 34.346
+   "end": 34.346,
+   "at": [
+    29.39,
+    29.55,
+    29.85,
+    30.43,
+    30.63,
+    31.57,
+    31.81,
+    31.99,
+    32.17,
+    32.99,
+    33.09,
+    33.19,
+    33.29,
+    33.51,
+    33.71,
+    33.81
+   ]
   },
   {
    "id": "double",
@@ -92,7 +214,19 @@
    "text": "1 word to her, and you pay me back double.",
    "hit": true,
    "start": 34.506,
-   "end": 36.826
+   "end": 36.826,
+   "at": [
+    34.51,
+    34.75,
+    35.01,
+    35.21,
+    35.71,
+    35.83,
+    35.93,
+    36.09,
+    36.19,
+    36.39
+   ]
   },
   {
    "id": "vote",
@@ -100,7 +234,25 @@
    "who": "NARRATOR",
    "text": "Expose her mom right now? Or hide the receipt in Clara's violin case? A or B?",
    "start": 36.986,
-   "end": 42.214
+   "end": 42.214,
+   "at": [
+    36.99,
+    37.57,
+    37.83,
+    37.99,
+    38.27,
+    38.95,
+    39.05,
+    39.25,
+    39.39,
+    39.69,
+    39.91,
+    40.31,
+    40.49,
+    41.23,
+    41.49,
+    41.71
+   ]
   }
  ]
 }

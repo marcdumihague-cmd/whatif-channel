@@ -4,7 +4,9 @@ import { AbsoluteFill, Audio, Composition, staticFile, useCurrentFrame } from "r
 import { captionGroups } from "../hq/fx";
 import { clamp, easeOut, lerp, Lips, Look, LookCtx } from "./kit";
 
-type Line = { id: string; who: string; start: number; end: number; text: string };
+type Line = { id: string; who: string; start: number; end: number; text: string; at?: number[] };
+// captions start when the word is really said (`at`, from tts/wordtimes.py), not by letter count
+const groups = (l: Line) => { let i = 0; return captionGroups(l as any).map((g) => g.map((q) => ({ ...q, a: l.at?.[i++] ?? q.a }))); };
 export const useTimes = (tl: any) => {
   const L = tl.lines as Line[], li = (id: string) => { const l = L.find((x) => x.id === id); if (!l) throw new Error("no line " + id); return l; };
   return { L, s: (id: string) => li(id).start, e: (id: string) => li(id).end, f: (id: string, k: number) => lerp(li(id).start, li(id).end, k) };
@@ -21,7 +23,7 @@ export const makeFilm = (o: { id: string; ep: string; tl: any; look: Look; tint:
   o.shots.forEach(([a], i) => { if (i && a <= o.shots[i - 1][0]) throw new Error(`${o.ep}: shot ${i} starts before the one before it`); });
   const Film: React.FC = () => {
     const t = useCurrentFrame() / 30, i = Math.max(0, o.shots.findIndex((_, k) => k + 1 === o.shots.length || t < o.shots[k + 1][0])), [a, draw] = o.shots[i], b = o.shots[i + 1]?.[0] ?? end;
-    const l = L.find((q) => t >= q.start && t < q.end + 0.12), g = l && t > o.titleUntil && [...captionGroups(l as any)].reverse().find((q: any) => t >= q[0].a), va = o.vote.at.map((k) => lerp(vs.start, vs.end, k)) as [number, number];
+    const l = L.find((q) => t >= q.start && t < q.end + 0.12), g = l && t > o.titleUntil && groups(l).reverse().find((q) => t >= q[0].a), va = o.vote.at.map((k) => lerp(vs.start, vs.end, k)) as [number, number];
     return <AbsoluteFill style={{ background: "#111" }}><Audio src={staticFile(`${o.ep}/mix.wav`)} />
       <LookCtx.Provider value={o.look}>{draw(t, a, b)}</LookCtx.Provider>
       {t < o.titleUntil && <Title t={t} until={o.titleUntil} a={o.title[0]} b={o.title[1]} tint={o.tint} />}

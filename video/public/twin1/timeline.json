@@ -8,7 +8,22 @@
    "text": "Your crush is falling in love with your twin. She thinks he's you.",
    "hit": true,
    "start": 0.0,
-   "end": 3.444
+   "end": 3.444,
+   "at": [
+    0.0,
+    0.36,
+    0.62,
+    0.8,
+    1.04,
+    1.28,
+    1.46,
+    1.62,
+    1.74,
+    2.4,
+    2.52,
+    2.7,
+    2.98
+   ]
   },
   {
    "id": "lift",
@@ -16,7 +31,23 @@
    "who": "NARRATOR",
    "text": "Last night, the elevator stopped. 4 hours in the dark. Just you and Zoe.",
    "start": 3.704,
-   "end": 8.067
+   "end": 8.067,
+   "at": [
+    3.7,
+    3.92,
+    4.3,
+    4.4,
+    4.5,
+    5.62,
+    5.76,
+    6.1,
+    6.26,
+    6.32,
+    6.9,
+    7.16,
+    7.34,
+    7.5
+   ]
   },
   {
    "id": "hand",
@@ -24,7 +55,20 @@
    "who": "ZOE",
    "text": "I've never told anyone that. Don't let go of my hand.",
    "start": 8.227,
-   "end": 11.628
+   "end": 11.628,
+   "at": [
+    8.23,
+    8.59,
+    8.75,
+    9.07,
+    9.33,
+    10.19,
+    10.33,
+    10.43,
+    10.59,
+    10.75,
+    10.87
+   ]
   },
   {
    "id": "name",
@@ -32,7 +76,21 @@
    "who": "NARRATOR",
    "text": "She never saw your face. She only knows your last name. Reed.",
    "start": 11.788,
-   "end": 15.561
+   "end": 15.561,
+   "at": [
+    11.79,
+    12.19,
+    12.33,
+    12.57,
+    12.71,
+    13.53,
+    13.55,
+    13.69,
+    13.93,
+    14.15,
+    14.31,
+    14.93
+   ]
   },
   {
    "id": "was",
@@ -40,7 +98,16 @@
    "who": "ZOE",
    "text": "Reed! Was it you? In the elevator?",
    "start": 15.821,
-   "end": 18.701
+   "end": 18.701,
+   "at": [
+    15.82,
+    16.72,
+    16.78,
+    16.92,
+    17.68,
+    17.7,
+    17.8
+   ]
   },
   {
    "id": "me",
@@ -49,7 +116,15 @@
    "text": "Of course it was me, beautiful.",
    "hit": true,
    "start": 18.861,
-   "end": 21.262
+   "end": 21.262,
+   "at": [
+    18.86,
+    19.2,
+    19.52,
+    19.54,
+    19.64,
+    20.34
+   ]
   },
   {
    "id": "truth",
@@ -57,7 +132,15 @@
    "who": "YOU",
    "text": "Jace. Tell her it was me.",
    "start": 21.522,
-   "end": 23.282
+   "end": 23.282,
+   "at": [
+    21.52,
+    21.98,
+    22.58,
+    22.72,
+    22.8,
+    22.9
+   ]
   },
   {
    "id": "face",
@@ -66,7 +149,22 @@
    "text": "Same face, little brother. But look at us. Which one would she pick?",
    "hit": true,
    "start": 23.442,
-   "end": 28.065
+   "end": 28.065,
+   "at": [
+    23.44,
+    23.96,
+    24.3,
+    24.8,
+    25.58,
+    25.6,
+    25.76,
+    25.92,
+    26.72,
+    26.8,
+    27.14,
+    27.36,
+    27.54
+   ]
   },
   {
    "id": "bet",
@@ -75,7 +173,22 @@
    "text": "And it's a bet. 5,000 dollars if she falls for him by Friday.",
    "hit": true,
    "start": 28.225,
-   "end": 31.711
+   "end": 31.711,
+   "at": [
+    28.23,
+    28.49,
+    28.61,
+    28.67,
+    29.3,
+    29.52,
+    29.83,
+    30.29,
+    30.41,
+    30.59,
+    30.79,
+    30.91,
+    31.07
+   ]
   },
   {
    "id": "dance",
@@ -83,7 +196,20 @@
    "who": "NARRATOR",
    "text": "Friday. The school dance. You walk in. Same face. Same suit.",
    "start": 31.971,
-   "end": 36.807
+   "end": 36.807,
+   "at": [
+    31.97,
+    32.47,
+    33.07,
+    33.27,
+    33.57,
+    34.19,
+    34.43,
+    34.63,
+    35.15,
+    35.67,
+    36.13
+   ]
   },
   {
    "id": "two",
@@ -92,7 +218,16 @@
    "text": "Wait. Why are there 2 of you?",
    "hit": true,
    "start": 36.967,
-   "end": 39.146
+   "end": 39.146,
+   "at": [
+    36.97,
+    37.67,
+    38.01,
+    38.13,
+    38.41,
+    38.47,
+    38.71
+   ]
   },
   {
    "id": "vote",
@@ -100,7 +235,28 @@
    "who": "NARRATOR",
    "text": "Expose his bet in front of everyone? Or turn off the lights, and take her hand? A or B?",
    "start": 39.306,
-   "end": 44.05
+   "end": 44.05,
+   "at": [
+    39.31,
+    39.87,
+    40.11,
+    40.35,
+    40.47,
+    40.61,
+    40.71,
+    41.35,
+    41.51,
+    41.71,
+    41.87,
+    41.99,
+    42.15,
+    42.33,
+    42.49,
+    42.63,
+    43.23,
+    43.41,
+    43.61
+   ]
   }
  ]
 }
