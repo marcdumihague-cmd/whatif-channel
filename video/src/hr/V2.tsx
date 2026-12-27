@@ -16,17 +16,21 @@ import lD from "../../public/heart2d/lips.json";
 import tE from "../../public/heart2e/timeline.json";
 import lE from "../../public/heart2e/lips.json";
 import { ease } from "../ll/kit";
-import { Person, pose, walk, extra, font, Look } from "../v2/kit";
+import { pose, walk, extra, font, Look } from "../v2/kit";
+import { Person, HaleFace, Room, Night, Light, Burst, punch } from "./style";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
 import { VFrame, VShell } from "../v2/vertical";
 import { TopCounter, BigWord, HookCard, Follow, Label, Vote } from "../v2/shortkit";
-import { Hospital, Bedroom, Kitchen, PhoneUp } from "../tw/sets";
+import { Kitchen, PhoneUp } from "../tw/sets";
 import { ME } from "../ow/Short";
 
 const IVY: Look = { ...extra(6), hair: "#7B2F1C", hairStyle: "long", top: "#7C5CD6", outfit: "jacket", under: "#F6E7FF", lashes: true, skin: "#F0BE9C", iris: "#3F8F86", freckles: true, pants: "#2B2F45", shoes: "#F2F4F8" };
-const HALE: Look = { ...extra(8), skin: "#C68A5E", hair: "#1E1A1A", hairStyle: "slick", top: "#6B2737", outfit: "suit", under: "#F2F4F8", pants: "#2A2F40", iris: "#3A2A1E", tall: 1.1 };
-const SICK: Look = { ...HALE, top: "#9FD3F0", outfit: "hoodie", pants: "#9FD3F0" };
-const BRETT: Look = { ...extra(4), hair: "#E9C46A", hairStyle: "slick", top: "#C8343F", outfit: "jacket", under: "#F2F4F8", skin: "#E8B48E", tall: 1.07, pants: "#2E3550", iris: "#4F86C6" };
+const HALE: Look = { ...extra(8), skin: "#C68A5E", hair: "#8E9199", hairStyle: "slick", lashes: false, top: "#6B2737", outfit: "suit", under: "#F2F4F8", pants: "#2A2F40", iris: "#3A2A1E", tall: 1.1 };
+const SICK: Look = { ...HALE, top: "#A9DDF2", outfit: "tee", pants: "#A9DDF2" };
+const BRETT: Look = { ...extra(4), hair: "#E9C46A", hairStyle: "slick", top: "#C8343F", outfit: "jacket", under: "#F2F4F8", skin: "#E8B48E", tall: 1.07, pants: "#2E3550", iris: "#4F86C6", lashes: false };
+// her dad in his bed: seated, his legs under the blanket
+const InBed: React.FC<Omit<React.ComponentProps<typeof Person>, "y" | "look">> = (p) => <Person {...p} y={1052} look={SICK} cut={-228} shadow={false} face={<HaleFace />} seed={5} />;
+const WARM = <Light key1="rgba(255,170,90,0.75)" dark="#3A3A78" />, COLD = <Light key1="rgba(120,140,255,0.6)" dark="#2A1C55" side="right" />;
 
 const Paper: React.FC<{ t: number; at: number; top?: number; rows: [string, string, string?][]; head: string }> = ({ t, at, top = 380, rows, head }) => t < at ? null : (
   <div style={{ position: "absolute", top, left: 110, right: 110, padding: "26px 36px", background: "#FBFAF5", border: "5px solid #0B0E1A", borderRadius: 10, fontFamily: font, transform: `rotate(-2deg) scale(${Math.min(1, ease(t, at, at + 0.3))})`, zIndex: 2 }}>
@@ -49,19 +53,21 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
   const Hook: React.FC<{ t: number; top?: number }> = ({ t, top = 390 }) => t > end0 ? null : <><HookCard t={t} l1={hook[0]} l2={hook[1]} c="#FFE14A" until={end0} top={top} /><Badge /></>;
 
   // the insult: her dad, just out of surgery, throws you out; you hold a get-well balloon
-  const Insult = (scene: string): React.FC<ShotProps> => ({ t, t1 }) => {
-    const sec = t >= s("secret") - 0.1;
+  const Insult = (scene: string): React.FC<ShotProps> => ({ t, t0, t1 }) => {
+    const sec = t >= s("secret") - 0.1, a = f("insult", 0.36), b = f("insult", 0.74), you = t >= b && !sec, hits = [s("insult"), b, s("secret")];
+    const cam = punch(t, cuts(t, [[t0, C(945, 600, 1.72), C(955, 590, 1.82)], [a, C(1060, 560, 2.5), C(1060, 550, 2.7)], [b, C(850, 545, 2.55), C(850, 540, 2.75)], ...(has("secret") ? [[s("secret") - 0.1, C(890, 560, 2.0), C(880, 550, 2.2)] as any] : [])], t1), hits);
     return (
       <AbsoluteFill>
-        <VFrame t={t} cam={sec ? cuts(t, [[s("secret") - 0.1, C(860, 540, 2.0), C(860, 530, 2.2)]], t1) : cuts(t, [[0, C(945, 600, 1.7), C(945, 590, 1.8)]], t1)}>
-          <Hospital t={t} clock={2}>
-            <Person x={1045} y={985} look={SICK} mood="angry" t={t} p={pose(sec ? "hips" : "point", { turn: -0.4 })} flip {...say(t, "DAD")} seed={5} />
-            <Person x={845} y={985} look={ME} mood={sec ? "smug" : t > f("insult", 0.4) ? "cry" : "sad"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} tear={!sec && t > f("insult", 0.5)} />
-          </Hospital>
+        <VFrame t={t} cam={cam} filter={you ? "saturate(0.65) contrast(1.08)" : undefined}>
+          <Room t={t} bedX={1060} behind={you && <Burst x={850} y={590} t={t} c="#FF4D5E" />}
+            dad={<InBed x={1060} mood="angry" t={t} p={pose(sec || t < a ? "point" : "hold", { turn: -0.4, lean: -3 })} flip {...say(t, "DAD")} />}>
+            <Person x={850} y={985} look={ME} mood={sec ? "smug" : you ? "cry" : "sad"} t={t} p={pose(you ? "slump" : "stand", { turn: 0.4 })} seed={1} tear={you} />
+          </Room>
+          {WARM}
         </VFrame>
         {scene === firstScene && <Hook t={t} top={1130} />}
-        {!sec && (scene !== firstScene || t > end0) && <Label t={t} at={f("insult", 0.3)} y={1250} text="MR. HALE · HER DAD" bg="#FFE14A" />}
-        {!sec && t > f("insult", 0.55) && <BigWord t={t} at={f("insult", 0.55)} text="TRASH" c="#FF6B6B" top={scene === firstScene ? 945 : 430} size={170} />}
+        {!sec && scene !== firstScene && t < b && <Label t={t} at={f("insult", 0.2)} y={1250} text="MR. HALE · HER DAD" bg="#FFE14A" />}
+        {you && <BigWord t={t} at={b} text="TRASH" c="#FF6B6B" top={300} size={230} />}
         {sec && <Paper t={t} at={s("secret") + 0.3} head="CITY HOSPITAL · HEART SURGERY" rows={BILL} />}
         {sec && <Label t={t} at={f("secret", 0.6)} y={1250} text="HE HAS NO IDEA IT WAS ME" bg="#FF8A8A" />}
       </AbsoluteFill>
@@ -72,9 +78,10 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
   const App: React.FC<ShotProps> = ({ t, t1 }) => (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[0, C(850, 560, 1.9), C(850, 545, 2.1)]], t1)}>
-        <Bedroom t={t} clock="11:40" day="2 YEARS AGO" night>
-          <Person x={850} y={985} look={ME} mood={t > f("app", 0.4) ? "smug" : "shocked"} t={t} p={pose(t < f("app", 0.4) ? "cheer" : "hips", { turn: 0.3 })} seed={1} />
-        </Bedroom>
+        <Night t={t} cash>
+          <Person x={850} y={985} look={ME} mood={t > f("app", 0.4) ? "smug" : "laugh"} t={t} p={pose(t < f("app", 0.4) ? "cheer" : "hips", { turn: 0.3 })} seed={1} />
+        </Night>
+          {COLD}
       </VFrame>
       <Paper t={t} at={s("app") + 0.2} head="APP STORE · DEAL CLOSED" rows={[["YOUR APP", "SOLD"], ["PRICE", "$3,000,000", "#2FA35A"]]} />
       {t > f("app", 0.4) && <BigWord t={t} at={f("app", 0.4)} text="AGE 15" c="#FFE14A" top={1080} size={150} />}
@@ -86,9 +93,10 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
   const Bill: React.FC<ShotProps> = ({ t, t1 }) => (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[0, C(850, 540, 2.1), C(850, 525, 2.3)]], t1)}>
-        <Bedroom t={t} clock="2:13" day="MONDAY" night>
+        <Night t={t}>
           <Person x={850} y={985} look={ME} mood="determined" t={t} p={pose("phone", { turn: 0.4 })} hold={<PhoneUp />} seed={1} />
-        </Bedroom>
+        </Night>
+          {COLD}
       </VFrame>
       <Paper t={t} at={0.15} head="CITY HOSPITAL · PAID IN FULL" rows={BILL} />
       <Hook t={t} top={1150} />
@@ -100,21 +108,22 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
     const sc = tl.lines.filter((l: any) => l.scene === scene).map((l: any) => l.id as string);
     const has2 = (id: string) => sc.includes(id);
     const brettIn = has2("lie"), walks = has2("enter");
-    const k = walks ? ease(t, s("enter") + 0.3, s("lie")) : 1, bx = 1560 - 230 * k;
+    const k = walks ? ease(t, s("enter") + 0.3, s("lie")) : 1, bx = 1540 - 215 * k, hits = [s("lie"), s("nocheck"), s("lying2")];
     const hug = t >= s("hug"), you = ["nocheck", "lying2", "itwasyou"].find((x) => has2(x) && t >= s(x) - 0.1);
     const lieCam = Math.min(s("enter"), s("lie"));
-    const cam = you ? cuts(t, [[s(you) - 0.1, C(840, 520, 2.3), C(840, 505, 2.5)]], t1)
-      : t >= lieCam - 0.1 ? cuts(t, [[lieCam - 0.1, C(1160, 560, 1.85), C(1160, 550, 1.95)]], t1)
-      : cuts(t, [[0, scene === firstScene ? C(990, 600, 1.75) : C(1080, 540, 2.0), scene === firstScene ? C(990, 590, 1.85) : C(1080, 530, 2.1)]], t1);
+    const cam = you ? cuts(t, [[s(you) - 0.1, C(790, 550, 2.2), C(790, 540, 2.4)]], t1)
+      : t >= lieCam - 0.1 ? cuts(t, [[lieCam - 0.1, C(1120, 590, 1.72), C(1125, 580, 1.82)]], t1)
+      : cuts(t, [[0, scene === firstScene ? C(945, 600, 1.72) : C(1010, 570, 2.0), scene === firstScene ? C(945, 590, 1.82) : C(1010, 560, 2.1)]], t1);
     return (
       <AbsoluteFill>
-        <VFrame t={t} cam={cam}>
-          <Hospital t={t} clock={3}>
-            <Person x={1170} y={985} look={SICK} mood={hug ? "cry" : t >= s("lie") ? "shocked" : "happy"} t={t} p={pose(hug ? "holdBoth" : "stand", { turn: hug ? 0.4 : -0.3 })} flip={!hug} {...say(t, "DAD")} seed={5} tear={hug} />
-            <Person x={990} y={985} look={IVY} mood={t >= s("lie") ? "love" : "happy"} t={t} p={pose(t < lieCam ? "holdBoth" : "stand", { turn: t >= lieCam ? 0.4 : -0.4 })} flip={t < lieCam} {...say(t, "IVY")} seed={3} />
-            <Person x={820} y={985} look={ME} mood={you ? "angry" : t >= s("lie") ? "shocked" : "nervous"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
-            {brettIn && (!walks || t >= s("enter")) && <Person x={bx} y={985} look={BRETT} mood="smug" t={t} p={k < 1 ? pose(walk(t, 0.8), { turn: -0.4 }) : pose(t < s("hug") && scene !== firstScene ? "cheer" : "hips", { turn: -0.4 })} flip {...say(t, "BRETT")} seed={9} />}
-          </Hospital>
+        <VFrame t={t} cam={punch(t, cam, hits)}>
+          <Room t={t} bedX={1120} behind={t >= s("lie") && t < s("hug") && <Burst x={1200} y={600} t={t} c="#FFE14A" />}
+            dad={<InBed x={1120} mood={hug ? "cry" : t >= s("lie") ? "shocked" : "happy"} t={t} p={pose(hug ? "holdBoth" : "hold", { turn: hug || t >= s("lie") ? 0.4 : -0.3 })} flip={t < s("lie")} {...say(t, "DAD")} tear={hug} />}>
+            <Person x={935} y={985} look={IVY} mood={t >= s("lie") ? "love" : "happy"} t={t} p={pose("holdBoth", { turn: t >= lieCam ? 0.4 : -0.4 })} flip={t < lieCam} {...say(t, "IVY")} seed={3} />
+            <Person x={775} y={985} look={ME} mood={you ? "angry" : t >= s("lie") ? "shocked" : "nervous"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
+            {brettIn && (!walks || t >= s("enter")) && <Person x={bx} y={985} look={BRETT} mood="smug" t={t} p={k < 1 ? pose(walk(t, 0.8), { turn: -0.4 }) : pose("hips", { turn: -0.4 })} flip {...say(t, "BRETT")} seed={9} />}
+          </Room>
+          {WARM}
         </VFrame>
         {scene === firstScene && <Hook t={t} top={1150} />}
         {has2("marry") && t < lieCam && !you && (scene !== firstScene || t > end0) && <Label t={t} at={s("marry") + 0.2} y={1250} text="IVY · HIS DAUGHTER" bg="#C8B6FF" />}
@@ -137,11 +146,12 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
       <AbsoluteFill>
         <VFrame t={t} cam={cam}>
           <Kitchen t={t}>
-            {!open && <Person x={1060} y={985} look={HALE} mood="happy" t={t} p={pose(he ? "hips" : "point", { turn: -0.4 })} flip {...say(t, "DAD")} seed={5} />}
+            {!open && <Person x={1060} y={985} face={<HaleFace />} look={HALE} mood="happy" t={t} p={pose(he ? "hips" : "point", { turn: -0.4 })} flip {...say(t, "DAD")} seed={5} />}
             <Person x={open ? 1050 : 1220} y={985} look={BRETT} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip seed={9} />
             <Person x={900} y={985} look={IVY} mood={he ? "sad" : "happy"} t={t} p={pose("stand", { turn: he ? -0.4 : 0.4 })} flip={he} {...say(t, "IVY")} seed={3} />
             <Person x={720} y={985} look={ME} mood={nh ? "angry" : "sad"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
           </Kitchen>
+          {WARM}
         </VFrame>
         {scene === firstScene && <Hook t={t} top={1130} />}
         {!he && <BigWord t={t} at={f("prom", 0.4)} text="PROM" c="#F7A8C8" top={430} size={180} />}
@@ -155,9 +165,10 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
   const Call: React.FC<ShotProps> = ({ t, t1 }) => (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[0, C(850, 540, 2.0), C(850, 525, 2.25)]], t1)}>
-        <Bedroom t={t} clock="9:47" day="TUESDAY" night>
+        <Night t={t} alarm>
           <Person x={850} y={985} look={ME} mood={t >= s("pay") ? "worried" : "shocked"} t={t} p={pose("phone", { turn: 0.4 })} hold={<PhoneUp />} seed={1} />
-        </Bedroom>
+        </Night>
+          {COLD}
       </VFrame>
       <Paper t={t} at={s("call") + 0.3} head="CITY HOSPITAL · CALLING" rows={[["PAYMENT 2", "$100,000", "#C8343F"], ["DUE", "FRIDAY"]]} />
       {t >= s("pay") && <Label t={t} at={s("pay") + 0.2} y={1180} text="PAY: BRETT GETS THE CREDIT" bg="#FFE14A" />}
@@ -165,15 +176,16 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
     </AbsoluteFill>
   );
 
-  // the question over Brett and Ivy at the hospital
+  // the question: the three of you
   const End: React.FC<ShotProps> = ({ t, t1 }) => (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[0, C(945, 600, 1.7), C(945, 590, 1.78)]], t1)}>
-        <Hospital t={t} clock={4}>
+        <Room t={t} bedX={1560} dad={null}>
           <Person x={1105} y={985} look={BRETT} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip seed={9} />
           <Person x={950} y={985} look={IVY} mood="love" t={t} p={pose("holdBoth", { turn: -0.4 })} flip seed={3} />
           <Person x={785} y={985} look={ME} mood="determined" t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
-        </Hospital>
+        </Room>
+        {WARM}
       </VFrame>
       <Vote t={t} at={s("vote") - 0.1} a={["EXPOSE BRETT", "in front of everyone"]} b={["TELL ONLY IVY", "the truth"]} top={330} />
       <Follow t={t} at={f("vote", 0.6)} text="+ Follow for Part 2" top={1430} />
