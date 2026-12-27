@@ -15,8 +15,8 @@ Caption: `caption.txt` (caption.py READY, 3 hashtags). Window 10:00-21:00 UTC.
 `#shorts #animation #crush`. Saturation (`scripts/saturation.sh`, 2026-12-27): two fan animations at 1.1-1.2M views about an empty party, none where the best friend cancelled it. No vidIQ (user rule), so no search-volume number.
 
 ## Checks
-- Every word transcribed from the final voice; one thing to listen to at 0:40: Whisper heard "the band for my wall" instead of "from my wall".
+- Every word transcribed from the final voice and correct ("from my wall" confirmed with a larger Whisper model). The viewers line uses a `say` with spelled-out numbers.
 - Mouths follow the voice 0.56 (old method 0.16). hf-check -65.1 dB (ok), -20.0 LUFS. Every half second of the final file looked at.
 - Captions, cuts and sounds sit on the real words (`tts/wordtimes.py`).
-- eyes: about 28 cuts/min.
+- eyes: 27.1 cuts/min, median shot 1.97 s.
 - Cold-stranger test: a girl alone at a set table, "200 invited. Nobody came." on frame 1; no other video needed.

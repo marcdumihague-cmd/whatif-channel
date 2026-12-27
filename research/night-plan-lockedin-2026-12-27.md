@@ -15,7 +15,9 @@ framings (elevator: only safety videos 0.9-7M; party: two 1.1-1.2M fan animation
 Steps for each: [ ] voice [ ] film [ ] stills [ ] mouths [ ] mix + hf-check [ ] render [ ] every second [ ] eyes [ ] packaging [ ] push
 - lift: ALL DONE (`video/out/lift.mp4`, on the `media` branch as `lift.mp4`)
 - auction: ALL DONE (`video/out/auction.mp4`, on the `media` branch as `auction.mp4`)
-- party:
+- party: ALL DONE (`video/out/party.mp4`, on the `media` branch as `party.mp4`)
+
+All three were rendered again with captions on the real word times. Hourly task deleted 2026-12-27 ~22:55 UTC.
 
 ## Needs the user
 - Approve or reject each of the 3. New (user, 21:45 UTC): ghost runs them as trial reels first and the numbers decide what lockedin posts.
