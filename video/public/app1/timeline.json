@@ -1,0 +1,116 @@
+{
+ "duration": 40.056,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "CHASE",
+   "text": "Thanks for the app, broke boy.",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.893
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "6 months of work. And one secret button only you know about.",
+   "say": "Six months of work. And one secret button only you know about.",
+   "start": 2.013,
+   "end": 5.283
+  },
+  {
+   "scene": "pitch",
+   "who": "NARRATOR",
+   "text": "That night, an investor offers 1 million dollars for it. To Chase.",
+   "say": "That night, an investor offers one million dollars for it. To Chase.",
+   "hit": true,
+   "start": 5.503,
+   "end": 9.146
+  },
+  {
+   "scene": "pitch",
+   "who": "CHASE",
+   "text": "I built it all by myself.",
+   "start": 9.266,
+   "end": 11.461
+  },
+  {
+   "scene": "pitch",
+   "who": "AVA",
+   "text": "Wait... isn't that your app?",
+   "start": 11.581,
+   "end": 13.835
+  },
+  {
+   "scene": "pitch",
+   "who": "YOU",
+   "text": "That's my app! He stole it!",
+   "start": 13.955,
+   "end": 15.773
+  },
+  {
+   "scene": "pitch",
+   "who": "CHASE",
+   "text": "Prove it, broke boy.",
+   "start": 15.893,
+   "end": 17.215
+  },
+  {
+   "scene": "proof",
+   "who": "NARRATOR",
+   "text": "So you grab the remote and press the secret button.",
+   "start": 17.435,
+   "end": 19.695
+  },
+  {
+   "scene": "proof",
+   "who": "NARRATOR",
+   "text": "Your face fills the giant screen. Made by you.",
+   "hit": true,
+   "start": 19.815,
+   "end": 23.308
+  },
+  {
+   "scene": "proof",
+   "who": "INVESTOR",
+   "text": "The million goes to the kid who built it.",
+   "start": 23.428,
+   "end": 25.457
+  },
+  {
+   "scene": "proof",
+   "who": "AVA",
+   "text": "You're actually a genius.",
+   "start": 25.577,
+   "end": 27.987
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Then Chase holds up one piece of paper.",
+   "start": 28.207,
+   "end": 30.176
+  },
+  {
+   "scene": "twist",
+   "who": "CHASE",
+   "text": "I put the company in my name this morning. It's mine.",
+   "hit": true,
+   "start": 30.296,
+   "end": 33.633
+  },
+  {
+   "scene": "twist",
+   "who": "INVESTOR",
+   "text": "Then my deal is with Chase.",
+   "start": 33.753,
+   "end": 35.422
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Sue him, or build a better one? You decide.",
+   "start": 35.642,
+   "end": 38.856
+  }
+ ]
+}
