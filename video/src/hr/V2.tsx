@@ -105,7 +105,7 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
     const lieCam = Math.min(s("enter"), s("lie"));
     const cam = you ? cuts(t, [[s(you) - 0.1, C(840, 520, 2.3), C(840, 505, 2.5)]], t1)
       : t >= lieCam - 0.1 ? cuts(t, [[lieCam - 0.1, C(1160, 560, 1.85), C(1160, 550, 1.95)]], t1)
-      : cuts(t, [[0, scene === firstScene ? C(1000, 520, 2.4) : C(1080, 540, 2.0), C(1000, 510, 2.5)]], t1);
+      : cuts(t, [[0, scene === firstScene ? C(990, 600, 1.75) : C(1080, 540, 2.0), scene === firstScene ? C(990, 590, 1.85) : C(1080, 530, 2.1)]], t1);
     return (
       <AbsoluteFill>
         <VFrame t={t} cam={cam}>
@@ -113,7 +113,7 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
             <Person x={1170} y={985} look={SICK} mood={hug ? "cry" : t >= s("lie") ? "shocked" : "happy"} t={t} p={pose(hug ? "holdBoth" : "stand", { turn: hug ? 0.4 : -0.3 })} flip={!hug} {...say(t, "DAD")} seed={5} tear={hug} />
             <Person x={990} y={985} look={IVY} mood={t >= s("lie") ? "love" : "happy"} t={t} p={pose(t < lieCam ? "holdBoth" : "stand", { turn: t >= lieCam ? 0.4 : -0.4 })} flip={t < lieCam} {...say(t, "IVY")} seed={3} />
             <Person x={820} y={985} look={ME} mood={you ? "angry" : t >= s("lie") ? "shocked" : "nervous"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
-            {brettIn && (!walks || t >= s("enter")) && <Person x={bx} y={985} look={BRETT} mood="smug" t={t} p={k < 1 ? pose(walk(t, 0.8), { turn: -0.4 }) : pose(t < s("hug") ? "cheer" : "hips", { turn: -0.4 })} flip {...say(t, "BRETT")} seed={9} />}
+            {brettIn && (!walks || t >= s("enter")) && <Person x={bx} y={985} look={BRETT} mood="smug" t={t} p={k < 1 ? pose(walk(t, 0.8), { turn: -0.4 }) : pose(t < s("hug") && scene !== firstScene ? "cheer" : "hips", { turn: -0.4 })} flip {...say(t, "BRETT")} seed={9} />}
           </Hospital>
         </VFrame>
         {scene === firstScene && <Hook t={t} top={1150} />}
@@ -121,28 +121,29 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
         {walks && t >= s("enter") && t < s("lie") && <Label t={t} at={s("enter") + 0.3} y={1250} text="BRETT · NEVER PAID A CENT" bg="#FF8A8A" />}
         {t >= s("lie") && t < s("hug") && (scene !== firstScene || t > end0) && <BigWord t={t} at={s("lie") + 0.3} text="LIAR" c="#FF6B6B" top={430} size={190} />}
         {hug && !you && (scene !== firstScene || t > end0) && <BigWord t={t} at={s("hug") + 0.2} text="HE BELIEVES HIM" c="#FFE14A" top={430} size={120} />}
-        {you && <Paper t={t} at={s(you) + 0.2} top={360} head="CITY HOSPITAL · DONOR" rows={you === "itwasyou" ? BILL : [["NAME", "ANONYMOUS"], ["PROOF", "ONLY ME", "#C8343F"]]} />}
+        {you && <Paper t={t} at={s(you) + 0.2} top={360} head="CITY HOSPITAL · DONOR" rows={you !== "nocheck" ? BILL : [["NAME", "ANONYMOUS"], ["PROOF", "ONLY ME", "#C8343F"]]} />}
       </AbsoluteFill>
     );
   };
 
   // her kitchen, daytime: her dad hands her to Brett
   const Prom = (scene: string): React.FC<ShotProps> => ({ t, t1 }) => {
-    const nh = t >= s("nothero") - 0.1, he = t >= s("hero") - 0.1;
+    const open = scene === "prom0", nh = t >= s("nothero") - 0.1, he = t >= s("hero") - 0.1;
     const cam = nh ? cuts(t, [[s("nothero") - 0.1, C(760, 520, 2.3), C(760, 505, 2.5)]], t1)
+      : open ? cuts(t, [[0, C(890, 600, 1.7), C(890, 590, 1.8)]], t1)
       : he ? cuts(t, [[s("hero") - 0.1, C(830, 540, 2.1), C(830, 525, 2.3)]], t1)
       : cuts(t, [[0, C(1060, 540, 1.9), C(1060, 530, 2.0)]], t1);
     return (
       <AbsoluteFill>
         <VFrame t={t} cam={cam}>
           <Kitchen t={t}>
-            <Person x={1060} y={985} look={HALE} mood="happy" t={t} p={pose(he ? "hips" : "point", { turn: -0.4 })} flip {...say(t, "DAD")} seed={5} />
-            <Person x={1220} y={985} look={BRETT} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip seed={9} />
+            {!open && <Person x={1060} y={985} look={HALE} mood="happy" t={t} p={pose(he ? "hips" : "point", { turn: -0.4 })} flip {...say(t, "DAD")} seed={5} />}
+            <Person x={open ? 1050 : 1220} y={985} look={BRETT} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip seed={9} />
             <Person x={900} y={985} look={IVY} mood={he ? "sad" : "happy"} t={t} p={pose("stand", { turn: he ? -0.4 : 0.4 })} flip={he} {...say(t, "IVY")} seed={3} />
             <Person x={720} y={985} look={ME} mood={nh ? "angry" : "sad"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
           </Kitchen>
         </VFrame>
-        {scene === firstScene && <Hook t={t} />}
+        {scene === firstScene && <Hook t={t} top={1130} />}
         {!he && <BigWord t={t} at={f("prom", 0.4)} text="PROM" c="#F7A8C8" top={430} size={180} />}
         {he && !nh && (scene !== firstScene || t > end0) && <BigWord t={t} at={f("hero", 0.5)} text="A HERO?" c="#FF6B6B" top={430} size={170} />}
         {nh && <Paper t={t} at={s("nothero") + 0.2} head="CITY HOSPITAL · HEART SURGERY" rows={BILL} />}
@@ -167,11 +168,11 @@ const make = ({ name, tl, lips, hook, titles }: V) => {
   // the question over Brett and Ivy at the hospital
   const End: React.FC<ShotProps> = ({ t, t1 }) => (
     <AbsoluteFill>
-      <VFrame t={t} cam={cuts(t, [[0, C(900, 520, 1.9), C(900, 515, 2.0)]], t1)}>
+      <VFrame t={t} cam={cuts(t, [[0, C(945, 600, 1.7), C(945, 590, 1.78)]], t1)}>
         <Hospital t={t} clock={4}>
-          <Person x={1080} y={985} look={BRETT} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip seed={9} />
+          <Person x={1105} y={985} look={BRETT} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip seed={9} />
           <Person x={950} y={985} look={IVY} mood="love" t={t} p={pose("holdBoth", { turn: -0.4 })} flip seed={3} />
-          <Person x={760} y={985} look={ME} mood="determined" t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
+          <Person x={785} y={985} look={ME} mood="determined" t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
         </Hospital>
       </VFrame>
       <Vote t={t} at={s("vote") - 0.1} a={["EXPOSE BRETT", "in front of everyone"]} b={["TELL ONLY IVY", "the truth"]} top={330} />
@@ -193,4 +194,4 @@ export const HA = make({ name: "heart2a", tl: tA as Timeline, lips: lA, hook: ["
 export const HB = make({ name: "heart2b", tl: tB as Timeline, lips: lB, hook: ["THE BULLY TOOK CREDIT", "FOR WHAT I PAID"], titles: { ...T0, hosp: "YESTERDAY" } });
 export const HC = make({ name: "heart2c", tl: tC as Timeline, lips: lC, hook: ["SHE'D MARRY WHOEVER PAID", "IT WAS ME"], titles: { ...T0, hosp: "HER DAD", ward: "THEN..." } });
 export const HD = make({ name: "heart2d", tl: tD as Timeline, lips: lD, hook: ["I PAID FOR HIS SURGERY", "HE CALLS ME TRASH"], titles: { ...T0, hosp: "THE NEXT DAY", ward: "THEN..." } });
-export const HE = make({ name: "heart2e", tl: tE as Timeline, lips: lE, hook: ["SHE THINKS HE'S A HERO", "I'M THE ONE WHO PAID"], titles: { hosp: "LAST WEEK", ward: "THEN..." } });
+export const HE = make({ name: "heart2e", tl: tE as Timeline, lips: lE, hook: ["HE'S HER HERO", "I PAID FOR IT"], titles: { hosp: "LAST WEEK", ward: "THEN..." } });
