@@ -12,7 +12,7 @@ picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pu
 | **HQ film** | `video/src/hq/` | `episodes/hearthq` (55.6 s, 16 shots) | animated film: inked outlines, 3-tone shading, rim light, deep detailed sets, acted faces and hands |
 | **Comic page** | `video/src/kd/` (built on the HQ cast and sets) | `episodes/kidney1` (42.6 s, 12 pages) | black-and-white comic panels that fly onto a page; red is the main colour |
 
-**Not proven yet:** as of 2026-12-27 13:15 UTC hearthq has just been posted as a trial (8 views) and kidney1 is not posted. The surgery
+**Not proven yet:** as of 2026-12-27 13:15 UTC both have only just been posted as trials (hearthq 8 views). The surgery
 reel that passed 100K (heart1) used the OLDER style (`video/src/hr/`), so its story and its two end options did that, not this look.
 Results go in the `youtube/ghost-series.md` "New starts" table (rows 13 and 14). Judge the styles there before moving a whole channel.
 

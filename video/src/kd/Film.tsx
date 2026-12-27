@@ -164,7 +164,7 @@ const Fall: React.FC<P> = ({ t, a }) => <>
 const LOSER = f("lazy", 0.17);
 const Lazy: React.FC<P> = ({ t, a }) => { const c = f("lazy", 0.52), d = f("lazy", 0.76); return <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={860} r={-1} full={c} over={<S><Focus t={t} x={490} y={760} r={820} /></S>}><Stage cam={drift(t, a, C(470, 830, 1.35, -3), C(480, 800, 1.7, 1))}><Lot t={t}><Plane><Actor {...hale} outfit="home" t={t} x={400} pose="pointAt" emo="furious" face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
-  <Panel t={t} at={c} x={34} y={1220} w={lerp(1012, 400, easeOut(t, d - 0.04, d + 0.2))} h={520} r={1.2} from={[-1, 0]}><Stage cam={drift(t, a, C(540, 590, 1.7), C(540, 580, 1.9))}><Lot t={t}><Plane><Actor who="BRETT" t={t} x={540} pose="crossArms" emo="smug" light={DAY} /></Plane></Lot></Stage></Panel>
+  <Panel t={t} at={c} x={34} y={1220} w={lerp(1012, 400, easeOut(t, d - 0.04, d + 0.2))} h={520} r={1.2} from={[-1, 0]}><Stage cam={drift(t, a, C(lerp(710, 540, easeOut(t, d - 0.04, d + 0.2)), 590, 1.7), C(lerp(710, 540, easeOut(t, d - 0.04, d + 0.2)), 580, 1.9))}><Lot t={t}><Plane><Actor who="BRETT" t={t} x={540} pose="crossArms" emo="smug" light={DAY} /></Plane></Lot></Stage></Panel>
   <Panel t={t} at={d} x={464} y={1220} w={582} h={520} r={-1} from={[1, 0]}><Stage cam={drift(t, a, C(540, 800, 1.7), C(540, 780, 2))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose="slump" emo="cry" tears /></Plane></Lot></Stage></Panel>
   <FX.Slam t={t} at={LOSER} until={c - 0.5} text="LOSER" c={RED} y={1240} />
 </>; };
