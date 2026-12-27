@@ -67,5 +67,10 @@
  "lily": {
   "text": "Are you serious right now? Three percent? Oh my gosh. Fine. But if we're stuck here, I'm getting free pizza.",
   "design": "A sixteen year old girl with a clear, warm teenage voice, witty and sarcastic but secretly amused, quick comebacks, a little breathless. Emotion: teasing, sarcastic, playful."
+ },
+ "boy": {
+  "text": "Hey! Wait for me! I saw it, I really saw it, and I'm going to tell everybody what happened.",
+  "design": "A ten year old American boy with a high, small, clear child's voice. Honest, a little nervous, brave.",
+  "note": "Little brother in medal1 (seed 11)."
  }
 }
