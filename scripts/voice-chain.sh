@@ -11,4 +11,5 @@ if grep -q '"act"' "episodes/$name/script.json" && [ -d .venv-chatterbox ]; then
 fi
 .venv-qwen/bin/python tts/voice.py "episodes/$name/script.json"
 .venv-qwen/bin/python tts/lipsync.py "$name"
+.venv-qwen/bin/python tts/visemes.py "$name"
 echo VOICE-DONE

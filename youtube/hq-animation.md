@@ -12,9 +12,38 @@ picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pu
 | **HQ film** | `video/src/hq/` | `episodes/hearthq` (55.6 s, 16 shots) | animated film: inked outlines, 3-tone shading, rim light, deep detailed sets, acted faces and hands |
 | **Comic page** | `video/src/kd/` (built on the HQ cast and sets) | `episodes/kidney1` (42.6 s, 12 pages) | black-and-white comic panels that fly onto a page; red is the main colour |
 
-**Not proven yet:** as of 2026-12-27 13:15 UTC hearthq has just been posted as a trial (8 views) and kidney1 is not posted. The surgery
-reel that passed 100K (heart1) used the OLDER style (`video/src/hr/`), so its story and its two end options did that, not this look.
-Results go in the `youtube/ghost-series.md` "New starts" table (rows 13 and 14). Judge the styles there before moving a whole channel.
+**More examples:** `episodes/letters` (lockedin, `video/src/lt/`): the film style with a new cast and six new sets, made by one session alone.
+
+**User verdict (2026-12-27): the HQ film look is "too glossy, too dry, very much a drawing... a lot going on, hard to keep track of".
+The idea is good.** So a third look exists, waiting for the user's OK on a 10 s sample:
+
+| Style | Code | Example | Looks like |
+|---|---|---|---|
+| **Soft** | `video/src/sf/kit.tsx` | `video/src/sf/Sample.tsx` (comp `SoftSample`) | matte rounded people, no ink lines, no shine, blurred warm rooms |
+
+**Numbers, 2026-12-27 16:15 UTC (3 h after posting, different stories, so not a clean test):** kidney1 (comic page) 24,691 views, reach 11,784,
+**5.3% likes/reach**, 25.7 s watched; hearthq (HQ film) 1,832 views, reach 1,324, 1.4%, 19.6 s. heart2a/b (older style, ~same story as
+hearthq) 2.8% and 4.0%. The glossy film look did worst so far; the comic page did best.
+
+## Easy to follow (rules from that feedback, for every style)
+
+1. **One person per shot**, big, with the thing that matters in the middle. A second person only when the line is about both.
+2. **One thing on top of the picture at a time**: the plain caption. No permanent title, counter, name tag and word slam together.
+3. Background blurred and pale; the person is the only sharp, saturated thing.
+4. One hand gesture per sentence, one slow camera push per shot. No shake or speed lines except on the biggest hit.
+5. Skin and clothes matte: no white shine marks, rim light, glossy lettering or black outlines.
+
+## Lip-sync: `tts/visemes.py` (required)
+
+Run it after `lipsync.py` (`scripts/voice-chain.sh` does): `.venv-qwen/bin/python tts/visemes.py <name>`. It finds every letter of the script in
+the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (how open) to `lips.json`.
+
+- In the film: `lip: lipAt(lips, k)` (`hq/core.tsx`). It uses `vis`/`amt` when they are there, else the old guess (right letters, rough timing).
+- **What was wrong in hearthq, kidney1 and texts1:** `lipsync.py` writes the letters X M F O E A, but the HQ `Head` reads X A B C D E F G H. "A" means
+  *open* in one and *closed* in the other, so mouths shut on the loud vowels. It also guessed letter times by spreading them evenly over each word.
+- The script prints how well the mouth follows the voice. Old 0.20-0.32, new 0.53-0.63. **Below about 0.5: look at the frames before rendering.**
+- Lips must really touch on m, b, p, and stay shut while the voice is silent. Check both on real frames, not only the number.
+- The older kits (`hr`, `v2`...) read `open`/`shape` and still have the guessed timing; not converted.
 
 ## Before you use it on your channel
 
@@ -51,10 +80,31 @@ Results go in the `youtube/ghost-series.md` "New starts" table (rows 13 and 14).
 - **Emotions:** neutral, happy, love, smug, angry, furious, sad, cry, shocked, scared, worried, determined, laugh, asleep.
 - `face` / `turn` from -1 (left) to 1 (right). `outfit="gown"` puts anyone in a hospital gown. `run={1}` runs. Feet stand at `FLOOR` (1690);
   faces of a standing teen are near y 690-740.
-- `say(t, who)` (copy it from `Film.tsx`) feeds the mouth from `lips.json`.
+- `say(t, who)` (copy it from `video/src/lt/Film.tsx`) feeds the mouth through `lipAt()` in `core.tsx`: see "Lip-sync" above.
 
 **New character:** add the name to `Who` in `core.tsx`, then an entry to `CAST` (`head.tsx`) and `FIT` plus the body-size table next to it
 (`body.tsx`). Hair is drawn per person in `head.tsx`, so a new hairstyle is a new drawing. TypeScript lists whatever is missing.
+
+**Recipe that worked first time (lockedin, 2026-12-27; 3 characters in about 10 minutes):**
+- Make people tell apart by SILHOUETTE first: big curls + round glasses, a blunt bob, slicked-back hair. Then one clothes colour each that
+  no set uses as its main colour (mustard, teal, navy).
+- Curls = many short hooked `Locks` (`curl()` in `head.tsx`); bangs = 8 straight locks ending at brow height; slicked hair = `HALE_ALL` recoloured.
+- A blazer over a shirt = `kind: "cardigan"` in a dark colour. `kind: "dress"` (fitted waist, wide skirt) and `outfit="prom"` are new.
+- Check them with a cast sheet before writing any shot: `ENTRY=src/lt/cast.tsx ... node sheet.mjs Cast 0.1,1.1,2.1 <outDir>`.
+- Taken casts: ghost = Ivy, Brett, Mr. Hale; misterwhatif = `NOAH`, `NORA`, `COLE`; lockedin = `MILO`, `LNORA` (its own Nora), `TANNER`.
+- `face` below 0 MIRRORS the whole body: the `R` arm lands on the other side of the screen. For a hand on the left of the screen on
+  somebody facing left, pose the `L` arm.
+
+### New sets
+
+- `video/src/lt/sets.tsx` has `Hallway` (lockers), `Courtyard` (golden hour), `RainStreet`, `Stage2` (prom stage + crowd from behind),
+  `PromDoor`, `RentNote`, `Phone` (a chat close-up with typing, landing bubbles and "Seen"), and the props `Umbrella`, `MicStand`,
+  `Confetti`, `Note` (a paper label). Reuse the way they are built, recolour and rearrange them for your channel.
+- One projection does it all: `v(x, y, z)` in centimetres (eye 140 cm high, actor 220 cm away = 6 px per cm). Lay floors, walls and lockers
+  with it and the perspective is right by itself.
+- A set reads as "made by a team" when it has: one light source with a glow, a 3-colour gradient sky or wall, ink outlines, something moving
+  (leaves, rain, bulbs, balloons, dust) and a dark vignette.
+- `Phone` tells a texting story without a word of narration: header = who, tag above = whose phone it is.
 
 ### Shots
 
@@ -116,7 +166,14 @@ bodies, hospital, home, effects. The director (main session) wrote `Film.tsx`. L
 watched the stills. It found a missing forearm, a tangled hug, an unclear second payment, a cluttered first second and a weak ending.
 Agents only when the user asks for them.
 
+- Too long? `"pace": {"max_pause": 0.2}` in `script.json` cuts the silences inside the lines (letters: 65 s -> 56.6 s with speed 1.13, no
+  re-recording; about 150-175 words fit 45-60 s).
+
 ## Mistakes to skip
+
+- Words in a set (a banner, an EXIT sign) fight the name tags and slammed words: keep set text out of y 150-420 or behind heads.
+- An emotion change triggers a blink, so a still right at the change has closed eyes. Never change emotion in the first 1.5 s of the hook.
+- Give `estimate-timeline.py`'s timeline the script's `id`s and you can check stills while the voice is still being made.
 
 - Title over a face in the first second: check stills at 0, 0.5, 1.0 and 1.5 s, not just frame 0.
 - A slammed word must be gone BEFORE the cut: its letters keep falling for 0.45 s after `until`, so end it 0.5 s early.
@@ -150,3 +207,7 @@ Agents only when the user asks for them.
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
 - 2026-12-27 (misterwhatif, `texts1`): own cast, how to add a cast in ~10 min, new sets (school, bedroom, stadium, phone chat), framing rules
   for titles, slams and the money counter, frozen-phone fix, caption gap fix.
+- 2026-12-27 (lockedin, `letters`): own cast incl. a dress, six sets, `lipAt()` mouth fix (texts1 still has the bug; hearthq and kidney1 fixed in code),
+  `max_pause`. eyes reads 45 cuts/min on this style because transitions, impact frames and cards count as cuts; aim for longer shots next time.
+- Person ids are shared by all channels: prefix yours if the name is taken (`LNORA`), and pull before adding a cast.
+- 2026-12-27 (evening): user feedback on the look; soft style, "Easy to follow" rules, real lip-sync, first numbers.

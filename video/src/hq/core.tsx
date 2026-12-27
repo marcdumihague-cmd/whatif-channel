@@ -40,9 +40,13 @@ export const Plane: React.FC<{ d?: number; blur?: number; o?: number; blend?: Re
 };
 
 // ---------- acting ----------
-export type Who = "ME" | "IVY" | "HALE" | "BRETT" | "NURSE" | "DOCTOR" | "NOAH" | "NORA" | "COLE"; // NOAH, NORA, COLE = misterwhatif's cast
+export type Who = "ME" | "IVY" | "HALE" | "BRETT" | "NURSE" | "DOCTOR" | "NOAH" | "NORA" | "COLE" | "MILO" | "LNORA" | "TANNER"; // NOAH, NORA, COLE = misterwhatif's cast; MILO, LNORA, TANNER = lockedin's
 export type Emo = "neutral" | "happy" | "love" | "smug" | "angry" | "furious" | "sad" | "cry" | "shocked" | "scared" | "worried" | "determined" | "laugh" | "asleep";
 export type Lip = { o: number; v: string }; // mouth opening 0..1 and mouth shape for this frame, from lips.json: X rest, A closed (m/b/p), B teeth, C open, D wide open, E round, F pucker, G f/v, H l
+// lips.json (tts/lipsync.py) uses other letters: M closed, F f/v, O round, E wide, A open. Without this an open "A" is drawn as a shut mouth.
+const VISEME: Record<string, string> = { X: "X", M: "A", F: "G", O: "E", E: "B" };
+// Films voiced since tts/visemes.py carry exact shapes (`vis`, `amt`); older ones fall back to the guess.
+export const lipAt = (lips: { open: string; shape: string; vis?: string; amt?: string }, frame: number): Lip | undefined => { if (lips.vis) return { o: Number(lips.amt?.[frame] ?? 0) / 9, v: lips.vis[frame] ?? "X" }; const v = lips.shape[frame], o = Number(lips.open[frame]) / 9; return v ? { o, v: VISEME[v] ?? (o > 0.65 ? "D" : "C") } : undefined; };
 export type Light = { side: -1 | 1; key: string; rim: string; amb: string; dim?: number }; // side = where the key light comes from; amb = colour of the shadow side; dim 0..1 darkens everything
 export type Keyed<V> = V | [number, V][]; // one value, or [[time, value], ...]: the character eases from one to the next
 export const DAY: Light = { side: -1, key: "#FFD9A0", rim: "#FFE9C4", amb: "#5A4E8C" };

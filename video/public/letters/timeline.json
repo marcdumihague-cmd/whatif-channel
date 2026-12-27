@@ -1,0 +1,145 @@
+{
+ "duration": 56.595,
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "This text is about to ruin him. And you wrote it.",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.614
+  },
+  {
+   "id": "deal",
+   "scene": "hall",
+   "who": "TANNER",
+   "text": "Hey, broke boy. Text Nora for me. A hundred bucks a text.",
+   "start": 2.874,
+   "end": 6.856
+  },
+  {
+   "id": "love",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "Nora. The girl you've loved since sixth grade.",
+   "hit": true,
+   "start": 7.016,
+   "end": 9.384
+  },
+  {
+   "id": "rent",
+   "scene": "room",
+   "who": "NARRATOR",
+   "text": "But Mom's rent is late. So you say yes. And every text is true.",
+   "start": 9.644,
+   "end": 13.403
+  },
+  {
+   "id": "read",
+   "scene": "bleach",
+   "who": "NORA",
+   "text": "Listen to what Tanner wrote me. You laugh before you finish the joke.",
+   "start": 13.663,
+   "end": 17.49
+  },
+  {
+   "id": "fall",
+   "scene": "bleach",
+   "who": "NORA",
+   "text": "I think I'm falling in love with him.",
+   "start": 17.65,
+   "end": 19.817
+  },
+  {
+   "id": "cash",
+   "scene": "hall2",
+   "who": "TANNER",
+   "text": "She's obsessed with me. Keep typing, broke boy.",
+   "hit": true,
+   "start": 20.077,
+   "end": 22.734
+  },
+  {
+   "id": "ask",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "Then one night, she asks: do you remember the day we met?",
+   "start": 22.994,
+   "end": 26.052
+  },
+  {
+   "id": "rain",
+   "scene": "rain",
+   "who": "NARRATOR",
+   "text": "Tanner doesn't. You do. It was raining. You gave her your umbrella.",
+   "start": 26.312,
+   "end": 29.558
+  },
+  {
+   "id": "sent",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "You send it. And she never answers.",
+   "start": 29.818,
+   "end": 31.867
+  },
+  {
+   "id": "prom",
+   "scene": "prom",
+   "who": "NORA",
+   "text": "Tanner, say something beautiful. Like your texts. Out loud.",
+   "start": 32.127,
+   "end": 36.619
+  },
+  {
+   "id": "help",
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "He can't. So he texts you. Write me something. 5,000 dollars. Now.",
+   "start": 36.779,
+   "end": 41.08
+  },
+  {
+   "id": "type",
+   "scene": "type",
+   "who": "NARRATOR",
+   "text": "You look at her. And you type the truth.",
+   "start": 41.34,
+   "end": 43.435
+  },
+  {
+   "id": "mic",
+   "scene": "mic",
+   "who": "TANNER",
+   "text": "Nora. I never wrote you a single word. I paid the boy by the door.",
+   "hit": true,
+   "start": 43.695,
+   "end": 47.79
+  },
+  {
+   "id": "knew",
+   "scene": "face",
+   "who": "NORA",
+   "text": "I know. Tanner wasn't there that day. You were.",
+   "start": 48.05,
+   "end": 51.719
+  },
+  {
+   "id": "wait",
+   "scene": "face",
+   "who": "NORA",
+   "text": "I was just waiting for you to say it.",
+   "start": 51.879,
+   "end": 54.15
+  },
+  {
+   "id": "end",
+   "scene": "face",
+   "who": "NARRATOR",
+   "text": "What would you have typed?",
+   "start": 54.31,
+   "end": 55.395
+  }
+ ]
+}
