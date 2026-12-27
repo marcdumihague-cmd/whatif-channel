@@ -1,0 +1,113 @@
+{
+ "duration": 48.336,
+ "lines": [
+  {
+   "id": "insult",
+   "scene": "hosp",
+   "who": "DAD",
+   "text": "Get out, charity case. My daughter will never date trash like you.",
+   "hit": true,
+   "start": 0.0,
+   "end": 4.147
+  },
+  {
+   "id": "secret",
+   "scene": "hosp",
+   "who": "NARRATOR",
+   "text": "He has no idea who paid for his 200,000-dollar heart surgery. You did.",
+   "hit": true,
+   "start": 4.327,
+   "end": 9.05
+  },
+  {
+   "id": "app",
+   "scene": "app",
+   "who": "NARRATOR",
+   "text": "At 15, you sold an app for 3 million dollars. Nobody at school knows. Not even her.",
+   "start": 9.35,
+   "end": 15.159
+  },
+  {
+   "id": "marry",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "A stranger saved my dad. I'd marry whoever that is.",
+   "start": 15.459,
+   "end": 18.588
+  },
+  {
+   "id": "enter",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Then Brett walks in.",
+   "start": 18.768,
+   "end": 19.929
+  },
+  {
+   "id": "lie",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "It was me. I paid for it.",
+   "hit": true,
+   "start": 20.109,
+   "end": 21.863
+  },
+  {
+   "id": "hug",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "Son. You saved my life.",
+   "start": 22.043,
+   "end": 24.6
+  },
+  {
+   "id": "nocheck",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "He's lying. But the donor is anonymous. Nobody can check.",
+   "start": 24.78,
+   "end": 28.346
+  },
+  {
+   "id": "prom",
+   "scene": "prom",
+   "who": "DAD",
+   "text": "Brett's taking you to prom. He earned it.",
+   "start": 28.646,
+   "end": 30.901
+  },
+  {
+   "id": "hero",
+   "scene": "prom",
+   "who": "IVY",
+   "text": "Sorry. He's kind of a hero.",
+   "start": 31.081,
+   "end": 33.989
+  },
+  {
+   "id": "call",
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Then the hospital calls. The second payment is due Friday. 100,000 dollars.",
+   "start": 34.289,
+   "end": 38.729
+  },
+  {
+   "id": "pay",
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Pay it, and Brett gets the credit again. And he gets Ivy.",
+   "hit": true,
+   "start": 38.909,
+   "end": 42.19
+  },
+  {
+   "id": "vote",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Expose Brett in front of everyone, or tell only Ivy the truth? A or B?",
+   "start": 42.49,
+   "end": 47.136
+  }
+ ]
+}

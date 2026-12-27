@@ -67,6 +67,7 @@ import { Short as Cake1, DURATION as CAKE1_DURATION } from "./ck/Short";
 import { Short as Vault1, DURATION as VAULT1_DURATION } from "./vk/Short";
 import { Short as School1, DURATION as SCHOOL1_DURATION } from "./sc/Short";
 import { Short as Heart1, DURATION as HEART1_DURATION } from "./hr/Short";
+import { HA, HB, HC, HD, HE } from "./hr/V2";
 import { Short as Lotto1, DURATION as LOTTO1_DURATION } from "./lt/Short";
 import { Short as Lotto, DURATION as LOTTO_DURATION } from "./ls/Short";
 import { Short as Own3, ShortFollow as Own3Follow, ShortB as Own3B, ShortC as Own3C, ShortYT as Own3YT, DURATION as OWN3_DURATION, DURATION_YT as OWN3Y_DURATION } from "./o3/Short";
@@ -228,6 +229,11 @@ export const Root = () => (
     <Composition id="Vault1" component={Vault1} durationInFrames={Math.ceil(VAULT1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="School1" component={School1} durationInFrames={Math.ceil(SCHOOL1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Heart1" component={Heart1} durationInFrames={Math.ceil(HEART1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Heart2A" component={HA.Comp} durationInFrames={Math.ceil(HA.duration * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Heart2B" component={HB.Comp} durationInFrames={Math.ceil(HB.duration * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Heart2C" component={HC.Comp} durationInFrames={Math.ceil(HC.duration * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Heart2D" component={HD.Comp} durationInFrames={Math.ceil(HD.duration * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Heart2E" component={HE.Comp} durationInFrames={Math.ceil(HE.duration * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Lotto1" component={Lotto1} durationInFrames={Math.ceil(LOTTO1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Lotto" component={Lotto} durationInFrames={Math.ceil(LOTTO_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own3Follow" component={Own3Follow} durationInFrames={Math.ceil(OWN3_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
