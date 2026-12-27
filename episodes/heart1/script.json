@@ -1,0 +1,23 @@
+{
+ "title": "I Secretly Paid for My Crush's Dad's Surgery (Part 1)",
+ "series": "heart",
+ "part": 1,
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "IVY": "lily", "DAD": "dad", "BRETT": "kai"},
+ "facts": [],
+ "lines": [
+  {"scene": "porch", "who": "DAD", "text": "You? You're nobody. Stay away from my daughter.", "hit": true},
+  {"scene": "porch", "who": "NARRATOR", "text": "Last week, you paid for his 200,000-dollar heart surgery. In secret.", "hit": true},
+  {"scene": "app", "who": "NARRATOR", "text": "At 15, you sold an app for 3 million dollars. Nobody at school knows. Not even her."},
+  {"scene": "ward", "who": "IVY", "text": "A stranger saved my dad. I'd marry whoever that is."},
+  {"scene": "ward", "who": "NARRATOR", "text": "Then Brett walks in."},
+  {"scene": "ward", "who": "BRETT", "text": "It was me. I paid for it.", "hit": true},
+  {"scene": "ward", "who": "DAD", "text": "Son. You saved my life."},
+  {"scene": "ward", "who": "NARRATOR", "text": "He's lying. But the donor is anonymous. Nobody can check."},
+  {"scene": "hall", "who": "DAD", "text": "Brett's taking you to prom. He earned it."},
+  {"scene": "hall", "who": "IVY", "text": "Sorry. He's kind of a hero."},
+  {"scene": "call", "who": "NARRATOR", "text": "Then the hospital calls you. The second payment is due Friday. 100,000 dollars."},
+  {"scene": "call", "who": "NARRATOR", "text": "Pay it, and Brett gets the credit again. Don't, and her dad's treatment stops.", "hit": true},
+  {"scene": "end", "who": "NARRATOR", "text": "Expose Brett, or pay in secret again? A or B?"}
+ ]
+}
