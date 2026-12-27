@@ -78,6 +78,9 @@ export const CAST: Record<Who, D> = {
   BRETT: { skin: "#F2BE95", hair: "#E9B94F", iris: "#3F83E0", lips: 0.1, out: [[0, -246], [48, -237], [77, -202], [81, -160], [79, -124], [80, -100], [73, -58], [44, -22], [17, -14]], ex: 39, ey: -119, ew: 50, eH: 26, eL: 10, ir: 17.5, tilt: 4, lash: 0.3, bw: 12, bg: 34, ba: 5, brow: "#8F5F22", arch: 0.35, lid: 0.94, st: 0.12, ny: -80, nw: 10, nz: 25, my: -50, hw: 23, age: 0 },
   NURSE: { skin: "#8A5638", hair: "#2A1D22", iris: "#5A3320", lips: 0.45, out: [[0, -246], [50, -236], [80, -200], [85, -160], [83, -122], [80, -88], [66, -50], [38, -24], [14, -17]], ex: 40, ey: -119, ew: 47, eH: 23, eL: 10, ir: 16.5, tilt: 1, lash: 0.3, bw: 10, bg: 34, ba: 0, brow: "#20151A", ny: -83, nw: 14, nz: 21, my: -51, hw: 23, age: 0 },
   DOCTOR: { skin: "#DCA67C", hair: "#33222A", iris: "#7A4A22", lips: 0.6, out: [[0, -246], [48, -236], [79, -200], [85, -160], [82, -124], [79, -92], [62, -56], [32, -28], [10, -20]], ex: 41, ey: -121, ew: 52, eH: 27, eL: 11, ir: 18.5, tilt: 3, lash: 0.7, bw: 7.5, bg: 38, ba: 1, brow: "#33222A", ny: -84, nw: 8, nz: 20, my: -52, hw: 18, age: 0.35 },
+  NOAH: { skin: "#B9794E", hair: "#2B2026", iris: "#6B3E1E", lips: 0.25, out: [[0, -246], [48, -236], [80, -200], [86, -160], [83, -124], [78, -92], [62, -56], [34, -29], [12, -20]], ex: 41, ey: -115, ew: 53, eH: 28, eL: 12, ir: 19.5, tilt: 1, lash: 0.35, bw: 10.5, bg: 41, ba: 0, brow: "#221820", ny: -78, nw: 11, nz: 20, my: -50, hw: 21, age: 0 },
+  NORA: { skin: "#EDB58C", hair: "#2A1F3A", iris: "#8A5A24", lips: 1, out: [[0, -244], [48, -234], [79, -200], [86, -160], [85, -122], [83, -94], [66, -58], [30, -27], [8, -19]], ex: 43, ey: -110, ew: 58, eH: 32, eL: 13, ir: 22, tilt: 5, lash: 1, bw: 8, bg: 40, ba: 1, brow: "#2A1F30", ny: -73, nw: 7, nz: 15, my: -48, hw: 18, age: 0 },
+  COLE: { skin: "#F6CDB0", hair: "#A44A22", iris: "#5E8F6A", lips: 0.1, out: [[0, -246], [48, -237], [77, -202], [82, -160], [80, -124], [82, -98], [75, -56], [46, -21], [18, -13]], ex: 39, ey: -119, ew: 50, eH: 25, eL: 10, ir: 17, tilt: 5, lash: 0.3, bw: 11, bg: 33, ba: 6, brow: "#7A3216", arch: 0.4, lid: 0.9, st: 0.05, ny: -80, nw: 10, nz: 26, my: -50, hw: 24, age: 0 },
 };
 export const SKIN = Object.fromEntries(Object.entries(CAST).map(([k, v]) => [k, v.skin])) as Record<Who, string>;
 
@@ -183,13 +186,23 @@ const BRETT_QUIFF: LK[] = [ // big swept quiff over a short fade
   [[[16, -200], [24, -248], [-14, -282], [-68, -286]], 44, 1, 1], [[[-10, -199], [-8, -240], [-44, -268], [-92, -262]], 42, 0.95, 1], [[[-36, -194], [-42, -226], [-74, -242], [-104, -226]], 36, 0.8, 1], [[[-56, -186], [-68, -204], [-88, -208], [-102, -192]], 24, 0.5, 0.8]];
 
 const HALE_ALL = [...dense([...[1, 3, 5, 7].map((i) => HALE_SWEEP[i]), [[[10, -207], [16, -246], [16, -274], [-4, -288]], 36, 1, 0.5]]), ...dense([...[0, 2, 4, 6].map((i) => HALE_SWEEP[i]), [[[-4, -207], [-6, -246], [10, -276], [40, -286]], 38, 1, 0.5]])], BRETT_ALL = dense(BRETT_QUIFF, 0.8);
+const NORA_SIDE = (S: number): LK[] => [ // long and straight, tucked behind one shoulder
+  [[[10, -256], [S * 64, -250], [S * 100, -196], [S * 108, -120], [S * 110, -30], [S * 112, 60], [S * 100, 168]], 48, 0.05, 1.6], [[[10, -258], [S * 54, -246], [S * 92, -196], [S * 98, -120], [S * 98, -40], [S * 94, 50], [S * 84, 140]], 38, 0.2, 1.5]];
+const NORA_BANGS: LK[] = [[-74, 24], [-54, 26], [-32, 26], [-10, 26], [12, 26], [34, 26], [56, 26], [76, 24]].map(([x, w], i): LK => [[[x * 0.35 + 4, -262], [x * 0.8, -236], [x * 1.02, -196], [x * 1.05, -158 + (i % 3) * 5 + Math.abs(x) * 0.12]], w + 8, 0.9, 0.7]);
+const NORA_L = NORA_SIDE(-1), NORA_R = NORA_SIDE(1);
+const NORA_BACK: LK[] = [-110, -70, -26, 22, 68, 110].map((x): LK => [[[x * 0.6, -190], [x * 1.05, -90], [x * 1.1, 30], [x * 1.05, 130], [x * 0.98, 214]], 66, -1, 1.8]);
+const NOAH_CURLS: [number, number, number][] = [ // x, y, size: back row first, then the ones falling on the forehead
+  [-92, -150, 21], [92, -150, 21], [-100, -182, 25], [100, -182, 25], [-98, -218, 28], [98, -218, 28], [-78, -250, 30], [78, -250, 30], [-48, -276, 32], [50, -276, 32], [-14, -288, 33], [22, -290, 31],
+  [-74, -200, 24], [76, -198, 23], [-56, -232, 30], [56, -232, 30], [-18, -250, 32], [24, -250, 31], [-60, -196, 20], [-32, -206, 24], [2, -204, 25], [36, -208, 24], [62, -194, 19], [-14, -188, 16], [24, -186, 15]];
 const mass: Partial<Record<Who, { cap: P[]; line: P[] }>> = { // cap = outer silhouette left to right, line = hairline right to left
   ME: { cap: [[-82, -114], [-94, -150], [-96, -196], [-84, -234], [-50, -258], [0, -268], [50, -258], [86, -234], [97, -196], [95, -150], [83, -114]], line: [[79, -146], [72, -182], [48, -204], [12, -210], [-36, -200], [-68, -180], [-78, -146]] },
   IVY: { cap: [[-86, -100], [-104, -150], [-106, -198], [-90, -240], [-50, -266], [4, -272], [56, -266], [94, -240], [108, -198], [106, -150], [88, -100]], line: [[82, -140], [70, -180], [44, -204], [14, -214], [-20, -204], [-62, -176], [-80, -140]] },
   HALE: { cap: [[-85, -122], [-95, -146], [-99, -188], [-90, -232], [-54, -262], [0, -272], [54, -262], [92, -232], [100, -188], [96, -146], [86, -122]], line: [[80, -134], [78, -172], [66, -204], [38, -210], [2, -204], [-36, -211], [-66, -204], [-78, -172], [-80, -134]] },
   BRETT: { cap: [[-66, -200], [-84, -208], [-82, -236], [-50, -262], [0, -270], [50, -264], [84, -238], [89, -202], [77, -188]], line: [[73, -188], [62, -196], [36, -202], [0, -204], [-36, -199], [-58, -198], [-64, -199]] },
+  NOAH: { cap: [[-83, -112], [-96, -150], [-100, -198], [-88, -240], [-52, -272], [0, -282], [52, -272], [89, -240], [101, -198], [97, -150], [84, -112]], line: [[80, -132], [75, -166], [63, -190], [36, -203], [0, -207], [-36, -203], [-63, -190], [-75, -166], [-80, -132]] },
   NURSE: { cap: [[-83, -112], [-92, -150], [-96, -198], [-86, -240], [-50, -266], [0, -273], [50, -266], [87, -240], [97, -198], [93, -150], [84, -112]], line: [[80, -132], [75, -166], [63, -190], [36, -203], [0, -207], [-36, -203], [-63, -190], [-75, -166], [-80, -132]] },
 };
+mass.NORA = mass.IVY; mass.COLE = mass.HALE;
 const HairFront: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
   const { who, hp, hr, T, L } = q, M = mass[who]; if (!M) return null;
   const outer = M.cap.map(([x, y]) => hp(x, y, 0.1)), d = sp([...outer, ...M.line.map(([x, y]) => hp(x, y, abs(x) > 74 ? 0.5 : 0.92))], true, 0.14);
@@ -206,6 +219,11 @@ const HairFront: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
       {who === "HALE" && [-1, 1].map((S) => <Locks key={S} q={q} id={104 + S * 4} hi={0.8} only="body" L={[[[[S * 76, -186], [S * 86, -176], [S * 93, -156], [S * 92, -132]], 14, 0.1, 0.2], [[[S * 75, -174], [S * 82, -164], [S * 87, -146], [S * 86, -124]], 13, 0.15, 0.2], [[[S * 76, -160], [S * 80, -148], [S * 82, -130], [S * 80, -114]], 9, 0.3, 0.15]]} />)}
       {who === "HALE" && <Wisps q={q} L={[...(q.gown ? [[[[-20, -270], [-48, -240], [-54, -200], [-44, -172]], 3.2, 1], [[[-10, -274], [-22, -240], [-34, -210], [-22, -186]], 2.8, 1], [[[70, -250], [104, -268], [126, -254]], 5, 0], [[[-60, -260], [-86, -290], [-112, -284]], 5, 0], [[[10, -276], [14, -302], [34, -314]], 4, 0]] as LK[] : []), [[[-40, -268], [-52, -286], [-72, -290]], 3, 0], [[[40, -270], [62, -288], [80, -284]], 3, 0]]} />}
       {who === "BRETT" && <><Locks q={q} L={BRETT_ALL} id={110} hi={1.2} root={0.3} /><Wisps q={q} L={[[[[-20, -286], [-60, -306], [-96, -300]], 3.6, 0.6], [[[-46, -200], [-60, -186], [-58, -166]], 4, 1], [[[60, -270], [70, -296], [52, -314]], 3.4, 0.3]]} /></>}
+      {who === "NORA" && <><Locks q={q} L={IVY_TOP} id={80} /><Locks q={q} L={NORA_L} id={60} /><Locks q={q} L={NORA_R} id={70} /><Locks q={q} L={NORA_BANGS} id={75} hi={1.3} /></>}
+      {who === "COLE" && <><Locks q={q} L={HALE_ALL} id={90} hi={1.5} root={0.05} /><Wisps q={q} L={[[[[10, -262], [-14, -240], [-34, -206], [-30, -176]], 7, 1], [[[-40, -268], [-52, -286], [-72, -290]], 3, 0]]} /></>}
+      {who === "NOAH" && <g strokeLinecap="round">{[0, 1].map((k) => NOAH_CURLS.map(([x, y, r0], i) => { // ink first, then the curls, so they read as one mop
+        const [a, b] = q.flow([[0, -240], [x * 0.98, y]].map(([u, v]) => hp(u, v, y > -212 && abs(x) < 70 ? 0.95 : 0.1)) as P[], 400 + i, 0.4)[1], c = i < 12 ? hr.s : (x * L.side > -10 ? hr.l : hr.m), z = (i * 97) % 360;
+        return k === 0 ? <circle key={`a${i}`} cx={a} cy={b} r={r0 + 3.4} fill={INK} /> : <g key={`b${i}`} transform={`translate(${f1(a)} ${f1(b)}) rotate(${z})`}><circle r={r0} fill={c} /><path d={`M${f1(-r0 * 0.7)} ${f1(r0 * 0.1)}A${f1(r0 * 0.7)} ${f1(r0 * 0.7)} 0 1 1 ${f1(r0 * 0.35)} ${f1(r0 * 0.5)}A${f1(r0 * 0.4)} ${f1(r0 * 0.4)} 0 1 1 ${f1(-r0 * 0.1)} ${f1(-r0 * 0.25)}`} fill="none" stroke={hr.d} strokeWidth={3.2} /><path d={`M${f1(-r0 * 0.45)} ${f1(-r0 * 0.62)}A${f1(r0 * 0.78)} ${f1(r0 * 0.78)} 0 0 1 ${f1(r0 * 0.5)} ${f1(-r0 * 0.58)}`} fill="none" stroke={hr.h} strokeWidth={3} opacity={0.75} /></g>; }))}</g>}
       {who === "NURSE" && <g>{Array.from({ length: 60 }, (_, i) => { const row = floor(i / 12), u = ((i % 12) + (row % 2) * 0.5) / 11.5 * 2 - 1, r = 1 - row * 0.17, [x, y] = hp(u * 88 * Math.sqrt(1 - (row / 7) ** 2) * (0.7 + 0.3 * r), -206 - (1 - u * u) * 54 * r + (row ? 0 : -6), 0.35); return <path key={i} d={`M${f1(x - 7)} ${f1(y + 3)}q1 -9 7 -9q6 0 7 8`} fill="none" stroke={i % 3 === 0 && u * L.side > -0.3 ? hr.h : hr.d} strokeWidth={2.6} strokeLinecap="round" opacity={0.8} />; })}
         {Array.from({ length: 17 }, (_, i) => { const a = PI * (i / 16), [x, y] = hp(-cos(a) * 94, -196 - sin(a) * 78, 0.1); const r = 9 + rnd(i) * 3, m = -cos(a) * L.side; return <g key={i}><circle cx={x} cy={y} r={r} fill={m > 0 ? hr.l : hr.m} />{m < -0.35 && <path d={`M${f1(x - L.side * r * 0.2)} ${f1(y - r * 0.85)}A${f1(r)} ${f1(r)} 0 0 ${L.side < 0 ? 1 : 0} ${f1(x - L.side * r * 0.75)} ${f1(y + r * 0.6)}`} fill="none" stroke={L.rim} strokeWidth={2.6} strokeLinecap="round" opacity={0.85} />}</g>; })}</g>}
     </g>
@@ -353,7 +371,7 @@ const Ear: React.FC<{ q: Pose; S: number }> = ({ q, S }) => {
     <path d={ribbon([p(-0.2, -23), p(0.35, -29), p(1, -20), p(0.95, 0), p(0.55, 17), p(0.05, 25), p(-0.3, 17)], tip2(3.6), { n: 18 })} fill={INK} />
     <path d={sp([p(0.1, -14), p(0.6, -15), p(0.6, 2), p(0.25, 10), p(0, 2)], true)} fill={sk.s} />
     <path d={ribbon([p(0, -17), p(0.5, -22), p(0.8, -14), p(0.74, 0), p(0.45, 11)], tip2(2.6))} fill={sk.d} />
-    {q.who === "IVY" && <g><circle cx={p(0.1, 0)[0]} cy={y + 27} r={4} fill="#FFE08A" stroke={INK} strokeWidth={1.4} /><circle cx={p(0.1, 0)[0] - 1} cy={y + 26} r={1.4} fill="#FFF" /></g>}
+    {(q.who === "IVY" || q.who === "NORA") && <g><circle cx={p(0.1, 0)[0]} cy={y + 27} r={4} fill="#FFE08A" stroke={INK} strokeWidth={1.4} /><circle cx={p(0.1, 0)[0] - 1} cy={y + 26} r={1.4} fill="#FFF" /></g>}
   </g>;
 };
 
@@ -417,14 +435,20 @@ const shades = (q: Pose, off: number): P[] => { const sd = -q.L.side, j = q.jaw,
 
 export const HeadBack: React.FC<HeadProps> = (p) => {
   const id = React.useId().replace(/:/g, ""), q = pose(p), { hp, hr, who, T } = q, c = who === "DOCTOR" ? T("#2F9C98") : who === "BRETT" ? T("#B5863A") : hr;
-  if (who === "IVY") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-112, -160], [-116, -60], [-122, 40], [-108, 130], [-50, 176], [10, 184], [60, 178], [112, 136], [124, 40], [118, -60], [114, -160], [60, -240]].map(([x, y]) => hp(x, y, -1)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /><Locks q={q} L={IVY_BACK} id={130} c={{ h: hr.l, l: hr.m, m: hr.s, s: hr.d, d: hr.d }} /></g>;
+  if (who === "IVY" || who === "NORA") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-112, -160], [-116, -60], [-122, 40], [-108, 130], [-50, 176], [10, 184], [60, 178], [112, 136], [124, 40], [118, -60], [114, -160], [60, -240]].map(([x, y]) => hp(x, y, -1)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /><Locks q={q} L={who === "NORA" ? NORA_BACK : IVY_BACK} id={130} c={{ h: hr.l, l: hr.m, m: hr.s, s: hr.d, d: hr.d }} /></g>;
   // back of the skull and nape: only seen when the head turns
   return <g transform={q.xf} id={id}><path d={sp([[-60, -252], [-99, -210], [-104, -160], [-97, -112], [-76, -74], [-40, -56], [40, -56], [76, -74], [97, -112], [104, -160], [99, -210], [60, -252]].map(([x, y]) => hp(x * (who === "BRETT" ? 0.87 : 0.95), y, -0.55)), true)} fill={who === "BRETT" ? c.m : c.s} stroke={INK} strokeWidth={3.4} /></g>;
 };
 
+const Glasses: React.FC<{ q: Pose }> = ({ q }) => { const { X, D, dy, L, turn } = q, y = D.ey + dy + 2, w = (S: number): P[] => [[X(S * 12, 14), y - 20], [X(S * 40, 10), y - 33], [X(S * 72, 4), y - 24], [X(S * 73, 4), y + 6], [X(S * 58, 6), y + 27], [X(S * 28, 10), y + 26], [X(S * 13, 14), y + 8]];
+  return <g fill="none" strokeLinejoin="round" strokeLinecap="round">{[-1, 1].map((S) => <g key={S}>
+    <path d={sp(w(S), true)} fill="#DDF2FF" fillOpacity={0.1} stroke={INK} strokeWidth={9} /><path d={sp(w(S), true)} stroke="#3B2A4A" strokeWidth={5} /><path d={`M${f1(X(S * 40 + L.side * 16, 8))} ${f1(y - 24)}l${-L.side * 13} 20`} stroke="#FFF" strokeWidth={4} opacity={0.55} />
+    {turn * S < 0.5 && <path d={`M${f1(X(S * 73, 4))} ${f1(y - 14)}L${f1(X(S * 92))} ${f1(y - 18)}`} stroke={INK} strokeWidth={7} />}</g>)}
+    <path d={sp([[X(-12, 14), y - 10], [X(0, 20), y - 16], [X(12, 14), y - 10]])} stroke={INK} strokeWidth={8} /></g>; };
+
 export const Head: React.FC<HeadProps> = (p) => {
   const id = React.useId().replace(/:/g, ""), q = pose(p), { D, e, L, X, sk, who, T, face, turn, dy, t } = q, fp = sp(face, true, 0.155), doc = who === "DOCTOR", sd = -L.side;
-  const cheek = (S: number, dx = 0): P => [X(S * (D.ex + 9 + dx)), D.ey + dy + 34 - e.ck * 4], sweat = (t * 0.35 + 0.2) % 1, fringe = who === "ME" ? ME_FRINGE : who === "IVY" ? IVY_BANGS : [];
+  const cheek = (S: number, dx = 0): P => [X(S * (D.ex + 9 + dx)), D.ey + dy + 34 - e.ck * 4], sweat = (t * 0.35 + 0.2) % 1, fringe = who === "ME" ? ME_FRINGE : who === "IVY" ? IVY_BANGS : who === "NORA" ? NORA_BANGS : [];
   return (
     <g transform={q.xf}>
       <Defs q={q} id={id} />
@@ -466,6 +490,7 @@ export const Head: React.FC<HeadProps> = (p) => {
       <Nose q={q} />
       {!doc && <Mouth q={q} id={id} />}
       {who === "HALE" && <Moustache q={q} />}
+      {who === "NOAH" && <Glasses q={q} />}
       {e.bl > 0.55 && (who === "IVY" || e.sp > 0.4) && [-1, 1].map((S) => [0, 1, 2].map((i) => { const c = cheek(S, i * 7 - 9); return <path key={`${S}${i}`} d={ribbon([[c[0] + 3, c[1] - 4], [c[0] - 2, c[1] + 5]], tip2(2.4))} fill="#D8404E" opacity={0.6 * e.bl} />; }))}
       <Tears q={q} />
       {doc && <Mask q={q} id={id} />}

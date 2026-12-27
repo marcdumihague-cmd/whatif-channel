@@ -74,3 +74,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-27 | locker1 stats @24 h (verdict) | 218 views / 172 reach / 10.3 s of 23.2 s (45%) / 1 like / 0 saves / 0 shares / 0 viewer comments; vote B 1 like; followers 38. DROPPED (far below ~2,000). Next Part 1: 40-50 s, 15+ lines, 3 escalations. |
 | 2026-12-27 | app1 | 18121567421617111 | https://www.instagram.com/reel/Dhc-h0wBpcB/ |
 | 2026-12-27 | app1 vote comments | A 18113123579361618 sue him, B 18155245438543816 build a better one (media 18121567421617111). |
+| 2026-12-27 | app1 stats @3 h 18 min | 1,742 views (level with crane1's 1,763 at 3 h; locker1 187) / 1,277 reach / 17.3 s of 40.1 s (43%) / 16 likes / 1 save / 1 share / 7 viewer comments (all answered). Vote: A 3 likes, B 2; the top comment "sue him and then build a better one" has 12 likes. 1 h check missed (session was down). |

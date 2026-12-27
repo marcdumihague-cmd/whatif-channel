@@ -746,13 +746,28 @@ elif name == "kidney1":  # cues mirror video/src/kd/Film.tsx; soft and low
     for k in range(4): place(sfx, beat_, S(I["ivy"]) + k * 0.6, 0.35)  # the blood spreads
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["ivy"]) - 0.2, E(I["ivy"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name == "texts1":  # cues mirror video/src/tx/Film.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_, buzz = es("heart/beat"), es("phone/vibrate")
+    place(sfx, impact(), F("offer", 0.4), 0.2)  # his face
+    place(sfx, thump(), E(I["text1"]) + 0.1, 0.4)  # send
+    for k in range(8): place(sfx, thump(), S(I["money"]) + k * 0.26, 0.2)  # the texts pile up
+    place(sfx, impact(), F("money", 0.8), 0.22)  # for him
+    place(sfx, buzz, F("phone", 0.62), 0.4)
+    place(sfx, thump(), F("bet", 0.5), 0.3); place(sfx, buzz, F("bet", 0.76), 0.2)
+    place(sfx, impact(), F("dump", 0.42), 0.2)
+    for k in range(6): place(sfx, beat_, S(I["last"]) + k * 0.7, 0.32)
+    for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(S(I["last"]) - 0.1, E(I["last"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
 sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
 BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [164.81, 196.0, 246.94]]),  # Am F Dm Em
-        "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]])}  # Em C G D: each version its own bed
+        "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),
+        "texts1": (112, [[174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [220.0, 261.63, 329.63]])}  # F G Em Am; kidney1 = Em C G D: each version its own bed
 music = beat(n, *BEDS.get(name, ()))
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)

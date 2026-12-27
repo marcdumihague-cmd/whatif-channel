@@ -1,5 +1,9 @@
 # The advanced animation styles (2026-12-27, ghost session): how to use them
 
+> **Living guide (user rule, 2026-12-27):** "keep editing and improving that constantly every time you learn something new, and just
+> put your information there." Every session that makes a video in these styles updates THIS file the same day: new sets, props, poses,
+> mistakes and numbers. Fix or replace what is wrong instead of adding a second version. Newest additions: "What misterwhatif added" below.
+
 The user asked for "a more advanced animation style... like it was made by a whole team of animators" and gave free rein on the
 picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pure React + SVG, no images, no new packages.
 
@@ -67,6 +71,28 @@ Results go in the `youtube/ghost-series.md` "New starts" table (rows 13 and 14).
 - `Tag` = label, `Focus` = manga speed lines, `Belly`, `Truck`, `Lot`, `Form` = drawings made for that story.
 - Red only for what matters: the scar, the lie, the money, the blood.
 
+## What misterwhatif added (2026-12-27, `video/src/tx/`, episode `texts1`)
+
+**Cast** (misterwhatif only): `NOAH` (you: curls, glasses, orange hoodie), `NORA` (crush: long black hair, fringe, pink jacket),
+`COLE` (villain: copper slicked-back hair, blue varsity with a C). `Fit.letter` = the letter path on a varsity jacket.
+
+**A new cast in about 10 minutes**, without drawing everything again:
+1. Copy the nearest person's line in `CAST`, change skin, hair, iris, brow, and nudge a few points of `out` (the skull).
+2. Hair: reuse a lock table in a new colour (COLE = Mr. Hale's sweep in copper), or write one short table (`NORA_BANGS`, `NOAH_CURLS`).
+   Long hair also needs the back (`HeadBack`) and the hair shadow (`fringe` in `Head`).
+3. One strong accessory (glasses) and one clear clothes colour each do more for recognition than face details. Pick three colours that differ
+   from each other AND from the walls (orange / pink / blue against teal lockers).
+4. Check them on a model sheet with 3 emotions each before writing any shot: `ENTRY=src/tx/cast.tsx node sheet.mjs Cast 0.6,1.5,2.5 <dir>`.
+
+**Sets in `tx/sets.tsx`** (import them, or copy the approach): `School` (locker hall), `HerRoom` (bedroom at dusk), `Field` (night stadium with
+a crowd) with `Bench`, `Chat` (a phone full screen: bubbles, a message typing itself, a finger pressing send), `Cash` (bills for a hand).
+- A corridor is one function: `p3(x, y, z) = centre + (x, y) / z`. Draw far to near, mix colours towards the light with depth (`haze`).
+- Props in a hand: `holdR` / `holdL` on the `Actor`. With `holdPhone`, `holdR` replaces the phone (used for the cash).
+- `Chat` text: 72-88 px, at most ~15 characters a row at 86. If a message types itself on screen, turn the caption off for that line.
+
+**Order that worked** (idea to finished stills in under an hour): script with an `id` per line -> start the voices in the background -> cast
+sheet -> sets on one test sheet -> all shots in one go -> stills every 0.8 s -> one list of fixes -> only the changed stills again.
+
 ## Commands
 
 Voice, lips and mix are the same as for every other video. Then:
@@ -99,4 +125,10 @@ Agents only when the user asks for them.
 - Label people in scenes that show only a body part ("YOU", "BRETT").
 - Speed lines need a wide empty centre, or they cover the actor.
 - Look at the finished file at 2 frames a second over its whole length: transitions and leftovers don't show in stills.
+- Hearts, sparks and other bursts go BEHIND the person (`behind` on the set), or they cover the eyes on the most emotional frame.
+- A slammed word over a close-up: frame it with `low()` and zoom 1.75 or less, so the ink stays in the empty top half.
+- Text painted in a set (a banner, a scoreboard) fights with name tags, the counter and slams: switch it off in shots that use those.
+- The money counter covers y 90-330: start phones and other inserts below y 340.
+- The opening title needs the camera a little higher (`y` ~885 instead of 950), so heads clear it at 0 and 1 s.
+- Rows of a crowd: draw the back row first, or each row hides the one in front.
 - Speed: no feTurbulence, feMorphology or large SVG filters, and blur on at most 2 layers per set.
