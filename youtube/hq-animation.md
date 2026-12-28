@@ -134,6 +134,12 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 - Layers: `<Plane d={0.6}>` is farther away, `d={1}` is where actors stand, `d={1.3}` is foreground.
 
 ### The comic page (`kd/Film.tsx`)
+**Ghost's house style again (user, 2026-12-28)**, because kidney1 (black and white, red the only colour, split-screen panels) passed 433,000 views.
+**Fewer texts on the picture (user, 2026-12-28: "I like them, but don't overdo it").** On top of the captions, per film:
+- at most ONE splatter word (`FX.Slam`), about 40% of full size, off to a side or corner, never in the middle;
+- the opening title at about 70% size, at the top, clear of the face;
+- small `Tag`s (size 44-52) at a panel's edge, only for what the picture and voice can't say: who someone is (YOU, THE LIAR), money, a deadline. Never one that repeats the caption. A label that names a person may sit on that person.
+Example: `kd/Film2.tsx` (11 texts cut to 7).
 
 - `Panel` = one frame of the page holding a whole HQ scene, turned grey with contrast + dots. `color` keeps its colours (for the red things).
   `full={time}` = the panel owns the whole screen until then, then shrinks as the next one lands. **Always use it**: half-empty pages looked unfinished.
