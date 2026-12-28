@@ -1,0 +1,250 @@
+{
+ "duration": 40.864,
+ "lines": [
+  {
+   "id": "nobody",
+   "scene": "stage",
+   "who": "COLE",
+   "text": "You're a nobody! Who's going to believe you?",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.624,
+   "at": [
+    0.0,
+    0.38,
+    0.46,
+    1.34,
+    1.5,
+    1.66,
+    1.8,
+    2.04
+   ]
+  },
+  {
+   "id": "crowd",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "20,000 people are screaming your song. He stole it.",
+   "hit": true,
+   "start": 2.784,
+   "end": 5.708,
+   "at": [
+    2.78,
+    3.42,
+    3.7,
+    3.84,
+    4.08,
+    4.34,
+    5.08,
+    5.12,
+    5.32
+   ]
+  },
+  {
+   "id": "wrote",
+   "scene": "garage",
+   "who": "YOU",
+   "text": "I wrote it for Mia. Please don't show anyone.",
+   "start": 5.948,
+   "end": 8.473,
+   "at": [
+    5.95,
+    6.25,
+    6.43,
+    6.55,
+    6.69,
+    7.32,
+    7.41,
+    7.71,
+    7.85
+   ]
+  },
+  {
+   "id": "swear",
+   "scene": "garage",
+   "who": "COLE",
+   "text": "Bro. I would never.",
+   "start": 8.633,
+   "end": 10.124,
+   "at": [
+    8.63,
+    9.44,
+    9.49,
+    9.63
+   ]
+  },
+  {
+   "id": "post",
+   "scene": "phone",
+   "who": "NARRATOR",
+   "text": "He posted it that night. 40 million views. 900,000 dollars.",
+   "hit": true,
+   "start": 10.364,
+   "end": 14.913,
+   "at": [
+    10.36,
+    10.66,
+    10.9,
+    11.16,
+    11.3,
+    11.98,
+    12.18,
+    12.46,
+    13.43,
+    14.12
+   ]
+  },
+  {
+   "id": "mia",
+   "scene": "hall",
+   "who": "MIA",
+   "text": "He wrote it about me. Nobody has ever done that for me.",
+   "start": 15.153,
+   "end": 17.991,
+   "at": [
+    15.15,
+    15.31,
+    15.51,
+    15.63,
+    15.83,
+    16.65,
+    16.65,
+    16.83,
+    17.09,
+    17.27,
+    17.43,
+    17.59
+   ]
+  },
+  {
+   "id": "ask",
+   "scene": "hall",
+   "who": "YOU",
+   "text": "Cole. Tell her the truth.",
+   "start": 18.151,
+   "end": 19.594,
+   "at": [
+    18.15,
+    18.77,
+    18.91,
+    19.05,
+    19.19
+   ]
+  },
+  {
+   "id": "sell",
+   "scene": "hall",
+   "who": "COLE",
+   "text": "A song needs a face, man. And nobody wants yours.",
+   "hit": true,
+   "start": 19.754,
+   "end": 23.322,
+   "at": [
+    19.75,
+    20.07,
+    20.35,
+    20.63,
+    20.81,
+    21.33,
+    21.85,
+    21.89,
+    22.19,
+    22.47
+   ]
+  },
+  {
+   "id": "date",
+   "scene": "garage",
+   "who": "NARRATOR",
+   "text": "But Cole forgot 1 thing. You filmed the night you wrote it.",
+   "start": 23.562,
+   "end": 26.619,
+   "at": [
+    23.56,
+    23.74,
+    23.9,
+    24.4,
+    24.48,
+    25.28,
+    25.46,
+    25.62,
+    25.82,
+    26.0,
+    26.14,
+    26.3
+   ]
+  },
+  {
+   "id": "tonight",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Tonight, Mia is in the front row. And you run the big screen.",
+   "start": 26.859,
+   "end": 30.577,
+   "at": [
+    26.86,
+    27.62,
+    27.78,
+    28.1,
+    28.2,
+    28.28,
+    28.46,
+    29.25,
+    29.3,
+    29.42,
+    29.6,
+    29.76,
+    29.9
+   ]
+  },
+  {
+   "id": "finger",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Cole starts singing. Your finger is on play.",
+   "hit": true,
+   "start": 30.737,
+   "end": 33.308,
+   "at": [
+    30.74,
+    31.12,
+    31.42,
+    32.16,
+    32.28,
+    32.52,
+    32.74,
+    32.86
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Expose Cole in front of 20,000 people? Or show only Mia, and let him stay famous? A or B?",
+   "hit": true,
+   "start": 33.468,
+   "end": 39.664,
+   "at": [
+    33.47,
+    34.05,
+    34.41,
+    34.65,
+    34.79,
+    34.91,
+    35.49,
+    36.27,
+    36.41,
+    36.61,
+    36.95,
+    37.59,
+    37.65,
+    37.79,
+    37.89,
+    38.09,
+    38.89,
+    39.03,
+    39.27
+   ]
+  }
+ ]
+}

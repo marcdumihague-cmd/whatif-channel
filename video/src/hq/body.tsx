@@ -164,6 +164,12 @@ const BUILD: Record<Who, Build> = {
   MILO: { sw: 122, cw: 106, ww: 98, hw: 102, sp: 366, leg: [246, 224], arm: [190, 178], k: 0.98, nw: 31 },
   LNORA: { sw: 102, cw: 89, ww: 76, hw: 88, sp: 330, leg: [236, 212], arm: [174, 162], k: 0.83, nw: 25 },
   TANNER: { sw: 142, cw: 122, ww: 106, hw: 108, sp: 394, leg: [274, 250], arm: [206, 190], k: 1.06, nw: 37 },
+  REED: { sw: 126, cw: 110, ww: 100, hw: 104, sp: 372, leg: [250, 228], arm: [194, 180], k: 1, nw: 32 },
+  JACE: { sw: 126, cw: 110, ww: 100, hw: 104, sp: 372, leg: [250, 228], arm: [194, 180], k: 1, nw: 32 },
+  ZOE: { sw: 102, cw: 89, ww: 76, hw: 88, sp: 330, leg: [236, 212], arm: [174, 162], k: 0.83, nw: 25 },
+  SAM: { sw: 122, cw: 106, ww: 98, hw: 102, sp: 366, leg: [246, 224], arm: [190, 178], k: 0.98, nw: 31 },
+  COLT: { sw: 142, cw: 122, ww: 106, hw: 108, sp: 394, leg: [274, 250], arm: [206, 190], k: 1.06, nw: 37 },
+  MIA: { sw: 106, cw: 92, ww: 80, hw: 90, sp: 336, leg: [240, 216], arm: [176, 164], k: 0.85, nw: 25 },
 };
 type Fit = { kind: "dress" | "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string; letter?: string };
 export const FIT: Record<Who, Fit> = {
@@ -179,8 +185,14 @@ export const FIT: Record<Who, Fit> = {
   MILO: { kind: "hoodie", top: "#E39A2B", sleeve: "#E39A2B", rib: "#C27E1C", under: "#E39A2B", pants: "#3B4A6B", shoe: "#D9483B", sole: "#FFFFFF" },
   LNORA: { kind: "jacket", top: "#2F8C86", sleeve: "#2F8C86", rib: "#24736E", under: "#FBF3E4", pants: "#3A3550", shoe: "#FFFFFF", sole: "#E8E4F0" },
   TANNER: { kind: "cardigan", top: "#2B3A78", sleeve: "#2B3A78", rib: "#22306A", under: "#F7F5FA", pants: "#D8C6A4", shoe: "#5A3826", sole: "#2E2230" },
+  REED: { kind: "hoodie", top: "#2F6BFF", sleeve: "#2F6BFF", rib: "#2456D6", under: "#2F6BFF", pants: "#33353F", shoe: "#F2F2F2", sole: "#FFFFFF" },
+  JACE: { kind: "hoodie", top: "#F0202E", sleeve: "#F0202E", rib: "#C41622", under: "#F0202E", pants: "#33353F", shoe: "#F2F2F2", sole: "#FFFFFF" },
+  ZOE: { kind: "jacket", top: "#8C8C96", sleeve: "#8C8C96", rib: "#74747E", under: "#FFFFFF", pants: "#3A3B45", shoe: "#FFFFFF", sole: "#E8E4F0" },
+  SAM: { kind: "hoodie", top: "#5B6070", sleeve: "#5B6070", rib: "#474C5A", under: "#5B6070", pants: "#2B2E38", shoe: "#ECECF0", sole: "#FFFFFF" },
+  COLT: { kind: "jacket", top: "#22222C", sleeve: "#22222C", rib: "#15151C", under: "#F4F4F8", pants: "#1C1C26", shoe: "#F2F2F6", sole: "#FFFFFF" },
+  MIA: { kind: "jacket", top: "#E9E7EE", sleeve: "#E9E7EE", rib: "#C9C6D2", under: "#4A4656", pants: "#4B4F5E", shoe: "#FFFFFF", sole: "#FFFFFF" },
 };
-const PROM: Partial<Record<Who, Fit>> = { LNORA: { kind: "dress", top: "#3F6FE0", sleeve: "#3F6FE0", rib: "#3F6FE0", under: "#3F6FE0", pants: "#3F6FE0", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, TANNER: { ...FIT.TANNER, top: "#8E1F3A", sleeve: "#8E1F3A", rib: "#7A1830", pants: "#1E1B2C" } }; // outfit="prom"
+const PROM: Partial<Record<Who, Fit>> = { REED: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#2F6BFF", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, JACE: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#F0202E", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, ZOE: { kind: "dress", top: "#F4F4F8", sleeve: "#F4F4F8", rib: "#F4F4F8", under: "#F4F4F8", pants: "#F4F4F8", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, LNORA: { kind: "dress", top: "#3F6FE0", sleeve: "#3F6FE0", rib: "#3F6FE0", under: "#3F6FE0", pants: "#3F6FE0", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, TANNER: { ...FIT.TANNER, top: "#8E1F3A", sleeve: "#8E1F3A", rib: "#7A1830", pants: "#1E1B2C" } }; // outfit="prom"
 const CARDI: Fit = { kind: "cardigan", top: "#2F6249", sleeve: "#2F6249", rib: "#25503C", under: "#E9E6F0", pants: "#5D5148", shoe: "#5A3826", sole: "#2E2230" };
 
 // ---------- motion ----------

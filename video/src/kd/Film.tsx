@@ -30,17 +30,19 @@ export type P = { t: number; a: number; b: number };
 // ---------- the page ----------
 const DOTS = "radial-gradient(circle, #000 32%, transparent 36%)";
 const YK = 1840 / 1410, Y = (y: number) => 40 + (y - 330) * YK; // layouts are written on 330..1740 and stretched to the full height of the phone
+export const Paper = React.createContext({ line: INK, fill: "#FFF", drop: `${INK}22`, dots: DOTS }); // the page's colours: a dark page swaps them
 // one comic panel: a 1080x1920 scene seen through a frame. at = when it lands on the page; from = the side it flies in from
 export const Panel: React.FC<{ t: number; at: number; x: number; y: number; w: number; h: number; r?: number; from?: [number, number]; color?: boolean; full?: number; tone?: number; over?: React.ReactNode; children: React.ReactNode }> = ({ t, at, x, y, w, h, r = 0, from = [0, 1], color, full, tone = 0.16, over, children }) => {
+  const pg = React.useContext(Paper);
   if (t < at) return null;
   // `full` = the panel owns the whole page until that moment, then shrinks to its place as the next one lands: never an empty half page
   const g = full === undefined ? 0 : 1 - easeOut(t, full - 0.04, full + 0.22);
   x = lerp(x, 34, g); w = lerp(w, 1012, g); y = Y(lerp(y, 330, g)); h = lerp(h, 1410, g) * YK;
   const k = at <= 0 ? 1 : spring(t, at, 0.34), sx = noise(t * 0.7, x) * 3, sy = noise(t * 0.7, y + 9) * 3;
   return (
-    <div style={{ position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden", background: "#FFF", border: `10px solid ${INK}`, boxSizing: "border-box", transform: `translate(${from[0] * (1 - k) * 700 + sx}px, ${from[1] * (1 - k) * 700 + sy}px) rotate(${r + (1 - k) * 6}deg)`, boxShadow: `12px 14px 0 ${INK}22` }}>
+    <div style={{ position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden", background: pg.fill, border: `10px solid ${pg.line}`, boxSizing: "border-box", transform: `translate(${from[0] * (1 - k) * 700 + sx}px, ${from[1] * (1 - k) * 700 + sy}px) rotate(${r + (1 - k) * 6}deg)`, boxShadow: `12px 14px 0 ${pg.drop}` }}>
       <div style={{ position: "absolute", left: w / 2 - 550, top: h / 2 - 970, width: 1080, height: 1920, filter: color ? undefined : "grayscale(1) contrast(1.55) brightness(1.16)" }}>{children}</div>
-      <div style={{ position: "absolute", inset: 0, backgroundImage: DOTS, backgroundSize: "11px 11px", opacity: tone, mixBlendMode: "multiply", WebkitMaskImage: "linear-gradient(200deg, transparent 35%, #000 100%)" }} />
+      <div style={{ position: "absolute", inset: 0, backgroundImage: pg.dots, backgroundSize: "11px 11px", opacity: tone, mixBlendMode: "multiply", WebkitMaskImage: "linear-gradient(200deg, transparent 35%, #000 100%)" }} />
       {over}
     </div>
   );

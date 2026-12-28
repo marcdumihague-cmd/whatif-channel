@@ -17,7 +17,7 @@ const Vig: React.FC<{ c: string; o: number }> = ({ c, o }) => <AbsoluteFill styl
 
 // ============================================================ HALLWAY: coral lockers, prom banner, daylight from the doors at the end
 const HW = 178, HH = 292, HZ = 1080;
-export const Hallway: Set = ({ t, children, behind, front }) => {
+export const Hallway: React.FC<React.ComponentProps<Set> & { banner?: string }> = ({ t, children, behind, front, banner = "PROM · SATURDAY" }) => {
   const wall = (s: 1 | -1, y: number, z: number) => v(s * HW, y, z), zs = Array.from({ length: 26 }, (_, i) => 96 + i * 38);
   return <>
     <Plane d={0.8}>
@@ -49,8 +49,8 @@ export const Hallway: Set = ({ t, children, behind, front }) => {
       {[-1, 1].map((s) => <g key={s}><path d={pl(v(s * 4, 214, HZ), v(s * 92, 214, HZ), v(s * 92, 0, HZ), v(s * 4, 0, HZ))} fill="#2F7A80" stroke={INK} strokeWidth={2.4} /><path d={pl(v(s * 18, 196, HZ), v(s * 78, 196, HZ), v(s * 78, 90, HZ), v(s * 18, 90, HZ))} fill="#FFF8D8" stroke={INK} strokeWidth={1.6} /></g>)}
       <Glow x={540} y={840} rx={330} c="#FFE9A8" o={0.95} />
       {/* banner across the hall */}
-      {(() => { const z = 470, sag = (u: number) => 262 - Math.sin(u * Math.PI) * 16 + noise(t * 0.6, 3) * 1.2, N = 12, top = Array.from({ length: N + 1 }, (_, i) => v(lerp(-150, 150, i / N), sag(i / N), z)), bot = Array.from({ length: N + 1 }, (_, i) => v(lerp(-150, 150, i / N), sag(i / N) - 50, z)).reverse(), m = v(0, 214, z);
-        return <g><path d={pl(...top, ...bot)} fill="#5B3FA8" stroke={INK} strokeWidth={5} /><path d={ln(...Array.from({ length: N + 1 }, (_, i) => v(lerp(-146, 146, i / N), sag(i / N) - 5, z)))} stroke="#FFD75E" strokeWidth={5} fill="none" /><text x={m[0]} y={m[1] + 26} fontFamily={FONT} fontWeight={900} fontSize={70} textAnchor="middle" fill="#FFF" stroke={INK} strokeWidth={8} paintOrder="stroke">PROM · SATURDAY</text></g>; })()}
+      {banner && (() => { const z = 470, sag = (u: number) => 262 - Math.sin(u * Math.PI) * 16 + noise(t * 0.6, 3) * 1.2, N = 12, top = Array.from({ length: N + 1 }, (_, i) => v(lerp(-150, 150, i / N), sag(i / N), z)), bot = Array.from({ length: N + 1 }, (_, i) => v(lerp(-150, 150, i / N), sag(i / N) - 50, z)).reverse(), m = v(0, 214, z);
+        return <g><path d={pl(...top, ...bot)} fill="#5B3FA8" stroke={INK} strokeWidth={5} /><path d={ln(...Array.from({ length: N + 1 }, (_, i) => v(lerp(-146, 146, i / N), sag(i / N) - 5, z)))} stroke="#FFD75E" strokeWidth={5} fill="none" /><text x={m[0]} y={m[1] + 26} fontFamily={FONT} fontWeight={900} fontSize={70} textAnchor="middle" fill="#FFF" stroke={INK} strokeWidth={8} paintOrder="stroke">{banner}</text></g>; })()}
       <Motes t={t} n={26} c="#FFF6D8" />
     </Plane>
     <Plane>{behind}{children}{front}</Plane>

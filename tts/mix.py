@@ -907,6 +907,19 @@ elif name in ("medal1", "twin1", "clock1", "deal1"):  # cues mirror video/src/sf
         place(sfx, thump(), F("take", 0.75), 0.35); place(sfx, whoosh(0.7), F("cut", 0.55), 0.3); place(sfx, thump(), F("paid", 0.5), 0.5)  # cheque, torn photo, stamp
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    if name == "twinkd":
+        place(sfx, thump(), F("lift", 0.3), 0.5)  # the lift stops
+        for k in range(5): place(sfx, beat_, S(I["hand"]) + k * 0.8, 0.3)
+        place(sfx, click(), F("bet", 0.2), 0.3)
+    else:
+        for k in range(5): place(sfx, beat_, S(I["finger"]) + k * 0.6, 0.35)  # your finger over play
+        place(sfx, click(), F("date", 0.55), 0.3)
+    for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
@@ -919,6 +932,8 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "kidney1yt": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "kidney2": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "song1": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
+        "twinkd": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
+        "songkd": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
         "medal1": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "twin1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "clock1": (100, [[130.81, 155.56, 196.0], [103.83, 130.81, 155.56], [116.54, 138.59, 174.61], [98.0, 123.47, 146.83]]),  # Cm Ab Bbm G
