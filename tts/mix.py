@@ -904,6 +904,8 @@ if not name.endswith("full"):  # self-check: nobody should have to strain to hea
     k = int(L[0]["end"] * SR)
     clear = 20 * np.log10(np.std(voice[:k]) / np.std(music[:k] * level[:k] + sfx[:k]))
     print("first line %.1f dB, the others up to %.1f dB; %.1f dB above the music and effects" % (db[0], max(db[1:]), clear))
+    onset = np.argmax(np.abs(voice) > 0.05) / SR
+    assert onset < 0.3, f"the voice starts {onset:.2f} s in: cut the silence before the first word"
     assert db[0] >= max(db[1:]) + 1.5 and clear >= 8, "the first line must be the loudest and clearest of the video"
 assert np.isfinite(mix).all()
 sf.write(pub / "mix.wav", mix.astype(np.float32), SR)
