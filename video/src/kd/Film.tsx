@@ -124,13 +124,13 @@ const Scar: React.FC<P> = ({ t }) => <>
   <Panel t={t} at={0} x={660} y={800} w={340} h={250} r={4} color><Belly t={t} scar z={0.72} dy={-60} /></Panel>
   <Tag t={t} at={0} x={70} y={980} text="YOU" bg="#FFF" c={INK} />
 </>;
-export // the TikTok/YouTube opening: he shouts at you first, then the scar
+// the TikTok/YouTube opening: he shouts at you first, then the scar
 const Hook: React.FC<P> = ({ t }) => { const c = pre("scar"), d = f("scar", 0.3); return <>
-  <Panel t={t} at={0} x={34} y={330} w={1012} h={760} r={-1} full={c} over={<S><Focus t={t} x={490} y={860} r={760} /></S>}><Stage cam={drift(t, -1, C(570, 720, 1.35, -3), C(570, lerp(720, 610, easeOut(t, c - 0.04, c + 0.22)), 1.5, 1))}><Lot t={t}><Plane><Actor {...me} t={t} x={810} pose="slump" emo="scared" face={-0.4} /><Actor {...hale} outfit="home" t={t} x={360} pose="pointAt" emo="furious" face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
+  <Panel t={t} at={0} x={34} y={330} w={1012} h={760} r={-1} full={c} over={<S><Focus t={t} x={490} y={860} r={760} /></S>}><Stage cam={drift(t, -1, C(570, 720, 1.35, -3), C(570, lerp(720, 610, easeOut(t, c - 0.04, c + 0.22)), 1.5, 1))}><Lot t={t}><Plane><Actor {...me} t={t} x={810} pose="slump" emo="scared" face={-0.4} /><Actor {...hale} outfit="home" t={t} x={360} pose="pointAt" emo={[[0, "furious"], [e("loser"), "angry"]]} face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
   <Panel t={t} at={c} x={34} y={1120} w={lerp(1012, 490, easeOut(t, d - 0.04, d + 0.2))} h={620} r={1} from={[-1, 0]}><Stage cam={drift(t, c, C(540, 800, 1.6), C(540, 790, 1.8))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose="slump" emo="cry" tears /></Plane></Lot></Stage></Panel>
   <Panel t={t} at={d} x={556} y={1120} w={490} h={620} r={-1} from={[1, 0]} color><Belly t={t} scar z={0.8} dy={-190} /></Panel>
   <Tag t={t} at={c + 0.1} x={60} y={1640} text="YOU" bg="#FFF" c={INK} size={46} /></>; };
-const tall = (t: number, at: number) => lerp(1410, 720, easeOut(t, at - 0.04, at + 0.22));
+export const tall = (t: number, at: number) => lerp(1410, 720, easeOut(t, at - 0.04, at + 0.22));
 const Why: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={490} h={tall(t, f("why", 0.62))} r={-1.5} from={[-1, 0]} full={f("why", 0.3)}><Stage cam={drift(t, a, C(540, 790, 1.7), C(540, 770, 1.9))}><Corridor t={t}><Actor who="IVY" t={t} x={540} pose="wipeTears" emo="cry" light={DAY} tears /></Corridor></Stage></Panel>
   <Panel t={t} at={f("why", 0.3)} x={556} y={330} w={490} h={tall(t, f("why", 0.62))} r={1} from={[1, 0]} color><FlatlineInsert t={t} from={f("why", 0.45)} /></Panel>
