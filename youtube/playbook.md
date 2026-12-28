@@ -45,6 +45,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Twist flips what the viewer believed AND raises the stakes; no boring twist.
 - [ ] Ending: Part 1 = "the top comment decides" (no options); Part 2+ = two tempting, risky options, "Vote in the
       comments", and "You guys voted for ___" early; standalone = A/B one-word question.
+- [ ] The two options rule each other out (misterwhatif 2026-12-28): if a viewer can answer "both", rewrite one (app1: "sue him and then build a better one" got 12 likes, the options 3 and 2).
 - [ ] Vote options keep the series going (user 2026-12-05): neither option may end the story early; each one opens
       a new problem or raises the stakes; for each, write down the next 2-3 parts. Only the last 1-2 parts may end it.
 - [ ] The ending is SHORT (user 2026-12-05): the 2 options in a few words each, then "follow for Part N", then the video

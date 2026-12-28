@@ -78,3 +78,5 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-27 | app1 stats @3 h 45 min | 1,757 views (+15 in 28 min: slowing) / 1,290 reach / 16 likes |
 | 2026-12-28 | texts1 | 18665194324042195 | https://www.instagram.com/reel/Dhfd2NhqdtC/ |
 | 2026-12-28 | texts1 vote comments | A 18065793341651827 expose him, B 18487313170140999 sign my name (media 18665194324042195). |
+| 2026-12-28 | app1 stats @24 h (verdict) | 1,862 views / 1,343 reach / 17.3 s of 40.1 s (43%) / 16 likes / 1 save / 1 share / 7 viewer comments (all answered); vote A 3 likes, B 2, "do both" 12 likes; followers 39 (+1). DROPPED (under ~2,000). |
+| 2026-12-28 | texts1 stats @1 h | 443 views / 131 reach (lagging) / 12.9 s of 52.4 s (25%) / 2 likes / 1 save / 0 shares / 1 viewer comment (B, answered); vote 1:1; followers 39. Slow start (tip1 1,684, crane1 955 at 1 h); small sample. |
