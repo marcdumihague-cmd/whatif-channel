@@ -1,0 +1,97 @@
+{
+ "title": "My Best Friend Stole My Song and Got Famous (Part 1)",
+ "series": "song",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.24,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "COLE": "rich",
+  "MIA": "roommate"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "nobody",
+   "scene": "stage",
+   "who": "COLE",
+   "text": "You're a nobody! Who's going to believe you?",
+   "hit": true
+  },
+  {
+   "id": "crowd",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "20,000 people are screaming your song. He stole it.",
+   "hit": true
+  },
+  {
+   "id": "wrote",
+   "scene": "garage",
+   "who": "YOU",
+   "text": "I wrote it for Mia. Please don't show anyone."
+  },
+  {
+   "id": "swear",
+   "scene": "garage",
+   "who": "COLE",
+   "text": "Bro. I would never."
+  },
+  {
+   "id": "post",
+   "scene": "phone",
+   "who": "NARRATOR",
+   "text": "He posted it that night. 40 million views. 900,000 dollars.",
+   "hit": true
+  },
+  {
+   "id": "mia",
+   "scene": "hall",
+   "who": "MIA",
+   "text": "He wrote it about me. Nobody has ever done that for me."
+  },
+  {
+   "id": "ask",
+   "scene": "hall",
+   "who": "YOU",
+   "text": "Cole. Tell her the truth."
+  },
+  {
+   "id": "sell",
+   "scene": "hall",
+   "who": "COLE",
+   "text": "A song needs a face, man. And nobody wants yours.",
+   "hit": true
+  },
+  {
+   "id": "date",
+   "scene": "garage",
+   "who": "NARRATOR",
+   "text": "But Cole forgot 1 thing. You filmed the night you wrote it."
+  },
+  {
+   "id": "tonight",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Tonight, Mia is in the front row. And you run the big screen."
+  },
+  {
+   "id": "finger",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Cole starts singing. Your finger is on play.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "stage",
+   "who": "NARRATOR",
+   "text": "Expose Cole in front of 20,000 people? Or show only Mia, and let him stay famous? A or B?",
+   "hit": true
+  }
+ ]
+}

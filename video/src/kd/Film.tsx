@@ -2,13 +2,17 @@
 // Panels (clipped, cropped HQ scenes) pop onto a white page; lines are found by "id" as in hq/Film.tsx.
 import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
-import tl from "../../public/kidney1/timeline.json";
-import lips from "../../public/kidney1/lips.json";
+import tlIG from "../../public/kidney1/timeline.json";
+import lipsIG from "../../public/kidney1/lips.json";
+import tlYT from "../../public/kidney1yt/timeline.json";
+import lipsYT from "../../public/kidney1yt/lips.json";
 import { Stage, Plane, Cam, DAY, INK, camMove, clamp, ease, easeOut, lerp, rnd, spring, noise, lipAt } from "../hq/core";
 import { Actor } from "../hq/body";
 import { Ward, CorridorSide, Corridor, Gurney, FlatlineInsert, WARD_LIGHT, BED_X, BED_HIP_Y } from "../hq/hospital";
 import * as FX from "../hq/fx";
 
+// the TikTok/YouTube cut: new opening, no vote; kd/yt.ts sets the flag before this file loads
+const YT = !!(globalThis as any).KD_YT, tl = YT ? tlYT : tlIG, lips = YT ? lipsYT : lipsIG;
 type Line = { id: string; scene: string; who: string; text: string; start: number; end: number };
 const L = tl.lines as Line[];
 const li = (id: string) => { const l = L.find((x) => x.id === id); if (!l) throw new Error(`no line "${id}"`); return l; };
@@ -18,41 +22,43 @@ const say = (t: number, who: string) => {
   const on = L.some((l) => l.who === who && t >= l.start && t <= l.end), k = Math.round(t * 30);
   return on ? { talk: true, lip: lipAt(lips, k) } : { talk: false };
 };
-const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
-const RED = "#F01530";
+export const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
+export const RED = "#F01530";
 export const duration = e("vote") + 0.55;
-type P = { t: number; a: number; b: number };
+export type P = { t: number; a: number; b: number };
 
 // ---------- the page ----------
 const DOTS = "radial-gradient(circle, #000 32%, transparent 36%)";
 const YK = 1840 / 1410, Y = (y: number) => 40 + (y - 330) * YK; // layouts are written on 330..1740 and stretched to the full height of the phone
+export const Paper = React.createContext({ line: INK, fill: "#FFF", drop: `${INK}22`, dots: DOTS }); // the page's colours: a dark page swaps them
 // one comic panel: a 1080x1920 scene seen through a frame. at = when it lands on the page; from = the side it flies in from
-const Panel: React.FC<{ t: number; at: number; x: number; y: number; w: number; h: number; r?: number; from?: [number, number]; color?: boolean; full?: number; tone?: number; over?: React.ReactNode; children: React.ReactNode }> = ({ t, at, x, y, w, h, r = 0, from = [0, 1], color, full, tone = 0.16, over, children }) => {
+export const Panel: React.FC<{ t: number; at: number; x: number; y: number; w: number; h: number; r?: number; from?: [number, number]; color?: boolean; full?: number; tone?: number; over?: React.ReactNode; children: React.ReactNode }> = ({ t, at, x, y, w, h, r = 0, from = [0, 1], color, full, tone = 0.16, over, children }) => {
+  const pg = React.useContext(Paper);
   if (t < at) return null;
   // `full` = the panel owns the whole page until that moment, then shrinks to its place as the next one lands: never an empty half page
   const g = full === undefined ? 0 : 1 - easeOut(t, full - 0.04, full + 0.22);
   x = lerp(x, 34, g); w = lerp(w, 1012, g); y = Y(lerp(y, 330, g)); h = lerp(h, 1410, g) * YK;
   const k = at <= 0 ? 1 : spring(t, at, 0.34), sx = noise(t * 0.7, x) * 3, sy = noise(t * 0.7, y + 9) * 3;
   return (
-    <div style={{ position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden", background: "#FFF", border: `10px solid ${INK}`, boxSizing: "border-box", transform: `translate(${from[0] * (1 - k) * 700 + sx}px, ${from[1] * (1 - k) * 700 + sy}px) rotate(${r + (1 - k) * 6}deg)`, boxShadow: `12px 14px 0 ${INK}22` }}>
+    <div style={{ position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden", background: pg.fill, border: `10px solid ${pg.line}`, boxSizing: "border-box", transform: `translate(${from[0] * (1 - k) * 700 + sx}px, ${from[1] * (1 - k) * 700 + sy}px) rotate(${r + (1 - k) * 6}deg)`, boxShadow: `12px 14px 0 ${pg.drop}` }}>
       <div style={{ position: "absolute", left: w / 2 - 550, top: h / 2 - 970, width: 1080, height: 1920, filter: color ? undefined : "grayscale(1) contrast(1.55) brightness(1.16)" }}>{children}</div>
-      <div style={{ position: "absolute", inset: 0, backgroundImage: DOTS, backgroundSize: "11px 11px", opacity: tone, mixBlendMode: "multiply", WebkitMaskImage: "linear-gradient(200deg, transparent 35%, #000 100%)" }} />
+      <div style={{ position: "absolute", inset: 0, backgroundImage: pg.dots, backgroundSize: "11px 11px", opacity: tone, mixBlendMode: "multiply", WebkitMaskImage: "linear-gradient(200deg, transparent 35%, #000 100%)" }} />
       {over}
     </div>
   );
 };
-const drift = (t: number, a: number, A: Cam, B: Cam): Cam => FX.handheld(t, camMove(t, a, a + 4, A, B, easeOut), 0.8, 3);
-const S: React.FC<{ children: React.ReactNode }> = ({ children }) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>{children}</svg>;
+export const drift = (t: number, a: number, A: Cam, B: Cam): Cam => FX.handheld(t, camMove(t, a, a + 4, A, B, easeOut), 0.8, 3);
+export const S: React.FC<{ children: React.ReactNode }> = ({ children }) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>{children}</svg>;
 // manga focus lines around a point, redrawn on twos
-const Focus: React.FC<{ t: number; x: number; y: number; r?: number; c?: string }> = ({ t, x, y, r = 430, c = INK }) => { const k = Math.floor(t * 12); return <g>{Array.from({ length: 90 }, (_, i) => { const a = (i + rnd(i + k)) / 90 * 6.2832, q = r * (0.9 + rnd(i * 3 + k) * 0.5), w = 0.004 + rnd(i + k * 7) * 0.016; return <path key={i} d={`M${x + Math.cos(a) * q} ${y + Math.sin(a) * q}L${x + Math.cos(a - w) * 1900} ${y + Math.sin(a - w) * 1900}L${x + Math.cos(a + w) * 1900} ${y + Math.sin(a + w) * 1900}Z`} fill={c} />; })}</g>; };
-const Tag: React.FC<{ t: number; at: number; x: number; y: number; text: string; bg?: string; c?: string; size?: number; r?: number }> = ({ t, at, x, y, text, bg = INK, c = "#FFF", size = 52, r = -3 }) => t < at ? null : (
+export const Focus: React.FC<{ t: number; x: number; y: number; r?: number; c?: string }> = ({ t, x, y, r = 430, c = INK }) => { const k = Math.floor(t * 12); return <g>{Array.from({ length: 90 }, (_, i) => { const a = (i + rnd(i + k)) / 90 * 6.2832, q = r * (0.9 + rnd(i * 3 + k) * 0.5), w = 0.004 + rnd(i + k * 7) * 0.016; return <path key={i} d={`M${x + Math.cos(a) * q} ${y + Math.sin(a) * q}L${x + Math.cos(a - w) * 1900} ${y + Math.sin(a - w) * 1900}L${x + Math.cos(a + w) * 1900} ${y + Math.sin(a + w) * 1900}Z`} fill={c} />; })}</g>; };
+export const Tag: React.FC<{ t: number; at: number; x: number; y: number; text: string; bg?: string; c?: string; size?: number; r?: number }> = ({ t, at, x, y, text, bg = INK, c = "#FFF", size = 52, r = -3 }) => t < at ? null : (
   <div style={{ position: "absolute", left: x, top: Y(y), padding: "10px 24px", background: bg, color: c, fontFamily: FX.font, fontWeight: 900, fontSize: size, letterSpacing: -1, whiteSpace: "nowrap", border: `6px solid ${INK}`, transform: `rotate(${r}deg) scale(${spring(t, at, 0.3)})` }}>{text}</div>
 );
 
 // ---------- drawings this story needs ----------
 const T3 = ["#FFFFFF", "#C9C9D2", "#7C7C8A"]; // paper, mid tone, shadow
 // a torso with the shirt pulled up by a fist: a bandage, and what is under it
-const Belly: React.FC<{ t: number; peel?: number; stain?: number; scar?: boolean; varsity?: boolean; z?: number; dy?: number }> = ({ t, peel = 0, stain = 0, scar, varsity, z = 1, dy = 0 }) => {
+export const Belly: React.FC<{ t: number; peel?: number; stain?: number; scar?: boolean; varsity?: boolean; z?: number; dy?: number }> = ({ t, peel = 0, stain = 0, scar, varsity, z = 1, dy = 0 }) => {
   const br = Math.sin(t * 2.3) * 5;
   return (
     <S>
@@ -89,7 +95,7 @@ const Form: React.FC<{ t: number; at: number }> = ({ t, at }) => { const k = eas
   </g></S>); };
 // the hospital car park: building, sky, wet ground, and the truck
 const CLOUDS = [[150, 330, 1.1], [760, 230, 1.5], [1180, 420, 0.9], [-260, 220, 1.2]];
-const Lot: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => <>
+export const Lot: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => <>
   <Plane d={0.3}><rect x={-700} y={-300} width={2500} height={2600} fill="#EDEDF2" />
     {CLOUDS.map(([x, y, z], i) => <path key={i} transform={`translate(${x + t * 9} ${y}) scale(${z})`} d="M0 90Q-70 80 -50 26Q-30 -20 24 -4Q50 -70 122 -46Q180 -40 184 14Q250 10 244 60Q236 96 180 92Z" fill="#FFF" stroke={INK} strokeWidth={6} />)}</Plane>
   <Plane d={0.6}><g stroke={INK} strokeWidth={8}><rect x={-560} y={520} width={2200} height={760} fill="#C4C4CF" />
@@ -99,7 +105,7 @@ const Lot: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children 
     {Array.from({ length: 26 }, (_, i) => <path key={i} d={`M${-600 + rnd(i) * 2300} ${1300 + rnd(i + 40) * 560}h${30 + rnd(i + 9) * 90}`} stroke={INK} strokeWidth={4} opacity={0.4} />)}</Plane>
   {children}
 </>;
-const Truck: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s: z = 1 }) => (
+export const Truck: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s: z = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${z})`} stroke={INK} strokeWidth={13} strokeLinejoin="round">
     <ellipse cx={0} cy={190} rx={560} ry={36} fill={INK} opacity={0.35} stroke="none" />
     <path d="M-520 -70H-90L-20 -220H190L290 -70H500Q530 -60 530 -10V130H-520Z" fill={RED} /><path d="M-520 40H530V130H-520Z" fill="#A00C20" stroke="none" />
@@ -118,14 +124,20 @@ const Scar: React.FC<P> = ({ t }) => <>
   <Panel t={t} at={f("scar", 0.42)} x={34} y={1120} w={1012} h={620} r={1.2} from={[1, 0]}><Stage cam={drift(t, 0, C(430, 760, 1.9, 2), C(430, 760, 2.2, 0))}>
     <Ward t={t} patient={<Actor {...hale} inBed t={t} x={BED_X} y={BED_HIP_Y} pose="bed" emo="furious" face={0.3} />} /></Stage></Panel>
   <Panel t={t} at={0} x={660} y={800} w={340} h={250} r={4} color><Belly t={t} scar z={0.72} dy={-60} /></Panel>
-  <Tag t={t} at={0} x={70} y={980} text="YOU" bg="#FFF" c={INK} /><Tag t={t} at={f("scar", 0.6)} x={690} y={1640} text="HATES YOU" bg={RED} />
+  <Tag t={t} at={0} x={70} y={980} text="YOU" bg="#FFF" c={INK} />
 </>;
-const tall = (t: number, at: number) => lerp(1410, 720, easeOut(t, at - 0.04, at + 0.22));
+// the TikTok/YouTube opening: he shouts at you first, then the scar
+const Hook: React.FC<P> = ({ t }) => { const c = pre("scar"), d = f("scar", 0.3); return <>
+  <Panel t={t} at={0} x={34} y={330} w={1012} h={760} r={-1} full={c} over={<S><Focus t={t} x={490} y={860} r={760} /></S>}><Stage cam={drift(t, -1, C(570, 720, 1.35, -3), C(570, lerp(720, 610, easeOut(t, c - 0.04, c + 0.22)), 1.5, 1))}><Lot t={t}><Plane><Actor {...me} t={t} x={810} pose="slump" emo="scared" face={-0.4} /><Actor {...hale} outfit="home" t={t} x={360} pose="pointAt" emo={[[0, "furious"], [e("loser"), "angry"]]} face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
+  <Panel t={t} at={c} x={34} y={1120} w={lerp(1012, 490, easeOut(t, d - 0.04, d + 0.2))} h={620} r={1} from={[-1, 0]}><Stage cam={drift(t, c, C(540, 800, 1.6), C(540, 790, 1.8))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose="slump" emo="cry" tears /></Plane></Lot></Stage></Panel>
+  <Panel t={t} at={d} x={556} y={1120} w={490} h={620} r={-1} from={[1, 0]} color><Belly t={t} scar z={0.8} dy={-190} /></Panel>
+  <Tag t={t} at={c + 0.1} x={60} y={1640} text="YOU" bg="#FFF" c={INK} size={46} /></>; };
+export const tall = (t: number, at: number) => lerp(1410, 720, easeOut(t, at - 0.04, at + 0.22));
 const Why: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={490} h={tall(t, f("why", 0.62))} r={-1.5} from={[-1, 0]} full={f("why", 0.3)}><Stage cam={drift(t, a, C(540, 790, 1.7), C(540, 770, 1.9))}><Corridor t={t}><Actor who="IVY" t={t} x={540} pose="wipeTears" emo="cry" light={DAY} tears /></Corridor></Stage></Panel>
   <Panel t={t} at={f("why", 0.3)} x={556} y={330} w={490} h={tall(t, f("why", 0.62))} r={1} from={[1, 0]} color><FlatlineInsert t={t} from={f("why", 0.45)} /></Panel>
   <Panel t={t} at={f("why", 0.62)} x={34} y={1080} w={1012} h={660} r={0.6}><Stage cam={drift(t, a, C(540, 770, 1.8), C(540, 760, 2.2, 1))}><Corridor t={t}><Actor {...me} t={t} x={540} pose="fists" emo={[[0, "scared"], [f("why", 0.72), "determined"]]} /></Corridor></Stage></Panel>
-  <Tag t={t} at={f("why", 0.12)} x={60} y={930} text="YOUR CRUSH" bg="#FFF" c={INK} size={46} /><Tag t={t} at={f("why", 0.4)} x={620} y={960} text="3 DAYS LEFT" bg={RED} size={54} r={3} /><Tag t={t} at={f("why", 0.78)} x={560} y={1650} text="THE ONLY MATCH" bg="#FFF" c={INK} />
+  <Tag t={t} at={f("why", 0.66)} x={60} y={930} text="YOUR CRUSH" bg="#FFF" c={INK} size={46} /><Tag t={t} at={f("why", 0.4)} x={620} y={960} text="3 DAYS LEFT" bg={RED} size={46} r={3} />
 </>;
 const Sign: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={640} r={1} color full={a + 0.35}><Form t={t} at={a + 0.15} /></Panel>
@@ -148,14 +160,14 @@ const Lie: React.FC<P> = ({ t, a }) => <>
 const FAKE = f("fake", 0.24);
 const Fake: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={1410} tone={0.1} color over={<S><Focus t={t} x={400} y={690} r={520} c={RED} /></S>}><div style={{ position: "absolute", inset: 0, transform: `scale(${1.25 + ease(t, a, a + 2.5) * 0.15})` }}><Belly t={t} varsity peel={easeOut(t, f("fake", 0.4), f("fake", 0.75))} /></div></Panel>
-  <Tag t={t} at={f("fake", 0.68)} x={300} y={1215} text="NOTHING UNDER IT" bg="#FFF" c={INK} size={62} />
-  <FX.Slam t={t} at={FAKE} until={1e6} text="FAKE" c={RED} y={400} />
+  
+  <AbsoluteFill style={{ transform: "translate(230px, -40px) scale(0.45)", transformOrigin: "50% 400px" }}><FX.Slam t={t} at={FAKE} until={1e6} text="FAKE" c={RED} y={400} /></AbsoluteFill>
 </>;
 const Prize: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={700} r={-0.8} from={[1, 0]} full={f("truck", 0.34)}><Stage cam={drift(t, a, C(560, 1230, 0.95), C(540, 1200, 1.05))}><Lot t={t} /></Stage></Panel>
   <div style={{ position: "absolute", inset: 0, transform: `translateX(${(1 - easeOut(t, a, a + 0.45)) * 1100}px)` }}><S><Truck x={540} y={lerp(1130, 700, easeOut(t, f("truck", 0.34) - 0.04, f("truck", 0.34) + 0.22))} s={0.84} /></S></div>
   <Panel t={t} at={f("truck", 0.34)} x={34} y={1060} w={1012} h={680} r={1} from={[0, 1]}><Stage cam={drift(t, a, C(570, 720, 1.4), C(570, 690, 1.55))}><Lot t={t}><Plane><Actor who="BRETT" t={t} x={790} pose="thumbToSelf" emo="smug" face={-0.3} light={DAY} /><Actor {...hale} outfit="home" t={t} x={360} pose="reachOut" emo="happy" face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
-  <Tag t={t} at={a + 0.1} x={60} y={610} text="ONE WEEK LATER" bg="#FFF" c={INK} size={50} /><Tag t={t} at={f("truck", 0.55)} x={560} y={930} text="+ $500,000" bg={RED} size={76} r={4} />
+  <Tag t={t} at={a + 0.1} x={60} y={610} text="ONE WEEK LATER" bg="#FFF" c={INK} size={50} /><Tag t={t} at={f("truck", 0.55)} x={680} y={930} text="+ $500,000" bg={RED} size={50} r={4} />
 </>;
 const Fall: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={620} h={1410} r={-0.8} from={[-1, 0]} full={f("fall", 0.45)}><Stage cam={drift(t, a, C(540, 1010, 1.15, 3), C(540, 1000, 1.25, -3))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose={{ lean: 16, crouch: 50, sh: 14, head: 14, feet: [-120, 96], R: { x: 30, y: 300, h: 100, s: "chest" } }} emo="worried" face={0.2} /></Plane></Lot></Stage></Panel>
@@ -166,9 +178,8 @@ const Lazy: React.FC<P> = ({ t, a }) => { const c = f("lazy", 0.52), d = f("lazy
   <Panel t={t} at={a} x={34} y={330} w={1012} h={860} r={-1} full={c} over={<S><Focus t={t} x={490} y={760} r={820} /></S>}><Stage cam={drift(t, a, C(470, 830, 1.35, -3), C(480, 800, 1.7, 1))}><Lot t={t}><Plane><Actor {...hale} outfit="home" t={t} x={400} pose="pointAt" emo="furious" face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
   <Panel t={t} at={c} x={34} y={1220} w={lerp(1012, 400, easeOut(t, d - 0.04, d + 0.2))} h={520} r={1.2} from={[-1, 0]}><Stage cam={drift(t, a, C(540, 590, 1.7), C(540, 580, 1.9))}><Lot t={t}><Plane><Actor who="BRETT" t={t} x={540} pose="crossArms" emo="smug" light={DAY} /></Plane></Lot></Stage></Panel>
   <Panel t={t} at={d} x={464} y={1220} w={582} h={520} r={-1} from={[1, 0]}><Stage cam={drift(t, a, C(540, 800, 1.7), C(540, 780, 2))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose="slump" emo="cry" tears /></Plane></Lot></Stage></Panel>
-  <FX.Slam t={t} at={LOSER} until={c - 0.5} text="LOSER" c={RED} y={1240} />
 </>; };
-const STAIN = `M${Array.from({ length: 40 }, (_, i) => { const a = i * 0.15708, r = 44 + 8 * Math.sin(a * 3 + 1) + 5 * Math.sin(a * 7) + rnd(i + 3) * 7; return `${(Math.cos(a) * r * 1.1).toFixed(1)} ${(Math.sin(a) * r * 0.9).toFixed(1)}`; }).join("L")}Z`;
+export const STAIN = `M${Array.from({ length: 40 }, (_, i) => { const a = i * 0.15708, r = 44 + 8 * Math.sin(a * 3 + 1) + 5 * Math.sin(a * 7) + rnd(i + 3) * 7; return `${(Math.cos(a) * r * 1.1).toFixed(1)} ${(Math.sin(a) * r * 0.9).toFixed(1)}`; }).join("L")}Z`;
 // the first red on your own body: the only thing on the page that is not black and white
 const Blood: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={620} r={1} full={a + 0.3}><Stage cam={drift(t, a, C(540, 740, 2.0), C(540, 730, 2.5, 2))}><Lot t={t}><Plane><Actor who="IVY" t={t} x={540} pose="handOnChest" emo="shocked" light={DAY} {...say(t, "IVY")} /></Plane></Lot></Stage></Panel>
@@ -187,16 +198,16 @@ const Vote: React.FC<P> = ({ t, a }) => { const b = f("vote", 0.45); return <>
   <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 2" /></AbsoluteFill>
 </>; };
 
-const LIST: [number, React.FC<P>][] = [[0, Scar], ...([["why", Why], ["sign", Sign], ["wake", Wake], ["brett", Brett], ["lie", Lie], ["fake", Fake], ["truck", Prize], ["fall", Fall], ["lazy", Lazy], ["ivy", Blood], ["vote", Vote]] as [string, React.FC<P>][]).map(([id, c]): [number, React.FC<P>] => [pre(id), c])];
+const LIST: [number, React.FC<P>][] = [[0, YT ? Hook : Scar], ...([["why", Why], ["sign", Sign], ["wake", Wake], ["brett", Brett], ["lie", Lie], ["fake", Fake], ["truck", Prize], ["fall", Fall], ["lazy", Lazy], ["ivy", Blood], ["vote", Vote]] as [string, React.FC<P>][]).map(([id, c]): [number, React.FC<P>] => [pre(id), c])];
 export const Film: React.FC = () => {
   const t = useCurrentFrame() / 30; let k = 0; LIST.forEach(([a], i) => { if (t >= a) k = i; });
   const [a, Page] = LIST[k], b = k + 1 < LIST.length ? LIST[k + 1][0] : duration, slam = [FAKE, LOSER, a].reduce((q, x) => (t >= x && t < x + 0.35 ? q + Math.exp(-(t - x) * 12) * (x === a ? 6 : 24) : q), 0);
   return (
     <AbsoluteFill style={{ background: "#FFFFFF" }}>
-      <Audio src={staticFile("kidney1/mix.wav")} />
+      <Audio src={staticFile(YT ? "kidney1yt/mix.wav" : "kidney1/mix.wav")} />
       <AbsoluteFill style={{ backgroundImage: "radial-gradient(circle, #D5D5DE 22%, transparent 26%)", backgroundSize: "22px 22px" }} />
       <AbsoluteFill style={{ transform: `translate(${Math.sin(t * 90) * slam}px, ${Math.cos(t * 77) * slam}px) scale(${1 + ease(t, a, b) * 0.025})` }}><Page t={t} a={a} b={b} /></AbsoluteFill>
-      {t < f("scar", 0.98) && <FX.HookTitle t={t} l1="I GAVE HIM MY KIDNEY" l2="HE HATES ME" until={f("scar", 0.8)} y={300} c="#FF3048" />}
+      {t < f("scar", 0.98) && <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="I GAVE HIM MY KIDNEY" l2="HE HATES ME" until={f("scar", 0.8)} y={300} c="#FF3048" /></AbsoluteFill>}
       {t >= pre("why") && t < pre("sign") && <div style={{ position: "absolute", left: 60, top: 226, fontFamily: FX.font, fontWeight: 900, fontSize: 46, color: "#FFF", background: INK, padding: "8px 22px", transform: "rotate(-2deg)" }}>PART 1</div>}
       <FX.Captions t={t} lines={L} colors={{ NARRATOR: "#FF4B60", YOU: "#FF4B60", IVY: "#FF4B60", DAD: "#FF4B60", BRETT: "#FF4B60" }} />
     </AbsoluteFill>

@@ -1,0 +1,103 @@
+{
+ "title": "My Twin Stole My Crush With My Own Face (Part 1)",
+ "series": "twin",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.24,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "waitress",
+  "JACE": "rich3"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "face",
+   "scene": "hall",
+   "who": "JACE",
+   "text": "Same face, loser! She'll never know it was you!",
+   "hit": true
+  },
+  {
+   "id": "open",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "Your twin is stealing your crush. And she thinks he's you.",
+   "hit": true
+  },
+  {
+   "id": "lift",
+   "scene": "lift",
+   "who": "NARRATOR",
+   "text": "The elevator stopped. 4 hours in the dark. Just you and Zoe."
+  },
+  {
+   "id": "hand",
+   "scene": "lift",
+   "who": "ZOE",
+   "text": "I've never told anyone that. Don't let go of my hand."
+  },
+  {
+   "id": "name",
+   "scene": "lift",
+   "who": "NARRATOR",
+   "text": "She never saw your face. She only knows your last name. Reed."
+  },
+  {
+   "id": "was",
+   "scene": "hall",
+   "who": "ZOE",
+   "text": "Reed! Was it you? In the elevator?"
+  },
+  {
+   "id": "me",
+   "scene": "hall",
+   "who": "JACE",
+   "text": "Of course it was me, beautiful.",
+   "hit": true
+  },
+  {
+   "id": "truth",
+   "scene": "hall",
+   "who": "YOU",
+   "text": "Jace. Tell her it was me."
+  },
+  {
+   "id": "mom",
+   "scene": "hall",
+   "who": "JACE",
+   "text": "Even Mom can't tell us apart. And she still likes me more."
+  },
+  {
+   "id": "bet",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "And it's a bet. 5,000 dollars if she falls for him by Friday.",
+   "hit": true
+  },
+  {
+   "id": "dance",
+   "scene": "dance",
+   "who": "NARRATOR",
+   "text": "Friday. The school dance. Same face. Same suit."
+  },
+  {
+   "id": "two",
+   "scene": "dance",
+   "who": "ZOE",
+   "text": "Wait. Why are there 2 of you?",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "dance",
+   "who": "NARRATOR",
+   "text": "Expose the bet, and break her heart? Or say nothing, turn off the lights, and take her hand? A or B?",
+   "hit": true
+  }
+ ]
+}

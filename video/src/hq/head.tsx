@@ -84,6 +84,12 @@ export const CAST: Record<Who, D> = {
   NOAH: { skin: "#B9794E", hair: "#2B2026", iris: "#6B3E1E", lips: 0.25, out: [[0, -246], [48, -236], [80, -200], [86, -160], [83, -124], [78, -92], [62, -56], [34, -29], [12, -20]], ex: 41, ey: -115, ew: 53, eH: 28, eL: 12, ir: 19.5, tilt: 1, lash: 0.35, bw: 10.5, bg: 41, ba: 0, brow: "#221820", ny: -78, nw: 11, nz: 20, my: -50, hw: 21, age: 0 },
   NORA: { skin: "#EDB58C", hair: "#2A1F3A", iris: "#8A5A24", lips: 1, out: [[0, -244], [48, -234], [79, -200], [86, -160], [85, -122], [83, -94], [66, -58], [30, -27], [8, -19]], ex: 43, ey: -110, ew: 58, eH: 32, eL: 13, ir: 22, tilt: 5, lash: 1, bw: 8, bg: 40, ba: 1, brow: "#2A1F30", ny: -73, nw: 7, nz: 15, my: -48, hw: 18, age: 0 },
   COLE: { skin: "#F6CDB0", hair: "#A44A22", iris: "#5E8F6A", lips: 0.1, out: [[0, -246], [48, -237], [77, -202], [82, -160], [80, -124], [82, -98], [75, -56], [46, -21], [18, -13]], ex: 39, ey: -119, ew: 50, eH: 25, eL: 10, ir: 17, tilt: 5, lash: 0.3, bw: 11, bg: 33, ba: 6, brow: "#7A3216", arch: 0.4, lid: 0.9, st: 0.05, ny: -80, nw: 10, nz: 26, my: -50, hw: 24, age: 0 },
+  REED: { skin: "#D79C70", hair: "#241A20", iris: "#5A3A22", lips: 0, out: [[0, -246], [48, -236], [80, -200], [87, -160], [84, -124], [79, -92], [62, -58], [33, -30], [12, -21]], ex: 41, ey: -115, ew: 53, eH: 28, eL: 12, ir: 19.5, tilt: 2, lash: 0.35, bw: 11, bg: 39, ba: 0, brow: "#1E151A", ny: -77, nw: 9, nz: 18, my: -51, hw: 21, age: 0 },
+  JACE: { skin: "#D79C70", hair: "#241A20", iris: "#5A3A22", lips: 0, out: [[0, -246], [48, -236], [80, -200], [87, -160], [84, -124], [79, -92], [62, -58], [33, -30], [12, -21]], ex: 41, ey: -115, ew: 53, eH: 28, eL: 12, ir: 19.5, tilt: 2, lash: 0.35, bw: 11, bg: 39, ba: 0, brow: "#1E151A", ny: -77, nw: 9, nz: 18, my: -51, hw: 21, age: 0 },
+  ZOE: { skin: "#FBD9C2", hair: "#EFE2C2", iris: "#3F83C0", lips: 0.95, out: [[0, -244], [48, -234], [80, -200], [87, -160], [86, -122], [82, -92], [63, -57], [28, -27], [8, -19]], ex: 43, ey: -112, ew: 57, eH: 31, eL: 12, ir: 22.5, tilt: 6, lash: 1, bw: 7.5, bg: 40, ba: 0, brow: "#A89468", ny: -75, nw: 7, nz: 14, my: -49, hw: 17, age: 0 },
+  SAM: { skin: "#F3C7A4", hair: "#9A6A3E", iris: "#4E7A4A", lips: 0, out: [[0, -246], [48, -236], [80, -200], [87, -160], [84, -124], [79, -92], [62, -58], [33, -30], [12, -21]], ex: 41, ey: -115, ew: 53, eH: 28, eL: 12, ir: 19.5, tilt: 2, lash: 0.35, bw: 10, bg: 39, ba: 0, brow: "#6E4726", ny: -77, nw: 8, nz: 18, my: -51, hw: 21, age: 0 },
+  COLT: { skin: "#F1C4A2", hair: "#F3EBDC", iris: "#6E8AA0", lips: 0.1, out: [[0, -248], [46, -239], [75, -203], [80, -160], [79, -124], [78, -98], [66, -56], [36, -20], [13, -11]], ex: 39, ey: -121, ew: 50, eH: 24, eL: 9, ir: 17, tilt: 5, lash: 0.25, bw: 11, bg: 35, ba: 4, brow: "#8F7F66", arch: 0.5, lid: 0.9, st: 0.1, ny: -81, nw: 9, nz: 26, my: -47, hw: 23, age: 0 },
+  MIA: { skin: "#9A6240", hair: "#1E1620", iris: "#5A3320", lips: 1, out: [[0, -244], [48, -234], [79, -200], [86, -160], [85, -122], [83, -94], [66, -58], [30, -27], [8, -19]], ex: 43, ey: -110, ew: 58, eH: 32, eL: 13, ir: 22, tilt: 5, lash: 1, bw: 8, bg: 40, ba: 1, brow: "#1E1620", ny: -73, nw: 10, nz: 15, my: -48, hw: 18, age: 0 },
 };
 export const SKIN = Object.fromEntries(Object.entries(CAST).map(([k, v]) => [k, v.skin])) as Record<Who, string>;
 
@@ -216,8 +222,11 @@ const mass: Partial<Record<Who, { cap: P[]; line: P[] }>> = { // cap = outer sil
   NURSE: { cap: [[-83, -112], [-92, -150], [-96, -198], [-86, -240], [-50, -266], [0, -273], [50, -266], [87, -240], [97, -198], [93, -150], [84, -112]], line: [[80, -132], [75, -166], [63, -190], [36, -203], [0, -207], [-36, -203], [-63, -190], [-75, -166], [-80, -132]] },
 };
 mass.NORA = mass.IVY; mass.COLE = mass.HALE;
+// whose hair drawing a character borrows, in their own colour
+const HAIR: Partial<Record<Who, Who>> = { REED: "NOAH", JACE: "NOAH", ZOE: "LNORA", SAM: "ME", COLT: "TANNER", MIA: "NORA" };
+for (const [k, v] of Object.entries(HAIR)) mass[k as Who] = mass[v];
 const HairFront: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
-  const { who, hp, hr, T, L } = q, M = mass[who]; if (!M) return null;
+  const { hp, hr, T, L } = q, who = HAIR[q.who] ?? q.who, M = mass[who]; if (!M) return null;
   const outer = M.cap.map(([x, y]) => hp(x, y, 0.1)), d = sp([...outer, ...M.line.map(([x, y]) => hp(x, y, abs(x) > 74 ? 0.5 : 0.92))], true, 0.14);
   const band = (y: number, w: number, a: number): P[] => [-86, -50, 0, 50, 88].map((x) => hp(x, y + (x / 88) ** 2 * a, 0.3));
   return (
@@ -459,7 +468,7 @@ const Defs: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
 const shades = (q: Pose, off: number): P[] => { const sd = -q.L.side, j = q.jaw, x = (v: number) => q.X(sd * (v + off)); return [[x(20), -262], [x(48), -212], [x(58), -170], [x(50), -146], [x(60), -120], [x(60), -98], [x(42), -78], [x(34), -60], [x(36), -44 + j * 0.5], [x(16), -18 + j], [x(8), 10 + j], [sd * 150, 10 + j], [sd * 150, -262]]; };
 
 export const HeadBack: React.FC<HeadProps> = (p) => {
-  const id = React.useId().replace(/:/g, ""), q = pose(p), { hp, hr, who, T } = q, c = who === "DOCTOR" ? T("#2F9C98") : who === "BRETT" ? T("#B5863A") : hr;
+  const id = React.useId().replace(/:/g, ""), q = pose(p), { hp, hr, T } = q, who = HAIR[q.who] ?? q.who, c = who === "DOCTOR" ? T("#2F9C98") : who === "BRETT" ? T("#B5863A") : hr;
   if (who === "IVY" || who === "NORA") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-112, -160], [-116, -60], [-122, 40], [-108, 130], [-50, 176], [10, 184], [60, 178], [112, 136], [124, 40], [118, -60], [114, -160], [60, -240]].map(([x, y]) => hp(x, y, -1)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /><Locks q={q} L={who === "NORA" ? NORA_BACK : IVY_BACK} id={130} c={{ h: hr.l, l: hr.m, m: hr.s, s: hr.d, d: hr.d }} /></g>;
   if (who === "LNORA") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-108, -170], [-114, -90], [-106, -22], [-60, 4], [0, 8], [60, 4], [106, -22], [114, -90], [108, -170], [60, -240]].map(([x, y]) => hp(x, y, -0.8)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /></g>;
   // back of the skull and nape: only seen when the head turns
@@ -474,7 +483,7 @@ const Glasses: React.FC<{ q: Pose }> = ({ q }) => { const { X, D, dy, L, turn } 
 
 export const Head: React.FC<HeadProps> = (p) => {
   const id = React.useId().replace(/:/g, ""), q = pose(p), { D, e, L, X, sk, who, T, face, turn, dy, t } = q, fp = sp(face, true, 0.155), doc = who === "DOCTOR", sd = -L.side;
-  const cheek = (S: number, dx = 0): P => [X(S * (D.ex + 9 + dx)), D.ey + dy + 34 - e.ck * 4], sweat = (t * 0.35 + 0.2) % 1, fringe = who === "ME" ? ME_FRINGE : who === "IVY" ? IVY_BANGS : who === "LNORA" ? LNORA_BANGS : who === "NORA" ? NORA_BANGS : who === "MILO" ? MILO_FRINGE : [];
+  const cheek = (S: number, dx = 0): P => [X(S * (D.ex + 9 + dx)), D.ey + dy + 34 - e.ck * 4], sweat = (t * 0.35 + 0.2) % 1, hairOf = HAIR[who] ?? who, fringe = hairOf === "ME" ? ME_FRINGE : hairOf === "IVY" ? IVY_BANGS : hairOf === "LNORA" ? LNORA_BANGS : hairOf === "NORA" ? NORA_BANGS : hairOf === "MILO" ? MILO_FRINGE : [];
   return (
     <g transform={q.xf}>
       <Defs q={q} id={id} />
@@ -522,7 +531,7 @@ export const Head: React.FC<HeadProps> = (p) => {
       {doc && <Mask q={q} id={id} />}
       {doc ? <Cap q={q} id={id} /> : <HairFront q={q} id={id} />}
       {[-1, 1].map((S) => <Brow key={S} q={q} S={S} />)}
-      {who === "MILO" && <RoundGlasses q={q} />}
+      {(who === "MILO" || who === "SAM") && <RoundGlasses q={q} />}
       {e.sw > 0.2 && [[-62, -176, 0], [70, -150, 0.45]].map(([x, y, ph], i) => { const f = (sweat + ph) % 1, r = 5 * clamp(f * 5) * clamp((1 - f) * 5) * e.sw, cx = X(x), cy = y + dy + f * f * 46; return <g key={i}><path d={`M${f1(cx)} ${f1(cy - r * 2.2)}q${f1(r * 1.7)} ${f1(r * 2.1)} 0 ${f1(r * 3.4)}q${f1(-r * 1.7)} ${f1(-r * 1.3)} 0 ${f1(-r * 3.4)}`} fill="#C9ECFF" stroke="#4E78A8" strokeWidth={1.3} /><circle cx={cx - 1} cy={cy + 1} r={r * 0.3} fill="#FFF" /></g>; })}
     </g>
   );

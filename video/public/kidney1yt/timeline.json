@@ -1,0 +1,275 @@
+{
+ "duration": 45.064,
+ "lines": [
+  {
+   "id": "loser",
+   "scene": "surgery",
+   "who": "DAD",
+   "text": "Get this loser out of here!",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.453,
+   "at": [
+    0.0,
+    0.2,
+    0.38,
+    0.68,
+    0.96,
+    1.1
+   ]
+  },
+  {
+   "id": "scar",
+   "scene": "surgery",
+   "who": "NARRATOR",
+   "text": "You gave him your kidney. He has no idea.",
+   "hit": true,
+   "start": 1.633,
+   "end": 4.252,
+   "at": [
+    1.63,
+    1.85,
+    2.01,
+    2.17,
+    2.27,
+    3.19,
+    3.27,
+    3.35,
+    3.59
+   ]
+  },
+  {
+   "id": "why",
+   "scene": "surgery",
+   "who": "NARRATOR",
+   "text": "He's your crush's dad. He had 3 days to live. You were the only match.",
+   "start": 4.432,
+   "end": 9.09,
+   "at": [
+    4.43,
+    4.81,
+    4.91,
+    5.31,
+    6.19,
+    6.21,
+    6.48,
+    6.57,
+    6.85,
+    7.07,
+    7.91,
+    8.03,
+    8.17,
+    8.29,
+    8.47
+   ]
+  },
+  {
+   "id": "sign",
+   "scene": "desk",
+   "who": "YOU",
+   "text": "Please don't tell them it was me.",
+   "start": 9.39,
+   "end": 10.774,
+   "at": [
+    9.39,
+    9.69,
+    9.97,
+    10.11,
+    10.25,
+    10.33,
+    10.43
+   ]
+  },
+  {
+   "id": "wake",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "I'm alive! Who did this? I'll give him everything I have.",
+   "start": 11.074,
+   "end": 14.358,
+   "at": [
+    11.07,
+    11.57,
+    12.25,
+    12.25,
+    12.41,
+    13.17,
+    13.23,
+    13.39,
+    13.53,
+    13.73,
+    13.97
+   ]
+  },
+  {
+   "id": "brett",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "And Brett lifts his shirt. There's a bandage.",
+   "hit": true,
+   "start": 14.538,
+   "end": 17.38,
+   "at": [
+    14.54,
+    14.86,
+    15.06,
+    15.3,
+    15.54,
+    16.58,
+    16.7,
+    16.74
+   ]
+  },
+  {
+   "id": "lie",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "It was me, sir. Anything for Ivy.",
+   "start": 17.56,
+   "end": 20.173,
+   "at": [
+    17.56,
+    17.82,
+    17.94,
+    18.48,
+    19.18,
+    19.32,
+    19.64
+   ]
+  },
+  {
+   "id": "fake",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "It's fake. There's nothing under it.",
+   "hit": true,
+   "start": 20.353,
+   "end": 22.572,
+   "at": [
+    20.35,
+    20.69,
+    21.59,
+    21.77,
+    21.99,
+    22.23
+   ]
+  },
+  {
+   "id": "truck",
+   "scene": "lot",
+   "who": "DAD",
+   "text": "The truck is yours, son. And the 500,000 dollars I saved for Ivy's wedding.",
+   "start": 22.872,
+   "end": 27.73,
+   "at": [
+    22.87,
+    23.03,
+    23.27,
+    23.39,
+    23.75,
+    24.15,
+    24.37,
+    24.49,
+    25.15,
+    25.81,
+    26.11,
+    26.71,
+    26.75,
+    27.13
+   ]
+  },
+  {
+   "id": "fall",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "You can barely stand. And her dad looks right at you.",
+   "start": 27.91,
+   "end": 31.089,
+   "at": [
+    27.91,
+    28.13,
+    28.25,
+    28.53,
+    29.71,
+    29.75,
+    29.87,
+    30.07,
+    30.27,
+    30.51,
+    30.65
+   ]
+  },
+  {
+   "id": "lazy",
+   "scene": "lot",
+   "who": "DAD",
+   "text": "Look at this loser. Can't even stand up straight. Brett gave a kidney. What did you ever give?",
+   "hit": true,
+   "start": 31.269,
+   "end": 36.439,
+   "at": [
+    31.27,
+    31.47,
+    31.55,
+    31.71,
+    32.65,
+    32.73,
+    32.85,
+    33.17,
+    33.43,
+    34.51,
+    34.53,
+    34.79,
+    34.89,
+    35.55,
+    35.57,
+    35.65,
+    35.77,
+    35.91
+   ]
+  },
+  {
+   "id": "ivy",
+   "scene": "lot",
+   "who": "IVY",
+   "text": "Wait. Why are you bleeding?",
+   "hit": true,
+   "start": 36.619,
+   "end": 39.313,
+   "at": [
+    36.62,
+    38.1,
+    38.3,
+    38.46,
+    38.6
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "Lift your shirt in front of everyone? Or rip off Brett's bandage? Which one would you pick?",
+   "start": 39.493,
+   "end": 43.864,
+   "at": [
+    39.49,
+    39.79,
+    39.95,
+    40.17,
+    40.33,
+    40.49,
+    40.59,
+    41.23,
+    41.39,
+    41.55,
+    41.73,
+    42.11,
+    42.91,
+    43.03,
+    43.19,
+    43.33,
+    43.41
+   ]
+  }
+ ]
+}

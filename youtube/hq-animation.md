@@ -12,6 +12,10 @@ picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pu
 | **HQ film** | `video/src/hq/` | `episodes/hearthq` (55.6 s, 16 shots) | animated film: inked outlines, 3-tone shading, rim light, deep detailed sets, acted faces and hands |
 | **Comic page** | `video/src/kd/` (built on the HQ cast and sets) | `episodes/kidney1` (42.6 s, 12 pages) | black-and-white comic panels that fly onto a page; red is the main colour |
 
+**The comic page with colours that mean something** (`video/src/gk/`, 2026-12-28, user free rein until 2027-01-03; no numbers yet):
+`episodes/twinkd` (white page, BLUE = you, RED = your twin, the only way to tell the same face apart) and `episodes/songkd` (black page, white
+frames, GOLD = the song). How: section "The comic page".
+
 **More examples:** `episodes/letters` (lockedin, `video/src/lt/`): the film style with a new cast and six new sets, made by one session alone.
 
 **User verdict (2026-12-27): the HQ film look is "too glossy, too dry, very much a drawing... a lot going on, hard to keep track of".
@@ -147,6 +151,14 @@ Example of a page where the balance was fixed: `kd/Film2.tsx`.
 
 - `Panel` = one frame of the page holding a whole HQ scene, turned grey with contrast + dots. `color` keeps its colours (for the red things).
   `full={time}` = the panel owns the whole screen until then, then shrinks as the next one lands. **Always use it**: half-empty pages looked unfinished.
+- **New comic film in about an hour: start from `gk/page.tsx`.** `film({ep, pages, title, ...})` is the whole shell (sound, page, shake, title, captions),
+  `timing(tl, lips)` gives the line helpers, `Shot` = a grey set + people, `Phone`, `Small` (small splatter word), `Who`.
+- **Keep one colour of a person:** `<Who ink="kBlue">` / `"kRed"` turns them grey except that hue. Props drawn straight into a `Shot` keep their colour
+  (the gold guitar). Give the colour ONE meaning and use it for that only.
+- **Black page:** wrap the film in `<Paper.Provider>` (songkd) and pass `night`. In twinkd the page only goes black for the dark lift.
+- Silent reaction panel (540 px high): zoom 1.2-1.3 and move the camera so the eyes sit in the top third; the caption covers the middle.
+- New person in 5 lines: copy a cast entry, and point `HAIR` in `hq/head.tsx` at whose hairstyle they borrow (own colour).
+- Who is on the phone matters: a stolen song's video shows the THIEF playing, only the hidden clip shows you.
 - `Tag` = label, `Focus` = manga speed lines, `Belly`, `Truck`, `Lot`, `Form` = drawings made for that story.
 - Red only for what matters: the scar, the lie, the money, the blood.
 
@@ -306,3 +318,4 @@ Agents only when the user asks for them.
 - 2026-12-28 (lockedin, `lift`, `auction`, `party`): own kit `nk` with three looks and a shared film shell; its mistakes are in that section.
 - 2026-12-27 (misterwhatif, late night): fourth look `toon`, what a new look costs, two more mistakes (hood hair, captions over name plates).
 - 2026-12-27 (misterwhatif, late night): real word times for every film through the shared caption function; pause fix in `wordtimes.py`.
+- 2026-12-28 (ghost, `twinkd`, `songkd`): comic page with 1-2 meaning colours, black page, shared shell `gk/page.tsx`, borrowed hairstyles.

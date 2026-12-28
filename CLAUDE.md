@@ -156,6 +156,7 @@ working, just start a new series. The moment an account reaches 200 followers, p
 too few. Post 3-5 trials a day, each a DIFFERENT video (the day's part + new Part 1 premises / other stories). Not hook-card
 copies of the same video: tested 2026-12-19 (ghost), Instagram never pushed them (9 and 52 views vs 76K for the original).
 Compare them at 2-3 h and log what won. Quality gate still applies to every one.
+**Ghost: ask the user before posting ANYTHING (user, 2026-12-28)**, misterwhatif trials included; redraws in the kidney comic style or similar, free to experiment until 2027-01-03.
 **misterwhatif trials go through ghost** (user, 2026-12-28): rule under "Several sessions at once"; hand over with `scripts/to-ghost.sh <name>...`, then message session 2.
 **Trials must be pretty different from each other (user, 2026-12-27):** Instagram blocked a trial for looking like one already
 posted (5 views). Versions of one series are fine only with several big changes at once: storyline AND drawing style, plus
