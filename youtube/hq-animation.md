@@ -135,11 +135,15 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 
 ### The comic page (`kd/Film.tsx`)
 **Ghost's house style again (user, 2026-12-28)**, because kidney1 (black and white, red the only colour, split-screen panels) passed 433,000 views.
-**Fewer texts on the picture (user, 2026-12-28: "I like them, but don't overdo it").** On top of the captions, per film:
-- at most ONE splatter word (`FX.Slam`), about 40% of full size, off to a side or corner, never in the middle;
-- the opening title at about 70% size, at the top, clear of the face;
-- small `Tag`s (size 44-52) at a panel's edge, only for what the picture and voice can't say: who someone is (YOU, THE LIAR), money, a deadline. Never one that repeats the caption. A label that names a person may sit on that person.
-Example: `kd/Film2.tsx` (11 texts cut to 7).
+**On-screen text is a powerful tool: use it, and use it well (user, 2026-12-28, replaces "fewer texts").** The aim is NOT as little text as possible.
+The problem was one video (kidney1), where the texts were so many, so big and so central that they overpowered everything else. No fixed maximum:
+- every text has a job: land the joke or the shock, show money or a deadline, say who someone is, make a moment readable without sound;
+- it supports the picture: never over a face or the action the shot is about, and never several big texts fighting at once;
+- the biggest size is for the few biggest moments; if every moment gets a slam, none of them hits;
+- don't just repeat the caption, unless the word itself is the punch.
+Check on the stills: what does the eye go to first? If it's the text when it should be the face or the action, make it smaller, move it or drop it.
+If a big moment falls flat, a text may be what's missing.
+Example of a page where the balance was fixed: `kd/Film2.tsx`.
 
 - `Panel` = one frame of the page holding a whole HQ scene, turned grey with contrast + dots. `color` keeps its colours (for the red things).
   `full={time}` = the panel owns the whole screen until then, then shrinks as the next one lands. **Always use it**: half-empty pages looked unfinished.
