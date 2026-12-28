@@ -151,9 +151,7 @@ working, just start a new series. The moment an account reaches 200 followers, p
 too few. Post 3-5 trials a day, each a DIFFERENT video (the day's part + new Part 1 premises / other stories). Not hook-card
 copies of the same video: tested 2026-12-19 (ghost), Instagram never pushed them (9 and 52 views vs 76K for the original).
 Compare them at 2-3 h and log what won. Quality gate still applies to every one.
-**misterwhatif trials go through ghost (user, 2026-12-28, until misterwhatif12 has 200 followers):** whenever session 3 would post a trial
-reel, it sends the finished video to the ghost chat instead, without asking again, and learns from the numbers: `scripts/to-ghost.sh <name>...`, then a
-message to session 2 with the names. Never a video already posted on misterwhatif12 (duplicate).
+**misterwhatif trials go through ghost** (user, 2026-12-28): rule under "Several sessions at once"; hand over with `scripts/to-ghost.sh <name>...`, then message session 2.
 **Trials must be pretty different from each other (user, 2026-12-27):** Instagram blocked a trial for looking like one already
 posted (5 views). Versions of one series are fine only with several big changes at once: storyline AND drawing style, plus
 opening, words, voice takes and music. Then see which one works.
