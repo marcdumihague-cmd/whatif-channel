@@ -853,6 +853,16 @@ elif name == "kidney1":  # cues mirror video/src/kd/Film.tsx; soft and low
     for k in range(4): place(sfx, beat_, S(I["ivy"]) + k * 0.6, 0.35)  # the blood spreads
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["ivy"]) - 0.2, E(I["ivy"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name == "kidney2":  # cues mirror video/src/kd/Film2.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    for k in range(5): place(sfx, beat_, F("stake", 0.1) + k * 0.6, 0.3)
+    place(sfx, thump(), F("fall", 0.75), 0.5)  # you hit the ground
+    for k in range(6): place(sfx, beat_, S(I["doc"]) + k * 0.7, 0.3)
+    place(sfx, es("door/opening"), F("match", 0.62), 0.2)  # Brett walks in
+    for k in range(7): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(E(I["fall"]) - 0.4, E(I["doc"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 elif name in ("medal1", "twin1", "clock1", "deal1"):  # cues mirror video/src/sf/<film>.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
@@ -882,6 +892,7 @@ if "--stem" in sys.argv:  # the effects alone, for the long cut (video/src/gl) t
 sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
 BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [164.81, 196.0, 246.94]]),  # Am F Dm Em
         "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
+        "kidney2": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "song1": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
         "medal1": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "twin1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D

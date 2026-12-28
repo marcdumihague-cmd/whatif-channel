@@ -18,16 +18,16 @@ const say = (t: number, who: string) => {
   const on = L.some((l) => l.who === who && t >= l.start && t <= l.end), k = Math.round(t * 30);
   return on ? { talk: true, lip: lipAt(lips, k) } : { talk: false };
 };
-const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
-const RED = "#F01530";
+export const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
+export const RED = "#F01530";
 export const duration = e("vote") + 0.55;
-type P = { t: number; a: number; b: number };
+export type P = { t: number; a: number; b: number };
 
 // ---------- the page ----------
 const DOTS = "radial-gradient(circle, #000 32%, transparent 36%)";
 const YK = 1840 / 1410, Y = (y: number) => 40 + (y - 330) * YK; // layouts are written on 330..1740 and stretched to the full height of the phone
 // one comic panel: a 1080x1920 scene seen through a frame. at = when it lands on the page; from = the side it flies in from
-const Panel: React.FC<{ t: number; at: number; x: number; y: number; w: number; h: number; r?: number; from?: [number, number]; color?: boolean; full?: number; tone?: number; over?: React.ReactNode; children: React.ReactNode }> = ({ t, at, x, y, w, h, r = 0, from = [0, 1], color, full, tone = 0.16, over, children }) => {
+export const Panel: React.FC<{ t: number; at: number; x: number; y: number; w: number; h: number; r?: number; from?: [number, number]; color?: boolean; full?: number; tone?: number; over?: React.ReactNode; children: React.ReactNode }> = ({ t, at, x, y, w, h, r = 0, from = [0, 1], color, full, tone = 0.16, over, children }) => {
   if (t < at) return null;
   // `full` = the panel owns the whole page until that moment, then shrinks to its place as the next one lands: never an empty half page
   const g = full === undefined ? 0 : 1 - easeOut(t, full - 0.04, full + 0.22);
@@ -41,18 +41,18 @@ const Panel: React.FC<{ t: number; at: number; x: number; y: number; w: number; 
     </div>
   );
 };
-const drift = (t: number, a: number, A: Cam, B: Cam): Cam => FX.handheld(t, camMove(t, a, a + 4, A, B, easeOut), 0.8, 3);
-const S: React.FC<{ children: React.ReactNode }> = ({ children }) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>{children}</svg>;
+export const drift = (t: number, a: number, A: Cam, B: Cam): Cam => FX.handheld(t, camMove(t, a, a + 4, A, B, easeOut), 0.8, 3);
+export const S: React.FC<{ children: React.ReactNode }> = ({ children }) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>{children}</svg>;
 // manga focus lines around a point, redrawn on twos
-const Focus: React.FC<{ t: number; x: number; y: number; r?: number; c?: string }> = ({ t, x, y, r = 430, c = INK }) => { const k = Math.floor(t * 12); return <g>{Array.from({ length: 90 }, (_, i) => { const a = (i + rnd(i + k)) / 90 * 6.2832, q = r * (0.9 + rnd(i * 3 + k) * 0.5), w = 0.004 + rnd(i + k * 7) * 0.016; return <path key={i} d={`M${x + Math.cos(a) * q} ${y + Math.sin(a) * q}L${x + Math.cos(a - w) * 1900} ${y + Math.sin(a - w) * 1900}L${x + Math.cos(a + w) * 1900} ${y + Math.sin(a + w) * 1900}Z`} fill={c} />; })}</g>; };
-const Tag: React.FC<{ t: number; at: number; x: number; y: number; text: string; bg?: string; c?: string; size?: number; r?: number }> = ({ t, at, x, y, text, bg = INK, c = "#FFF", size = 52, r = -3 }) => t < at ? null : (
+export const Focus: React.FC<{ t: number; x: number; y: number; r?: number; c?: string }> = ({ t, x, y, r = 430, c = INK }) => { const k = Math.floor(t * 12); return <g>{Array.from({ length: 90 }, (_, i) => { const a = (i + rnd(i + k)) / 90 * 6.2832, q = r * (0.9 + rnd(i * 3 + k) * 0.5), w = 0.004 + rnd(i + k * 7) * 0.016; return <path key={i} d={`M${x + Math.cos(a) * q} ${y + Math.sin(a) * q}L${x + Math.cos(a - w) * 1900} ${y + Math.sin(a - w) * 1900}L${x + Math.cos(a + w) * 1900} ${y + Math.sin(a + w) * 1900}Z`} fill={c} />; })}</g>; };
+export const Tag: React.FC<{ t: number; at: number; x: number; y: number; text: string; bg?: string; c?: string; size?: number; r?: number }> = ({ t, at, x, y, text, bg = INK, c = "#FFF", size = 52, r = -3 }) => t < at ? null : (
   <div style={{ position: "absolute", left: x, top: Y(y), padding: "10px 24px", background: bg, color: c, fontFamily: FX.font, fontWeight: 900, fontSize: size, letterSpacing: -1, whiteSpace: "nowrap", border: `6px solid ${INK}`, transform: `rotate(${r}deg) scale(${spring(t, at, 0.3)})` }}>{text}</div>
 );
 
 // ---------- drawings this story needs ----------
 const T3 = ["#FFFFFF", "#C9C9D2", "#7C7C8A"]; // paper, mid tone, shadow
 // a torso with the shirt pulled up by a fist: a bandage, and what is under it
-const Belly: React.FC<{ t: number; peel?: number; stain?: number; scar?: boolean; varsity?: boolean; z?: number; dy?: number }> = ({ t, peel = 0, stain = 0, scar, varsity, z = 1, dy = 0 }) => {
+export const Belly: React.FC<{ t: number; peel?: number; stain?: number; scar?: boolean; varsity?: boolean; z?: number; dy?: number }> = ({ t, peel = 0, stain = 0, scar, varsity, z = 1, dy = 0 }) => {
   const br = Math.sin(t * 2.3) * 5;
   return (
     <S>
@@ -89,7 +89,7 @@ const Form: React.FC<{ t: number; at: number }> = ({ t, at }) => { const k = eas
   </g></S>); };
 // the hospital car park: building, sky, wet ground, and the truck
 const CLOUDS = [[150, 330, 1.1], [760, 230, 1.5], [1180, 420, 0.9], [-260, 220, 1.2]];
-const Lot: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => <>
+export const Lot: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => <>
   <Plane d={0.3}><rect x={-700} y={-300} width={2500} height={2600} fill="#EDEDF2" />
     {CLOUDS.map(([x, y, z], i) => <path key={i} transform={`translate(${x + t * 9} ${y}) scale(${z})`} d="M0 90Q-70 80 -50 26Q-30 -20 24 -4Q50 -70 122 -46Q180 -40 184 14Q250 10 244 60Q236 96 180 92Z" fill="#FFF" stroke={INK} strokeWidth={6} />)}</Plane>
   <Plane d={0.6}><g stroke={INK} strokeWidth={8}><rect x={-560} y={520} width={2200} height={760} fill="#C4C4CF" />
@@ -99,7 +99,7 @@ const Lot: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children 
     {Array.from({ length: 26 }, (_, i) => <path key={i} d={`M${-600 + rnd(i) * 2300} ${1300 + rnd(i + 40) * 560}h${30 + rnd(i + 9) * 90}`} stroke={INK} strokeWidth={4} opacity={0.4} />)}</Plane>
   {children}
 </>;
-const Truck: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s: z = 1 }) => (
+export const Truck: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s: z = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${z})`} stroke={INK} strokeWidth={13} strokeLinejoin="round">
     <ellipse cx={0} cy={190} rx={560} ry={36} fill={INK} opacity={0.35} stroke="none" />
     <path d="M-520 -70H-90L-20 -220H190L290 -70H500Q530 -60 530 -10V130H-520Z" fill={RED} /><path d="M-520 40H530V130H-520Z" fill="#A00C20" stroke="none" />
@@ -120,7 +120,7 @@ const Scar: React.FC<P> = ({ t }) => <>
   <Panel t={t} at={0} x={660} y={800} w={340} h={250} r={4} color><Belly t={t} scar z={0.72} dy={-60} /></Panel>
   <Tag t={t} at={0} x={70} y={980} text="YOU" bg="#FFF" c={INK} /><Tag t={t} at={f("scar", 0.6)} x={690} y={1640} text="HATES YOU" bg={RED} />
 </>;
-const tall = (t: number, at: number) => lerp(1410, 720, easeOut(t, at - 0.04, at + 0.22));
+export const tall = (t: number, at: number) => lerp(1410, 720, easeOut(t, at - 0.04, at + 0.22));
 const Why: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={490} h={tall(t, f("why", 0.62))} r={-1.5} from={[-1, 0]} full={f("why", 0.3)}><Stage cam={drift(t, a, C(540, 790, 1.7), C(540, 770, 1.9))}><Corridor t={t}><Actor who="IVY" t={t} x={540} pose="wipeTears" emo="cry" light={DAY} tears /></Corridor></Stage></Panel>
   <Panel t={t} at={f("why", 0.3)} x={556} y={330} w={490} h={tall(t, f("why", 0.62))} r={1} from={[1, 0]} color><FlatlineInsert t={t} from={f("why", 0.45)} /></Panel>
@@ -168,7 +168,7 @@ const Lazy: React.FC<P> = ({ t, a }) => { const c = f("lazy", 0.52), d = f("lazy
   <Panel t={t} at={d} x={464} y={1220} w={582} h={520} r={-1} from={[1, 0]}><Stage cam={drift(t, a, C(540, 800, 1.7), C(540, 780, 2))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose="slump" emo="cry" tears /></Plane></Lot></Stage></Panel>
   <FX.Slam t={t} at={LOSER} until={c - 0.5} text="LOSER" c={RED} y={1240} />
 </>; };
-const STAIN = `M${Array.from({ length: 40 }, (_, i) => { const a = i * 0.15708, r = 44 + 8 * Math.sin(a * 3 + 1) + 5 * Math.sin(a * 7) + rnd(i + 3) * 7; return `${(Math.cos(a) * r * 1.1).toFixed(1)} ${(Math.sin(a) * r * 0.9).toFixed(1)}`; }).join("L")}Z`;
+export const STAIN = `M${Array.from({ length: 40 }, (_, i) => { const a = i * 0.15708, r = 44 + 8 * Math.sin(a * 3 + 1) + 5 * Math.sin(a * 7) + rnd(i + 3) * 7; return `${(Math.cos(a) * r * 1.1).toFixed(1)} ${(Math.sin(a) * r * 0.9).toFixed(1)}`; }).join("L")}Z`;
 // the first red on your own body: the only thing on the page that is not black and white
 const Blood: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={620} r={1} full={a + 0.3}><Stage cam={drift(t, a, C(540, 740, 2.0), C(540, 730, 2.5, 2))}><Lot t={t}><Plane><Actor who="IVY" t={t} x={540} pose="handOnChest" emo="shocked" light={DAY} {...say(t, "IVY")} /></Plane></Lot></Stage></Panel>

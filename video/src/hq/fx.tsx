@@ -501,12 +501,13 @@ export const NameTag: React.FC<{ t: number; at: number; until: number; text: str
 };
 
 // ---------- captions ----------
-type Line = { start: number; end: number; text: string; who: string };
+type Line = { start: number; end: number; text: string; who: string; at?: number[] };
 type Word = { w: string; a: number; b: number };
 const STOP = /[.!?…]["”']?$/, PAUSE = /[.!?,:;…]["”']?$/;
 export const captionGroups = (l: Line): Word[][] => { // 2-4 words at a time, never across a full stop; each word lasts its share of the characters
   const ws = l.text.split(/\s+/).filter(Boolean), cost = (w: string) => w.length + (PAUSE.test(w) ? 2 : 0), tot = ws.reduce((a, w) => a + cost(w), 0) || 1;
   let at = l.start; const all = ws.map((w) => { const a = at; at += ((l.end - l.start) * cost(w)) / tot; return { w, a, b: at }; });
+  if (l.at) all.forEach((w, i) => { w.a = l.at![i]; w.b = l.at![i + 1] ?? l.end; }); // real word times from tts/wordtimes.py
   const out: Word[][] = []; let g: Word[] = [];
   all.forEach((w, i) => {
     const chars = g.reduce((a, q) => a + q.w.length + 1, 0), prev = g[g.length - 1];
@@ -544,7 +545,7 @@ export const VoteCards: React.FC<{ t: number; at: number; a: [string, string]; b
     const st = at + n * 0.32, u = t - st; if (u < 0) return null;
     const e = 1 - Math.pow(1 - clamp(u / 0.42), 2.2), ang = Math.PI * (1 - e) * 1.5, sx = u < 0.42 ? Math.cos(ang) : 1 + 0.06 * Math.exp(-(u - 0.42) * 9) * Math.cos((u - 0.42) * 24), back = sx < 0;
     const turn = Math.pow(Math.max(0, Math.sin(t * 2.6 + n * Math.PI)), 3), y = 385 - 260 * (1 - e) * (1 - e) + noise(t * 0.9, n * 5) * 6 - turn * 9, rot = (n ? 2.2 : -2.2) + noise(t * 0.7, n * 5 + 2) * 0.9;
-    const rows = rowsOf(txt[0], 62, 400), sz = Math.min(...rows.map((r) => fit(r, 74, 410))), sub = fit(txt[1] || " ", 58, 410), top = -8 - ((rows.length - 1) * sz) / 2 + (txt[1] ? 0 : 22);
+    const rows = rowsOf(txt[0], 62, 400), sz = Math.min(...rows.map((r) => fit(r, 74, 385))), sub = fit(txt[1] || " ", 58, 385), top = -8 - ((rows.length - 1) * sz) / 2 + (txt[1] ? 0 : 22);
     const card: P[] = n ? [[-232, -138], [236, -144], [228, 140], [-238, 134]] : [[-236, -144], [230, -136], [238, 136], [-230, 142]], id = `vote${L}`;
     return (
       <g key={L} transform={`translate(${cx} ${n1(y)}) rotate(${n1(rot)}) skewY(${n1(u < 0.42 ? Math.sin(ang) * 9 : 0)}) scale(${n3((Math.abs(sx) < 0.03 ? 0.03 : sx) * (0.96 + turn * 0.025))} ${n3(1 + turn * 0.025)})`} strokeLinejoin="round">
@@ -560,8 +561,8 @@ export const VoteCards: React.FC<{ t: number; at: number; a: [string, string]; b
           </>}
         </g>
         {!back && <>
-          <g transform={`translate(26 ${n1(top)})`}>{rows.map((r, i) => <g key={i} transform={`translate(0 ${n1(i * sz * 1.04)})`}><Letters g={layout(r, sz)} size={sz} c="#FFFFFF" line={0.2} depth={0.07} /></g>)}</g>
-          {txt[1] && <g transform="translate(26 100)"><Letters g={layout(txt[1], sub, 0.5)} size={sub} c="#FFF1B8" line={0.22} depth={0.04} /></g>}
+          <g transform={`translate(8 ${n1(top)})`}>{rows.map((r, i) => <g key={i} transform={`translate(0 ${n1(i * sz * 1.04)})`}><Letters g={layout(r, sz)} size={sz} c="#FFFFFF" line={0.2} depth={0.07} /></g>)}</g>
+          {txt[1] && <g transform="translate(8 100)"><Letters g={layout(txt[1], sub, 0.5)} size={sub} c="#FFF1B8" line={0.22} depth={0.04} /></g>}
           <g transform={`translate(-196 -118) rotate(${n1(-10 + noise(t * 1.2, n + 9) * 5)}) scale(${n3(spring(t, st + 0.36, 0.4) * (1 + turn * 0.14))})`}><circle r={65} fill={INK} /><circle cy={9} r={65} fill={INK} /><circle r={52} fill="#FFFFFF" /><path d="M-36 38A52 52 0 0 0 38 -36A62 62 0 0 1 -36 38Z" fill={lite(c, 0.6)} /><Letters g={layout(L, 84)} size={84} c={c} line={0.12} depth={0} /></g>
         </>}
       </g>
