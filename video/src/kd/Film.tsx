@@ -118,14 +118,14 @@ const Scar: React.FC<P> = ({ t }) => <>
   <Panel t={t} at={f("scar", 0.42)} x={34} y={1120} w={1012} h={620} r={1.2} from={[1, 0]}><Stage cam={drift(t, 0, C(430, 760, 1.9, 2), C(430, 760, 2.2, 0))}>
     <Ward t={t} patient={<Actor {...hale} inBed t={t} x={BED_X} y={BED_HIP_Y} pose="bed" emo="furious" face={0.3} />} /></Stage></Panel>
   <Panel t={t} at={0} x={660} y={800} w={340} h={250} r={4} color><Belly t={t} scar z={0.72} dy={-60} /></Panel>
-  <Tag t={t} at={0} x={70} y={980} text="YOU" bg="#FFF" c={INK} /><Tag t={t} at={f("scar", 0.6)} x={690} y={1640} text="HATES YOU" bg={RED} />
+  <Tag t={t} at={0} x={70} y={980} text="YOU" bg="#FFF" c={INK} />
 </>;
 export const tall = (t: number, at: number) => lerp(1410, 720, easeOut(t, at - 0.04, at + 0.22));
 const Why: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={490} h={tall(t, f("why", 0.62))} r={-1.5} from={[-1, 0]} full={f("why", 0.3)}><Stage cam={drift(t, a, C(540, 790, 1.7), C(540, 770, 1.9))}><Corridor t={t}><Actor who="IVY" t={t} x={540} pose="wipeTears" emo="cry" light={DAY} tears /></Corridor></Stage></Panel>
   <Panel t={t} at={f("why", 0.3)} x={556} y={330} w={490} h={tall(t, f("why", 0.62))} r={1} from={[1, 0]} color><FlatlineInsert t={t} from={f("why", 0.45)} /></Panel>
   <Panel t={t} at={f("why", 0.62)} x={34} y={1080} w={1012} h={660} r={0.6}><Stage cam={drift(t, a, C(540, 770, 1.8), C(540, 760, 2.2, 1))}><Corridor t={t}><Actor {...me} t={t} x={540} pose="fists" emo={[[0, "scared"], [f("why", 0.72), "determined"]]} /></Corridor></Stage></Panel>
-  <Tag t={t} at={f("why", 0.12)} x={60} y={930} text="YOUR CRUSH" bg="#FFF" c={INK} size={46} /><Tag t={t} at={f("why", 0.4)} x={620} y={960} text="3 DAYS LEFT" bg={RED} size={54} r={3} /><Tag t={t} at={f("why", 0.78)} x={560} y={1650} text="THE ONLY MATCH" bg="#FFF" c={INK} />
+  <Tag t={t} at={f("why", 0.66)} x={60} y={930} text="YOUR CRUSH" bg="#FFF" c={INK} size={46} /><Tag t={t} at={f("why", 0.4)} x={620} y={960} text="3 DAYS LEFT" bg={RED} size={46} r={3} />
 </>;
 const Sign: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={640} r={1} color full={a + 0.35}><Form t={t} at={a + 0.15} /></Panel>
@@ -148,14 +148,14 @@ const Lie: React.FC<P> = ({ t, a }) => <>
 const FAKE = f("fake", 0.24);
 const Fake: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={1410} tone={0.1} color over={<S><Focus t={t} x={400} y={690} r={520} c={RED} /></S>}><div style={{ position: "absolute", inset: 0, transform: `scale(${1.25 + ease(t, a, a + 2.5) * 0.15})` }}><Belly t={t} varsity peel={easeOut(t, f("fake", 0.4), f("fake", 0.75))} /></div></Panel>
-  <Tag t={t} at={f("fake", 0.68)} x={300} y={1215} text="NOTHING UNDER IT" bg="#FFF" c={INK} size={62} />
-  <FX.Slam t={t} at={FAKE} until={1e6} text="FAKE" c={RED} y={400} />
+  
+  <AbsoluteFill style={{ transform: "translate(230px, -40px) scale(0.45)", transformOrigin: "50% 400px" }}><FX.Slam t={t} at={FAKE} until={1e6} text="FAKE" c={RED} y={400} /></AbsoluteFill>
 </>;
 const Prize: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={700} r={-0.8} from={[1, 0]} full={f("truck", 0.34)}><Stage cam={drift(t, a, C(560, 1230, 0.95), C(540, 1200, 1.05))}><Lot t={t} /></Stage></Panel>
   <div style={{ position: "absolute", inset: 0, transform: `translateX(${(1 - easeOut(t, a, a + 0.45)) * 1100}px)` }}><S><Truck x={540} y={lerp(1130, 700, easeOut(t, f("truck", 0.34) - 0.04, f("truck", 0.34) + 0.22))} s={0.84} /></S></div>
   <Panel t={t} at={f("truck", 0.34)} x={34} y={1060} w={1012} h={680} r={1} from={[0, 1]}><Stage cam={drift(t, a, C(570, 720, 1.4), C(570, 690, 1.55))}><Lot t={t}><Plane><Actor who="BRETT" t={t} x={790} pose="thumbToSelf" emo="smug" face={-0.3} light={DAY} /><Actor {...hale} outfit="home" t={t} x={360} pose="reachOut" emo="happy" face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
-  <Tag t={t} at={a + 0.1} x={60} y={610} text="ONE WEEK LATER" bg="#FFF" c={INK} size={50} /><Tag t={t} at={f("truck", 0.55)} x={560} y={930} text="+ $500,000" bg={RED} size={76} r={4} />
+  <Tag t={t} at={a + 0.1} x={60} y={610} text="ONE WEEK LATER" bg="#FFF" c={INK} size={50} /><Tag t={t} at={f("truck", 0.55)} x={680} y={930} text="+ $500,000" bg={RED} size={50} r={4} />
 </>;
 const Fall: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={620} h={1410} r={-0.8} from={[-1, 0]} full={f("fall", 0.45)}><Stage cam={drift(t, a, C(540, 1010, 1.15, 3), C(540, 1000, 1.25, -3))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose={{ lean: 16, crouch: 50, sh: 14, head: 14, feet: [-120, 96], R: { x: 30, y: 300, h: 100, s: "chest" } }} emo="worried" face={0.2} /></Plane></Lot></Stage></Panel>
@@ -166,7 +166,6 @@ const Lazy: React.FC<P> = ({ t, a }) => { const c = f("lazy", 0.52), d = f("lazy
   <Panel t={t} at={a} x={34} y={330} w={1012} h={860} r={-1} full={c} over={<S><Focus t={t} x={490} y={760} r={820} /></S>}><Stage cam={drift(t, a, C(470, 830, 1.35, -3), C(480, 800, 1.7, 1))}><Lot t={t}><Plane><Actor {...hale} outfit="home" t={t} x={400} pose="pointAt" emo="furious" face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
   <Panel t={t} at={c} x={34} y={1220} w={lerp(1012, 400, easeOut(t, d - 0.04, d + 0.2))} h={520} r={1.2} from={[-1, 0]}><Stage cam={drift(t, a, C(540, 590, 1.7), C(540, 580, 1.9))}><Lot t={t}><Plane><Actor who="BRETT" t={t} x={540} pose="crossArms" emo="smug" light={DAY} /></Plane></Lot></Stage></Panel>
   <Panel t={t} at={d} x={464} y={1220} w={582} h={520} r={-1} from={[1, 0]}><Stage cam={drift(t, a, C(540, 800, 1.7), C(540, 780, 2))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose="slump" emo="cry" tears /></Plane></Lot></Stage></Panel>
-  <FX.Slam t={t} at={LOSER} until={c - 0.5} text="LOSER" c={RED} y={1240} />
 </>; };
 export const STAIN = `M${Array.from({ length: 40 }, (_, i) => { const a = i * 0.15708, r = 44 + 8 * Math.sin(a * 3 + 1) + 5 * Math.sin(a * 7) + rnd(i + 3) * 7; return `${(Math.cos(a) * r * 1.1).toFixed(1)} ${(Math.sin(a) * r * 0.9).toFixed(1)}`; }).join("L")}Z`;
 // the first red on your own body: the only thing on the page that is not black and white
@@ -196,7 +195,7 @@ export const Film: React.FC = () => {
       <Audio src={staticFile("kidney1/mix.wav")} />
       <AbsoluteFill style={{ backgroundImage: "radial-gradient(circle, #D5D5DE 22%, transparent 26%)", backgroundSize: "22px 22px" }} />
       <AbsoluteFill style={{ transform: `translate(${Math.sin(t * 90) * slam}px, ${Math.cos(t * 77) * slam}px) scale(${1 + ease(t, a, b) * 0.025})` }}><Page t={t} a={a} b={b} /></AbsoluteFill>
-      {t < f("scar", 0.98) && <FX.HookTitle t={t} l1="I GAVE HIM MY KIDNEY" l2="HE HATES ME" until={f("scar", 0.8)} y={300} c="#FF3048" />}
+      {t < f("scar", 0.98) && <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="I GAVE HIM MY KIDNEY" l2="HE HATES ME" until={f("scar", 0.8)} y={300} c="#FF3048" /></AbsoluteFill>}
       {t >= pre("why") && t < pre("sign") && <div style={{ position: "absolute", left: 60, top: 226, fontFamily: FX.font, fontWeight: 900, fontSize: 46, color: "#FFF", background: INK, padding: "8px 22px", transform: "rotate(-2deg)" }}>PART 1</div>}
       <FX.Captions t={t} lines={L} colors={{ NARRATOR: "#FF4B60", YOU: "#FF4B60", IVY: "#FF4B60", DAD: "#FF4B60", BRETT: "#FF4B60" }} />
     </AbsoluteFill>
