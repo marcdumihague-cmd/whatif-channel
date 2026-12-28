@@ -2,13 +2,17 @@
 // Panels (clipped, cropped HQ scenes) pop onto a white page; lines are found by "id" as in hq/Film.tsx.
 import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
-import tl from "../../public/kidney1/timeline.json";
-import lips from "../../public/kidney1/lips.json";
+import tlIG from "../../public/kidney1/timeline.json";
+import lipsIG from "../../public/kidney1/lips.json";
+import tlYT from "../../public/kidney1yt/timeline.json";
+import lipsYT from "../../public/kidney1yt/lips.json";
 import { Stage, Plane, Cam, DAY, INK, camMove, clamp, ease, easeOut, lerp, rnd, spring, noise, lipAt } from "../hq/core";
 import { Actor } from "../hq/body";
 import { Ward, CorridorSide, Corridor, Gurney, FlatlineInsert, WARD_LIGHT, BED_X, BED_HIP_Y } from "../hq/hospital";
 import * as FX from "../hq/fx";
 
+// the TikTok/YouTube cut: new opening, no vote; kd/yt.ts sets the flag before this file loads
+const YT = !!(globalThis as any).KD_YT, tl = YT ? tlYT : tlIG, lips = YT ? lipsYT : lipsIG;
 type Line = { id: string; scene: string; who: string; text: string; start: number; end: number };
 const L = tl.lines as Line[];
 const li = (id: string) => { const l = L.find((x) => x.id === id); if (!l) throw new Error(`no line "${id}"`); return l; };
@@ -120,7 +124,13 @@ const Scar: React.FC<P> = ({ t }) => <>
   <Panel t={t} at={0} x={660} y={800} w={340} h={250} r={4} color><Belly t={t} scar z={0.72} dy={-60} /></Panel>
   <Tag t={t} at={0} x={70} y={980} text="YOU" bg="#FFF" c={INK} />
 </>;
-export const tall = (t: number, at: number) => lerp(1410, 720, easeOut(t, at - 0.04, at + 0.22));
+export // the TikTok/YouTube opening: he shouts at you first, then the scar
+const Hook: React.FC<P> = ({ t }) => { const c = pre("scar"), d = f("scar", 0.3); return <>
+  <Panel t={t} at={0} x={34} y={330} w={1012} h={760} r={-1} full={c} over={<S><Focus t={t} x={490} y={860} r={760} /></S>}><Stage cam={drift(t, -1, C(470, 700, 1.3, -3), C(480, 690, 1.6, 1))}><Lot t={t}><Plane><Actor {...hale} outfit="home" t={t} x={400} pose="pointAt" emo="furious" face={0.4} {...say(t, "DAD")} /></Plane></Lot></Stage></Panel>
+  <Panel t={t} at={c} x={34} y={1120} w={lerp(1012, 490, easeOut(t, d - 0.04, d + 0.2))} h={620} r={1} from={[-1, 0]}><Stage cam={drift(t, c, C(540, 800, 1.6), C(540, 790, 1.8))}><Lot t={t}><Plane><Actor {...me} t={t} x={540} pose="slump" emo="cry" tears /></Plane></Lot></Stage></Panel>
+  <Panel t={t} at={d} x={556} y={1120} w={490} h={620} r={-1} from={[1, 0]} color><Belly t={t} scar z={0.8} dy={-40} /></Panel>
+  <Tag t={t} at={c + 0.1} x={60} y={1640} text="YOU" bg="#FFF" c={INK} size={46} /></>; };
+const tall = (t: number, at: number) => lerp(1410, 720, easeOut(t, at - 0.04, at + 0.22));
 const Why: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a} x={34} y={330} w={490} h={tall(t, f("why", 0.62))} r={-1.5} from={[-1, 0]} full={f("why", 0.3)}><Stage cam={drift(t, a, C(540, 790, 1.7), C(540, 770, 1.9))}><Corridor t={t}><Actor who="IVY" t={t} x={540} pose="wipeTears" emo="cry" light={DAY} tears /></Corridor></Stage></Panel>
   <Panel t={t} at={f("why", 0.3)} x={556} y={330} w={490} h={tall(t, f("why", 0.62))} r={1} from={[1, 0]} color><FlatlineInsert t={t} from={f("why", 0.45)} /></Panel>
@@ -186,13 +196,13 @@ const Vote: React.FC<P> = ({ t, a }) => { const b = f("vote", 0.45); return <>
   <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 2" /></AbsoluteFill>
 </>; };
 
-const LIST: [number, React.FC<P>][] = [[0, Scar], ...([["why", Why], ["sign", Sign], ["wake", Wake], ["brett", Brett], ["lie", Lie], ["fake", Fake], ["truck", Prize], ["fall", Fall], ["lazy", Lazy], ["ivy", Blood], ["vote", Vote]] as [string, React.FC<P>][]).map(([id, c]): [number, React.FC<P>] => [pre(id), c])];
+const LIST: [number, React.FC<P>][] = [[0, YT ? Hook : Scar], ...([["why", Why], ["sign", Sign], ["wake", Wake], ["brett", Brett], ["lie", Lie], ["fake", Fake], ["truck", Prize], ["fall", Fall], ["lazy", Lazy], ["ivy", Blood], ["vote", Vote]] as [string, React.FC<P>][]).map(([id, c]): [number, React.FC<P>] => [pre(id), c])];
 export const Film: React.FC = () => {
   const t = useCurrentFrame() / 30; let k = 0; LIST.forEach(([a], i) => { if (t >= a) k = i; });
   const [a, Page] = LIST[k], b = k + 1 < LIST.length ? LIST[k + 1][0] : duration, slam = [FAKE, LOSER, a].reduce((q, x) => (t >= x && t < x + 0.35 ? q + Math.exp(-(t - x) * 12) * (x === a ? 6 : 24) : q), 0);
   return (
     <AbsoluteFill style={{ background: "#FFFFFF" }}>
-      <Audio src={staticFile("kidney1/mix.wav")} />
+      <Audio src={staticFile(YT ? "kidney1yt/mix.wav" : "kidney1/mix.wav")} />
       <AbsoluteFill style={{ backgroundImage: "radial-gradient(circle, #D5D5DE 22%, transparent 26%)", backgroundSize: "22px 22px" }} />
       <AbsoluteFill style={{ transform: `translate(${Math.sin(t * 90) * slam}px, ${Math.cos(t * 77) * slam}px) scale(${1 + ease(t, a, b) * 0.025})` }}><Page t={t} a={a} b={b} /></AbsoluteFill>
       {t < f("scar", 0.98) && <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="I GAVE HIM MY KIDNEY" l2="HE HATES ME" until={f("scar", 0.8)} y={300} c="#FF3048" /></AbsoluteFill>}

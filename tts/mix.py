@@ -843,7 +843,7 @@ elif name == "hearthq":  # cues mirror video/src/hq/Film.tsx; soft and low
     place(sfx, es("phone/vibrate"), S(I["call"]) - 0.1, 0.35)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(0.0, E(I["dying"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name == "kidney1":  # cues mirror video/src/kd/Film.tsx; soft and low
+elif name in ("kidney1", "kidney1yt"):  # cues mirror video/src/kd/Film.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -892,6 +892,7 @@ if "--stem" in sys.argv:  # the effects alone, for the long cut (video/src/gl) t
 sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
 BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [164.81, 196.0, 246.94]]),  # Am F Dm Em
         "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
+        "kidney1yt": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "kidney2": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "song1": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
         "medal1": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C

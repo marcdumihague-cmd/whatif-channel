@@ -2,22 +2,95 @@
  "title": "I Secretly Gave My Crush's Dad My Kidney (Part 2)",
  "series": "heart",
  "part": 2,
- "pace": {"gap": 0.18, "scene_gap": 0.3},
- "cast": {"NARRATOR": "narrator", "IVY": "lily", "DAD": "older", "BRETT": "kai", "DOCTOR": "woman2"},
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "IVY": "lily",
+  "DAD": "older",
+  "BRETT": "kai",
+  "DOCTOR": "woman2"
+ },
  "facts": [],
  "lines": [
-  {"id": "stake", "scene": "lot", "who": "NARRATOR", "text": "You gave your crush's dad a kidney. And Brett took the credit.", "hit": true},
-  {"id": "both", "scene": "lot", "who": "NARRATOR", "text": "A or B? Most of you said both."},
-  {"id": "rip", "scene": "lot", "who": "NARRATOR", "text": "So you rip off Brett's bandage. There's nothing under it.", "hit": true},
-  {"id": "heal", "scene": "lot", "who": "BRETT", "text": "I... I heal really fast!"},
-  {"id": "lift", "scene": "lot", "who": "NARRATOR", "text": "Then you lift your shirt.", "hit": true},
-  {"id": "you", "scene": "lot", "who": "DAD", "text": "Those stitches are fresh. It was you?"},
-  {"id": "ivy", "scene": "lot", "who": "IVY", "text": "You saved my dad. And you let us laugh at you?"},
-  {"id": "keys", "scene": "lot", "who": "DAD", "text": "Brett. The truck. The money. Give it all back, and get out!"},
-  {"id": "fall", "scene": "lot", "who": "NARRATOR", "text": "You won. Then your legs give out.", "hit": true},
-  {"id": "doc", "scene": "ward", "who": "DOCTOR", "text": "His last kidney is failing. He needs a new one by midnight."},
-  {"id": "match", "scene": "ward", "who": "NARRATOR", "text": "In the whole city, there's only one match. And he just walked in.", "hit": true},
-  {"id": "deal", "scene": "ward", "who": "BRETT", "text": "You want my kidney, loser? Tell Ivy you lied. And the 500,000 dollars is mine."},
-  {"id": "vote", "scene": "ward", "who": "NARRATOR", "text": "Expose him, and lose the kidney? Or lie to Ivy, and live? A or B?"}
+  {
+   "id": "stake",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "You gave your crush's dad a kidney. And Brett took the credit.",
+   "hit": true
+  },
+  {
+   "id": "rip",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "You said both. So you rip off Brett's bandage. There's nothing under it.",
+   "hit": true
+  },
+  {
+   "id": "heal",
+   "scene": "lot",
+   "who": "BRETT",
+   "text": "I... I heal really fast!"
+  },
+  {
+   "id": "lift",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "Then you lift your shirt.",
+   "hit": true
+  },
+  {
+   "id": "you",
+   "scene": "lot",
+   "who": "DAD",
+   "text": "Those stitches are fresh. It was you?"
+  },
+  {
+   "id": "ivy",
+   "scene": "lot",
+   "who": "IVY",
+   "text": "You saved my dad. And you let us laugh at you?"
+  },
+  {
+   "id": "keys",
+   "scene": "lot",
+   "who": "DAD",
+   "text": "Brett. The truck. The money. Give it all back, and get out!"
+  },
+  {
+   "id": "fall",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "You won. Then your legs give out.",
+   "hit": true
+  },
+  {
+   "id": "doc",
+   "scene": "ward",
+   "who": "DOCTOR",
+   "text": "His last kidney is failing. He needs a new one by midnight."
+  },
+  {
+   "id": "match",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "In the whole city, there's only one match. And he just walked in.",
+   "hit": true
+  },
+  {
+   "id": "deal",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "You want my kidney, loser? Tell Ivy you lied. And the 500,000 dollars is mine."
+  },
+  {
+   "id": "vote",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Expose him, and lose the kidney? Or lie to Ivy, and live? A or B?"
+  }
  ]
 }
