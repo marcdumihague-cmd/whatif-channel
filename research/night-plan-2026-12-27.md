@@ -47,3 +47,16 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - 00:35 Spain time: misterwhatif's final dog1, scholar1, quiz1 checked (every half second, clean, captions on the words). lockedin asked to re-measure lift, auction, party with the fixed wordtimes.py.
 - 00:50 Spain time: lockedin's new lift, auction, party checked (timing fixed). auction final; lift and party: white captions hard to read on light things, asked lockedin to put a dark box behind them (day 3, no hurry). 9 of 11 final.
 - 00:55 Spain time: lift and party final (dark caption box). ALL 11 FINAL on the media branch. Only the user's OK is missing.
+
+## Numbers 2026-12-28 06:18 UTC (followers 9,888)
+| Reel | Hours | Views | Reach | Likes/reach | Comments | Shares | Saves | Avg watch |
+|---|---|---|---|---|---|---|---|---|
+| kidney1 | 17 | 364,489 | 202,332 | 4.3% | 1,534 | 922 | 2,250 | 28.3 s |
+| heart1 | 24 | 215,934 | 120,657 | 3.3% | 1,159 | 385 | 780 | 29.1 s |
+| heart2b | 19 | 118,849 | 69,041 | 3.6% | 557 | 266 | 616 | 24.6 s |
+| heart2a | 20 | 24,943 | 15,425 | 2.7% | 91 | 36 | 90 | 25.5 s |
+| hearthq | 17 | 4,062 | 2,707 | 3.1% | 35 | 13 | 36 | 22.3 s |
+| heart2c | 18 | 110 (blocked as a copy) | 72 | - | 2 | 0 | 1 | 11.9 s |
+| school1 | 48 | 4,349 | 2,937 | 1.4% | 30 | 6 | 10 | 22.7 s |
+
+heart1 24 h verdict: views pass by far (216K), likes 3.3% are under the 5% rule. kidney1 vote so far: A 261, B 170. 48 comments answered at 06:30 UTC.
