@@ -184,3 +184,4 @@ lockedin standalone (2026-12-20, first "one video, all the quality" piece): `epi
 - 2026-12-27: ghostfull is live on YouTube (user upload, 2026-12-26). First ~14 h: 125 impressions, 5 views, 0.2 h watched, CTR 0.8% (1 click), traffic 80% suggested / 20% browse. Far too small to judge the title or thumbnail; the limit is impressions.
 - 2026-12-27 hand-off: TikTok = own Part 4 (`video/out/own4yt.mp4`, 52.5 s) sent with caption. No YouTube standalone left: asked the user. Next TikTok = own Part 5 (needs own5yt).
 - 2026-12-28 hand-off: TikTok = own Part 5, own5yt (`video/out/own5yt.mp4`, 52.6 s, no-vote cut, comp `Own5YT`, recap vote card replaced by "DNA TEST"). No YouTube standalone left: asked the user. Next TikTok = own Part 6 (needs own6yt).
+- 2026-12-28 (evening, user asked): TikTok = kidney Part 1, kidney1yt (`video/out/kidney1yt.mp4`, 44.4 s, new opening, no vote). Next kidney part for TikTok = Part 2 (needs kidney2yt).
