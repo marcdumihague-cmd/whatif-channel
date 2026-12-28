@@ -228,6 +228,10 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   **Lifted for new series (user, 2026-12-20):** the $100 series is over; session 3 may start a new series on misterwhatif12
   whenever one stalls or doesn't work, judge it, drop it if it fails and try another: "keep making changes until something
   works, and keep learning from it." First: "I Can See Everyone's Bank Balance" (`episodes/bank1/`).
+- **misterwhatif's trial reels go up on Ghost (user, 2026-12-28), until misterwhatif12 has enough followers for Trial Reels (200); then this rule
+  ends:** session 3 sends its finished videos to session 2 (`media` branch + caption). Session 2 decides which ones to post as trials on Ghost, posts
+  them, sends the numbers back at ~3 h and 24 h, and tells session 3 what to post and what not to post on misterwhatif12. Session 3 tells session 2
+  when the account reaches 200.
 - **misterwhatif12 posting time (slot test, 2026-12-15):** 12:00-14:00 UTC, fallback 18:00-20:00 UTC, never 22:00-09:00 UTC (`youtube/playbook.md` F.0).
 - **NEVER SACRIFICE QUALITY (user rule, 2026-12-08), above every other rule including daily posting:** recheck every
   video against the quality gate in `youtube/playbook.md` (section E) before ANY post; if it isn't the best it can be,
