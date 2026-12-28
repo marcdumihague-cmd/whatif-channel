@@ -94,3 +94,4 @@
 | 2026-12-27 | heart2c-trial | 18277990141306688 | https://www.instagram.com/reel/Dhc6iQ2hBWv/ |
 | 2026-12-27 | hearthq-trial | 17931026370205294 | https://www.instagram.com/reel/Dhc-xXYBGlY/ |
 | 2026-12-27 | kidney1-trial | 18186437845446287 | https://www.instagram.com/reel/DhdBixqgc6u/ |
+| 2026-12-28 | medal1-trial | 18382458532215087 | https://www.instagram.com/reel/DhfG-miTcDf/ |
