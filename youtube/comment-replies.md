@@ -56,7 +56,9 @@ account's posts** (through the Meta API, same token it posts with). This guide c
 - Reply: `curl -s -X POST "https://graph.facebook.com/v23.0/<comment-id>/replies" --data-urlencode "message=..."`.
 - List comments with our replies: `/<media-id>/comments?fields=id,text,username,replies{username}` (curl `-g`
   because of the braces). Skip comments that already have a reply from our username.
-- Liking a comment is NOT possible through the API; the user does likes in the app if they want. Hiding a comment:
+- Liking (user wants it, 2026-12-28): possible since June 2026: `POST /<ig-user-id>/likes` with `comment_id=...` (either host version; DELETE unlikes;
+  not for private accounts). Needs the permission `instagram_manage_engagement`, which our tokens don't have yet ("Authorization Error", subcode 33).
+  Until then the user does likes in the app. Hiding a comment:
   `POST /<comment-id>?hide=true` (use only for clearly offensive comments).
 - When: once a day with the daily cycle for older posts, but see "First hours first" below.
 
