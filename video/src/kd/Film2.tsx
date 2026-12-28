@@ -25,7 +25,7 @@ const Bleed: React.FC<{ t: number; x: number; y: number; k: number }> = ({ x, y,
 const GREY = { filter: "grayscale(1) contrast(1.5) brightness(1.15)" };
 
 const Stake: React.FC<P> = ({ t }) => { const c = w("stake", 7); return <>
-  <Panel t={t} at={0} x={34} y={330} w={1012} h={820} r={-1} full={c} color><Yard t={t} cam={drift(t, 0, C(540, 900, 1.35, -2), C(540, 880, 1.6, 1))}><g style={GREY}><Actor {...me} t={t} x={560} pose="slump" emo={[[0, "worried"], [1.2, "cry"]]} tears /></g><Bleed t={t} x={520} y={1050} k={0.7 + 0.4 * easeOut(t, 0, 2)} /></Yard></Panel>
+  <Panel t={t} at={0} x={34} y={330} w={1012} h={820} r={-1} full={c} color><Yard t={t} cam={drift(t, 0, C(540, 900, 1.35, -2), C(540, lerp(870, 800, easeOut(t, c - 0.1, c + 0.25)), 1.45, 1))}><g style={GREY}><Actor {...me} t={t} x={560} pose="slump" emo={[[0, "worried"], [1.2, "cry"]]} tears /></g><Bleed t={t} x={520} y={1050} k={0.7 + 0.4 * easeOut(t, 0, 2)} /></Yard></Panel>
   <Panel t={t} at={c} x={34} y={1180} w={1012} h={560} r={1} from={[1, 0]}><Yard t={t} cam={drift(t, c, C(540, 640, 1.6), C(540, 620, 1.8))}><Actor {...hale} t={t} x={300} pose="reachOut" emo="happy" face={0.4} /><Actor {...brett} t={t} x={700} pose="thumbToSelf" emo="smug" face={-0.3} /></Yard></Panel>
   <Tag t={t} at={0} x={70} y={1000} text="YOU" bg="#FFF" c={INK} /><Tag t={t} at={c + 0.15} x={640} y={1640} text="THE LIAR" bg={RED} /></>; };
 const Both: React.FC<P> = ({ t, a }) => <>
@@ -51,30 +51,30 @@ const Ivy: React.FC<P> = ({ t, a }) => { const c = w("ivy", 5); return <>
   <Panel t={t} at={c} x={34} y={1180} w={1012} h={560} r={-1} from={[1, 0]}><Yard t={t} cam={drift(t, c, C(550, 800, 1.3), C(550, 790, 1.45))}><Actor {...me} t={t} x={350} pose="slump" emo="worried" face={0.35} /><Actor {...ivy} t={t} x={730} pose="reachOut" emo="love" face={-0.4} /></Yard></Panel></>; };
 const Keys: React.FC<P> = ({ t, a }) => { const c = w("keys", 1), d = w("keys", 5); return <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={820} r={-1} full={c + 0.7} over={<S><Focus t={t} x={490} y={760} r={820} /></S>}><Yard t={t} cam={drift(t, a, C(470, 830, 1.35, -3), C(480, 800, 1.65, 1))}><Actor {...hale} t={t} x={400} pose="pointAt" emo="furious" face={0.4} {...say(t, "DAD")} /></Yard></Panel>
-  <Panel t={t} at={c + 0.7} x={34} y={1180} w={1012} h={560} r={1} from={[1, 0]} color><Stage cam={drift(t, c, C(540, 1130, 0.95), C(540, 1120, 1.02))}><Lot t={t}><Plane><Truck x={330} y={1180} s={0.62} /><g style={GREY}><Actor {...brett} t={t} x={850} pose="slump" emo="scared" face={-0.3} /></g></Plane></Lot></Stage></Panel>
+  <Panel t={t} at={c + 0.7} x={34} y={1180} w={1012} h={560} r={1} from={[1, 0]} color><Stage cam={drift(t, c, C(540, 915, 0.93), C(540, 908, 0.96))}><Lot t={t}><Plane><Truck x={330} y={1180} s={0.62} /><g style={GREY}><Actor {...brett} t={t} x={850} pose="slump" emo="scared" face={-0.3} /></g></Plane></Lot></Stage></Panel>
   <Tag t={t} at={d - 0.5} x={90} y={1640} text="- $500,000" bg={RED} size={76} /></>; };
 const Fall: React.FC<P> = ({ t, a }) => { const c = w("fall", 2) - 0.1, d = w("fall", 5); const k = ease(t, d - 0.1, d + 0.5); return <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={560} r={1} full={c}><Yard t={t} cam={drift(t, a, C(550, 760, 1.4), C(550, 750, 1.5))}><Actor {...ivy} t={t} x={740} pose="cheer" emo="happy" face={-0.3} /><Actor {...me} t={t} x={360} pose="fists" emo="happy" face={0.35} /></Yard></Panel>
-  <Panel t={t} at={c} x={34} y={920} w={1012} h={820} r={-1.4} from={[0, 1]} color><Yard t={t} cam={drift(t, c, C(540, 980, 1.25, 4), C(540, 1040, 1.4, -7))}><g transform={`rotate(${k * 24} 540 1500) translate(0 ${k * 130})`}><g style={GREY}><Actor {...me} t={t} x={540} pose={{ lean: 16, crouch: 60 + 60 * k, sh: 14, head: 14, feet: [-120, 96], R: { x: 30, y: 300, h: 100, s: "chest" } } as any} emo={[[0, "worried"], [d, "scared"]]} face={0.2} /></g></g></Yard></Panel></>; };
+  <Panel t={t} at={c} x={34} y={920} w={1012} h={820} r={-1.4} from={[0, 1]} color><Yard t={t} cam={drift(t, c, C(540, 980, 1.25, 4), C(540, 1040, 1.4, -7))}><g transform={`rotate(${k * 24} 540 1500) translate(${-k * 230} ${k * 60})`}><g style={GREY}><Actor {...me} t={t} x={540} pose={{ lean: 16, crouch: 60 + 60 * k, sh: 14, head: 14, feet: [-120, 96], R: { x: 30, y: 300, h: 100, s: "chest" } } as any} emo={[[0, "worried"], [d, "scared"]]} face={0.2} /></g></g></Yard></Panel></>; };
 const Doc: React.FC<P> = ({ t, a }) => { const c = f("doc", 0.5); return <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={820} r={-1} full={c}><Stage cam={drift(t, a, C(600, 700, 1.6, 1), C(600, 680, 1.8))}><Ward t={t} showBed={false} behind={<Actor who="DOCTOR" t={t} x={600} pose="holdPhone" emo="worried" face={-0.2} light={WARD_LIGHT} {...say(t, "DOCTOR")} />} /></Stage></Panel>
-  <Panel t={t} at={c} x={34} y={1180} w={lerp(1012, 490, easeOut(t, c + 0.6, c + 0.85))} h={560} r={1} from={[-1, 0]}><Stage cam={drift(t, c, C(430, 760, 1.8), C(430, 760, 2.0))}><Ward t={t} patient={<InBed t={t} emo="scared" />} /></Stage></Panel>
-  <Panel t={t} at={c + 0.64} x={556} y={1180} w={490} h={560} r={-1} from={[1, 0]}><Stage cam={drift(t, c, C(540, 760, 2), C(540, 750, 2.2))}><Corridor t={t}><Actor {...ivy} t={t} x={540} pose="wipeTears" emo="cry" tears /></Corridor></Stage></Panel>
+  <Panel t={t} at={c} x={34} y={1180} w={lerp(1012, 490, easeOut(t, c + 0.6, c + 0.85))} h={560} r={1} from={[-1, 0]}><Stage cam={drift(t, c, C(430, 890, 1.6), C(430, 885, 1.75))}><Ward t={t} patient={<InBed t={t} emo="scared" />} /></Stage></Panel>
+  <Panel t={t} at={c + 0.64} x={556} y={1180} w={490} h={560} r={-1} from={[1, 0]}><Stage cam={drift(t, c, C(540, 850, 1.75), C(540, 845, 1.9))}><Corridor t={t}><Actor {...ivy} t={t} x={540} pose="wipeTears" emo="cry" tears /></Corridor></Stage></Panel>
   <Tag t={t} at={w("doc", 10)} x={250} y={1050} text="UNTIL MIDNIGHT" bg={RED} size={70} /></>; };
 const Match: React.FC<P> = ({ t, a }) => { const c = w("match", 7) - 0.1, d = w("match", 8); return <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={tall(t, d - 0.1)} r={-0.8} color full={d - 0.1}><FlatlineInsert t={t} from={e("match") + 9} /></Panel>
-  <Tag t={t} at={c} x={260} y={860} text="ONLY 1 MATCH" bg="#FFF" c={INK} size={76} />
+  <Tag t={t} at={c} x={260} y={640} text="ONLY 1 MATCH" bg="#FFF" c={INK} size={76} />
   <Panel t={t} at={d - 0.1} x={34} y={1080} w={1012} h={660} r={1} from={[1, 0]} over={<S><Focus t={t} x={490} y={620} r={800} /></S>}><Stage cam={drift(t, d, C(560, 720, 1.2), C(560, 640, 1.8, 2))}><Corridor t={t}><Actor {...brett} t={t} x={560} pose="handsOnHips" emo="smug" /></Corridor></Stage></Panel>
   <Tag t={t} at={w("match", 12) + 0.1} x={680} y={1640} text="BRETT" bg={RED} size={64} /></>; };
 const Deal: React.FC<P> = ({ t, a }) => { const c = w("deal", 5), d = w("deal", 9); return <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={880} r={-1} full={c}><Stage cam={drift(t, a, C(600, 650, 1.6, 2), C(600, 620, 2.0))}><Ward t={t} showBed={false} behind={<Actor who="BRETT" t={t} x={600} pose={[[0, "crossArms"], [c, "thumbToSelf"]]} emo="smug" face={-0.2} light={WARD_LIGHT} {...say(t, "BRETT")} />} /></Stage></Panel>
-  <Panel t={t} at={c} x={34} y={1240} w={lerp(1012, 490, easeOut(t, d - 0.04, d + 0.2))} h={500} r={1} from={[-1, 0]}><Stage cam={drift(t, c, C(430, 760, 1.9), C(430, 750, 2.1))}><Ward t={t} patient={<InBed t={t} emo={[[0, "scared"], [d, "angry"]]} />} /></Stage></Panel>
-  <Panel t={t} at={d} x={556} y={1240} w={490} h={500} r={-1} from={[1, 0]}><Stage cam={drift(t, d, C(540, 760, 2), C(540, 750, 2.2))}><Corridor t={t}><Actor {...ivy} t={t} x={540} pose="handsClasped" emo="love" tears /></Corridor></Stage></Panel>
+  <Panel t={t} at={c} x={34} y={1240} w={lerp(1012, 490, easeOut(t, d - 0.04, d + 0.2))} h={500} r={1} from={[-1, 0]}><Stage cam={drift(t, c, C(430, 880, 1.7), C(430, 875, 1.85))}><Ward t={t} patient={<InBed t={t} emo={[[0, "scared"], [d, "angry"]]} />} /></Stage></Panel>
+  <Panel t={t} at={d} x={556} y={1240} w={490} h={500} r={-1} from={[1, 0]}><Stage cam={drift(t, d, C(540, 850, 1.75), C(540, 845, 1.9))}><Corridor t={t}><Actor {...ivy} t={t} x={540} pose="handsClasped" emo="love" tears /></Corridor></Stage></Panel>
   <Tag t={t} at={w("deal", 10)} x={300} y={1100} text="+ $500,000" bg={RED} size={80} /></>; };
 const Vote: React.FC<P> = ({ t, a }) => { const b = f("vote", 0.42); return <>
-  <Panel t={t} at={a} x={34} y={330} w={490} h={850} r={-1} from={[-1, 0]}><Stage cam={drift(t, a, C(560, 640, 1.5), C(560, 620, 1.7))}><Corridor t={t}><Actor {...brett} t={t} x={560} pose="slump" emo="scared" /></Corridor></Stage></Panel>
-  <Panel t={t} at={a + 0.12} x={556} y={330} w={490} h={850} r={1} from={[1, 0]}><Stage cam={drift(t, a, C(540, 760, 1.5), C(540, 740, 1.7))}><Corridor t={t}><Actor {...ivy} t={t} x={540} pose="wipeTears" emo="cry" tears /></Corridor></Stage></Panel>
-  <Panel t={t} at={a + 0.22} x={34} y={1210} w={1012} h={530} r={-0.6}><Stage cam={drift(t, a, C(430, 780, 1.4), C(430, 770, 1.6))}><Ward t={t} patient={<InBed t={t} emo={[[0, "determined"], [b, "cry"]]} tears={t > b} />} /></Stage></Panel>
+  <Panel t={t} at={a} x={34} y={330} w={490} h={850} r={-1} from={[-1, 0]}><Stage cam={drift(t, a, C(560, 500, 1.35), C(560, 490, 1.45))}><Corridor t={t}><Actor {...brett} t={t} x={560} pose="slump" emo="scared" /></Corridor></Stage></Panel>
+  <Panel t={t} at={a + 0.12} x={556} y={330} w={490} h={850} r={1} from={[1, 0]}><Stage cam={drift(t, a, C(540, 620, 1.35), C(540, 610, 1.45))}><Corridor t={t}><Actor {...ivy} t={t} x={540} pose="wipeTears" emo="cry" tears /></Corridor></Stage></Panel>
+  <Panel t={t} at={a + 0.22} x={34} y={1210} w={1012} h={530} r={-0.6}><Stage cam={drift(t, a, C(430, 900, 1.35), C(430, 890, 1.5))}><Ward t={t} patient={<InBed t={t} emo={[[0, "determined"], [b, "cry"]]} tears={t > b} />} /></Stage></Panel>
   <FX.VoteCards t={t} at={s("vote") + 0.1} a={["EXPOSE HIM", "lose the kidney"]} b={["LIE TO IVY", "and live"]} />
   <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 3" /></AbsoluteFill></>; };
 
@@ -87,7 +87,7 @@ export const Film: React.FC = () => {
       <Audio src={staticFile("kidney2/mix.wav")} />
       <AbsoluteFill style={{ backgroundImage: "radial-gradient(circle, #D5D5DE 22%, transparent 26%)", backgroundSize: "22px 22px" }} />
       <AbsoluteFill style={{ transform: `translate(${Math.sin(t * 90) * slam}px, ${Math.cos(t * 77) * slam}px) scale(${1 + ease(t, a, b) * 0.025})` }}><Page t={t} a={a} b={b} /></AbsoluteFill>
-      {t < pre("both") - 0.05 && <FX.HookTitle t={t} l1="I GAVE HIM MY KIDNEY" l2="HE STOLE THE CREDIT" until={pre("both") - 0.3} y={300} c="#FF3048" />}
+      {t < pre("both") - 0.05 && <FX.HookTitle t={t} l1="I GAVE HIM MY KIDNEY" l2="HE STOLE THE CREDIT" until={w("stake", 7) - 0.1} y={300} c="#FF3048" />}
       {t >= pre("rip") && t < pre("heal") && <div style={{ position: "absolute", left: 60, top: 226, fontFamily: FX.font, fontWeight: 900, fontSize: 46, color: "#FFF", background: INK, padding: "8px 22px", transform: "rotate(-2deg)" }}>PART 2</div>}
       <FX.Captions t={t} lines={L} colors={{ NARRATOR: "#FF4B60", YOU: "#FF4B60", IVY: "#FF4B60", DAD: "#FF4B60", BRETT: "#FF4B60", DOCTOR: "#FF4B60" }} />
     </AbsoluteFill>
