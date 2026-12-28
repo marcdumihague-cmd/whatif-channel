@@ -72,3 +72,8 @@ Post with `scripts/ghost-trial.sh <n> "A = ..." "B = ..."`, in the background (t
 - [ ] Day 3 (12-30): lift, auction, party (standalones, no option comments)
 - [ ] kidney1 on the profile (later, after today's trials)
 - [ ] kidney1 Part 2: make it; the user sees it before it is posted
+
+## 13:24 UTC, 2026-12-28 (followers 10,188)
+- kidney1 24 h: 407,477 views, reach 226,611, 4.3% likes/reach, 1,788 comments, 1,031 shares, 2,485 saves, 28.5 s watched. Vote (one per person): both 714, A (lift your shirt) 300, B (rip off the bandage) 134. **CORRECTION: earlier notes and chat messages had A and B swapped.** Part 2 does both.
+- medal1 4.6 h: 9,458 / 5,807 / 2.4% / 95 comments / 22.9 s. quiz1 3.6 h: 2,101 / 1,510 / 0.8% / 41 / 16.9 s. deal1 2.5 h: 2,665 / 1,832 / 2.3% / 43 / 20.0 s. clock1 1.4 h: 1,576 / 1,064 / 1.0% / 3 / 13.7 s.
+- kidney1 on the profile: the API can't move a trial; the user has to tap "Share to profile" in the app (never re-upload the same file: playbook F). Check: GET /18186437845446287?fields=is_shared_to_feed
