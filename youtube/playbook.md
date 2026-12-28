@@ -28,6 +28,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Line 1 = the stake, under 2 s, ideally a dialogue line with conflict (our best opening: $100 Part 1). Never a
       narrator line explaining the premise: second 0 is the premise's best example happening; the text hook carries
       the rule (thoughts Short: ~40% left at 0:01 on TikTok).
+- [ ] Line 1 never sets the scene ("This morning...", "One day..."): it's the most shocking line, best shouted by a character (user, 2026-12-28).
 - [ ] No rule line after the hook: show a second example in action (the rule line cost ~40%, lies Short).
 - [ ] No promise line, no recap in the last third, fewest words on context.
 - [ ] Dialogue first; introduce every character the first time; dialogue lines 2-8 words.
@@ -104,6 +105,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 A part that isn't the best it can be doesn't get posted: it gets fixed, even if that means posting late or skipping
 a slot. GHOST lost about half its views with every rushed part (`research/ghost-decline-2026-12-08.md`).
 Quality gate, every video, before ANY post (trial or main):
+- [ ] Line 1 is the loudest and clearest line of the video, with no boom or music over it (`tts/mix.py` checks it and fails otherwise; user, 2026-12-28).
 - [ ] Lip-sync: `tts/visemes.py` was run, its score is about 0.5 or more, and mouth frames were looked at against the words (closed on m/b/p and in silence, open on vowels).
 - [ ] Script scored against the best video of its account (GHOST: Part 1) point by point: conflict or insult in
       line 1, the premise / secret on screen by ~5 s, the hook card's promise paid off in the first 10-15 s, a new
