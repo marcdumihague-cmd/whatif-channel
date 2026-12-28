@@ -23,6 +23,11 @@ below is the short version. Helper scripts: `scripts/saturation.sh` (how big exi
 `scripts/estimate-timeline.py`, `scripts/voice-chain.sh`, `scripts/grid.py` (contact-sheet grids),
 `scripts/hf-check.py` (no high-pitched sound), `scripts/render.sh` (resumable chunked render).
 
+**Message the user only when it matters (user rule, 2026-12-28, every chat):** no running updates on what's going on; give those only when the user
+asks. Write only when it is imperative that the user knows, or when it needs an action from them (a file to post, a yes/no, a login, something broken they must
+know about). Routine work (posting approved videos, comment rounds, numbers, checks, messages between chats) goes into the repo, not into chat. You may
+always ask the user for a video's retention graph when you need it.
+
 ## Production pipeline (working, proven on `episodes/test-scene`)
 
 Setup once per session: `./scripts/setup.sh` (Python 3.12 venv `.venv-qwen` with Qwen3-TTS and
