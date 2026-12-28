@@ -64,8 +64,8 @@ heart1 24 h verdict: views pass by far (216K), likes 3.3% are under the 5% rule.
 ## Trials: the user said yes on 2026-12-28 (08:46 UTC)
 "Yes post the trial reel. And later you can post the kidney video on the Instagram account."
 Post with `scripts/ghost-trial.sh <n> "A = ..." "B = ..."`, in the background (takes 2-3 min; if it is cut off, look at the account before trying again). About 1 h apart, 06:00-22:00 UTC. Tick here.
-- [x] medal1 08:48 UTC (18382458532215087)
-- [ ] quiz1 09:50 UTC: "A = tell her why I lost 💬" "B = take the blame 🤐"
+- [x] medal1 08:48 UTC (18382458532215087) | 1 h: 2,100 views, reach 1,380, 2.0%, 16.1 s watched of 45
+- [x] quiz1 09:50 UTC (18356711764286192): "A = tell her why I lost 💬" "B = take the blame 🤐"
 - [ ] deal1 10:55 UTC: "A = expose her mom 😤" "B = hide the receipt 🎻"
 - [ ] clock1 12:00 UTC: "A = smash his car 🚗💥" "B = get in with her 🫀"
 - [ ] Day 2 (12-29): scholar1 "A = show her my name 📄" "B = sign it in secret 🤐"; twin1 "A = expose his bet 💸" "B = lights off, take her hand 🤝"; dog1 "A = play the video 🎥" "B = protect her brother 🤫"; song1 "A = expose Cole 🎤" "B = show only Mia 💌"
