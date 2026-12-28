@@ -11,12 +11,36 @@ from pathlib import Path
 
 import numpy as np
 import soundfile as sf
+from scipy.ndimage import maximum_filter1d, uniform_filter1d
 
 ROOT = Path(__file__).resolve().parent.parent
 name = sys.argv[1]
 pub = ROOT / "video/public" / name
 voice, SR = sf.read(pub / "voice.wav", dtype="float32")
 L = json.loads((pub / "timeline.json").read_text())["lines"]
+def talk_db(v, l):  # how loud a line is, pauses not counted
+    a, b, k = int(l["start"] * SR), int(l["end"] * SR), SR // 20
+    fr = np.array([np.sqrt(np.mean(v[j:j + k] ** 2)) for j in range(a, max(a + 1, b - k), k)])
+    return 20 * np.log10(np.sqrt(np.mean(fr[fr > fr.max() * 0.1] ** 2)))
+
+
+def level_lines(v):  # every line equally loud, the FIRST line 4 dB louder than all the rest (user rule, 2026-12-28)
+    v = v.copy()
+    for i, l in enumerate(L):
+        a, b = int(l["start"] * SR), int(l["end"] * SR)
+        for _ in range(2):  # the limiter takes a little off, so level twice
+            v[a:b] = limit(v[a:b] * min(4, 10 ** (((-13 if i == 0 else -17) - talk_db(v, l)) / 20)), 0.9)
+    return v
+
+
+def limit(x, top):  # soft-edged peak limiter: loud without crackling
+    env_ = maximum_filter1d(np.abs(x), int(0.01 * SR))
+    return (x * uniform_filter1d(np.minimum(1, top / np.maximum(env_, 1e-6)), int(0.005 * SR))).astype(np.float32)
+
+
+if not name.endswith("full"):  # a long cut's voice.wav already holds the parts' mixed sound
+    voice = level_lines(voice)
+    sf.write(pub / "voice-level.wav", voice, SR)  # scripts/hf-check.py compares the mix with this
 n = len(voice)
 rng = np.random.default_rng(7)
 first = lambda scene: next(i for i, l in enumerate(L) if l["scene"] == scene)
@@ -910,9 +934,18 @@ level = 0.16 - 0.07 * speech  # louder, livelier bed (was 0.10 - 0.05 under the 
 for quiet in quiets:
     a, b = int(quiet[0] * SR), int(quiet[1] * SR)
     level[a:b] *= 0.35
+if not name.endswith("full"):  # nothing competes with the first line
+    k = int(L[0]["end"] * SR)
+    level[:k] *= 0.5; sfx[:k] *= 0.4
 mix = voice + music * level + sfx
 peak = np.max(np.abs(mix))
-mix = mix / peak * 0.95 if peak > 0.95 else mix
+mix = limit(mix * 1.6, 0.85)  # about -15 LUFS: other people's reels are that loud, ours were -20
+if not name.endswith("full"):  # self-check: nobody should have to strain to hear the first line
+    db = [talk_db(voice, l) for l in L]
+    k = int(L[0]["end"] * SR)
+    clear = 20 * np.log10(np.std(voice[:k]) / np.std(music[:k] * level[:k] + sfx[:k]))
+    print("first line %.1f dB, the others up to %.1f dB; %.1f dB above the music and effects" % (db[0], max(db[1:]), clear))
+    assert db[0] >= max(db[1:]) + 1.5 and clear >= 8, "the first line must be the loudest and clearest of the video"
 assert np.isfinite(mix).all()
 sf.write(pub / "mix.wav", mix.astype(np.float32), SR)
 print(f"mix.wav {n / SR:.1f}s, peak {peak:.2f}")
