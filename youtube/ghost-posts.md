@@ -96,3 +96,4 @@
 | 2026-12-27 | kidney1-trial | 18186437845446287 | https://www.instagram.com/reel/DhdBixqgc6u/ |
 | 2026-12-28 | medal1-trial | 18382458532215087 | https://www.instagram.com/reel/DhfG-miTcDf/ |
 | 2026-12-28 | quiz1-trial | 18356711764286192 | https://www.instagram.com/reel/DhfN9vjAqpa/ |
+| 2026-12-28 | deal1-trial | 17971332584979669 | https://www.instagram.com/reel/DhfVcVdyTqK/ |

@@ -23,7 +23,7 @@ Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; b
 - [x] Voices, lips, visemes, mix for all
 - [x] Looks built in `video/src/sf/kit.tsx`
 - [x] song1 finished (video/out/song1.mp4, checked)
-- [x] medal1 finished (video/out/medal1.mp4 + media branch, every half second and mouths checked)
+- [x] medal1 finished (video/out/medal1.mp4 + media branch, every half second and mouths checked) | 2 h: 5,341, 3,201, 2.3%, 20.7 s, 40 comments
 - [x] twin1 finished (video/out/twin1.mp4 + media branch, every half second and mouths checked)
 - [x] clock1 finished (video/out/clock1.mp4 + media branch, every half second and mouths checked)
 - [x] deal1 finished (video/out/deal1.mp4 + media branch, every half second and mouths checked)
@@ -64,9 +64,9 @@ heart1 24 h verdict: views pass by far (216K), likes 3.3% are under the 5% rule.
 ## Trials: the user said yes on 2026-12-28 (08:46 UTC)
 "Yes post the trial reel. And later you can post the kidney video on the Instagram account."
 Post with `scripts/ghost-trial.sh <n> "A = ..." "B = ..."`, in the background (takes 2-3 min; if it is cut off, look at the account before trying again). About 1 h apart, 06:00-22:00 UTC. Tick here.
-- [x] medal1 08:48 UTC (18382458532215087) | 1 h: 2,100 views, reach 1,380, 2.0%, 16.1 s watched of 45
-- [x] quiz1 09:50 UTC (18356711764286192): "A = tell her why I lost 💬" "B = take the blame 🤐"
-- [ ] deal1 10:55 UTC: "A = expose her mom 😤" "B = hide the receipt 🎻"
+- [x] medal1 08:48 UTC (18382458532215087) | 1 h: 2,100 views, reach 1,380, 2.0%, 16.1 s watched of 45 | 2 h: 5,341, 3,201, 2.3%, 20.7 s, 40 comments
+- [x] quiz1 09:50 UTC (18356711764286192): "A = tell her why I lost 💬" "B = take the blame 🤐" | 1 h: 1,868 views, reach 688, 1.3%, 14.7 s of 44
+- [x] deal1 10:55 UTC (17971332584979669): "A = expose her mom 😤" "B = hide the receipt 🎻"
 - [ ] clock1 12:00 UTC: "A = smash his car 🚗💥" "B = get in with her 🫀"
 - [ ] Day 2 (12-29): scholar1 "A = show her my name 📄" "B = sign it in secret 🤐"; twin1 "A = expose his bet 💸" "B = lights off, take her hand 🤝"; dog1 "A = play the video 🎥" "B = protect her brother 🤫"; song1 "A = expose Cole 🎤" "B = show only Mia 💌"
 - [ ] Day 3 (12-30): lift, auction, party (standalones, no option comments)
