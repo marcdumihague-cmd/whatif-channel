@@ -129,6 +129,16 @@ _t = np.concatenate([np.ones(SR), np.zeros(SR), np.ones(SR)]).astype(np.float32)
 assert abs(len(tighten(_t, 0.2)) / SR - 2.2) < 0.03
 
 
+def speak_at_once(audio: np.ndarray) -> np.ndarray:
+    """Cut the silence before the first word of the video: a viewer swipes in that gap (scholar1 opened with 0.8 s of it)."""
+    hop = SR // 100
+    loud = np.array([np.sqrt(np.mean(audio[i:i + hop] ** 2)) for i in range(0, len(audio), hop)])
+    return audio[max(0, int(np.argmax(loud > loud.max() * 0.03)) - 8) * hop:]  # keep 0.08 s so a soft first letter stays whole
+
+
+assert abs(len(speak_at_once(np.concatenate([np.zeros(SR), _t]))) / SR - 3.08) < 0.03
+
+
 def cached(line: dict) -> np.ndarray:
     key = hashlib.sha1(json.dumps([voice_of(line["who"]), line.get("say", line["text"]), line.get("lang"), line.get("take")]).encode()).hexdigest()[:12]
     path = cache / f"{key}.wav"
@@ -174,6 +184,8 @@ for i, line in enumerate(script["lines"]):
     audio = faster(cached(line))
     if "max_pause" in script.get("pace", {}):
         audio = tighten(audio, script["pace"]["max_pause"])
+    if i == 0:
+        audio = speak_at_once(audio)
     chunks.append(audio)
     timeline.append({**line, "start": round(t, 3), "end": round(t + len(audio) / SR, 3)})
     t += len(audio) / SR

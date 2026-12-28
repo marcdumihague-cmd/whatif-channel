@@ -12,7 +12,7 @@ const pre = (id: string) => { const i = L.indexOf(li(id)); return i ? (L[i - 1].
 export const duration = e("vote") + 0.75;
 const Pn: React.FC<Omit<PersonProps, "lips"> & { say?: string }> = ({ say, ...p }) => { const t = p.t, on = say && L.some((l) => l.who === say && t >= l.start - 0.03 && t <= l.end + 0.03); return <Person {...p} lips={on ? lips : undefined} />; };
 type S = { t: number; a: number; b: number };
-const TITLE = 1.9;
+const TITLE = 2.65;
 const Phone: React.FC = () => <Vol c="#2F2A3A" d={rr(-34, -78, 68, 150, 16)} />;
 
 const ZA = f("paid", 0.52), ZB = f("paid", 0.82); // she believes him: a cut inside the first 3 s
