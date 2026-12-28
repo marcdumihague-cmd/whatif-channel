@@ -76,3 +76,5 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-27 | app1 vote comments | A 18113123579361618 sue him, B 18155245438543816 build a better one (media 18121567421617111). |
 | 2026-12-27 | app1 stats @3 h 18 min | 1,742 views (level with crane1's 1,763 at 3 h; locker1 187) / 1,277 reach / 17.3 s of 40.1 s (43%) / 16 likes / 1 save / 1 share / 7 viewer comments (all answered). Vote: A 3 likes, B 2; the top comment "sue him and then build a better one" has 12 likes. 1 h check missed (session was down). |
 | 2026-12-27 | app1 stats @3 h 45 min | 1,757 views (+15 in 28 min: slowing) / 1,290 reach / 16 likes |
+| 2026-12-28 | texts1 | 18665194324042195 | https://www.instagram.com/reel/Dhfd2NhqdtC/ |
+| 2026-12-28 | texts1 vote comments | A 18065793341651827 expose him, B 18487313170140999 sign my name (media 18665194324042195). |
