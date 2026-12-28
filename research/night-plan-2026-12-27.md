@@ -78,3 +78,4 @@ Post with `scripts/ghost-trial.sh <n> "A = ..." "B = ..."`, in the background (t
 - medal1 4.6 h: 9,458 / 5,807 / 2.4% / 95 comments / 22.9 s. quiz1 3.6 h: 2,101 / 1,510 / 0.8% / 41 / 16.9 s. deal1 2.5 h: 2,665 / 1,832 / 2.3% / 43 / 20.0 s. clock1 1.4 h: 1,576 / 1,064 / 1.0% / 3 / 13.7 s.
 - kidney1 on the profile: the API can't move a trial; the user has to tap "Share to profile" in the app (never re-upload the same file: playbook F). Check: GET /18186437845446287?fields=is_shared_to_feed
 - 13:40 UTC: 67 comments answered since 13:24. deal1 2.7 h: 2,768 / 1,832 / 2.4% / 53. clock1 1.6 h: 1,600 / 1,189 / 0.9% / 4. kidney2 (Part 2) finished; the user watches it first.
+- 15:00 UTC: 43 comments answered. kidney1 25.6 h: 415,073 / 229,587 / 4.3% / 1,845. medal1 6.2 h: 11,642 / 6,874 / 2.7% / 131 / 23.3 s (still growing). deal1 4 h: 3,153 / 2,146 / 2.5% / 75. quiz1 5.2 h: 2,131. clock1 3 h: 1,617.

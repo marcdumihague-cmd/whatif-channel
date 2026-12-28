@@ -7,6 +7,8 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import timeline from "../../public/own5/timeline.json";
 import lips from "../../public/own5/lips.json";
+import timelineYT from "../../public/own5yt/timeline.json";
+import lipsYT from "../../public/own5yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, font, extra, HOST, TEACHER, Look } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
@@ -16,9 +18,14 @@ import { ME, ELLA, DAD } from "../ow/Short";
 import { pale, GUARD } from "../o3/Short";
 import { Court, Gallery } from "../g5/Short";
 
-const TL = timeline as Timeline;
-const { S, F, say } = lines(TL, lips);
-export const DURATION = TL.duration;
+const TL = timeline as Timeline, TLY = timelineYT as Timeline;
+const IG = lines(TL, lips), YTL = lines(TLY, lipsYT);
+// shortcut: module-level cut switch (YT = the TikTok/YouTube cut, no vote card), set by each export before it renders; fine while each render shows one composition
+let YT = false;
+const cur = () => (YT ? YTL : IG);
+const S = (i: number) => cur().S(i), F = (i: number, k: number) => cur().F(i, k);
+const say = (t: number, who: string) => cur().say(t, who);
+export const DURATION = TL.duration, DURATION_YT = TLY.duration;
 
 export const JUDGE: Look = { ...TEACHER, top: "#15161F", outfit: "blouse", under: "#F2F4F8", hairStyle: "bob", hair: "#3A2A24", glasses: true };
 export const UNCLE: Look = { ...HOST, skin: "#E2B08F", hair: "#B8BCC6", hairStyle: "slick", top: "#24242C", under: "#8E1F2A", tall: 1.14, glasses: true };
@@ -91,7 +98,8 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={700 + 260 * w} y={985} look={ME} mood="determined" t={t} p={w < 1 ? pose(walk(t), { turn: 0.4 }) : pose("stand", { turn: 0.4 })} seed={1} />
         </Court>
       </VFrame>
-      <div style={{ position: "absolute", left: 70, right: 70, top: 380, borderRadius: 40, background: "#FFFFFF", border: "10px solid #0B0E1A", transform: `scale(${Math.min(1, ease(t, S(3), S(3) + 0.3))}) rotate(-2deg)`, fontFamily: font, fontWeight: 900, padding: "24px 30px" }}>
+      {YT && <BigWord t={t} at={S(3) + 0.2} text="DNA TEST" c="#6BFFA6" top={420} size={150} />}
+      {!YT && <div style={{ position: "absolute", left: 70, right: 70, top: 380, borderRadius: 40, background: "#FFFFFF", border: "10px solid #0B0E1A", transform: `scale(${Math.min(1, ease(t, S(3), S(3) + 0.3))}) rotate(-2deg)`, fontFamily: font, fontWeight: 900, padding: "24px 30px" }}>
         <div style={{ fontSize: 38, color: "#6B7390" }}>YOUR VOTE · PART 4</div>
         {([["A  FIGHT HIM IN COURT", 190, "#6BFFA6"], ["B  ASK HER DAD", 9, "#9FD3F0"]] as const).map(([l, n, c]) => (
           <div key={l} style={{ marginTop: 16 }}>
@@ -100,7 +108,7 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
           </div>
         ))}
         <div style={{ marginTop: 18, fontSize: 40, color: "#C8343F" }}>+ "DNA TEST" · 52 COMMENTS</div>
-      </div>
+      </div>}
     </AbsoluteFill>
   );
 };
@@ -265,9 +273,10 @@ const back = () => F(7, 0.65);
 const worth = (t: number) => (t < back() ? 0 : 2400000000 * ease(t, back(), back() + 1.4));
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, court: CourtShot, result: Result, twist: Twist, end: End };
 const Main: React.FC = () => (
-  <VShell titles={{ recap: "PREVIOUSLY", court: "COURT", twist: "THEN" }} timeline={TL} name="own5" shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD", JUDGE: "#E9D9A8", UNCLE: "#FF6B6B" }} bg="#2A1E14"
+  <VShell titles={{ recap: "PREVIOUSLY", court: "COURT", twist: "THEN" }} timeline={YT ? TLY : TL} name={YT ? "own5yt" : "own5"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD", JUDGE: "#E9D9A8", UNCLE: "#FF6B6B" }} bg="#2A1E14"
     hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={Math.round(worth(t))} moving={t >= back() && t < back() + 1.4} c={t < back() ? "#FF6B6B" : "#6BFFA6"} />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
-export const Short: React.FC = () => { HOOK = ["THE DNA TEST IS IN", "$2.4 BILLION ON IT"]; return <Main />; };
-export const ShortFollow: React.FC = () => { HOOK = ["YOU VOTED: DNA TEST", "HERE'S THE RESULT"]; return <Main />; };
+export const ShortYT: React.FC = () => { YT = true; HOOK = ["THE DNA TEST IS IN", "$2.4 BILLION ON IT"]; return <Main />; };
+export const Short: React.FC = () => { YT = false; HOOK = ["THE DNA TEST IS IN", "$2.4 BILLION ON IT"]; return <Main />; };
+export const ShortFollow: React.FC = () => { YT = false; HOOK = ["YOU VOTED: DNA TEST", "HERE'S THE RESULT"]; return <Main />; };
