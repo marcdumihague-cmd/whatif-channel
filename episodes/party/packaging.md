@@ -20,3 +20,4 @@ Caption: `caption.txt` (caption.py READY, 3 hashtags). Window 10:00-21:00 UTC.
 - Captions, cuts and sounds sit on the real words (`tts/wordtimes.py`).
 - eyes: 27.1 cuts/min, median shot 1.97 s.
 - Cold-stranger test: a girl alone at a set table, "200 invited. Nobody came." on frame 1; no other video needed.
+- 2026-12-28: new sound (first line loudest, -14.8 LUFS; replaces the loudness and hf-check numbers above), captions of lift and party in a dark box. User approved the ghost trials (told by session 2), planned for 2026-12-30; lockedin itself waits for the user.

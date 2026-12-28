@@ -23,3 +23,4 @@ with this framing. No vidIQ (user rule), so no search-volume number.
 - Fact: 50,000 $20 bills at about 1 gram each (U.S. Bureau of Engraving and Printing) = 110 lb.
 - Cold-stranger test: the danger, the bag and the choice are in the first 2.5 s; no other video needed.
 - Rewritten before voicing: version 1 (boyfriend claims he saved her) was too close to misterwhatif's `fire1`.
+- 2026-12-28: new sound (first line loudest, -14.8 LUFS; replaces the loudness and hf-check numbers above), captions of lift and party in a dark box. User approved the ghost trials (told by session 2), planned for 2026-12-30; lockedin itself waits for the user.
