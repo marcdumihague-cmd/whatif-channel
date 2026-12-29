@@ -1,0 +1,94 @@
+{
+ "duration": 45.89,
+ "estimated": true,
+ "lines": [
+  {
+   "id": "get",
+   "scene": "porch",
+   "who": "MOM",
+   "text": "You almost killed my son! Get away from my daughter!",
+   "start": 0.0,
+   "end": 3.77
+  },
+  {
+   "id": "year",
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "You just did a year in jail for that crash. But you weren't driving.",
+   "start": 3.93,
+   "end": 9.1
+  },
+  {
+   "id": "dean",
+   "scene": "car",
+   "who": "NARRATOR",
+   "text": "Her brother was.",
+   "start": 9.34,
+   "end": 10.66
+  },
+  {
+   "id": "beg",
+   "scene": "car",
+   "who": "DEAN",
+   "text": "I'm 18, they'll give me 10 years! You're only 16. Please, man!",
+   "start": 10.82,
+   "end": 15.29
+  },
+  {
+   "id": "seat",
+   "scene": "car",
+   "who": "NARRATOR",
+   "text": "So you moved into the driver's seat.",
+   "start": 15.45,
+   "end": 18.17
+  },
+  {
+   "id": "party",
+   "scene": "cell",
+   "who": "NARRATOR",
+   "text": "He got a hero's party. You got a cell.",
+   "start": 18.41,
+   "end": 21.83
+  },
+  {
+   "id": "wrote",
+   "scene": "porch",
+   "who": "LIA",
+   "text": "I wrote to you every week. Why didn't you ever answer?",
+   "start": 22.07,
+   "end": 26.19
+  },
+  {
+   "id": "burn",
+   "scene": "burn",
+   "who": "NARRATOR",
+   "text": "You did. 52 letters. Dean burned every single one.",
+   "start": 26.43,
+   "end": 29.85
+  },
+  {
+   "id": "who",
+   "scene": "porch",
+   "who": "DEAN",
+   "text": "Go on, tell her. Who's gonna believe a criminal?",
+   "start": 30.09,
+   "end": 33.51
+  },
+  {
+   "id": "phone",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "Then your old phone turns on. It filmed everything that night.",
+   "start": 33.75,
+   "end": 37.86
+  },
+  {
+   "id": "vote",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "Show her, and send her brother to prison? Or keep it, and he does everything you say? A or B?",
+   "start": 38.02,
+   "end": 45.29
+  }
+ ]
+}
