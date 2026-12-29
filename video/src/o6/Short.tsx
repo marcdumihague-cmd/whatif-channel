@@ -169,7 +169,7 @@ const Proof: React.FC<ShotProps> = ({ t, t1 }) => {
         </VFrame>
         {t < F(8, 0.52) && (
           <div style={{ position: "absolute", left: 80, right: 80, top: 380, padding: "22px 30px", borderRadius: 30, background: "#FBF4E2", border: "8px solid #0B0E1A", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, S(8), S(8) + 0.3))}) rotate(2deg)` }}>
-            <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>PART 4 · LIVE TV</div>
+            <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>LIVE TV</div>
             <div style={{ fontSize: 64, color: "#0B0E1A", lineHeight: 1.15 }}>"He's a thief!"</div>
           </div>
         )}
@@ -282,7 +282,7 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, ask: Ask, proof: Proof, cuff: Cuff, bail: Bail, end: End };
 const Main: React.FC = () => (
   <VShell titles={{ recap: "PREVIOUSLY", proof: "THE PROOF", bail: "THEN" }} timeline={TL} name="own6" shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD", JUDGE: "#E9D9A8", UNCLE: "#FF6B6B" }} bg="#2A1E14"
-    hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={2400000000} moving={false} c="#6BFFA6" />} />
+    hud={(t) => <TopCounter t={t} label="WHAT I OWN" value={2400000000} moving={false} c="#6BFFA6" />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
 export const Short: React.FC = () => { HOOK = ["HER DAD PAID HIM", "TO STEAL MY $2.4B"]; return <Main />; };

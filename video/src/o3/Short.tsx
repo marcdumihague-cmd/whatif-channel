@@ -177,7 +177,7 @@ const Strut: React.FC<ShotProps> = ({ t, t1 }) => {
       </VFrame>
       {t < S(6) && <Label t={t} at={S(5) + 0.6} y={1250} text="MONDAY · HIS FIRST DAY AS 'FAMILY'" bg="#FFE14A" />}
       {t >= S(6) && t < S(7) && <BigWord t={t} at={F(6, 0.6)} text="UNTOUCHABLE" c="#FFE14A" top={430} size={120} />}
-      {t >= S(7) && <BigWord t={t} at={S(7) + 1.2} text="HIS OFFICE?" c="#FFFFFF" top={1330} size={140} />}
+      {t >= S(7) && <BigWord t={t} at={S(7) + 1.2} text="HIS OFFICE?" c="#FFFFFF" top={1130} size={120} />}
     </AbsoluteFill>
   );
 };
@@ -208,7 +208,7 @@ const Meeting: React.FC<ShotProps> = ({ t, t1 }) => {
       {t >= S(9) && t < S(10) && <BigWord t={t} at={F(9, 0.5)} text="FAMILY" c="#FFE14A" top={1330} size={160} />}
       {t >= S(10) && t < S(11) && (
         <div style={{ position: "absolute", left: 80, right: 80, top: 380, padding: "22px 30px", borderRadius: 30, background: "#FBF4E2", border: "8px solid #0B0E1A", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, S(10), S(10) + 0.3))}) rotate(2deg)` }}>
-          <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>PART 1 · HIS PORCH</div>
+          <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>HIS PORCH</div>
           <div style={{ fontSize: 56, color: "#0B0E1A", lineHeight: 1.15 }}>"Kid, you can't even afford her dinner."</div>
         </div>
       )}
@@ -295,7 +295,7 @@ const worth = (t: number) => 2400000000 * ease(t, 0.2, 1.6);
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, office: Strut, meeting: Meeting, payoff: Payoff, news: Night, end: End };
 const Main: React.FC = () => (
   <VShell titles={{ recap: "PREVIOUSLY", office: "MONDAY", news: "THAT NIGHT" }} timeline={YT ? TLY : TL} name={YT ? "own3yt" : "own3"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD" }} bg="#1E2236"
-    hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={Math.round(worth(t))} moving={t > 0.2 && t < 1.6} c="#6BFFA6" />} />
+    hud={(t) => <TopCounter t={t} label="WHAT I OWN" value={Math.round(worth(t))} moving={t > 0.2 && t < 1.6} c="#6BFFA6" />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
 export const ShortYT: React.FC = () => { YT = true; HOOK = ["I FIRED MY CRUSH'S DAD", "IN FRONT OF HER"]; return <Main />; };

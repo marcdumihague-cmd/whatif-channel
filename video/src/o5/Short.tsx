@@ -182,7 +182,7 @@ const Result: React.FC<ShotProps> = ({ t, t1 }) => {
         </VFrame>
         {t < F(9, 0.5) && (
           <div style={{ position: "absolute", left: 80, right: 80, top: 380, padding: "22px 30px", borderRadius: 30, background: "#FBF4E2", border: "8px solid #0B0E1A", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, S(9), S(9) + 0.3))}) rotate(2deg)` }}>
-            <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>PART 4 · BACKSTAGE</div>
+            <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>BACKSTAGE</div>
             <div style={{ fontSize: 60, color: "#0B0E1A", lineHeight: 1.15 }}>"That will is fake."</div>
           </div>
         )}
@@ -274,7 +274,7 @@ const worth = (t: number) => (t < back() ? 0 : 2400000000 * ease(t, back(), back
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, court: CourtShot, result: Result, twist: Twist, end: End };
 const Main: React.FC = () => (
   <VShell titles={{ recap: "PREVIOUSLY", court: "COURT", twist: "THEN" }} timeline={YT ? TLY : TL} name={YT ? "own5yt" : "own5"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD", JUDGE: "#E9D9A8", UNCLE: "#FF6B6B" }} bg="#2A1E14"
-    hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={Math.round(worth(t))} moving={t >= back() && t < back() + 1.4} c={t < back() ? "#FF6B6B" : "#6BFFA6"} />} />
+    hud={(t) => <TopCounter t={t} label="WHAT I OWN" value={Math.round(worth(t))} moving={t >= back() && t < back() + 1.4} c={t < back() ? "#FF6B6B" : "#6BFFA6"} />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
 export const ShortYT: React.FC = () => { YT = true; HOOK = ["THE DNA TEST IS IN", "$2.4 BILLION ON IT"]; return <Main />; };

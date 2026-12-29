@@ -43,7 +43,7 @@ const Chapter: React.FC<{ t: number; at: number; text: string }> = ({ t, at, tex
   return (
     <div style={{ position: "absolute", top: 44, left: 60, right: 460, textAlign: "center", fontFamily: font, fontWeight: 900, opacity: 1 - out, transform: `scale(${1.5 - 0.5 * k})` }}>
       <span style={{ display: "inline-block", padding: "6px 26px", borderRadius: 14, background: "#FFE14A", border: "6px solid #0B0E1A", fontSize: 46, color: "#0B0E1A", transform: "rotate(-3deg)" }}>{part}</span>
-      <div style={{ marginTop: 10, fontSize: 108, color: "#FFFFFF", WebkitTextStroke: "16px #0B0E1A", paintOrder: "stroke fill", letterSpacing: 4 }}>{name}</div>
+      <br /><div style={{ display: "inline-block", marginTop: -6, padding: "0 34px", borderRadius: 22, background: "rgba(11,14,26,0.93)", fontSize: 108, color: "#FFFFFF", WebkitTextStroke: "16px #0B0E1A", paintOrder: "stroke fill", letterSpacing: 4 }}>{name}</div>
     </div>
   );
 };

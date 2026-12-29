@@ -60,7 +60,7 @@ export const VShell: React.FC<{ timeline: Timeline; name: string; shots: Record<
   if (lc.on) return (
     <AbsoluteFill>
       <Shot t={t} t0={start(k)} t1={k + 1 < SH.length ? start(k + 1) : timeline.duration} />
-      {lc.pass === "over" && hud?.(t, SH[k].name)}
+      {lc.pass === "over" && hud?.(name.startsWith("own1") ? t : Math.max(t, 1.7), SH[k].name)} {/* later parts: no counting up again at a cut */}
       {lc.pass === "over" && !lc.quiet && sceneTitles(L, titles && Object.fromEntries(Object.entries(titles).filter(([, v]) => v !== "PREVIOUSLY")), t, 330, 90)}
     </AbsoluteFill>
   );

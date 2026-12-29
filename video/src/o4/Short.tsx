@@ -315,7 +315,7 @@ const Payoff: React.FC<ShotProps> = ({ t, t1 }) => {
       {t < S(10) && <BigWord t={t} at={F(9, 0.45)} text="FOR MONEY?" c="#FF6B6B" top={420} size={140} />}
       {t >= S(11) && t < F(11, 0.6) && (
         <div style={{ position: "absolute", left: 80, right: 80, top: 380, padding: "22px 30px", borderRadius: 30, background: "#FBF4E2", border: "8px solid #0B0E1A", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, S(11), S(11) + 0.3))}) rotate(2deg)` }}>
-          <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>PART 1 · HIS PORCH</div>
+          <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>HIS PORCH</div>
           <div style={{ fontSize: 56, color: "#0B0E1A", lineHeight: 1.15 }}>"Kid, you can't even afford her dinner."</div>
         </div>
       )}
@@ -367,7 +367,7 @@ const worth = (t: number) => (t >= F(14, 0.55) ? 0 : 2400000000 * ease(t, 0.2, 1
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, studio: Studio, clip: Clip, payoff: Payoff, twist: Twist, end: End };
 const Main: React.FC = () => (
   <VShell titles={{ recap: "PREVIOUSLY", studio: "LIVE", twist: "BACKSTAGE" }} timeline={YT ? TLY : TL} name={YT ? "own4yt" : "own4"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD", HOST: "#FF9FB0", UNCLE: "#FF6B6B" }} bg="#1E2236"
-    hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={Math.round(worth(t))} moving={(t > 0.2 && t < 1.6) || (t >= F(14, 0.55) && t < F(14, 0.55) + 0.6)} c={t >= F(14, 0.55) ? "#FF6B6B" : "#6BFFA6"} />} />
+    hud={(t) => <TopCounter t={t} label="WHAT I OWN" value={Math.round(worth(t))} moving={(t > 0.2 && t < 1.6) || (t >= F(14, 0.55) && t < F(14, 0.55) + 0.6)} c={t >= F(14, 0.55) ? "#FF6B6B" : "#6BFFA6"} />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
 export const ShortYT: React.FC = () => { YT = true; HOOK = ["I EXPOSED HER DAD", "ON LIVE TV"]; return <Main />; };
