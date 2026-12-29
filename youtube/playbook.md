@@ -157,6 +157,8 @@ tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach l
    above 30%, all 6 stayed under 6,000. Under 30% is needed, not enough: own5 had 20.1% and 36,285 views, kidney1 23.8% and
    453,307. Over 30% = the first 3 seconds are the problem: change the opening before anything else. Compare trials with trials:
    Reels to followers ran at 35-65%. The rate moves in the first hours (kidney2: 19.8% -> 28.5% in 35 min).
+   lockedin's normal posts don't follow it (2026-12-29, 15 Reels): the 8 stalled ones (under 500 views) had 20.8-39.3%, the 7 at 1,700-6,100 views 23.6-36%.
+   Small samples (119-312 reached on the stalled ones); use the 30% line for trials only.
 2. Map every drop on the curve to the line and the picture on screen at that second.
 3. Name the cause in one sentence, write it in `lessons.md`, and change the matching rule here.
 4. Re-run the outlier scan in the niche at least weekly; borrow one new working element per video.
