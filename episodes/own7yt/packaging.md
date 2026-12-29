@@ -1,6 +1,6 @@
 # Packaging: own7yt (TikTok/YouTube cut of own Part 7, no vote)
 Changed lines: the recap ("You're 16. You secretly own his company...") and the end ("Which one would you pick?"). **Hand over at 16:00 Spain time, 2026-12-30.**
-File: `video/out/own7yt.mp4`
+File: `video/out/own7yt.mp4`, 52.4 s, -14.9 LUFS, every half second checked 2026-12-29.
 
 ## TikTok
 ```
