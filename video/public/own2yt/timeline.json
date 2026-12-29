@@ -1,0 +1,100 @@
+{
+ "duration": 44.91,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "You?! The kid from my porch?!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.478
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Yep. The broke kid owns his company.",
+   "start": 2.658,
+   "end": 5.355
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Grandpa left you 2.4 billion dollars. Nobody knows. Not even Ella.",
+   "start": 5.655,
+   "end": 10.244
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Her dad was name number 1 on your layoff list.",
+   "start": 10.424,
+   "end": 13.13
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you save him. But first, you show him who you are.",
+   "start": 13.31,
+   "end": 16.74
+  },
+  {
+   "scene": "reveal",
+   "who": "YOU",
+   "text": "Sit down, sir. You're not fired.",
+   "start": 17.04,
+   "end": 19.334
+  },
+  {
+   "scene": "reveal",
+   "who": "NARRATOR",
+   "text": "His face goes white. Then he smiles. Way too wide.",
+   "start": 19.514,
+   "end": 23.374
+  },
+  {
+   "scene": "reveal",
+   "who": "DAD",
+   "text": "Anything you need. Son.",
+   "start": 23.554,
+   "end": 25.234
+  },
+  {
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "Next morning, Ella's at your door. Crying.",
+   "say": "Next morning, Ella is at your door. Crying.",
+   "start": 25.534,
+   "end": 29.005
+  },
+  {
+   "scene": "porch",
+   "who": "ELLA",
+   "text": "My dad says you're a billionaire. And I have to date you, or he loses his job.",
+   "start": 29.185,
+   "end": 33.994
+  },
+  {
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "He used your secret. On her.",
+   "hit": true,
+   "start": 34.174,
+   "end": 36.153
+  },
+  {
+   "scene": "porch",
+   "who": "ELLA",
+   "text": "Is it true? Did you buy my dad?",
+   "hit": true,
+   "start": 36.333,
+   "end": 38.446
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Tell her everything right now, or fire her dad for real, in front of her? Which one would you pick?",
+   "start": 38.746,
+   "end": 43.71
+  }
+ ]
+}

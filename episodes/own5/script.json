@@ -1,0 +1,105 @@
+{
+ "title": "My Crush's Dad Doesn't Know I Own His Company (Part 5)",
+ "series": "own",
+ "part": 5,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ELLA": "lily",
+  "DAD": "older",
+  "JUDGE": "woman2",
+  "UNCLE": "man"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "JUDGE",
+   "text": "The DNA results are in.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "If he's really your grandpa's son, you lose 2.4 billion dollars. Today."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own a company. Then this man said it's his."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys voted: fight him in court. With a DNA test."
+  },
+  {
+   "scene": "court",
+   "who": "UNCLE",
+   "text": "A test? Look at me, kid. I have his eyes. I have his name."
+  },
+  {
+   "scene": "court",
+   "who": "YOU",
+   "text": "Then you won't mind opening your mouth."
+  },
+  {
+   "scene": "court",
+   "who": "NARRATOR",
+   "text": "One swab. 3 days. And now the whole city is watching."
+  },
+  {
+   "scene": "result",
+   "who": "JUDGE",
+   "text": "Match with the late owner: zero percent.",
+   "hit": true
+  },
+  {
+   "scene": "result",
+   "who": "NARRATOR",
+   "text": "Zero. Not his son. Not even a cousin."
+  },
+  {
+   "scene": "result",
+   "who": "YOU",
+   "text": "You said the will was fake. Turns out, you are.",
+   "hit": true
+  },
+  {
+   "scene": "result",
+   "who": "NARRATOR",
+   "text": "The officers cuff him. In front of every camera in the city."
+  },
+  {
+   "scene": "twist",
+   "who": "UNCLE",
+   "text": "Wait! This wasn't my idea! Somebody paid me!",
+   "hit": true
+  },
+  {
+   "scene": "twist",
+   "who": "JUDGE",
+   "text": "Paid you? Who?"
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "He turns around. And points at the back row."
+  },
+  {
+   "scene": "twist",
+   "who": "ELLA",
+   "text": "Dad?",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: have her dad arrested, right now. B: get Ella out first."
+  }
+ ]
+}

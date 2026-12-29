@@ -1,0 +1,105 @@
+{
+ "title": "My Crush's Dad Doesn't Know I Own His Company (Part 6)",
+ "series": "own",
+ "part": 6,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ELLA": "lily",
+  "DAD": "older",
+  "JUDGE": "woman2",
+  "UNCLE": "man"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "Ella, don't listen to him! I never paid anyone!",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "He just paid a man to steal your 2.4 billion dollars. In front of his own daughter."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own his company. You guys voted: arrest him."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "But first, make him say it."
+  },
+  {
+   "scene": "ask",
+   "who": "YOU",
+   "text": "Is it true? Did you pay him?"
+  },
+  {
+   "scene": "ask",
+   "who": "DAD",
+   "text": "Prove it, kid. You can't prove anything."
+  },
+  {
+   "scene": "proof",
+   "who": "UNCLE",
+   "text": "I can. 50,000 dollars. From Rick Dawson.",
+   "hit": true
+  },
+  {
+   "scene": "proof",
+   "who": "NARRATOR",
+   "text": "His name. His bank. His signature."
+  },
+  {
+   "scene": "proof",
+   "who": "YOU",
+   "text": "You called me a thief on live TV. You're the thief.",
+   "hit": true
+  },
+  {
+   "scene": "proof",
+   "who": "ELLA",
+   "text": "You made me date him. So you could rob him?"
+  },
+  {
+   "scene": "proof",
+   "who": "DAD",
+   "text": "Ella, I did it for us!"
+  },
+  {
+   "scene": "cuff",
+   "who": "NARRATOR",
+   "text": "The officers cuff him. In front of his daughter. In front of every camera."
+  },
+  {
+   "scene": "bail",
+   "who": "JUDGE",
+   "text": "Bail is set at 1 million dollars.",
+   "hit": true
+  },
+  {
+   "scene": "bail",
+   "who": "ELLA",
+   "text": "I don't have a million dollars."
+  },
+  {
+   "scene": "bail",
+   "who": "NARRATOR",
+   "text": "But you do.",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: pay his bail, for Ella. B: let him stay in jail."
+  }
+ ]
+}

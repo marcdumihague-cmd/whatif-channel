@@ -1,0 +1,142 @@
+{
+ "duration": 58.997,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "Please! Not in front of my daughter!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.26
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Too late. You're firing him. In front of everyone.",
+   "start": 2.44,
+   "end": 5.575
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own his company.",
+   "start": 5.875,
+   "end": 8.857
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "He found out. Then told Ella to date you, or they lose the house.",
+   "start": 9.037,
+   "end": 12.521
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you fire him. For real.",
+   "start": 12.701,
+   "end": 14.737
+  },
+  {
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "Monday. He struts into the office like he owns it.",
+   "start": 15.037,
+   "end": 18.392
+  },
+  {
+   "scene": "office",
+   "who": "DAD",
+   "text": "My daughter's dating the owner. Nobody can touch me.",
+   "start": 18.572,
+   "end": 21.695
+  },
+  {
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "He even puts his name on the corner office.",
+   "start": 21.875,
+   "end": 24.072
+  },
+  {
+   "scene": "meeting",
+   "who": "NARRATOR",
+   "text": "So you call everyone in. 400 workers. And Ella.",
+   "start": 24.372,
+   "end": 27.867
+  },
+  {
+   "scene": "meeting",
+   "who": "DAD",
+   "text": "Son! Tell them who's family!",
+   "start": 28.047,
+   "end": 30.225
+  },
+  {
+   "scene": "meeting",
+   "who": "YOU",
+   "text": "You said I can't even afford her dinner.",
+   "hit": true,
+   "start": 30.405,
+   "end": 32.515
+  },
+  {
+   "scene": "meeting",
+   "who": "YOU",
+   "text": "I can. I just can't afford you. You're fired.",
+   "hit": true,
+   "start": 32.695,
+   "end": 36.047
+  },
+  {
+   "scene": "payoff",
+   "who": "NARRATOR",
+   "text": "Security takes his badge. His name comes off the door.",
+   "start": 36.347,
+   "end": 39.492
+  },
+  {
+   "scene": "payoff",
+   "who": "DAD",
+   "text": "Ella... tell him. Please.",
+   "start": 39.672,
+   "end": 41.496
+  },
+  {
+   "scene": "payoff",
+   "who": "ELLA",
+   "text": "You used me, Dad.",
+   "hit": true,
+   "start": 41.676,
+   "end": 43.86
+  },
+  {
+   "scene": "payoff",
+   "who": "NARRATOR",
+   "text": "He walks out with a box. Past 400 phones.",
+   "start": 44.04,
+   "end": 47.396
+  },
+  {
+   "scene": "news",
+   "who": "NARRATOR",
+   "text": "That night, he's on the news.",
+   "start": 47.696,
+   "end": 49.808
+  },
+  {
+   "scene": "news",
+   "who": "DAD",
+   "text": "That kid fired me. Ask him where his money really came from.",
+   "start": 49.988,
+   "end": 53.557
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Go on TV and tell your side, or find Ella first? Which one would you pick?",
+   "start": 53.857,
+   "end": 57.797
+  }
+ ]
+}

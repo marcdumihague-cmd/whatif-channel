@@ -1,0 +1,461 @@
+{
+ "duration": 239.73,
+ "estimated": true,
+ "lines": [
+  {
+   "scene": "env",
+   "who": "NARRATOR",
+   "text": "He made you pancakes every Sunday. He never once said he was rich.",
+   "start": 0.0,
+   "end": 4.82
+  },
+  {
+   "scene": "env",
+   "who": "NARRATOR",
+   "text": "And 1 sealed envelope. Open this when you want to fire everyone.",
+   "start": 5.0,
+   "end": 9.47
+  },
+  {
+   "scene": "vera",
+   "who": "NARRATOR",
+   "text": "This is Vera. 20 years as your grandpa's right hand.",
+   "start": 9.77,
+   "end": 13.54
+  },
+  {
+   "scene": "vera",
+   "who": "VERA",
+   "text": "Sign the layoff list, sir. 300 names. Today.",
+   "start": 13.72,
+   "end": 16.79
+  },
+  {
+   "scene": "save",
+   "who": "NARRATOR",
+   "text": "One signature, and they're all gone. You put the pen down.",
+   "start": 17.09,
+   "end": 21.2
+  },
+  {
+   "scene": "save",
+   "who": "VERA",
+   "text": "Sir? The list?",
+   "start": 21.38,
+   "end": 22.71
+  },
+  {
+   "scene": "save",
+   "who": "YOU",
+   "text": "Nobody gets fired today.",
+   "start": 22.89,
+   "end": 24.56
+  },
+  {
+   "scene": "save",
+   "who": "NARRATOR",
+   "text": "Then you turn the chair around.",
+   "start": 24.74,
+   "end": 27.11
+  },
+  {
+   "scene": "sold",
+   "who": "YOU",
+   "text": "No. I saved his job. And he sold you for it.",
+   "start": 27.41,
+   "end": 31.53
+  },
+  {
+   "scene": "sold",
+   "who": "ELLA",
+   "text": "Then he'll say it again at breakfast. And I'll be recording.",
+   "start": 31.71,
+   "end": 35.83
+  },
+  {
+   "scene": "date",
+   "who": "NARRATOR",
+   "text": "So you go on a fake date. With your real crush.",
+   "start": 36.13,
+   "end": 40.25
+  },
+  {
+   "scene": "date",
+   "who": "NARRATOR",
+   "text": "Her dad drives. Her dad picks the restaurant. Her dad pulls up a chair.",
+   "start": 40.43,
+   "end": 45.59
+  },
+  {
+   "scene": "date",
+   "who": "DAD",
+   "text": "3 lobsters! And a steak to go! My son is paying!",
+   "start": 45.77,
+   "end": 49.89
+  },
+  {
+   "scene": "date",
+   "who": "ELLA",
+   "text": "I am so, so sorry.",
+   "start": 50.07,
+   "end": 52.09
+  },
+  {
+   "scene": "date",
+   "who": "YOU",
+   "text": "It's fine. This is the best worst date of my life.",
+   "start": 52.27,
+   "end": 56.39
+  },
+  {
+   "scene": "bill",
+   "who": "NARRATOR",
+   "text": "The bill is 1,140 dollars. You pay it like it's gum.",
+   "start": 56.69,
+   "end": 60.81
+  },
+  {
+   "scene": "bill",
+   "who": "DAD",
+   "text": "Look at that. The kid can afford dinner.",
+   "start": 60.99,
+   "end": 64.06
+  },
+  {
+   "scene": "walk",
+   "who": "ELLA",
+   "text": "Was any of that real? For you?",
+   "start": 64.36,
+   "end": 67.08
+  },
+  {
+   "scene": "walk",
+   "who": "YOU",
+   "text": "All of it.",
+   "start": 67.26,
+   "end": 68.58
+  },
+  {
+   "scene": "walk",
+   "who": "NARRATOR",
+   "text": "2.4 billion dollars. And your hands are shaking.",
+   "start": 68.76,
+   "end": 71.83
+  },
+  {
+   "scene": "walk",
+   "who": "NARRATOR",
+   "text": "And on the porch, her phone records everything her dad says.",
+   "start": 72.01,
+   "end": 76.13
+  },
+  {
+   "scene": "booked",
+   "who": "VERA",
+   "text": "Go on the show, sir. Clear your name. I already booked it.",
+   "start": 76.43,
+   "end": 80.9
+  },
+  {
+   "scene": "storm",
+   "who": "NARRATOR",
+   "text": "By midnight, the whole internet picks a side. Your company loses 300 million dollars in 1 day.",
+   "start": 81.2,
+   "end": 87.42
+  },
+  {
+   "scene": "settle",
+   "who": "VERA",
+   "text": "Settle, sir. Quietly. Just give him what he wants.",
+   "start": 87.72,
+   "end": 91.14
+  },
+  {
+   "scene": "settle",
+   "who": "YOU",
+   "text": "No. He gets a DNA test.",
+   "start": 91.32,
+   "end": 93.69
+  },
+  {
+   "scene": "wait",
+   "who": "ELLA",
+   "text": "Don't pay it. I want him to look at me first.",
+   "start": 93.99,
+   "end": 98.11
+  },
+  {
+   "scene": "glass",
+   "who": "NARRATOR",
+   "text": "He called you a thief on live TV. Now he's begging. Through glass.",
+   "start": 98.41,
+   "end": 103.22
+  },
+  {
+   "scene": "three",
+   "who": "NARRATOR",
+   "text": "Only 3 people can move that money. You. The bank. And Vera.",
+   "start": 103.52,
+   "end": 107.99
+  },
+  {
+   "scene": "books",
+   "who": "ELLA",
+   "text": "Wait. We were losing our house. So where did my dad get 50,000 dollars?",
+   "start": 108.29,
+   "end": 113.46
+  },
+  {
+   "scene": "books",
+   "who": "NARRATOR",
+   "text": "You open the company books. All night. Page after page.",
+   "start": 113.64,
+   "end": 117.41
+  },
+  {
+   "scene": "books",
+   "who": "YOU",
+   "text": "50,000 dollars. From my account. The day before court.",
+   "start": 117.59,
+   "end": 121.01
+  },
+  {
+   "scene": "books",
+   "who": "ELLA",
+   "text": "And the TV show?",
+   "start": 121.19,
+   "end": 122.86
+  },
+  {
+   "scene": "books",
+   "who": "YOU",
+   "text": "Also us.",
+   "start": 123.04,
+   "end": 124.01
+  },
+  {
+   "scene": "sign",
+   "who": "NARRATOR",
+   "text": "Every attack came from inside your own building.",
+   "start": 124.31,
+   "end": 127.38
+  },
+  {
+   "scene": "sign",
+   "who": "YOU",
+   "text": "And every page has the same signature.",
+   "start": 127.56,
+   "end": 130.28
+  },
+  {
+   "scene": "sign",
+   "who": "NARRATOR",
+   "text": "The woman who handed you a list, with Ella's dad on top.",
+   "start": 130.46,
+   "end": 134.93
+  },
+  {
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "8 a.m. You run to the boardroom. She started without you.",
+   "start": 135.23,
+   "end": 139.35
+  },
+  {
+   "scene": "vote",
+   "who": "VERA",
+   "text": "All in favor of removing the child?",
+   "start": 139.53,
+   "end": 142.25
+  },
+  {
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Every single hand goes up.",
+   "start": 142.43,
+   "end": 144.45
+  },
+  {
+   "scene": "proof",
+   "who": "YOU",
+   "text": "She paid for the fake heir! I have the pages!",
+   "start": 144.75,
+   "end": 148.52
+  },
+  {
+   "scene": "proof",
+   "who": "VERA",
+   "text": "Screenshots. From a 16 year old. Those take 5 minutes to fake.",
+   "start": 148.7,
+   "end": 153.17
+  },
+  {
+   "scene": "proof",
+   "who": "NARRATOR",
+   "text": "The real books? Erased at 6 a.m. One more signature, and the company is hers.",
+   "start": 153.35,
+   "end": 158.87
+  },
+  {
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "Then the door opens. It's Ella's dad. Again.",
+   "start": 159.17,
+   "end": 162.24
+  },
+  {
+   "scene": "door",
+   "who": "VERA",
+   "text": "Security! That man is a criminal!",
+   "start": 162.42,
+   "end": 164.79
+  },
+  {
+   "scene": "door",
+   "who": "DAD",
+   "text": "I am. And she's the one who paid me.",
+   "start": 164.97,
+   "end": 168.39
+  },
+  {
+   "scene": "play",
+   "who": "NARRATOR",
+   "text": "He puts his phone on the table. And presses play.",
+   "start": 168.69,
+   "end": 172.46
+  },
+  {
+   "scene": "play",
+   "who": "VERA",
+   "text": "Put the kid on TV. Call him a thief. I'll pay for everything.",
+   "start": 172.64,
+   "end": 177.45
+  },
+  {
+   "scene": "prison",
+   "who": "VERA",
+   "text": "You idiot! You'll go to prison too!",
+   "start": 177.75,
+   "end": 180.47
+  },
+  {
+   "scene": "prison",
+   "who": "DAD",
+   "text": "I know. I have a daughter.",
+   "start": 180.65,
+   "end": 183.02
+  },
+  {
+   "scene": "hands",
+   "who": "NARRATOR",
+   "text": "One by one, the hands go down.",
+   "start": 183.32,
+   "end": 186.05
+  },
+  {
+   "scene": "list",
+   "who": "YOU",
+   "text": "Vera. I finally signed your list.",
+   "start": 186.35,
+   "end": 188.72
+  },
+  {
+   "scene": "list",
+   "who": "YOU",
+   "text": "It only has 1 name on it now.",
+   "start": 188.9,
+   "end": 191.97
+  },
+  {
+   "scene": "out",
+   "who": "NARRATOR",
+   "text": "Security walks her out. The other 300 keep their jobs.",
+   "start": 192.27,
+   "end": 196.03
+  },
+  {
+   "scene": "car",
+   "who": "NARRATOR",
+   "text": "Her dad doesn't run. He walks back to the police car by himself.",
+   "start": 196.33,
+   "end": 201.15
+  },
+  {
+   "scene": "car",
+   "who": "DAD",
+   "text": "Kid. Take her to dinner. Somewhere nice.",
+   "start": 201.33,
+   "end": 204.05
+  },
+  {
+   "scene": "car",
+   "who": "ELLA",
+   "text": "I'll visit you, Dad. Sundays.",
+   "start": 204.23,
+   "end": 206.25
+  },
+  {
+   "scene": "letter",
+   "who": "NARRATOR",
+   "text": "That night, you finally open grandpa's envelope.",
+   "start": 206.55,
+   "end": 209.27
+  },
+  {
+   "scene": "letter",
+   "who": "GRANDPA",
+   "text": "Everybody in that building wanted my company, kiddo. You just wanted my pancakes. That's why it's yours.",
+   "start": 209.45,
+   "end": 215.67
+  },
+  {
+   "scene": "dinner",
+   "who": "NARRATOR",
+   "text": "So you take her to dinner.",
+   "start": 215.97,
+   "end": 218.34
+  },
+  {
+   "scene": "dinner",
+   "who": "WAITRESS",
+   "text": "Um. Your card got declined.",
+   "start": 218.52,
+   "end": 220.54
+  },
+  {
+   "scene": "dinner",
+   "who": "NARRATOR",
+   "text": "The bank froze every account. For the investigation.",
+   "start": 220.72,
+   "end": 223.79
+  },
+  {
+   "scene": "dinner",
+   "who": "ELLA",
+   "text": "You own 2.4 billion dollars. And you can't even afford my dinner.",
+   "start": 223.97,
+   "end": 228.44
+  },
+  {
+   "scene": "dinner",
+   "who": "NARRATOR",
+   "text": "She pays. 23 dollars. Best dinner of your life.",
+   "start": 228.62,
+   "end": 232.04
+  },
+  {
+   "scene": "ask",
+   "who": "NARRATOR",
+   "text": "Would you forgive her dad? Tell me in the comments.",
+   "start": 232.34,
+   "end": 236.11
+  },
+  {
+   "scene": "next",
+   "who": "NARRATOR",
+   "text": "And the next story? It's right here.",
+   "start": 236.41,
+   "end": 239.13
+  }
+ ]
+}

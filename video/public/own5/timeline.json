@@ -1,0 +1,122 @@
+{
+ "duration": 55.465,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "JUDGE",
+   "text": "The DNA results are in.",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.371
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "If he's really your grandpa's son, you lose 2.4 billion dollars. Today.",
+   "start": 1.551,
+   "end": 7.302
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own a company. Then this man said it's his.",
+   "start": 7.602,
+   "end": 12.185
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys voted: fight him in court. With a DNA test.",
+   "start": 12.365,
+   "end": 16.582
+  },
+  {
+   "scene": "court",
+   "who": "UNCLE",
+   "text": "A test? Look at me, kid. I have his eyes. I have his name.",
+   "start": 16.882,
+   "end": 21.02
+  },
+  {
+   "scene": "court",
+   "who": "YOU",
+   "text": "Then you won't mind opening your mouth.",
+   "start": 21.2,
+   "end": 22.867
+  },
+  {
+   "scene": "court",
+   "who": "NARRATOR",
+   "text": "One swab. 3 days. And now the whole city is watching.",
+   "start": 23.047,
+   "end": 27.193
+  },
+  {
+   "scene": "result",
+   "who": "JUDGE",
+   "text": "Match with the late owner: zero percent.",
+   "hit": true,
+   "start": 27.493,
+   "end": 29.819
+  },
+  {
+   "scene": "result",
+   "who": "NARRATOR",
+   "text": "Zero. Not his son. Not even a cousin.",
+   "start": 29.999,
+   "end": 33.052
+  },
+  {
+   "scene": "result",
+   "who": "YOU",
+   "text": "You said the will was fake. Turns out, you are.",
+   "hit": true,
+   "start": 33.232,
+   "end": 36.352
+  },
+  {
+   "scene": "result",
+   "who": "NARRATOR",
+   "text": "The officers cuff him. In front of every camera in the city.",
+   "start": 36.532,
+   "end": 40.096
+  },
+  {
+   "scene": "twist",
+   "who": "UNCLE",
+   "text": "Wait! This wasn't my idea! Somebody paid me!",
+   "hit": true,
+   "start": 40.396,
+   "end": 43.383
+  },
+  {
+   "scene": "twist",
+   "who": "JUDGE",
+   "text": "Paid you? Who?",
+   "start": 43.563,
+   "end": 45.084
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "He turns around. And points at the back row.",
+   "start": 45.264,
+   "end": 48.103
+  },
+  {
+   "scene": "twist",
+   "who": "ELLA",
+   "text": "Dad?",
+   "hit": true,
+   "start": 48.283,
+   "end": 49.015
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: have her dad arrested, right now. B: get Ella out first.",
+   "start": 49.315,
+   "end": 54.265
+  }
+ ]
+}

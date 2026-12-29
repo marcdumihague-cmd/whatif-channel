@@ -382,7 +382,7 @@ const Mouth: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
 };
 
 const Moustache: React.FC<{ q: Pose }> = ({ q }) => {
-  const { D, m, e, X, T, L } = q, { yU, xx, op } = mouthGeo(q), c = T("#B4B2BE"), top = D.ny + q.dy * 1.1 + 9 - e.nw * 2, lift = op * 0.1, cy = (S: number) => yU(S) + 3;
+  const { D, m, e, X, T, L } = q, { yU, xx, op } = mouthGeo(q), c = T(D.hair === "#A9A8B4" ? "#B4B2BE" : D.hair), top = D.ny + q.dy * 1.1 + 9 - e.nw * 2, lift = op * 0.1, cy = (S: number) => yU(S) + 3;
   const lk = (S: number, i: number): P[] => { const f = i / 5, tx = S * (7 + f * (D.hw * max(0.8, m.w * e.mw) * 0.95 + 13)), end = lerp(yU(S * f * 0.7) + 8 - lift, cy(S) + 9, f); return [[X(S * (2 + f * 3), 17), top - 1 + f * 2], [X(S * (7 + f * 15), 15), top + 5 - f * 2], [X(tx * 0.92, 11 - f * 6), lerp(top, end, 0.62 - f * 0.12)], [X(tx + S * f * 4, 10 - f * 6), end - f * 2]]; };
   const base: P[] = [[X(0, 18), top - 1], [X(17, 14), top + 3], [X(D.hw * max(0.8, m.w * e.mw) * 0.85 + 9, 6), cy(1) + 1], [X(D.hw * 0.7, 10), yU(0.6) + 3], [X(0, 14), yU(0) + 2 - lift], [X(-D.hw * 0.7, 10), yU(-0.6) + 3], [X(-D.hw * max(0.8, m.w * e.mw) * 0.85 - 9, 6), cy(-1) + 1], [X(-17, 14), top + 3]];
   return <g>
