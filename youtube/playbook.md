@@ -161,8 +161,9 @@ tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach l
    Reels to followers ran at 35-65%. The rate moves in the first hours (kidney2: 19.8% -> 28.5% in 35 min).
    lockedin's normal posts don't follow it (2026-12-29, 15 Reels): the 8 stalled ones (under 500 views) had 20.8-39.3%, the 7 at 1,700-6,100 views 23.6-36%.
    Small samples (119-312 reached on the stalled ones); use the 30% line for trials only.
-   **Only seen on Ghost's trials:** on normal Reels of misterwhatif (14) and lockedin (15) the skip rate did not sort the views the same day (both in
-   `lessons.md`, 2026-12-29). Use 30% as a warning about the opening, not as a forecast.
+   **On normal Reels:** misterwhatif (all 23 finished, corrected 2026-12-29): lower skip goes with more views (Spearman -0.57), and nothing over 35% passed
+   2,100 views; like rate is the stronger sign (+0.72: under 2.0% never passed 2,535). lockedin (15): no link, but its stalled ones reached very few people.
+   So use 30% as a warning about the opening, not as a forecast.
 1c. **Instagram's own order of what matters for reach** (app, Reel insights, "What impacts your views: rates are listed in order of importance to reach",
    user screenshot 2026-12-29): 1 skip rate, 2 share rate, 3 like rate, 4 save rate, 5 repost rate, 6 comment rate. So comments come LAST:
    vote endings bring comments, but a low skip rate, then shares and likes, matter more. Shares are our weakest one that counts (kidney2 0.4%).
