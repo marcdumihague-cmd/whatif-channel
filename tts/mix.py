@@ -881,6 +881,28 @@ elif name == "hear1":  # cues mirror video/src/nk/hear1.tsx; soft and low
     place(sfx, thump(), S(I["car"]) + 0.35, 0.3)  # the empty box opens
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.25)
     quiets = [(S(I["cant"]) - 0.1, E(I["face"])), (S(I["lean"]) - 0.1, E(I["look"]))]
+elif name in ("hotdog1", "forgot1"):  # cues mirror video/src/nk/<name>.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    W = lambda k, i: L[I[k]]["at"][i]  # when word i is said (tts/wordtimes.py)
+    beat_ = es("heart/beat")
+    place(sfx, impact(), 0.0, 0.3)
+    if name == "hotdog1":
+        for k in range(4): place(sfx, beat_, W("crush", 3) + k * 0.5, 0.3)
+        place(sfx, thump(), W("banana", 2), 0.45)  # it's a banana
+        place(sfx, thump(), S(I["reg"]) + 0.15, 0.35)  # the drawer
+        for k in range(4): place(sfx, knock() * 0.5, W("reg", 8) + k * 0.2, 0.2)  # the code
+        place(sfx, es("door/opening"), W("reg", 12), 0.25)  # the safe
+        for k in range(4): place(sfx, beat_, W("best", 1) + k * 0.45, 0.35)
+        place(sfx, es("door/opening"), S(I["boss"]) - 0.25, 0.3); place(sfx, impact(), W("tape", 16), 0.3)  # she walks in; the bars
+        quiets = [(S(I["please"]) - 0.1, E(I["please"])), (S(I["voice"]) - 0.1, E(I["kiss"])), (E(I["best"]), E(I["boss"]))]
+    else:
+        place(sfx, whoosh(1.2), S(I["bike"]), 0.12); place(sfx, thump(), W("bike", 2), 0.45)  # she falls
+        place(sfx, whoosh(1.0), W("bike", 6), 0.12)  # the photos fly off
+        place(sfx, thump(), W("gone", 2), 0.4)
+        place(sfx, whoosh(0.8), W("not", 1), 0.12)  # his thumb slides away
+        for k in range(5): place(sfx, beat_, W("safe", 3) + k * 0.6, 0.3)
+        quiets = [(S(I["know"]) - 0.1, E(I["know"])), (S(I["safe"]) - 0.1, E(I["pen"]))]
+    for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.25)
 elif name == "kidney2":  # cues mirror video/src/kd/Film2.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
@@ -923,6 +945,8 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),
         "lift": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
         "auction": (104, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
+        "hotdog1": (124, [[146.83, 174.61, 220.0], [196.0, 233.08, 293.66], [116.54, 146.83, 174.61], [110.0, 138.59, 164.81]]),  # Dm Gm Bb A
+        "forgot1": (100, [[174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [130.81, 164.81, 196.0]]),  # F Dm Bb C
         "hear1": (112, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66]]),  # Am F C G
         "party": (116, [[130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]])}  # C Am F G; letters = F C Dm Bb: each version its own bed
 music = beat(n, *BEDS.get(name, ()))

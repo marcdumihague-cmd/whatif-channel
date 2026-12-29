@@ -1,0 +1,11 @@
+# forgot1 "My Girlfriend Forgot Me. He Says He's Her Boyfriend (Part 1)" (lockedin series, trial on ghost first)
+
+- Comp `Forgot1`, `video/src/nk/forgot1.tsx`, `video/out/forgot1.mp4`. Look: soft pastel. Cast: LEO (you), MIA, TYLER (villain, all smiles), the doctor.
+- What it tests: the lie is the first line, you lose something you already had (not a crush you hope for), a villain who is charming instead of loud.
+- **Vote:** A = TELL HER (she could forget everything) / B = STEAL THE TICKET (now you look like the thief). The pen is on the paper: time for one.
+  - If A wins: the shock wipes out more, now she doesn't know her own family; Tyler is the only one she trusts.
+  - If B wins: security finds you with her ticket; Tyler is the hero; but she recognises your hoodie in an old photo.
+- YouTube title: same. `#shorts #animation #crush`. The YouTube cut needs its own end line, no vote.
+- Memory loss after a knock on the head is a story device here, not medical advice; the film names no illness.
+- Research: nobody in our repo has it; no keyword volume (no vidIQ credits, user rule).
+- NOT posted. lockedin's own version must be a new cut.

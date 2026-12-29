@@ -65,7 +65,7 @@ const Mouth: React.FC<{ x: number; y: number; f: Face; m: M; sq: number; skin: s
 // ---------- cast (this account only) ----------
 export type HairName = "messy" | "pony" | "slick" | "curls" | "quiff" | "hat" | "cap" | "mop" | "buns" | "long";
 export type Outfit = "hoodie" | "blazer" | "blouse" | "gown" | "denim" | "polo" | "vest" | "overalls" | "apron" | "dress" | "top";
-type Cast = { skin: string; hair: string; iris: string; style: HairName; jaw: number; chin: number; bw: number; lash?: boolean; glasses?: string; freckles?: boolean; stache?: boolean; hat?: string; fit: Outfit; cloth: [string, string] };
+type Cast = { skin: string; hair: string; iris: string; style: HairName; jaw: number; chin: number; bw: number; lash?: boolean; glasses?: string; freckles?: boolean; stache?: boolean; hat?: string; mask?: string; band?: string; fit: Outfit; cloth: [string, string] };
 export const CAST = {
   // lift
   SAM: { skin: "#C98A62", hair: "#2C2430", iris: "#5A3A28", style: "messy", jaw: 88, chin: 8, bw: 14, fit: "hoodie", cloth: ["#5E7FA8", "#5E7FA8"] },
@@ -84,6 +84,16 @@ export const CAST = {
   NICO: { skin: "#D9A077", hair: "#2B2230", iris: "#4A3426", style: "mop", jaw: 90, chin: 5, bw: 13, fit: "hoodie", cloth: ["#E8833A", "#E8833A"] },
   ELLIE: { skin: "#F6CDB2", hair: "#A8432C", iris: "#4E8A6A", style: "long", jaw: 83, chin: 6, bw: 10, lash: true, freckles: true, fit: "dress", cloth: ["#4FA39A", "#4FA39A"] },
   BLAKE: { skin: "#EBB994", hair: "#3B2A24", iris: "#4B5A6B", style: "slick", jaw: 104, chin: 17, bw: 16, fit: "blazer", cloth: ["#5B3E8C", "#5B3E8C"] },
+  // hotdog (series): JADEM = Jade with her robber mask on
+  JADE: { skin: "#A9694A", hair: "#2A1C2C", iris: "#5B3524", style: "curls", jaw: 83, chin: 5, bw: 11, lash: true, fit: "hoodie", cloth: ["#3F8C7A", "#3F8C7A"] },
+  JADEM: { skin: "#A9694A", hair: "#2A1C2C", iris: "#5B3524", style: "curls", jaw: 83, chin: 5, bw: 11, lash: true, mask: "#1B1426", fit: "hoodie", cloth: ["#3F8C7A", "#3F8C7A"] },
+  BOSS: { skin: "#F3D3BE", hair: "#D8D2DC", iris: "#5F7E98", style: "buns", jaw: 92, chin: 12, bw: 9, lash: true, glasses: "#D2483E", fit: "blazer", cloth: ["#7A2F55", "#7A2F55"] },
+  GUS: { skin: "#E3AE86", hair: "#6B3A22", iris: "#3E7A5E", style: "messy", jaw: 90, chin: 6, bw: 14, fit: "hoodie", cloth: ["#D9553F", "#D9553F"] },
+  // forgot (series)
+  LEO: { skin: "#8F5539", hair: "#241A22", iris: "#4A2E20", style: "curls", jaw: 90, chin: 7, bw: 14, fit: "hoodie", cloth: ["#F2C14E", "#F2C14E"] },
+  MIA: { skin: "#F2C7A8", hair: "#3B2A3E", iris: "#5A7E9C", style: "pony", jaw: 82, chin: 4, bw: 10, lash: true, band: "#FFF6EA", fit: "gown", cloth: ["#A9C6D6", "#A9C6D6"] },
+  TYLER: { skin: "#E8AE82", hair: "#D9A44E", iris: "#4E8FA8", style: "messy", jaw: 102, chin: 15, bw: 14, fit: "polo", cloth: ["#E2675C", "#E2675C"] },
+  DOC: { skin: "#D9A077", hair: "#B9B2BC", iris: "#4A3A34", style: "slick", jaw: 98, chin: 12, bw: 17, stache: true, fit: "blazer", cloth: ["#F4F1EC", "#F4F1EC"] },
 } satisfies Record<string, Cast>;
 export type Name = keyof typeof CAST;
 
@@ -127,6 +137,7 @@ export const Head: React.FC<{ who: Name; t: number; mood: Keyed<Mood>; turn?: nu
       {D.freckles && [-78, -62, -48, 48, 62, 78].map((x, i) => <circle key={x} cx={x + fx} cy={24 + (i % 2) * 12} r={4} fill={mix(D.skin, "#8A3E1E", 0.5)} opacity={0.7} />)}
       {look === "soft" && <Glow x={0} y={-150} r={150} ry={60} c={PLUM} o={0.35} />}
     </Sh>
+    {D.mask && <path d={`M${-112 + fx * 0.3} -62Q${fx} -84 ${112 + fx * 0.3} -62L${108 + fx * 0.3} 0Q${50 + fx} 34 ${12 + fx} 0H${-12 + fx}Q${-50 + fx} 34 ${-108 + fx * 0.3} 0Z`} fill={D.mask} />}
     {[-1, 1].map((S) => { const R = 27, h = 31 * (f.wide ? 1.14 : 1), open = 1 - lid, k = 1 - Math.max(0, T * S) * 0.22; return <g key={S} transform={`translate(${S * 50 + fx} -24) scale(${k * E} ${E})`}>
       <clipPath id={id + S}><path d={`M${-R - 2} ${h * 0.12}C${-R} ${-h * open * 1.15} ${R} ${-h * open * 1.15} ${R + 2} ${h * 0.12}C${R * 0.8} ${h * lerp(0.95, 0.3, clamp(lid))} ${-R * 0.8} ${h * lerp(0.95, 0.3, clamp(lid))} ${-R - 2} ${h * 0.12}Z`} /></clipPath>
       {open > 0.1 && <g clipPath={`url(#${id}${S})`}><rect x={-34} y={-44} width={68} height={88} fill={white} /><circle cx={dx} cy={dy + 1} r={f.wide ? 14 : 18} fill={look === "paper" ? "#2E1B28" : D.iris} />{look !== "paper" && <circle cx={dx} cy={dy + 1} r={f.wide ? 7 : 9.5} fill="#22121F" />}<circle cx={dx - 6} cy={dy - 6} r={3.4} fill="#FFF" opacity={0.8} /></g>}
@@ -141,6 +152,7 @@ export const Head: React.FC<{ who: Name; t: number; mood: Keyed<Mood>; turn?: nu
     <Mouth x={fx * 1.1} y={62} f={f} m={m} sq={1 - Math.abs(T) * 0.12} skin={D.skin} />
     {D.stache && <Sh c={D.hair} lift={0.4} tf={`translate(${fx * 1.2} ${36 - m.o * 0.12})`} d="M0 -12C30 -22 70 -8 84 24C54 18 24 18 0 12C-24 18 -54 18 -84 24C-70 -8 -30 -22 0 -12Z" />}
     <Hair who={who} t={t} />
+    {D.band && <Sh c={D.band} lift={0.4} d="M-122 -86C-80 -130 80 -130 122 -86L120 -132C80 -176 -80 -176 -120 -132Z"><path d="M-90 -100L-60 -150M-10 -112L16 -164M60 -106L88 -146" stroke="#D8CFC4" strokeWidth={6} /></Sh>}
   </g>;
 };
 
@@ -203,3 +215,7 @@ export const Caption: React.FC<{ text: string; k: number }> = ({ text, k }) => {
   return <div style={base}><span style={{ display: "inline-block", background: look === "noir" ? "rgba(8,10,34,0.8)" : "rgba(52,24,56,0.8)", color: "#FFF9F0", padding: "10px 32px 16px", borderRadius: 24 }}>{text}</span></div>; };
 export const Title: React.FC<{ t: number; until: number; a: string; b: string; y?: number }> = ({ t, until, a, b, y = 190 }) => { const look = useLook(), o = 1 - ease(t, until - 0.2, until); return o <= 0 ? null : <div style={{ position: "absolute", left: 40, right: 40, top: y, textAlign: "center", fontFamily: FONT, fontWeight: 900, letterSpacing: -2, lineHeight: 1.02, opacity: o, transform: `scale(${1 + t * 0.012})`, color: look === "paper" ? "#3A2030" : "#FFF9F0", textShadow: look === "paper" ? "none" : "0 5px 0 rgba(20,10,40,0.75), 0 0 34px rgba(20,10,40,0.8)" }}>
   <span style={{ display: "inline-block", ...(look === "paper" ? { background: "#FFF7E8", padding: "14px 40px 22px", borderRadius: 12, boxShadow: "8px 12px 0 rgba(58,30,46,0.2)", rotate: "-1.2deg" } : {}) }}><div style={{ fontSize: Math.min(82, 1480 / a.length) }}>{a}</div><div style={{ fontSize: Math.min(118, 1250 / b.length), whiteSpace: "nowrap", color: { noir: LAMP, paper: "#D9553F", soft: "#FFD36B" }[look] }}>{b}</div></span></div>; };
+// one vote option: put it above the last shots. top = 170 for A, 370 for B
+export const VoteCard: React.FC<{ t: number; at: number; l: string; big: string; sub: string; c: string; y: number; tilt?: number }> = ({ t, at, l, big, sub, c, y, tilt = 0 }) => { const k = spring(t, at, 0.5), CREAM = "#FFF3DC"; return t < at ? null : <div style={{ position: "absolute", left: 90, right: 90, top: y, height: 176, transform: `rotate(${tilt}deg) scale(${0.7 + 0.3 * k})`, background: CREAM, borderRadius: 16, boxShadow: "8px 12px 0 rgba(58,30,46,0.22)", display: "flex", alignItems: "center", fontFamily: FONT, color: "#3A2030" }}>
+  <div style={{ width: 150, height: "100%", background: c, color: CREAM, borderRadius: "16px 0 0 16px", fontWeight: 900, fontSize: 120, display: "flex", alignItems: "center", justifyContent: "center" }}>{l}</div><div style={{ paddingLeft: 34 }}><div style={{ fontWeight: 900, fontSize: 78, lineHeight: 1, letterSpacing: -2 }}>{big}</div><div style={{ fontWeight: 700, fontSize: 44, marginTop: 10 }}>{sub}</div></div></div>; };
+export const Follow: React.FC = () => <div style={{ position: "absolute", left: 0, right: 0, top: 1330, textAlign: "center", fontFamily: FONT, fontWeight: 900, fontSize: 46 }}><span style={{ background: "#D2483E", color: "#FFF3DC", borderRadius: 40, padding: "12px 36px" }}>+ Follow for Part 2</span></div>;

@@ -4,7 +4,7 @@ import { registerRoot } from "remotion";
 import tl from "../../public/hear1/timeline.json";
 import lipsRaw from "../../public/hear1/lips.json";
 import { Beat, film, speak, times } from "./film";
-import { Hand, Limb, Lips, Mood, Person, Sh, Shot, box, circ, ease, easeOut, lerp, mix, noise, spring } from "./kit";
+import { Follow, Hand, Limb, Lips, Mood, Person, Sh, Shot, VoteCard, box, circ, ease, easeOut, lerp, mix, noise, spring } from "./kit";
 const lips = lipsRaw as unknown as Lips, T = times(tl), { e, w, pre } = T, say = speak(T.L, lips), F = "'Inter Display', Inter, sans-serif";
 const CREAM = "#FFF3DC", INK = "#3A2030", RED = "#D2483E", YEL = "#F2B705", BG = "#BFE0D4", DUSK = "#F3B7A0", BAD = "#B9A7D6";
 
@@ -33,10 +33,8 @@ const Lot: React.FC<{ t: number }> = ({ t }) => <g><rect x={-500} y={-500} width
 const Trunk: React.FC<{ t: number; shut?: boolean }> = ({ t, shut }) => <g transform="translate(540 1130)"><ellipse cy={250} rx={440} ry={36} fill={INK} opacity={0.22} />{[-300, 300].map((x) => <Sh key={x} c="#3B2C38" d={box(x - 60, 120, 120, 140, 24)} />)}<Sh c="#2F2740" d="M-270 -130L-200 -330H200L270 -130Z" />
   {shut ? <><path d="M-230 -140L-172 -300H172L230 -140Z" fill="#BFE0D4" /><Sh c="#E8C23A" d="M-390 -140H390C410 -60 410 100 390 180H-390C-410 100 -410 -60 -390 -140Z" /><path d="M-300 20H300" stroke="#B8932A" strokeWidth={8} /></> : <><Sh c="#E8C23A" d="M-340 -160L-300 -480H300L340 -160Z" /><Sh c="#2F2740" d={box(-350, -190, 700, 180, 20)} />{Array.from({ length: 9 }, (_, i) => <Bill key={i} x={-240 + i * 60} y={-120 - (i % 3) * 44 + noise(t * 2, i) * 4} r={i * 47} k={1.15} />)}<Sh c="#E8C23A" d="M-390 -40H390C410 20 410 100 390 180H-390C-410 100 -410 20 -390 -40Z" /></>}
   {[-320, 320].map((x) => <Sh key={x} c={RED} d={box(x - 50, 10, 100, 60, 14)} lift={0.4} />)}<Sh c={CREAM} d={box(-130, 60, 260, 80, 8)} lift={0.4} /><text y={122} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={62} fill={INK}>BLAKE</text></g>;
-const Card: React.FC<{ t: number; at: number; l: string; big: string; sub: string; c: string; y: number; tilt: number }> = ({ t, at, l, big, sub, c, y, tilt }) => { const k = spring(t, at, 0.5); return t < at ? null : <div style={{ position: "absolute", left: 90, right: 90, top: y, height: 176, transform: `rotate(${tilt}deg) scale(${0.7 + 0.3 * k})`, background: CREAM, borderRadius: 16, boxShadow: "8px 12px 0 rgba(58,30,46,0.22)", display: "flex", alignItems: "center", fontFamily: F, color: INK }}>
-  <div style={{ width: 150, height: "100%", background: c, color: CREAM, borderRadius: "16px 0 0 16px", fontWeight: 900, fontSize: 120, display: "flex", alignItems: "center", justifyContent: "center" }}>{l}</div><div style={{ paddingLeft: 34 }}><div style={{ fontWeight: 900, fontSize: 78, lineHeight: 1, letterSpacing: -2 }}>{big}</div><div style={{ fontWeight: 700, fontSize: 44, marginTop: 10 }}>{sub}</div></div></div>; };
-const CardA: React.FC<{ t: number; at: number }> = ({ t, at }) => <Card t={t} at={at} l="A" big="TELL HER" sub="he'll say you faked it" c={RED} y={170} tilt={-1.2} />;
-const CardB: React.FC<{ t: number; at: number }> = ({ t, at }) => <Card t={t} at={at} l="B" big="ROB HIS CAR" sub="if they catch you, you're the thief" c="#3E7A8C" y={370} tilt={1} />;
+const CardA: React.FC<{ t: number; at: number }> = ({ t, at }) => <VoteCard t={t} at={at} l="A" big="TELL HER" sub="he'll say you faked it" c={RED} y={170} tilt={-1.2} />;
+const CardB: React.FC<{ t: number; at: number }> = ({ t, at }) => <VoteCard t={t} at={at} l="B" big="ROB HIS CAR" sub="if they catch you, you're the thief" c="#3E7A8C" y={370} tilt={1} />;
 // the kit blinks by itself: start the clock just after a blink, so a face that must not blink doesn't (under 3 s)
 const awake = (t: number, a: number) => t - a + 0.3 + 3.7 * 60 - ((82 * 1.7) % 3.7);
 const Blake = (t: number, mood: Mood, turn: number, o: Partial<React.ComponentProps<typeof Person>> = {}) => <Person who="BLAKE" t={t} x={540} y={950} s={1.12} mood={mood} turn={turn} {...say(t, "BLAKE")} L={[-186, 578, 0]} R={[186, 578, 0]} {...o} />;
@@ -86,6 +84,6 @@ const beats: Beat[] = [
   [pre("vote"), (t, a, b) => <><Shot t={t} a={a} b={b} bg={DUSK} from={[540, 960, 1.02]} to={[540, 940, 1.1]} back={<Hall t={t} wall={DUSK} />}><Person who="ELLIE" t={t} x={760} y={960} s={0.92} mood="warm" turn={-0.5} /><Person who="NICO" t={t} x={300} y={980} s={0.95} mood="scared" turn={0.5} L={[[0, [-186, 578, 0]], [a + 0.3, [-30, 330, 40, "open"]]]} /></Shot><CardA t={t} at={a + 0.1} /></>],
   [w("vote", 5), (t, a, b) => <><Shot t={t} a={a} b={b} bg="#F3C98B" blur={1.5} from={[540, 1000, 1.04]} to={[540, 1000, 1.16]} back={<Lot t={t} />}><Trunk t={t} shut /><Limb c="#E8833A" w={130} p={[[-200, 1600], [lerp(100, 330, ease(t, a, b)), 1240]]} /><Hand x={lerp(150, 400, ease(t, a, b))} y={1180} r={60} c="#D9A077" s={2} pose="open" /></Shot><CardA t={t} at={0} /><CardB t={t} at={a + 0.1} /></>],
   [w("vote", 10) - 0.1, (t, a, b) => <><Shot t={t} a={a} b={b} bg={BG} from={[540, 960, 1.04]} to={[540, 940, 1.12]} back={<Hall t={t} wall={BG} />}><Person who="ELLIE" t={t} x={190} y={940} s={0.78} mood="worry" turn={0.5} />{Blake(t, "smug", -0.5, { x: 890, y: 920, s: 0.8, L: [-120, 380, 60, "hold"] })}<Money x={830} y={1270} k={0.55} r={-4} /><Person who="NICO" t={t} x={540} y={1050} s={1} mood="scared" gaze={[Math.sin(t * 6) * 12, 0]} /></Shot><CardA t={t} at={0} /><CardB t={t} at={0} />
-    <div style={{ position: "absolute", left: 0, right: 0, top: 1330, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 46 }}><span style={{ background: RED, color: CREAM, borderRadius: 40, padding: "12px 36px" }}>+ Follow for Part 2</span></div></>],
+    <Follow /></>],
 ];
 registerRoot(film("Hear1", "hear1", "paper", tl, beats, ["I CAN HEAR AGAIN.", "NOBODY KNOWS"], w("hook", 6), 0.6));
