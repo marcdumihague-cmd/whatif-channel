@@ -82,7 +82,7 @@ const Vote: React.FC<P> = ({ t, a }) => { const b = f("vote", 0.42); return <>
   <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 3" /></AbsoluteFill></>; };
 
 const RIP = YT ? pre("rip") : w("rip", 3) - 0.08; // "You said both" plays over the 2 options, then the rip starts
-const LIST: [number, React.FC<P>][] = [[0, Stake], ...([["heal", Heal], ["lift", Lift], ["you", You], ["ivy", Ivy], ["keys", Keys], ["fall", Fall], ["doc", Doc], ["match", Match], ["deal", Deal], ["vote", Vote]] as [string, React.FC<P>][]).map(([id, c]): [number, React.FC<P>] => [pre(id), c]), ...(YT ? [] : [[pre("rip"), Both] as [number, React.FC<P>]]), [RIP, Rip] as [number, React.FC<P>]].sort((x, y) => x[0] - y[0]);
+const LIST: [number, React.FC<P>][] = ([[0, Stake], ...([["heal", Heal], ["lift", Lift], ["you", You], ["ivy", Ivy], ["keys", Keys], ["fall", Fall], ["doc", Doc], ["match", Match], ["deal", Deal], ["vote", Vote]] as [string, React.FC<P>][]).map(([id, c]): [number, React.FC<P>] => [pre(id), c]), ...(YT ? [] : [[pre("rip"), Both]]), [RIP, Rip]] as [number, React.FC<P>][]).sort((x, y) => x[0] - y[0]);
 export const Film: React.FC = () => {
   const t = useCurrentFrame() / 30; let k = 0; LIST.forEach(([a], i) => { if (t >= a) k = i; });
   const [a, Page] = LIST[k], b = k + 1 < LIST.length ? LIST[k + 1][0] : duration, slam = [YT ? -9 : w("rip", 2), a].reduce((q, x) => (t >= x && t < x + 0.35 ? q + Math.exp(-(t - x) * 12) * (x === a ? 6 : 24) : q), 0);

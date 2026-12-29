@@ -70,5 +70,5 @@ const Vote: React.FC<P> = ({ t, a }) => { const b = w("vote", 8); return <>
   <FX.VoteCards t={t} at={s("vote") + 0.1} a={["SHOW HER", "he goes to prison"]} b={["KEEP IT", "now you own him"]} />
   <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 2" /></AbsoluteFill></>; };
 
-export const Film = film({ ep: "jail1", L, duration, accent: "#FF9A3C", title: ["I WENT TO JAIL", "FOR HER BROTHER"], titleUntil: pre("year") - 0.3, hit: [pre("dean"), w("who", 7)], part: [pre("year"), pre("beg")],
+export const Film = film({ ep: "jail1", L, duration, accent: "#FF9A3C", title: ["I WENT TO JAIL", "FOR HER BROTHER"], titleUntil: w("get", 5) - 0.35, hit: [pre("dean"), w("who", 7)], part: [pre("year"), pre("beg")],
   pages: [[0, Hook], [pre("year"), Year], [pre("dean"), Was], [pre("beg"), Beg], [pre("seat"), SeatP], [pre("party"), Party], [pre("wrote"), Wrote], [pre("burn"), Burn], [pre("who"), WhoP], [pre("phone"), PhoneP], [pre("vote"), Vote]] });
