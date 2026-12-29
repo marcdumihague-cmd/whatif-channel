@@ -87,3 +87,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-29 | quiz1 trial on ghost @24 h: DROPPED | 2,371 views / 1,650 reach / 18.4 s / skip 41% / 1.0% likes / 70 comments. Ghost's second best idea of that round: medal1 (21,065 views, 3.1% likes, 24.4 s, 234 comments), so misterwhatif gets the fire story: fire1, redrawn in colour because black and white is ghost's look. |
 | 2026-12-29 | fire1 | 18104196938676496 | https://www.instagram.com/reel/DhirqyGt_jt/ |
 | 2026-12-29 | fire1 stats @1 h | 582 views (reach 129 still lagging) / 17.9 s of 44.6 s / 5 likes / 1 save; vote A 4 likes + 4 comments, B 1 like; all 4 comments answered; followers 42. texts1 had 443 views at 1 h. |
+| 2026-12-29 | fire1 skip rate @1.3 h | 6.9% (reach 129 still lagging, too early) / 913 views. For comparison: texts1 36.7%, app1 35.6%, crane1 37.6%, tip1 31.5%. |
