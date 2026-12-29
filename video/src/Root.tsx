@@ -60,7 +60,7 @@ import { Short as Hotel1, DURATION as HOTEL1_DURATION } from "./ht1/Short";
 import { Short as Own4, ShortFollow as Own4Follow, ShortYT as Own4YT, DURATION as OWN4_DURATION, DURATION_YT as OWN4Y_DURATION } from "./o4/Short";
 import { Short as Own5, ShortFollow as Own5Follow, ShortYT as Own5YT, DURATION as OWN5_DURATION, DURATION_YT as OWN5Y_DURATION } from "./o5/Short";
 import { Short as Own6, ShortFollow as Own6Follow, ShortYT as Own6YT, DURATION as OWN6_DURATION, DURATION_YT as OWN6Y_DURATION } from "./o6/Short";
-import { Short as Own7, ShortFollow as Own7Follow, DURATION as OWN7_DURATION } from "./o7/Short";
+import { Short as Own7, ShortFollow as Own7Follow, ShortYT as Own7YT, DURATION as OWN7_DURATION, DURATION_YT as OWN7Y_DURATION } from "./o7/Short";
 import { Short as Bill1, DURATION as BILL1_DURATION } from "./b1/Short";
 import { Short as House1, DURATION as HOUSE1_DURATION } from "./hs/Short";
 import { Short as Cake1, DURATION as CAKE1_DURATION } from "./ck/Short";
@@ -225,6 +225,7 @@ export const Root = () => (
     <Composition id="Own6YT" component={Own6YT} durationInFrames={Math.ceil(OWN6Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own6Follow" component={Own6Follow} durationInFrames={Math.ceil(OWN6_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own7" component={Own7} durationInFrames={Math.ceil(OWN7_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Own7YT" component={Own7YT} durationInFrames={Math.ceil(OWN7Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own7Follow" component={Own7Follow} durationInFrames={Math.ceil(OWN7_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Bill1" component={Bill1} durationInFrames={Math.ceil(BILL1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="House1" component={House1} durationInFrames={Math.ceil(HOUSE1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />

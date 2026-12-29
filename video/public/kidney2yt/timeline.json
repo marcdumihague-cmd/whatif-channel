@@ -1,0 +1,257 @@
+{
+ "duration": 43.53,
+ "lines": [
+  {
+   "id": "stake",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "You gave your crush's dad a kidney. And Brett took the credit.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.837,
+   "at": [
+    0.0,
+    0.64,
+    0.8,
+    0.97,
+    1.28,
+    1.52,
+    1.64,
+    2.4,
+    2.48,
+    2.7,
+    3.04,
+    3.18
+   ]
+  },
+  {
+   "id": "rip",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "You said both. So you rip off Brett's bandage. There's nothing under it.",
+   "hit": true,
+   "start": 4.017,
+   "end": 8.605,
+   "at": [
+    4.02,
+    4.58,
+    4.78,
+    5.88,
+    5.9,
+    6.02,
+    6.2,
+    6.59,
+    6.8,
+    7.48,
+    7.7,
+    7.88,
+    8.18
+   ]
+  },
+  {
+   "id": "heal",
+   "scene": "lot",
+   "who": "BRETT",
+   "text": "I... I heal really fast!",
+   "start": 8.785,
+   "end": 10.384,
+   "at": [
+    8.79,
+    8.92,
+    9.03,
+    9.43,
+    9.71
+   ]
+  },
+  {
+   "id": "lift",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "Then you lift your shirt.",
+   "hit": true,
+   "start": 10.564,
+   "end": 11.785,
+   "at": [
+    10.56,
+    10.74,
+    10.86,
+    11.02,
+    11.24
+   ]
+  },
+  {
+   "id": "you",
+   "scene": "lot",
+   "who": "DAD",
+   "text": "Those stitches are fresh. It was you?",
+   "start": 11.965,
+   "end": 14.273,
+   "at": [
+    11.96,
+    12.19,
+    12.48,
+    12.96,
+    13.56,
+    13.62,
+    13.74
+   ]
+  },
+  {
+   "id": "ivy",
+   "scene": "lot",
+   "who": "IVY",
+   "text": "You saved my dad. And you let us laugh at you?",
+   "start": 14.453,
+   "end": 17.881,
+   "at": [
+    14.45,
+    15.07,
+    15.29,
+    15.53,
+    16.47,
+    16.57,
+    16.73,
+    16.89,
+    16.99,
+    17.17,
+    17.39
+   ]
+  },
+  {
+   "id": "keys",
+   "scene": "lot",
+   "who": "DAD",
+   "text": "Brett. The truck. The money. Give it all back, and get out!",
+   "start": 18.061,
+   "end": 21.631,
+   "at": [
+    18.06,
+    18.62,
+    18.76,
+    19.36,
+    19.48,
+    20.16,
+    20.32,
+    20.44,
+    20.56,
+    20.82,
+    21.04,
+    21.2
+   ]
+  },
+  {
+   "id": "fall",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "You won. Then your legs give out.",
+   "hit": true,
+   "start": 21.811,
+   "end": 24.303,
+   "at": [
+    21.81,
+    22.09,
+    23.12,
+    23.17,
+    23.33,
+    23.59,
+    23.83
+   ]
+  },
+  {
+   "id": "doc",
+   "scene": "ward",
+   "who": "DOCTOR",
+   "text": "His last kidney is failing. He needs a new one by midnight.",
+   "start": 24.603,
+   "end": 27.95,
+   "at": [
+    24.6,
+    24.88,
+    25.06,
+    25.38,
+    25.64,
+    26.4,
+    26.48,
+    26.64,
+    26.8,
+    26.94,
+    27.14,
+    27.3
+   ]
+  },
+  {
+   "id": "match",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "In the whole city, there's only one match. And he just walked in.",
+   "hit": true,
+   "start": 28.13,
+   "end": 32.186,
+   "at": [
+    28.13,
+    28.45,
+    28.53,
+    28.67,
+    29.53,
+    29.65,
+    29.81,
+    30.03,
+    31.13,
+    31.17,
+    31.25,
+    31.43,
+    31.71
+   ]
+  },
+  {
+   "id": "deal",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "You want my kidney, loser? Tell Ivy you lied. And the 500,000 dollars is mine.",
+   "start": 32.366,
+   "end": 37.201,
+   "at": [
+    32.37,
+    32.63,
+    32.79,
+    32.93,
+    33.11,
+    33.97,
+    34.09,
+    34.33,
+    34.55,
+    35.19,
+    35.23,
+    35.31,
+    35.78,
+    36.25,
+    36.59
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Expose him, and lose the kidney? Or lie to Ivy, and live? A or B?",
+   "start": 37.381,
+   "end": 42.33,
+   "at": [
+    37.38,
+    37.8,
+    38.54,
+    38.58,
+    38.76,
+    38.94,
+    39.89,
+    39.94,
+    40.1,
+    40.22,
+    40.8,
+    40.84,
+    41.56,
+    41.64,
+    41.88
+   ]
+  }
+ ]
+}

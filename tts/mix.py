@@ -988,7 +988,7 @@ elif name == "hear1":  # cues mirror video/src/nk/hear1.tsx; soft and low
     place(sfx, thump(), S(I["car"]) + 0.35, 0.3)  # the empty box opens
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.25)
     quiets = [(S(I["cant"]) - 0.1, E(I["face"])), (S(I["lean"]) - 0.1, E(I["look"]))]
-elif name == "kidney2":  # cues mirror video/src/kd/Film2.tsx; soft and low
+elif name in ("kidney2", "kidney2yt"):  # cues mirror video/src/kd/Film2.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -1031,6 +1031,34 @@ elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft 
         place(sfx, click(), F("date", 0.55), 0.3)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name in ("will1", "jail1", "kidney3a", "kidney3b"):  # cues mirror video/src/gk/{Will,Jail}.tsx and kd/Film3.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+    if name == "will1":
+        place(sfx, es("bag/drop"), F("out", 0.62) + 0.55, 0.3)  # your suitcase lands
+        for k in range(4): place(sfx, click(), S(I["hour"]) + 0.2 + k * 0.5, 0.25); place(sfx, click(), S(I["clock"]) - 0.1 + k * 0.33, 0.3)  # the clock
+        place(sfx, impact(), E(I["clock"]) - 0.12, 0.25)  # midnight
+        place(sfx, flyby(E(I["letter"]) - F("letter", 0.3)), F("letter", 0.3), 0.2)  # the fire under the letter
+        quiets.append((E(I["party"]), S(I["letter"]) + 0.2))
+    elif name == "jail1":
+        place(sfx, thump(), S(I["year"]) + 0.1, 0.45)  # the cell door
+        place(sfx, es("door/opening"), S(I["wrote"]) - 0.1, 0.15)
+        place(sfx, flyby(E(I["burn"]) - F("burn", 0.5)), F("burn", 0.5), 0.22)  # the letters burn
+        place(sfx, click(), F("phone", 0.45), 0.35)  # the old phone turns on
+    elif name == "kidney3a":
+        for k in range(4): place(sfx, beat_, F("walk", 0.6) + k * 0.6, 0.32)  # one hour left
+        place(sfx, click(), F("blood", 0.75), 0.3)
+        quiets.append((E(I["walk"]) - 0.3, E(I["blood"])))
+    else:
+        for k in range(3): place(sfx, beat_, 0.1 + k * 0.45, 0.3)
+        place(sfx, thump(), F("where", 0.5), 0.35)  # flatline
+        place(sfx, es("car_engine/start"), S(I["thanks"]) - 0.1, 0.18)
+        for k in range(5): place(sfx, beat_, S(I["ten"]) + k * 0.6, 0.32)
+        place(sfx, thump(), F("match", 0.7), 0.35)  # the heart cracks
+        quiets.append((S(I["match"]) - 0.1, E(I["match"])))
+    for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
@@ -1046,6 +1074,10 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "deal1": (108, [[220.0, 261.63, 329.63], [146.83, 174.61, 220.0], [196.0, 246.94, 293.66], [130.81, 164.81, 196.0]]),  # Am Dm G C
         "kidney1yt": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "kidney2": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
+        "will1": (110, [[146.83, 174.61, 220.0], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [116.54, 146.83, 174.61]]),  # Dm F C Bb
+        "jail1": (118, [[220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63]]),  # Am C G F
+        "kidney3a": (128, [[164.81, 196.0, 246.94], [146.83, 185.0, 220.0], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # Em D C D
+        "kidney3b": (120, [[164.81, 196.0, 246.94], [220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [123.47, 155.56, 185.0]]),  # Em Am C B
         "twinkd": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "songkd": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
         "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),

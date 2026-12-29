@@ -1,14 +1,17 @@
 // "I Secretly Gave My Crush's Dad My Kidney", Part 2: same comic page as Part 1 (black and white, red the only colour).
 import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
-import tl from "../../public/kidney2/timeline.json";
-import lips from "../../public/kidney2/lips.json";
+import tlIG from "../../public/kidney2/timeline.json";
+import lipsIG from "../../public/kidney2/lips.json";
+import tlYT from "../../public/kidney2yt/timeline.json";
+import lipsYT from "../../public/kidney2yt/lips.json";
 import { Stage, Plane, DAY, INK, ease, easeOut, lerp, lipAt } from "../hq/core";
 import { Actor } from "../hq/body";
 import { Ward, Corridor, FlatlineInsert, WARD_LIGHT, BED_X, BED_HIP_Y } from "../hq/hospital";
 import * as FX from "../hq/fx";
 import { Belly, C, Focus, Lot, P, Panel, RED, S, STAIN, Tag, Truck, drift, tall } from "./Film";
 
+const YT = !!(globalThis as any).KD_YT, tl = YT ? tlYT : tlIG, lips = YT ? lipsYT : lipsIG; // YT = the TikTok/YouTube cut (kd/yt.ts): no "You said both"
 type Line = { id: string; scene: string; who: string; text: string; start: number; end: number; at?: number[] };
 const L = tl.lines as Line[];
 const li = (id: string) => { const l = L.find((x) => x.id === id); if (!l) throw new Error(`no line "${id}"`); return l; };
@@ -33,7 +36,7 @@ const Both: React.FC<P> = ({ t, a }) => <>
   <Panel t={t} at={a + 0.12} x={556} y={330} w={490} h={1410} r={1} from={[1, 0]} color><Belly t={t} varsity z={0.74} dy={60} /></Panel>
   <Tag t={t} at={a + 0.1} x={70} y={1500} text="A" bg={INK} size={80} /><Tag t={t} at={a + 0.25} x={880} y={1500} text="B" bg={RED} size={80} r={3} />
   <AbsoluteFill style={{ transform: "translate(230px, 60px) scale(0.42)", transformOrigin: "50% 420px" }}><FX.Slam t={t} at={w("rip", 2) - 0.05} until={1e6} text="BOTH" c={RED} y={420} /></AbsoluteFill></>;
-const Rip: React.FC<P> = ({ t, a }) => { const c = w("rip", 6); return <>
+const Rip: React.FC<P> = ({ t, a }) => { const c = w("rip", YT ? 3 : 6); return <>
   <Panel t={t} at={a} x={34} y={330} w={1012} h={560} r={1} full={c}><Yard t={t} cam={drift(t, a, C(560, 760, 1.25, 2), C(570, 740, 1.45, -1))}><Actor {...brett} t={t} x={800} pose="handsOnHips" emo={[[0, "smug"], [a + 0.45, "shocked"]]} face={-0.35} /><Actor {...me} t={t} x={330} pose={[[0, "fists"], [a + 0.3, "reachOut"]]} emo="determined" face={0.4} /></Yard></Panel>
   <Panel t={t} at={c} x={34} y={920} w={1012} h={820} r={-1} from={[0, 1]} color tone={0.1}><Belly t={t} varsity dy={-60} peel={easeOut(t, c + 0.15, c + 0.6) * 1.25} /></Panel>
   </>; };
@@ -78,14 +81,14 @@ const Vote: React.FC<P> = ({ t, a }) => { const b = f("vote", 0.42); return <>
   <FX.VoteCards t={t} at={s("vote") + 0.1} a={["EXPOSE HIM", "lose the kidney"]} b={["LIE TO IVY", "and live"]} />
   <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 3" /></AbsoluteFill></>; };
 
-const RIP = w("rip", 3) - 0.08; // "You said both" plays over the 2 options, then the rip starts
-const LIST: [number, React.FC<P>][] = [[0, Stake], ...([["heal", Heal], ["lift", Lift], ["you", You], ["ivy", Ivy], ["keys", Keys], ["fall", Fall], ["doc", Doc], ["match", Match], ["deal", Deal], ["vote", Vote]] as [string, React.FC<P>][]).map(([id, c]): [number, React.FC<P>] => [pre(id), c]), [pre("rip"), Both] as [number, React.FC<P>], [RIP, Rip] as [number, React.FC<P>]].sort((x, y) => x[0] - y[0]);
+const RIP = YT ? pre("rip") : w("rip", 3) - 0.08; // "You said both" plays over the 2 options, then the rip starts
+const LIST: [number, React.FC<P>][] = [[0, Stake], ...([["heal", Heal], ["lift", Lift], ["you", You], ["ivy", Ivy], ["keys", Keys], ["fall", Fall], ["doc", Doc], ["match", Match], ["deal", Deal], ["vote", Vote]] as [string, React.FC<P>][]).map(([id, c]): [number, React.FC<P>] => [pre(id), c]), ...(YT ? [] : [[pre("rip"), Both] as [number, React.FC<P>]]), [RIP, Rip] as [number, React.FC<P>]].sort((x, y) => x[0] - y[0]);
 export const Film: React.FC = () => {
   const t = useCurrentFrame() / 30; let k = 0; LIST.forEach(([a], i) => { if (t >= a) k = i; });
-  const [a, Page] = LIST[k], b = k + 1 < LIST.length ? LIST[k + 1][0] : duration, slam = [w("rip", 2), a].reduce((q, x) => (t >= x && t < x + 0.35 ? q + Math.exp(-(t - x) * 12) * (x === a ? 6 : 24) : q), 0);
+  const [a, Page] = LIST[k], b = k + 1 < LIST.length ? LIST[k + 1][0] : duration, slam = [YT ? -9 : w("rip", 2), a].reduce((q, x) => (t >= x && t < x + 0.35 ? q + Math.exp(-(t - x) * 12) * (x === a ? 6 : 24) : q), 0);
   return (
     <AbsoluteFill style={{ background: "#FFFFFF" }}>
-      <Audio src={staticFile("kidney2/mix.wav")} />
+      <Audio src={staticFile(YT ? "kidney2yt/mix.wav" : "kidney2/mix.wav")} />
       <AbsoluteFill style={{ backgroundImage: "radial-gradient(circle, #D5D5DE 22%, transparent 26%)", backgroundSize: "22px 22px" }} />
       <AbsoluteFill style={{ transform: `translate(${Math.sin(t * 90) * slam}px, ${Math.cos(t * 77) * slam}px) scale(${1 + ease(t, a, b) * 0.025})` }}><Page t={t} a={a} b={b} /></AbsoluteFill>
       {t < pre("rip") - 0.05 && <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="I GAVE HIM MY KIDNEY" l2="HE STOLE THE CREDIT" until={w("stake", 7) - 0.1} y={300} c="#FF3048" /></AbsoluteFill>}
