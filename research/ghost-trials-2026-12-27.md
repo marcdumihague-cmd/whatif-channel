@@ -119,3 +119,4 @@ Ranking of the ideas: kidney1 (Ghost keeps it), heart1 (216K but 3.3% likes, sam
 
 ## 2026-12-29: the user said "start posting trial reels for today"
 twinkd 16:53 UTC (https://www.instagram.com/reel/DhijYSSofEE/), kidney2 on the profile 18:00, then songkd 19:10, dog1 20:20, scholar1 21:30 UTC.
+kidney2 went up on the profile at 18:02 UTC (17937354096163360, https://www.instagram.com/reel/DhirKEGtQgS/), option comments on, shared to feed.
