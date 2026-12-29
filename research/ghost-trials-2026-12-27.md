@@ -116,3 +116,6 @@ Waiting for the user's yes before posting: twinkd, songkd, dog1, scholar1 (schol
 
 Votes: medal1 A 90, B 4; deal1 A 41, B 17; kidney1 profile A 56, B 23, "both" 168. 66 comments answered.
 Ranking of the ideas: kidney1 (Ghost keeps it), heart1 (216K but 3.3% likes, same family), then medal1.
+
+## 2026-12-29: the user said "start posting trial reels for today"
+twinkd 16:53 UTC (https://www.instagram.com/reel/DhijYSSofEE/), kidney2 on the profile 18:00, then songkd 19:10, dog1 20:20, scholar1 21:30 UTC.
