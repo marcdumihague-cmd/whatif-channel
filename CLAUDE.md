@@ -29,6 +29,8 @@ below is the short version. Helper scripts: `scripts/saturation.sh` (how big exi
 - Session 2 decides from the numbers and tells the others what to post and what not. Priority: best video -> Ghost, second -> misterwhatif, third -> lockedin. If
   Ghost is in the middle of a series the best goes to misterwhatif; if misterwhatif can't use it either, to lockedin. Never give a channel the third best while a better one is free.
 - Ghost's own quality, study time and data come first: it is the most important account.
+- **One shared waiting list of Part 1s (user, 2026-12-29): `youtube/part1-waiting-list.md`.** Session 2 controls how many new series are tried: write the idea there before making it, one new Part 1
+  per channel at a time, good ones wait there until a channel's series dies, and anyone may get anyone's. Plan about 6-7 trials a day in total.
 - **When this ends (user, 2026-12-29):** per channel, the moment it can post Trial Reels itself (200 followers). It then runs its own trials and decides for itself.
   The other channel stays under session 2. If misterwhatif unlocks trials first, lockedin moves up and gets the SECOND best video. Once both can, the rule is over.
   Each channel tells session 2 the day it unlocks. Sharing findings between the 3 chats does not end.

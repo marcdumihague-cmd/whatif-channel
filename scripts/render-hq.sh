@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # Render a film that has its own entry file (HQ and comic styles), in 4 parallel chunks, joined with the episode's mix.
-#   scripts/render-hq.sh <episode> <entry.ts> <Composition>     e.g. scripts/render-hq.sh kidney1 src/kd/index.ts Kidney1
+#   scripts/render-hq.sh <episode> <entry.ts> <Composition> [extra seconds at the end]     e.g. scripts/render-hq.sh kidney1 src/kd/index.ts Kidney1
 # Bundles once; a chunk that shows no progress for 60 s is restarted (chunks used to hang at "Bundling 100%").
 # Length = end of the last line + 0.55 s, the same formula as `duration` in the Film files. Writes video/out/<episode>.mp4.
 set -euo pipefail
 cd "$(dirname "$0")/../video"
-name=$1 entry=$2 comp=$3
+name=$1 entry=$2 comp=$3 hold=${4:-0}
 O=out/$name-hq T=${TMPDIR:-/tmp}/hq-$name
 mkdir -p "$O"
-N=$(python3 -c "import json,math,sys; print(math.ceil((json.load(open(sys.argv[1]))['lines'][-1]['end'] + 0.55) * 30))" "public/$name/timeline.json")
+N=$(python3 -c "import json,math,sys; print(math.ceil((json.load(open(sys.argv[1]))['lines'][-1]['end'] + 0.55 + float(sys.argv[2])) * 30))" "public/$name/timeline.json" "$hold")
 Q=$(( (N + 3) / 4 )); pids=()
 rm -rf "$T/site"; mkdir -p "$T/b"
 TMPDIR=$T/b timeout 300 npx remotion bundle "$entry" --out-dir "$T/site" > "$O/bundle.log" 2>&1 || { echo "bundling failed, see video/$O/bundle.log"; exit 1; }
