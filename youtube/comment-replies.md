@@ -66,6 +66,11 @@ account's posts** (through the Meta API, same token it posts with). This guide c
 Replying to the FIRST comments on the NEWEST video matters most: the first hours decide how far Instagram pushes a
 Reel, and replies there double the comment count and pull people back into the thread. So, after every new post
 (trials and follower post):
-- Reply to every new comment on the new video in rounds: ~30 min, 1 h, 2 h and 3 h after posting (send_later), then
+- Reply to every new comment on the new video in rounds (how many: last section, user rule 2026-12-29; send_later), then
   in the daily round.
 - The newest video always comes first; older posts only when the new one is done.
+
+## How many comments to answer (user rule, 2026-12-29; replaces the "every comment, 4 rounds" plan)
+- **0-2 h after posting: all of them** (rounds at ~30 min, 1 h, 2 h). Still skip crude, offensive and spam ones.
+- **2-5 h: some**, about 1 in 3: questions, funny ones, own ideas and long ones first; leave plain "A" / "B" / "both" alone.
+- **The next day: some more**, one round, same choice. After that, stop.
