@@ -174,7 +174,7 @@ night videos of 2026-12-27 wait for the user's OK before any trial.
 user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
 comments. **The first hours of each new video matter most**: reply to its first comments in rounds ~30 min, 1 h, 2 h
 and 3 h after posting. Style and API: `youtube/comment-replies.md`.
-**How many to answer (user, 2026-12-29, given to session 3):** hours 0-2 after posting: answer ALL comments; hours 2-5: only some of them; the next day: some more.
+**How many to answer (user, 2026-12-29, given to sessions 2 and 3):** hours 0-2 after posting: answer ALL comments; hours 2-5: only some of them; the next day: some more.
 Rounds at ~30 min, 1 h, 2 h (all), 3 h, 4 h, 5 h (some), next day (some).
 
 **Hashtags (user rule, 2026-12-12):** exactly THREE hashtags on every video on every platform, never #pov
