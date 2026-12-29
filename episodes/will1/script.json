@@ -19,21 +19,21 @@
    "id": "out",
    "scene": "door",
    "who": "VERA",
-   "text": "Get out of my house, you worthless little freak!",
+   "text": "Your dad's 12 million is mine now! Get out, you little freak!",
    "hit": true
   },
   {
    "id": "mid",
    "scene": "door",
    "who": "NARRATOR",
-   "text": "It's not her house. At midnight, it's yours.",
+   "text": "She's wrong. At midnight, all of it is yours.",
    "hit": true
   },
   {
    "id": "dad",
    "scene": "study",
    "who": "NARRATOR",
-   "text": "Your dad left you everything. 12 million dollars. You just have to turn 18."
+   "text": "Your dad left you everything. The house. The money. You just have to turn 18."
   },
   {
    "id": "hour",

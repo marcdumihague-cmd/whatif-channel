@@ -1,94 +1,98 @@
 {
- "duration": 50.18,
- "estimated": true,
+ "duration": 42.663,
  "lines": [
   {
    "id": "where",
    "scene": "hall",
    "who": "DOCTOR",
    "text": "His heart is stopping! Where's the donor?",
+   "hit": true,
    "start": 0.0,
-   "end": 2.72
+   "end": 2.13
   },
   {
    "id": "ran",
    "scene": "hall",
    "who": "NARRATOR",
    "text": "The donor is Brett. He hates you. And he just ran.",
-   "start": 2.9,
-   "end": 7.02
+   "hit": true,
+   "start": 2.31,
+   "end": 5.662
   },
   {
    "id": "recap",
    "scene": "ward",
    "who": "NARRATOR",
    "text": "You gave your last good kidney to your crush's dad. In secret. And Brett took the credit.",
-   "start": 7.32,
-   "end": 13.54
+   "start": 5.962,
+   "end": 11.195
   },
   {
    "id": "deal",
    "scene": "ward",
    "who": "NARRATOR",
    "text": "You told them the truth. So he named his price. 500,000 dollars.",
-   "start": 13.72,
-   "end": 18.18
+   "start": 11.375,
+   "end": 15.818
   },
   {
    "id": "thanks",
    "scene": "truck",
    "who": "BRETT",
    "text": "Thanks for the money, loser! Good luck in there!",
-   "start": 18.48,
-   "end": 21.9
+   "hit": true,
+   "start": 16.118,
+   "end": 18.373
   },
   {
    "id": "coward",
    "scene": "hall",
    "who": "DAD",
    "text": "I paid you to save him! You coward!",
-   "start": 22.2,
-   "end": 25.27
+   "start": 18.673,
+   "end": 20.934
   },
   {
    "id": "ten",
    "scene": "ward",
    "who": "NARRATOR",
    "text": "10 minutes left. No kidney. Then Ivy rolls up her sleeve.",
-   "start": 25.57,
-   "end": 29.69
+   "start": 21.234,
+   "end": 26.254
   },
   {
    "id": "test",
    "scene": "ward",
    "who": "IVY",
    "text": "Test me. I don't care what it costs.",
-   "start": 29.87,
-   "end": 32.94
+   "start": 26.434,
+   "end": 28.766
   },
   {
    "id": "match",
    "scene": "lab",
    "who": "DOCTOR",
    "text": "She's a match. But her heart is weak. She might not wake up.",
-   "start": 33.24,
-   "end": 38.06
+   "hit": true,
+   "start": 29.066,
+   "end": 32.48
   },
   {
    "id": "no",
    "scene": "ward",
    "who": "DAD",
    "text": "No. He gave me his kidney. So give it back to him.",
-   "start": 38.36,
-   "end": 42.83
+   "hit": true,
+   "start": 32.78,
+   "end": 36.14
   },
   {
    "id": "vote",
    "scene": "ward",
    "who": "NARRATOR",
    "text": "Take Ivy's kidney, and risk her life? Or take yours back, and lose her dad? A or B?",
-   "start": 43.01,
-   "end": 49.58
+   "start": 36.32,
+   "end": 41.463
   }
  ]
 }
