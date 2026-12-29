@@ -1,0 +1,90 @@
+{
+ "title": "I Went To Jail For My Crush's Brother (Part 1)",
+ "series": "jail",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.24,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "MOM": "gwen",
+  "DEAN": "dean",
+  "LIA": "waitress"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "get",
+   "scene": "porch",
+   "who": "MOM",
+   "text": "You almost killed my son! Get away from my daughter!",
+   "hit": true
+  },
+  {
+   "id": "year",
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "You just did a year in jail for that crash. But you weren't driving.",
+   "hit": true
+  },
+  {
+   "id": "dean",
+   "scene": "car",
+   "who": "NARRATOR",
+   "text": "Her brother was."
+  },
+  {
+   "id": "beg",
+   "scene": "car",
+   "who": "DEAN",
+   "text": "I'm 18, they'll give me 10 years! You're only 16. Please, man!"
+  },
+  {
+   "id": "seat",
+   "scene": "car",
+   "who": "NARRATOR",
+   "text": "So you moved into the driver's seat.",
+   "hit": true
+  },
+  {
+   "id": "party",
+   "scene": "cell",
+   "who": "NARRATOR",
+   "text": "He got a hero's party. You got a cell."
+  },
+  {
+   "id": "wrote",
+   "scene": "porch",
+   "who": "LIA",
+   "text": "I wrote to you every week. Why didn't you ever answer?"
+  },
+  {
+   "id": "burn",
+   "scene": "burn",
+   "who": "NARRATOR",
+   "text": "You did. 52 letters. Dean burned every single one.",
+   "hit": true
+  },
+  {
+   "id": "who",
+   "scene": "porch",
+   "who": "DEAN",
+   "text": "Go on, tell her. Who's gonna believe a criminal?",
+   "hit": true
+  },
+  {
+   "id": "phone",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "Then your old phone turns on. It filmed everything that night."
+  },
+  {
+   "id": "vote",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "Show her, and send her brother to prison? Or keep it, and he does everything you say? A or B?"
+  }
+ ]
+}

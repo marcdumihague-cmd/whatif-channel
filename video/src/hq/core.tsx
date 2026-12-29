@@ -40,7 +40,7 @@ export const Plane: React.FC<{ d?: number; blur?: number; o?: number; blend?: Re
 };
 
 // ---------- acting ----------
-export type Who = "ME" | "IVY" | "HALE" | "BRETT" | "NURSE" | "DOCTOR" | "NOAH" | "NORA" | "COLE" | "MILO" | "LNORA" | "TANNER" | "REED" | "JACE" | "ZOE" | "SAM" | "COLT" | "MIA"; // REED..MIA = Ghost's redrawn trials; NOAH, NORA, COLE = misterwhatif's cast; MILO, LNORA, TANNER = lockedin's
+export type Who = "ME" | "IVY" | "HALE" | "BRETT" | "NURSE" | "DOCTOR" | "NOAH" | "NORA" | "COLE" | "MILO" | "LNORA" | "TANNER" | "REED" | "JACE" | "ZOE" | "SAM" | "COLT" | "MIA" | "FINN" | "DEAN" | "LIA" | "GWEN" | "KIT" | "VERA" | "JUNE"; // FINN..GWEN = jail1, KIT..JUNE = will1; REED..MIA = Ghost's redrawn trials; NOAH, NORA, COLE = misterwhatif's cast; MILO, LNORA, TANNER = lockedin's
 export type Emo = "neutral" | "happy" | "love" | "smug" | "angry" | "furious" | "sad" | "cry" | "shocked" | "scared" | "worried" | "determined" | "laugh" | "asleep";
 export type Lip = { o: number; v: string }; // mouth opening 0..1 and mouth shape for this frame, from lips.json: X rest, A closed (m/b/p), B teeth, C open, D wide open, E round, F pucker, G f/v, H l
 // lips.json (tts/lipsync.py) uses other letters: M closed, F f/v, O round, E wide, A open. Without this an open "A" is drawn as a shut mouth.

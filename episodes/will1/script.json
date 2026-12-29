@@ -1,0 +1,96 @@
+{
+ "title": "My Stepmom Threw Me Out Of My Own House (Part 1)",
+ "series": "will",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.24,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "VERA": "vera",
+  "JUNE": "lily",
+  "YOU": "you"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "out",
+   "scene": "door",
+   "who": "VERA",
+   "text": "Get out of my house, you worthless little freak!",
+   "hit": true
+  },
+  {
+   "id": "mid",
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "It's not her house. At midnight, it's yours.",
+   "hit": true
+  },
+  {
+   "id": "dad",
+   "scene": "study",
+   "who": "NARRATOR",
+   "text": "Your dad left you everything. 12 million dollars. You just have to turn 18."
+  },
+  {
+   "id": "hour",
+   "scene": "rain",
+   "who": "NARRATOR",
+   "text": "That's in one hour. And she has no idea."
+  },
+  {
+   "id": "june",
+   "scene": "door",
+   "who": "JUNE",
+   "text": "It's his birthday! You can't just throw him out!"
+  },
+  {
+   "id": "shame",
+   "scene": "door",
+   "who": "VERA",
+   "text": "Oh, sweetie. His own father was ashamed of him.",
+   "hit": true
+  },
+  {
+   "id": "clock",
+   "scene": "clock",
+   "who": "NARRATOR",
+   "text": "Then the clock hits 12."
+  },
+  {
+   "id": "party",
+   "scene": "party",
+   "who": "YOU",
+   "text": "Party's over, Vera. Get out of my house.",
+   "hit": true
+  },
+  {
+   "id": "smile",
+   "scene": "party",
+   "who": "NARRATOR",
+   "text": "And she just smiles."
+  },
+  {
+   "id": "letter",
+   "scene": "fire",
+   "who": "VERA",
+   "text": "I knew all along. This is your dad's last letter. Sign me the house, or it burns.",
+   "hit": true
+  },
+  {
+   "id": "never",
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "You've never seen it. It's the last thing he ever wrote."
+  },
+  {
+   "id": "vote",
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "Sign away 12 million, and read his letter? Or keep the house, and watch it burn? A or B?"
+  }
+ ]
+}
