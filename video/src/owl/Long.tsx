@@ -41,9 +41,9 @@ const Chapter: React.FC<{ t: number; at: number; text: string }> = ({ t, at, tex
   const k = Math.min(1, pop(t, at)), out = ease(t, at + 1.75, at + 2.1);
   const [part, name] = text.split(" · ");
   return (
-    <div style={{ position: "absolute", top: 330, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, opacity: 1 - out, transform: `scale(${1.5 - 0.5 * k})` }}>
+    <div style={{ position: "absolute", top: 44, left: 60, right: 460, textAlign: "center", fontFamily: font, fontWeight: 900, opacity: 1 - out, transform: `scale(${1.5 - 0.5 * k})` }}>
       <span style={{ display: "inline-block", padding: "6px 26px", borderRadius: 14, background: "#FFE14A", border: "6px solid #0B0E1A", fontSize: 46, color: "#0B0E1A", transform: "rotate(-3deg)" }}>{part}</span>
-      <div style={{ marginTop: 10, fontSize: 120, color: "#FFFFFF", WebkitTextStroke: "16px #0B0E1A", paintOrder: "stroke fill", letterSpacing: 4 }}>{name}</div>
+      <div style={{ marginTop: 10, fontSize: 108, color: "#FFFFFF", WebkitTextStroke: "16px #0B0E1A", paintOrder: "stroke fill", letterSpacing: 4 }}>{name}</div>
     </div>
   );
 };

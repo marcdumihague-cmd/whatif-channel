@@ -1,0 +1,121 @@
+{
+ "duration": 54.55,
+ "estimated": true,
+ "lines": [
+  {
+   "id": "maid",
+   "scene": "caf",
+   "who": "COLE",
+   "text": "Pick it up, maid. With your hands!",
+   "start": 0.0,
+   "end": 2.72
+  },
+  {
+   "id": "mom",
+   "scene": "caf",
+   "who": "NARRATOR",
+   "text": "That's your mom. And nobody at this school knows.",
+   "hit": true,
+   "start": 2.88,
+   "end": 6.3
+  },
+  {
+   "id": "floors",
+   "scene": "caf",
+   "who": "NARRATOR",
+   "text": "She scrubs these floors, so you can study here for free.",
+   "start": 6.46,
+   "end": 10.58
+  },
+  {
+   "id": "dont",
+   "scene": "caf",
+   "who": "NARRATOR",
+   "text": "She looks at you, and shakes her head. Don't.",
+   "start": 10.74,
+   "end": 14.16
+  },
+  {
+   "id": "know",
+   "scene": "caf",
+   "who": "COLE",
+   "text": "What are you staring at? You know her?",
+   "start": 14.32,
+   "end": 17.39
+  },
+  {
+   "id": "yes",
+   "scene": "caf",
+   "who": "YOU",
+   "text": "Yeah. She's my mom.",
+   "hit": true,
+   "start": 17.55,
+   "end": 19.22
+  },
+  {
+   "id": "kneel",
+   "scene": "floor",
+   "who": "NARRATOR",
+   "text": "You get down on the floor next to her. And then your crush does too.",
+   "start": 19.48,
+   "end": 25.0
+  },
+  {
+   "id": "watch",
+   "scene": "floor",
+   "who": "COLE",
+   "text": "Cute. Now ask your mom where my 5,000 dollar watch is.",
+   "start": 25.16,
+   "end": 29.28
+  },
+  {
+   "id": "cart",
+   "scene": "cart",
+   "who": "NARRATOR",
+   "text": "It's in her cleaning cart. The whole cafeteria gasps.",
+   "start": 29.54,
+   "end": 32.96
+  },
+  {
+   "id": "fired",
+   "scene": "fired",
+   "who": "REED",
+   "text": "You're fired. And your son is out of this school.",
+   "start": 33.22,
+   "end": 36.98
+  },
+  {
+   "id": "never",
+   "scene": "fired",
+   "who": "MOM",
+   "text": "I never touched it. I swear.",
+   "start": 37.14,
+   "end": 39.52
+  },
+  {
+   "id": "wink",
+   "scene": "fired",
+   "who": "NARRATOR",
+   "text": "Behind him, Cole is smiling at you.",
+   "start": 39.68,
+   "end": 42.4
+  },
+  {
+   "id": "film",
+   "scene": "film",
+   "who": "NORA",
+   "text": "Noah. I was filming the whole time. Look who put it there.",
+   "hit": true,
+   "start": 42.66,
+   "end": 47.12
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Play it on the big screen, right now? Or make Cole scrub this floor first? A or B?",
+   "start": 47.38,
+   "end": 53.95
+  }
+ ]
+}

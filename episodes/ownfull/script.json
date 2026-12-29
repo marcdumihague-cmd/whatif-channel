@@ -1,5 +1,5 @@
 {
- "title": "My Crush's Dad Doesn't Know I Own His Company (The Full Story)",
+ "title": "My Crush's Dad Doesn't Know I Own His Company (Full Story)",
  "series": "own",
  "pace": {
   "gap": 0.18,
@@ -12,43 +12,14 @@
   "DAD": "older",
   "ASSIST": "woman2",
   "HOST": "woman2",
-  "UNCLE": "man"
+  "UNCLE": "man",
+  "JUDGE": "woman2",
+  "VERA": "mom",
+  "GRANDPA": "grandpa",
+  "WAITRESS": "waitress"
  },
  "facts": [],
  "lines": [
-  {
-   "scene": "p4:hook",
-   "who": "DAD",
-   "text": "He's a thief! That money isn't his!",
-   "take": "episodes/ownfull/takes/p4_0.wav",
-   "speed": 1,
-   "src": [
-    4,
-    0,
-    0.0
-   ]
-  },
-  {
-   "scene": "p4:hook",
-   "who": "NARRATOR",
-   "text": "Live TV. 2 million watching. And he's sitting right next to you.",
-   "take": "episodes/ownfull/takes/p4_1.wav",
-   "speed": 1,
-   "src": [
-    4,
-    1,
-    2.876
-   ]
-  },
-  {
-   "scene": "p1:new2",
-   "who": "NARRATOR",
-   "text": "How does a 16 year old end up on live TV with her dad? 1 month ago, you were just the broke kid on her porch.",
-   "vis": [
-    1,
-    0.0
-   ]
-  },
   {
    "scene": "p1:porch",
    "who": "DAD",
@@ -60,7 +31,7 @@
     0,
     0.0
    ],
-   "chapter": "PART 1 · THE SECRET"
+   "hit": true
   },
   {
    "scene": "p1:porch",
@@ -96,6 +67,30 @@
     1,
     3,
     12.465
+   ]
+  },
+  {
+   "scene": "p8:env",
+   "who": "NARRATOR",
+   "text": "He made you pancakes every Sunday. He never once said he was rich.",
+   "take": "episodes/ownfull/takes/p8_0.wav",
+   "speed": 1,
+   "src": [
+    8,
+    0,
+    0.0
+   ]
+  },
+  {
+   "scene": "p8:env",
+   "who": "NARRATOR",
+   "text": "And 1 sealed envelope. Open this when you want to fire everyone.",
+   "take": "episodes/ownfull/takes/p8_1.wav",
+   "speed": 1,
+   "src": [
+    8,
+    1,
+    5.0
    ]
   },
   {
@@ -135,15 +130,27 @@
    ]
   },
   {
-   "scene": "p1:board",
-   "who": "ASSIST",
-   "text": "Sir, sign the layoff list. 300 names. Today.",
-   "take": "episodes/ownfull/takes/p1_7.wav",
+   "scene": "p8:vera",
+   "who": "NARRATOR",
+   "text": "This is Vera. 20 years as your grandpa's right hand.",
+   "take": "episodes/ownfull/takes/p8_2.wav",
    "speed": 1,
    "src": [
-    1,
-    7,
-    25.894
+    8,
+    2,
+    9.77
+   ]
+  },
+  {
+   "scene": "p8:vera",
+   "who": "VERA",
+   "text": "Sign the layoff list, sir. 300 names. Today.",
+   "take": "episodes/ownfull/takes/p8_3.wav",
+   "speed": 1,
+   "src": [
+    8,
+    3,
+    13.72
    ]
   },
   {
@@ -156,7 +163,8 @@
     1,
     8,
     29.714
-   ]
+   ],
+   "hit": true
   },
   {
    "scene": "p1:call",
@@ -192,16 +200,57 @@
     1,
     11,
     38.592
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:save",
+   "who": "NARRATOR",
+   "text": "One signature, and they're all gone. You put the pen down.",
+   "take": "episodes/ownfull/takes/p8_4.wav",
+   "speed": 1,
+   "src": [
+    8,
+    4,
+    17.09
    ]
   },
   {
-   "scene": "p1:new15",
-   "who": "NARRATOR",
-   "text": "One signature, and he's gone. So you save his job. But first, you show him who you are.",
-   "vis": [
-    1,
-    38.592
+   "scene": "p8:save",
+   "who": "VERA",
+   "text": "Sir? The list?",
+   "take": "episodes/ownfull/takes/p8_5.wav",
+   "speed": 1,
+   "src": [
+    8,
+    5,
+    21.38
    ]
+  },
+  {
+   "scene": "p8:save",
+   "who": "YOU",
+   "text": "Nobody gets fired today.",
+   "take": "episodes/ownfull/takes/p8_6.wav",
+   "speed": 1,
+   "src": [
+    8,
+    6,
+    22.89
+   ]
+  },
+  {
+   "scene": "p8:save",
+   "who": "NARRATOR",
+   "text": "Then you turn the chair around.",
+   "take": "episodes/ownfull/takes/p8_7.wav",
+   "speed": 1,
+   "src": [
+    8,
+    7,
+    24.74
+   ],
+   "hit": true
   },
   {
    "scene": "p2:hook",
@@ -214,7 +263,8 @@
     0,
     0.0
    ],
-   "chapter": "PART 2 · THE DEAL"
+   "hit": true,
+   "chapter": "CHAPTER 2 · THE DEAL"
   },
   {
    "scene": "p2:hook",
@@ -298,7 +348,8 @@
     2,
     10,
     34.034
-   ]
+   ],
+   "hit": true
   },
   {
    "scene": "p2:porch",
@@ -310,40 +361,167 @@
     2,
     11,
     36.193
-   ]
-  },
-  {
-   "scene": "p2:new25",
-   "who": "NARRATOR",
-   "text": "You never answer her. Because now you know what he is. And you're done.",
-   "vis": [
-    2,
-    36.193
-   ]
-  },
-  {
-   "scene": "p3:hook",
-   "who": "DAD",
-   "text": "Please! Not in front of my daughter!",
-   "take": "episodes/ownfull/takes/p3_0.wav",
-   "speed": 1,
-   "src": [
-    3,
-    0,
-    0.0
    ],
-   "chapter": "PART 3 · FIRED"
+   "hit": true
   },
   {
-   "scene": "p3:hook",
-   "who": "NARRATOR",
-   "text": "Too late. You're firing him. In front of everyone.",
-   "take": "episodes/ownfull/takes/p3_1.wav",
+   "scene": "p8:sold",
+   "who": "YOU",
+   "text": "No. I saved his job. And he sold you for it.",
+   "take": "episodes/ownfull/takes/p8_8.wav",
    "speed": 1,
    "src": [
-    3,
-    1,
-    2.44
+    8,
+    8,
+    27.41
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:sold",
+   "who": "ELLA",
+   "text": "Then he'll say it again at breakfast. And I'll be recording.",
+   "take": "episodes/ownfull/takes/p8_9.wav",
+   "speed": 1,
+   "src": [
+    8,
+    9,
+    31.71
+   ]
+  },
+  {
+   "scene": "p8:date",
+   "who": "NARRATOR",
+   "text": "So you go on a fake date. With your real crush.",
+   "take": "episodes/ownfull/takes/p8_10.wav",
+   "speed": 1,
+   "src": [
+    8,
+    10,
+    36.13
+   ],
+   "chapter": "CHAPTER 3 · THE FAKE DATE"
+  },
+  {
+   "scene": "p8:date",
+   "who": "NARRATOR",
+   "text": "Her dad drives. Her dad picks the restaurant. Her dad pulls up a chair.",
+   "take": "episodes/ownfull/takes/p8_11.wav",
+   "speed": 1,
+   "src": [
+    8,
+    11,
+    40.43
+   ]
+  },
+  {
+   "scene": "p8:date",
+   "who": "DAD",
+   "text": "3 lobsters! And a steak to go! My son is paying!",
+   "take": "episodes/ownfull/takes/p8_12.wav",
+   "speed": 1,
+   "src": [
+    8,
+    12,
+    45.77
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:date",
+   "who": "ELLA",
+   "text": "I am so, so sorry.",
+   "take": "episodes/ownfull/takes/p8_13.wav",
+   "speed": 1,
+   "src": [
+    8,
+    13,
+    50.07
+   ]
+  },
+  {
+   "scene": "p8:date",
+   "who": "YOU",
+   "text": "It's fine. This is the best worst date of my life.",
+   "take": "episodes/ownfull/takes/p8_14.wav",
+   "speed": 1,
+   "src": [
+    8,
+    14,
+    52.27
+   ]
+  },
+  {
+   "scene": "p8:bill",
+   "who": "NARRATOR",
+   "text": "The bill is 1,140 dollars. You pay it like it's gum.",
+   "take": "episodes/ownfull/takes/p8_15.wav",
+   "speed": 1,
+   "src": [
+    8,
+    15,
+    56.69
+   ]
+  },
+  {
+   "scene": "p8:bill",
+   "who": "DAD",
+   "text": "Look at that. The kid can afford dinner.",
+   "take": "episodes/ownfull/takes/p8_16.wav",
+   "speed": 1,
+   "src": [
+    8,
+    16,
+    60.99
+   ]
+  },
+  {
+   "scene": "p8:walk",
+   "who": "ELLA",
+   "text": "Was any of that real? For you?",
+   "take": "episodes/ownfull/takes/p8_17.wav",
+   "speed": 1,
+   "src": [
+    8,
+    17,
+    64.36
+   ]
+  },
+  {
+   "scene": "p8:walk",
+   "who": "YOU",
+   "text": "All of it.",
+   "take": "episodes/ownfull/takes/p8_18.wav",
+   "speed": 1,
+   "src": [
+    8,
+    18,
+    67.26
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:walk",
+   "who": "NARRATOR",
+   "text": "2.4 billion dollars. And your hands are shaking.",
+   "take": "episodes/ownfull/takes/p8_19.wav",
+   "speed": 1,
+   "src": [
+    8,
+    19,
+    68.76
+   ]
+  },
+  {
+   "scene": "p8:walk",
+   "who": "NARRATOR",
+   "text": "And on the porch, her phone records everything her dad says.",
+   "take": "episodes/ownfull/takes/p8_20.wav",
+   "speed": 1,
+   "src": [
+    8,
+    20,
+    72.01
    ]
   },
   {
@@ -356,7 +534,8 @@
     3,
     5,
     16.129
-   ]
+   ],
+   "chapter": "CHAPTER 4 · FIRED"
   },
   {
    "scene": "p3:office",
@@ -416,7 +595,8 @@
     3,
     10,
     31.497
-   ]
+   ],
+   "hit": true
   },
   {
    "scene": "p3:meeting",
@@ -428,7 +608,8 @@
     3,
     11,
     33.787
-   ]
+   ],
+   "hit": true
   },
   {
    "scene": "p3:payoff",
@@ -464,7 +645,8 @@
     3,
     14,
     42.768
-   ]
+   ],
+   "hit": true
   },
   {
    "scene": "p3:payoff",
@@ -503,12 +685,15 @@
    ]
   },
   {
-   "scene": "p3:new41",
-   "who": "NARRATOR",
-   "text": "So you say yes to the TV show. Which brings us back to right now.",
-   "vis": [
-    3,
-    51.08
+   "scene": "p8:booked",
+   "who": "VERA",
+   "text": "Go on the show, sir. Clear your name. I already booked it.",
+   "take": "episodes/ownfull/takes/p8_21.wav",
+   "speed": 1,
+   "src": [
+    8,
+    21,
+    76.43
    ]
   },
   {
@@ -522,7 +707,20 @@
     0,
     0.0
    ],
-   "chapter": "PART 4 · LIVE TV"
+   "hit": true,
+   "chapter": "CHAPTER 5 · LIVE TV"
+  },
+  {
+   "scene": "p4:hook",
+   "who": "NARRATOR",
+   "text": "Live TV. 2 million watching. And he's sitting right next to you.",
+   "take": "episodes/ownfull/takes/p4_1.wav",
+   "speed": 1,
+   "src": [
+    4,
+    1,
+    2.876
+   ]
   },
   {
    "scene": "p4:studio",
@@ -594,7 +792,8 @@
     4,
     9,
     30.108
-   ]
+   ],
+   "hit": true
   },
   {
    "scene": "p4:payoff",
@@ -606,7 +805,8 @@
     4,
     10,
     32.404
-   ]
+   ],
+   "hit": true
   },
   {
    "scene": "p4:payoff",
@@ -618,7 +818,8 @@
     4,
     11,
     35.727
-   ]
+   ],
+   "hit": true
   },
   {
    "scene": "p4:payoff",
@@ -654,38 +855,1012 @@
     4,
     14,
     44.614
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:storm",
+   "who": "NARRATOR",
+   "text": "By midnight, the whole internet picks a side. Your company loses 300 million dollars in 1 day.",
+   "take": "episodes/ownfull/takes/p8_22.wav",
+   "speed": 1,
+   "src": [
+    8,
+    22,
+    81.2
    ]
   },
   {
-   "scene": "p4:new54",
-   "who": "NARRATOR",
-   "text": "Fake will? The company, the money, Ella. All of it, gone? Would you fight him in court, or ask her dad for help? Tell me in the comments.",
-   "vis": [
-    4,
-    44.614
+   "scene": "p8:settle",
+   "who": "VERA",
+   "text": "Settle, sir. Quietly. Just give him what he wants.",
+   "take": "episodes/ownfull/takes/p8_23.wav",
+   "speed": 1,
+   "src": [
+    8,
+    23,
+    87.72
    ]
   },
   {
-   "scene": "p4:new55",
-   "who": "NARRATOR",
-   "text": "Want another story like this? It's right here.",
-   "vis": [
+   "scene": "p8:settle",
+   "who": "YOU",
+   "text": "No. He gets a DNA test.",
+   "take": "episodes/ownfull/takes/p8_24.wav",
+   "speed": 1,
+   "src": [
+    8,
+    24,
+    91.32
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p5:court",
+   "who": "UNCLE",
+   "text": "A test? Look at me, kid. I have his eyes. I have his name.",
+   "take": "episodes/ownfull/takes/p5_4.wav",
+   "speed": 1,
+   "src": [
+    5,
     4,
-    44.614
+    16.882
+   ],
+   "chapter": "CHAPTER 6 · THE TEST"
+  },
+  {
+   "scene": "p5:court",
+   "who": "YOU",
+   "text": "Then you won't mind opening your mouth.",
+   "take": "episodes/ownfull/takes/p5_5.wav",
+   "speed": 1,
+   "src": [
+    5,
+    5,
+    21.2
+   ]
+  },
+  {
+   "scene": "p5:court",
+   "who": "NARRATOR",
+   "text": "One swab. 3 days. And now the whole city is watching.",
+   "take": "episodes/ownfull/takes/p5_6.wav",
+   "speed": 1,
+   "src": [
+    5,
+    6,
+    23.047
+   ]
+  },
+  {
+   "scene": "p5:hook",
+   "who": "JUDGE",
+   "text": "The DNA results are in.",
+   "take": "episodes/ownfull/takes/p5_0.wav",
+   "speed": 1,
+   "src": [
+    5,
+    0,
+    0.0
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p5:hook",
+   "who": "NARRATOR",
+   "text": "If he's really your grandpa's son, you lose 2.4 billion dollars. Today.",
+   "take": "episodes/ownfull/takes/p5_1.wav",
+   "speed": 1,
+   "src": [
+    5,
+    1,
+    1.551
+   ]
+  },
+  {
+   "scene": "p5:result",
+   "who": "JUDGE",
+   "text": "Match with the late owner: zero percent.",
+   "take": "episodes/ownfull/takes/p5_7.wav",
+   "speed": 1,
+   "src": [
+    5,
+    7,
+    27.493
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p5:result",
+   "who": "NARRATOR",
+   "text": "Zero. Not his son. Not even a cousin.",
+   "take": "episodes/ownfull/takes/p5_8.wav",
+   "speed": 1,
+   "src": [
+    5,
+    8,
+    29.999
+   ]
+  },
+  {
+   "scene": "p5:result",
+   "who": "YOU",
+   "text": "You said the will was fake. Turns out, you are.",
+   "take": "episodes/ownfull/takes/p5_9.wav",
+   "speed": 1,
+   "src": [
+    5,
+    9,
+    33.232
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p5:result",
+   "who": "NARRATOR",
+   "text": "The officers cuff him. In front of every camera in the city.",
+   "take": "episodes/ownfull/takes/p5_10.wav",
+   "speed": 1,
+   "src": [
+    5,
+    10,
+    36.532
+   ]
+  },
+  {
+   "scene": "p5:twist",
+   "who": "UNCLE",
+   "text": "Wait! This wasn't my idea! Somebody paid me!",
+   "take": "episodes/ownfull/takes/p5_11.wav",
+   "speed": 1,
+   "src": [
+    5,
+    11,
+    40.396
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p5:twist",
+   "who": "JUDGE",
+   "text": "Paid you? Who?",
+   "take": "episodes/ownfull/takes/p5_12.wav",
+   "speed": 1,
+   "src": [
+    5,
+    12,
+    43.563
+   ]
+  },
+  {
+   "scene": "p5:twist",
+   "who": "NARRATOR",
+   "text": "He turns around. And points at the back row.",
+   "take": "episodes/ownfull/takes/p5_13.wav",
+   "speed": 1,
+   "src": [
+    5,
+    13,
+    45.264
+   ]
+  },
+  {
+   "scene": "p5:twist",
+   "who": "ELLA",
+   "text": "Dad?",
+   "take": "episodes/ownfull/takes/p5_14.wav",
+   "speed": 1,
+   "src": [
+    5,
+    14,
+    48.283
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p6:hook",
+   "who": "DAD",
+   "text": "Ella, don't listen to him! I never paid anyone!",
+   "take": "episodes/ownfull/takes/p6_0.wav",
+   "speed": 1,
+   "src": [
+    6,
+    0,
+    0.0
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p6:ask",
+   "who": "YOU",
+   "text": "Is it true? Did you pay him?",
+   "take": "episodes/ownfull/takes/p6_4.wav",
+   "speed": 1,
+   "src": [
+    6,
+    4,
+    15.51
+   ]
+  },
+  {
+   "scene": "p6:ask",
+   "who": "DAD",
+   "text": "Prove it, kid. You can't prove anything.",
+   "take": "episodes/ownfull/takes/p6_5.wav",
+   "speed": 1,
+   "src": [
+    6,
+    5,
+    17.571
+   ]
+  },
+  {
+   "scene": "p6:proof",
+   "who": "UNCLE",
+   "text": "I can. 50,000 dollars. From Rick Dawson.",
+   "take": "episodes/ownfull/takes/p6_6.wav",
+   "speed": 1,
+   "src": [
+    6,
+    6,
+    20.493
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p6:proof",
+   "who": "NARRATOR",
+   "text": "His name. His bank. His signature.",
+   "take": "episodes/ownfull/takes/p6_7.wav",
+   "speed": 1,
+   "src": [
+    6,
+    7,
+    23.945
+   ]
+  },
+  {
+   "scene": "p6:proof",
+   "who": "YOU",
+   "text": "You called me a thief on live TV. You're the thief.",
+   "take": "episodes/ownfull/takes/p6_8.wav",
+   "speed": 1,
+   "src": [
+    6,
+    8,
+    27.1
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p6:proof",
+   "who": "ELLA",
+   "text": "You made me date him. So you could rob him?",
+   "take": "episodes/ownfull/takes/p6_9.wav",
+   "speed": 1,
+   "src": [
+    6,
+    9,
+    30.422
+   ]
+  },
+  {
+   "scene": "p6:proof",
+   "who": "DAD",
+   "text": "Ella, I did it for us!",
+   "take": "episodes/ownfull/takes/p6_10.wav",
+   "speed": 1,
+   "src": [
+    6,
+    10,
+    33.736
+   ]
+  },
+  {
+   "scene": "p6:cuff",
+   "who": "NARRATOR",
+   "text": "The officers cuff him. In front of his daughter. In front of every camera.",
+   "take": "episodes/ownfull/takes/p6_11.wav",
+   "speed": 1,
+   "src": [
+    6,
+    11,
+    36.011
+   ]
+  },
+  {
+   "scene": "p6:bail",
+   "who": "JUDGE",
+   "text": "Bail is set at 1 million dollars.",
+   "take": "episodes/ownfull/takes/p6_12.wav",
+   "speed": 1,
+   "src": [
+    6,
+    12,
+    40.469
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p6:bail",
+   "who": "ELLA",
+   "text": "I don't have a million dollars.",
+   "take": "episodes/ownfull/takes/p6_13.wav",
+   "speed": 1,
+   "src": [
+    6,
+    13,
+    42.482
+   ]
+  },
+  {
+   "scene": "p6:bail",
+   "who": "NARRATOR",
+   "text": "But you do.",
+   "take": "episodes/ownfull/takes/p6_14.wav",
+   "speed": 1,
+   "src": [
+    6,
+    14,
+    44.928
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:wait",
+   "who": "ELLA",
+   "text": "Don't pay it. I want him to look at me first.",
+   "take": "episodes/ownfull/takes/p8_25.wav",
+   "speed": 1,
+   "src": [
+    8,
+    25,
+    93.99
+   ]
+  },
+  {
+   "scene": "p7:hook",
+   "who": "DAD",
+   "text": "Kid! Pay my bail! I'll give you anything!",
+   "take": "episodes/ownfull/takes/p7_0.wav",
+   "speed": 1,
+   "src": [
+    7,
+    0,
+    0.0
+   ],
+   "hit": true,
+   "chapter": "CHAPTER 7 · THE BAIL"
+  },
+  {
+   "scene": "p8:glass",
+   "who": "NARRATOR",
+   "text": "He called you a thief on live TV. Now he's begging. Through glass.",
+   "take": "episodes/ownfull/takes/p8_26.wav",
+   "speed": 1,
+   "src": [
+    7,
+    1,
+    2.511
+   ]
+  },
+  {
+   "scene": "p7:visit",
+   "who": "DAD",
+   "text": "Ella, baby. Tell him to pay. I'm your dad.",
+   "take": "episodes/ownfull/takes/p7_4.wav",
+   "speed": 1,
+   "src": [
+    7,
+    4,
+    16.188
+   ]
+  },
+  {
+   "scene": "p7:visit",
+   "who": "YOU",
+   "text": "This is 1 million dollars. Your bail.",
+   "take": "episodes/ownfull/takes/p7_5.wav",
+   "speed": 1,
+   "src": [
+    7,
+    5,
+    19.852
+   ]
+  },
+  {
+   "scene": "p7:visit",
+   "who": "DAD",
+   "text": "Yes! Give it to me! Slide it under!",
+   "take": "episodes/ownfull/takes/p7_6.wav",
+   "speed": 1,
+   "src": [
+    7,
+    6,
+    22.364
+   ]
+  },
+  {
+   "scene": "p7:payoff",
+   "who": "YOU",
+   "text": "You said I can't even afford her dinner. So it's hers.",
+   "take": "episodes/ownfull/takes/p7_7.wav",
+   "speed": 1,
+   "src": [
+    7,
+    7,
+    25.361
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p7:payoff",
+   "who": "ELLA",
+   "text": "It's for my own place, Dad. Far away from you.",
+   "take": "episodes/ownfull/takes/p7_8.wav",
+   "speed": 1,
+   "src": [
+    7,
+    8,
+    29.039
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p7:payoff",
+   "who": "NARRATOR",
+   "text": "The guard drags him back. Past every laughing inmate.",
+   "take": "episodes/ownfull/takes/p7_9.wav",
+   "speed": 1,
+   "src": [
+    7,
+    9,
+    32.565
+   ]
+  },
+  {
+   "scene": "p7:payoff",
+   "who": "DAD",
+   "text": "Ella! Ella, wait!",
+   "take": "episodes/ownfull/takes/p7_10.wav",
+   "speed": 1,
+   "src": [
+    7,
+    10,
+    36.076
+   ]
+  },
+  {
+   "scene": "p7:twist",
+   "who": "NARRATOR",
+   "text": "That night, your phone buzzes.",
+   "take": "episodes/ownfull/takes/p7_11.wav",
+   "speed": 1,
+   "src": [
+    7,
+    11,
+    38.125
+   ]
+  },
+  {
+   "scene": "p7:twist",
+   "who": "NARRATOR",
+   "text": "He's out. Somebody paid his bail.",
+   "take": "episodes/ownfull/takes/p7_12.wav",
+   "speed": 1,
+   "src": [
+    7,
+    12,
+    40.122
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p7:twist",
+   "who": "YOU",
+   "text": "Who would pay a million dollars for him?",
+   "take": "episodes/ownfull/takes/p7_13.wav",
+   "speed": 1,
+   "src": [
+    7,
+    13,
+    42.932
+   ]
+  },
+  {
+   "scene": "p7:twist",
+   "who": "NARRATOR",
+   "text": "The bank says it came from your company. Your own account.",
+   "take": "episodes/ownfull/takes/p7_14.wav",
+   "speed": 1,
+   "src": [
+    7,
+    14,
+    45.364
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:three",
+   "who": "NARRATOR",
+   "text": "Only 3 people can move that money. You. The bank. And Vera.",
+   "take": "episodes/ownfull/takes/p8_27.wav",
+   "speed": 1,
+   "src": [
+    8,
+    27,
+    103.52
+   ],
+   "chapter": "CHAPTER 8 · THE TRAITOR"
+  },
+  {
+   "scene": "p8:books",
+   "who": "ELLA",
+   "text": "Wait. We were losing our house. So where did my dad get 50,000 dollars?",
+   "take": "episodes/ownfull/takes/p8_28.wav",
+   "speed": 1,
+   "src": [
+    8,
+    28,
+    108.29
+   ]
+  },
+  {
+   "scene": "p8:books",
+   "who": "NARRATOR",
+   "text": "You open the company books. All night. Page after page.",
+   "take": "episodes/ownfull/takes/p8_29.wav",
+   "speed": 1,
+   "src": [
+    8,
+    29,
+    113.64
+   ]
+  },
+  {
+   "scene": "p8:books",
+   "who": "YOU",
+   "text": "50,000 dollars. From my account. The day before court.",
+   "take": "episodes/ownfull/takes/p8_30.wav",
+   "speed": 1,
+   "src": [
+    8,
+    30,
+    117.59
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:books",
+   "who": "ELLA",
+   "text": "And the TV show?",
+   "take": "episodes/ownfull/takes/p8_31.wav",
+   "speed": 1,
+   "src": [
+    8,
+    31,
+    121.19
+   ]
+  },
+  {
+   "scene": "p8:books",
+   "who": "YOU",
+   "text": "Also us.",
+   "take": "episodes/ownfull/takes/p8_32.wav",
+   "speed": 1,
+   "src": [
+    8,
+    32,
+    123.04
+   ]
+  },
+  {
+   "scene": "p8:sign",
+   "who": "NARRATOR",
+   "text": "Every attack came from inside your own building.",
+   "take": "episodes/ownfull/takes/p8_33.wav",
+   "speed": 1,
+   "src": [
+    8,
+    33,
+    124.31
+   ]
+  },
+  {
+   "scene": "p8:sign",
+   "who": "YOU",
+   "text": "And every page has the same signature.",
+   "take": "episodes/ownfull/takes/p8_34.wav",
+   "speed": 1,
+   "src": [
+    8,
+    34,
+    127.56
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:sign",
+   "who": "NARRATOR",
+   "text": "The woman who handed you a list, with Ella's dad on top.",
+   "take": "episodes/ownfull/takes/p8_35.wav",
+   "speed": 1,
+   "src": [
+    8,
+    35,
+    130.46
+   ]
+  },
+  {
+   "scene": "p8:vote",
+   "who": "NARRATOR",
+   "text": "8 a.m. You run to the boardroom. She started without you.",
+   "take": "episodes/ownfull/takes/p8_36.wav",
+   "speed": 1,
+   "src": [
+    8,
+    36,
+    135.23
+   ],
+   "chapter": "CHAPTER 9 · THE VOTE"
+  },
+  {
+   "scene": "p8:vote",
+   "who": "VERA",
+   "text": "All in favor of removing the child?",
+   "take": "episodes/ownfull/takes/p8_37.wav",
+   "speed": 1,
+   "src": [
+    8,
+    37,
+    139.53
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:vote",
+   "who": "NARRATOR",
+   "text": "Every single hand goes up.",
+   "take": "episodes/ownfull/takes/p8_38.wav",
+   "speed": 1,
+   "src": [
+    8,
+    38,
+    142.43
+   ]
+  },
+  {
+   "scene": "p8:proof",
+   "who": "YOU",
+   "text": "She paid for the fake heir! I have the pages!",
+   "take": "episodes/ownfull/takes/p8_39.wav",
+   "speed": 1,
+   "src": [
+    8,
+    39,
+    144.75
+   ]
+  },
+  {
+   "scene": "p8:proof",
+   "who": "VERA",
+   "text": "Screenshots. From a 16 year old. Those take 5 minutes to fake.",
+   "take": "episodes/ownfull/takes/p8_40.wav",
+   "speed": 1,
+   "src": [
+    8,
+    40,
+    148.7
+   ]
+  },
+  {
+   "scene": "p8:proof",
+   "who": "NARRATOR",
+   "text": "The real books? Erased at 6 a.m. One more signature, and the company is hers.",
+   "take": "episodes/ownfull/takes/p8_41.wav",
+   "speed": 1,
+   "src": [
+    8,
+    41,
+    153.35
+   ]
+  },
+  {
+   "scene": "p8:door",
+   "who": "NARRATOR",
+   "text": "Then the door opens. It's Ella's dad. Again.",
+   "take": "episodes/ownfull/takes/p8_42.wav",
+   "speed": 1,
+   "src": [
+    8,
+    42,
+    159.17
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:door",
+   "who": "VERA",
+   "text": "Security! That man is a criminal!",
+   "take": "episodes/ownfull/takes/p8_43.wav",
+   "speed": 1,
+   "src": [
+    8,
+    43,
+    162.42
+   ]
+  },
+  {
+   "scene": "p8:door",
+   "who": "DAD",
+   "text": "I am. And she's the one who paid me.",
+   "take": "episodes/ownfull/takes/p8_44.wav",
+   "speed": 1,
+   "src": [
+    8,
+    44,
+    164.97
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:play",
+   "who": "NARRATOR",
+   "text": "He puts his phone on the table. And presses play.",
+   "take": "episodes/ownfull/takes/p8_45.wav",
+   "speed": 1,
+   "src": [
+    8,
+    45,
+    168.69
+   ]
+  },
+  {
+   "scene": "p8:play",
+   "who": "VERA",
+   "text": "Put the kid on TV. Call him a thief. I'll pay for everything.",
+   "take": "episodes/ownfull/takes/p8_46.wav",
+   "speed": 1,
+   "src": [
+    8,
+    46,
+    172.64
+   ]
+  },
+  {
+   "scene": "p8:prison",
+   "who": "VERA",
+   "text": "You idiot! You'll go to prison too!",
+   "take": "episodes/ownfull/takes/p8_47.wav",
+   "speed": 1,
+   "src": [
+    8,
+    47,
+    177.75
+   ]
+  },
+  {
+   "scene": "p8:prison",
+   "who": "DAD",
+   "text": "I know. I have a daughter.",
+   "take": "episodes/ownfull/takes/p8_48.wav",
+   "speed": 1,
+   "src": [
+    8,
+    48,
+    180.65
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:hands",
+   "who": "NARRATOR",
+   "text": "One by one, the hands go down.",
+   "take": "episodes/ownfull/takes/p8_49.wav",
+   "speed": 1,
+   "src": [
+    8,
+    49,
+    183.32
+   ]
+  },
+  {
+   "scene": "p8:list",
+   "who": "YOU",
+   "text": "Vera. I finally signed your list.",
+   "take": "episodes/ownfull/takes/p8_50.wav",
+   "speed": 1,
+   "src": [
+    8,
+    50,
+    186.35
+   ]
+  },
+  {
+   "scene": "p8:list",
+   "who": "YOU",
+   "text": "It only has 1 name on it now.",
+   "take": "episodes/ownfull/takes/p8_51.wav",
+   "speed": 1,
+   "src": [
+    8,
+    51,
+    188.9
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:out",
+   "who": "NARRATOR",
+   "text": "Security walks her out. The other 300 keep their jobs.",
+   "take": "episodes/ownfull/takes/p8_52.wav",
+   "speed": 1,
+   "src": [
+    8,
+    52,
+    192.27
+   ]
+  },
+  {
+   "scene": "p8:car",
+   "who": "NARRATOR",
+   "text": "Her dad doesn't run. He walks back to the police car by himself.",
+   "take": "episodes/ownfull/takes/p8_53.wav",
+   "speed": 1,
+   "src": [
+    8,
+    53,
+    196.33
+   ],
+   "chapter": "CHAPTER 10 · THE DINNER"
+  },
+  {
+   "scene": "p8:car",
+   "who": "DAD",
+   "text": "Kid. Take her to dinner. Somewhere nice.",
+   "take": "episodes/ownfull/takes/p8_54.wav",
+   "speed": 1,
+   "src": [
+    8,
+    54,
+    201.33
+   ]
+  },
+  {
+   "scene": "p8:car",
+   "who": "ELLA",
+   "text": "I'll visit you, Dad. Sundays.",
+   "take": "episodes/ownfull/takes/p8_55.wav",
+   "speed": 1,
+   "src": [
+    8,
+    55,
+    204.23
+   ]
+  },
+  {
+   "scene": "p8:letter",
+   "who": "NARRATOR",
+   "text": "That night, you finally open grandpa's envelope.",
+   "take": "episodes/ownfull/takes/p8_56.wav",
+   "speed": 1,
+   "src": [
+    8,
+    56,
+    206.55
+   ]
+  },
+  {
+   "scene": "p8:letter",
+   "who": "GRANDPA",
+   "text": "Everybody in that building wanted my company, kiddo. You just wanted my pancakes. That's why it's yours.",
+   "take": "episodes/ownfull/takes/p8_57.wav",
+   "speed": 1,
+   "src": [
+    8,
+    57,
+    209.45
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:dinner",
+   "who": "NARRATOR",
+   "text": "So you take her to dinner.",
+   "take": "episodes/ownfull/takes/p8_58.wav",
+   "speed": 1,
+   "src": [
+    8,
+    58,
+    215.97
+   ]
+  },
+  {
+   "scene": "p8:dinner",
+   "who": "WAITRESS",
+   "text": "Um. Your card got declined.",
+   "take": "episodes/ownfull/takes/p8_59.wav",
+   "speed": 1,
+   "src": [
+    8,
+    59,
+    218.52
+   ]
+  },
+  {
+   "scene": "p8:dinner",
+   "who": "NARRATOR",
+   "text": "The bank froze every account. For the investigation.",
+   "take": "episodes/ownfull/takes/p8_60.wav",
+   "speed": 1,
+   "src": [
+    8,
+    60,
+    220.72
+   ]
+  },
+  {
+   "scene": "p8:dinner",
+   "who": "ELLA",
+   "text": "You own 2.4 billion dollars. And you can't even afford my dinner.",
+   "take": "episodes/ownfull/takes/p8_61.wav",
+   "speed": 1,
+   "src": [
+    8,
+    61,
+    223.97
+   ],
+   "hit": true
+  },
+  {
+   "scene": "p8:dinner",
+   "who": "NARRATOR",
+   "text": "She pays. 23 dollars. Best dinner of your life.",
+   "take": "episodes/ownfull/takes/p8_62.wav",
+   "speed": 1,
+   "src": [
+    8,
+    62,
+    228.62
+   ]
+  },
+  {
+   "scene": "p8:ask",
+   "who": "NARRATOR",
+   "text": "Would you forgive her dad? Tell me in the comments.",
+   "take": "episodes/ownfull/takes/p8_63.wav",
+   "speed": 1,
+   "src": [
+    8,
+    63,
+    232.34
+   ]
+  },
+  {
+   "scene": "p8:next",
+   "who": "NARRATOR",
+   "text": "And the next story? It's right here.",
+   "take": "episodes/ownfull/takes/p8_64.wav",
+   "speed": 1,
+   "src": [
+    8,
+    64,
+    236.41
    ],
    "endcard": true
   },
   {
-   "scene": "p4:new55",
+   "scene": "p8:next",
    "who": "NARRATOR",
    "text": "",
-   "vis": [
-    4,
-    47.614
-   ],
-   "endcard": true,
    "take": "episodes/ownfull/takes/hold.wav",
-   "speed": 1
+   "speed": 1,
+   "src": [
+    8,
+    64,
+    239.41
+   ],
+   "endcard": true
   }
  ]
 }

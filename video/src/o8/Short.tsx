@@ -119,11 +119,11 @@ const Outside: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, child
     <Layer d={1.25} blur={4}><Dust t={t} n={8} o={0.25} /></Layer>
   </>
 );
-const Pancake: React.FC<{ t: number }> = ({ t }) => { const k = (t * 0.75) % 1, h = Math.sin(k * Math.PI) * 190; return <g transform={`translate(1085 ${700 - h}) rotate(${k * 360})`}><ellipse rx={46} ry={13} fill="#E0A858" stroke="#A8702E" strokeWidth={4} /></g>; };
+const Pancake: React.FC<{ t: number }> = ({ t }) => { const k = (t * 0.75) % 1, h = Math.sin(k * Math.PI) * 190; return <g transform={`translate(1000 ${716 - h}) rotate(${k * 360})`}><ellipse rx={46} ry={13} fill="#E0A858" stroke="#A8702E" strokeWidth={4} /></g>; };
 const Sunday: React.FC<{ t: number; talk?: boolean }> = ({ t, talk }) => (
   <Kitchen t={t}>
     <Person x={820} y={985} s={0.78} look={{ ...ME, top: "#E9A23B" }} mood="laugh" t={t} p={pose("cheer", { turn: 0.4 })} seed={1} />
-    <Person x={1080} y={985} look={GRANDPA} mood="happy" t={t} p={pose("hold", { turn: -0.4, aR: 60 + Math.sin(t * 4.7) * 10, eR: 30 })} flip seed={9} {...(talk ? say(t, "GRANDPA") : {})} hold={<g><rect x={-6} y={-8} width={70} height={12} rx={5} fill="#2A2D3C" /><path d="M -96 -14 L -6 -14 L -14 10 L -88 10 Z" fill="#3A3F52" stroke={INK} strokeWidth={4} /></g>} />
+    <Person x={1150} y={985} look={GRANDPA} mood="happy" t={t} p={pose("hold", { turn: -0.4, aR: 40 + Math.sin(t * 4.7) * 10, eR: 30 })} flip seed={9} {...(talk ? say(t, "GRANDPA") : {})} hold={<g><rect x={-6} y={-8} width={70} height={12} rx={5} fill="#2A2D3C" /><path d="M -96 -14 L -6 -14 L -14 10 L -88 10 Z" fill="#3A3F52" stroke={INK} strokeWidth={4} /></g>} />
     <Pancake t={t} />
   </Kitchen>
 );
@@ -135,19 +135,19 @@ const at = (s: string, k = 0) => F(find(s), k);
 
 // ---------- Part 1 bridges ----------
 const Env: React.FC<ShotProps> = ({ t, t0, t1 }) => t < A("And 1 sealed") ? (
-  <Shot t={t} t1={A("And 1 sealed")} segs={[[t0, C(950, 600, 1.45), C(960, 585, 1.65)]]} tint="#FFB86B" over={<Tag t={t} at={t0 + 0.3} x={90} y={90} text="EVERY SUNDAY" />}><Sunday t={t} /></Shot>
+  <Shot t={t} t1={A("And 1 sealed")} segs={[[t0, C(980, 600, 1.45), C(985, 585, 1.65)]]} tint="#FFB86B" over={<Tag t={t} at={t0 + 0.3} x={90} y={90} text="EVERY SUNDAY" />}><Sunday t={t} /></Shot>
 ) : (
-  <Shot t={t} t1={t1} segs={[[A("And 1 sealed"), C(1030, 560, 1.8), C(1030, 545, 2.0)]]} over={
-    <Pop t={t} at={at("And 1 sealed", 0.35)} x={110} y={330} w={560} rot={-3} bg="#F2E6C8"><div style={{ fontSize: 30, color: "#C8343F", letterSpacing: 3 }}>SEALED BY GRANDPA</div><div style={{ fontSize: 50, lineHeight: 1.12, marginTop: 8 }}>Open this when you want to fire everyone.</div></Pop>}>
+  <Shot t={t} t1={t1} segs={[[A("And 1 sealed"), C(960, 560, 1.7), C(965, 548, 1.85)]]} over={
+    <Pop t={t} at={at("And 1 sealed", 0.35)} x={60} y={330} w={500} rot={-3} bg="#F2E6C8"><div style={{ fontSize: 30, color: "#C8343F", letterSpacing: 3 }}>SEALED BY GRANDPA</div><div style={{ fontSize: 50, lineHeight: 1.12, marginTop: 8 }}>Open this when you want to fire everyone.</div></Pop>}>
     <LawOffice t={t}><Person x={1140} y={985} look={LAWYER} mood="neutral" t={t} p={pose("reach", { turn: -0.4 })} flip seed={12} hold={ENV} /><Person x={860} y={985} look={ME} mood="worried" t={t} p={pose("think", { turn: 0.4 })} seed={1} /></LawOffice>
   </Shot>
 );
 const VeraIn: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const k = ease(t, S(find("This is Vera")) - 0.1, S(find("This is Vera")) + 1.3);
   return (
-    <Shot t={t} t1={t1} segs={[[t0, C(1040, 580, 1.5), C(1060, 560, 1.75)], [A("Sign the layoff"), C(1080, 510, 2.15), C(1080, 500, 2.35)]]} over={<>
+    <Shot t={t} t1={t1} segs={[[t0, C(1040, 580, 1.5), C(1060, 560, 1.75)], [A("Sign the layoff"), C(960, 540, 1.9), C(965, 530, 2.05)]]} over={<>
       <Tag t={t} at={at("This is Vera", 0.35)} until={A("Sign the layoff")} x={200} y={640} text="VERA · 20 YEARS AT THE COMPANY" bg="#C9CFE0" />
-      <Pop t={t} at={at("Sign the layoff", 0.25)} x={150} y={300} w={500} rot={-3} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>LAYOFF LIST</div><div style={{ fontSize: 104, lineHeight: 1, color: RED }}>300</div><div style={{ fontSize: 40 }}>PEOPLE · TODAY</div></Pop></>}>
+      <Pop t={t} at={at("Sign the layoff", 0.25)} x={70} y={330} w={440} rot={-3} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>LAYOFF LIST</div><div style={{ fontSize: 104, lineHeight: 1, color: RED }}>300</div><div style={{ fontSize: 40 }}>PEOPLE · TODAY</div></Pop></>}>
       <Board t={t}><Person x={840} y={985} look={ME} mood={t > A("Sign the layoff") ? "worried" : "nervous"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
         <Person x={1360 - 260 * k} y={985} look={VERA} mood={t > A("Sign the layoff") ? "smug" : "happy"} t={t} p={k < 1 ? pose(walk(t), { turn: -0.4 }) : pose(t > A("Sign the layoff") ? "reach" : "hold", { turn: -0.4 })} flip {...say(t, "VERA")} seed={8} hold={PAPER} /></Board>
     </Shot>
@@ -158,8 +158,8 @@ const Save: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(850, 640, 1.9), C(850, 620, 2.1)], [A("Sir? The list"), C(1080, 510, 2.1), C(1080, 500, 2.25)], [no, C(850, 620, 2.0), C(850, 610, 2.2)], [A("Then you turn"), C(960, 600, 1.5), C(930, 580, 1.8)]]} over={<>
       <Word t={t} at={at("One signature", 0.6)} until={A("Sir? The list")} text="PEN DOWN." c={GREEN} y={110} />
-      <Word t={t} at={no + 0.4} until={A("Then you turn")} text="0 FIRED" c={GREEN} y={110} /></>}>
-      <Board t={t} screen="LAYOFFS · 300">
+      <Word t={t} at={no + 0.4} until={A("Then you turn")} text="0 FIRED" c={GREEN} y={60} /></>}>
+      <Board t={t} screen={t > no + 0.4 && t < A("Then you turn") ? " " : "LAYOFFS · 300"}>
         {turn ? <Chair x={850} /> : null}
         <Person x={850} y={985} look={ME} mood={turn ? "smug" : t > no ? "determined" : "worried"} t={t} p={pose("sit", turn ? { turn: 0.4 } : { aR: 40, eR: t > at("One signature", 0.55) ? 10 : -30 })} {...say(t, "YOU")} seed={1} hold={t < at("One signature", 0.6) ? <rect x={-4} y={-46} width={8} height={56} rx={4} fill={RED} stroke={INK} strokeWidth={2} /> : undefined} />
         {!turn && t > A("Then you turn") ? <Chair x={850} /> : null}
@@ -182,7 +182,6 @@ const DateShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const dadIn = ease(t, at("Her dad drives", 0.62), at("Her dad drives", 0.95)), lob = A("3 lobsters!");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(960, 620, 1.45), C(960, 605, 1.65)], [A("Her dad drives"), C(960, 610, 1.3), C(960, 600, 1.4)], [lob, C(960, 560, 1.9), C(960, 550, 2.1)], [A("I am so, so"), C(1160, 560, 2.2), C(1150, 550, 2.35)], [A("It's fine."), C(760, 560, 2.2), C(770, 550, 2.35)]]} over={<>
-      <Tag t={t} at={t0 + 0.35} until={A("Her dad drives")} x={90} y={90} text="FAKE DATE" bg="#F7A8C8" />
       <Word t={t} at={lob + 0.35} until={A("I am so, so")} text="3 LOBSTERS!" c="#FF8A6B" y={90} /></>}>
       <Restaurant t={t} table={t > lob + 0.2 ? <>{[720, 960, 1200].map((x, i) => <Lobster key={x} x={x} y={836 - (1 - ease(t, lob + 0.2 + i * 0.12, lob + 0.5 + i * 0.12)) * 300} t={t} i={i} />)}</> : undefined}>
         <Person x={740} y={985} look={ME} mood={t > A("It's fine.") ? "love" : dadIn > 0.5 ? "deadpan" : "nervous"} t={t} p={pose("sit", { turn: 0.4 })} {...say(t, "YOU")} seed={1} />
@@ -194,7 +193,7 @@ const DateShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
 };
 const Bill: React.FC<ShotProps> = ({ t, t0, t1 }) => (
   <Shot t={t} t1={t1} segs={[[t0, C(820, 580, 1.8), C(830, 565, 2.0)], [A("Look at that"), C(980, 550, 2.0), C(980, 540, 2.2)]]} over={<>
-    <Pop t={t} at={t0 + 0.45} until={A("Look at that")} x={1240} y={300} w={460} rot={4} bg="#FFFDF2"><div style={{ fontSize: 32, color: "#8A6A4C", letterSpacing: 3 }}>CHEZ LUXE</div><Row a="3 LOBSTER" b="$870" /><Row a="1 STEAK" b="$270" /><div style={{ fontSize: 76, marginTop: 10, color: RED }}>$1,140</div>{t > at("The bill is", 0.75) && <div style={{ fontSize: 60, color: "#1FA463", transform: "rotate(-6deg)" }}>PAID</div>}</Pop></>}>
+    <Pop t={t} at={t0 + 0.45} until={A("Look at that")} x={70} y={300} w={460} rot={-4} bg="#FFFDF2"><div style={{ fontSize: 32, color: "#8A6A4C", letterSpacing: 3 }}>CHEZ LUXE</div><Row a="3 LOBSTER" b="$870" /><Row a="1 STEAK" b="$270" /><div style={{ fontSize: 76, marginTop: 10, color: RED }}>$1,140</div>{t > at("The bill is", 0.75) && <div style={{ fontSize: 60, color: "#1FA463", transform: "rotate(-6deg)" }}>PAID</div>}</Pop></>}>
     <Restaurant t={t} table={<>{[720, 960, 1200].map((x, i) => <Lobster key={x} x={x} y={836} t={t} i={i} />)}</>}>
       <Person x={740} y={985} look={ME} mood="smug" t={t} p={pose("sit", { turn: 0.4, aR: 96, eR: 24 })} seed={1} hold={<g transform="rotate(12)"><rect x={-36} y={-46} width={72} height={46} rx={6} fill="#1B1E2B" stroke={INK} strokeWidth={3} /><rect x={-26} y={-36} width={18} height={12} fill={GOLD} /></g>} />
       <Person x={1180} y={985} look={ELLA} mood={t > A("Look at that") ? "angry" : "shocked"} t={t} p={pose("sit", { turn: -0.4 })} flip seed={3} />
@@ -210,7 +209,7 @@ const Walk: React.FC<ShotProps> = ({ t, t0, t1 }) => {
       <Porch t={t}>
         <Person x={770 + shake * 0.3} y={985} look={ME} mood={t > A("All of it.") ? "love" : "nervous"} t={t} p={pose("stand", { turn: 0.4, aR: 22 + shake, eR: 24 + shake, aL: 14 - shake })} {...say(t, "YOU")} seed={1} />
         <Person x={t > p2 ? 930 : 980} y={985} look={ELLA} mood={t > p2 ? "worried" : t > A("All of it.") ? "love" : "sad"} t={t} p={pose(t > p2 ? { aR: -34, eR: -30 } : "stand", { turn: t > p2 ? 0.4 : -0.4 })} flip={t <= p2} {...say(t, "ELLA")} seed={3} hold={t > p2 ? CELL("#FF6B6B") : undefined} />
-        {t > p2 && <Person x={1150} y={985} look={DAD} mood="angry" t={t} p={pose("point", { turn: -0.4, lean: -4 })} flip talk seed={5} />}
+        {t > p2 && <Person x={1190} y={985} look={DAD} mood="angry" t={t} p={pose("crossArms", { turn: -0.4, lean: -4 })} flip talk seed={5} />}
       </Porch>
     </Shot>
   );
@@ -235,8 +234,8 @@ const Storm: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   );
 };
 const Settle: React.FC<ShotProps> = ({ t, t0, t1 }) => (
-  <Shot t={t} t1={t1} segs={[[t0, C(1080, 530, 1.95), C(1080, 515, 2.15)], [A("No. He gets"), C(830, 520, 2.1), C(830, 505, 2.4)]]} over={<Word t={t} at={at("No. He gets", 0.45)} text="DNA TEST" c={GREEN} y={120} size={130} />}>
-    <Board t={t} screen="CALM DOWN"><Person x={820} y={985} look={ME} mood={t > A("No. He gets") ? "determined" : "worried"} t={t} p={pose(t > A("No. He gets") ? "point" : "stand", { turn: 0.4 })} {...say(t, "YOU")} seed={1} />
+  <Shot t={t} t1={t1} segs={[[t0, C(1080, 530, 1.95), C(1080, 515, 2.15)], [A("No. He gets"), C(830, 520, 2.1), C(830, 505, 2.4)]]} over={<Word t={t} at={at("No. He gets", 0.45)} text="DNA TEST" c={GREEN} y={70} size={130} />}>
+    <Board t={t} screen={t > A("No. He gets") ? " " : "VANCE MOTORS"}><Person x={820} y={985} look={ME} mood={t > A("No. He gets") ? "determined" : "worried"} t={t} p={pose(t > A("No. He gets") ? "point" : "stand", { turn: 0.4 })} {...say(t, "YOU")} seed={1} />
       <Person x={1090} y={985} look={VERA} mood={t > A("No. He gets") ? "nervous" : "happy"} t={t} p={pose("reach", { turn: -0.4 })} flip {...say(t, "VERA")} seed={8} hold={PAPER} /></Board>
   </Shot>
 );
@@ -266,7 +265,7 @@ const Books: React.FC<ShotProps> = ({ t, t0, t1 }) => {
     <Shot t={t} t1={t1} segs={[[t0, C(1110, 540, 2.0), C(1100, 520, 2.3)], [a, C(1010, 590, 1.4), C(1010, 580, 1.55)], [b, C(900, 560, 1.8), C(900, 545, 2.0)], [c, C(1110, 540, 2.0), C(1110, 530, 2.1)], [d, C(900, 560, 1.9), C(900, 550, 2.05)]]} tint="#3A5FC8" over={<>
       <Word t={t} at={at("Wait. We were", 0.72)} until={a} text="WHERE FROM?" c={GOLD} y={110} />
       <Tag t={t} at={a + 0.4} until={b} x={110} y={110} text={["11 PM", "1 AM", "3 AM", "5 AM"][Math.min(3, Math.max(0, Math.floor((t - a - 0.4) / 0.75)))]} />
-      <Pop t={t} at={b + 0.2} x={1230} y={200} w={590} rot={2} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>COMPANY BOOKS · MONEY OUT</div>
+      <Pop t={t} at={b + 0.2} x={70} y={200} w={600} rot={-2} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>COMPANY BOOKS · MONEY OUT</div>
         <Row a="FAKE HEIR" b="$50,000" c={RED} /><Row a="TV SHOW" b="$400,000" c={RED} on={t > d + 0.1} /><Row a="HIS BAIL" b="$1,000,000" c={RED} on={t > d + 0.7} /></Pop></>}>
       <Bedroom t={t} clock={t < b ? "11:52" : "5:41"} day="THU" night><Person x={880} y={985} look={ME} mood={t > b ? "angry" : t > a ? "sleepy" : "worried"} t={t} p={pose("hold", { turn: 0.4 })} {...say(t, "YOU")} seed={1} hold={LAPTOP} /><Person x={1110} y={985} look={ELLA} mood={t > b ? "shocked" : "worried"} t={t} p={pose(t < a ? "think" : "hold", { turn: -0.4 })} flip {...say(t, "ELLA")} seed={3} hold={t > a ? PAPER : undefined} /></Bedroom>
     </Shot>
@@ -276,11 +275,11 @@ const Sign: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const s = A("And every page"), v = A("The woman who");
   return t < v ? (
     <Shot t={t} t1={v} segs={[[t0, C(960, 580, 1.4), C(960, 560, 1.6)], [s, C(880, 520, 2.1), C(880, 510, 2.35)]]} tint="#3A5FC8" over={<>
-      <Pop t={t} at={s + 0.5} x={1200} y={330} w={600} rot={-3} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>APPROVED BY</div><svg width={530} height={170}><text x={20} y={118} fontFamily="'Brush Script MT', 'Comic Sans MS', cursive" fontStyle="italic" fontSize={112} fill="#1F2F8A" clipPath="url(#sgn)">V. Stone</text><clipPath id="sgn"><rect width={530 * ease(t, s + 0.7, s + 1.7)} height={170} /></clipPath><path d="M 20 146 L 500 146" stroke={INK} strokeWidth={5} /></svg></Pop></>}>
+      <Pop t={t} at={s + 0.5} x={70} y={330} w={600} rot={-3} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>APPROVED BY</div><svg width={530} height={170}><text x={20} y={118} fontFamily="'Brush Script MT', 'Comic Sans MS', cursive" fontStyle="italic" fontSize={112} fill="#1F2F8A" clipPath="url(#sgn)">V. Stone</text><clipPath id="sgn"><rect width={530 * ease(t, s + 0.7, s + 1.7)} height={170} /></clipPath><path d="M 20 146 L 500 146" stroke={INK} strokeWidth={5} /></svg></Pop></>}>
       <Bedroom t={t} clock="5:43" day="THU" night><Person x={880} y={985} look={ME} mood="determined" t={t} p={pose("hold", { turn: 0.4 })} {...say(t, "YOU")} seed={1} hold={LAPTOP} /><Person x={1110} y={985} look={ELLA} mood="shocked" t={t} p={pose("holdBoth", { turn: -0.4 })} flip seed={3} /></Bedroom>
     </Shot>
   ) : (
-    <Shot t={t} t1={t1} segs={[[v, C(1070, 540, 1.8), C(1080, 480, 2.6)]]} tint="#C8343F" over={<Pop t={t} at={v + 0.7} x={130} y={300} w={560} rot={-3} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>LAYOFF LIST</div><div style={{ fontSize: 52, background: GOLD, color: RED, marginTop: 8, padding: "0 8px" }}>1. RICK DAWSON</div><div style={{ fontSize: 44, marginTop: 8 }}>2. M. ALVAREZ</div></Pop>}>
+    <Shot t={t} t1={t1} segs={[[v, C(960, 560, 1.7), C(1010, 510, 2.2)]]} tint="#C8343F" over={<Pop t={t} at={v + 0.7} x={60} y={330} w={490} rot={-3} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>LAYOFF LIST</div><div style={{ fontSize: 52, background: GOLD, color: RED, marginTop: 8, padding: "0 8px" }}>1. RICK DAWSON</div><div style={{ fontSize: 44, marginTop: 8 }}>2. M. ALVAREZ</div></Pop>}>
       <Board t={t}><Person x={840} y={985} look={ME} mood="shocked" t={t} p={pose("stand", { turn: 0.4 })} seed={1} /><Person x={1090} y={985} look={VERA} mood="smug" t={t} p={pose("reach", { turn: -0.4 })} flip seed={8} hold={PAPER} /></Board>
     </Shot>
   );
@@ -293,7 +292,7 @@ const VoteShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const k = ease(t, t0 + 0.1, at("8 a.m.", 0.6)), a = A("All in favor");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(900, 600, 1.4), C(920, 590, 1.5)], [a, C(1100, 510, 2.0), C(1100, 500, 2.2)], [A("Every single"), C(960, 560, 1.15), C(960, 550, 1.28)]]} over={<>
-      <Tag t={t} at={t0 + 0.3} until={a} x={90} y={90} text="8:00 AM" /><Word t={t} at={at("Every single", 0.55)} text={`${count(t)} OF 8`} c="#FF6B6B" y={420} size={150} /></>}>
+      <Tag t={t} at={t0 + 0.3} until={a} x={90} y={90} text="8:00 AM" /></>}>
       <VoteRoom t={t} up={HANDS(t)} screen={YES(t)}>
         <Person x={420 + 400 * k} y={985} look={ME} mood="shocked" t={t} p={k < 1 ? pose(walk(t, 1.5), { turn: 0.4 }) : pose("holdBoth", { turn: 0.4 })} seed={1} sweat />
         <Person x={1100} y={985} look={VERA} mood="smug" t={t} p={pose(t > a ? { aR: 160, eR: 8, aL: 42, eL: -83 } : "hips", { turn: -0.4 })} flip {...say(t, "VERA")} seed={8} />
@@ -306,7 +305,7 @@ const Proof: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(830, 520, 2.0), C(840, 505, 2.2)], [b, C(1100, 510, 2.05), C(1100, 500, 2.3)], [c, C(960, 570, 1.35), C(960, 540, 1.55)]]} over={<>
       <Word t={t} at={at("Screenshots.", 0.72)} until={c} text="“FAKE.”" c="#FF6B6B" y={110} size={130} />
-      <Pop t={t} at={c + 0.5} x={630} y={90} w={660} bg="#14203A" bd={RED}><div style={{ fontSize: 34, color: "#9FD3F0" }}>COMPANY BOOKS</div><div style={{ fontSize: 66, color: RED }}>0 RECORDS FOUND</div><div style={{ fontSize: 32, color: "#FFFFFF" }}>deleted 6:00 AM</div></Pop></>}>
+      <Pop t={t} at={c + 0.5} x={530} y={16} w={860} bg="#14203A" bd={RED}><div style={{ fontSize: 34, color: "#9FD3F0" }}>COMPANY BOOKS</div><div style={{ fontSize: 66, color: RED }}>0 RECORDS FOUND</div><div style={{ fontSize: 32, color: "#FFFFFF" }}>deleted 6:00 AM</div><div style={{ height: 80 }} /></Pop></>}>
       <VoteRoom t={t} up={HANDS(t)} screen={YES(t)}>
         <Person x={820} y={985} look={ME} mood={t > c ? "shocked" : "angry"} t={t} p={pose(t > c ? "slump" : "holdUp", { turn: 0.4 })} {...say(t, "YOU")} seed={1} hold={t > c ? undefined : CELL("#FFFFFF")} />
         <Person x={1100} y={985} look={VERA} mood="smug" t={t} p={pose(t > c ? { aR: 40, eR: 40 } : "shrug", { turn: -0.4 })} flip {...say(t, "VERA")} seed={8} hold={t > c ? PAPER : undefined} />
@@ -318,7 +317,7 @@ const DoorShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const k = ease(t, at("Then the door", 0.2), at("Then the door", 0.75)), v = A("Security! That"), d = A("I am. And");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(1240, 590, 1.45), C(1220, 580, 1.6)], [v, C(1060, 510, 2.1), C(1060, 500, 2.25)], [d, C(1340, 520, 2.0), C(1330, 495, 2.5)]]} over={<>
-      <Tag t={t} at={at("Then the door", 0.55)} until={v} x={200} y={640} text="HER DAD · OUT ON BAIL" bg="#F0A07A" /><Word t={t} at={at("I am. And", 0.55)} text="SHE PAID ME" c={GOLD} y={110} size={120} /></>}>
+      <Tag t={t} at={at("Then the door", 0.55)} until={v} x={900} y={630} text="HER DAD · OUT ON BAIL" bg="#F0A07A" /><Word t={t} at={at("I am. And", 0.55)} text="SHE PAID ME" c={GOLD} x={1180} y={90} size={120} /></>}>
       <VoteRoom t={t} up={HANDS(t)} mood={t > at("I am. And", 0.5) ? "shocked" : "deadpan"} screen={YES(t)}>
         <Person x={800} y={985} look={ME} mood="shocked" t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
         <Person x={1060} y={985} look={VERA} mood={t > d ? "shocked" : t > v ? "angry" : "worried"} t={t} p={pose(t > v && t < d ? "point" : "stand", { turn: 0.4 })} {...say(t, "VERA")} seed={8} />
@@ -332,7 +331,7 @@ const Play: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const p = A("Put the kid");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(1300, 570, 1.8), C(1290, 600, 2.0)], [p, C(1070, 520, 2.0), C(1070, 495, 2.7)]]} tint={t > p ? "#C8343F" : undefined} over={t > p - 0.3 &&
-      <Pop t={t} at={p - 0.3} x={120} y={300} w={620} rot={-2} bg="#14203A"><div style={{ fontSize: 36, color: "#9FD3F0" }}>▶ VOICE MESSAGE</div><div style={{ fontSize: 58, color: "#FFFFFF" }}>VERA · 11:52 PM</div>
+      <Pop t={t} at={p - 0.3} x={300} y={14} w={980} rot={-1} bg="#14203A"><div style={{ fontSize: 36, color: "#9FD3F0" }}>▶ VOICE MESSAGE</div><div style={{ fontSize: 58, color: "#FFFFFF" }}>VERA · 11:52 PM</div>
         <svg width={550} height={130}>{Array.from({ length: 28 }, (_, i) => { const h = t > p && t < E(find("Put the kid")) ? 20 + 90 * Math.abs(Math.sin(t * 9 + i * 1.7) * Math.sin(i * 0.9 + t * 3)) : 10; return <rect key={i} x={i * 19.5} y={65 - h / 2} width={11} height={h} rx={5} fill={RED} />; })}</svg></Pop>}>
       <VoteRoom t={t} up={HANDS(t)} mood="shocked" screen={YES(t)}>
         <Person x={800} y={985} look={ME} mood="shocked" t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
@@ -356,7 +355,7 @@ const Prison: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   );
 };
 const HandsShot: React.FC<ShotProps> = ({ t, t0, t1 }) => (
-  <Shot t={t} t1={t1} segs={[[t0, C(960, 550, 1.12), C(960, 540, 1.3)]]} over={<Word t={t} at={t0 + 0.2} text={`${count(t)} OF 8`} c={count(t) ? "#FF6B6B" : GREEN} y={420} size={150} />}>
+  <Shot t={t} t1={t1} segs={[[t0, C(960, 550, 1.12), C(960, 540, 1.3)]]}>
     <VoteRoom t={t} up={HANDS(t)} mood="nervous" screen={YES(t)}><Person x={800} y={985} look={ME} mood="happy" t={t} p={pose("stand", { turn: 0.4 })} seed={1} /><Person x={1120} y={985} look={VERA} mood="shocked" t={t} p={pose("holdBoth", { turn: -0.4 })} flip seed={8} sweat /></VoteRoom>
   </Shot>
 );
@@ -364,7 +363,7 @@ const ListShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const b = A("It only has");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(830, 530, 1.9), C(840, 510, 2.15)], [b, C(980, 560, 1.6), C(1060, 520, 2.1)]]} over={<>
-      <Pop t={t} at={at("Vera. I finally", 0.6)} x={1260} y={250} w={560} rot={3} bg="#FBFAF5"><div style={{ fontSize: 36, color: "#6B7390" }}>LAYOFF LIST</div>
+      <Pop t={t} at={at("Vera. I finally", 0.6)} x={1400} y={130} w={480} rot={3} bg="#FBFAF5"><div style={{ fontSize: 36, color: "#6B7390" }}>LAYOFF LIST</div>
         {t < b + 0.2 ? <div style={{ fontSize: 50, color: "#1FA463", marginTop: 12 }}>SIGNED ✓</div> : <div style={{ fontSize: 62, background: GOLD, color: RED, marginTop: 12, padding: "0 10px" }}>1. VERA STONE</div>}</Pop></>}>
       <VoteRoom t={t} up={() => 0} mood="shocked" screen={["REMOVE THE OWNER", "0 OF 8 YES", GREEN]}><Person x={820} y={985} look={ME} mood="smug" t={t} p={pose("holdUp", { turn: 0.4 })} {...say(t, "YOU")} seed={1} hold={PAPER} /><Person x={1090} y={985} look={VERA} mood={t > b + 0.4 ? "cry" : "shocked"} t={t} p={pose("holdBoth", { turn: -0.4 })} flip seed={8} sweat /></VoteRoom>
     </Shot>
@@ -373,7 +372,7 @@ const ListShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
 const Out: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const k = ease(t, t0, t1 + 0.5), r = at("Security walks", 0.5);
   return (
-    <Shot t={t} t1={t1} segs={[[t0, C(900, 590, 1.35), C(860, 580, 1.5)], [r, C(860, 600, 1.2), C(860, 590, 1.35)]]} over={<Word t={t} at={r + 0.2} text="300 JOBS SAVED" c={GREEN} y={110} size={120} />}>
+    <Shot t={t} t1={t1} segs={[[t0, C(900, 590, 1.35), C(860, 580, 1.5)], [r, C(860, 600, 1.2), C(860, 590, 1.35)]]} over={<Word t={t} at={r + 0.2} text="300 JOBS SAVED" c={GREEN} x={700} y={110} size={100} />}>
       <Office t={t} crowd mood="laugh"><Person x={980 - 330 * k} y={985} look={VERA} mood="angry" t={t} p={pose(walk(t, 0.8), { turn: -0.4 })} flip seed={8} /><Person x={1130 - 330 * k} y={985} look={GUARD} mood="deadpan" t={t} p={pose(walk(t + 0.3, 0.8), { turn: -0.4 })} flip seed={31} />
         <Person x={1290} y={985} look={ME} mood="laugh" t={t} p={pose("cheer", { turn: -0.3 })} flip seed={1} /></Office>
     </Shot>
@@ -414,7 +413,7 @@ const Dinner: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const w = A("Um. Your card"), b = A("The bank froze"), e = A("You own 2.4"), p = A("She pays.");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(960, 610, 1.3), C(960, 600, 1.45)], [w, C(980, 520, 1.9), C(980, 510, 2.05)], [b, C(800, 560, 2.0), C(800, 545, 2.3)], [e, C(1130, 560, 2.0), C(1120, 545, 2.35)], [p, C(960, 600, 1.35), C(960, 590, 1.5)]]} over={<>
-      <Pop t={t} at={at("Um. Your card", 0.6)} until={e} x={1300} y={280} w={430} rot={4} bg="#1B1E2B" bd={RED}><div style={{ fontSize: 34, color: "#9FD3F0" }}>YOUR CARD</div><div style={{ fontSize: 66, color: RED }}>DECLINED</div></Pop>
+      <Pop t={t} at={at("Um. Your card", 0.6)} until={e} x={70} y={330} w={470} rot={-4} bg="#1B1E2B" bd={RED}><div style={{ fontSize: 34, color: "#9FD3F0" }}>YOUR CARD</div><div style={{ fontSize: 66, color: RED }}>DECLINED</div></Pop>
       <Pop t={t} at={at("You own 2.4", 0.55)} until={p} x={130} y={320} w={560} rot={-2} bg="#FBF4E2"><div style={{ fontSize: 32, color: "#8A6A4C", letterSpacing: 2 }}>HER DAD · DAY 1</div><div style={{ fontSize: 50, lineHeight: 1.12 }}>"Kid, you can't even afford her dinner."</div></Pop>
       <Word t={t} at={at("She pays.", 0.25)} text="$23" c={GREEN} y={110} size={150} /></>}>
       <DinnerSet t={t} me={t > p ? "love" : t > e ? "nervous" : t > w ? "shocked" : "happy"} ella={t > w && t < e ? "shocked" : "laugh"} card={t > w && t < e} hold={t > p ? CASH : undefined}>

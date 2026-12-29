@@ -17,7 +17,7 @@
   {"id": "cart", "scene": "cart", "who": "NARRATOR", "text": "It's in her cleaning cart. The whole cafeteria gasps."},
   {"id": "fired", "scene": "fired", "who": "REED", "text": "You're fired. And your son is out of this school."},
   {"id": "never", "scene": "fired", "who": "MOM", "text": "I never touched it. I swear."},
-  {"id": "wink", "scene": "fired", "who": "NARRATOR", "text": "Behind him, Cole winks at you."},
+  {"id": "wink", "scene": "fired", "who": "NARRATOR", "text": "Behind him, Cole is smiling at you."},
   {"id": "film", "scene": "film", "who": "NORA", "text": "Noah. I was filming the whole time. Look who put it there.", "hit": true},
   {"id": "vote", "scene": "vote", "who": "NARRATOR", "text": "Play it on the big screen, right now? Or make Cole scrub this floor first? A or B?"}
  ]
