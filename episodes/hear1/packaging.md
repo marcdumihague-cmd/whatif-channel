@@ -12,3 +12,5 @@
 - Research: likes go with views on three accounts (`youtube/lessons.md`, 2026-12-29); opening from auction's curve; web search 2026-12-29 found no animated story
   with this framing. No keyword volume (no vidIQ credits, user rule).
 - Status: goes to ghost as a trial first (user rule 2026-12-29). NOT posted on lockedin. The follower version must be a new cut.
+- Trial on ghost planned 2026-12-30 ~08:00 UTC (ghost checked the file: passes); numbers at 3 h and 24 h. Don't voice Part 2 before that.
+- For lockedin's own cut: in the first shot your arm hides part of the $80,000 box; move the box clear of it.
