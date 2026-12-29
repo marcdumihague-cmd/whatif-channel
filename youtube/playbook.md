@@ -76,7 +76,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
       crush-first openings fake 1,553 and mall1 1,364 views; a stranger (choice 184), you on the floor (cringe 298) or
       you alone with a phone (balance ~190) all died at ~200. NOT the whole cause: `away` (crush-first, 2026-12-07 20:05
       UTC) also stopped at 198 views / 138 reach with a higher like rate (2.2%) and watch share (50%) than fake. Keep the
-      rule as the default; the breakout signal is still unknown (likely the 1-3 s skip rate, which only the app shows).
+      rule as the default; the skip rate is the best early filter we know (F.1b); the API shows it.
 - [ ] A new place every 6-8 s, a new shot every 1.5-3 s, each beat a different visual idea.
 - [ ] Something CHANGES on screen in the first second (the money counter jumps, an object pops in). lockedin 2026-12-09:
       oops (+$10,000 at 0.7 s) 60% watch, 5,749 views; clock (same recipe, $37 and one hallway two-shot for 13 s) 27% watch, 147 views.
@@ -152,6 +152,11 @@ tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach l
    views at 3 h / 12 h / 24 h in `research/posting-times-2026-12.md`.
 1. At ~24 h and ~72 h, get the numbers (user screenshots or the API): views, skip rate, avg watch, retention curve,
    comments, follows.
+1b. **Read the skip rate of EVERY Reel at 2-3 h, 24 h and 72 h (user rule, 2026-12-29, every channel)**: `scripts/reel-stats.py <posts log>`,
+   log it next to the views. Ghost trials 2026-12-20 to 28 (21 of them, no blocked copies): with a skip rate under 30%, 14 of 15 passed 11,000 views;
+   above 30%, all 6 stayed under 6,000. Under 30% is needed, not enough: own5 had 20.1% and 36,285 views, kidney1 23.8% and
+   453,307. Over 30% = the first 3 seconds are the problem: change the opening before anything else. Compare trials with trials:
+   Reels to followers ran at 35-65%. The rate moves in the first hours (kidney2: 19.8% -> 28.5% in 35 min).
 2. Map every drop on the curve to the line and the picture on screen at that second.
 3. Name the cause in one sentence, write it in `lessons.md`, and change the matching rule here.
 4. Re-run the outlier scan in the niche at least weekly; borrow one new working element per video.
