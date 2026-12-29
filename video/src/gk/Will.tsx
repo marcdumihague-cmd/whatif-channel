@@ -13,7 +13,7 @@ import { Clock, Envelope, GOLD, LetterFire, Manor, Paper2, Portrait, Salon, Wet,
 const { L, s, e, f, w, pre, say } = timing(tl, lips as never), LIT = { ...NIGHT, dim: 0 };
 export const duration = e("vote") + 0.55;
 type A = Partial<React.ComponentProps<typeof Actor>> & { t: number; x: number };
-const Kit: React.FC<A> = (p) => <Actor who="KIT" light={LIT} pose="stand" emo="sad" {...p} />, Vera: React.FC<A> = (p) => <Actor who="VERA" light={LIT} pose="handsOnHips" emo="smug" {...p} />, June: React.FC<A> = (p) => <Actor who="JUNE" light={LIT} pose="handOnChest" emo="worried" {...p} />;
+const Kit: React.FC<A> = (p) => <Actor who="KIT" light={LIT} pose="stand" emo="sad" {...p} />, Vera: React.FC<A> = (p) => <Actor who="VERA" s={1.07} light={LIT} pose="handsOnHips" emo="smug" {...p} />, June: React.FC<A> = (p) => <Actor who="JUNE" light={LIT} pose="handOnChest" emo="worried" {...p} />;
 const Print: React.FC<{ children: React.ReactNode }> = ({ children }) => <AbsoluteFill style={{ filter: "url(#duo)", transform: "scale(1.03)" }}>{children}</AbsoluteFill>;
 const Shot: React.FC<{ t: number; a: number; from: Cam; to: Cam; set: "door" | "party" | "still"; children?: React.ReactNode }> = ({ t, a, from, to, set, children }) => <Print><Stage cam={drift(t, a, from, to)}>{set === "door" ? <Manor t={t} /> : <Salon t={t} still={set === "still"} />}<Plane>{children}</Plane>{set === "door" && <Wet t={t} />}</Stage></Print>;
 // black bars that snap shut and open on a cut inside a page
@@ -57,7 +57,7 @@ const Never: React.FC<P> = ({ t, a }) => { const c = w("never", 4) - 0.08; retur
   : <Print><AbsoluteFill style={{ transform: `scale(${1 + (t - c) * 0.05})` }}><LetterFire t={t} low={1} burn={0} /></AbsoluteFill></Print>; };
 const Half: React.FC<{ t: number; at: number; side: 0 | 1; children: React.ReactNode }> = ({ t, at, side, children }) => <div style={{ position: "absolute", left: side * 540, top: 0, width: 540, height: 1110, overflow: "hidden", borderLeft: side ? "8px solid #DDE8FF" : undefined, boxSizing: "border-box", transform: `translateY(${-1200 * (1 - spring(t, at, 0.34))}px)` }}><div style={{ position: "absolute", left: -270, top: -270, width: 1080, height: 1920, transform: "scale(0.72)", transformOrigin: "50% 45%" }}>{children}</div></div>;
 const Vote: React.FC<P> = ({ t, a }) => { const b = w("vote", 8); return <>
-  <Shot t={t} a={a} from={C(540, 560, 1.12)} to={C(540, 540, 1.2)} set="still"><Kit t={t} x={270} face={0.4} pose="fists" emo={[[0, "cry"], [b, "angry"]]} tears /><Vera t={t} x={790} face={-0.35} pose="holdPhone" holdR={held} emo="smug" /></Shot>
+  <Shot t={t} a={a} from={C(540, 350, 1.12)} to={C(540, 370, 1.2)} set="still"><Kit t={t} x={270} face={0.4} pose="fists" emo={[[0, "cry"], [b, "angry"]]} tears /><Vera t={t} x={790} face={-0.35} pose="holdPhone" holdR={held} emo="smug" /></Shot>
   <Print><Half t={t} at={a} side={0}><Paper2 t={t} /></Half><Half t={t} at={a + 0.12} side={1}><LetterFire t={t} low={1} burn={t < b ? 0 : easeOut(t, b, b + 2.6) * 0.75} /></Half><div style={{ position: "absolute", left: 0, top: 1104, width: 1080, height: 8, background: "#DDE8FF" }} /></Print>
   <FX.VoteCards t={t} at={s("vote") + 0.1} a={["SIGN THE HOUSE", "read dad's letter"]} b={["LET IT BURN", "keep 12 million"]} />
   <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 2" /></AbsoluteFill></>; };

@@ -203,7 +203,7 @@ export const FIT: Record<Who, Fit> = {
   LIA: { kind: "jacket", top: "#E4E4EA", sleeve: "#E4E4EA", rib: "#C4C4CE", under: "#6A6A78", pants: "#4A4C58", shoe: "#FFFFFF", sole: "#E8E4F0" },
   GWEN: { kind: "cardigan", top: "#85858F", sleeve: "#85858F", rib: "#6E6E78", under: "#F2F2F6", pants: "#3A3B45", shoe: "#2A2A32", sole: "#1A1A20" },
   KIT: { kind: "hoodie", top: "#2A3A66", sleeve: "#2A3A66", rib: "#1E2C52", under: "#2A3A66", pants: "#1C2340", shoe: "#D8DEF0", sole: "#FFFFFF" },
-  VERA: { kind: "dress", top: "#E8ECF6", sleeve: "#E8ECF6", rib: "#E8ECF6", under: "#E8ECF6", pants: "#E8ECF6", shoe: "#E9EDF8", sole: "#C9D2EA", short: true },
+  VERA: { kind: "cardigan", top: "#E8ECF6", sleeve: "#E8ECF6", rib: "#C9D2EA", under: "#232B45", pants: "#232B45", shoe: "#141A2E", sole: "#0E1222" },
   JUNE: { kind: "jacket", top: "#7F93C4", sleeve: "#7F93C4", rib: "#6478AA", under: "#F2F4FA", pants: "#2B3458", shoe: "#FFFFFF", sole: "#FFFFFF" },
 };
 const PROM: Partial<Record<Who, Fit>> = { REED: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#2F6BFF", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, JACE: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#F0202E", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, ZOE: { kind: "dress", top: "#F4F4F8", sleeve: "#F4F4F8", rib: "#F4F4F8", under: "#F4F4F8", pants: "#F4F4F8", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, LNORA: { kind: "dress", top: "#3F6FE0", sleeve: "#3F6FE0", rib: "#3F6FE0", under: "#3F6FE0", pants: "#3F6FE0", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, TANNER: { ...FIT.TANNER, top: "#8E1F3A", sleeve: "#8E1F3A", rib: "#7A1830", pants: "#1E1B2C" } }; // outfit="prom"

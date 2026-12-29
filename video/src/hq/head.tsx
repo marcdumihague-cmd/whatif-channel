@@ -93,9 +93,9 @@ export const CAST: Record<Who, D> = {
   FINN: { skin: "#E2AE84", hair: "#2A1C1E", iris: "#4A6A8A", lips: 0.15, out: [[0, -246], [48, -236], [80, -200], [86, -160], [84, -124], [79, -92], [61, -57], [32, -29], [11, -20]], ex: 42, ey: -116, ew: 53, eH: 29, eL: 12, ir: 20, tilt: 1, lash: 0.4, bw: 11, bg: 40, ba: -1, brow: "#231619", ny: -78, nw: 11, nz: 19, my: -50, hw: 22, age: 0 },
   DEAN: { skin: "#E9B892", hair: "#2B2024", iris: "#4A5A4A", lips: 0.1, out: [[0, -248], [46, -239], [75, -203], [80, -160], [79, -124], [78, -98], [66, -56], [36, -20], [13, -11]], ex: 39, ey: -121, ew: 50, eH: 24, eL: 9, ir: 17, tilt: 5, lash: 0.25, bw: 13, bg: 35, ba: 4, brow: "#231A1C", arch: 0.5, lid: 0.9, st: 0.1, ny: -81, nw: 9, nz: 26, my: -47, hw: 23, age: 0 },
   LIA: { skin: "#F6C9A6", hair: "#C98B4A", iris: "#5A8A4A", lips: 1, out: [[0, -244], [48, -234], [79, -200], [86, -160], [85, -122], [83, -94], [66, -59], [30, -28], [8, -20]], ex: 43, ey: -112, ew: 59, eH: 33, eL: 13, ir: 22.5, tilt: 4, lash: 1, bw: 7.5, bg: 42, ba: 1, brow: "#8A5E30", ny: -74, nw: 6, nz: 15, my: -49, hw: 17, age: 0 },
-  GWEN: { skin: "#EDBE98", hair: "#7A5238", iris: "#7A4A22", lips: 0.7, out: [[0, -246], [48, -236], [79, -200], [85, -160], [82, -124], [79, -92], [62, -56], [32, -28], [10, -20]], ex: 41, ey: -121, ew: 52, eH: 27, eL: 11, ir: 18.5, tilt: 3, lash: 0.7, bw: 7.5, bg: 38, ba: 1, brow: "#5E3E2A", ny: -84, nw: 8, nz: 20, my: -52, hw: 18, age: 0.6 },
+  GWEN: { skin: "#EDBE98", hair: "#6E5A50", iris: "#7A4A22", lips: 0.7, out: [[0, -246], [48, -236], [79, -200], [85, -160], [82, -124], [79, -92], [62, -56], [32, -28], [10, -20]], ex: 41, ey: -121, ew: 52, eH: 27, eL: 11, ir: 18.5, tilt: 3, lash: 0.7, bw: 7.5, bg: 38, ba: 1, brow: "#5E3E2A", ny: -84, nw: 8, nz: 20, my: -52, hw: 18, age: 1 },
   KIT: { skin: "#F1CDB0", hair: "#1E1A26", iris: "#5E7EA8", lips: 0, out: [[0, -246], [48, -236], [80, -200], [87, -160], [84, -124], [79, -92], [62, -58], [33, -30], [12, -21]], ex: 41, ey: -115, ew: 53, eH: 28, eL: 12, ir: 19.5, tilt: 2, lash: 0.35, bw: 10, bg: 39, ba: 0, brow: "#1C1822", ny: -77, nw: 8, nz: 18, my: -51, hw: 21, age: 0 },
-  VERA: { skin: "#F7DDCB", hair: "#F0E3C6", iris: "#6F9AA8", lips: 1, out: [[0, -246], [48, -236], [79, -200], [85, -160], [82, -124], [79, -92], [62, -56], [32, -28], [10, -20]], ex: 41, ey: -121, ew: 52, eH: 27, eL: 11, ir: 18.5, tilt: 3, lash: 1, bw: 6.5, bg: 38, ba: 5, brow: "#A08F6A", ny: -84, nw: 8, nz: 20, my: -52, hw: 18, age: 0.2 },
+  VERA: { skin: "#F7DDCB", hair: "#F0E3C6", iris: "#6F9AA8", lips: 1, out: [[0, -246], [48, -236], [79, -200], [85, -160], [82, -124], [79, -92], [62, -56], [32, -28], [10, -20]], ex: 41, ey: -121, ew: 52, eH: 27, eL: 11, ir: 18.5, tilt: 3, lash: 1, bw: 6.5, bg: 38, ba: 5, brow: "#A08F6A", ny: -84, nw: 8, nz: 20, my: -52, hw: 18, age: 1 },
   JUNE: { skin: "#A9704A", hair: "#2A1A1E", iris: "#5A3420", lips: 1, out: [[0, -244], [48, -234], [79, -200], [86, -160], [85, -122], [83, -94], [66, -58], [30, -27], [8, -19]], ex: 43, ey: -110, ew: 58, eH: 32, eL: 13, ir: 22, tilt: 5, lash: 1, bw: 8, bg: 40, ba: 1, brow: "#22161A", ny: -73, nw: 7, nz: 15, my: -48, hw: 18, age: 0 },
 };
 export const SKIN = Object.fromEntries(Object.entries(CAST).map(([k, v]) => [k, v.skin])) as Record<Who, string>;
@@ -230,7 +230,7 @@ const mass: Partial<Record<Who, { cap: P[]; line: P[] }>> = { // cap = outer sil
 };
 mass.NORA = mass.IVY; mass.COLE = mass.HALE;
 // whose hair drawing a character borrows, in their own colour
-const HAIR: Partial<Record<Who, Who>> = { REED: "NOAH", JACE: "NOAH", ZOE: "LNORA", SAM: "ME", COLT: "TANNER", MIA: "NORA", FINN: "MILO", DEAN: "BRETT", LIA: "IVY", GWEN: "NORA", KIT: "ME", VERA: "LNORA", JUNE: "NORA" };
+const HAIR: Partial<Record<Who, Who>> = { REED: "NOAH", JACE: "NOAH", ZOE: "LNORA", SAM: "ME", COLT: "TANNER", MIA: "NORA", FINN: "MILO", DEAN: "BRETT", LIA: "IVY", GWEN: "LNORA", KIT: "ME", VERA: "IVY", JUNE: "NORA" };
 for (const [k, v] of Object.entries(HAIR)) mass[k as Who] = mass[v];
 const HairFront: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
   const { hp, hr, T, L } = q, who = HAIR[q.who] ?? q.who, M = mass[who]; if (!M) return null;
