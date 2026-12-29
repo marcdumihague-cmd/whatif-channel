@@ -166,6 +166,8 @@ tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach l
 1c. **Instagram's own order of what matters for reach** (app, Reel insights, "What impacts your views: rates are listed in order of importance to reach",
    user screenshot 2026-12-29): 1 skip rate, 2 share rate, 3 like rate, 4 save rate, 5 repost rate, 6 comment rate. So comments come LAST:
    vote endings bring comments, but a low skip rate, then shares and likes, matter more. Shares are our weakest one that counts (kidney2 0.4%).
+   **User rule (2026-12-29, every channel): never write a moment "to get shared" that feels obvious, and don't overdo it. The quality of the
+   video always comes first.** A share has to come from a scene the story needs anyway; if it only exists for the share, cut it. No "send this to a friend".
 2. Map every drop on the curve to the line and the picture on screen at that second.
 3. Name the cause in one sentence, write it in `lessons.md`, and change the matching rule here.
 4. Re-run the outlier scan in the niche at least weekly; borrow one new working element per video.
