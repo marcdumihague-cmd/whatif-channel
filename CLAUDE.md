@@ -129,6 +129,9 @@ log: `research/100k-plan-2026-12-16.md`.
 **lockedin rebrand (user, 2026-12-27):** new videos use the HQ animated-film style with the account's own cast (Milo, Nora, Tanner), and the
 account gets a new name and picture not tied to the mall series: "Nobody Knows" (`youtube/nobodyknows-profile.md`; the user sets it in the
 app). The 2026-12-26 deadline above passed without a 100K Reel; the user chose to go on with the new style.
+**lockedin makes SERIES now, no more standalones (user, 2026-12-29):** "I am changing the lockedin account from standalone videos to series." This
+replaces every "standalone only" line about lockedin in this file. One video at a time and quality first still count; a Part 1 that doesn't work is
+dropped, and series rules apply (2 vote options that rule each other out, parts in order).
 **lockedin: ONE video at a time, quality first (user, 2026-12-20, replaces the daily Part 1s):** "stop producing so
 many videos and focus a lot on one video... start changing stuff until something works." Three Part 1s in a row stalled
 at 145-396 views (rich1, rent1, fake1). Each new lockedin video gets several days of work and visible changes in quality,
@@ -221,7 +224,7 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   `youtube/lessons.md` and `youtube/playbook.md`, and apply what the other channels learned.
 - Only the session that owns lockedin.animatedstories posts there (never two sessions posting).
 - **Account roles (user, 2026-12-29):** all three accounts (misterwhatif, GHOST, lockedin.animatedstories) post SERIES ONLY. lockedin posted standalones
-  from 2026-12-05 to 2026-12-29. No account posts standalones to Instagram any more. Each account keeps its own series and cast.
+  from 2026-12-05 to 2026-12-29. No account posts standalones to Instagram any more unless the user asks. Each account keeps its own series and cast.
 - **Series accounts post and produce EVERY DAY, automatically (user rule, 2026-12-08):** the two series accounts
   (GHOST on Instagram, session 2; misterwhatif12 on Instagram, session 3) each make and post one new series part every
   day without asking: count the last part's vote, write, voice, render, post the trial reels, then post the winner to
@@ -247,7 +250,7 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   (`research/ghost-decline-2026-12-08.md`).
 - **Lanes decided (user, 2026-12-04):**
   - **Session 1** (the original session, environment `whatif-channel`) = lockedin.animatedstories (Claude posts, token
-    saved on `whatif-channel`). **Series only from 2026-12-29 (user rule)**; Locked In and
+    saved on `whatif-channel`). **SERIES from 2026-12-29 (user; was standalones only)**: new series, Locked In and
     the bodyguard series stay stopped; each Reel must pass the whole playbook before posting; post as soon as the previous
     Reel's views have gone flat (no need to ask).
   - **Session 2** = the user's new third account (handle: ask the user) and the GHOST series (`youtube/ghost-series.md`),
