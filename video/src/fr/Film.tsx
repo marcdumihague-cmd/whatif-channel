@@ -52,5 +52,5 @@ export const Film: React.FC = () => {
     {wipe !== undefined && <div style={{ position: "absolute", top: -80, bottom: -80, width: 1500, left: lerp(-1700, 1300, clamp((t - wipe + 0.24) / 0.48)), background: "#2A1433", borderRight: "26px solid #FF7A1A", transform: "rotate(4deg)" }} />}
     <Tag t={t} at={pre("me") + 0.1} until={pre("course") - 0.05} x={540} y={330} text="RUBY" c="#2FA79B" /><Tag t={t} at={pre("course") + 0.1} until={pre("reward") - 0.15} x={540} y={330} text="KYLE" c="#E23B5A" />
     <Title t={t} until={TITLE} a="I SAVED HER LIFE" b="HE SAID IT WAS HIM" c="#E23B5A" y={130} />
-    <Captions t={t} lines={L} from={TITLE - 0.15} /><Audio src={staticFile("fire1/mix.wav")} /></AbsoluteFill></LookCtx.Provider>;
+    <Captions t={t} lines={L} from={0} /><Audio src={staticFile("fire1/mix.wav")} /></AbsoluteFill></LookCtx.Provider>;
 };
