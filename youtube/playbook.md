@@ -28,6 +28,8 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Line 1 = the stake, under 2 s, ideally a dialogue line with conflict (our best opening: $100 Part 1). Never a
       narrator line explaining the premise: second 0 is the premise's best example happening; the text hook carries
       the rule (thoughts Short: ~40% left at 0:01 on TikTok).
+- [ ] Seconds 3-6 keep the fight going (3 curves on 3 accounts, 2026-12-28/29: kidney1, texts1, auction all lose ~40-55% by second 5-6, then stay nearly flat): no jump back in time,
+      no explaining, no neutral speaker; the villain's threat or insult is heard by second 3-5.
 - [ ] Line 1 never sets the scene ("This morning...", "One day..."): it's the most shocking line, best shouted by a character (user, 2026-12-28).
 - [ ] No rule line after the hook: show a second example in action (the rule line cost ~40%, lies Short).
 - [ ] No promise line, no recap in the last third, fewest words on context.
