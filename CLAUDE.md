@@ -92,6 +92,8 @@ every line up 1.1x without changing pitch (about 165 -> 180 words a minute; `"pa
 **Keep learning after every video (user rule, 2026-12-04):** "constantly, non stop be learning"; copy what works in
 similar reels. Before each video: an outlier scan of what's winning now and one borrowed element; after each video's
 stats: map the curve to the script, write the lesson, update `youtube/playbook.md` (section F) the same day.
+**Read the skip rate of every Reel (user rule, 2026-12-29, every channel):** `scripts/reel-stats.py <posts log>` at 2-3 h, 24 h and 72 h, logged next to the views;
+over 30% on a trial = fix the first 3 seconds first (`youtube/playbook.md` F.1b).
 **Measure every video with eyes (user rule, 2026-12-17, every channel):** before each post run the eyes check and the
 cold-stranger test (`youtube/playbook.md` E), and after each post judge trials by likes/reach at 2-3 h (F.8). Each new
 finding goes into `research/` + `youtube/lessons.md` the same day, pushed to `main`. Baseline study:
