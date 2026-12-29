@@ -973,6 +973,21 @@ elif name in ("lift", "auction", "party"):  # cues mirror video/src/nk/<name>.ts
         place(sfx, impact(), S(I["band"]) - 0.1, 0.25)
         place(sfx, thump(), W("cancel", 6), 0.6)  # the door
         quiets = [(S(I["candle"]) - 0.1, E(I["dont"])), (W("cancel", 5), E(I["invited"]))]
+elif name == "hear1":  # cues mirror video/src/nk/hear1.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    W = lambda k, i: L[I[k]]["at"][i]  # when word i is said (tts/wordtimes.py)
+    beat_ = es("heart/beat")
+    place(sfx, impact(), 0.0, 0.3)
+    place(sfx, thump(), W("hook", 4), 0.35)  # his hand on the money box
+    for k in range(6): place(sfx, thump(), S(I["raised"]) + 0.3 + k * 0.2, 0.12)  # notes into the box
+    for k in range(4): place(sfx, beat_, W("love", 3) + k * 0.6, 0.3)
+    place(sfx, knock() * 0.5, W("test", 1), 0.8)  # the clap
+    place(sfx, impact(), W("test", 6) + 0.25, 0.4); place(sfx, thump(), W("test", 6) + 0.5, 0.3)  # the tray
+    for k in range(6): place(sfx, beat_, W("test", 9) + k * 0.6, 0.3)
+    place(sfx, whoosh(0.8), W("knew", 8), 0.16)  # the paper spins in
+    place(sfx, thump(), S(I["car"]) + 0.35, 0.3)  # the empty box opens
+    for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.25)
+    quiets = [(S(I["cant"]) - 0.1, E(I["face"])), (S(I["lean"]) - 0.1, E(I["look"]))]
 elif name == "kidney2":  # cues mirror video/src/kd/Film2.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
@@ -1042,6 +1057,7 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),
         "lift": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
         "auction": (104, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
+        "hear1": (112, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66]]),  # Am F C G
         "party": (116, [[130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]])}  # C Am F G; letters = F C Dm Bb: each version its own bed
 music = beat(n, *BEDS.get(name, ()))
 # duck the music under speech, and drop it out for the quiet climax moments
