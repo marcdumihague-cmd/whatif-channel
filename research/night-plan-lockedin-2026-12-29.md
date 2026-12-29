@@ -15,4 +15,4 @@ Two new series Part 1s on top of hear1. Quality before number. Nothing gets post
 - [x] hotdog1 film, stills checked, rendered, every half second checked
 - [x] forgot1 film, stills checked, rendered, every half second checked
 - [x] captions + packaging, `scripts/to-ghost.sh hotdog1 forgot1`, message ghost
-- [ ] comments on auction (3 h round), done by its own reminder at 22:42 UTC; hourly task deleted once the videos were handed over
+- [x] comments on auction (3 h round), done by its own reminder at 22:42 UTC; hourly task deleted once the videos were handed over
