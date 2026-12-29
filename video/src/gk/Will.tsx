@@ -29,7 +29,7 @@ const Mid: React.FC<P> = ({ t, a }) => { const c = w("mid", 2) - 0.08; return <>
   ? <Shot t={t} a={a} from={C(540, 960, 1.18)} to={C(540, 900, 0.98)} set="door"><Kit t={t} x={540} pose="slump" emo="sad" /><Case x={860} y={1700} r={-14} s={0.8} /></Shot>
   : <Shot t={t} a={c} from={C(540, 770, 1.7)} to={C(540, 730, 2.05)} set="door"><Kit t={t} x={540} emo={[[0, "sad"], [c + 0.25, "determined"], [w("mid", 7), "smug"]]} pose="fists" /></Shot>}
   <Card t={t} at={w("mid", 3)} until={1e6} y={330} text="MIDNIGHT" gold /></>; };
-const Dad: React.FC<P> = ({ t, a }) => { const c = w("dad", 3) - 0.06, k = 1 + (t - a) * 0.035; return <Print><AbsoluteFill style={{ transform: `scale(${k})` }}>{t < c ? <Portrait t={t} /> : <Will t={t} money={spring(t, w("dad", 7) - 0.1, 0.35)} age={spring(t, w("dad", 12) - 0.1, 0.35)} />}</AbsoluteFill></Print>; };
+const Dad: React.FC<P> = ({ t, a }) => { const c = w("dad", 3) - 0.06, k = 1 + (t - a) * 0.035; return <Print><AbsoluteFill style={{ transform: `scale(${k})` }}>{t < c ? <Portrait t={t} /> : t >= w("dad", 5) - 0.08 && t < w("dad", 7) - 0.08 ? <Manor t={t} /> : <Will t={t} money={spring(t, w("dad", 7) - 0.1, 0.35)} age={spring(t, w("dad", 12) - 0.1, 0.35)} />}</AbsoluteFill></Print>; };
 const Hour: React.FC<P> = ({ t, a }) => { const c = w("hour", 4) - 0.08; return t < c
   ? <Print><AbsoluteFill style={{ transform: `scale(${1 + (t - a) * 0.06})` }}><Clock t={t} m={0} /></AbsoluteFill></Print>
   : <Shot t={t} a={c} from={C(420, 800, 1.35)} to={C(440, 770, 1.55)} set="party"><Vera t={t} x={420} pose="cheer" emo="laugh" face={0.2} /></Shot>; };
@@ -43,7 +43,7 @@ const Shame: React.FC<P> = ({ t, a }) => { const c = w("shame", 5) - 0.05; retur
 const HIT = e("clock") - 0.12;
 const ClockP: React.FC<P> = ({ t, a }) => <><Print><AbsoluteFill style={{ transform: `scale(${1 + (t - a) * 0.05})` }}><Clock t={t} m={t < HIT ? 58 + Math.floor((2 * (t - a)) / (HIT - a) * 2) / 2 : 60} hot={t < HIT ? 0 : 1} /></AbsoluteFill></Print><Card t={t} at={HIT + 0.03} until={1e6} y={1330} text="YOU'RE 18" gold /></>;
 const Party: React.FC<P> = ({ t, a }) => { const c = w("party", 3) - 0.08; return t < c
-  ? <Shot t={t} a={a} from={C(400, 900, 1.02)} to={C(400, 860, 1.14)} set="still"><Kit t={t} x={330} pose="cheer" emo="determined" {...say(t, "YOU")} /><Vera t={t} x={800} face={-0.4} pose="stand" emo="shocked" /></Shot>
+  ? <Shot t={t} a={a} from={C(400, 900, 1.02)} to={C(400, 860, 1.14)} set="still"><Kit t={t} x={330} face={0.4} pose="handsOnHips" emo="determined" {...say(t, "YOU")} /><Vera t={t} x={800} face={-0.4} pose="stand" emo="shocked" /></Shot>
   : <Shot t={t} a={c} from={C(480, 780, 1.6, 2)} to={C(480, 750, 1.85, 0)} set="still"><Kit t={t} x={440} face={0.35} pose="pointAt" emo="furious" {...say(t, "YOU")} /></Shot>; };
 const Smile: React.FC<P> = ({ t, a }) => <Shot t={t} a={a} from={C(560, 770, 1.6)} to={C(550, 730, 2.3)} set="still"><Vera t={t} x={560} face={-0.15} pose="stand" emo={[[0, "neutral"], [a + 0.55, "smug"]]} /></Shot>;
 const held = <g transform="rotate(170) translate(0 -40)"><Envelope x={0} y={0} s={0.5} /></g>;
