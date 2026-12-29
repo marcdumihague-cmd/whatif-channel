@@ -10,7 +10,7 @@ Order (finish one completely before the next: voice, every half second, mouths, 
 - [ ] kidney3a (trial version 1 of Part 3)
 - [ ] kidney3b (trial version 2: other opening, other surprise, other look)
 - [ ] kidney3 (profile cut: best of the two + what the trials teach; new cut, never the same file)
-- [ ] one more own Part 1 if there is time (stronger first 5 seconds than songkd)
+- [ ] one more own Part 1 only if there is time (list says 2 are in the making already) (stronger first 5 seconds than songkd)
 - [ ] check what sessions 1 and 3 send (media branch); long video and thumbnail from session 3
 - [ ] morning message for the user: what is ready, what needs them
 
