@@ -1,0 +1,110 @@
+{
+ "title": "My Crush Just Robbed Me. She Doesn't Know It's Me (Part 1)",
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.22,
+  "speed": 1.12
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "JADE": "waitress",
+  "BOSS": "woman2"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Hands up! Give me all the money!",
+   "hit": true
+  },
+  {
+   "id": "crush",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "That's your crush. And she has no idea it's you."
+  },
+  {
+   "id": "job",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Because you're the hot dog. It's your job."
+  },
+  {
+   "id": "danger",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Don't move! I'm very dangerous!"
+  },
+  {
+   "id": "banana",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "It's a banana."
+  },
+  {
+   "id": "please",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Please. I need 9,000 dollars by midnight. Or we lose our house."
+  },
+  {
+   "id": "reg",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "There's 40 dollars in the register. But you know the code to the safe."
+  },
+  {
+   "id": "why",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Wait. Why are you helping me?"
+  },
+  {
+   "id": "voice",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You can't answer. She knows your voice."
+  },
+  {
+   "id": "kiss",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Thank you, hot dog man."
+  },
+  {
+   "id": "best",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "She kisses the hot dog. Best night of your life.",
+   "hit": true
+  },
+  {
+   "id": "boss",
+   "scene": "s",
+   "who": "BOSS",
+   "text": "Where are my 9,000 dollars?"
+  },
+  {
+   "id": "same",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Your boss. The same woman who's taking Jade's house.",
+   "hit": true
+  },
+  {
+   "id": "tape",
+   "scene": "s",
+   "who": "BOSS",
+   "text": "My camera saw a hot dog open my safe. Give me the girl's name by sunrise. Or you go to jail."
+  },
+  {
+   "id": "vote",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Tell Jade it was you in the suit? Or steal the tape? A or B?"
+  }
+ ]
+}

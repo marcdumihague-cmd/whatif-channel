@@ -1,0 +1,118 @@
+{
+ "title": "My Girlfriend Forgot Me. He Says He's Her Boyfriend (Part 1)",
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.22,
+  "speed": 1.12
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "TYLER": "rich",
+  "MIA": "lily",
+  "YOU": "you",
+  "DOCTOR": "older"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "s",
+   "who": "TYLER",
+   "text": "Hi, baby! It's me. Your boyfriend!",
+   "hit": true
+  },
+  {
+   "id": "lie",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "He's lying. Her boyfriend is you."
+  },
+  {
+   "id": "bike",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Yesterday, Mia fell off her bike. She lost one year. The year she met you."
+  },
+  {
+   "id": "know",
+   "scene": "s",
+   "who": "MIA",
+   "text": "Sorry. Do I know you?"
+  },
+  {
+   "id": "nobody",
+   "scene": "s",
+   "who": "TYLER",
+   "text": "Him? He just brings the flowers."
+  },
+  {
+   "id": "photos",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You reach for her phone. You have 900 photos together."
+  },
+  {
+   "id": "gone",
+   "scene": "s",
+   "who": "TYLER",
+   "text": "Had. I deleted them all.",
+   "hit": true
+  },
+  {
+   "id": "why",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Why? Because of this. The morning she fell, Mia won 2 million dollars."
+  },
+  {
+   "id": "ticket",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "She doesn't remember that either."
+  },
+  {
+   "id": "sign",
+   "scene": "s",
+   "who": "TYLER",
+   "text": "Just sign here, baby. It's for the hospital."
+  },
+  {
+   "id": "not",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "It's not. It gives him everything."
+  },
+  {
+   "id": "stop",
+   "scene": "s",
+   "who": "YOU",
+   "text": "Mia, don't sign that!",
+   "hit": true
+  },
+  {
+   "id": "doc",
+   "scene": "s",
+   "who": "DOCTOR",
+   "text": "Careful! One big shock, and she could forget everything."
+  },
+  {
+   "id": "safe",
+   "scene": "s",
+   "who": "MIA",
+   "text": "That's so weird. Why do I feel safe with you?"
+  },
+  {
+   "id": "pen",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "And the pen touches the paper."
+  },
+  {
+   "id": "vote",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Tell her the truth? Or steal the ticket? A or B?"
+  }
+ ]
+}
