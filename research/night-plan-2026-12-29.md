@@ -5,12 +5,12 @@ User (21:50 UTC): post more trials, don't be afraid of more than 2; a couple of 
 Vote on kidney2 at 21:52 UTC: A (expose him) 111, both 23, B 12 (146 votes read) -> Part 3 follows A. Recount before the profile post at night.
 
 Order (finish one completely before the next: voice, every half second, mouths, loudness, packaging, media branch, push):
-- [ ] will1 [first render checked, re-rendering with 2 fixes (22:46 UTC)] (own trial, navy + gold)
+- [x] will1 [final, checked: 42.4 s, -14.7 LUFS, on media] (own trial, navy + gold)
 - [ ] jail1 [first render checked; title covered the mother's eyes and the letters were small: fixed, re-render queued] (own trial, comic + orange)
 - [x] kidney3a [final, checked: 42.4 s, -15.0 LUFS] (trial version 1 of Part 3)
-- [ ] kidney3b [heart that vanished too early fixed, re-render queued after the voices] (trial version 2: other opening, other surprise, other look)
+- [x] kidney3b [final, checked: 42.0 s, -14.9 LUFS, on media] (trial version 2: other opening, other surprise, other look)
 - [ ] kidney3 (profile cut: best of the two + what the trials teach; new cut, never the same file)
-- [ ] kidney2yt and own7yt (TikTok/YouTube cuts): voices queued after the renders, film code ready
+- [ ] kidney2yt and own7yt: voiced, mixed, packaging written; render after jail1 (queue running)
 - [x] user 22:47 UTC: study the mafia-boss series completely -> `research/mafia-boss-study-2026-12-29.md` (main). Hints only. Missing: sound/words, last 30 s of Ep 2
 - [ ] one more own Part 1, IF there is time: use T1, T3-T6 of that study (locked camera, more cuts, viewer in on the secret, planted object, pull-back reveal, named side character) only if there is time (list says 2 are in the making already) (stronger first 5 seconds than songkd)
 - [ ] check what sessions 1 and 3 send (media branch); long video and thumbnail from session 3
