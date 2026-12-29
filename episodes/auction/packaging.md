@@ -23,3 +23,4 @@ Caption: `caption.txt` (caption.py READY, 3 hashtags). Window 10:00-21:00 UTC.
 - Cold-stranger test: a crying girl, a red car, "you bought her dead dad's car" in the first sentence; no other video needed.
 - 2026-12-28: new sound (first line loudest, -14.8 LUFS; replaces the loudness and hf-check numbers above), captions of lift and party in a dark box. User approved the ghost trials (told by session 2), planned for 2026-12-30; lockedin itself waits for the user.
 - 2026-12-29 19:39 UTC: POSTED on lockedin as a normal Reel (user: "You need to post for today"), before any ghost trial. Line 1's caption now shows from frame 1. https://www.instagram.com/reel/Dhi2OFlBehy/ . Taken off ghost's trials (same file on two accounts). lift and party stay trials.
+- 1 h (20:36 UTC): 206 views, 124 reached, skip 21.7%, 21.5 s watched, 1.6% likes, 0 comments. Retention curve: see lessons 2026-12-29.
