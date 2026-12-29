@@ -1,102 +1,106 @@
 {
- "duration": 48.77,
- "estimated": true,
+ "duration": 40.636,
  "lines": [
   {
    "id": "out",
    "scene": "door",
    "who": "VERA",
    "text": "Get out of my house, you worthless little freak!",
+   "hit": true,
    "start": 0.0,
-   "end": 3.42
+   "end": 2.231
   },
   {
    "id": "mid",
    "scene": "door",
    "who": "NARRATOR",
    "text": "It's not her house. At midnight, it's yours.",
-   "start": 3.58,
-   "end": 6.65
+   "hit": true,
+   "start": 2.391,
+   "end": 4.956
   },
   {
    "id": "dad",
    "scene": "study",
    "who": "NARRATOR",
    "text": "Your dad left you everything. 12 million dollars. You just have to turn 18.",
-   "start": 6.89,
-   "end": 12.06
+   "start": 5.196,
+   "end": 9.886
   },
   {
    "id": "hour",
    "scene": "rain",
    "who": "NARRATOR",
    "text": "That's in one hour. And she has no idea.",
-   "start": 12.3,
-   "end": 15.72
+   "start": 10.126,
+   "end": 12.448
   },
   {
    "id": "june",
    "scene": "door",
    "who": "JUNE",
    "text": "It's his birthday! You can't just throw him out!",
-   "start": 15.96,
-   "end": 19.38
+   "start": 12.688,
+   "end": 15.599
   },
   {
    "id": "shame",
    "scene": "door",
    "who": "VERA",
    "text": "Oh, sweetie. His own father was ashamed of him.",
-   "start": 19.54,
-   "end": 22.96
+   "hit": true,
+   "start": 15.759,
+   "end": 19.21
   },
   {
    "id": "clock",
    "scene": "clock",
    "who": "NARRATOR",
    "text": "Then the clock hits 12.",
-   "start": 23.2,
-   "end": 25.22
+   "start": 19.45,
+   "end": 20.905
   },
   {
    "id": "party",
    "scene": "party",
    "who": "YOU",
    "text": "Party's over, Vera. Get out of my house.",
-   "start": 25.46,
-   "end": 28.53
+   "hit": true,
+   "start": 21.145,
+   "end": 23.274
   },
   {
    "id": "smile",
    "scene": "party",
    "who": "NARRATOR",
    "text": "And she just smiles.",
-   "start": 28.69,
-   "end": 30.36
+   "start": 23.434,
+   "end": 24.75
   },
   {
    "id": "letter",
    "scene": "fire",
    "who": "VERA",
    "text": "I knew all along. This is your dad's last letter. Sign me the house, or it burns.",
-   "start": 30.6,
-   "end": 36.82
+   "hit": true,
+   "start": 24.99,
+   "end": 30.367
   },
   {
    "id": "never",
    "scene": "fire",
    "who": "NARRATOR",
    "text": "You've never seen it. It's the last thing he ever wrote.",
-   "start": 36.98,
-   "end": 41.09
+   "start": 30.527,
+   "end": 33.256
   },
   {
    "id": "vote",
    "scene": "fire",
    "who": "NARRATOR",
    "text": "Sign away 12 million, and read his letter? Or keep the house, and watch it burn? A or B?",
-   "start": 41.25,
-   "end": 48.17
+   "start": 33.416,
+   "end": 39.436
   }
  ]
 }

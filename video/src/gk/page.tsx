@@ -32,7 +32,7 @@ export const Phone: React.FC<{ t: number; bg?: string; back?: string; r?: number
   <rect x={-300} y={-300} width={1700} height={2600} fill={back} />{Array.from({ length: 18 }, (_, i) => <path key={i} d={`M${-500 + i * 130} -300L${-900 + i * 130} 2300`} stroke="#FFFFFF" strokeWidth={30} opacity={0.12} />)}
   <g transform={`translate(${540 + noise(t * 0.7, 2) * 8} ${960 + noise(t * 0.7, 5) * 8}) rotate(${r}) scale(${z})`}><rect x={-392} y={-712} width={784} height={1424} rx={96} fill="#17171F" stroke={INK} strokeWidth={12} /><rect x={-350} y={-660} width={700} height={1320} rx={58} fill={bg} /><rect x={-90} y={-694} width={180} height={20} rx={10} fill="#3A3A48" />{children}</g></g>);
 
-export const film = (o: { ep: string; L: Line[]; pages: [number, React.FC<P>][]; duration: number; title: [string, string]; titleUntil: number; hit: number[]; accent: string; night?: (t: number) => number; part: [number, number] }): React.FC => () => {
+export const film = (o: { ep: string; L: Line[]; pages: [number, React.FC<P>][]; duration: number; title: [string, string]; titleUntil: number; hit: number[]; accent: string; night?: (t: number) => number; part: [number, number]; label?: string }): React.FC => () => {
   const t = useCurrentFrame() / 30, pages = o.pages; let k = 0; pages.forEach(([a], i) => { if (t >= a) k = i; });
   const [a, Page] = pages[k], b = k + 1 < pages.length ? pages[k + 1][0] : o.duration, n = o.night?.(t) ?? 0;
   const slam = [...o.hit, a].reduce((q, x) => (t >= x && t < x + 0.35 ? q + Math.exp(-(t - x) * 12) * (x === a ? 6 : 22) : q), 0);
@@ -43,7 +43,7 @@ export const film = (o: { ep: string; L: Line[]; pages: [number, React.FC<P>][];
       {n > 0 && <AbsoluteFill style={{ background: "#0D0D14", backgroundImage: "radial-gradient(circle, #2A2A36 22%, transparent 26%)", backgroundSize: "22px 22px", opacity: n }} />}
       <AbsoluteFill style={{ transform: `translate(${Math.sin(t * 90) * slam}px, ${Math.cos(t * 77) * slam}px) scale(${1 + ease(t, a, b) * 0.025})` }}><Page t={t} a={a} b={b} /></AbsoluteFill>
       {t < o.titleUntil + 0.6 && <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1={o.title[0]} l2={o.title[1]} until={o.titleUntil} y={300} c={o.accent} /></AbsoluteFill>}
-      {t >= o.part[0] && t < o.part[1] && <div style={{ position: "absolute", left: 60, top: 226, fontFamily: FX.font, fontWeight: 900, fontSize: 46, color: "#FFF", background: INK, border: "4px solid #FFF", padding: "8px 22px", transform: "rotate(-2deg)" }}>PART 1</div>}
+      {t >= o.part[0] && t < o.part[1] && <div style={{ position: "absolute", left: 60, top: 226, fontFamily: FX.font, fontWeight: 900, fontSize: 46, color: "#FFF", background: INK, border: "4px solid #FFF", padding: "8px 22px", transform: "rotate(-2deg)" }}>{o.label ?? "PART 1"}</div>}
       <FX.Captions t={t} lines={o.L} colors={Object.fromEntries(o.L.map((l) => [l.who, o.accent]))} />
     </AbsoluteFill>
   );

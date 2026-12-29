@@ -20,14 +20,16 @@ const Shot: React.FC<{ t: number; a: number; from: Cam; to: Cam; set: "door" | "
 const Card: React.FC<{ t: number; at: number; until: number; y: number; text: string; gold?: boolean; size?: number }> = ({ t, at, until, y, text, gold, size = 84 }) => t < at || t > until ? null : <div style={{ position: "absolute", left: 0, right: 0, top: y, display: "flex", justifyContent: "center" }}><div style={{ background: gold ? GOLD : "#0B1230", color: gold ? INK : "#FFF", border: `7px solid ${gold ? INK : "#DDE8FF"}`, padding: "10px 34px", fontFamily: FX.font, fontWeight: 900, fontSize: size, letterSpacing: -2, whiteSpace: "nowrap", transform: `rotate(-2deg) scale(${spring(t, at, 0.3)})` }}>{text}</div></div>;
 const Case: React.FC<{ x: number; y: number; r: number; s?: number }> = ({ x, y, r, s: z = 1 }) => <g transform={`translate(${x} ${y}) rotate(${r}) scale(${z})`} stroke={INK} strokeWidth={9} strokeLinejoin="round"><path d="M-46 -124v-46h92v46" fill="none" strokeWidth={18} /><rect x={-170} y={-124} width={340} height={248} rx={24} fill="#8FA0C8" /><path d="M-96 -124V124M96 -124V124" strokeWidth={16} /><path d="M170 -20l90 -40l20 60l-70 30ZM170 60l80 30l-20 50l-60 -20Z" fill="#E4E9F5" /></g>;
 
-const Hook: React.FC<P> = ({ t }) => { const c = w("out", 5) - 0.06, u = easeOut(t, 0.1, 0.75); return t < c
-  ? <Shot t={t} a={-1} from={C(540, 850, 1.25, 2)} to={C(540, 800, 1.42, -1)} set="door"><Vera t={t} x={560} face={-0.25} pose="pointAt" emo="furious" {...say(t, "VERA")} /><Case x={lerp(560, 90, u)} y={lerp(1050, 1330, u) - Math.sin(u * 3.14) * 210} r={-u * 200} s={0.85 + u * 0.5} /></Shot>
-  : <Shot t={t} a={c} from={C(560, 780, 1.6, -2)} to={C(550, 750, 1.8, 0)} set="door"><Vera t={t} x={840} face={-0.45} pose="crossArms" emo="furious" {...say(t, "VERA")} /><Kit t={t} x={400} face={0.35} pose="slump" emo="scared" /></Shot>; };
-const Mid: React.FC<P> = ({ t, a }) => { const c = w("mid", 4) - 0.08; return <>{t < c
+const Hook: React.FC<P> = ({ t }) => { const c = w("out", 7) - 0.08, d = w("out", 9) - 0.06, u = easeOut(t, c, c + 0.6); return <>{t < c
+  ? <Shot t={t} a={-1} from={C(540, 800, 1.45, 2)} to={C(540, 760, 1.7, -1)} set="door"><Vera t={t} x={560} face={-0.2} pose="thumbToSelf" emo="furious" {...say(t, "VERA")} /></Shot>
+  : t < d ? <Shot t={t} a={c} from={C(540, 860, 1.15, 2)} to={C(540, 830, 1.25, -1)} set="door"><Vera t={t} x={600} face={-0.35} pose="pointAt" emo="furious" {...say(t, "VERA")} /><Case x={lerp(600, 130, u)} y={lerp(1050, 1360, u) - Math.sin(u * 3.14) * 210} r={-u * 200} s={0.85 + u * 0.5} /></Shot>
+  : <Shot t={t} a={d} from={C(560, 780, 1.6, -2)} to={C(550, 750, 1.8, 0)} set="door"><Vera t={t} x={840} face={-0.45} pose="crossArms" emo="furious" {...say(t, "VERA")} /><Kit t={t} x={400} face={0.35} pose="slump" emo="scared" /></Shot>}
+  <Card t={t} at={w("out", 2) - 0.05} until={c} y={1290} text="$12,000,000" gold /></>; };
+const Mid: React.FC<P> = ({ t, a }) => { const c = w("mid", 2) - 0.08; return <>{t < c
   ? <Shot t={t} a={a} from={C(540, 960, 1.18)} to={C(540, 900, 0.98)} set="door"><Kit t={t} x={540} pose="slump" emo="sad" /><Case x={860} y={1700} r={-14} s={0.8} /></Shot>
-  : <Shot t={t} a={c} from={C(540, 770, 1.7)} to={C(540, 730, 2.05)} set="door"><Kit t={t} x={540} emo={[[0, "sad"], [c + 0.25, "determined"], [w("mid", 6), "smug"]]} pose="fists" /></Shot>}
-  <Card t={t} at={w("mid", 4)} until={1e6} y={330} text="MIDNIGHT" gold /></>; };
-const Dad: React.FC<P> = ({ t, a }) => { const c = w("dad", 3) - 0.06, k = 1 + (t - a) * 0.035; return <Print><AbsoluteFill style={{ transform: `scale(${k})` }}>{t < c ? <Portrait t={t} /> : <Will t={t} money={spring(t, w("dad", 5) - 0.1, 0.35)} age={spring(t, w("dad", 11) - 0.1, 0.35)} />}</AbsoluteFill></Print>; };
+  : <Shot t={t} a={c} from={C(540, 770, 1.7)} to={C(540, 730, 2.05)} set="door"><Kit t={t} x={540} emo={[[0, "sad"], [c + 0.25, "determined"], [w("mid", 7), "smug"]]} pose="fists" /></Shot>}
+  <Card t={t} at={w("mid", 3)} until={1e6} y={330} text="MIDNIGHT" gold /></>; };
+const Dad: React.FC<P> = ({ t, a }) => { const c = w("dad", 3) - 0.06, k = 1 + (t - a) * 0.035; return <Print><AbsoluteFill style={{ transform: `scale(${k})` }}>{t < c ? <Portrait t={t} /> : <Will t={t} money={spring(t, w("dad", 7) - 0.1, 0.35)} age={spring(t, w("dad", 12) - 0.1, 0.35)} />}</AbsoluteFill></Print>; };
 const Hour: React.FC<P> = ({ t, a }) => { const c = w("hour", 4) - 0.08; return t < c
   ? <Print><AbsoluteFill style={{ transform: `scale(${1 + (t - a) * 0.06})` }}><Clock t={t} m={0} /></AbsoluteFill></Print>
   : <Shot t={t} a={c} from={C(420, 800, 1.35)} to={C(440, 770, 1.55)} set="party"><Vera t={t} x={420} pose="cheer" emo="laugh" face={0.2} /></Shot>; };
