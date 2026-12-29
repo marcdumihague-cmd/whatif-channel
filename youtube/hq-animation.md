@@ -159,6 +159,15 @@ Example of a page where the balance was fixed: `kd/Film2.tsx`.
 - Silent reaction panel (540 px high): zoom 1.2-1.3 and move the camera so the eyes sit in the top third; the caption covers the middle.
 - New person in 5 lines: copy a cast entry, and point `HAIR` in `hq/head.tsx` at whose hairstyle they borrow (own colour).
 - Who is on the phone matters: a stolen song's video shows the THIEF playing, only the hidden clip shows you.
+- **Two-colour print (`will1`, 2026-12-29):** `<Print>` puts filter `url(#duo)` over the whole picture: navy + ice blue, and only orange/gold survives. Full-screen
+  shots, no panels. Give the gold one meaning (what your dad left you: light, money, fire). A third ink for the comic page: `<Who ink="kOrange">` (`jail1`: the jail jumper).
+- **Ready-made sets in `gk/sets.tsx`:** porch with banner, crashed car, cell + bars, will, clock, portrait, letter over a fire, burning barrel, envelopes, suitcase, salon.
+- **An insert the whole story hangs on** (a blood tube with a name on it, `Tube` in `kd/Film3.tsx`): the name gets crossed out on the exact word. One picture explains the twist without sound.
+- **An organ or prop seen inside somebody** (`Bean`): draw it over the grey actor in the accent colour, at the belt, pulsing; label it once ("YOUR KIDNEY").
+- **What stills showed on four films in one night:** captions sit at y ~1550, so in a panel under the middle of the page move the camera DOWN the scene (higher `y`, zoom 1.1-1.3) until
+  the chin is above y 1480; a tag above y 1300 never meets a caption; signs behind a person need the person at `s={0.88}`; under vote cards put the faces 200 px lower.
+- **Vote cards: parallel words, max 2 short lines** ("IVY'S KIDNEY" / "YOUR KIDNEY"); a longer title slides under the round A/B badge.
+- `film({label: "PART 3"})` changes the part tag; hits, sound cues and cuts all come from `w("id", i)`, so when a line changes, recount its word numbers first.
 - `Tag` = label, `Focus` = manga speed lines, `Belly`, `Truck`, `Lot`, `Form` = drawings made for that story.
 - Red only for what matters: the scar, the lie, the money, the blood.
 
@@ -319,3 +328,4 @@ Agents only when the user asks for them.
 - 2026-12-27 (misterwhatif, late night): fourth look `toon`, what a new look costs, two more mistakes (hood hair, captions over name plates).
 - 2026-12-27 (misterwhatif, late night): real word times for every film through the shared caption function; pause fix in `wordtimes.py`.
 - 2026-12-28 (ghost, `twinkd`, `songkd`): comic page with 1-2 meaning colours, black page, shared shell `gk/page.tsx`, borrowed hairstyles.
+- 2026-12-29 (ghost, `will1`, `jail1`, `kidney3a`, `kidney3b`): two-colour print, orange ink, 12 sets, story inserts, where captions and faces go.
