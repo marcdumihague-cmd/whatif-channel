@@ -1,0 +1,271 @@
+{
+ "duration": 39.531,
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "s",
+   "who": "BLAKE",
+   "text": "I'm stealing all 80,000 dollars tonight. Relax. He's deaf!",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.639,
+   "at": [
+    0.0,
+    0.22,
+    0.44,
+    0.74,
+    1.15,
+    1.62,
+    2.26,
+    3.04,
+    3.2
+   ]
+  },
+  {
+   "id": "were",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You were. Until this morning. And nobody knows you can hear again.",
+   "start": 3.799,
+   "end": 7.411,
+   "at": [
+    3.8,
+    4.1,
+    4.81,
+    4.86,
+    5.12,
+    5.68,
+    5.78,
+    6.02,
+    6.38,
+    6.6,
+    6.7,
+    6.84
+   ]
+  },
+  {
+   "id": "raised",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Your crush raised that money for your operation. And Blake keeps the key.",
+   "start": 7.571,
+   "end": 11.625,
+   "at": [
+    7.57,
+    7.83,
+    8.09,
+    8.41,
+    8.69,
+    8.91,
+    9.11,
+    9.19,
+    10.13,
+    10.23,
+    10.69,
+    10.79,
+    11.01
+   ]
+  },
+  {
+   "id": "cant",
+   "scene": "s",
+   "who": "ELLIE",
+   "text": "You can't hear this. So I can finally say it.",
+   "start": 11.785,
+   "end": 14.776,
+   "at": [
+    11.79,
+    12.12,
+    12.45,
+    12.61,
+    13.35,
+    13.38,
+    13.53,
+    13.64,
+    14.31,
+    14.35
+   ]
+  },
+  {
+   "id": "love",
+   "scene": "s",
+   "who": "ELLIE",
+   "text": "I love you. I wish you knew.",
+   "hit": true,
+   "start": 14.936,
+   "end": 17.367,
+   "at": [
+    14.94,
+    15.28,
+    15.5,
+    16.22,
+    16.28,
+    16.42,
+    16.62
+   ]
+  },
+  {
+   "id": "face",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Don't smile. Don't even blink.",
+   "start": 17.527,
+   "end": 19.318,
+   "at": [
+    17.53,
+    17.79,
+    18.49,
+    18.67,
+    18.77
+   ]
+  },
+  {
+   "id": "wait",
+   "scene": "s",
+   "who": "BLAKE",
+   "text": "Wait. Did he just smile?",
+   "start": 19.478,
+   "end": 21.083,
+   "at": [
+    19.48,
+    20.22,
+    20.26,
+    20.36,
+    20.5
+   ]
+  },
+  {
+   "id": "test",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "He claps behind your head. He drops a tray. You don't move.",
+   "start": 21.243,
+   "end": 24.629,
+   "at": [
+    21.24,
+    21.5,
+    21.82,
+    22.02,
+    22.28,
+    22.8,
+    22.86,
+    23.06,
+    23.28,
+    23.84,
+    23.92,
+    24.18
+   ]
+  },
+  {
+   "id": "lean",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "So he leans in close.",
+   "start": 24.789,
+   "end": 26.386,
+   "at": [
+    24.79,
+    25.15,
+    25.25,
+    25.43,
+    25.67
+   ]
+  },
+  {
+   "id": "zip",
+   "scene": "s",
+   "who": "BLAKE",
+   "text": "Dude. Your zipper's down.",
+   "start": 26.546,
+   "end": 27.77,
+   "at": [
+    26.55,
+    26.95,
+    26.99,
+    27.37
+   ]
+  },
+  {
+   "id": "look",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "And you look down.",
+   "hit": true,
+   "start": 27.93,
+   "end": 28.864,
+   "at": [
+    27.93,
+    28.19,
+    28.27,
+    28.39
+   ]
+  },
+  {
+   "id": "knew",
+   "scene": "s",
+   "who": "BLAKE",
+   "text": "I knew it. Tell her, and I'll say you faked it for the money.",
+   "start": 29.024,
+   "end": 32.139,
+   "at": [
+    29.02,
+    29.34,
+    29.52,
+    30.04,
+    30.08,
+    30.64,
+    30.72,
+    30.84,
+    30.98,
+    31.3,
+    31.34,
+    31.52,
+    31.66,
+    31.72
+   ]
+  },
+  {
+   "id": "what",
+   "scene": "s",
+   "who": "ELLIE",
+   "text": "Blake? What did you just say to him?",
+   "start": 32.299,
+   "end": 34.397,
+   "at": [
+    32.3,
+    32.92,
+    33.12,
+    33.24,
+    33.36,
+    33.67,
+    33.74,
+    33.9
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Tell her you heard everything? Or steal the money before he does? A or B?",
+   "start": 34.557,
+   "end": 38.331,
+   "at": [
+    34.56,
+    34.76,
+    34.88,
+    35.0,
+    35.14,
+    35.92,
+    35.96,
+    36.16,
+    36.38,
+    36.52,
+    36.76,
+    36.88,
+    37.34,
+    37.81,
+    37.86
+   ]
+  }
+ ]
+}

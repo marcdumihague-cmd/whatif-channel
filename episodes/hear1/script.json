@@ -17,7 +17,7 @@
    "id": "hook",
    "scene": "s",
    "who": "BLAKE",
-   "text": "I'm stealing all 80,000 dollars tonight. Relax. He's deaf!",
+   "text": "I'm stealing all 80,000 dollars today. Relax. He's deaf!",
    "hit": true
   },
   {
@@ -89,16 +89,29 @@
    "text": "I knew it. Tell her, and I'll say you faked it for the money."
   },
   {
+   "id": "car",
+   "scene": "s",
+   "who": "BLAKE",
+   "text": "Too late anyway. It's already in my car."
+  },
+  {
    "id": "what",
    "scene": "s",
    "who": "ELLIE",
-   "text": "Blake? What did you just say to him?"
+   "text": "Blake! 5 minutes! The whole school's waiting to give him that box!"
+  },
+  {
+   "id": "empty",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "And that box is empty.",
+   "hit": true
   },
   {
    "id": "vote",
    "scene": "s",
    "who": "NARRATOR",
-   "text": "Tell her you heard everything? Or steal the money before he does? A or B?"
+   "text": "Tell her you heard everything? Or break into his car? A or B?"
   }
  ]
 }

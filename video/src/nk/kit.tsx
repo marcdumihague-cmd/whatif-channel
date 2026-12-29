@@ -80,6 +80,10 @@ export const CAST = {
   OLLIE: { skin: "#F4C5A2", hair: "#C9683A", iris: "#5C8A56", style: "mop", jaw: 92, chin: 4, bw: 13, freckles: true, fit: "apron", cloth: ["#F3EBDD", "#F3EBDD"] },
   LILA: { skin: "#B97B55", hair: "#33202E", iris: "#5A3524", style: "buns", jaw: 86, chin: 3, bw: 10, lash: true, glasses: "#E3A93B", fit: "dress", cloth: ["#F2C14E", "#F2C14E"] },
   PAIGE: { skin: "#F8D3BC", hair: "#EAC27A", iris: "#5E8FB8", style: "long", jaw: 82, chin: 9, bw: 9, lash: true, fit: "top", cloth: ["#A273C9", "#A273C9"] },
+  // hear (series)
+  NICO: { skin: "#D9A077", hair: "#2B2230", iris: "#4A3426", style: "mop", jaw: 90, chin: 5, bw: 13, fit: "hoodie", cloth: ["#E8833A", "#E8833A"] },
+  ELLIE: { skin: "#F6CDB2", hair: "#A8432C", iris: "#4E8A6A", style: "long", jaw: 83, chin: 6, bw: 10, lash: true, freckles: true, fit: "dress", cloth: ["#4FA39A", "#4FA39A"] },
+  BLAKE: { skin: "#EBB994", hair: "#3B2A24", iris: "#4B5A6B", style: "slick", jaw: 104, chin: 17, bw: 16, fit: "blazer", cloth: ["#5B3E8C", "#5B3E8C"] },
 } satisfies Record<string, Cast>;
 export type Name = keyof typeof CAST;
 
@@ -109,13 +113,13 @@ const Hair: React.FC<{ who: Name; t: number; back?: boolean }> = ({ who, t, back
   }
 };
 
-export const Head: React.FC<{ who: Name; t: number; mood: Keyed<Mood>; turn?: number; lips?: Lips; bg?: boolean }> = ({ who, t, mood, turn = 0, lips }) => {
+export const Head: React.FC<{ who: Name; t: number; mood: Keyed<Mood>; turn?: number; lips?: Lips; bg?: boolean; gaze?: P }> = ({ who, t, mood, turn = 0, lips, gaze = [0, 0] }) => {
   const look = useLook(), D: Cast = CAST[who], seed = who.length + who.charCodeAt(0), K = keyed(t, mood, 0.3), A: Face = FACE[K.a], B: Face = FACE[K.b], g = (k: keyof Face) => lerp(A[k] ?? 0, B[k] ?? 0, K.k);
   const f: Face = { brow: g("brow"), ang: g("ang"), lid: g("lid"), smile: g("smile"), wide: g("wide") > 0.5 ? 1 : 0, tear: g("tear"), blush: g("blush") }, m = mouthAt(lips, t), id = useId("h");
   const bt = (t + seed * 1.7) % 3.7, lid = clamp(f.lid + (bt < 0.16 ? Math.sin((bt / 0.16) * Math.PI) * 1.1 : 0), -0.2, 1), T = turn + noise(t * 0.5, seed) * 0.05, fx = T * 36, jaw = m.o * 0.42, w = D.jaw, ch = 112 + jaw + D.chin;
   const face = look === "noir" ? `M0 -176C78 -176 112 -122 110 -50C108 0 ${w + 4} 30 ${w * 0.84} ${66 + jaw * 0.7}L${w * 0.42} ${ch - 4}Q0 ${ch + 8} ${-w * 0.42} ${ch - 4}L${-w * 0.84} ${66 + jaw * 0.7}C${-w - 4} 30 -108 0 -110 -50C-112 -122 -78 -176 0 -176Z`
     : `M0 -176C78 -176 114 -122 112 -50C111 0 ${w + 4} 34 ${w * 0.8} ${72 + jaw * 0.7}C${w * 0.52} ${ch - 10} ${w * 0.24} ${ch} 0 ${ch}C${-w * 0.24} ${ch} ${-w * 0.52} ${ch - 10} ${-w * 0.8} ${72 + jaw * 0.7}C${-w - 4} 34 -111 0 -112 -50C-114 -122 -78 -176 0 -176Z`;
-  const E = look === "noir" ? 1.02 : look === "paper" ? 1.1 : 1.24, white = look === "noir" ? "#E9DDD0" : "#FFF8F0", lidC = look === "noir" ? "#1A1236" : "#3E2030", dx = noise(Math.floor(t * 1.3), seed) * 3 + T * 8, dy = noise(Math.floor(t * 1.1), seed + 5) * 2;
+  const E = look === "noir" ? 1.02 : look === "paper" ? 1.1 : 1.24, white = look === "noir" ? "#E9DDD0" : "#FFF8F0", lidC = look === "noir" ? "#1A1236" : "#3E2030", dx = noise(Math.floor(t * 1.3), seed) * 3 + T * 8 + gaze[0], dy = noise(Math.floor(t * 1.1), seed + 5) * 2 + gaze[1];
   return <g>
     {[-1, 1].map((S) => <Sh key={S} c={D.skin} lift={0.4} tf={`translate(${S * 110 - fx * 0.45} -18)`} d="M0 -32C22 -34 26 4 12 28C2 40 -12 34 -14 20C-24 0 -20 -30 0 -32Z" />)}
     <Sh d={face} c={D.skin} lift={0.6}>
@@ -166,7 +170,7 @@ const Clothes: React.FC<{ D: Cast; fit: Outfit; br: number }> = ({ D, fit, br })
   case "top": return <><path d={`M-96 ${26 + br}Q0 150 96 ${26 + br}Z`} fill={skin} /><path d={`M-60 ${40 + br}Q0 118 60 ${40 + br}`} fill="none" stroke="#F1D27A" strokeWidth={5} /></>;
 } };
 // upper body: (x, y) = the base of the neck. full = legs too (stands on y + 1180 * s). walk = 0..1 stride size.
-export const Person: React.FC<{ who: Name; t: number; x: number; y: number; s?: number; mood: Keyed<Mood>; turn?: number; lips?: Lips; fit?: Outfit; L?: Keyed<HandAt>; R?: Keyed<HandAt>; lean?: number; full?: boolean; walk?: number; holdL?: React.ReactNode; holdR?: React.ReactNode; flip?: boolean; headless?: boolean }> = ({ who, t, x, y, s = 1, mood, turn = 0, lips, fit, L = [-182, 578, 0], R = [182, 578, 0], lean = 0, full, walk = 0, holdL, holdR, flip }) => {
+export const Person: React.FC<{ who: Name; t: number; x: number; y: number; s?: number; mood: Keyed<Mood>; turn?: number; lips?: Lips; fit?: Outfit; L?: Keyed<HandAt>; R?: Keyed<HandAt>; lean?: number; full?: boolean; walk?: number; holdL?: React.ReactNode; holdR?: React.ReactNode; flip?: boolean; headless?: boolean; gaze?: P }> = ({ who, t, x, y, s = 1, mood, turn = 0, lips, fit, L = [-182, 578, 0], R = [182, 578, 0], lean = 0, full, walk = 0, holdL, holdR, flip, gaze }) => {
   const look = useLook(), D: Cast = CAST[who], F = fit ?? D.fit, body = F === "gown" ? "#A9C6D6" : F === "overalls" ? D.cloth[1] : D.cloth[0], slv = F === "vest" || F === "overalls" ? D.cloth[1] : body, bare = F === "gown" || F === "polo" || F === "dress" || F === "overalls" || F === "top" || F === "apron", girl = !!D.lash, sw = girl ? 0.86 : 1;
   const br = Math.sin(t * 1.9 + who.length) * 4, amt = lips ? [-3, -2, -1, 0, 1, 2, 3].reduce((q, d) => q + Number(lips.amt?.[Math.round(t * 30) + d] ?? 0), 0) / 63 : 0, st = Math.sin(t * 9) * walk;
   const hand = (v: Keyed<HandAt>, S: number) => { const k = keyed(t, v as any, 0.4) as { a: HandAt; b: HandAt; since: number }, z = k.since > 100 ? 1 : spring(t, t - k.since, 0.55), p = [0, 1, 2].map((i) => lerp(k.a[i] as number, k.b[i] as number, clamp(z, 0, 1.12))); return { x: p[0] + noise(t * 1.1, S + 8) * 4 + S * st * 40, y: p[1] + noise(t * 0.9, S + 12) * 5 - amt * 14 - Math.abs(st) * 30, r: p[2], pose: k.b[3] ?? "fist" }; };
@@ -180,7 +184,7 @@ export const Person: React.FC<{ who: Name; t: number; x: number; y: number; s?: 
     <g transform={`translate(0 ${-104 + br * 0.6})`}><Hair who={who} t={t} back /></g>
     <Sh c={D.skin} lift={0} d="M-44 -40H44L54 78H-54Z"><rect x={-60} y={-40} width={120} height={44} fill={mix(D.skin, look === "noir" ? NAVY : PLUM, 0.35)} opacity={0.6} /></Sh>
     <Sh c={body} d={torso}><Clothes D={D} fit={F} br={br} />{look === "soft" && <Glow x={150} y={420} r={150} ry={420} c={PLUM} o={0.3} />}</Sh>
-    <g transform={`translate(0 ${-104 + br * 0.6 + amt * 6}) rotate(${noise(t * 0.6, 2) * 1.6 + amt * noise(t * 2.4, 6) * 5} 0 80)`}><Head who={who} t={t} mood={mood} turn={turn} lips={lips} /></g>
+    <g transform={`translate(0 ${-104 + br * 0.6 + amt * 6}) rotate(${noise(t * 0.6, 2) * 1.6 + amt * noise(t * 2.4, 6) * 5} 0 80)`}><Head who={who} t={t} mood={mood} turn={turn} lips={lips} gaze={gaze} /></g>
     {arm(-1, L, holdL)}{arm(1, R, holdR)}
   </g>;
 };
@@ -198,4 +202,4 @@ export const Caption: React.FC<{ text: string; k: number }> = ({ text, k }) => {
   if (look === "paper") return <div style={base}><span style={{ display: "inline-block", background: "#FFF7E8", color: "#3A2030", padding: "10px 34px 16px", borderRadius: 10, boxShadow: "6px 10px 0 rgba(58,30,46,0.18)", rotate: "-0.8deg" }}>{text}</span></div>;
   return <div style={base}><span style={{ display: "inline-block", background: look === "noir" ? "rgba(8,10,34,0.8)" : "rgba(52,24,56,0.8)", color: "#FFF9F0", padding: "10px 32px 16px", borderRadius: 24 }}>{text}</span></div>; };
 export const Title: React.FC<{ t: number; until: number; a: string; b: string; y?: number }> = ({ t, until, a, b, y = 190 }) => { const look = useLook(), o = 1 - ease(t, until - 0.2, until); return o <= 0 ? null : <div style={{ position: "absolute", left: 40, right: 40, top: y, textAlign: "center", fontFamily: FONT, fontWeight: 900, letterSpacing: -2, lineHeight: 1.02, opacity: o, transform: `scale(${1 + t * 0.012})`, color: look === "paper" ? "#3A2030" : "#FFF9F0", textShadow: look === "paper" ? "none" : "0 5px 0 rgba(20,10,40,0.75), 0 0 34px rgba(20,10,40,0.8)" }}>
-  <span style={{ display: "inline-block", ...(look === "paper" ? { background: "#FFF7E8", padding: "14px 40px 22px", borderRadius: 12, boxShadow: "8px 12px 0 rgba(58,30,46,0.2)", rotate: "-1.2deg" } : {}) }}><div style={{ fontSize: Math.min(82, 1480 / a.length) }}>{a}</div><div style={{ fontSize: 118, color: { noir: LAMP, paper: "#D9553F", soft: "#FFD36B" }[look] }}>{b}</div></span></div>; };
+  <span style={{ display: "inline-block", ...(look === "paper" ? { background: "#FFF7E8", padding: "14px 40px 22px", borderRadius: 12, boxShadow: "8px 12px 0 rgba(58,30,46,0.2)", rotate: "-1.2deg" } : {}) }}><div style={{ fontSize: Math.min(82, 1480 / a.length) }}>{a}</div><div style={{ fontSize: Math.min(118, 1250 / b.length), whiteSpace: "nowrap", color: { noir: LAMP, paper: "#D9553F", soft: "#FFD36B" }[look] }}>{b}</div></span></div>; };
