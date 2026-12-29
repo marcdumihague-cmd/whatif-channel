@@ -137,8 +137,6 @@ many videos and focus a lot on one video... start changing stuff until something
 at 145-396 views (rich1, rent1, fake1). Each new lockedin video gets several days of work and visible changes in quality,
 and differs from the last in what we're testing. **Standalones never end on 2 options or "the comments decide"** (user,
 2026-12-20): end on the payoff and one short "What would you do?"; a long vote ending gives viewers time to swipe away.
-**lockedin is a SERIES account now, no more standalones (user, 2026-12-29):** "I am changing the lockin account from standalone videos to series."
-Every new lockedin video is a part of a series. This replaces every older "lockedin = standalones" line.
 **lockedin may post series Part 1s again (user, 2026-12-16, replaces "standalones only"):** "post new Part 1's until one
 works and then keep going with that one, stop making the series that don't work." Each new premise gets a Part 1
 built on GHOST Part 1's engine (`research/ghost1-why-it-worked-2026-12-05.md`); the first one that breaks out gets Part 2,
