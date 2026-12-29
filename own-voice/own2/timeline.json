@@ -1,0 +1,100 @@
+{
+ "duration": 44.731,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "You?! The kid from my porch?!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.478
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Yep. The broke kid owns his company.",
+   "start": 2.658,
+   "end": 5.355
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Grandpa left you 2.4 billion dollars. Nobody knows. Not even Ella.",
+   "start": 5.655,
+   "end": 10.244
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Her dad was name number 1 on your layoff list.",
+   "start": 10.424,
+   "end": 13.13
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys said: save him. But show him who you are first.",
+   "start": 13.31,
+   "end": 16.579
+  },
+  {
+   "scene": "reveal",
+   "who": "YOU",
+   "text": "Sit down, sir. You're not fired.",
+   "start": 16.879,
+   "end": 19.172
+  },
+  {
+   "scene": "reveal",
+   "who": "NARRATOR",
+   "text": "His face goes white. Then he smiles. Way too wide.",
+   "start": 19.352,
+   "end": 23.213
+  },
+  {
+   "scene": "reveal",
+   "who": "DAD",
+   "text": "Anything you need. Son.",
+   "start": 23.393,
+   "end": 25.072
+  },
+  {
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "Next morning, Ella's at your door. Crying.",
+   "say": "Next morning, Ella is at your door. Crying.",
+   "start": 25.372,
+   "end": 28.864
+  },
+  {
+   "scene": "porch",
+   "who": "ELLA",
+   "text": "My dad says you're a billionaire. And I have to date you, or he loses his job.",
+   "start": 29.044,
+   "end": 33.854
+  },
+  {
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "He used your secret. On her.",
+   "hit": true,
+   "start": 34.034,
+   "end": 36.013
+  },
+  {
+   "scene": "porch",
+   "who": "ELLA",
+   "text": "Is it true? Did you buy my dad?",
+   "hit": true,
+   "start": 36.193,
+   "end": 38.306
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: tell her everything, right now. B: fire her dad for real, in front of her. Vote in the comments.",
+   "start": 38.606,
+   "end": 43.531
+  }
+ ]
+}

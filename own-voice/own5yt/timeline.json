@@ -1,0 +1,298 @@
+{
+ "duration": 52.572,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "JUDGE",
+   "text": "The DNA results are in.",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.378,
+   "at": [
+    0.0,
+    0.18,
+    0.4,
+    0.78,
+    1.0
+   ]
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "If he's really your grandpa's son, you lose 2.4 billion dollars. Today.",
+   "start": 1.558,
+   "end": 7.289,
+   "at": [
+    1.56,
+    2.1,
+    2.28,
+    2.48,
+    2.68,
+    3.24,
+    3.96,
+    4.0,
+    4.12,
+    5.02,
+    6.04,
+    7.2
+   ]
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own a company. Then this man said it's his.",
+   "start": 7.589,
+   "end": 12.177,
+   "at": [
+    7.59,
+    8.01,
+    9.43,
+    9.43,
+    9.43,
+    9.69,
+    9.75,
+    10.85,
+    10.85,
+    11.03,
+    11.25,
+    11.51,
+    11.75
+   ]
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you take him to court. With a DNA test.",
+   "start": 12.357,
+   "end": 14.845,
+   "at": [
+    12.36,
+    12.6,
+    12.68,
+    12.86,
+    12.98,
+    13.1,
+    13.88,
+    13.92,
+    14.04,
+    14.24
+   ]
+  },
+  {
+   "scene": "court",
+   "who": "UNCLE",
+   "text": "A test? Look at me, kid. I have his eyes. I have his name.",
+   "start": 15.145,
+   "end": 19.286,
+   "at": [
+    15.14,
+    15.84,
+    16.7,
+    16.75,
+    16.88,
+    16.98,
+    17.7,
+    17.75,
+    17.88,
+    18.02,
+    18.64,
+    18.66,
+    18.79,
+    18.88
+   ]
+  },
+  {
+   "scene": "court",
+   "who": "YOU",
+   "text": "Then you won't mind opening your mouth.",
+   "start": 19.466,
+   "end": 21.111,
+   "at": [
+    19.47,
+    19.65,
+    19.77,
+    19.97,
+    20.13,
+    20.41,
+    20.61
+   ]
+  },
+  {
+   "scene": "court",
+   "who": "NARRATOR",
+   "text": "One swab. 3 days. And now the whole city is watching.",
+   "start": 21.291,
+   "end": 25.442,
+   "at": [
+    21.29,
+    21.67,
+    22.62,
+    22.81,
+    23.76,
+    23.81,
+    24.01,
+    24.17,
+    24.33,
+    24.63,
+    24.81
+   ]
+  },
+  {
+   "scene": "result",
+   "who": "JUDGE",
+   "text": "Match with the late owner: zero percent.",
+   "hit": true,
+   "start": 25.742,
+   "end": 28.055,
+   "at": [
+    25.74,
+    26.12,
+    26.26,
+    26.36,
+    26.54,
+    27.05,
+    27.38
+   ]
+  },
+  {
+   "scene": "result",
+   "who": "NARRATOR",
+   "text": "Zero. Not his son. Not even a cousin.",
+   "start": 28.235,
+   "end": 31.305,
+   "at": [
+    28.23,
+    29.2,
+    29.34,
+    29.47,
+    30.29,
+    30.48,
+    30.63,
+    30.71
+   ]
+  },
+  {
+   "scene": "result",
+   "who": "YOU",
+   "text": "You said the will was fake. Turns out, you are.",
+   "hit": true,
+   "start": 31.485,
+   "end": 34.608,
+   "at": [
+    31.48,
+    32.05,
+    32.24,
+    32.38,
+    32.59,
+    32.83,
+    33.77,
+    33.77,
+    33.98,
+    34.2
+   ]
+  },
+  {
+   "scene": "result",
+   "who": "NARRATOR",
+   "text": "The officers cuff him. In front of every camera in the city.",
+   "start": 34.788,
+   "end": 38.345,
+   "at": [
+    34.79,
+    34.95,
+    35.23,
+    35.53,
+    36.61,
+    36.65,
+    36.83,
+    36.97,
+    37.23,
+    37.59,
+    37.79,
+    37.89
+   ]
+  },
+  {
+   "scene": "twist",
+   "who": "UNCLE",
+   "text": "Wait! This wasn't my idea! Somebody paid me!",
+   "hit": true,
+   "start": 38.645,
+   "end": 41.595,
+   "at": [
+    38.65,
+    39.52,
+    39.59,
+    39.85,
+    39.97,
+    40.79,
+    41.03,
+    41.29
+   ]
+  },
+  {
+   "scene": "twist",
+   "who": "JUDGE",
+   "text": "Paid you? Who?",
+   "start": 41.775,
+   "end": 43.282,
+   "at": [
+    41.77,
+    42.3,
+    42.91
+   ]
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "He turns around. And points at the back row.",
+   "start": 43.462,
+   "end": 46.301,
+   "at": [
+    43.46,
+    43.74,
+    43.92,
+    44.92,
+    44.98,
+    45.24,
+    45.56,
+    45.64,
+    45.82
+   ]
+  },
+  {
+   "scene": "twist",
+   "who": "ELLA",
+   "text": "Dad?",
+   "hit": true,
+   "start": 46.481,
+   "end": 47.213,
+   "at": [
+    46.48
+   ]
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Have her dad arrested, or get Ella out first? Which one would you pick?",
+   "start": 47.513,
+   "end": 51.372,
+   "at": [
+    47.51,
+    47.89,
+    47.99,
+    48.15,
+    48.47,
+    48.75,
+    48.99,
+    49.31,
+    49.43,
+    50.37,
+    50.45,
+    50.63,
+    50.77,
+    50.87
+   ]
+  }
+ ]
+}

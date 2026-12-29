@@ -1,0 +1,99 @@
+{
+ "duration": 46.449,
+ "lines": [
+  {
+   "scene": "porch",
+   "who": "DAD",
+   "text": "You want to date my daughter? Kid, you can't even afford her dinner.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.715
+  },
+  {
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "He has no idea you own the company he works for.",
+   "start": 3.895,
+   "end": 6.59
+  },
+  {
+   "scene": "will",
+   "who": "NARRATOR",
+   "text": "Last month, your grandpa left you everything. 4,000 workers. 2.4 billion dollars.",
+   "start": 6.89,
+   "end": 12.285
+  },
+  {
+   "scene": "will",
+   "who": "NARRATOR",
+   "text": "You're 16. So nobody knows. Not even her.",
+   "start": 12.465,
+   "end": 16.308
+  },
+  {
+   "scene": "porch2",
+   "who": "ELLA",
+   "text": "Dad! Be nice. He's my best friend.",
+   "start": 16.608,
+   "end": 19.309
+  },
+  {
+   "scene": "porch2",
+   "who": "DAD",
+   "text": "Friend. Good. Keep it that way.",
+   "start": 19.489,
+   "end": 21.861
+  },
+  {
+   "scene": "board",
+   "who": "NARRATOR",
+   "text": "Monday. Your first board meeting. You show up in a hoodie.",
+   "start": 22.161,
+   "end": 25.714
+  },
+  {
+   "scene": "board",
+   "who": "ASSIST",
+   "text": "Sir, sign the layoff list. 300 names. Today.",
+   "start": 25.894,
+   "end": 29.534
+  },
+  {
+   "scene": "board",
+   "who": "NARRATOR",
+   "text": "Name number 1.",
+   "hit": true,
+   "start": 29.714,
+   "end": 31.007
+  },
+  {
+   "scene": "call",
+   "who": "ELLA",
+   "text": "If my dad loses his job, we lose the house.",
+   "start": 31.307,
+   "end": 34.329
+  },
+  {
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "Then the door opens. It's her dad. Here to beg the new owner.",
+   "start": 34.629,
+   "end": 38.412
+  },
+  {
+   "scene": "door",
+   "who": "DAD",
+   "text": "Please. Whoever you are. I have a daughter.",
+   "hit": true,
+   "start": 38.592,
+   "end": 41.371
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Fire him, or save his job? Which one would you pick?",
+   "start": 41.671,
+   "end": 45.249
+  }
+ ]
+}
