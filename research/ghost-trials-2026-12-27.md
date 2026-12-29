@@ -103,3 +103,16 @@ Post with `scripts/ghost-trial.sh <n> "A = ..." "B = ..."`, in the background (t
 Votes: kidney1 trial A 337, B 154, "both" 776. medal1 A 83, B 4. deal1 A 34, B 16. quiz1 A 17, B 0. 86 comments answered.
 The same kidney story posted again as a new cut passed BOTH marks in 12 h (5.1% likes, 49.7K views). None of the four other-look trials reaches 5% likes.
 Waiting for the user's yes before posting: twinkd, songkd, dog1, scholar1 (scholar1's silent start is fixed and checked).
+
+## 2026-12-29 12:06 UTC: 24 h verdicts
+| Reel | Hours | Views | Reach | Likes/reach | Comments | Shares | Saves | Avg watch | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| medal1 | 27.3 | 21,065 | 12,615 | 3.1% | 234 | 44 | 91 | 24.4 s | views pass, likes don't; second best idea |
+| deal1 | 25.2 | 5,883 | 3,789 | 2.8% | 146 | 7 | 19 | 22.5 s | fails |
+| quiz1 | 26.3 | 2,371 | 1,650 | 1.0% | 70 | 2 | 1 | 18.4 s | fails |
+| clock1 | 24.1 | 1,657 | 1,266 | 0.9% | 4 | 0 | 1 | 14.1 s | fails |
+| kidney1 profile cut | 18 | 59,893 | 35,165 | 5.0% | 483 | 280 | 773 | 20.4 s | passes |
+| kidney1 trial | 46.8 | 451,367 | 251,425 | 4.2% | 2,120 | 1,126 | 2,723 | 28.4 s | flat now |
+
+Votes: medal1 A 90, B 4; deal1 A 41, B 17; kidney1 profile A 56, B 23, "both" 168. 66 comments answered.
+Ranking of the ideas: kidney1 (Ghost keeps it), heart1 (216K but 3.3% likes, same family), then medal1.
