@@ -1,461 +1,1195 @@
 {
- "duration": 239.73,
- "estimated": true,
+ "duration": 211.147,
  "lines": [
   {
    "scene": "env",
    "who": "NARRATOR",
    "text": "He made you pancakes every Sunday. He never once said he was rich.",
    "start": 0.0,
-   "end": 4.82
+   "end": 3.466,
+   "at": [
+    0.0,
+    0.12,
+    0.26,
+    0.38,
+    0.58,
+    0.98,
+    2.04,
+    2.1,
+    2.26,
+    2.46,
+    2.74,
+    2.82,
+    2.94
+   ]
   },
   {
    "scene": "env",
    "who": "NARRATOR",
    "text": "And 1 sealed envelope. Open this when you want to fire everyone.",
-   "start": 5.0,
-   "end": 9.47
+   "start": 3.646,
+   "end": 7.07,
+   "at": [
+    3.65,
+    4.01,
+    4.13,
+    4.43,
+    5.35,
+    5.53,
+    5.71,
+    5.87,
+    5.95,
+    6.09,
+    6.19,
+    6.39
+   ]
   },
   {
    "scene": "vera",
    "who": "NARRATOR",
    "text": "This is Vera. 20 years as your grandpa's right hand.",
-   "start": 9.77,
-   "end": 13.54
+   "start": 7.37,
+   "end": 10.64,
+   "at": [
+    7.37,
+    7.59,
+    7.73,
+    8.65,
+    8.81,
+    9.11,
+    9.33,
+    9.45,
+    9.99,
+    10.13
+   ]
   },
   {
    "scene": "vera",
    "who": "VERA",
    "text": "Sign the layoff list, sir. 300 names. Today.",
-   "start": 13.72,
-   "end": 16.79
+   "start": 10.82,
+   "end": 14.237,
+   "at": [
+    10.82,
+    11.26,
+    11.42,
+    11.74,
+    12.12,
+    12.7,
+    12.88,
+    13.72
+   ]
   },
   {
    "scene": "save",
    "who": "NARRATOR",
    "text": "One signature, and they're all gone. You put the pen down.",
-   "start": 17.09,
-   "end": 21.2
+   "start": 14.537,
+   "end": 18.177,
+   "at": [
+    14.54,
+    14.9,
+    15.9,
+    15.94,
+    16.1,
+    16.32,
+    17.16,
+    17.24,
+    17.38,
+    17.48,
+    17.64
+   ]
   },
   {
    "scene": "save",
    "who": "VERA",
    "text": "Sir? The list?",
-   "start": 21.38,
-   "end": 22.71
+   "start": 18.357,
+   "end": 19.672,
+   "at": [
+    18.36,
+    19.18,
+    19.22
+   ]
   },
   {
    "scene": "save",
    "who": "YOU",
    "text": "Nobody gets fired today.",
-   "start": 22.89,
-   "end": 24.56
+   "start": 19.852,
+   "end": 21.459,
+   "at": [
+    19.85,
+    20.39,
+    20.65,
+    20.89
+   ]
   },
   {
    "scene": "save",
    "who": "NARRATOR",
    "text": "Then you turn the chair around.",
-   "start": 24.74,
-   "end": 27.11
+   "hit": true,
+   "start": 21.639,
+   "end": 23.024,
+   "at": [
+    21.64,
+    21.82,
+    21.94,
+    22.12,
+    22.26,
+    22.44
+   ]
   },
   {
    "scene": "sold",
    "who": "YOU",
    "text": "No. I saved his job. And he sold you for it.",
-   "start": 27.41,
-   "end": 31.53
+   "hit": true,
+   "start": 23.324,
+   "end": 26.369,
+   "at": [
+    23.32,
+    24.02,
+    24.2,
+    24.44,
+    24.66,
+    25.32,
+    25.36,
+    25.44,
+    25.72,
+    25.9,
+    26.1
+   ]
   },
   {
    "scene": "sold",
    "who": "ELLA",
    "text": "Then he'll say it again at breakfast. And I'll be recording.",
-   "start": 31.71,
-   "end": 35.83
+   "start": 26.549,
+   "end": 29.833,
+   "at": [
+    26.55,
+    26.79,
+    26.99,
+    27.19,
+    27.33,
+    27.51,
+    27.71,
+    28.63,
+    28.71,
+    28.93,
+    29.05
+   ]
   },
   {
    "scene": "date",
    "who": "NARRATOR",
    "text": "So you go on a fake date. With your real crush.",
-   "start": 36.13,
-   "end": 40.25
+   "start": 30.133,
+   "end": 32.831,
+   "at": [
+    30.13,
+    30.37,
+    30.45,
+    30.57,
+    30.71,
+    30.77,
+    30.95,
+    31.78,
+    31.83,
+    31.95,
+    32.19
+   ]
   },
   {
    "scene": "date",
    "who": "NARRATOR",
    "text": "Her dad drives. Her dad picks the restaurant. Her dad pulls up a chair.",
-   "start": 40.43,
-   "end": 45.59
+   "start": 33.011,
+   "end": 37.085,
+   "at": [
+    33.01,
+    33.15,
+    33.35,
+    34.33,
+    34.39,
+    34.57,
+    34.81,
+    34.97,
+    35.79,
+    35.89,
+    36.11,
+    36.35,
+    36.53,
+    36.59
+   ]
   },
   {
    "scene": "date",
    "who": "DAD",
    "text": "3 lobsters! And a steak to go! My son is paying!",
-   "start": 45.77,
-   "end": 49.89
+   "hit": true,
+   "start": 37.265,
+   "end": 40.962,
+   "at": [
+    37.27,
+    37.55,
+    38.61,
+    38.66,
+    38.74,
+    39.19,
+    39.23,
+    39.92,
+    40.02,
+    40.3,
+    40.48
+   ]
   },
   {
    "scene": "date",
    "who": "ELLA",
    "text": "I am so, so sorry.",
-   "start": 50.07,
-   "end": 52.09
+   "start": 41.142,
+   "end": 43.376,
+   "at": [
+    41.14,
+    41.78,
+    42.12,
+    42.46,
+    42.79
+   ]
   },
   {
    "scene": "date",
    "who": "YOU",
    "text": "It's fine. This is the best worst date of my life.",
-   "start": 52.27,
-   "end": 56.39
+   "start": 43.556,
+   "end": 46.481,
+   "at": [
+    43.56,
+    43.96,
+    44.85,
+    44.94,
+    45.04,
+    45.14,
+    45.34,
+    45.62,
+    45.88,
+    45.98,
+    46.1
+   ]
   },
   {
    "scene": "bill",
    "who": "NARRATOR",
    "text": "The bill is 1,140 dollars. You pay it like it's gum.",
-   "start": 56.69,
-   "end": 60.81
+   "start": 46.781,
+   "end": 50.346,
+   "at": [
+    46.78,
+    46.92,
+    47.06,
+    47.28,
+    48.05,
+    49.29,
+    49.34,
+    49.5,
+    49.62,
+    49.76,
+    49.92
+   ]
   },
   {
    "scene": "bill",
    "who": "DAD",
    "text": "Look at that. The kid can afford dinner.",
-   "start": 60.99,
-   "end": 64.06
+   "start": 50.526,
+   "end": 52.792,
+   "at": [
+    50.53,
+    50.73,
+    50.83,
+    51.35,
+    51.58,
+    51.67,
+    51.89,
+    52.13
+   ]
   },
   {
    "scene": "walk",
    "who": "ELLA",
    "text": "Was any of that real? For you?",
-   "start": 64.36,
-   "end": 67.08
+   "start": 53.092,
+   "end": 55.566,
+   "at": [
+    53.09,
+    53.29,
+    53.53,
+    53.71,
+    53.85,
+    54.85,
+    54.89
+   ]
   },
   {
    "scene": "walk",
    "who": "YOU",
    "text": "All of it.",
-   "start": 67.26,
-   "end": 68.58
+   "hit": true,
+   "start": 55.746,
+   "end": 56.476,
+   "at": [
+    55.75,
+    56.03,
+    56.15
+   ]
   },
   {
    "scene": "walk",
    "who": "NARRATOR",
    "text": "2.4 billion dollars. And your hands are shaking.",
-   "start": 68.76,
-   "end": 71.83
+   "start": 56.656,
+   "end": 60.076,
+   "at": [
+    56.66,
+    57.28,
+    57.99,
+    58.82,
+    58.86,
+    59.0,
+    59.22,
+    59.38
+   ]
   },
   {
    "scene": "walk",
    "who": "NARRATOR",
    "text": "And on the porch, her phone records everything her dad says.",
-   "start": 72.01,
-   "end": 76.13
+   "start": 60.256,
+   "end": 63.022,
+   "at": [
+    60.26,
+    60.56,
+    60.66,
+    60.74,
+    61.14,
+    61.2,
+    61.42,
+    61.66,
+    62.0,
+    62.28,
+    62.46
+   ]
   },
   {
    "scene": "booked",
    "who": "VERA",
    "text": "Go on the show, sir. Clear your name. I already booked it.",
-   "start": 76.43,
-   "end": 80.9
+   "start": 63.322,
+   "end": 66.521,
+   "at": [
+    63.32,
+    63.52,
+    63.66,
+    63.76,
+    64.12,
+    64.5,
+    64.56,
+    64.76,
+    65.48,
+    65.54,
+    65.86,
+    66.12
+   ]
   },
   {
    "scene": "storm",
    "who": "NARRATOR",
    "text": "By midnight, the whole internet picks a side. Your company loses 300 million dollars in 1 day.",
-   "start": 81.2,
-   "end": 87.42
+   "start": 66.821,
+   "end": 72.064,
+   "at": [
+    66.82,
+    67.0,
+    67.36,
+    67.58,
+    67.72,
+    68.0,
+    68.32,
+    68.48,
+    69.44,
+    69.5,
+    69.76,
+    70.0,
+    70.4,
+    70.62,
+    70.84,
+    71.32,
+    71.56
+   ]
   },
   {
    "scene": "settle",
    "who": "VERA",
    "text": "Settle, sir. Quietly. Just give him what he wants.",
-   "start": 87.72,
-   "end": 91.14
+   "start": 72.364,
+   "end": 75.862,
+   "at": [
+    72.36,
+    73.08,
+    73.66,
+    74.6,
+    74.79,
+    74.84,
+    75.0,
+    75.12,
+    75.26
+   ]
   },
   {
    "scene": "settle",
    "who": "YOU",
    "text": "No. He gets a DNA test.",
-   "start": 91.32,
-   "end": 93.69
+   "hit": true,
+   "start": 76.042,
+   "end": 77.701,
+   "at": [
+    76.04,
+    76.6,
+    76.68,
+    76.82,
+    76.94,
+    77.16
+   ]
   },
   {
    "scene": "wait",
    "who": "ELLA",
    "text": "Don't pay it. I want him to look at me first.",
-   "start": 93.99,
-   "end": 98.11
+   "start": 78.001,
+   "end": 80.849,
+   "at": [
+    78.0,
+    78.26,
+    78.42,
+    79.22,
+    79.32,
+    79.5,
+    79.64,
+    79.78,
+    79.92,
+    80.06,
+    80.16
+   ]
   },
   {
    "scene": "glass",
    "who": "NARRATOR",
    "text": "He called you a thief on live TV. Now he's begging. Through glass.",
-   "start": 98.41,
-   "end": 103.22
+   "start": 81.149,
+   "end": 86.085,
+   "at": [
+    81.15,
+    81.81,
+    82.01,
+    82.19,
+    82.45,
+    82.49,
+    82.77,
+    82.95,
+    83.89,
+    84.03,
+    84.25,
+    85.45,
+    85.49
+   ]
   },
   {
    "scene": "three",
    "who": "NARRATOR",
    "text": "Only 3 people can move that money. You. The bank. And Vera.",
-   "start": 103.52,
-   "end": 107.99
+   "start": 86.385,
+   "end": 90.75,
+   "at": [
+    86.39,
+    86.83,
+    86.95,
+    87.33,
+    87.47,
+    87.62,
+    87.79,
+    88.75,
+    89.36,
+    89.41,
+    90.15,
+    90.23
+   ]
   },
   {
    "scene": "books",
    "who": "ELLA",
    "text": "Wait. We were losing our house. So where did my dad get 50,000 dollars?",
-   "start": 108.29,
-   "end": 113.46
+   "start": 91.05,
+   "end": 97.38,
+   "at": [
+    91.05,
+    92.54,
+    92.67,
+    92.81,
+    93.03,
+    93.31,
+    94.57,
+    94.59,
+    94.81,
+    94.97,
+    95.11,
+    95.41,
+    95.86,
+    96.51
+   ]
   },
   {
    "scene": "books",
    "who": "NARRATOR",
    "text": "You open the company books. All night. Page after page.",
-   "start": 113.64,
-   "end": 117.41
+   "start": 97.56,
+   "end": 101.197,
+   "at": [
+    97.56,
+    97.78,
+    98.06,
+    98.22,
+    98.48,
+    99.11,
+    99.24,
+    99.9,
+    100.08,
+    100.48
+   ]
   },
   {
    "scene": "books",
    "who": "YOU",
    "text": "50,000 dollars. From my account. The day before court.",
-   "start": 117.59,
-   "end": 121.01
+   "hit": true,
+   "start": 101.377,
+   "end": 104.358,
+   "at": [
+    101.38,
+    101.75,
+    102.26,
+    102.52,
+    102.66,
+    103.32,
+    103.42,
+    103.56,
+    103.78
+   ]
   },
   {
    "scene": "books",
    "who": "ELLA",
    "text": "And the TV show?",
-   "start": 121.19,
-   "end": 122.86
+   "start": 104.538,
+   "end": 106.142,
+   "at": [
+    104.54,
+    105.18,
+    105.28,
+    105.46
+   ]
   },
   {
    "scene": "books",
    "who": "YOU",
    "text": "Also us.",
-   "start": 123.04,
-   "end": 124.01
+   "start": 106.322,
+   "end": 107.326,
+   "at": [
+    106.32,
+    106.84
+   ]
   },
   {
    "scene": "sign",
    "who": "NARRATOR",
    "text": "Every attack came from inside your own building.",
-   "start": 124.31,
-   "end": 127.38
+   "start": 107.626,
+   "end": 110.332,
+   "at": [
+    107.63,
+    108.09,
+    108.68,
+    108.77,
+    108.93,
+    109.21,
+    109.53,
+    109.67
+   ]
   },
   {
    "scene": "sign",
    "who": "YOU",
    "text": "And every page has the same signature.",
-   "start": 127.56,
-   "end": 130.28
+   "hit": true,
+   "start": 110.512,
+   "end": 112.844,
+   "at": [
+    110.51,
+    111.01,
+    111.21,
+    111.49,
+    111.73,
+    111.91,
+    112.15
+   ]
   },
   {
    "scene": "sign",
    "who": "NARRATOR",
    "text": "The woman who handed you a list, with Ella's dad on top.",
-   "start": 130.46,
-   "end": 134.93
+   "start": 113.024,
+   "end": 115.85,
+   "at": [
+    113.02,
+    113.18,
+    113.38,
+    113.58,
+    113.82,
+    114.06,
+    114.16,
+    114.32,
+    114.58,
+    114.94,
+    115.18,
+    115.38
+   ]
   },
   {
    "scene": "vote",
    "who": "NARRATOR",
    "text": "8 a.m. You run to the boardroom. She started without you.",
-   "start": 135.23,
-   "end": 139.35
+   "start": 116.15,
+   "end": 120.22,
+   "at": [
+    116.15,
+    116.33,
+    117.51,
+    117.57,
+    117.73,
+    117.89,
+    117.97,
+    119.15,
+    119.19,
+    119.45,
+    119.69
+   ]
   },
   {
    "scene": "vote",
    "who": "VERA",
    "text": "All in favor of removing the child?",
-   "start": 139.53,
-   "end": 142.25
+   "hit": true,
+   "start": 120.4,
+   "end": 122.225,
+   "at": [
+    120.4,
+    120.76,
+    120.88,
+    121.02,
+    121.28,
+    121.46,
+    121.72
+   ]
   },
   {
    "scene": "vote",
    "who": "NARRATOR",
    "text": "Every single hand goes up.",
-   "start": 142.43,
-   "end": 144.45
+   "start": 122.405,
+   "end": 124.077,
+   "at": [
+    122.41,
+    122.83,
+    123.06,
+    123.39,
+    123.62
+   ]
   },
   {
    "scene": "proof",
    "who": "YOU",
    "text": "She paid for the fake heir! I have the pages!",
-   "start": 144.75,
-   "end": 148.52
+   "start": 124.377,
+   "end": 127.371,
+   "at": [
+    124.38,
+    124.98,
+    125.16,
+    125.4,
+    125.5,
+    125.95,
+    126.52,
+    126.54,
+    126.7,
+    126.8
+   ]
   },
   {
    "scene": "proof",
    "who": "VERA",
    "text": "Screenshots. From a 16 year old. Those take 5 minutes to fake.",
-   "start": 148.7,
-   "end": 153.17
+   "start": 127.551,
+   "end": 131.921,
+   "at": [
+    127.55,
+    128.81,
+    128.85,
+    128.96,
+    129.19,
+    129.65,
+    130.1,
+    130.19,
+    130.62,
+    130.73,
+    131.17,
+    131.21
+   ]
   },
   {
    "scene": "proof",
    "who": "NARRATOR",
    "text": "The real books? Erased at 6 a.m. One more signature, and the company is hers.",
-   "start": 153.35,
-   "end": 158.87
+   "start": 132.101,
+   "end": 137.121,
+   "at": [
+    132.1,
+    132.24,
+    132.46,
+    133.48,
+    133.7,
+    134.1,
+    134.29,
+    135.08,
+    135.08,
+    135.26,
+    135.58,
+    135.9,
+    135.98,
+    136.22,
+    136.46
+   ]
   },
   {
    "scene": "door",
    "who": "NARRATOR",
    "text": "Then the door opens. It's Ella's dad. Again.",
-   "start": 159.17,
-   "end": 162.24
+   "hit": true,
+   "start": 137.421,
+   "end": 140.259,
+   "at": [
+    137.42,
+    137.6,
+    137.76,
+    137.92,
+    138.84,
+    138.92,
+    139.22,
+    139.9
+   ]
   },
   {
    "scene": "door",
    "who": "VERA",
    "text": "Security! That man is a criminal!",
-   "start": 162.42,
-   "end": 164.79
+   "start": 140.439,
+   "end": 142.837,
+   "at": [
+    140.44,
+    141.56,
+    141.68,
+    141.9,
+    142.12,
+    142.36
+   ]
   },
   {
    "scene": "door",
    "who": "DAD",
    "text": "I am. And she's the one who paid me.",
-   "start": 164.97,
-   "end": 168.39
+   "hit": true,
+   "start": 143.017,
+   "end": 145.927,
+   "at": [
+    143.02,
+    143.56,
+    144.34,
+    144.4,
+    144.76,
+    144.88,
+    145.06,
+    145.22,
+    145.46
+   ]
   },
   {
    "scene": "play",
    "who": "NARRATOR",
    "text": "He puts his phone on the table. And presses play.",
-   "start": 168.69,
-   "end": 172.46
+   "start": 146.227,
+   "end": 149.137,
+   "at": [
+    146.23,
+    146.53,
+    146.69,
+    146.83,
+    147.03,
+    147.25,
+    147.33,
+    148.23,
+    148.27,
+    148.51
+   ]
   },
   {
    "scene": "play",
    "who": "VERA",
    "text": "Put the kid on TV. Call him a thief. I'll pay for everything.",
-   "start": 172.64,
-   "end": 177.45
+   "start": 149.317,
+   "end": 152.952,
+   "at": [
+    149.32,
+    149.54,
+    149.66,
+    149.82,
+    149.98,
+    150.78,
+    150.92,
+    151.1,
+    151.16,
+    151.78,
+    151.9,
+    152.02,
+    152.18
+   ]
   },
   {
    "scene": "prison",
    "who": "VERA",
    "text": "You idiot! You'll go to prison too!",
-   "start": 177.75,
-   "end": 180.47
+   "start": 153.252,
+   "end": 156.078,
+   "at": [
+    153.25,
+    154.09,
+    154.77,
+    154.91,
+    155.05,
+    155.15,
+    155.31
+   ]
   },
   {
    "scene": "prison",
    "who": "DAD",
    "text": "I know. I have a daughter.",
-   "start": 180.65,
-   "end": 183.02
+   "hit": true,
+   "start": 156.258,
+   "end": 157.728,
+   "at": [
+    156.26,
+    156.64,
+    156.8,
+    156.98,
+    157.14,
+    157.22
+   ]
   },
   {
    "scene": "hands",
    "who": "NARRATOR",
    "text": "One by one, the hands go down.",
-   "start": 183.32,
-   "end": 186.05
+   "start": 158.028,
+   "end": 160.345,
+   "at": [
+    158.03,
+    158.43,
+    158.63,
+    159.37,
+    159.41,
+    159.61,
+    159.89
+   ]
   },
   {
    "scene": "list",
    "who": "YOU",
    "text": "Vera. I finally signed your list.",
-   "start": 186.35,
-   "end": 188.72
+   "start": 160.645,
+   "end": 162.9,
+   "at": [
+    160.65,
+    161.48,
+    161.72,
+    161.91,
+    162.23,
+    162.43
+   ]
   },
   {
    "scene": "list",
    "who": "YOU",
    "text": "It only has 1 name on it now.",
-   "start": 188.9,
-   "end": 191.97
+   "hit": true,
+   "start": 163.08,
+   "end": 165.27,
+   "at": [
+    163.08,
+    163.62,
+    163.78,
+    164.22,
+    164.36,
+    164.58,
+    164.76,
+    164.86
+   ]
   },
   {
    "scene": "out",
    "who": "NARRATOR",
    "text": "Security walks her out. The other 300 keep their jobs.",
-   "start": 192.27,
-   "end": 196.03
+   "start": 165.57,
+   "end": 168.848,
+   "at": [
+    165.57,
+    166.05,
+    166.36,
+    166.55,
+    167.25,
+    167.31,
+    167.45,
+    167.73,
+    168.07,
+    168.23
+   ]
   },
   {
    "scene": "car",
    "who": "NARRATOR",
    "text": "Her dad doesn't run. He walks back to the police car by himself.",
-   "start": 196.33,
-   "end": 201.15
+   "start": 169.148,
+   "end": 172.717,
+   "at": [
+    169.15,
+    169.29,
+    169.51,
+    169.89,
+    170.67,
+    170.75,
+    170.93,
+    171.17,
+    171.35,
+    171.41,
+    171.61,
+    171.91,
+    172.05
+   ]
   },
   {
    "scene": "car",
    "who": "DAD",
    "text": "Kid. Take her to dinner. Somewhere nice.",
-   "start": 201.33,
-   "end": 204.05
+   "start": 172.897,
+   "end": 175.383,
+   "at": [
+    172.9,
+    173.6,
+    173.76,
+    173.9,
+    174.0,
+    174.18,
+    174.54
+   ]
   },
   {
    "scene": "car",
    "who": "ELLA",
    "text": "I'll visit you, Dad. Sundays.",
-   "start": 204.23,
-   "end": 206.25
+   "start": 175.563,
+   "end": 178.271,
+   "at": [
+    175.56,
+    176.22,
+    176.44,
+    176.82,
+    177.38
+   ]
   },
   {
    "scene": "letter",
    "who": "NARRATOR",
    "text": "That night, you finally open grandpa's envelope.",
-   "start": 206.55,
-   "end": 209.27
+   "start": 178.571,
+   "end": 181.118,
+   "at": [
+    178.57,
+    178.79,
+    179.33,
+    179.43,
+    179.65,
+    180.05,
+    180.55
+   ]
   },
   {
    "scene": "letter",
    "who": "GRANDPA",
    "text": "Everybody in that building wanted my company, kiddo. You just wanted my pancakes. That's why it's yours.",
-   "start": 209.45,
-   "end": 215.67
+   "hit": true,
+   "start": 181.298,
+   "end": 187.634,
+   "at": [
+    181.3,
+    182.04,
+    182.34,
+    182.48,
+    182.84,
+    183.08,
+    183.36,
+    183.94,
+    184.54,
+    184.62,
+    184.82,
+    185.06,
+    185.28,
+    186.38,
+    186.58,
+    186.7,
+    186.9
+   ]
   },
   {
    "scene": "dinner",
    "who": "NARRATOR",
    "text": "So you take her to dinner.",
-   "start": 215.97,
-   "end": 218.34
+   "start": 187.934,
+   "end": 189.101,
+   "at": [
+    187.93,
+    188.15,
+    188.23,
+    188.39,
+    188.51,
+    188.61
+   ]
   },
   {
    "scene": "dinner",
    "who": "WAITRESS",
    "text": "Um. Your card got declined.",
-   "start": 218.52,
-   "end": 220.54
+   "start": 189.281,
+   "end": 191.612,
+   "at": [
+    189.28,
+    190.42,
+    190.46,
+    190.68,
+    190.84
+   ]
   },
   {
    "scene": "dinner",
    "who": "NARRATOR",
    "text": "The bank froze every account. For the investigation.",
-   "start": 220.72,
-   "end": 223.79
+   "start": 191.792,
+   "end": 194.861,
+   "at": [
+    191.79,
+    191.93,
+    192.15,
+    192.41,
+    192.83,
+    193.83,
+    193.87,
+    193.95
+   ]
   },
   {
    "scene": "dinner",
    "who": "ELLA",
    "text": "You own 2.4 billion dollars. And you can't even afford my dinner.",
-   "start": 223.97,
-   "end": 228.44
+   "hit": true,
+   "start": 195.041,
+   "end": 199.621,
+   "at": [
+    195.04,
+    195.54,
+    196.0,
+    196.89,
+    197.54,
+    198.28,
+    198.32,
+    198.44,
+    198.66,
+    198.74,
+    198.96,
+    199.16
+   ]
   },
   {
    "scene": "dinner",
    "who": "NARRATOR",
    "text": "She pays. 23 dollars. Best dinner of your life.",
-   "start": 228.62,
-   "end": 232.04
+   "start": 199.801,
+   "end": 204.032,
+   "at": [
+    199.8,
+    200.2,
+    201.3,
+    201.63,
+    202.93,
+    203.0,
+    203.28,
+    203.48,
+    203.58
+   ]
   },
   {
    "scene": "ask",
    "who": "NARRATOR",
    "text": "Would you forgive her dad? Tell me in the comments.",
-   "start": 232.34,
-   "end": 236.11
+   "start": 204.332,
+   "end": 207.255,
+   "at": [
+    204.33,
+    204.61,
+    204.71,
+    204.93,
+    205.09,
+    206.15,
+    206.31,
+    206.47,
+    206.55,
+    206.63
+   ]
   },
   {
    "scene": "next",
    "who": "NARRATOR",
    "text": "And the next story? It's right here.",
-   "start": 236.41,
-   "end": 239.13
+   "start": 207.555,
+   "end": 209.947,
+   "at": [
+    207.56,
+    207.88,
+    207.97,
+    208.09,
+    209.17,
+    209.28,
+    209.44
+   ]
   }
  ]
 }
