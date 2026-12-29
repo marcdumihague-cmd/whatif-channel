@@ -1056,7 +1056,7 @@ elif name in ("will1", "jail1", "kidney3a", "kidney3b"):  # cues mirror video/sr
         place(sfx, thump(), F("where", 0.5), 0.35)  # flatline
         place(sfx, es("car_engine/start"), S(I["thanks"]) - 0.1, 0.18)
         for k in range(5): place(sfx, beat_, S(I["ten"]) + k * 0.6, 0.32)
-        place(sfx, thump(), F("match", 0.7), 0.35)  # the heart cracks
+        place(sfx, thump(), F("match", 0.88), 0.35)  # the heart cracks
         quiets.append((S(I["match"]) - 0.1, E(I["match"])))
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
