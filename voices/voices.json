@@ -76,5 +76,13 @@
  "vera": {
   "text": "Oh, please. You really thought you could walk in here, in my house, and tell me what to do? How adorable. Now get out!",
   "design": "A wealthy, elegant woman in her mid forties with a rich, cold, cutting voice in a lower female pitch, crisp and clear. Emotion: contemptuous, loud when angry, mocking sweetness."
+ },
+ "gwen": {
+  "text": "How dare you come back here, after everything you did to my family! Get off my porch, right now! I never want to see you again!",
+  "design": "An American mother in her late forties with a strong, warm but furious voice in a normal female pitch, raw with grief and anger, clear words. Emotion: furious, hurt, shouting."
+ },
+ "dean": {
+  "text": "Hey, relax, man. Nobody's ever gonna find out, okay? It's your word against mine. And who do you think they're gonna believe?",
+  "design": "An eighteen year old American male with a low, smooth, slightly raspy voice, athletic and confident, speaking quickly and clearly. Emotion: cocky, threatening under a friendly smile, desperate when scared."
  }
 }
