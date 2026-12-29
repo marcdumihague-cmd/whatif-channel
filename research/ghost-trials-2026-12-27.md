@@ -126,3 +126,10 @@ kidney2 went up on the profile at 18:02 UTC (17937354096163360, https://www.inst
 **For Part 3:** about 8 of the ~55 kidney2 comments look for a loophole (hospital records, no scar on Brett, whisper to Ivy that it's a lie, lie now and expose him after the surgery). Close it or use it on purpose: Brett has to be ahead of them (he films you saying it, or signs only after she has left), otherwise viewers find the story dumb.
 19:35 UTC: lockedin posts auction itself tonight (user's instruction in its chat): NOT a Ghost trial any more. lift and party are being re-rendered; wait for session 1's message and the user's yes before posting them. reel-stats.py works on lockedin's token.
 19:45 UTC: new lift (50.5 s, -14.8 LUFS) and party (55.4 s, -14.9) checked: a frame every half second, clean, captions from frame 1, no silence at the start. Both ready for 2026-12-30, waiting for the user's yes. party opens on a calm narrator line: watch its skip rate.
+20:22 UTC: dog1 trial is up (https://www.instagram.com/reel/Dhi7Gc0poTJ/). 48 comments answered.
+| Reel | Hours | Skip % | Views | Reach | Watch s | Likes % | Comments | Saves |
+|---|---|---|---|---|---|---|---|---|
+| kidney2 (profile) | 2.3 | 24.2 | 19,147 | 7,876 | 32.6 of 42.6 | 9.4% | 221 | 174 |
+| twinkd | 3.5 | 31.4 | 2,024 | 1,418 | 19.7 of 45.7 | 1.7% | 6 | 5 |
+| songkd | 1.2 | 35.2 | 2,286 | 1,452 | 13.1 of 40.2 | 3.2% | 27 | 10 |
+kidney2 is ahead of Part 1's profile cut (8,843 views at 1.75 h; 1.2x the time). Same comic look, weaker opening: both redraws skip over 30%, so the look alone doesn't carry a story.
