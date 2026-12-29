@@ -1,0 +1,249 @@
+{
+ "duration": 37.995,
+ "lines": [
+  {
+   "id": "thief",
+   "scene": "den",
+   "who": "PRESTON",
+   "text": "Thief! You robbed a blind man!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.315,
+   "at": [
+    0.0,
+    0.9,
+    0.98,
+    1.18,
+    1.36,
+    1.56
+   ]
+  },
+  {
+   "id": "hand",
+   "scene": "den",
+   "who": "NARRATOR",
+   "text": "You didn't. Look at her boyfriend's hand.",
+   "hit": true,
+   "start": 2.475,
+   "end": 4.749,
+   "at": [
+    2.48,
+    2.83,
+    3.5,
+    3.63,
+    3.74,
+    3.82,
+    4.32
+   ]
+  },
+  {
+   "id": "read",
+   "scene": "den",
+   "who": "NELL",
+   "text": "You read to my grandpa every Sunday. And you steal his watch?",
+   "start": 4.909,
+   "end": 8.314,
+   "at": [
+    4.91,
+    5.31,
+    5.47,
+    5.63,
+    5.73,
+    6.13,
+    6.37,
+    6.71,
+    7.13,
+    7.41,
+    7.45,
+    7.67
+   ]
+  },
+  {
+   "id": "poor",
+   "scene": "den",
+   "who": "PRESTON",
+   "text": "He's poor, babe. That's what they do.",
+   "start": 8.474,
+   "end": 10.845,
+   "at": [
+    8.47,
+    9.07,
+    9.47,
+    9.93,
+    10.15,
+    10.23,
+    10.35
+   ]
+  },
+  {
+   "id": "walt",
+   "scene": "den",
+   "who": "NARRATOR",
+   "text": "Only one person was in the room. Walt. And Walt is blind.",
+   "start": 11.005,
+   "end": 14.674,
+   "at": [
+    11.01,
+    11.35,
+    11.57,
+    11.85,
+    12.07,
+    12.17,
+    12.27,
+    12.81,
+    13.52,
+    13.57,
+    13.8,
+    13.99
+   ]
+  },
+  {
+   "id": "alone",
+   "scene": "den",
+   "who": "WALT",
+   "text": "Leave me alone with the boy.",
+   "start": 14.834,
+   "end": 16.467,
+   "at": [
+    14.83,
+    15.27,
+    15.41,
+    15.67,
+    15.91,
+    15.99
+   ]
+  },
+  {
+   "id": "door",
+   "scene": "study",
+   "who": "NARRATOR",
+   "text": "The door shuts. He takes off his glasses.",
+   "start": 16.707,
+   "end": 19.033,
+   "at": [
+    16.71,
+    16.87,
+    17.03,
+    17.75,
+    17.87,
+    18.07,
+    18.27,
+    18.41
+   ]
+  },
+  {
+   "id": "blue",
+   "scene": "study",
+   "who": "WALT",
+   "text": "Blue looks good on you, kid.",
+   "hit": true,
+   "start": 19.193,
+   "end": 20.644,
+   "at": [
+    19.19,
+    19.39,
+    19.63,
+    19.87,
+    20.01,
+    20.17
+   ]
+  },
+  {
+   "id": "see",
+   "scene": "study",
+   "who": "NARRATOR",
+   "text": "He can see. He's been faking it for a year.",
+   "start": 20.804,
+   "end": 23.37,
+   "at": [
+    20.8,
+    21.12,
+    21.24,
+    21.92,
+    22.0,
+    22.12,
+    22.42,
+    22.6,
+    22.74,
+    22.84
+   ]
+  },
+  {
+   "id": "money",
+   "scene": "study",
+   "who": "WALT",
+   "text": "Somebody in this house stole 3 million dollars from me. I had to know who.",
+   "start": 23.53,
+   "end": 27.851,
+   "at": [
+    23.53,
+    24.11,
+    24.31,
+    24.41,
+    24.63,
+    24.93,
+    25.29,
+    25.39,
+    25.49,
+    26.17,
+    26.67,
+    26.83,
+    26.97,
+    27.07,
+    27.23
+   ]
+  },
+  {
+   "id": "cops",
+   "scene": "study",
+   "who": "PRESTON",
+   "text": "The police are here, thief!",
+   "hit": true,
+   "start": 28.011,
+   "end": 29.942,
+   "at": [
+    28.01,
+    28.15,
+    28.45,
+    28.77,
+    29.47
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Let Walt tell them now, and never get the 3 million back? Or take the handcuffs, and help him catch the real thief? A or B?",
+   "start": 30.182,
+   "end": 36.795,
+   "at": [
+    30.18,
+    30.38,
+    30.56,
+    30.84,
+    31.0,
+    31.54,
+    31.66,
+    31.86,
+    32.04,
+    32.28,
+    32.36,
+    32.62,
+    33.28,
+    33.4,
+    33.56,
+    33.68,
+    34.36,
+    34.5,
+    34.64,
+    34.76,
+    34.96,
+    35.12,
+    35.28,
+    36.07,
+    36.2,
+    36.3
+   ]
+  }
+ ]
+}
