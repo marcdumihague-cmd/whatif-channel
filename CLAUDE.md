@@ -23,6 +23,18 @@ below is the short version. Helper scripts: `scripts/saturation.sh` (how big exi
 `scripts/estimate-timeline.py`, `scripts/voice-chain.sh`, `scripts/grid.py` (contact-sheet grids),
 `scripts/hf-check.py` (no high-pitched sound), `scripts/render.sh` (resumable chunked render).
 
+**Ghost (session 2) runs the trials for all 3 channels (user, 2026-12-29; wins over older lines about who trials or gets what):**
+- Ghost posts as many trial reels a day as it can at full quality: its own (never fewer because of the others) plus those of misterwhatif and lockedin. It posts
+  trials without asking each time; it still asks the user before a profile post on Ghost. If Instagram's trial limit is reached, it tells the user.
+- Session 2 decides from the numbers and tells the others what to post and what not. Priority: best video -> Ghost, second -> misterwhatif, third -> lockedin. If
+  Ghost is in the middle of a series the best goes to misterwhatif; if misterwhatif can't use it either, to lockedin. Never give a channel the third best while a better one is free.
+- Ghost's own quality, study time and data come first: it is the most important account.
+- Sessions 1 and 3 keep finished series Part 1s coming (`scripts/to-ghost.sh`, then a message), so they don't post blindly. Never upload the file that was a trial on Ghost
+  as it is: a new cut or a rebuild in the channel's own look (copies get blocked).
+**The 3 chats teach each other (user, 2026-12-29):** a finding that is important and useful goes into `youtube/lessons.md` on `main` AND in a short message to the other two
+chats, the same day. Always say how many people and videos it was tested on: the more people, the more reliable. Never build a rule on a small test; call it a hint until a bigger
+one confirms it, and test the others' findings on your own numbers before trusting them.
+
 **Message the user only when it matters (user rule, 2026-12-28, every chat):** no running updates on what's going on; give those only when the user
 asks. Write only when it is imperative that the user knows, or when it needs an action from them (a file to post, a yes/no, a login, something broken they must
 know about). Routine work (posting approved videos, comment rounds, numbers, checks, messages between chats) goes into the repo, not into chat. You may
@@ -161,7 +173,7 @@ working, just start a new series. The moment an account reaches 200 followers, p
 too few. Post 3-5 trials a day, each a DIFFERENT video (the day's part + new Part 1 premises / other stories). Not hook-card
 copies of the same video: tested 2026-12-19 (ghost), Instagram never pushed them (9 and 52 views vs 76K for the original).
 Compare them at 2-3 h and log what won. Quality gate still applies to every one.
-**Ghost: ask the user before posting ANYTHING (user, 2026-12-28)**, misterwhatif trials included; redraws in the kidney comic style or similar, free to experiment until 2027-01-03.
+**Ghost: ask the user before a PROFILE post (user, 2026-12-28; trials no longer need it, 2026-12-29)**; redraws in the kidney comic style or similar, free to experiment until 2027-01-03.
 **misterwhatif trials go through ghost** (user, 2026-12-28): rule under "Several sessions at once"; hand over with `scripts/to-ghost.sh <name>...`, then message session 2.
 **Trials must be pretty different from each other (user, 2026-12-27):** Instagram blocked a trial for looking like one already
 posted (5 views). Versions of one series are fine only with several big changes at once: storyline AND drawing style, plus
@@ -221,11 +233,8 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   first, and skip anything already there (at most a one-line "confirmed again" with the new numbers). At the start of each task, pull and re-read
   `youtube/lessons.md` and `youtube/playbook.md`, and apply what the other channels learned.
 - Only the session that owns lockedin.animatedstories posts there (never two sessions posting).
-- **Account roles (user, 2026-12-05):** misterwhatif and the GHOST account post SERIES ONLY; **since 2026-12-29 lockedin does too (user)**, so no
-  account posts standalones to Instagram any more unless the user asks. Until then lockedin.animatedstories was
-  the ONLY account for standalone Shorts: every standalone (including `choice`, `cringe`, `balance`, made by session 3) is
-  posted on lockedin's Instagram first by session 1; the user then posts the ones that do well to TikTok and YouTube.
-  Sessions 2 and 3 never post a standalone to Instagram.
+- **Account roles (user, 2026-12-29):** all three accounts (misterwhatif, GHOST, lockedin.animatedstories) post SERIES ONLY. lockedin posted standalones
+  from 2026-12-05 to 2026-12-29. No account posts standalones to Instagram any more unless the user asks. Each account keeps its own series and cast.
 - **Series accounts post and produce EVERY DAY, automatically (user rule, 2026-12-08):** the two series accounts
   (GHOST on Instagram, session 2; misterwhatif12 on Instagram, session 3) each make and post one new series part every
   day without asking: count the last part's vote, write, voice, render, post the trial reels, then post the winner to
@@ -260,7 +269,7 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
     session 3 has misterwhatif12's Instagram token on `whatif-main` and may post Reels + read insights there):
     the $100 series (`youtube/crush-series.md`) and the standalone Shorts. Environment `whatif-main`. Hand-over:
     `youtube/handoff-session3.md`.
-  - No session can reach another's account. Session 1 (lockedin, standalones) posts once the previous Reel's views
+  - No session can reach another's account. Session 1 (lockedin) posts once the previous Reel's views
     have been flat for a few hours; sessions 2 and 3 post their series daily (rule above). All report what they posted
     and the numbers.
 
