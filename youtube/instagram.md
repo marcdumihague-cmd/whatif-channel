@@ -68,3 +68,9 @@ returning viewers (series rhythm); (3) a 24 h vote window, so the pinned A/B com
 Post as many Reels as wanted on lockedin.animatedstories, but only once the previous Reel has stopped getting views
 for a few hours (insights `views` flat across checks hours apart) and it is clear it won't get much more. If it is
 still climbing, or it's unclear, ask the user first. Log each check's numbers in `youtube/instagram-posts.md`.
+
+## What the Instagram connection shows (tested on ghost, 2026-12-29)
+- Per Reel, yes: views, reach, likes, comments, shares, saves, reposts, average watch time, total watch time, skip rate (`reels_skip_rate`).
+- Per account per day, yes: views and reach by follower/non-follower, follows/unfollows, profile visits, reposts; follower age, gender, country.
+- Per Reel, no (ask the user for a screenshot): the retention curve, follower/non-follower split, traffic sources, audience, follows and profile visits from one Reel. `online_followers` comes back empty.
+- YouTube and TikTok: no private statistics at all.
