@@ -88,3 +88,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-29 | fire1 | 18104196938676496 | https://www.instagram.com/reel/DhirqyGt_jt/ |
 | 2026-12-29 | fire1 stats @1 h | 582 views (reach 129 still lagging) / 17.9 s of 44.6 s / 5 likes / 1 save; vote A 4 likes + 4 comments, B 1 like; all 4 comments answered; followers 42. texts1 had 443 views at 1 h. |
 | 2026-12-29 | fire1 skip rate @1.3 h | 6.9% (reach 129 still lagging, too early) / 913 views. For comparison: texts1 36.7%, app1 35.6%, crane1 37.6%, tip1 31.5%. |
+| 2026-12-29 | fire1 stats @2 h | 1,595 views / 972 reach / 21.8 s of 44.6 s (49%) / skip 29.6% / 26 likes (2.7%) / 9 saves; vote A 14 likes, B 1; 11 different people commented, all A (one of them 20 times: count votes per person); all answered once; followers 46 (+4). |
