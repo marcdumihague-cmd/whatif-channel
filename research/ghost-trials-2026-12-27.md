@@ -133,3 +133,4 @@ kidney2 went up on the profile at 18:02 UTC (17937354096163360, https://www.inst
 | twinkd | 3.5 | 31.4 | 2,024 | 1,418 | 19.7 of 45.7 | 1.7% | 6 | 5 |
 | songkd | 1.2 | 35.2 | 2,286 | 1,452 | 13.1 of 40.2 | 3.2% | 27 | 10 |
 kidney2 is ahead of Part 1's profile cut (8,843 views at 1.75 h; 1.2x the time). Same comic look, weaker opening: both redraws skip over 30%, so the look alone doesn't carry a story.
+20:35 UTC, user's screenshot of kidney2 (2.5 h): 22,018 views, skip 24.9%, share 0.4%, like 7.3%, save 1.6%, repost 0.4%, comment 2.4%, all better than usual; Reels tab 67.1% of views; curve ~76% at 4 s, ~73% to 25 s, ~66% at 38 s, 55% at the end.
