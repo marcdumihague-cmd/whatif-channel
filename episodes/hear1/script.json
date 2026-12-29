@@ -1,0 +1,104 @@
+{
+ "title": "I Can Hear Again. Nobody Knows (Part 1)",
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.22,
+  "speed": 1.12
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "BLAKE": "rich3",
+  "ELLIE": "lily"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "s",
+   "who": "BLAKE",
+   "text": "I'm stealing all 80,000 dollars tonight. Relax. He's deaf!",
+   "hit": true
+  },
+  {
+   "id": "were",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You were. Until this morning. And nobody knows you can hear again."
+  },
+  {
+   "id": "raised",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Your crush raised that money for your operation. And Blake keeps the key."
+  },
+  {
+   "id": "cant",
+   "scene": "s",
+   "who": "ELLIE",
+   "text": "You can't hear this. So I can finally say it."
+  },
+  {
+   "id": "love",
+   "scene": "s",
+   "who": "ELLIE",
+   "text": "I love you. I wish you knew.",
+   "hit": true
+  },
+  {
+   "id": "face",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Don't smile. Don't even blink."
+  },
+  {
+   "id": "wait",
+   "scene": "s",
+   "who": "BLAKE",
+   "text": "Wait. Did he just smile?"
+  },
+  {
+   "id": "test",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "He claps behind your head. He drops a tray. You don't move."
+  },
+  {
+   "id": "lean",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "So he leans in close."
+  },
+  {
+   "id": "zip",
+   "scene": "s",
+   "who": "BLAKE",
+   "text": "Dude. Your zipper's down."
+  },
+  {
+   "id": "look",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "And you look down.",
+   "hit": true
+  },
+  {
+   "id": "knew",
+   "scene": "s",
+   "who": "BLAKE",
+   "text": "I knew it. Tell her, and I'll say you faked it for the money."
+  },
+  {
+   "id": "what",
+   "scene": "s",
+   "who": "ELLIE",
+   "text": "Blake? What did you just say to him?"
+  },
+  {
+   "id": "vote",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Tell her you heard everything? Or steal the money before he does? A or B?"
+  }
+ ]
+}
