@@ -944,18 +944,18 @@ elif name in ("hotdog1", "forgot1"):  # cues mirror video/src/nk/<name>.tsx; sof
     beat_ = es("heart/beat")
     place(sfx, impact(), 0.0, 0.3)
     if name == "hotdog1":
-        for k in range(4): place(sfx, beat_, W("crush", 3) + k * 0.5, 0.3)
+        for k in range(4): place(sfx, beat_, S(I["idea"]) + k * 0.5, 0.3)
         place(sfx, thump(), W("banana", 2), 0.45)  # it's a banana
         place(sfx, thump(), S(I["reg"]) + 0.15, 0.35)  # the drawer
         for k in range(4): place(sfx, knock() * 0.5, W("reg", 8) + k * 0.2, 0.2)  # the code
-        place(sfx, es("door/opening"), W("reg", 12), 0.25)  # the safe
+        place(sfx, es("door/opening"), W("reg", 10), 0.25)  # the safe
         for k in range(4): place(sfx, beat_, W("best", 1) + k * 0.45, 0.35)
         place(sfx, es("door/opening"), S(I["boss"]) - 0.25, 0.3); place(sfx, impact(), W("tape", 16), 0.3)  # she walks in; the bars
         quiets = [(S(I["please"]) - 0.1, E(I["please"])), (S(I["voice"]) - 0.1, E(I["kiss"])), (E(I["best"]), E(I["boss"]))]
     else:
         place(sfx, whoosh(1.2), S(I["bike"]), 0.12); place(sfx, thump(), W("bike", 2), 0.45)  # she falls
         place(sfx, whoosh(1.0), W("bike", 6), 0.12)  # the photos fly off
-        place(sfx, thump(), W("gone", 2), 0.4)
+        place(sfx, thump(), W("gone", 3), 0.4)
         place(sfx, whoosh(0.8), W("not", 1), 0.12)  # his thumb slides away
         for k in range(5): place(sfx, beat_, W("safe", 3) + k * 0.6, 0.3)
         quiets = [(S(I["know"]) - 0.1, E(I["know"])), (S(I["safe"]) - 0.1, E(I["pen"]))]

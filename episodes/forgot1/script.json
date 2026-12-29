@@ -47,6 +47,12 @@
    "text": "Him? He just brings the flowers."
   },
   {
+   "id": "ex",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Tyler is her ex. She dumped him a year ago. She forgot that too."
+  },
+  {
    "id": "photos",
    "scene": "s",
    "who": "NARRATOR",
@@ -56,7 +62,7 @@
    "id": "gone",
    "scene": "s",
    "who": "TYLER",
-   "text": "Had. I deleted them all.",
+   "text": "Not anymore. I deleted them all.",
    "hit": true
   },
   {

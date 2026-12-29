@@ -90,8 +90,9 @@ export const CAST = {
   BOSS: { skin: "#F3D3BE", hair: "#D8D2DC", iris: "#5F7E98", style: "buns", jaw: 92, chin: 12, bw: 9, lash: true, glasses: "#D2483E", fit: "blazer", cloth: ["#7A2F55", "#7A2F55"] },
   GUS: { skin: "#E3AE86", hair: "#6B3A22", iris: "#3E7A5E", style: "messy", jaw: 90, chin: 6, bw: 14, fit: "hoodie", cloth: ["#D9553F", "#D9553F"] },
   // forgot (series)
-  LEO: { skin: "#8F5539", hair: "#241A22", iris: "#4A2E20", style: "curls", jaw: 90, chin: 7, bw: 14, fit: "hoodie", cloth: ["#F2C14E", "#F2C14E"] },
+  LEO: { skin: "#8F5539", hair: "#241A22", iris: "#4A2E20", style: "mop", jaw: 90, chin: 7, bw: 14, fit: "hoodie", cloth: ["#F2C14E", "#F2C14E"] },
   MIA: { skin: "#F2C7A8", hair: "#3B2A3E", iris: "#5A7E9C", style: "pony", jaw: 82, chin: 4, bw: 10, lash: true, band: "#FFF6EA", fit: "gown", cloth: ["#A9C6D6", "#A9C6D6"] },
+  MIA0: { skin: "#F2C7A8", hair: "#3B2A3E", iris: "#5A7E9C", style: "pony", jaw: 82, chin: 4, bw: 10, lash: true, fit: "dress", cloth: ["#7FB6A0", "#7FB6A0"] }, // before the fall
   TYLER: { skin: "#E8AE82", hair: "#D9A44E", iris: "#4E8FA8", style: "messy", jaw: 102, chin: 15, bw: 14, fit: "polo", cloth: ["#E2675C", "#E2675C"] },
   DOC: { skin: "#D9A077", hair: "#B9B2BC", iris: "#4A3A34", style: "slick", jaw: 98, chin: 12, bw: 17, stache: true, fit: "blazer", cloth: ["#F4F1EC", "#F4F1EC"] },
 } satisfies Record<string, Cast>;
