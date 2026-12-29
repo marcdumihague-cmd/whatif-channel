@@ -488,7 +488,14 @@ const Glasses: React.FC<{ q: Pose }> = ({ q }) => { const { X, D, dy, L, turn } 
     {turn * S < 0.5 && <path d={`M${f1(X(S * 73, 4))} ${f1(y - 14)}L${f1(X(S * 92))} ${f1(y - 18)}`} stroke={INK} strokeWidth={7} />}</g>)}
     <path d={sp([[X(-12, 14), y - 10], [X(0, 20), y - 16], [X(12, 14), y - 10]])} stroke={INK} strokeWidth={8} /></g>; };
 
-export const Head: React.FC<HeadProps> = (p) => {
+// a flat cap and round black glasses for whoever is drawn inside this context; the number = how far the glasses have slid down (100 = off)
+export const BlindMan = React.createContext<number | null>(null);
+const Blind: React.FC<{ q: Pose; k: number }> = ({ q, k }) => { const { X, D, dy, hp } = q, y = D.ey + dy + k, c = [-1, 1].map((S) => X(S * D.ex, 8)); return <g stroke={INK} strokeLinejoin="round">
+  <path d={sp([hp(-101, -178, 0.1), hp(-108, -226, 0.1), hp(-70, -276, 0.1), hp(0, -292, 0.1), hp(74, -276, 0.1), hp(110, -226, 0.1), hp(101, -178, 0.1), hp(50, -192, 0.9), hp(0, -196, 0.9), hp(-50, -192, 0.9)], true)} fill="#8C7A66" strokeWidth={5} />
+  <path d={sp([hp(-84, -196, 0.9), hp(-46, -212, 0.9), hp(0, -216, 0.9), hp(46, -212, 0.9), hp(84, -196, 0.9), hp(60, -172, 1.1), hp(0, -166, 1.2), hp(-60, -172, 1.1)], true)} fill="#6E5E4C" strokeWidth={5} /><path d={`M${pt2(hp(0, -288, 0.3))}L${pt2(hp(0, -218, 0.8))}`} strokeWidth={3} fill="none" />
+  {k < 100 && <g opacity={clamp((100 - k) / 12)}><path d={`M${f1(X(-88))} ${f1(y - 8)}L${f1(X(88))} ${f1(y - 8)}`} strokeWidth={7} fill="none" />{c.map((x, i) => <g key={i}><circle cx={x} cy={y} r={33} fill="#17141C" strokeWidth={6} /><path d={`M${f1(x - 17)} ${f1(y + 4)}Q${f1(x - 15)} ${f1(y - 17)} ${f1(x + 4)} ${f1(y - 19)}`} stroke="#FFF" strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.85} /></g>)}</g>}</g>; };
+const pt2 = (p: P) => `${f1(p[0])} ${f1(p[1])}`;
+export const Head: React.FC<HeadProps> = (p) => { const blind = React.useContext(BlindMan);
   const id = React.useId().replace(/:/g, ""), q = pose(p), { D, e, L, X, sk, who, T, face, turn, dy, t } = q, fp = sp(face, true, 0.155), doc = who === "DOCTOR", sd = -L.side;
   const cheek = (S: number, dx = 0): P => [X(S * (D.ex + 9 + dx)), D.ey + dy + 34 - e.ck * 4], sweat = (t * 0.35 + 0.2) % 1, hairOf = HAIR[who] ?? who, fringe = hairOf === "ME" ? ME_FRINGE : hairOf === "IVY" ? IVY_BANGS : hairOf === "LNORA" ? LNORA_BANGS : hairOf === "NORA" ? NORA_BANGS : hairOf === "MILO" ? MILO_FRINGE : [];
   return (
@@ -539,6 +546,7 @@ export const Head: React.FC<HeadProps> = (p) => {
       {doc ? <Cap q={q} id={id} /> : <HairFront q={q} id={id} />}
       {[-1, 1].map((S) => <Brow key={S} q={q} S={S} />)}
       {(who === "MILO" || who === "SAM") && <RoundGlasses q={q} />}
+      {blind !== null && <Blind q={q} k={blind} />}
       {e.sw > 0.2 && [[-62, -176, 0], [70, -150, 0.45]].map(([x, y, ph], i) => { const f = (sweat + ph) % 1, r = 5 * clamp(f * 5) * clamp((1 - f) * 5) * e.sw, cx = X(x), cy = y + dy + f * f * 46; return <g key={i}><path d={`M${f1(cx)} ${f1(cy - r * 2.2)}q${f1(r * 1.7)} ${f1(r * 2.1)} 0 ${f1(r * 3.4)}q${f1(-r * 1.7)} ${f1(-r * 1.3)} 0 ${f1(-r * 3.4)}`} fill="#C9ECFF" stroke="#4E78A8" strokeWidth={1.3} /><circle cx={cx - 1} cy={cy + 1} r={r * 0.3} fill="#FFF" /></g>; })}
     </g>
   );

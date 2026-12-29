@@ -1,0 +1,95 @@
+{
+ "title": "I Got Framed For Robbing A Blind Man (Part 1)",
+ "series": "blind",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.24,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "PRESTON": "rich",
+  "NELL": "roommate",
+  "WALT": "grandpa"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "thief",
+   "scene": "den",
+   "who": "PRESTON",
+   "text": "Thief! You robbed a blind man!",
+   "hit": true
+  },
+  {
+   "id": "hand",
+   "scene": "den",
+   "who": "NARRATOR",
+   "text": "You didn't. Look at her boyfriend's hand.",
+   "hit": true
+  },
+  {
+   "id": "read",
+   "scene": "den",
+   "who": "NELL",
+   "text": "You read to my grandpa every Sunday. And you steal his watch?"
+  },
+  {
+   "id": "poor",
+   "scene": "den",
+   "who": "PRESTON",
+   "text": "He's poor, babe. That's what they do."
+  },
+  {
+   "id": "walt",
+   "scene": "den",
+   "who": "NARRATOR",
+   "text": "Only one person was in the room. Walt. And Walt is blind."
+  },
+  {
+   "id": "alone",
+   "scene": "den",
+   "who": "WALT",
+   "text": "Leave me alone with the boy."
+  },
+  {
+   "id": "door",
+   "scene": "study",
+   "who": "NARRATOR",
+   "text": "The door shuts. He takes off his glasses."
+  },
+  {
+   "id": "blue",
+   "scene": "study",
+   "who": "WALT",
+   "text": "Blue looks good on you, kid.",
+   "hit": true
+  },
+  {
+   "id": "see",
+   "scene": "study",
+   "who": "NARRATOR",
+   "text": "He can see. He's been faking it for a year."
+  },
+  {
+   "id": "money",
+   "scene": "study",
+   "who": "WALT",
+   "text": "Somebody in this house stole 3 million dollars from me. I had to know who."
+  },
+  {
+   "id": "cops",
+   "scene": "study",
+   "who": "PRESTON",
+   "text": "The police are here, thief!",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Let Walt tell them now, and never get the 3 million back? Or take the handcuffs, and help him catch the real thief? A or B?"
+  }
+ ]
+}

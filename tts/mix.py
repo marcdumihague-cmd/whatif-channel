@@ -1031,7 +1031,7 @@ elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft 
         place(sfx, click(), F("date", 0.55), 0.3)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("will1", "jail1", "kidney3a", "kidney3b"):  # cues mirror video/src/gk/{Will,Jail}.tsx and kd/Film3.tsx; soft and low
+elif name in ("will1", "jail1", "blind1", "kidney3a", "kidney3b"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film3.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -1047,6 +1047,13 @@ elif name in ("will1", "jail1", "kidney3a", "kidney3b"):  # cues mirror video/sr
         place(sfx, es("door/opening"), S(I["wrote"]) - 0.1, 0.15)
         place(sfx, flyby(E(I["burn"]) - F("burn", 0.5)), F("burn", 0.5), 0.22)  # the letters burn
         place(sfx, click(), F("phone", 0.45), 0.35)  # the old phone turns on
+    elif name == "blind1":
+        place(sfx, es("bag/drop"), F("hand", 0.2), 0.25)  # the watch drops into your pocket
+        place(sfx, thump(), F("door", 0.42), 0.45)  # the door shuts
+        for k in range(3): place(sfx, beat_, S(I["blue"]) - 0.5 + k * 0.5, 0.3)
+        quiets.append((F("door", 0.5), S(I["blue"]) + 0.15))  # silence before he sees you
+        place(sfx, thump(), F("money", 0.5), 0.3)  # the empty safe
+        for k in range(3): place(sfx, thump(), S(I["cops"]) - 0.25 + k * 0.3, 0.35)  # knocks
     elif name == "kidney3a":
         for k in range(4): place(sfx, beat_, F("walk", 0.6) + k * 0.6, 0.32)  # one hour left
         place(sfx, click(), F("blood", 0.75), 0.3)
@@ -1076,6 +1083,7 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "kidney2": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "kidney2yt": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "will1": (110, [[146.83, 174.61, 220.0], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [116.54, 146.83, 174.61]]),  # Dm F C Bb
+        "blind1": (114, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "jail1": (118, [[220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63]]),  # Am C G F
         "kidney3a": (128, [[164.81, 196.0, 246.94], [146.83, 185.0, 220.0], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # Em D C D
         "kidney3b": (120, [[164.81, 196.0, 246.94], [220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [123.47, 155.56, 185.0]]),  # Em Am C B
