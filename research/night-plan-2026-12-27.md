@@ -9,7 +9,7 @@ One shared rig `video/src/rig/kit.tsx` with three looks. One person per shot, on
 | dog1 | paper cut-out | you find her dog, Chase takes him and the $50,000 | PLAY THE VIDEO | PROTECT HER BROTHER | Mia's dad throws her brother out / Chase says the video is edited | Chase has the police at your door, only the kid knows |
 | scholar1 | soft, matte | you give her your $200,000 scholarship, Grant says it was him | SHOW HER MY NAME | SIGN IN SECRET | she refuses your money and drops out | Grant now owns your secret and wants more signatures |
 | quiz1 | TV cartoon, thick plum outline | you lose a TV quiz on purpose so she wins $1,000,000 and keeps her house, Drew says he fixed it | TELL HER | TAKE THE BLAME | the boss hears it and wants the million back | she hates you, Drew moves in on her |
-| fire1 (spare: same story as ghost's medal1) | black and white, only fire is orange | you carry her out of the fire, Kyle is the hero on TV | SHOW THE LIGHTER | HIDE MY BURNS | your fingerprints are on it: you are the suspect | you go undercover in Kyle's crew |
+| fire1 (redrawn 2026-12-29 after medal1 did well) | TV cartoon in colour | you carry her out of the fire, Kyle is the hero on TV | SHOW THE LIGHTER | HIDE MY BURNS | your fingerprints are on it: you are the suspect | you go undercover in Kyle's crew |
 
 ## Steps
 - [x] scripts (done) and voices: `for n in dog1 scholar1 fire1; do scripts/voice-chain.sh $n; done`

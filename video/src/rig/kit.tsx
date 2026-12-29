@@ -87,8 +87,8 @@ export const CAST = {
   CLERK: { skin: "#E6B796", hair: "#8D8791", iris: "#4F5A66", jaw: 92, chin: 6, bw: 10, style: "bun", lash: true, glass: "#7A3B52" },
   // fire1
   JAY: { skin: "#8E5B3C", hair: "#1F1A20", iris: "#3E2616", jaw: 92, chin: 8, bw: 15, style: "flat" },
-  RUBY: { skin: "#F4D8C4", hair: "#1F1A22", iris: "#4A4450", jaw: 84, chin: 6, bw: 10, style: "bob", lash: true },
-  KYLE: { skin: "#F2D2BC", hair: "#EDE6D8", iris: "#7A8C9C", jaw: 99, chin: 14, bw: 14, style: "spiky" },
+  RUBY: { skin: "#F4D8C4", hair: "#9A3F2A", iris: "#3F7A5A", jaw: 84, chin: 6, bw: 10, style: "pony", hat: "#2FA79B", lash: true },
+  KYLE: { skin: "#F2D2BC", hair: "#F2C551", iris: "#7A8C9C", jaw: 99, chin: 14, bw: 14, style: "spiky" },
   MAYOR: { skin: "#E9C3A6", hair: "#C9C6CC", iris: "#5C5560", jaw: 106, chin: 16, bw: 19, style: "grey", nose: 1.6 },
   // quiz1
   OTIS: { skin: "#D99A6C", hair: "#2C3A6B", iris: "#4A6B3A", jaw: 90, chin: 6, bw: 14, style: "tuft" },
@@ -178,7 +178,7 @@ export const FIT: Record<Name, Outfit> = {
   FINN: { top: "#F0B429", kind: "rain", pants: "#3D4E7A" }, MIA: { top: "#C65BA0", kind: "sweater", pants: "#5B4A8C" }, CHASE: { top: "#4B3A78", kind: "puffer", sleeve: "#D9D4E8", pants: "#2E2A3E" }, MDAD: { top: "#27506B", kind: "suit", pants: "#27506B" }, TOBY: { top: "#5FB4D9", kind: "tee", bare: true, pants: "#3D4E7A" },
   ELI: { top: "#D9573F", kind: "apron", sleeve: "#F4ECDD", bare: true, pants: "#3A3F55" }, ZOE: { top: "#7FB28A", kind: "sweater", pants: "#4F6A94" }, GRANT: { top: "#2F3E63", kind: "blazer", pants: "#B7A78C" }, CLERK: { top: "#8E5A78", kind: "blazer", pants: "#4B3A4E" },
   OTIS: { top: "#2FA79B", kind: "hoodie", pants: "#3A2F5C" }, LUNA: { top: "#FFB43A", kind: "sweater", pants: "#5A3F8C" }, DREW: { top: "#E23B5A", kind: "blazer", pants: "#3A2F5C" }, HOST: { top: "#6B3FC4", kind: "suit", pants: "#6B3FC4" }, BOSS: { top: "#2D4A8C", kind: "blazer", pants: "#2D4A8C" },
-  JAY: { top: "#6F6B78", kind: "hoodie", pants: "#2C2A33" }, RUBY: { top: "#F1EEF2", kind: "sweater", pants: "#55515C" }, KYLE: { top: "#2A2730", kind: "polo", bare: true, pants: "#8B8892" }, MAYOR: { top: "#3B3842", kind: "suit", pants: "#3B3842" },
+  JAY: { top: "#3E6FA8", kind: "hoodie", pants: "#2C2A33" }, RUBY: { top: "#F4EBDD", kind: "sweater", pants: "#55515C" }, KYLE: { top: "#B8354C", kind: "polo", bare: true, pants: "#8B8892" }, MAYOR: { top: "#3B3842", kind: "suit", pants: "#3B3842" },
 };
 export type PersonProps = { who: Name; t: number; x: number; y: number; s?: number; mood: Keyed<Mood>; turn?: number; lips?: Lips; L?: Keyed<HandAt>; R?: Keyed<HandAt>; lean?: number; look?: P; legs?: "stand" | "run"; fit?: Partial<Outfit>; soot?: boolean; burn?: boolean; hold?: React.ReactNode; over?: React.ReactNode; flip?: boolean; bounce?: number };
 export const Person: React.FC<PersonProps> = ({ who, t, x, y, s = 1, mood, turn = 0, lips, L = [-196, 600, 0], R = [196, 600, 0], lean = 0, look, legs, fit, soot, burn, hold, over, flip, bounce = 0 }) => {
