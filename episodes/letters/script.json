@@ -1,0 +1,123 @@
+{
+ "title": "He Paid Me to Text My Crush",
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.2,
+  "speed": 1.13
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "NORA": "lily",
+  "TANNER": "rich3"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "This text is about to ruin him. And you wrote it.",
+   "hit": true
+  },
+  {
+   "id": "deal",
+   "scene": "hall",
+   "who": "TANNER",
+   "text": "Hey, broke boy. Text Nora for me. A hundred bucks a text."
+  },
+  {
+   "id": "love",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "Nora. The girl you've loved since sixth grade.",
+   "hit": true
+  },
+  {
+   "id": "rent",
+   "scene": "room",
+   "who": "NARRATOR",
+   "text": "But Mom's rent is late. So you say yes. And every text is true."
+  },
+  {
+   "id": "read",
+   "scene": "bleach",
+   "who": "NORA",
+   "text": "Listen to what Tanner wrote me. You laugh before you finish the joke."
+  },
+  {
+   "id": "fall",
+   "scene": "bleach",
+   "who": "NORA",
+   "text": "I think I'm falling in love with him."
+  },
+  {
+   "id": "cash",
+   "scene": "hall2",
+   "who": "TANNER",
+   "text": "She's obsessed with me. Keep typing, broke boy.",
+   "hit": true
+  },
+  {
+   "id": "ask",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "Then one night, she asks: do you remember the day we met?"
+  },
+  {
+   "id": "rain",
+   "scene": "rain",
+   "who": "NARRATOR",
+   "text": "Tanner doesn't. You do. It was raining. You gave her your umbrella."
+  },
+  {
+   "id": "sent",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "You send it. And she never answers."
+  },
+  {
+   "id": "prom",
+   "scene": "prom",
+   "who": "NORA",
+   "text": "Tanner, say something beautiful. Like your texts. Out loud."
+  },
+  {
+   "id": "help",
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "He can't. So he texts you. Write me something. 5,000 dollars. Now."
+  },
+  {
+   "id": "type",
+   "scene": "type",
+   "who": "NARRATOR",
+   "text": "You look at her. And you type the truth."
+  },
+  {
+   "id": "mic",
+   "scene": "mic",
+   "who": "TANNER",
+   "text": "Nora. I never wrote you a single word. I paid the boy by the door.",
+   "hit": true
+  },
+  {
+   "id": "knew",
+   "scene": "face",
+   "who": "NORA",
+   "text": "I know. Tanner wasn't there that day. You were."
+  },
+  {
+   "id": "wait",
+   "scene": "face",
+   "who": "NORA",
+   "text": "I was just waiting for you to say it."
+  },
+  {
+   "id": "end",
+   "scene": "face",
+   "who": "NARRATOR",
+   "text": "What would you have typed?"
+  }
+ ]
+}

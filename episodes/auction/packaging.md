@@ -1,0 +1,24 @@
+# auction: "I Outbid My Crush for Her Dad's Car" (lockedin standalone, 2026-12-28)
+
+File: `video/out/auction.mp4` (56.0 s, 1080x1920). Cover: `video/out/auction-cover.png` (0.8 s). Code `video/src/nk/auction.tsx`, look "paper" (cut paper, daylight).
+**NOT POSTED: waiting for the user's OK (trial on ghost first).**
+
+## Instagram
+Caption: `caption.txt` (caption.py READY, 3 hashtags). Window 10:00-21:00 UTC.
+
+## YouTube / TikTok (the user, if it does well)
+| Title | title.py |
+|---|---|
+| **I Spent $9,400 on My Crush's Dead Dad's Car** | 98 |
+| I Outbid My Crush for Her Dad's Car | 94 (no number) |
+
+`#shorts #animation #crush`. Saturation (`scripts/saturation.sh`, 2026-12-27): no animated story with this framing. No vidIQ (user rule), so no search-volume number.
+
+## Checks
+- Every word transcribed from the final voice and correct; voice.py flagged no line. Mouths follow the voice 0.70 (old method 0.20).
+- hf-check -64.0 dB (ok), -19.7 LUFS. Every half second of the final file looked at.
+- Captions, cuts and sounds sit on the real words (`tts/wordtimes.py`; second render, the first one had captions up to 0.6 s off).
+- eyes: 28.9 cuts/min, median shot 1.87 s (letters was 45; the two hits 18-21).
+- Fixed on the way: price signs cut off at the edge, the car's inside floating, bodies showing under the car.
+- Cold-stranger test: a crying girl, a red car, "you bought her dead dad's car" in the first sentence; no other video needed.
+- 2026-12-28: new sound (first line loudest, -14.8 LUFS; replaces the loudness and hf-check numbers above), captions of lift and party in a dark box. User approved the ghost trials (told by session 2), planned for 2026-12-30; lockedin itself waits for the user.

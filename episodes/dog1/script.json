@@ -1,0 +1,118 @@
+{
+ "title": "I Found Her Dog. He Got $50,000 (Part 1)",
+ "facts": [],
+ "lines": [
+  {
+   "id": "give",
+   "scene": "s0",
+   "who": "CHASE",
+   "text": "Give me that dog, loser!"
+  },
+  {
+   "id": "river",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "You searched 3 nights for your crush's dog. You pulled him out of the river."
+  },
+  {
+   "id": "mud",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "And Chase just pushed you in the mud, and rang her bell.",
+   "hit": true
+  },
+  {
+   "id": "saved",
+   "scene": "s1",
+   "who": "MIA",
+   "text": "Biscuit! You saved him? Oh my gosh!"
+  },
+  {
+   "id": "swam",
+   "scene": "s1",
+   "who": "CHASE",
+   "text": "I swam for him. Anything for you, Mia."
+  },
+  {
+   "id": "money",
+   "scene": "s1",
+   "who": "DAD",
+   "text": "50,000 dollars, son. You earned it."
+  },
+  {
+   "id": "kiss",
+   "scene": "s1",
+   "who": "NARRATOR",
+   "text": "She kisses him. You watch through the gate."
+  },
+  {
+   "id": "growl",
+   "scene": "s2",
+   "who": "NARRATOR",
+   "text": "But Biscuit won't stop growling. That night, he jumps out of the window."
+  },
+  {
+   "id": "door",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "2 a.m. Something scratches at your door."
+  },
+  {
+   "id": "back",
+   "scene": "s3",
+   "who": "YOU",
+   "text": "Biscuit? You came back to me?"
+  },
+  {
+   "id": "follow",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "And Mia followed him, with her little brother."
+  },
+  {
+   "id": "why",
+   "scene": "s3",
+   "who": "MIA",
+   "text": "Why does my dog know where you live?"
+  },
+  {
+   "id": "thief",
+   "scene": "s3",
+   "who": "CHASE",
+   "text": "Because he's the thief! He stole your dog for the reward!",
+   "hit": true
+  },
+  {
+   "id": "cam",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "But there's a camera on Biscuit's collar. It saw everything."
+  },
+  {
+   "id": "brother",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Even who left the gate open that night. Her little brother. And he's begging you: don't.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Play the video? Or protect her brother? A or B?"
+  }
+ ],
+ "series": "dog",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26
+ },
+ "cast": {
+  "CHASE": "rich",
+  "NARRATOR": "narrator",
+  "MIA": "waitress",
+  "DAD": "older",
+  "YOU": "kai"
+ }
+}

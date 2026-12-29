@@ -1,0 +1,26 @@
+{
+ "title": "He Pays Me $50 a Text to Steal My Crush (Part 1)",
+ "series": "texts",
+ "part": 1,
+ "pace": {"gap": 0.16, "scene_gap": 0.26},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "NORA": "lily", "COLE": "rich3"},
+ "facts": [],
+ "lines": [
+  {"id": "offer", "scene": "school", "who": "COLE", "text": "50 dollars a text. Make Nora fall in love with me."},
+  {"id": "crush", "scene": "school", "who": "NARRATOR", "text": "Nora is your best friend. And your secret crush.", "hit": true},
+  {"id": "insult", "scene": "school", "who": "COLE", "text": "Come on. You've got the words. I've got the face."},
+  {"id": "yes", "scene": "room", "who": "NARRATOR", "text": "You say yes. Because now you can finally tell her everything."},
+  {"id": "text1", "scene": "room", "who": "YOU", "text": "Mondays are only good because you walk in."},
+  {"id": "melts", "scene": "hers", "who": "NORA", "text": "Oh my gosh. Cole wrote this?"},
+  {"id": "money", "scene": "hers", "who": "NARRATOR", "text": "30 texts. 1,500 dollars. And every night she falls harder. For him."},
+  {"id": "getsme", "scene": "school2", "who": "NORA", "text": "It's like he knows me better than anyone."},
+  {"id": "yeah", "scene": "school2", "who": "YOU", "text": "Yeah. Weird."},
+  {"id": "phone", "scene": "field", "who": "NARRATOR", "text": "Then, on Friday night, Cole's phone lights up next to you."},
+  {"id": "bet", "scene": "bet", "who": "NARRATOR", "text": "It's a bet. 10,000 dollars if she says I love you by midnight.", "hit": true},
+  {"id": "dump", "scene": "field", "who": "COLE", "text": "Then I dump her. In front of the whole school."},
+  {"id": "tell", "scene": "field", "who": "YOU", "text": "I'm telling her."},
+  {"id": "threat", "scene": "field", "who": "COLE", "text": "Tell her what? That you got paid to lie to her?", "hit": true},
+  {"id": "last", "scene": "field", "who": "NARRATOR", "text": "She's waiting under the lights. One last text, and she'll say it."},
+  {"id": "vote", "scene": "vote", "who": "NARRATOR", "text": "Expose his bet? Or sign the text with your name?"}
+ ]
+}

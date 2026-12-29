@@ -28,6 +28,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Line 1 = the stake, under 2 s, ideally a dialogue line with conflict (our best opening: $100 Part 1). Never a
       narrator line explaining the premise: second 0 is the premise's best example happening; the text hook carries
       the rule (thoughts Short: ~40% left at 0:01 on TikTok).
+- [ ] Line 1 never sets the scene ("This morning...", "One day..."): it's the most shocking line, best shouted by a character (user, 2026-12-28).
 - [ ] No rule line after the hook: show a second example in action (the rule line cost ~40%, lies Short).
 - [ ] No promise line, no recap in the last third, fewest words on context.
 - [ ] Dialogue first; introduce every character the first time; dialogue lines 2-8 words.
@@ -45,6 +46,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Twist flips what the viewer believed AND raises the stakes; no boring twist.
 - [ ] Ending: Part 1 = "the top comment decides" (no options); Part 2+ = two tempting, risky options, "Vote in the
       comments", and "You guys voted for ___" early; standalone = A/B one-word question.
+- [ ] The two options rule each other out (misterwhatif 2026-12-28): if a viewer can answer "both", rewrite one (app1: "sue him and then build a better one" got 12 likes, the options 3 and 2).
 - [ ] Vote options keep the series going (user 2026-12-05): neither option may end the story early; each one opens
       a new problem or raises the stakes; for each, write down the next 2-3 parts. Only the last 1-2 parts may end it.
 - [ ] The ending is SHORT (user 2026-12-05): the 2 options in a few words each, then "follow for Part N", then the video
@@ -103,6 +105,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 A part that isn't the best it can be doesn't get posted: it gets fixed, even if that means posting late or skipping
 a slot. GHOST lost about half its views with every rushed part (`research/ghost-decline-2026-12-08.md`).
 Quality gate, every video, before ANY post (trial or main):
+- [ ] Line 1 is the loudest and clearest line of the video, with no boom or music over it (`tts/mix.py` checks it and fails otherwise; user, 2026-12-28).
 - [ ] Lip-sync: `tts/visemes.py` was run, its score is about 0.5 or more, and mouth frames were looked at against the words (closed on m/b/p and in silence, open on vowels).
 - [ ] Script scored against the best video of its account (GHOST: Part 1) point by point: conflict or insult in
       line 1, the premise / secret on screen by ~5 s, the hook card's promise paid off in the first 10-15 s, a new
@@ -167,3 +170,5 @@ tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach l
 9. (2026-12-17) Niche read for titles (YouTube Shorts, this month, 156 videos): first-person titles ("My Crush…",
    "I…") median 74K vs 1.8K; one emoji helps; "Part N" in the TITLE goes with low medians (keep it in the video,
    test dropping it from YouTube titles); on YouTube the crush hits run 96-140 s.
+
+- **End options that get comments (ghost, 2026-12-27):** A = expose/punish the villain who wronged you (2-3 words, one hot verb: "Expose Brett"), B = the noble or secret path that keeps the story going. A one-sided vote (heart1 411:15) is GOOD for comments: viewers pile on. heart1: 303 comments in 3 h.

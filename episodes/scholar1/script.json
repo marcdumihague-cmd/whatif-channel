@@ -1,0 +1,111 @@
+{
+ "title": "I Gave Her My $200,000 Scholarship. He Said It Was Him (Part 1)",
+ "facts": [],
+ "lines": [
+  {
+   "id": "paid",
+   "scene": "s0",
+   "who": "GRANT",
+   "text": "You're welcome, Zoe. I paid for your whole college."
+  },
+  {
+   "id": "lying",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "He's lying. It was your scholarship. 200,000 dollars.",
+   "hit": true
+  },
+  {
+   "id": "why",
+   "scene": "s1",
+   "who": "NARRATOR",
+   "text": "Her dad lost his job. She was about to drop out. So you gave her yours. In secret."
+  },
+  {
+   "id": "sign",
+   "scene": "s1",
+   "who": "YOU",
+   "text": "Put her name on it. And please, never tell her it was me."
+  },
+  {
+   "id": "joy",
+   "scene": "s2",
+   "who": "ZOE",
+   "text": "Somebody paid for everything! I'm going to college!"
+  },
+  {
+   "id": "hand",
+   "scene": "s2",
+   "who": "NARRATOR",
+   "text": "And Grant raised his hand."
+  },
+  {
+   "id": "guilty",
+   "scene": "s2",
+   "who": "GRANT",
+   "text": "Guilty. I just couldn't watch you cry."
+  },
+  {
+   "id": "burger",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "Now she's at college with him. And you bring them their burgers."
+  },
+  {
+   "id": "change",
+   "scene": "s3",
+   "who": "GRANT",
+   "text": "Keep the change, burger boy. Some of us have a future."
+  },
+  {
+   "id": "too",
+   "scene": "s3",
+   "who": "ZOE",
+   "text": "Didn't you want to go to college too?"
+  },
+  {
+   "id": "calls",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Then her phone rings. It's the school."
+  },
+  {
+   "id": "office",
+   "scene": "s4",
+   "who": "OFFICE",
+   "text": "Whoever gave you that money has to sign again by midnight. Or you're out.",
+   "hit": true
+  },
+  {
+   "id": "match",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Grant's signature won't match. Only yours will."
+  },
+  {
+   "id": "under",
+   "scene": "s4",
+   "who": "GRANT",
+   "text": "Sign it, burger boy. Or she loses everything."
+  },
+  {
+   "id": "vote",
+   "scene": "s5",
+   "who": "NARRATOR",
+   "text": "Show her whose name is on it? Or sign, and let him be the hero? A or B?"
+  }
+ ],
+ "series": "scholar",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26
+ },
+ "cast": {
+  "GRANT": "rich",
+  "NARRATOR": "narrator",
+  "YOU": "theo",
+  "ZOE": "lily",
+  "OFFICE": "woman2"
+ }
+}

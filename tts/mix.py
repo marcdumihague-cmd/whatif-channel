@@ -877,6 +877,102 @@ elif name in ("kidney1", "kidney1yt"):  # cues mirror video/src/kd/Film.tsx; sof
     for k in range(4): place(sfx, beat_, S(I["ivy"]) + k * 0.6, 0.35)  # the blood spreads
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["ivy"]) - 0.2, E(I["ivy"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name == "letters":  # cues mirror video/src/lt/Film.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_, buzz = es("heart/beat"), es("phone/vibrate")
+    place(sfx, impact(), 0.0, 0.3)  # frame 1: the crowd has just heard it
+    for at in (F("rent", 0.62) + 0.3, F("ask", 0.36), F("help", 0.14) + 0.2, F("help", 0.42), F("help", 0.68)): place(sfx, buzz, at, 0.3)  # a text lands
+    for k in range(3): place(sfx, beat_, F("fall", 0.66) + k * 0.5, 0.35)  # your heart cracks
+    place(sfx, whoosh(4.5), F("rain", 0.2), 0.03)  # rain
+    for k in range(6): place(sfx, beat_, S(I["type"]) + k * 0.55, 0.32)
+    place(sfx, impact(), F("mic", 0.66), 0.35)  # the room gets it
+    place(sfx, swoosh(), S(I["wait"]) + 0.05, 0.3)  # the umbrella opens
+    quiets = [(S(I["sent"]), E(I["sent"])), (S(I["type"]) - 0.1, F("mic", 0.46)), (F("mic", 0.86), E(I["knew"]))]
+elif name == "texts1":  # cues mirror video/src/tx/Film.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_, buzz = es("heart/beat"), es("phone/vibrate")
+    place(sfx, impact(), F("offer", 0.4), 0.2)  # his face
+    place(sfx, thump(), F("text1", 0.93), 0.4)  # send
+    for k in range(8): place(sfx, thump(), S(I["money"]) + k * 0.26, 0.2)  # the texts pile up
+    place(sfx, impact(), F("money", 0.8), 0.22)  # for him
+    place(sfx, buzz, F("phone", 0.62), 0.4)
+    place(sfx, thump(), F("bet", 0.36), 0.3); place(sfx, buzz, F("bet", 0.76), 0.2)
+    place(sfx, impact(), F("dump", 0.42), 0.2)
+    for k in range(6): place(sfx, beat_, S(I["last"]) + k * 0.7, 0.32)
+    for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(S(I["last"]) - 0.1, E(I["last"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name in ("dog1", "scholar1", "fire1", "quiz1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr,qz}/Film.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    air = np.convolve(np.random.default_rng(4).standard_normal(n + 400), np.ones(60) / 60, mode="same")[:n].astype(np.float32)  # low rush of air: rain, fire
+    def bed(a, b, g):
+        k = np.zeros(n, dtype=np.float32); k[int(a * SR):int(b * SR)] = 1
+        sfx[:] += air * np.convolve(k, np.ones(int(0.3 * SR)) / int(0.3 * SR), mode="same")[:n] * g
+    for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+    if name == "dog1":
+        bed(0, F("mud", 0.5), 0.16); bed(F("kiss", 0.42), E(I["kiss"]), 0.16)
+        place(sfx, thump(), S(I["mud"]) + 0.42, 0.5)
+        for q in (0.45, 0.95): place(sfx, bell(0.4), F("mud", 0.5) + q, 0.12)
+        place(sfx, whoosh(0.8), F("growl", 0.52), 0.3)
+        for k in range(8): place(sfx, thump(), S(I["door"]) + 0.2 + k * 0.17, 0.22)
+        place(sfx, whoosh(0.8), F("brother", 0.05), 0.2)
+        quiets += [(S(I["door"]) - 0.2, E(I["door"])), (S(I["brother"]) - 0.1, E(I["brother"]))]
+    elif name == "quiz1":
+        place(sfx, whoosh(0.5), F("wrong", 0.56) + 0.25, 0.25); place(sfx, thump(), F("crush", 0.72) + 0.2, 0.5)
+        for k in range(4): place(sfx, beat_, F("ask", 0.7) + k * 0.6, 0.3)
+        place(sfx, thump(), S(I["wins"]) + 0.08, 0.5)
+        for k, q in enumerate((0, 0.14, 0.28)): place(sfx, bell(0.4), F("wins", 0.36) + q, 0.12)
+        place(sfx, whoosh(0.5), F("tape", 0.56) + 0.5, 0.2); place(sfx, thump(), S(I["him"]) + 0.08, 0.45)
+        quiets += [(E(I["ask"]), S(I["wins"])), (S(I["dumb"]) - 0.1, E(I["dumb"])), (S(I["tell"]) - 0.1, E(I["tell"]))]
+    elif name == "scholar1":
+        place(sfx, thump(), F("lying", 0.3), 0.4); place(sfx, whoosh(0.6), F("why", 0.6), 0.25)
+        for q in (0.45, 0.62, 0.8): place(sfx, thump(), F("change", 0.12) + q, 0.22)
+        for q in (0, 1.1): place(sfx, es("phone/vibrate"), S(I["calls"]) + q, 0.4)
+        place(sfx, thump(), S(I["match"]) + 0.65, 0.35); place(sfx, thump(), F("match", 0.62) + 0.35, 0.35); place(sfx, thump(), S(I["under"]) + 0.3, 0.45)
+        quiets += [(S(I["office"]) - 0.1, E(I["office"])), (S(I["under"]) - 0.1, E(I["under"]))]
+    else:
+        bed(0, F("cat", 0.36), 0.17); bed(S(I["knows"]), F("knows", 0.6), 0.17)
+        for k in range(6): place(sfx, thump(), F("lying", 0.2) + k * 0.28, 0.26)
+        place(sfx, whoosh(0.7), F("lying", 0.2), 0.3); place(sfx, thump(), F("lighter", 0.5) + 0.1, 0.4)
+        for k in range(4): place(sfx, beat_, S(I["threat"]) + k * 0.7, 0.3)
+        quiets += [(S(I["threat"]) - 0.1, E(I["threat"])), (S(I["hands"]) - 0.1, E(I["hands"]))]
+elif name in ("lift", "auction", "party"):  # cues mirror video/src/nk/<name>.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    W = lambda k, i: L[I[k]]["at"][i]  # when word i is said (tts/wordtimes.py)
+    beat_, buzz = es("heart/beat"), es("phone/vibrate")
+    place(sfx, impact(), 0.0, 0.3)
+    if name == "lift":
+        place(sfx, hum(E(I["crazy"])), 0.0, 0.05)  # the shaft
+        place(sfx, thump(), S(I["fact"]) + 0.05, 0.5)  # the bag lands on the scale
+        for k in range(7): place(sfx, thump(), S(I["out"]) + k * 0.42, 0.22)  # rungs
+        place(sfx, whoosh(1.0), W("holds", 5) + 0.2, 0.22)  # the slip
+        for k in range(5): place(sfx, beat_, S(I["help"]) + k * 0.6, 0.32)
+        place(sfx, whoosh(2.2), W("so", 6), 0.16)  # money down the shaft
+        place(sfx, impact(), S(I["rain"]) + 0.15, 0.35)  # she has you
+        quiets = [(S(I["prob"]) - 0.1, E(I["igo"])), (W("holds", 5), E(I["help"]))]
+    elif name == "auction":
+        for k in ("all", "five", "six", "eight", "nine"): place(sfx, swoosh(), S(I[k]) - 0.1, 0.22)  # paddles go up
+        place(sfx, impact(), W("five", 6), 0.2)  # the crusher
+        for k in range(9): place(sfx, thump(), W("wash", 10) + 0.2 + k * 0.16, 0.12)  # notes into the jar
+        place(sfx, knock() * 0.5, S(I["sold"]) + 0.08, 0.7); place(sfx, impact(), S(I["sold"]) + 0.1, 0.35)  # the gavel
+        place(sfx, whoosh(1.8), S(I["house"]) - 0.1, 0.08)  # the car rolls in
+        place(sfx, thump(), W("house", 9) + 0.3, 0.3)  # the key lands
+        for k in range(5): place(sfx, beat_, S(I["note"]) + k * 0.8, 0.28)
+        place(sfx, whoosh(3.0), S(I["end"]) - 0.2, 0.06)  # the road
+        quiets = [(S(I["took"]) - 0.1, E(I["took"])), (S(I["back"]) - 0.1, E(I["note"]))]
+    else:
+        for k in range(4): place(sfx, knock() * 0.5, S(I["three"]) + k * 0.5, 0.14)  # the clock
+        place(sfx, buzz, S(I["msg"]) + 0.3, 0.3); place(sfx, buzz, F("msg", 0.6), 0.25)
+        for k in range(8): place(sfx, thump(), W("views", 3) + k * 0.2, 0.16)  # viewers pour in
+        place(sfx, whoosh(3.2), W("lights", 1), 0.07); place(sfx, whoosh(2.4), S(I["bus"]) - 0.1, 0.1)  # cars, then the bus
+        place(sfx, impact(), S(I["band"]) - 0.1, 0.25)
+        place(sfx, thump(), W("cancel", 6), 0.6)  # the door
+        quiets = [(S(I["candle"]) - 0.1, E(I["dont"])), (W("cancel", 5), E(I["invited"]))]
 elif name == "kidney2":  # cues mirror video/src/kd/Film2.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
@@ -928,16 +1024,25 @@ if "--stem" in sys.argv:  # the effects alone, for the long cut (video/src/gl) t
     sf.write(pub / "sfx.wav", sfx, SR)
 sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
 BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [164.81, 196.0, 246.94]]),  # Am F Dm Em
-        "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
-        "kidney1yt": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
-        "kidney2": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "song1": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
-        "twinkd": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
-        "songkd": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
         "medal1": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "twin1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "clock1": (100, [[130.81, 155.56, 196.0], [103.83, 130.81, 155.56], [116.54, 138.59, 174.61], [98.0, 123.47, 146.83]]),  # Cm Ab Bbm G
-        "deal1": (108, [[220.0, 261.63, 329.63], [146.83, 174.61, 220.0], [196.0, 246.94, 293.66], [130.81, 164.81, 196.0]])}  # Am Dm G C
+        "deal1": (108, [[220.0, 261.63, 329.63], [146.83, 174.61, 220.0], [196.0, 246.94, 293.66], [130.81, 164.81, 196.0]]),  # Am Dm G C
+        "kidney1yt": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
+        "kidney2": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
+        "twinkd": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
+        "songkd": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
+        "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),
+        "texts1": (112, [[174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [220.0, 261.63, 329.63]]),  # F G Em Am; kidney1 = Em C G D: each version its own bed
+        "dog1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
+        "scholar1": (100, [[130.81, 164.81, 196.0], [110.0, 130.81, 164.81], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]]),  # C Am F G
+        "fire1": (122, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
+        "quiz1": (126, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
+        "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),
+        "lift": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
+        "auction": (104, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
+        "party": (116, [[130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]])}  # C Am F G; letters = F C Dm Bb: each version its own bed
 music = beat(n, *BEDS.get(name, ()))
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)

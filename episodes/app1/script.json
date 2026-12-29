@@ -1,0 +1,25 @@
+{
+ "title": "The Rich Kid Stole My App (Part 1)",
+ "pace": {"gap": 0.12, "scene_gap": 0.22},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "AVA": "lily", "CHASE": "rich3", "INVESTOR": "older"},
+ "facts": [
+  {"fact": "Testing length/story after locker1 (23 s, 218 views): 40-50 s, 15 lines, 3 escalations (theft, the $1M offer to the thief, the proof) and a planted payoff (the secret button), then a twist; vote A punishes the villain (ghost heart1 lesson 2026-12-27).", "source": "youtube/lessons.md 2026-12-26/27"}
+ ],
+ "lines": [
+  {"scene": "hook", "who": "CHASE", "text": "Thanks for the app, broke boy.", "hit": true},
+  {"scene": "hook", "who": "NARRATOR", "text": "6 months of work. And one secret button only you know about.", "say": "Six months of work. And one secret button only you know about."},
+  {"scene": "pitch", "who": "NARRATOR", "text": "That night, an investor offers 1 million dollars for it. To Chase.", "say": "That night, an investor offers one million dollars for it. To Chase.", "hit": true},
+  {"scene": "pitch", "who": "CHASE", "text": "I built it all by myself."},
+  {"scene": "pitch", "who": "AVA", "text": "Wait... isn't that your app?"},
+  {"scene": "pitch", "who": "YOU", "text": "That's my app! He stole it!"},
+  {"scene": "pitch", "who": "CHASE", "text": "Prove it, broke boy."},
+  {"scene": "proof", "who": "NARRATOR", "text": "So you grab the remote and press the secret button."},
+  {"scene": "proof", "who": "NARRATOR", "text": "Your face fills the giant screen. Made by you.", "hit": true},
+  {"scene": "proof", "who": "INVESTOR", "text": "The million goes to the kid who built it."},
+  {"scene": "proof", "who": "AVA", "text": "You're actually a genius."},
+  {"scene": "twist", "who": "NARRATOR", "text": "Then Chase holds up one piece of paper."},
+  {"scene": "twist", "who": "CHASE", "text": "I put the company in my name this morning. It's mine.", "hit": true},
+  {"scene": "twist", "who": "INVESTOR", "text": "Then my deal is with Chase."},
+  {"scene": "end", "who": "NARRATOR", "text": "Sue him, or build a better one? You decide."}
+ ]
+}

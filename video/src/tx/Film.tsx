@@ -4,7 +4,7 @@ import React from "react";
 import { AbsoluteFill, Audio, getInputProps, staticFile, useCurrentFrame } from "remotion";
 import tl from "../../public/texts1/timeline.json";
 import lips from "../../public/texts1/lips.json";
-import { Stage, Plane, Cam, NIGHT, camMove, clamp, ease, lerp } from "../hq/core";
+import { Stage, Plane, Cam, NIGHT, camMove, clamp, ease, lerp, lipAt } from "../hq/core";
 import { Actor, TouchHand } from "../hq/body";
 import { Bedroom } from "../hq/home";
 import * as FX from "../hq/fx";
@@ -17,7 +17,7 @@ const s = (id: string) => li(id).start, e = (id: string) => li(id).end, f = (id:
 const pre = (id: string) => { const i = L.indexOf(li(id)); return i ? (L[i - 1].end + L[i].start) / 2 : 0; };
 const say = (t: number, who: string) => {
   const on = L.some((l) => l.who === who && t >= l.start && t <= l.end), k = Math.round(t * 30);
-  return on ? { talk: true, lip: lips.shape[k] ? { o: Number(lips.open[k]) / 9, v: lips.shape[k] } : undefined } : { talk: false };
+  return on ? { talk: true, lip: lipAt(lips, k) } : { talk: false };
 };
 const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
 export const duration = e("vote") + 0.55;
@@ -52,7 +52,6 @@ const Crush: React.FC<P> = ({ t, a, b }) => { const w = ease(t, a - 0.6, CR - 0.
   </Stage>
   <FX.Grade mood="golden" o={0.6} />
   <FX.NameTag t={t} at={a + 0.12} until={CR - 0.1} text="NORA" x={540} y={400} c={PINK} />
-  <FX.Slam t={t} at={f("crush", 0.72)} until={b - 0.5} text="CRUSH" c={PINK} y={350} />
 </>; };
 const Insult: React.FC<P> = ({ t, a, b }) => { const c = f("insult", 0.55); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 890, 1.15, 1), C(560, 870, 1.24, 0)], [c, face(850, 610, 1.85, -3), face(850, 610, 2.1, -4)]]), [c])}>
@@ -187,8 +186,7 @@ export const Film: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#0B0918" }}>
       <Shot t={t} a={LIST[k][0]} b={b} />
-      {t > TAP - 0.05 && t < pre("getsme") && <FX.Hud t={t} amount={t >= TAP ? paid : 0} label="WHAT COLE PAID ME" paidAt={TAP} />}
-      <FX.PartBadge t={t} text="PART 1" at={pre("crush") + 0.1} until={CR - 0.2} y={170} />
+      {((t > TAP - 0.05 && t < pre("melts")) || (t > pre("money") && t < M1)) && <FX.Hud t={t} amount={t >= TAP ? paid : 0} label="WHAT COLE PAID ME" paidAt={TAP} />}
       {t < e("offer") && <FX.HookTitle t={t} l1="HE PAYS ME $50 A TEXT" l2="TO STEAL MY CRUSH" until={O1 - 0.12} y={300} />}
       <FX.Captions t={t} lines={L.filter((l) => l.id !== "text1")} colors={COLORS} />
       {CUTS.map(([id, kind]) => <FX.Transition key={id} t={t} at={pre(id)} kind={kind} c={kind === "flash" ? "#FFE7B0" : undefined} />)}

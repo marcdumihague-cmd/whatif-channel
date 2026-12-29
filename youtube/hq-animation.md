@@ -12,6 +12,10 @@ picture. Two new looks came out of it. Both are vertical (1080x1920, 30 fps), pu
 | **HQ film** | `video/src/hq/` | `episodes/hearthq` (55.6 s, 16 shots) | animated film: inked outlines, 3-tone shading, rim light, deep detailed sets, acted faces and hands |
 | **Comic page** | `video/src/kd/` (built on the HQ cast and sets) | `episodes/kidney1` (42.6 s, 12 pages) | black-and-white comic panels that fly onto a page; red is the main colour |
 
+**The comic page with colours that mean something** (`video/src/gk/`, 2026-12-28, user free rein until 2027-01-03; no numbers yet):
+`episodes/twinkd` (white page, BLUE = you, RED = your twin, the only way to tell the same face apart) and `episodes/songkd` (black page, white
+frames, GOLD = the song). How: section "The comic page".
+
 **More examples:** `episodes/letters` (lockedin, `video/src/lt/`): the film style with a new cast and six new sets, made by one session alone.
 
 **User verdict (2026-12-27): the HQ film look is "too glossy, too dry, very much a drawing... a lot going on, hard to keep track of".
@@ -32,6 +36,25 @@ hearthq) 2.8% and 4.0%. The glossy film look did worst so far; the comic page di
 3. Background blurred and pale; the person is the only sharp, saturated thing.
 4. One hand gesture per sentence, one slow camera push per shot. No shake or speed lines except on the biggest hit.
 5. Skin and clothes matte: no white shine marks, rim light, glossy lettering or black outlines.
+
+## The simple kit: one set of characters, five looks (`video/src/sf/`, 2026-12-27)
+Made after the "too glossy, too busy" feedback. Same bodies, mouths and poses; `look` changes how everything is painted. Not proven on
+views yet: the five films are trials waiting for approval.
+
+| `look.kind` | What it looks like | Film |
+|---|---|---|
+| `soft` | matte round people, blurred warm sets | `song.tsx` |
+| `ink` | black and white, thin line, ONE colour (`spot`) that only touches what matters | `medal.tsx` (orange = fire, burns, medal) |
+| `print` | flat shapes, no outline, one bold background; give each person their own `spot` with `LookCtx.Provider` | `twin.tsx` |
+| `night` | dark figures with light eyes on one strong colour; background colour = mood | `clock.tsx` |
+| `paper` | cream cut edges + shadows; bodies move 12 steps a second, mouths stay smooth (`mt`) | `deal.tsx` |
+
+A film is one file: `registerRoot(makeFilm({ id, ep, tl, look, title, vote, shots }))` (`film.tsx`). Every shot starts on a word: `s("line id")`
+or `f("line id", 0.6)`, so it survives a new voice take. Render: `scripts/render-hq.sh <episode> src/sf/<film>.tsx <Id>`.
+- Build before the voices exist: `scripts/estimate-timeline.py <name>` + stand-in lips, check 18 stills, then swap in the real voice.
+- Mistakes already made: things held in both hands get covered by the arms (hands at the outer edges, number in the middle); red clock on a red
+  background can't be read (white number, red glow); twins need the SAME hair or the premise is lost; props under y 1400 sit behind the caption.
+- **A render and a voice job together run out of memory** (voice model 8 GB + 4 render parts): run one at a time.
 
 ## Lip-sync: `tts/visemes.py` (required)
 
@@ -115,9 +138,27 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 - Layers: `<Plane d={0.6}>` is farther away, `d={1}` is where actors stand, `d={1.3}` is foreground.
 
 ### The comic page (`kd/Film.tsx`)
+**Ghost's house style again (user, 2026-12-28)**, because kidney1 (black and white, red the only colour, split-screen panels) passed 433,000 views.
+**On-screen text is a powerful tool: use it, and use it well (user, 2026-12-28, replaces "fewer texts").** The aim is NOT as little text as possible.
+The problem was one video (kidney1), where the texts were so many, so big and so central that they overpowered everything else. No fixed maximum:
+- every text has a job: land the joke or the shock, show money or a deadline, say who someone is, make a moment readable without sound;
+- it supports the picture: never over a face or the action the shot is about, and never several big texts fighting at once;
+- the biggest size is for the few biggest moments; if every moment gets a slam, none of them hits;
+- don't just repeat the caption, unless the word itself is the punch.
+Check on the stills: what does the eye go to first? If it's the text when it should be the face or the action, make it smaller, move it or drop it.
+If a big moment falls flat, a text may be what's missing.
+Example of a page where the balance was fixed: `kd/Film2.tsx`.
 
 - `Panel` = one frame of the page holding a whole HQ scene, turned grey with contrast + dots. `color` keeps its colours (for the red things).
   `full={time}` = the panel owns the whole screen until then, then shrinks as the next one lands. **Always use it**: half-empty pages looked unfinished.
+- **New comic film in about an hour: start from `gk/page.tsx`.** `film({ep, pages, title, ...})` is the whole shell (sound, page, shake, title, captions),
+  `timing(tl, lips)` gives the line helpers, `Shot` = a grey set + people, `Phone`, `Small` (small splatter word), `Who`.
+- **Keep one colour of a person:** `<Who ink="kBlue">` / `"kRed"` turns them grey except that hue. Props drawn straight into a `Shot` keep their colour
+  (the gold guitar). Give the colour ONE meaning and use it for that only.
+- **Black page:** wrap the film in `<Paper.Provider>` (songkd) and pass `night`. In twinkd the page only goes black for the dark lift.
+- Silent reaction panel (540 px high): zoom 1.2-1.3 and move the camera so the eyes sit in the top third; the caption covers the middle.
+- New person in 5 lines: copy a cast entry, and point `HAIR` in `hq/head.tsx` at whose hairstyle they borrow (own colour).
+- Who is on the phone matters: a stolen song's video shows the THIEF playing, only the hidden clip shows you.
 - `Tag` = label, `Focus` = manga speed lines, `Belly`, `Truck`, `Lot`, `Form` = drawings made for that story.
 - Red only for what matters: the scar, the lie, the money, the blood.
 
@@ -142,6 +183,57 @@ a crowd) with `Bench`, `Chat` (a phone full screen: bubbles, a message typing it
 
 **Order that worked** (idea to finished stills in under an hour): script with an `id` per line -> start the voices in the background -> cast
 sheet -> sets on one test sheet -> all shots in one go -> stills every 0.8 s -> one list of fixes -> only the changed stills again.
+
+## One rig, four looks (`video/src/rig/kit.tsx`, 2026-12-27, misterwhatif: `dog1`, `scholar1`, `fire1`, `quiz1`)
+
+One character rig that draws the same person in four ways. Wrap the film in `<LookCtx.Provider value="paper" | "soft" | "ink" | "toon">`:
+
+| Look | What it does | Used in |
+|---|---|---|
+| `paper` | cut-out layers: cream edge and hard shadow on every shape; figures move at 15 fps (`Paper12`) like stop motion | `video/src/nd/` (dog1) |
+| `soft` | the soft kit's matte volumes, blurred rooms, light captions | `video/src/gs/` (scholar1) |
+| `ink` | black outline, 6 greys, halftone dots; only the four `FIRE` colours stay | `video/src/fr/` (fire1) |
+| `toon` | TV cartoon: thick plum outline, flat bright colour, one hard shadow, dark caption plate | `video/src/qz/` (quiz1) |
+
+- **New character = one line** in `CAST` (skin, hair colour, eye colour, jaw, one of 16 `style` haircuts, glasses, lashes) and one in `FIT` (clothes: rain
+  coat, polo, suit, tee, apron, sweater, hoodie, puffer, blazer). Cast there now is misterwhatif's: add your own names, don't borrow.
+- **`Person`**: neck at (x, y); `L`/`R` hands are `[x, y, turn, "fist" | "open" | "point" | "thumb"]` or a list of `[time, hand]`; `hold` draws behind the arms,
+  `over` in front (a dog, a tray, a letter); `legs="run"`, `soot`, `burn`, `bounce`, `mood` (15 faces, can change mid-shot).
+- **Text**: `Title` (2 lines, readable on frame 1; captions wait until it leaves), `Captions`, `Tag` (a name, once per person), `Vote` (two cards + the follow line under them).
+- Look for a new story: make the sets with `Vol` and `rr`/`el`, about 15 lines each, and every look draws them right.
+- **A new look costs about ten lines** in the kit (`Vol`, `limb`, the head line colour, the four text boxes) and the whole film follows: quiz1 went from idea to
+  finished stills while its voices were recording. Reach for a new look before a new kit.
+- A long white or grey bob reads as a hood on a flat outline look: give older women a bun.
+- Anything with a name on it (desk, sign, badge) sits below 1590 px or above 1450 px, or the caption covers it.
+- `nd/dog.tsx` has a dog (sitting, held, running; happy, growling, sad, alert).
+
+## Three looks, one film file (`video/src/nk/`, 2026-12-28, lockedin: `lift`, `auction`, `party`)
+
+lockedin's own kit and cast. Not proven on views yet.
+
+| `look` | What it looks like | Film |
+|---|---|---|
+| `noir` | flat navy night, no outline, one warm lamp colour, half of every face in shadow | `lift.tsx` |
+| `paper` | cut paper in daylight: cream, red, green, soft drop shadows, caption on a paper strip | `auction.tsx` |
+| `soft` | round matte pastel volumes, blurred rooms | `party.tsx` |
+
+- `film.tsx` holds everything the films share: `registerRoot(film(id, episode, look, timeline, beats, [title 1, title 2], titleEnd))`. A **beat** is
+  `[start, (t, a, b) => <Shot ...>]`; starts come from the words (`s("id")`, `f("id", 0.6)`, `pre("id")` = middle of the gap before the line), so a new
+  voice take never breaks a cut. It throws if two beats are in the wrong order.
+- **Captions and cuts on the real words: `tts/wordtimes.py <name>`** (last step of `scripts/voice-chain.sh`) stores when every word is really said (`at` in
+  `timeline.json`). Timed by letters, captions were up to 0.6 s off (digits, pauses). In `nk`, `w("id", 5)` = the moment word 5 is said: use it for cuts,
+  gestures and sound cues instead of guessing `f("id", 0.6)`.
+  Since 2026-12-27 (late) the shared `captionGroups` in `hq/fx.tsx` uses `at` by itself: no film needs its own mapping, just run `wordtimes.py` and re-render.
+  It also corrects Whisper, which often starts the first word after a pause inside the pause (up to 0.8 s early): the voice's own loudness decides.
+  gestures and sound cues instead of guessing `f("id", 0.6)`.(`sf/film.tsx` has it too since 2026-12-28; it changes captions only, so check cuts made with `f()` against the printed word times).
+- The payoff picture needs at least ~0.8 s: start it on the word ("It's cancelled" = the door), never in the gap after the line.
+- `Shot` moves the camera from `from=[x, y, zoom]` to `to`, blurs `back` and keeps the children sharp. `Person` neck at (x, y); hands
+  `[x, y, turn, "fist" | "open" | "point" | "hold"]` relative to the neck; hands hanging down = `[±186, 578]` (less than that bends the elbows out).
+- One film = about 30 beats. All three were written in one sitting on an estimated timeline while the voices recorded, then checked at 12-20 stills.
+- Rendering 50 s takes about 2 minutes when nothing else runs.
+- Mistakes already made: a hand drawn without its forearm looks cut off; a paddle or sign beside a face covers it (hold it at x ±262); a
+  listener in `shock` has an open mouth and looks like the speaker (use `sad` or `worry` while somebody else talks); a car interior needs a seat and a dashboard or
+  it reads as a floating frame; people in a car must be clipped at the door; windows must be dark once the story says it's night.
 
 ## Commands
 
@@ -191,6 +283,12 @@ Agents only when the user asks for them.
   than `from` deletes), or land the next bubble sooner.
 - A badge on an open jacket has a narrow visible strip: the sleeve hides one side, the shirt opening the other. Check it in a close-up.
 - Captions: the spoken word grows, but never by more than the gap beside it (fixed in `Captions`: "her everything" ran together).
+- `VoteCards`: the text now stays inside the card (it was centred 26 px too far right, so long options touched the edge).
+- This machine has 4 cores: `--concurrency` above 4 makes the render fail at once. A YouTube ending: read `getInputProps().yt` in the Film,
+  render only the last chunk again with `--props='{"yt":true}'` and join it with the other three (~1.5 min).
+- **Calming a finished HQ film down took ~20 min** (texts1): `blur={5}` on every set plane behind the actors, no slammed word where the
+  caption already says it, one label at a time, the counter only while money moves. `Plane` hides the dark blur edge itself now.
+- Before calling a film finished, `git fetch` and re-read this guide: the lip-sync fix and the user's verdict landed while texts1 rendered.
 - Rows of a crowd: draw the back row first, or each row hides the one in front.
 - Captions are about 500 px wide in the middle of a panel: in a small panel, put a single face to one SIDE (aim the camera ~170 px past the
   person) or the caption covers the expression that sells the joke.
@@ -199,12 +297,25 @@ Agents only when the user asks for them.
 - Changed one shot? Re-render only the chunk that holds it (`--frames=`) and join again: about 1-2 min instead of 5.
 - Speed: no feTurbulence, feMorphology or large SVG filters, and blur on at most 2 layers per set.
 
+- **Rendering while voices are being made ran out of memory** and killed both voice jobs. One at a time, or render single chunks with `--concurrency 2`.
+- **Bars, posts and gates cross faces.** Leave a gap wider than the face (300 between bars for a face of 250) and put the hands on the bars, on top.
+- **Someone falling: check that the face is still in the picture.** Turning a body around the feet throws the head out of the frame.
+- **A held pet or box hides the mouth** if it sits at the chest: put its neck 200 or more below the person's neck.
+- **Angry or sad eyebrows are easy to swap.** Angry = inner ends down; sad = inner ends up. Look at one still of each.
+- **A slow push-in crops anything near the edge** (a clock, a poster). Check the last frame of the shot, not only the first.
+
 ## What changed
 
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
 - 2026-12-27 (misterwhatif, `texts1`): own cast, how to add a cast in ~10 min, new sets (school, bedroom, stadium, phone chat), framing rules
   for titles, slams and the money counter, frozen-phone fix, caption gap fix.
-- 2026-12-27 (lockedin, `letters`): own cast incl. a dress, six sets, `lipAt()` mouth fix (texts1 still has the bug; hearthq and kidney1 fixed in code),
+- 2026-12-27 (lockedin, `letters`): own cast incl. a dress, six sets, `lipAt()` mouth fix (texts1, hearthq and kidney1 fixed too),
   `max_pause`. eyes reads 45 cuts/min on this style because transitions, impact frames and cards count as cuts; aim for longer shots next time.
 - Person ids are shared by all channels: prefix yours if the name is taken (`LNORA`), and pull before adding a cast.
 - 2026-12-27 (evening): user feedback on the look; soft style, "Easy to follow" rules, real lip-sync, first numbers.
+- 2026-12-27 (misterwhatif, evening): texts1 re-synced (mouth score 0.15 -> 0.64) and calmed down after the user's verdict; blur edge fix.
+- 2026-12-27 (misterwhatif, night): one rig with three looks (`video/src/rig/`), six new mistakes to skip.
+- 2026-12-28 (lockedin, `lift`, `auction`, `party`): own kit `nk` with three looks and a shared film shell; its mistakes are in that section.
+- 2026-12-27 (misterwhatif, late night): fourth look `toon`, what a new look costs, two more mistakes (hood hair, captions over name plates).
+- 2026-12-27 (misterwhatif, late night): real word times for every film through the shared caption function; pause fix in `wordtimes.py`.
+- 2026-12-28 (ghost, `twinkd`, `songkd`): comic page with 1-2 meaning colours, black page, shared shell `gk/page.tsx`, borrowed hairstyles.

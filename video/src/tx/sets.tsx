@@ -46,7 +46,7 @@ export const School: React.FC<SetProps & { banner?: boolean }> = ({ t, behind, c
   }
   const E = (x: number, y: number) => p3(x, y, Z1), end = [E(-WX, CY), E(WX, FY)], ew = end[1][0] - end[0][0], eh = end[1][1] - end[0][1];
   return <>
-    <Plane d={0.62}>
+    <Plane d={0.62} blur={5}>
       <defs><G id="sc-ceil" s={[[0, "#8C93B8"], [1, "#FFE9C2"]]} /><G id="sc-floor" s={[[0, "#FFD79A"], [0.25, "#D9A371"], [1, "#8A5C58"]]} /><G id="sc-wl" x2={1} y2={0} s={[[0, "#D8C3B4"], [1, "#FFE8BE"]]} /><G id="sc-wr" x2={1} y2={0} s={[[0, "#FFE8BE"], [1, "#B99FA6"]]} /><G id="sc-shine" s={[[0, "#FFFBE0", 0.95], [0.5, "#FFE3A0", 0.35], [1, "#FFD080", 0]]} /><R id="sc-glow" c="#FFF3C8" o={0.95} /></defs>
       <rect x={-700} y={-300} width={2500} height={2600} fill="#7A5360" />{out}
       {/* the end of the hall: glass doors full of light, two students walking away */}
@@ -55,7 +55,7 @@ export const School: React.FC<SetProps & { banner?: boolean }> = ({ t, behind, c
       <circle cx={540} cy={800} r={330} fill="url(#sc-glow)" />
       {[[470, 1.02, 0], [618, 0.9, 2]].map(([x, s, o], i) => <g key={i} transform={`translate(${x + Math.sin(t * 0.5 + i) * 6} ${970 + Math.abs(Math.sin(t * 5 + o)) * -4}) scale(${s})`} fill="#7D5A6A"><circle cy={-128} r={15} /><path d="M-17 -108Q0 -118 17 -108L15 -52H-15Z" /><path d={`M-10 -56L${-8 + Math.sin(t * 5 + o) * 9} 0M10 -56L${8 - Math.sin(t * 5 + o) * 9} 0`} stroke="#7D5A6A" strokeWidth={11} strokeLinecap="round" /></g>)}
     </Plane>
-    <Plane d={0.74}>{banner && <>
+    <Plane d={0.74} blur={5}>{banner && <>
       {/* paper banner on two strings */}
       <g transform={`rotate(${noise(t * 0.5, 4) * 0.8} 540 100)`}><path d="M190 -200L214 214M890 -200L866 214" stroke={INK} strokeWidth={5} /><path d="M180 214Q540 268 900 214L894 396Q540 452 186 396Z" fill="#FFF6E0" stroke={INK} strokeWidth={8} strokeLinejoin="round" /><path d="M184 366Q540 420 896 366L894 396Q540 452 186 396Z" fill="#F0708F" />
         <path id="sc-arc" d="M200 336Q540 390 880 336" fill="none" /><text fontFamily={font} fontWeight={900} fontSize={76} fill="#1E5BB8" textAnchor="middle"><textPath href="#sc-arc" startOffset="50%">BIG GAME FRIDAY</textPath></text></g></>}
@@ -70,7 +70,7 @@ export const School: React.FC<SetProps & { banner?: boolean }> = ({ t, behind, c
 export const HER_LIGHT: Light = { side: 1, key: "#FFC7A6", rim: "#FFB3D9", amb: "#5A3A86", dim: 0.05 };
 const BOOKS = ["#F0708F", "#FFD25A", "#5CC8C0", "#8D7BE8", "#FF9A5C", "#F4EBDD"];
 export const HerRoom: React.FC<SetProps> = ({ t, behind, children }) => <>
-  <Plane d={0.72}>
+  <Plane d={0.72} blur={5}>
     <defs><G id="hr-wall" s={[[0, "#6B3E8E"], [0.55, "#C2609C"], [1, "#E98A98"]]} /><G id="hr-sky" s={[[0, "#2C2A78"], [0.6, "#A24C9E"], [1, "#FF9C86"]]} /><R id="hr-bulb" c="#FFE59A" /><R id="hr-lamp" c="#FFC777" o={0.8} /></defs>
     <rect x={-700} y={-300} width={2500} height={2600} fill="url(#hr-wall)" />{range(20).map((i) => <path key={i} d={`M${-640 + i * 124} -300V1500`} stroke="#FFD3E2" strokeWidth={26} opacity={0.09} />)}
     {/* window */}
@@ -101,11 +101,11 @@ export const FIELD_LIGHT: Light = { side: 1, key: "#FFF0C8", rim: "#CFE2FF", amb
 const Tower: React.FC<{ x: number; t: number; s?: number }> = ({ x, t, s = 1 }) => <g transform={`translate(${x} 1000) scale(${s})`}><path d="M-12 0L-7 -700H7L12 0Z" fill="#3D4478" stroke={INK} strokeWidth={5} /><rect x={-130} y={-850} width={260} height={170} rx={10} fill="#2A2F5C" stroke={INK} strokeWidth={7} />
   {range(8).map((i) => <circle key={i} cx={-90 + (i % 4) * 60} cy={-806 + Math.floor(i / 4) * 80} r={25} fill="#FFFDF0" stroke="#8E9BD0" strokeWidth={5} />)}<circle cy={-766} r={430} fill="url(#fd-glow)" opacity={0.9 + 0.08 * noise(t * 2, x)} /></g>;
 export const Field: React.FC<SetProps & { bench?: React.ReactNode }> = ({ t, behind, children, front, bench }) => <>
-  <Plane d={0.35}>
+  <Plane d={0.35} blur={5}>
     <defs><G id="fd-sky" s={[[0, "#0E1140"], [0.55, "#2A2C82"], [1, "#6B58B8"]]} /><G id="fd-grass" s={[[0, "#2F9A5E"], [0.5, "#1F7A50"], [1, "#0F4A3E"]]} /><G id="fd-beam" s={[[0, "#FFF6D0", 0.5], [1, "#FFF6D0", 0]]} /><R id="fd-glow" c="#FFF6D8" /></defs>
     <rect x={-700} y={-300} width={2500} height={2600} fill="url(#fd-sky)" />{range(60).map((i) => <circle key={i} cx={rnd(i) * 1900 - 400} cy={rnd(i + 80) * 700 - 100} r={1.5 + rnd(i + 3) * 2.6} fill="#FFF" opacity={0.3 + 0.6 * Math.abs(Math.sin(t + i))} />)}
   </Plane>
-  <Plane d={0.55}>
+  <Plane d={0.55} blur={5}>
     <Tower x={110} t={t} s={0.95} /><Tower x={960} t={t} s={0.95} />
     <g>{[[110, 200], [960, 880]].map(([a, b], i) => <path key={i} d={`M${a - 60} 260L${a + 60} 260L${b + 430} 1500H${b - 430}Z`} fill="url(#fd-beam)" opacity={0.5} />)}</g>
     {/* scoreboard */}

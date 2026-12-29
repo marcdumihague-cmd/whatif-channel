@@ -1,0 +1,105 @@
+# Night plan, 2026-12-27 -> 28 (ghost session)
+
+User (asleep): "make 5 completely new and different trial reels to have for tomorrow and look at other videos to get animation style ideas."
+Hourly wake-up: trig_01NPbzQRCefD7wRNT3XGhMS6 (minute 16). **Nothing here is posted until the user approves it.**
+
+## Rules for all 5
+One person per shot, one overlay, calm background, matte (`youtube/hq-animation.md` "Easy to follow"). `tts/visemes.py` + mouth frames checked.
+Ending: A = expose/punish the villain in 2-3 hot words, B = noble/secret path; both lead to more parts. 35-50 s. Every second checked.
+
+## The five
+| # | Name | Story | Look |
+|---|---|---|---|
+| 1 | song1 | best friend stole the song you wrote for your crush, 20,000 people sing it | soft, concert light |
+| 2 | medal1 | you ran into the fire for your crush's little brother; the quarterback took the medal | comic ink, orange the only colour |
+| 3 | twin1 | she fell for you in a dark elevator; your twin says it was him | two-colour print, blue you / orange him |
+| 4 | clock1 | only you see the countdown over people's heads; your crush has 24 hours | night silhouettes, glowing numbers |
+| 5 | deal1 | her mom paid you $50,000 to disappear, and tells her you sold her | cut paper |
+
+## Steps (tick when done)
+- [x] Hourly wake-up, briefs to lockedin (3 standalones) and misterwhatif (3 series), daily task updated
+- [x] Style study of other videos -> `research/style-study-2026-12-27.md`
+- [x] Scripts for medal1, twin1, clock1, deal1 (song1 is voiced)
+- [x] Voices, lips, visemes, mix for all
+- [x] Looks built in `video/src/sf/kit.tsx`
+- [x] song1 finished (video/out/song1.mp4, checked)
+- [x] medal1 finished (video/out/medal1.mp4 + media branch, every half second and mouths checked) | 2 h: 5,341, 3,201, 2.3%, 20.7 s, 40 comments | 3 h: 7,622, 4,495, 2.5%, 22.3 s, 71 comments
+- [x] twin1 finished (video/out/twin1.mp4 + media branch, every half second and mouths checked)
+- [x] clock1 finished (video/out/clock1.mp4 + media branch, every half second and mouths checked)
+- [x] deal1 finished (video/out/deal1.mp4 + media branch, every half second and mouths checked) | 1 h: 1,789 views, reach 628, 4.3%, 16.5 s of 43
+- [x] Learnings to main, 5 files + captions sent to the user
+
+## Needs the user
+- OK to post each of the 5.
+- kidney1: 225,220 views, 4.4% likes/reach, 1,112 comments at 8 h: make Part 2?
+- misterwhatif's fire1 is nearly the same story as medal1: don't let both go out the same days.
+- Never render while voice.py runs (out of memory).
+- **User, 22:45 Spain time:** make all videos, post none yet. Ghost then runs trial reels for ALL 11 (5 ghost, 3 lockedin standalones, 3 misterwhatif Part 1s): best series stays on ghost, second best to misterwhatif, standalone results to lockedin. Files come through the `media` branch. In the morning ask for the OK to start the trials (3-5 a day, ~1 h apart).
+- 23:20 Spain time: all 5 ghost reels done and sent. Hourly wake-up off. Numbers now: kidney1 252,955 views, reach 136,032, 5,782 likes, 1,174 comments; heart1 175,222; heart2b 86,938.
+- Next: the user's OK, then trials (ours + files the other chats push to `media`).
+- misterwhatif's three are in (media branch: dog1 51 s, scholar1 54 s, quiz1 44 s; one frame a second looked at, clean; mouths not checked by me). fire1 = spare, never near medal1.
+- Suggested trial order after the OK, ~1 h apart, looks alternating: day 1 medal1, quiz1, deal1, clock1; day 2 scholar1, twin1, dog1, song1; day 3 lockedin's lift, auction, party.
+- lockedin's three are in too (media branch: lift 51 s, auction 56 s, party 55 s; one frame a second looked at, clean). All 11 exist.
+- 00:10 Spain time: lockedin's tip checked on our five: captions were off the voice (letter counts). Captions now use tts/wordtimes.py; all five re-rendering, then re-check, media branch, send again. The first five files sent are replaced.
+- 00:20 Spain time: the five re-rendered files are checked, on the media branch and sent to the user (these replace the first five). misterwhatif asked to do the same for dog1, scholar1, quiz1. Waiting for the user's OK to start the trials.
+- 00:25 Spain time: misterwhatif fixed wordtimes.py (first word after a pause was up to ~1 s early); our five are rendering once more with it, then check, media branch, send again. misterwhatif is redoing dog1, scholar1, quiz1; don't use the old copies.
+- Final five (corrected word times) checked, on the media branch and sent to the user. Waiting for the OK.
+- 00:35 Spain time: misterwhatif's final dog1, scholar1, quiz1 checked (every half second, clean, captions on the words). lockedin asked to re-measure lift, auction, party with the fixed wordtimes.py.
+- 00:50 Spain time: lockedin's new lift, auction, party checked (timing fixed). auction final; lift and party: white captions hard to read on light things, asked lockedin to put a dark box behind them (day 3, no hurry). 9 of 11 final.
+- 00:55 Spain time: lift and party final (dark caption box). ALL 11 FINAL on the media branch. Only the user's OK is missing.
+
+## Numbers 2026-12-28 06:18 UTC (followers 9,888)
+| Reel | Hours | Views | Reach | Likes/reach | Comments | Shares | Saves | Avg watch |
+|---|---|---|---|---|---|---|---|---|
+| kidney1 | 17 | 364,489 | 202,332 | 4.3% | 1,534 | 922 | 2,250 | 28.3 s |
+| heart1 | 24 | 215,934 | 120,657 | 3.3% | 1,159 | 385 | 780 | 29.1 s |
+| heart2b | 19 | 118,849 | 69,041 | 3.6% | 557 | 266 | 616 | 24.6 s |
+| heart2a | 20 | 24,943 | 15,425 | 2.7% | 91 | 36 | 90 | 25.5 s |
+| hearthq | 17 | 4,062 | 2,707 | 3.1% | 35 | 13 | 36 | 22.3 s |
+| heart2c | 18 | 110 (blocked as a copy) | 72 | - | 2 | 0 | 1 | 11.9 s |
+| school1 | 48 | 4,349 | 2,937 | 1.4% | 30 | 6 | 10 | 22.7 s |
+
+heart1 24 h verdict: views pass by far (216K), likes 3.3% are under the 5% rule. kidney1 vote so far: A 261, B 170. 48 comments answered at 06:30 UTC.
+
+## Trials: the user said yes on 2026-12-28 (08:46 UTC)
+"Yes post the trial reel. And later you can post the kidney video on the Instagram account."
+Post with `scripts/ghost-trial.sh <n> "A = ..." "B = ..."`, in the background (takes 2-3 min; if it is cut off, look at the account before trying again). About 1 h apart, 06:00-22:00 UTC. Tick here.
+- [x] medal1 08:48 UTC (18382458532215087) | 1 h: 2,100 views, reach 1,380, 2.0%, 16.1 s watched of 45 | 2 h: 5,341, 3,201, 2.3%, 20.7 s, 40 comments | 3 h: 7,622, 4,495, 2.5%, 22.3 s, 71 comments
+- [x] quiz1 09:50 UTC (18356711764286192): "A = tell her why I lost 💬" "B = take the blame 🤐" | 1 h: 1,868 views, reach 688, 1.3%, 14.7 s of 44 | 2 h: 2,046, 1,476, 0.7%, 16.7 s
+- [x] deal1 10:55 UTC (17971332584979669): "A = expose her mom 😤" "B = hide the receipt 🎻" | 1 h: 1,789 views, reach 628, 4.3%, 16.5 s of 43
+- [x] clock1 11:58 UTC (17979463251190543): "A = smash his car 🚗💥" "B = get in with her 🫀"
+- [ ] Day 2 (12-29): scholar1 "A = show her my name 📄" "B = sign it in secret 🤐"; twin1 "A = expose his bet 💸" "B = lights off, take her hand 🤝"; dog1 "A = play the video 🎥" "B = protect her brother 🤫"; song1 "A = expose Cole 🎤" "B = show only Mia 💌"
+- [ ] Day 3 (12-30): lift, auction, party (standalones, no option comments)
+- [ ] kidney1 on the profile (later, after today's trials)
+- [ ] kidney1 Part 2: make it; the user sees it before it is posted
+
+## 13:24 UTC, 2026-12-28 (followers 10,188)
+- kidney1 24 h: 407,477 views, reach 226,611, 4.3% likes/reach, 1,788 comments, 1,031 shares, 2,485 saves, 28.5 s watched. Vote (one per person): both 714, A (lift your shirt) 300, B (rip off the bandage) 134. **CORRECTION: earlier notes and chat messages had A and B swapped.** Part 2 does both.
+- medal1 4.6 h: 9,458 / 5,807 / 2.4% / 95 comments / 22.9 s. quiz1 3.6 h: 2,101 / 1,510 / 0.8% / 41 / 16.9 s. deal1 2.5 h: 2,665 / 1,832 / 2.3% / 43 / 20.0 s. clock1 1.4 h: 1,576 / 1,064 / 1.0% / 3 / 13.7 s.
+- kidney1 on the profile: the API can't move a trial; the user has to tap "Share to profile" in the app (never re-upload the same file: playbook F). Check: GET /18186437845446287?fields=is_shared_to_feed
+- 13:40 UTC: 67 comments answered since 13:24. deal1 2.7 h: 2,768 / 1,832 / 2.4% / 53. clock1 1.6 h: 1,600 / 1,189 / 0.9% / 4. kidney2 (Part 2) finished; the user watches it first.
+- 15:00 UTC: 43 comments answered. kidney1 25.6 h: 415,073 / 229,587 / 4.3% / 1,845. medal1 6.2 h: 11,642 / 6,874 / 2.7% / 131 / 23.3 s (still growing). deal1 4 h: 3,153 / 2,146 / 2.5% / 75. quiz1 5.2 h: 2,131. clock1 3 h: 1,617.
+- 16:00 UTC (followers 10,273): 39 comments answered. medal1 7.2 h: 13,440 / 7,936 / 2.9% / 153 / 23.5 s (likes rate rising each hour: 2.4 -> 2.9%). deal1 5.1 h: 3,463 / 2,329 / 2.7% / 88. quiz1 6.2 h: 2,160. clock1 4 h: 1,624 (flat). kidney1 26.6 h: 420,725 / 232,526 / 4.3% / 1,890. kidney1 not on the profile yet; kidney2 waits for the user.
+- User 2026-12-28 evening: go back to the black-and-white split-screen comic style (kidney1), with fewer, smaller texts, not in the middle. Day 2/3 trials are in other looks: HOLD them until the user says post as they are or redraw.
+- 18:00 UTC: 59 comments answered. medal1 9.2 h: 17,833 / 10,607 / 3.0% / 186 / 23.9 s. deal1 7 h: 4,211 / 2,806 / 2.7% / 98 / 21.5 s. quiz1 8.2 h: 2,240. clock1 6 h: 1,639. kidney1 28.6 h: 433,842 / 237,655 / 4.3% / 1,961.
+- 18:08 UTC: kidney1 Part 1 is on the Ghost profile as a new cut with fewer texts (kidney1f, media 17976487932198672, https://www.instagram.com/reel/DhgHAhSAp77/, is_shared_to_feed true), option comments added. kidney2 v2 (fewer texts) sent to the user, waiting for the OK to post.
+- 18:40 UTC: kidney1 profile cut, 32 min: 2,109 views, reach 764, 93 likes, 22 comments, 31 saves (followers first: 12% likes/reach; most comments say both). medal1 9.9 h: 18,502 / 11,017 / 3.0% / 207. 18 comments answered.
+- 19:30 UTC: kidney1 profile cut 1.4 h: 7,256 views, reach 3,109, 270 likes (8.7%), 56 comments, 84 saves, 15.3 s. Trial 30.1 h: 440,235 / 243,616 / 4.3% / 2,010. medal1 10.7 h: 18,934 / 11,441 / 3.0% / 212 / 24.1 s (slowing: ~+430 in the last 50 min). deal1 8.6 h: 4,481 / 2,968 / 2.6% / 108. quiz1 2,261. clock1 1,644. 30 comments answered. No answer yet on kidney2.
+- 19:53 UTC, user screenshots of the kidney1 profile cut (~1.75 h): 8,843 views, 4,515 viewers, 16 s average, 22 follows, 339 likes, 85 comments, 29 reposts, 104 saves; skip 39.4% (lower than usual), share 0.7%, like 6.4%, save 2.0%, repost 0.6%, comment 1.6%. Curve: 50% at ~5 s, ~36% at 11 s, ~30% flat 18-39 s, 23% at 42 s. Mixed audience (many followers had already seen the trial).
+- 21:10 UTC: kidney1 profile cut 3 h: 13,348 views, reach 7,596, 504 likes (6.6%), 109 comments, 39 shares, 184 saves, 16.9 s. Trial 31.8 h: 443,299 / 244,482 / 4.3% / 2,037. medal1 12.4 h: 19,309 / 11,626 / 3.0% / 214 / 24.2 s. deal1 4,617. quiz1 2,287. clock1 1,648. 47 comments answered.
+- 21:40 UTC: misterwhatif trials for 2026-12-29: dog1 checked and passed; scholar1 sent back (0.8 s of silence before the first word), post after the fix. misterwhatif12 has 42 followers.
+
+## 2026-12-29 06:20 UTC (followers 10,753, +480 since 16:00 UTC yesterday)
+(This log was `night-plan-2026-12-27.md` on the ghost branch; renamed because misterwhatif has a file with that name on main.)
+| Reel | Hours | Views | Reach | Likes/reach | Comments | Shares | Saves | Avg watch |
+|---|---|---|---|---|---|---|---|---|
+| kidney1 profile cut | 12.2 | 49,729 | 29,853 | 5.1% | 346 | 238 | 676 | 20.0 s |
+| kidney1 trial | 41 | 449,756 | 250,125 | 4.3% | 2,082 | 1,119 | 2,717 | 28.5 s |
+| medal1 | 21.5 | 20,581 | 12,304 | 3.1% | 220 | 43 | 87 | 24.3 s |
+| deal1 | 19.4 | 5,496 | 3,527 | 2.7% | 128 | 6 | 17 | 22.3 s |
+| quiz1 | 20.5 | 2,346 | 1,641 | 1.0% | 60 | 2 | 1 | 18.4 s |
+| clock1 | 18.4 | 1,654 | 1,265 | 0.9% | 4 | 0 | 1 | 14.1 s |
+
+Votes: kidney1 trial A 337, B 154, "both" 776. medal1 A 83, B 4. deal1 A 34, B 16. quiz1 A 17, B 0. 86 comments answered.
+The same kidney story posted again as a new cut passed BOTH marks in 12 h (5.1% likes, 49.7K views). None of the four other-look trials reaches 5% likes.
+Waiting for the user's yes before posting: twinkd, songkd, dog1, scholar1 (scholar1's silent start is fixed and checked).

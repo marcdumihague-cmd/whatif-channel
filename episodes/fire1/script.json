@@ -1,0 +1,100 @@
+{
+ "title": "I Carried Her Out of the Fire. He Took the Credit (Part 1)",
+ "facts": [],
+ "lines": [
+  {
+   "id": "tv",
+   "scene": "s0",
+   "who": "KYLE",
+   "text": "I just ran into the fire. I didn't even think."
+  },
+  {
+   "id": "lying",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "He's lying. You ran in. You carried your crush out, with your hands burning.",
+   "hit": true
+  },
+  {
+   "id": "wake",
+   "scene": "s0",
+   "who": "YOU",
+   "text": "Ruby! Wake up! Stay with me!"
+  },
+  {
+   "id": "cat",
+   "scene": "s0",
+   "who": "NARRATOR",
+   "text": "Then you went back in for her cat. And when Ruby opened her eyes, Kyle was holding her."
+  },
+  {
+   "id": "me",
+   "scene": "s1",
+   "who": "RUBY",
+   "text": "You saved me?"
+  },
+  {
+   "id": "course",
+   "scene": "s1",
+   "who": "KYLE",
+   "text": "Of course I did."
+  },
+  {
+   "id": "reward",
+   "scene": "s2",
+   "who": "MAYOR",
+   "text": "My daughter is alive because of you. Here's 100,000 dollars."
+  },
+  {
+   "id": "crowd",
+   "scene": "s2",
+   "who": "NARRATOR",
+   "text": "You're in the crowd. Hiding your burns in your pockets."
+  },
+  {
+   "id": "threat",
+   "scene": "s2",
+   "who": "KYLE",
+   "text": "One word, and I'll tell everyone you started it.",
+   "hit": true
+  },
+  {
+   "id": "knows",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "Because Kyle knows how that fire started. And so do you."
+  },
+  {
+   "id": "lighter",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "You found this on her floor. His lighter. With his name on it.",
+   "hit": true
+  },
+  {
+   "id": "hands",
+   "scene": "s4",
+   "who": "RUBY",
+   "text": "Wait. What happened to your hands?"
+  },
+  {
+   "id": "vote",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Show her the lighter? Or hide your burns, and catch him yourself? A or B?"
+  }
+ ],
+ "series": "fire",
+ "part": 1,
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26
+ },
+ "cast": {
+  "KYLE": "rich3",
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "RUBY": "roommate",
+  "MAYOR": "older"
+ }
+}
