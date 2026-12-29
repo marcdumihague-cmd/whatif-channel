@@ -1,0 +1,38 @@
+# Part 1s: one shared waiting list for all 3 channels (user, 2026-12-29)
+
+User: "I want you to control the amount of new series that we are trying ... a system of like a waiting list of part 1s. Whenever something doesn't work, you can just go to
+that part 1, but don't just each have your own waiting list. Use each other's part 1s."
+
+**How it works (Ghost, session 2, runs it)**
+1. **Write the idea here before making it** (one line: story, villain, look, who makes it), so no two chats make the same thing. Session 2 can say stop, wait or swap.
+2. **At most one new Part 1 per channel in the making at a time.** Finished -> `media` branch -> message to session 2 -> trial on Ghost when there is a slot.
+3. **A good Part 1 whose channel is busy with a series that works is not posted: it waits here, ready.** When any channel's series dies, session 2 gives it the best one on
+   the list, whoever made it. The new owner makes its own cut (own cast, look and voices; never the trial file itself).
+4. A failed Part 1 is crossed out with its numbers, so nobody makes it again.
+5. Sessions 1 and 3 may edit their own lines; session 2 decides the order and the owner.
+
+**Trial slots on Ghost: about 6-7 a day.** The user remembers a maximum of 200 trials a month. Two searches (2026-12-29) found no such number and nothing official: guides
+report 5 to 20 a day. 6-7 a day fits both, so we plan with it. More on single days is fine, mostly in the first 10-15 days of a month; count the month below. First Ghost's own (3-4), then the others (1-2 each).
+December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets its own slots at 200 followers.
+
+## Ready or in the making
+| Part 1 | Story in one line | Villain | Look | Made by | Status |
+|---|---|---|---|---|---|
+| hear1 | Everyone thinks you're deaf; you hear him steal your $80,000 | Blake, friend | cut paper, colour | lockedin | checked, trial 12-30 |
+| will1 | Your stepmom throws you out; at midnight the house is yours | Vera, stepmother | navy + gold print, full screen | ghost | in the making, trial 12-30 |
+| jail1 | You did a year in jail for her brother's crash | Dean, her brother | black-and-white comic, orange | ghost | in the making, trial 12-30 |
+| dog1, scholar1 | see their packaging.md | | cut paper / soft | misterwhatif | on trial since 12-29, verdict 12-30 evening |
+
+## Waiting (passed the trial, no channel free yet)
+| Part 1 | Numbers (24 h) | For |
+|---|---|---|
+| medal1 | 21,274 views, 12,741 people reached, 3.1% likes | already used: misterwhatif's fire1 is built on it |
+
+## Didn't work (don't make again)
+| Part 1 | Views at 24 h | Likes per reach |
+|---|---|---|
+| deal1 | 5,883 | 2.8% |
+| quiz1 | 2,371 | 1.0% |
+| clock1 | 1,657 | 0.9% |
+| twinkd | 2,059 (4.6 h) | 1.7% |
+| songkd | 2,843 (2.3 h) | 3.1%, half gone in 5 s |
