@@ -26,6 +26,7 @@ const mk = (m: Tm) => { const { s, e, f, w, say } = m;
   const Recap = (id: string, who: string, liar: number, last: number): React.FC<P> => ({ t, a }) => { void who; const c = w(id, last) - 0.08, d = w(id, liar) - 0.08; return <>
     <Panel t={t} at={a} x={34} y={330} w={490} h={700} r={-1} from={[-1, 0]} full={c} color><Stage cam={drift(t, a, C(540, 870, 1.35), C(540, 850, 1.5))}><Lot t={t}><Plane><g style={GREY}><Dad t={t} x={540} s={0.88} pose="handOnChest" emo="happy" /></g><Bean t={t} x={487} y={1175} s={0.8} /></Plane></Lot></Stage></Panel>
     <Panel t={t} at={c} x={556} y={330} w={490} h={700} r={1} from={[1, 0]}><Bed t={t} a={c} emo="scared" /></Panel>
+    {d - c > 0.9 && <Panel t={t} at={c + 0.1} x={34} y={1060} w={1012} h={680} r={-0.8} from={[0, 1]} color><FlatlineInsert t={t} from={e(id) + 99} /></Panel>}
     <Panel t={t} at={d} x={34} y={1060} w={1012} h={680} r={-0.8} from={[0, 1]}><Hall t={t} a={d} z={[1.35, 1.5]}><Brett t={t} x={540} pose="handsOnHips" /></Hall></Panel>
     <Tag t={t} at={a + 0.15} x={60} y={930} text="YOUR KIDNEY" bg={RED} size={42} />{t > c && <Tag t={t} at={c + 0.1} x={820} y={930} text="YOU" bg="#FFF" c={INK} size={42} />}</>; };
   const Vote: React.FC<P> = ({ t, a }) => { const b = w("vote", id3 ? 7 : 8); return <>
@@ -40,7 +41,7 @@ const mk = (m: Tm) => { const { s, e, f, w, say } = m;
 // ---------- version a ----------
 export const FilmA = (tl: any, lips: any) => { const m = timing(tl, lips), { s, e, w, pre, say } = m, K = mk(m), duration = e("vote") + 0.55;
   const Die: React.FC<P> = ({ t }) => { const c = w("die", 2) - 0.06; return <>
-    <Panel t={t} at={0} x={34} y={330} w={1012} h={840} r={-1} full={c} over={<S><Focus t={t} x={500} y={860} r={780} /></S>}><Room t={t} a={-1} y={700} z={[1.55, 1.95]} r={2}><Brett t={t} x={600} pose="pointAt" face={-0.25} emo="furious" {...say(t, "BRETT")} /></Room></Panel>
+    <Panel t={t} at={0} x={34} y={330} w={1012} h={840} r={-1} full={c} over={<S><Focus t={t} x={500} y={860} r={780} /></S>}><Room t={t} a={-1} y={640} z={[1.5, 1.72]} r={2}><Brett t={t} x={600} pose="pointAt" face={-0.25} emo="furious" {...say(t, "BRETT")} /></Room></Panel>
     <Panel t={t} at={c} x={34} y={1200} w={1012} h={540} r={1} from={[1, 0]}><Bed t={t} a={c} emo="shocked" z={[1.25, 1.35]} y={940} /></Panel><Tag t={t} at={c + 0.1} x={70} y={1640} text="YOU" bg="#FFF" c={INK} size={46} /></>; };
   const Told: React.FC<P> = ({ t, a }) => { const c = w("told", 5) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={800} r={1} full={c}><Bed t={t} a={a} pose="pointAt" emo="furious" z={[1.35, 1.6]} /></Panel>
