@@ -24,7 +24,13 @@
    "id": "crush",
    "scene": "s",
    "who": "NARRATOR",
-   "text": "That's your crush. And she has no idea it's you."
+   "text": "That's your crush. You sit behind her in math."
+  },
+  {
+   "id": "idea",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "And she has no idea it's you."
   },
   {
    "id": "job",
@@ -99,6 +105,12 @@
    "scene": "s",
    "who": "BOSS",
    "text": "My camera saw a hot dog open my safe. Give me the girl's name by sunrise. Or you go to jail."
+  },
+  {
+   "id": "hours",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Jade just saved her house. And you have 6 hours."
   },
   {
    "id": "vote",

@@ -9,3 +9,5 @@
 - Memory loss after a knock on the head is a story device here, not medical advice; the film names no illness.
 - Research: nobody in our repo has it; no keyword volume (no vidIQ credits, user rule).
 - NOT posted. lockedin's own version must be a new cut.
+- Title title.py 98/100, thumbnail words "WHO ARE YOU?".
+- Final: 47.9 s, 31 shots, 38 cuts/min, -14.9 LUFS, music above 3 kHz -51.0 dB. Every half second looked at; every line transcribed right. Mostly one hospital room (wall colour changes, street, photos, close-ups break it up).

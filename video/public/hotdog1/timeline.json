@@ -1,0 +1,331 @@
+{
+ "duration": 46.274,
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Hands up! Give me all the money!",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.711,
+   "at": [
+    0.0,
+    0.2,
+    0.7,
+    0.78,
+    0.92,
+    1.06,
+    1.16
+   ]
+  },
+  {
+   "id": "crush",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "That's your crush. You sit behind her in math.",
+   "start": 1.871,
+   "end": 4.344,
+   "at": [
+    1.87,
+    2.13,
+    2.19,
+    2.87,
+    2.95,
+    3.09,
+    3.33,
+    3.55,
+    3.67
+   ]
+  },
+  {
+   "id": "idea",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "And she has no idea it's you.",
+   "start": 4.504,
+   "end": 6.228,
+   "at": [
+    4.5,
+    4.74,
+    4.88,
+    5.0,
+    5.2,
+    5.52,
+    5.82
+   ]
+  },
+  {
+   "id": "job",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Because you're the hot dog. It's your job.",
+   "start": 6.388,
+   "end": 8.475,
+   "at": [
+    6.39,
+    6.67,
+    6.87,
+    6.95,
+    7.07,
+    7.73,
+    7.85,
+    7.95
+   ]
+  },
+  {
+   "id": "danger",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Don't move! I'm very dangerous!",
+   "start": 8.635,
+   "end": 11.032,
+   "at": [
+    8.63,
+    8.97,
+    9.81,
+    9.99,
+    10.21
+   ]
+  },
+  {
+   "id": "banana",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "It's a banana.",
+   "start": 11.192,
+   "end": 12.233,
+   "at": [
+    11.19,
+    11.55,
+    11.59
+   ]
+  },
+  {
+   "id": "please",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Please. I need 9,000 dollars by midnight. Or we lose our house.",
+   "start": 12.393,
+   "end": 16.497,
+   "at": [
+    12.39,
+    13.23,
+    13.29,
+    13.43,
+    13.72,
+    14.11,
+    14.61,
+    15.43,
+    15.51,
+    15.65,
+    15.83,
+    15.99
+   ]
+  },
+  {
+   "id": "reg",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "There's 40 dollars in the register. But you know the code to the safe.",
+   "start": 16.657,
+   "end": 20.142,
+   "at": [
+    16.66,
+    16.9,
+    16.98,
+    17.26,
+    17.68,
+    17.74,
+    18.42,
+    18.5,
+    18.64,
+    18.82,
+    18.98,
+    19.16,
+    19.4,
+    19.46
+   ]
+  },
+  {
+   "id": "why",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Wait. Why are you helping me?",
+   "start": 20.302,
+   "end": 22.372,
+   "at": [
+    20.3,
+    21.07,
+    21.18,
+    21.32,
+    21.44,
+    21.72
+   ]
+  },
+  {
+   "id": "voice",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You can't answer. She knows your voice.",
+   "start": 22.532,
+   "end": 24.783,
+   "at": [
+    22.53,
+    22.75,
+    23.07,
+    23.73,
+    23.85,
+    23.99,
+    24.19
+   ]
+  },
+  {
+   "id": "kiss",
+   "scene": "s",
+   "who": "JADE",
+   "text": "Thank you, hot dog man.",
+   "start": 24.943,
+   "end": 26.355,
+   "at": [
+    24.94,
+    25.16,
+    25.48,
+    25.54,
+    25.74
+   ]
+  },
+  {
+   "id": "best",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "She kisses the hot dog. Best night of your life.",
+   "hit": true,
+   "start": 26.515,
+   "end": 28.974,
+   "at": [
+    26.52,
+    26.86,
+    27.04,
+    27.28,
+    27.41,
+    28.0,
+    28.05,
+    28.3,
+    28.44,
+    28.52
+   ]
+  },
+  {
+   "id": "boss",
+   "scene": "s",
+   "who": "BOSS",
+   "text": "Where are my 9,000 dollars?",
+   "start": 29.134,
+   "end": 30.9,
+   "at": [
+    29.13,
+    29.47,
+    29.61,
+    29.73,
+    30.18
+   ]
+  },
+  {
+   "id": "same",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Your boss. The same woman who's taking Jade's house.",
+   "hit": true,
+   "start": 31.06,
+   "end": 34.005,
+   "at": [
+    31.06,
+    31.34,
+    31.96,
+    32.1,
+    32.28,
+    32.64,
+    32.86,
+    33.1,
+    33.46
+   ]
+  },
+  {
+   "id": "tape",
+   "scene": "s",
+   "who": "BOSS",
+   "text": "My camera saw a hot dog open my safe. Give me the girl's name by sunrise. Or you go to jail.",
+   "start": 34.165,
+   "end": 39.133,
+   "at": [
+    34.16,
+    34.42,
+    34.64,
+    34.92,
+    35.06,
+    35.24,
+    35.46,
+    35.78,
+    36.13,
+    36.52,
+    36.62,
+    36.77,
+    36.88,
+    37.14,
+    37.27,
+    37.45,
+    38.2,
+    38.3,
+    38.45,
+    38.59,
+    38.66
+   ]
+  },
+  {
+   "id": "hours",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Jade just saved her house. And you have 6 hours.",
+   "start": 39.293,
+   "end": 41.99,
+   "at": [
+    39.29,
+    39.57,
+    39.83,
+    40.03,
+    40.17,
+    40.83,
+    40.87,
+    40.97,
+    41.23,
+    41.29
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Tell Jade it was you in the suit? Or steal the tape? A or B?",
+   "start": 42.15,
+   "end": 45.074,
+   "at": [
+    42.15,
+    42.35,
+    42.55,
+    42.69,
+    42.79,
+    42.91,
+    43.01,
+    43.09,
+    43.59,
+    43.63,
+    43.81,
+    43.95,
+    44.35,
+    44.53,
+    44.69
+   ]
+  }
+ ]
+}

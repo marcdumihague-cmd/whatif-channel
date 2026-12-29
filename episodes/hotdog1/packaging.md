@@ -5,6 +5,7 @@
 - **Vote:** A = TELL JADE (she'll turn herself in) / B = STEAL THE TAPE (your boss sleeps next to it). Sunrise leaves time for one.
   - If A wins: Jade walks to the police to save you; the boss offers her a worse deal; who the hot dog is becomes known at school.
   - If B wins: you get the tape and see what else is on it (the boss moving the "taken" money herself); she wakes up; you run in the suit.
-- YouTube title: same, title.py score below. `#shorts #animation #crush`. The YouTube cut needs its own end line, no vote.
+- YouTube title: "My Crush Robbed Me. She Has No Idea Who I Am (Part 1)" (title.py 98/100; the version with "It's Me" scored 80 because it repeats a word of the thumbnail "IT'S A BANANA"). `#shorts #animation #crush`. The YouTube cut needs its own end line, no vote.
 - Research: no animated story of ours or in the repo's notes uses it; no keyword volume (no vidIQ credits, user rule). Likes go with views on 3 accounts: warm + funny on purpose.
 - NOT posted. lockedin's own version must be a new cut.
+- Final: 46.2 s, 28 shots, 35 cuts/min, -14.6 LUFS, music above 3 kHz -50.8 dB. Every half second looked at; every line transcribed right.
