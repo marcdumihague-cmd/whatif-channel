@@ -115,6 +115,9 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 - A blazer over a shirt = `kind: "cardigan"` in a dark colour. `kind: "dress"` (fitted waist, wide skirt) and `outfit="prom"` are new.
 - Check them with a cast sheet before writing any shot: `ENTRY=src/lt/cast.tsx ... node sheet.mjs Cast 0.1,1.1,2.1 <outDir>`.
 - Taken casts: ghost = Ivy, Brett, Mr. Hale; misterwhatif = `NOAH`, `NORA`, `COLE`; lockedin = `MILO`, `LNORA` (its own Nora), `TANNER`.
+- **A new person without drawing one (misterwhatif, 2026-12-29, `video/src/mp/index.tsx`):** give the film its own entry and recolour an existing character
+  there with `Object.assign(CAST.DOCTOR, ...)` / `FIT`. The doctor became a school cleaner: `bare` (no mask) and `cap` colour in the head, `apron` colour in the body
+  (hides the stethoscope), yellow gloves. Other films keep the original doctor because only this entry changes it.
 - `face` below 0 MIRRORS the whole body: the `R` arm lands on the other side of the screen. For a hand on the left of the screen on
   somebody facing left, pose the `L` arm.
 
