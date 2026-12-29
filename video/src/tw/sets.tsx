@@ -235,9 +235,9 @@ export const Counter: React.FC<{ x: number; y: number; w?: number; children?: Re
 );
 
 // ---------- living room / kitchen ----------
-export const LivingRoom: React.FC<SetProps & { tv: React.ReactNode }> = ({ t, children, fg, tv }) => (
+export const LivingRoom: React.FC<SetProps & { tv: React.ReactNode; tvFocus?: boolean }> = ({ t, children, fg, tv, tvFocus }) => (
   <>
-    <Layer d={0.6} blur={1.6}>
+    <Layer d={0.6} blur={tvFocus ? 0 : 1.6}>
       <Grad id="livW" x={-200} y={0} w={2320} h={1000} from="#3B3558" to="#544A78" />
       <rect x={1040} y={210} width={700} height={410} rx={16} fill="#11131E" /><g transform="translate(1060 228)"><clipPath id="tvclip"><rect width={660} height={374} rx={8} /></clipPath><g clipPath="url(#tvclip)">{tv}</g></g>
       <rect x={1340} y={620} width={100} height={60} fill="#11131E" /><rect x={1140} y={676} width={500} height={110} rx={10} fill="#6A4A3A" />

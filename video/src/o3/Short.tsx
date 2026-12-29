@@ -177,7 +177,6 @@ const Strut: React.FC<ShotProps> = ({ t, t1 }) => {
       </VFrame>
       {t < S(6) && <Label t={t} at={S(5) + 0.6} y={1250} text="MONDAY · HIS FIRST DAY AS 'FAMILY'" bg="#FFE14A" />}
       {t >= S(6) && t < S(7) && <BigWord t={t} at={F(6, 0.6)} text="UNTOUCHABLE" c="#FFE14A" top={430} size={120} />}
-      {t >= S(7) && <BigWord t={t} at={S(7) + 1.2} text="HIS OFFICE?" c="#FFFFFF" top={1130} size={120} />}
     </AbsoluteFill>
   );
 };
@@ -240,10 +239,9 @@ const Payoff: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={t < S(13) ? 640 : 700} y={985} s={0.95} look={ELLA} mood={t >= S(14) ? "angry" : "sad"} t={t} p={pose(t >= S(14) && !ellaTurned ? "point" : "holdBoth", { turn: ellaTurned ? -0.5 : 0.4 })} flip={ellaTurned} {...say(t, "ELLA")} seed={3} tear={t >= S(13)} />
           <Person x={dadX} y={985} look={pale(1)} mood={t >= S(14) ? "cry" : "shocked"} t={t} p={dadP} flip={t >= S(13) && t < S(15)} {...say(t, "DAD")} seed={5} sweat tear={t >= S(13)}
             hold={t < S(12) + 0.1 || !taken ? <Badge /> : t >= S(15) ? <Box /> : undefined} />
-          {t < S(13) && <Person x={1330} y={985} look={GUARD} mood="deadpan" t={t} p={pose(taken ? "holdUp" : "reach", { turn: -0.4 })} flip seed={9} hold={taken ? <Badge /> : undefined} />}
+          {t < S(13) && <Person x={1415} y={985} look={GUARD} mood="deadpan" t={t} p={pose(taken ? "holdUp" : "reach", { turn: -0.4 })} flip seed={9} hold={taken ? <Badge /> : undefined} />}
         </Office>
       </VFrame>
-      {t < F(12, 0.55) && taken && <BigWord t={t} at={F(12, 0.34)} text="BADGE" c="#FFFFFF" top={430} size={160} />}
       {t >= F(12, 0.55) && t < S(13) && <BigWord t={t} at={F(12, 0.72)} text="NAME OFF" c="#FF6B6B" top={1330} size={150} />}
       {t >= S(13) && t < S(14) && <BigWord t={t} at={F(13, 0.4)} text="BEGGING" c="#FFE14A" top={430} size={150} />}
       {t >= S(14) && t < S(15) && <BigWord t={t} at={F(14, 0.5)} text="USED" c="#FF6B6B" top={430} size={200} />}
@@ -261,13 +259,12 @@ const Night: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
-        <LivingRoom t={t} tv={<News t={t} talk={say(t, "DAD")} />}>
+        <LivingRoom t={t} tvFocus={t >= S(17) - 0.1} tv={<News t={t} talk={say(t, "DAD")} />}>
           <Couch x={760} y={990} />
           <Person x={760} y={985} look={ME} mood={t >= S(17) ? "shocked" : "happy"} t={t} p={pose(t >= S(17) ? "facepalm" : "sit", { turn: 0.3 })} seed={1} cut={t >= S(17) ? undefined : 900} />
         </LivingRoom>
       </VFrame>
       {t < S(17) && <Label t={t} at={S(16) + 0.5} y={1250} text="THAT NIGHT · THE NEWS" bg="#FF6B6B" />}
-      {t >= S(17) && <BigWord t={t} at={F(17, 0.7)} text="WHERE'S IT FROM?" c="#FFE14A" top={1150} size={110} />}
     </AbsoluteFill>
   );
 };
