@@ -1,6 +1,6 @@
 # The long "I own his company" video: what to upload on YouTube
 
-File: `ownfull.mp4` (16:9). 7 min 12 s. Thumbnail: `thumb-A.png` (`thumb-B.png` and `thumb-C.png` are the spares, or put all 3 in Test & compare on a computer).
+File: `ownfull.mp4` (16:9). 7 min 12 s. Thumbnail: `thumb-A.png`. Spares: `thumb-B.png` (reads fastest when small, so the best second one for Test & compare on a computer) and `thumb-C.png`.
 
 **Title**
 My Crush's Dad Doesn't Know I'm His Boss
