@@ -22,7 +22,7 @@ in the finished film costs a new render. So:
    2 more captions over mouths.) Couldn't check it? Write that; a PASS that isn't true is worse than no video. After a fix, stages 4 and 5 are answered again from the new file.
 4. ★ = a knock-out question. One "no" on a ★ = fix it, no exceptions, no "n/a". A "no" without ★ may stay only with a reason that names what the viewer gains.
 5. Go through it twice: first as the maker, then as **a stranger who is bored, has the sound off and a thumb on the screen**. A check that finds nothing wasn't a check: name the 3 weakest moments every time (stage 7).
-6. After every video with numbers and every video we study, this list changes (last section). Old question proved wrong? Take it out.
+6. Whenever we learn something USEFUL, it goes into this list (last section). Nothing useful learned = nothing added. Old question proved wrong? Take it out.
 
 (U) = the user said it, only the user can change it. (N) = our own numbers. (H) = hint from few people or outside videos: worth asking, not worth a "no".
 
@@ -190,7 +190,7 @@ Grade 1-10 against our best video, with the second where it is weakest. **Under 
 - **Z01 ★** The 3 weakest moments with their seconds, and what was done about each one.
 - **Z02 ★** What got better BECAUSE of this check? (nothing = do stage 5 again)
 - **Z03 ★** The honest question: would I send this to the user as the best we can do right now? Why?
-- **Z05 ★** What did this list miss, or ask for nothing? Change the question now, on `main` (new example, new question, or one less), and name it here. "Nothing" needs a reason. (U: "PLEASE keep improving this checklist... the quality
+- **Z05** Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not, answer `n/a | nothing new this time`: that is a good answer. Never add something just to have added something. (U, 2026-12-30: "when something new is added, it has to be useful and it has to add value")
   of the video depends on it")
 - **Z04** Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one task later.
 
@@ -202,12 +202,17 @@ Grade 1-10 against our best video, with the second where it is weakest. **Under 
 3. Compare the grades above with the numbers. Did we give a 9 to something people left? Then our eye was wrong: write down why, and change the question.
 4. Small numbers are noise: under ~1,000 people reached it's a guess; judge a retention graph from ~500 viewers on.
 
-## Keeping this list good (user rule, 2026-12-30: "I want this checklist to be edited every time a video is analyzed")
-After every video we study and every video of ours with 24 h numbers, in the same hour:
-1. Did a mistake get through? Add the question that would have caught it, with the example.
-2. Did we learn something new from a studied video? Add it as (H); make it (N) when our own videos confirm it (say how many people); delete it when they don't.
-3. Did a question never find anything in 10 videos, or say the same as another one? Merge or delete it. A list nobody reads carefully protects nothing.
-4. New IDs go at the end of their stage; never reuse an old ID. Change it on `main`, add a line below, then go through `youtube/keep-updated.md`.
+## Keeping this list good (user, 2026-12-30; the last message wins)
+**Update it as often as there is something useful, with as much useful new information as possible. Adding something after every video is NOT required.** (U: "I do not want unuseful or damaging information and rules on there added just to have something added.")
+Look for something to learn after every studied video, every result and every mistake. It goes in only if ALL of these are true:
+- **It would change what we do:** it would have prevented a real mistake, or made a real video better. Name that video and second.
+- **It is new:** no question here says it already. An example that makes an old question sharper is worth more than a new question.
+- **It is true as far as we know:** (N) with the number of people and videos, or (H) for a hint. One small test is never a rule.
+- **It does no harm:** it doesn't contradict the user or a bigger test, and it doesn't make good videos all look the same.
+In doubt: write it in `youtube/lessons.md` and wait until it is seen again.
+
+Taking out is just as useful: a hint our own videos disprove, a question that never found anything in 10 videos, two questions that say the same. A list nobody reads carefully protects nothing.
+New IDs go at the end of their stage; never reuse an old ID. Change it on `main`, add a line below, then go through `youtube/keep-updated.md`.
 
 | Date | Chat | Learned from | What changed |
 |---|---|---|---|

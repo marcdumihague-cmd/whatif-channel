@@ -9,7 +9,7 @@ type P = [number, number];
 const TAU = Math.PI * 2, F = 1 / 30;
 const n1 = (v: number) => v.toFixed(1), n3 = (v: number) => v.toFixed(3);
 const twos = (t: number) => Math.floor(t * 15 + 1e-4); // drawings change every 2nd frame, like hand animation
-const useId = () => React.useId().replace(/:/g, "");
+const useId = () => React.useId().replace(/:/g, "") + "_";
 const poly = (p: P[]) => "M" + p.map(([x, y]) => `${n1(x)} ${n1(y)}`).join("L") + "Z";
 const smooth = (p: P[]) => { // closed soft curve through the midpoints
   const m = (a: P, b: P) => `${n1((a[0] + b[0]) / 2)} ${n1((a[1] + b[1]) / 2)}`;

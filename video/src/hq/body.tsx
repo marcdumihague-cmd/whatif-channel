@@ -51,7 +51,7 @@ const folds = (): Folds => ({ sh: "", ink: "" });
 const crease = (f: Folds, a: P, b: P, bend: number, w = 12, ink = 2.2) => { f.sh += wedge(a, b, bend, w * 1.25); if (ink) f.ink += wedge(a, mid(a, b, 0.82), bend * 0.8, ink * 1.5); };
 // One cel: heavy ink behind (heavier away from the light), then rim, shadow, mid and light shapes made by sliding the silhouette toward the light.
 const Cel: React.FC<{ d: string | string[]; c: string; lit: Lit; line?: string; ink?: number; sh?: number; li?: number; rim?: number; f?: Folds; hi?: string; joint?: string; children?: (t: Tone) => React.ReactNode }> = ({ d, c, lit, line, ink = 8, sh = 18, li = 48, rim = 5, f, hi, joint, children }) => {
-  const id = "b" + React.useId().replace(/:/g, ""), T = tones(c, lit.l), D = Array.isArray(d) ? d.join("") : d, mv = (k: number) => `translate(${F(lit.dx * k)} ${F(lit.dy * k)})`;
+  const id = "b" + React.useId().replace(/:/g, "") + "_", T = tones(c, lit.l), D = Array.isArray(d) ? d.join("") : d, mv = (k: number) => `translate(${F(lit.dx * k)} ${F(lit.dy * k)})`;
   return (
     <g>
       <path d={line ?? D} transform={mv(-1.6)} fill="none" stroke={INK} strokeWidth={ink} strokeLinejoin="round" strokeLinecap="round" />
@@ -170,6 +170,13 @@ const BUILD: Record<Who, Build> = {
   SAM: { sw: 122, cw: 106, ww: 98, hw: 102, sp: 366, leg: [246, 224], arm: [190, 178], k: 0.98, nw: 31 },
   COLT: { sw: 142, cw: 122, ww: 106, hw: 108, sp: 394, leg: [274, 250], arm: [206, 190], k: 1.06, nw: 37 },
   MIA: { sw: 106, cw: 92, ww: 80, hw: 90, sp: 336, leg: [240, 216], arm: [176, 164], k: 0.85, nw: 25 },
+  FINN: { sw: 122, cw: 106, ww: 98, hw: 102, sp: 366, leg: [246, 224], arm: [190, 178], k: 0.98, nw: 31 },
+  DEAN: { sw: 142, cw: 122, ww: 106, hw: 108, sp: 394, leg: [274, 250], arm: [206, 190], k: 1.06, nw: 37 },
+  LIA: { sw: 104, cw: 90, ww: 78, hw: 88, sp: 334, leg: [240, 216], arm: [176, 164], k: 0.84, nw: 25 },
+  GWEN: { sw: 112, cw: 98, ww: 90, hw: 98, sp: 346, leg: [244, 220], arm: [182, 170], k: 0.92, nw: 27 },
+  KIT: { sw: 126, cw: 110, ww: 100, hw: 104, sp: 372, leg: [250, 228], arm: [194, 180], k: 1, nw: 32 },
+  VERA: { sw: 112, cw: 98, ww: 90, hw: 98, sp: 346, leg: [244, 220], arm: [182, 170], k: 0.92, nw: 27 },
+  JUNE: { sw: 106, cw: 92, ww: 80, hw: 90, sp: 336, leg: [240, 216], arm: [176, 164], k: 0.85, nw: 25 },
 };
 type Fit = { kind: "dress" | "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string; letter?: string; apron?: string };
 export const FIT: Record<Who, Fit> = {
@@ -191,6 +198,13 @@ export const FIT: Record<Who, Fit> = {
   SAM: { kind: "hoodie", top: "#5B6070", sleeve: "#5B6070", rib: "#474C5A", under: "#5B6070", pants: "#2B2E38", shoe: "#ECECF0", sole: "#FFFFFF" },
   COLT: { kind: "jacket", top: "#22222C", sleeve: "#22222C", rib: "#15151C", under: "#F4F4F8", pants: "#1C1C26", shoe: "#F2F2F6", sole: "#FFFFFF" },
   MIA: { kind: "jacket", top: "#E9E7EE", sleeve: "#E9E7EE", rib: "#C9C6D2", under: "#4A4656", pants: "#4B4F5E", shoe: "#FFFFFF", sole: "#FFFFFF" },
+  FINN: { kind: "hoodie", top: "#FF7A10", sleeve: "#FF7A10", rib: "#D95F05", under: "#FF7A10", pants: "#33353F", shoe: "#F2F2F2", sole: "#FFFFFF" },
+  DEAN: { kind: "varsity", top: "#3A3B45", sleeve: "#F1F1F4", rib: "#24252D", under: "#F4F4F8", pants: "#5A5D6A", shoe: "#F2F2F6", sole: "#FFFFFF", letter: "M-22 -32H2Q26 -30 26 0Q26 31 2 33H-22ZM-8 -18V19H0Q11 17 11 0Q11 -17 0 -18Z" },
+  LIA: { kind: "jacket", top: "#E4E4EA", sleeve: "#E4E4EA", rib: "#C4C4CE", under: "#6A6A78", pants: "#4A4C58", shoe: "#FFFFFF", sole: "#E8E4F0" },
+  GWEN: { kind: "cardigan", top: "#85858F", sleeve: "#85858F", rib: "#6E6E78", under: "#F2F2F6", pants: "#3A3B45", shoe: "#2A2A32", sole: "#1A1A20" },
+  KIT: { kind: "hoodie", top: "#2A3A66", sleeve: "#2A3A66", rib: "#1E2C52", under: "#2A3A66", pants: "#1C2340", shoe: "#D8DEF0", sole: "#FFFFFF" },
+  VERA: { kind: "cardigan", top: "#E8ECF6", sleeve: "#E8ECF6", rib: "#C9D2EA", under: "#232B45", pants: "#232B45", shoe: "#141A2E", sole: "#0E1222" },
+  JUNE: { kind: "jacket", top: "#7F93C4", sleeve: "#7F93C4", rib: "#6478AA", under: "#F2F4FA", pants: "#2B3458", shoe: "#FFFFFF", sole: "#FFFFFF" },
 };
 const PROM: Partial<Record<Who, Fit>> = { REED: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#2F6BFF", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, JACE: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#F0202E", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, ZOE: { kind: "dress", top: "#F4F4F8", sleeve: "#F4F4F8", rib: "#F4F4F8", under: "#F4F4F8", pants: "#F4F4F8", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, LNORA: { kind: "dress", top: "#3F6FE0", sleeve: "#3F6FE0", rib: "#3F6FE0", under: "#3F6FE0", pants: "#3F6FE0", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, TANNER: { ...FIT.TANNER, top: "#8E1F3A", sleeve: "#8E1F3A", rib: "#7A1830", pants: "#1E1B2C" } }; // outfit="prom"
 const CARDI: Fit = { kind: "cardigan", top: "#2F6249", sleeve: "#2F6249", rib: "#25503C", under: "#E9E6F0", pants: "#5D5148", shoe: "#5A3826", sole: "#2E2230" };
@@ -424,7 +438,7 @@ export type ActorProps = { who: Who; t: number; x: number; y?: number; s?: numbe
 // The touching hand (armAround) or arm (hug) alone: same props as the Actor, drawn after the person being touched.
 export const TouchHand: React.FC<ActorProps> = (p) => <Actor {...p} part="touch" />;
 export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face = 0, pose, emo, turn = face, look, lip, talk, light = DAY, tears, seed = who.length * 3 + who.charCodeAt(0), outfit = "default", walk = 0, run = 0, inBed = false, holdR, holdL, shadow = true, part }) => {
-  const id = "s" + React.useId().replace(/:/g, ""), mirror = face < 0 ? -1 : 1, fit = who === "HALE" && outfit === "home" ? CARDI : outfit === "gown" ? FIT.HALE : (outfit === "prom" && PROM[who]) || FIT[who], o: Opt = { who, pose, face, walk, run, seed, bed: inBed, hood: fit.kind === "hoodie" };
+  const id = "s" + React.useId().replace(/:/g, "") + "_", mirror = face < 0 ? -1 : 1, fit = who === "HALE" && outfit === "home" ? CARDI : outfit === "gown" ? FIT.HALE : (outfit === "prom" && PROM[who]) || FIT[who], o: Opt = { who, pose, face, walk, run, seed, bed: inBed, hood: fit.kind === "hoodie" };
   const S = solve(t, o), S1 = solve(t - 0.07, o), S2 = solve(t - 0.15, o), v = (a: Skel, b: Skel): P => [b.N[0] - a.N[0], b.N[1] - a.N[1]], v1 = v(S, S1), v2 = v(S1, S2), nz = noise(t * 0.7, seed) * 3; // loose cloth trails where the chest was
   const lag: P = [clamp(v1[0] * 0.55 + v2[0] * 0.45 + nz - S.tc * 0.5, -46, 46), clamp(v1[1] * 0.6 + v2[1] * 0.4, -40, 40)], lit: Lit = { dx: light.side * mirror * 0.86, dy: -0.52, l: light }, skin = "@" + who;
   const pocketed = [S.R, S.L].filter((a) => a.s === "pocket"), hoodie = fit.kind === "hoodie";

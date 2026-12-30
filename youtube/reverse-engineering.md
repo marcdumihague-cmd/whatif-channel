@@ -156,7 +156,7 @@ Then plan the test: one new thing per video, and say before posting which number
 **Always, in the same hour:** put what we learned into `youtube/quality-check.md` as a question (H = hint), and go through `youtube/keep-updated.md` (user, 2026-12-30: "I want this checklist to be edited every time a
 video is analyzed").
 
-## 10. Make this manual better (every study, every chat)
+## 10. Make this manual better (every chat; only when a study taught us something useful: nothing to add is fine)
 Right after the study, before you tell the user, ask yourself:
 1. What did I look at that no question here told me to? **Add that question** to its kind (6A-6D), in one line.
 2. Which question gave nothing for the third time? **Take it out.** The manual has to stay short enough to be read in full.

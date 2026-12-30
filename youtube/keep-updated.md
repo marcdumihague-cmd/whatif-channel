@@ -5,8 +5,11 @@ things to change, so that nothing is stuck on old information. I don't want some
 
 **When to go through this list (every chat):** after every studied video, every result at 24 h, every message from the user with a wish or a rule, every mistake, and at the start of every working day.
 
-## A. What happened? -> change these
-| What happened | Always | Also |
+**Only useful changes (user, 2026-12-30):** as much useful new information as possible, but never a line just to have added something. A new line has to be new, true and make the next videos better; otherwise change nothing.
+(A rule or wish from the user, a status and a posts log are always written down.)
+
+## A. What happened? -> look at these, and change them if there is something useful
+| What happened | Look here first | Also |
 |---|---|---|
 | **The user says a rule or a wish** | `CLAUDE.md` (short, with the date), `quality-check.md` (as a question, marked U), `lessons.md` | the guide it belongs to in B; replace the old rule everywhere (C); if it's for everybody, a message to the other chats |
 | **We studied a video the user sent** | a study in `research/` + its line in `research/README.md`, `reverse-engineering.md` (better questions), `quality-check.md` (as H) | `hq-animation.md` (picture), `viral-notes.md` or `playbook.md` (script), `lessons.md`; one try-out |
@@ -23,7 +26,7 @@ things to change, so that nothing is stuck on old information. I don't want some
 **Every video goes through these**
 | File | What it is | Changes when | Who |
 |---|---|---|---|
-| `youtube/quality-check.md` | the checklist every video must pass | after every studied video, every result, every mistake | all |
+| `youtube/quality-check.md` | the checklist every video must pass | whenever a studied video, a result or a mistake teaches something USEFUL and new; nothing useful = no change | all |
 | `youtube/reverse-engineering.md` | how to take a video apart, per kind of video | after every study | all |
 | `youtube/playbook.md` | what works, with the numbers behind it | a number confirms or breaks something | all |
 | `youtube/lessons.md` | diary of every do and don't | the same day | all |
