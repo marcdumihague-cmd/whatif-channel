@@ -1,5 +1,5 @@
 # kidney3: "I Secretly Gave My Crush's Dad My Kidney" Part 3, PROFILE cut (Ghost)
-**Status: in production 2026-12-30, planned 18:00 UTC (user approved the profile post).**
+**Status: finished and checked 2026-12-30, planned 18:00 UTC (user approved the profile post).**
 Built from trial kidney3a, the better one: at 2.6 h 8,541 views, 3,989 reached, 17.3% skipped, 31.0 of 42 s watched, 6.5% likes. Part 2's vote: A (expose Brett) 224, both 48, B 16.
 What changed after reading the trial's comments:
 - 2 viewers saw a hole: Ivy matches, so why didn't she give her own dad a kidney? Now: "He told me I wasn't a match for Dad."
