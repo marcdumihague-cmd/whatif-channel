@@ -1,5 +1,5 @@
 # Packaging: own8yt (Part 8, the FINALE of the own series, vertical, for TikTok; no vote)
-56.3 s. Asked for by session 2 (ghost), which hands it to the user on 2026-12-31. Most voices come from the long video's ending (`episodes/own8`);
+55.7 s, -14.7 LUFS; whole file viewed at 2 frames a second: pass. Asked for by session 2 (ghost), which hands it to the user on 2026-12-31. Most voices come from the long video's ending (`episodes/own8`);
 4 lines are new: the recap, "She paid that thief's bail! With my money! I have proof!", Vera's shorter "Screenshots. From a 16 year old." and the last question.
 Ends on "Would you forgive her dad?" + THE END. No "you voted", no follow-for-the-next-part.
 
