@@ -57,11 +57,11 @@ export const FilmA = (tl: any, lips: any, live = false) => { // live = the profi
     <Panel t={t} at={c} x={34} y={1240} w={1012} h={500} r={-1} from={[0, 1]}><Hall t={t} a={c} y={815} z={[1.2, 1.3]}><Dad t={t} x={540} emo="shocked" tears /></Hall></Panel></>; };
   const Walk: React.FC<P> = ({ t, a }) => { const c = w("walk", 8) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={760} r={-1} full={c}><Hall t={t} a={a} y={860} z={[1.05, 1.1]}><Ivy t={t} x={300} face={0.5} pose="reachOut" emo="worried" tears /><Brett t={t} x={lerp(560, 1080, ease(t, a, c + 0.4))} face={0.7} walk={1} pose="stand" /></Hall></Panel>
-    <Panel t={t} at={c} x={34} y={1120} w={1012} h={620} r={1} from={[1, 0]} color={!live}>{live ? <Hall t={t} a={c} y={860} z={[0.98, 1.06]}><Air k={0.82} c="#15151F" /><Beam t={t} x={540} /><Ivy t={t} x={540} emo="cry" tears /></Hall> : <FlatlineInsert t={t} from={e("walk") + 9} />}</Panel><Tag t={t} at={c + 0.1} x={70} y={1010} text="1 HOUR LEFT" bg={RED} size={60} /></>; };
+    <Panel t={t} at={c} x={34} y={1120} w={1012} h={620} r={1} from={[1, 0]} color><FlatlineInsert t={t} from={e("walk") + 9} /></Panel><Tag t={t} at={c + 0.1} x={70} y={1010} text="1 HOUR LEFT" bg={RED} size={60} /></>; };
   const Blood: React.FC<P> = ({ t, a }) => { const c = w("blood", 1) - 0.05; return <>
     <Panel t={t} at={a} x={34} y={330} w={490} h={1410} r={-1} from={[-1, 0]} full={c}><Room t={t} a={a} y={760}><Doc t={t} x={600} light={WARD_LIGHT} emo="shocked" {...say(t, "DOCTOR")} /></Room></Panel>
     <Panel t={t} at={c} x={556} y={330} w={490} h={1410} r={1} from={[1, 0]} color><Tube t={t} cross={w("blood", 3)} z={0.86} /></Panel></>; };
-  const Fake: React.FC<P> = ({ t, a }) => { const c = w("fake", 5) - 0.06; return <>
+  const Fake: React.FC<P> = ({ t, a }) => { const c = w("fake", live ? 6 : 5) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={760} r={1} full={c}><Hall t={t} a={a} z={[1.4, 1.6]}><Brett t={t} x={540} face={0.2} emo="scared" pose="slump" /></Hall></Panel>
     <Panel t={t} at={c} x={34} y={1120} w={1012} h={620} r={-1} from={[0, 1]} color><Tube t={t} cross={0} who="?" at={c + 0.2} z={0.62} dy={-190} /></Panel></>; };
   const IvyP: React.FC<P> = ({ t, a }) => { const c = w("ivy", live ? 11 : 9) - 0.06; return <>
@@ -74,8 +74,26 @@ export const FilmA = (tl: any, lips: any, live = false) => { // live = the profi
   const Now: React.FC<P> = ({ t, a }) => { const c = w("now", 2) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={800} r={-1} full={c}><Room t={t} a={a} y={720} z={[1.6, 1.85]}><Doc t={t} x={600} light={WARD_LIGHT} pose="pointAt" emo="worried" {...say(t, "DOCTOR")} /></Room></Panel>
     <Panel t={t} at={c} x={34} y={1160} w={1012} h={580} r={1} from={[1, 0]} color><FlatlineInsert t={t} from={w("now", 5)} /></Panel></>; };
+  // the profile cut's own first 22 seconds: the trial's shots looked too much alike (2026-12-30)
+  const DieL: React.FC<P> = ({ t }) => { const c = w("die", 1) - 0.06; return <>
+    <Panel t={t} at={0} x={34} y={330} w={560} h={1410} r={1} full={c} over={<S><Focus t={t} x={540} y={860} r={780} /></S>}><Room t={t} a={-1} x={600} y={620} z={[2, 2.25]} r={-3}><Brett t={t} x={600} pose="fists" face={0.3} emo="furious" {...say(t, "BRETT")} /></Room></Panel>
+    <Panel t={t} at={c} x={626} y={330} w={420} h={1410} r={-1} from={[1, 0]}><Bed t={t} a={c} emo="shocked" z={[1.7, 1.95]} y={880} /></Panel><Tag t={t} at={c + 0.1} x={690} y={1330} text="YOU" bg="#FFF" c={INK} size={46} /></>; };
+  const RecapL: React.FC<P> = ({ t, a }) => { const c = w("recap", 7) - 0.08, d = w("recap", 11) - 0.08; return <>
+    <Panel t={t} at={a} x={34} y={330} w={1012} h={700} r={-1} from={[0, -1]} full={c} color><Stage cam={drift(t, a, C(540, 880, 1.25), C(540, 860, 1.4))}><AbsoluteFill style={GREY}><Corridor t={t}><Air k={0.42} /></Corridor></AbsoluteFill><Plane><g style={GREY}><Ivy t={t} x={760} s={0.94} face={-0.4} pose="handsClasped" emo="happy" /><Dad t={t} x={430} face={0.3} pose="handOnChest" emo="happy" /></g><Bean t={t} x={370} y={1130} s={0.95} /></Plane></Stage></Panel>
+    <Panel t={t} at={c} x={34} y={1060} w={490} h={680} r={1} from={[-1, 0]}><Bed t={t} a={c} emo="scared" z={[1.4, 1.55]} y={930} /></Panel>
+    <Panel t={t} at={c + 0.12} x={556} y={1060} w={490} h={680} r={-1} from={[1, 0]} color={t < d}>{t < d ? <FlatlineInsert t={t} from={e("recap") + 99} /> : <Hall t={t} a={d} y={790} z={[1.3, 1.5]}><Brett t={t} x={540} face={-0.2} /></Hall>}</Panel>
+    <Tag t={t} at={a + 0.15} x={70} y={920} text="YOUR KIDNEY" bg={RED} size={52} /></>; };
+  const PayL: React.FC<P> = ({ t, a }) => { const c = w("pay", 6) - 0.06; return <>
+    <Panel t={t} at={a} x={34} y={330} w={1012} h={680} r={1} full={c} from={[1, 0]}><Hall t={t} a={a} y={790} z={[1.2, 1.35]}><Dad t={t} x={770} face={-0.4} pose="reachOut" emo="cry" tears {...say(t, "DAD")} /><Brett t={t} x={300} face={-0.5} emo="smug" /></Hall></Panel>
+    <Panel t={t} at={c} x={34} y={1040} w={1012} h={700} r={-1} from={[-1, 0]}><Hall t={t} a={c} y={760} z={[1.6, 1.8]}><Dad t={t} x={540} face={-0.25} pose="handsClasped" emo="cry" tears {...say(t, "DAD")} /></Hall></Panel></>; };
+  const KeepL: React.FC<P> = ({ t, a }) => { const c = w("keep", 5) - 0.06; return <>
+    <Panel t={t} at={a} x={456} y={330} w={590} h={1410} r={-1} full={c} from={[0, -1]} over={<S><Focus t={t} x={560} y={820} r={820} /></S>}><Hall t={t} a={a} y={650} z={[1.95, 2.3]} r={3}><Brett t={t} x={540} face={0.25} pose="crossArms" emo="smug" {...say(t, "BRETT")} /></Hall></Panel>
+    <Panel t={t} at={c} x={34} y={330} w={390} h={1410} r={1} from={[-1, 0]}><Hall t={t} a={c} y={740} z={[1.5, 1.65]}><Dad t={t} x={540} emo="worried" tears /></Hall></Panel></>; };
+  const WalkL: React.FC<P> = ({ t, a }) => { const c = w("walk", 5) - 0.06; return <>
+    <Panel t={t} at={a} x={34} y={330} w={1012} h={820} r={1} full={c} from={[-1, 0]}><Hall t={t} a={a} y={850} z={[1.1, 1.2]}><Ivy t={t} x={760} face={-0.5} pose="reachOut" emo="worried" tears /><Brett t={t} x={lerp(500, -40, ease(t, a, c + 0.4))} face={-0.7} walk={1} pose="stand" /></Hall></Panel>
+    <Panel t={t} at={c} x={34} y={1180} w={1012} h={560} r={-1} from={[0, 1]}><Hall t={t} a={c} y={810} z={[1.1, 1.2]}><Air k={0.82} c="#15151F" /><Beam t={t} x={540} /><Ivy t={t} x={540} emo="worried" tears /></Hall></Panel><Tag t={t} at={c + 0.1} x={600} y={1040} text="1 HOUR LEFT" bg={RED} size={60} /></>; };
   const Page = film({ ep: live ? "kidney3" : "kidney3a", L: m.L, duration, accent: "#FF4B60", title: live ? ["ONLY HE CAN SAVE ME", "HE SAID NO"] : ["I GAVE HIM MY KIDNEY", "NOW I NEED ONE"], titleUntil: pre("recap"), hit: [w("keep", 9), w("blood", 3)], part: [pre("told"), pre("keep")], label: "PART 3",
-    pages: [[0, Die], [pre("recap"), K.Recap("recap", "", 13, 7)], [pre("told"), Told], [pre("pay"), Pay], [pre("keep"), Keep], [pre("walk"), Walk], [pre("blood"), Blood], [pre("fake"), Fake], [pre("ivy"), IvyP], [pre("no"), No], ...(live ? [[pre("now"), Now] as [number, React.FC<P>]] : []), [pre("vote"), K.Vote]] });
+    pages: [[0, live ? DieL : Die], [pre("recap"), live ? RecapL : K.Recap("recap", "", 13, 7)], [pre("told"), Told], [pre("pay"), live ? PayL : Pay], [pre("keep"), live ? KeepL : Keep], [pre("walk"), live ? WalkL : Walk], [pre("blood"), Blood], [pre("fake"), Fake], [pre("ivy"), IvyP], [pre("no"), No], ...(live ? [[pre("now"), Now] as [number, React.FC<P>]] : []), [pre("vote"), K.Vote]] });
   return { duration, Film: (() => <Pale.Provider value={live ? 0.42 : 0}><Page /></Pale.Provider>) as React.FC }; void s; };
 
 // ---------- version b ----------

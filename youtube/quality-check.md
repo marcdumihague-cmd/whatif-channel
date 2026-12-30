@@ -151,7 +151,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **F05 ★** Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense?
 - **F06** Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one.
 - **F07** The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start.
-- **F08 ★** It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, music)?
+- **F08 ★** It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, music)? Lay both films side by side at the same seconds and compare the voice files with md5sum. (N: kidney3 reused 10 of 12 recordings)
 - **F09** Fixed something? Then the WHOLE file was looked at again, not only the fixed second.
 
 ## 6. Packaging

@@ -188,7 +188,7 @@ F06 | yes | page or panel changes every 1.5-3 s, the vote 5.7 s with cards comin
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
 F07 | yes | last word 45.8 s, end 46.3 s
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
-F08★ | yes | new cut against trial kidney3a: title, 4 changed lines, new voice takes, light, sets and music. The first line and the order are the same, so Instagram could still see it as similar
+F08★ | no | FIRST 18 S TOO MUCH LIKE THE TRIAL, being redrawn; every answer about the picture and sound is looked at again after that. OLD: new cut against trial kidney3a: title, 4 changed lines, new voice takes, light, sets and music. The first line and the order are the same, so Instagram could still see it as similar
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
 F09 | yes | the whole file was looked at again after Ivy's face and the title were changed
 

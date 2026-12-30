@@ -20,13 +20,14 @@
    "scene": "ward",
    "who": "BRETT",
    "text": "Fine. Then die, loser!",
-   "hit": true
+   "hit": true,
+   "say": "Fine! Then die, loser!"
   },
   {
    "id": "recap",
    "scene": "ward",
    "who": "NARRATOR",
-   "text": "You gave your crush's dad a kidney. Now your last one is failing. And Brett is the only match."
+   "text": "You gave your crush's dad a kidney. Now yours is failing. And only Brett matches."
   },
   {
    "id": "told",
@@ -38,33 +39,35 @@
    "id": "pay",
    "scene": "hall",
    "who": "DAD",
-   "text": "Please, Brett! I'll pay you anything! Just save him!"
+   "text": "Please, Brett! I'll give you anything! Just save him!"
   },
   {
    "id": "keep",
    "scene": "hall",
    "who": "BRETT",
    "text": "Keep your money, old man. I want to watch him lose.",
-   "hit": true
+   "hit": true,
+   "say": "Keep your money, old man! I want to watch him lose."
   },
   {
    "id": "walk",
    "scene": "hall",
    "who": "NARRATOR",
-   "text": "And your only kidney walks out the door. One hour left."
+   "text": "There goes your only kidney. One hour left."
   },
   {
    "id": "blood",
    "scene": "lab",
    "who": "DOCTOR",
    "text": "Wait. This isn't Brett's blood!",
-   "hit": true
+   "hit": true,
+   "say": "Wait! This isn't Brett's blood!"
   },
   {
    "id": "fake",
    "scene": "lab",
    "who": "NARRATOR",
-   "text": "He never took the test. He handed in somebody else's."
+   "text": "He never even took the test. He handed in somebody else's."
   },
   {
    "id": "ivy",
@@ -90,7 +93,7 @@
    "id": "vote",
    "scene": "ward",
    "who": "NARRATOR",
-   "text": "Take Ivy's kidney, and she might never wake up? Or take yours back, and her dad dies? A or B?"
+   "text": "Take Ivy's kidney, and she may never wake up? Or take yours back, and her dad dies? A or B?"
   }
  ],
  "version": "profile"
