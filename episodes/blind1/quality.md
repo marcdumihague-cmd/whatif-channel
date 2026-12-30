@@ -237,4 +237,4 @@ Z03★ | yes | yes for a trial: the best twist of our new Part 1s, clean picture
 Z05★ | yes | P13 (crying listener) and P28 (falling letters) found mistakes here too, so they stay
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | called finished this morning; the fresh look today found three mistakes in it
-VERDICT: PASS 2026-12-30 13:47 UTC [3f2a77dd71aa24895cc9c9981718f80f]
+VERDICT: PASS 2026-12-30 19:25 UTC [4ce5e866e64d1e99bf4d0230b82a2d84]
