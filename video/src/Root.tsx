@@ -90,12 +90,14 @@ import { Short as App1Short, ShortYT as App1YTShort, DURATION as APP1_DURATION }
 import { Long as HundredFull, DURATION as HF_DURATION } from "./hf/Long";
 import { Thumb as HundredFullThumb } from "./hf/Thumb";
 import timeline from "../public/test-scene/timeline.json";
+import { Short as Own8YT, DURATION as OWN8YT_DURATION } from "./o8v/Short";
 import { Long as OwnFull, Thumb as OwnFullThumb, DURATION as OWNF_DURATION } from "./owl/Long";
 
 export const FPS = 30;
 
 export const Root = () => (
   <>
+    <Composition id="Own8YT" component={Own8YT} durationInFrames={Math.ceil(OWN8YT_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="OwnFull" component={OwnFull} durationInFrames={Math.ceil(OWNF_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Still id="OwnFullThumb" component={OwnFullThumb} width={1280} height={720} />
     <Composition id="TestScene" component={TestScene} durationInFrames={Math.ceil(timeline.duration * FPS)} fps={FPS} width={1920} height={1080} />

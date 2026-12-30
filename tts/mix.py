@@ -544,6 +544,18 @@ elif name == "own8":  # cues mirror video/src/o8/Short.tsx (the long cut's new s
     place(sfx, whoosh(0.6), at_("That night, you finally", 0.6), 0.12)  # the envelope opens
     place(sfx, thump(), at_("Um. Your card", 0.6), 0.35)
     place(sfx, cash, at_("She pays."), 0.22)
+elif name == "own8yt":  # cues mirror video/src/o8v/Short.tsx (the vertical finale)
+    at_ = lambda s, f=0.0: next(l["start"] + (l["end"] - l["start"]) * f for l in L if l["text"].startswith(s))
+    beat_ = es("heart/beat")
+    for k in range(8): place(sfx, thump(), at_("Every single") + k * 0.12, 0.12)  # hands up
+    place(sfx, es("door/opening"), at_("Then the door"), 0.35)
+    place(sfx, es("gasp/breath"), at_("I am. And", 0.5), 0.2)
+    place(sfx, click(), at_("Put the kid") - 0.15, 0.3)
+    for k in range(5): place(sfx, beat_, at_("You idiot!") + k * 0.75, 0.25)
+    for k in range(8): place(sfx, thump(), at_("One by one") + 0.3 + k * 0.2, 0.12)  # hands down
+    place(sfx, thump(), at_("Vera. I finally", 0.6), 0.35)
+    place(sfx, thump(), at_("Um. Your card", 0.6), 0.35)
+    place(sfx, es("chips/stack"), at_("She pays."), 0.22)
 elif name == "ownfull":  # the long cut: each part's own effects (stem.wav = voice + effects, so the effects are the difference), laid where
     # video/src/owl/Long.tsx shows that part's picture (each line owns half the pause on either side), + a swoosh per chapter
     stems = {}
