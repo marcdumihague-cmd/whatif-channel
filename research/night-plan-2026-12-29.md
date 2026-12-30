@@ -13,7 +13,7 @@ Order (finish one completely before the next: voice, every half second, mouths, 
 - [x] kidney2yt (41.7 s, -14.8) and own7yt (52.4 s, -14.9): final, checked, on media, packaging written
 - [x] user 22:47 UTC: study the mafia-boss series completely -> `research/mafia-boss-study-2026-12-29.md` (main). Hints only. Missing: sound/words, last 30 s of Ep 2
 - [x] blind1 [final, checked: 37.4 s, -14.7 LUFS, on media]: extra own Part 1 with T1, T3-T6 of the study, trial 12-31
-- [ ] check what sessions 1 and 3 send (media branch); long video and thumbnail from session 3
+- [x] sessions 1 and 3: hear1, hotdog1, forgot1 checked; long own video (7:12): thumbnails A/B/C and packaging checked 00:50 UTC, pass; session 3 finishes the render and hands it to the user itself (I have not seen the video). mop1 follows
 - [ ] morning message for the user: what is ready, what needs them
 
 lockedin's hotdog1 and forgot1: checked, pass.
