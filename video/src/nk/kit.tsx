@@ -12,7 +12,8 @@ export type P = [number, number];
 export type LookName = "noir" | "paper" | "soft";
 export const Look = React.createContext<LookName>("soft");
 const useLook = () => React.useContext(Look);
-const useId = (p: string) => p + React.useId().replace(/[^\w]/g, "");
+// ends on "_": without it id "r1" + "c" was the same name as id "r1c" (one photo lost its hair, 2026-12-30)
+const useId = (p: string) => p + React.useId().replace(/[^\w]/g, "") + "_";
 export const LAMP = "#FFB061", NAVY = "#131B45", PLUM = "#5B2F55";
 
 // ---------- one shape, three materials ----------
