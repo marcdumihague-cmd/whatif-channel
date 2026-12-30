@@ -6,14 +6,16 @@ import { Actor } from "../hq/body";
 import { Ward, Corridor, FlatlineInsert, WARD_LIGHT, BED_X, BED_HIP_Y } from "../hq/hospital";
 import * as FX from "../hq/fx";
 import { T, film, timing } from "../gk/page";
+import { Air, Beam, Cast } from "../gk/light";
 import { C, Focus, Lot, P, Panel, Paper, RED, S, Tag, Truck, drift } from "./Film";
 
 type Tm = ReturnType<typeof timing>;
 const GREY = { filter: "grayscale(1) contrast(1.5) brightness(1.15)" }, NIGHTG = { filter: "grayscale(1) contrast(1.35) brightness(0.62)" };
 type A = Partial<React.ComponentProps<typeof Actor>> & { t: number; x: number };
 const Ivy: React.FC<A> = (p) => <Actor who="IVY" light={DAY} pose="handsClasped" emo="worried" {...p} />, Dad: React.FC<A> = (p) => <Actor who="HALE" outfit="home" light={DAY} pose="stand" emo="worried" {...p} />, Brett: React.FC<A> = (p) => <Actor who="BRETT" light={DAY} pose="crossArms" emo="smug" {...p} />, Doc: React.FC<A> = (p) => <Actor who="DOCTOR" light={DAY} pose="holdPhone" emo="worried" {...p} />;
-const Hall: React.FC<{ t: number; a: number; y?: number; z?: [number, number]; x?: number; r?: number; children: React.ReactNode }> = ({ t, a, x = 540, y = 760, z = [1.5, 1.7], r = 0, children }) => <Stage cam={drift(t, a, C(x, y, z[0], r), C(x, y - 20, z[1]))}><Corridor t={t}>{children}</Corridor></Stage>;
-const Room: React.FC<{ t: number; a: number; x?: number; y?: number; z?: [number, number]; r?: number; children: React.ReactNode }> = ({ t, a, x = 600, y = 690, z = [1.6, 1.85], r = 0, children }) => <Stage cam={drift(t, a, C(x, y, z[0], r), C(x, y - 20, z[1]))}><Ward t={t} showBed={false} behind={children} /></Stage>;
+const Pale = React.createContext(0); // how much the sets step back behind the people (Air); the profile cut uses it
+const Hall: React.FC<{ t: number; a: number; y?: number; z?: [number, number]; x?: number; r?: number; children: React.ReactNode }> = ({ t, a, x = 540, y = 760, z = [1.5, 1.7], r = 0, children }) => <Stage cam={drift(t, a, C(x, y, z[0], r), C(x, y - 20, z[1]))}><Corridor t={t}><Air k={React.useContext(Pale)} />{children}</Corridor></Stage>;
+const Room: React.FC<{ t: number; a: number; x?: number; y?: number; z?: [number, number]; r?: number; children: React.ReactNode }> = ({ t, a, x = 600, y = 690, z = [1.6, 1.85], r = 0, children }) => <Stage cam={drift(t, a, C(x, y, z[0], r), C(x, y - 20, z[1]))}><Ward t={t} showBed={false} behind={<><Air k={React.useContext(Pale)} />{children}</>} /></Stage>;
 const Bed: React.FC<{ t: number; a: number; who?: "ME" | "IVY" | "HALE"; emo: any; tears?: boolean; z?: [number, number]; pose?: any; look?: object; y?: number }> = ({ t, a, who = "ME", emo, tears, z = [1.6, 1.8], pose = "bed", look = {}, y = 890 }) => <Stage cam={drift(t, a, C(430, y, z[0]), C(430, y - 10, z[1]))}><Ward t={t} patient={<Actor who={who} outfit="gown" inBed t={t} x={BED_X} y={BED_HIP_Y} pose={pose} emo={emo} face={0.25} tears={tears} light={WARD_LIGHT} {...look} />} /></Stage>;
 // your kidney, glowing red inside her dad
 const Bean: React.FC<{ t: number; x: number; y: number; s: number }> = ({ t, x, y, s }) => <g transform={`translate(${x} ${y}) scale(${s * (1 + 0.09 * Math.max(0, Math.sin(t * 6)))}) rotate(-14)`} stroke={INK} strokeWidth={11} strokeLinejoin="round"><path d="M-20 -78C44 -96 74 -34 62 18C52 70 10 92 -28 74C-62 58 -48 26 -28 8C-14 -6 -14 -14 -30 -26C-58 -44 -52 -70 -20 -78Z" fill={RED} /><path d="M20 -52Q44 -30 36 8" stroke="#FFF" strokeWidth={12} strokeLinecap="round" fill="none" /></g>;
@@ -39,13 +41,14 @@ const mk = (m: Tm) => { const { s, e, f, w, say } = m;
   return { Recap, Vote }; };
 
 // ---------- version a ----------
-export const FilmA = (tl: any, lips: any) => { const m = timing(tl, lips), { s, e, w, pre, say } = m, K = mk(m), duration = e("vote") + 0.55;
+export const FilmA = (tl: any, lips: any, live = false) => { // live = the profile cut (kidney3): new lines, new title, cartoon light
+  const m = timing(tl, lips), { s, e, w, pre, say } = m, K = mk(m), duration = e("vote") + 0.55;
   const Die: React.FC<P> = ({ t }) => { const c = w("die", 2) - 0.06; return <>
     <Panel t={t} at={0} x={34} y={330} w={1012} h={840} r={-1} full={c} over={<S><Focus t={t} x={500} y={860} r={780} /></S>}><Room t={t} a={-1} y={640} z={[1.5, 1.72]} r={2}><Brett t={t} x={600} pose="pointAt" face={-0.25} emo="furious" {...say(t, "BRETT")} /></Room></Panel>
     <Panel t={t} at={c} x={34} y={1200} w={1012} h={540} r={1} from={[1, 0]}><Bed t={t} a={c} emo="shocked" z={[1.25, 1.35]} y={940} /></Panel><Tag t={t} at={c + 0.1} x={70} y={1640} text="YOU" bg="#FFF" c={INK} size={46} /></>; };
   const Told: React.FC<P> = ({ t, a }) => { const c = w("told", 5) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={800} r={1} full={c}><Bed t={t} a={a} pose="pointAt" emo="furious" z={[1.35, 1.6]} /></Panel>
-    <Panel t={t} at={c} x={34} y={1160} w={1012} h={580} r={-1} from={[-1, 0]}><Hall t={t} a={c} y={820} z={[1.15, 1.22]}><Dad t={t} x={320} face={0.3} emo="angry" /><Ivy t={t} x={740} face={-0.3} pose="crossArms" emo="angry" /></Hall></Panel></>; };
+    <Panel t={t} at={c} x={34} y={1160} w={1012} h={580} r={-1} from={[-1, 0]}>{live ? <Hall t={t} a={c} y={800} z={[1.2, 1.4]}><Cast x={500} dx={220} s={1.35} o={0.55}><Brett t={t} x={500} pose="fists" emo="furious" /></Cast><Brett t={t} x={500} pose="fists" emo="furious" /></Hall> : <Hall t={t} a={c} y={820} z={[1.15, 1.22]}><Dad t={t} x={320} face={0.3} emo="angry" /><Ivy t={t} x={740} face={-0.3} pose="crossArms" emo="angry" /></Hall>}</Panel></>; };
   const Pay: React.FC<P> = ({ t, a }) => { const c = w("pay", 6) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={840} r={-1} full={c}><Hall t={t} a={a} y={700} z={[1.6, 1.9]}><Dad t={t} x={540} face={0.3} pose="handsClasped" emo="cry" tears {...say(t, "DAD")} /></Hall></Panel>
     <Panel t={t} at={c} x={34} y={1200} w={1012} h={540} r={1} from={[1, 0]}><Hall t={t} a={c} y={820} z={[1.1, 1.18]}><Dad t={t} x={300} face={0.4} pose="reachOut" emo="cry" tears {...say(t, "DAD")} /><Brett t={t} x={800} face={-0.35} /></Hall></Panel></>; };
@@ -54,22 +57,26 @@ export const FilmA = (tl: any, lips: any) => { const m = timing(tl, lips), { s, 
     <Panel t={t} at={c} x={34} y={1240} w={1012} h={500} r={-1} from={[0, 1]}><Hall t={t} a={c} y={815} z={[1.2, 1.3]}><Dad t={t} x={540} emo="shocked" tears /></Hall></Panel></>; };
   const Walk: React.FC<P> = ({ t, a }) => { const c = w("walk", 8) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={760} r={-1} full={c}><Hall t={t} a={a} y={860} z={[1.05, 1.1]}><Ivy t={t} x={300} face={0.5} pose="reachOut" emo="cry" tears /><Brett t={t} x={lerp(560, 1080, ease(t, a, c + 0.4))} face={0.7} walk={1} pose="stand" /></Hall></Panel>
-    <Panel t={t} at={c} x={34} y={1120} w={1012} h={620} r={1} from={[1, 0]} color><FlatlineInsert t={t} from={e("walk") + 9} /></Panel><Tag t={t} at={c + 0.1} x={70} y={1010} text="1 HOUR LEFT" bg={RED} size={60} /></>; };
+    <Panel t={t} at={c} x={34} y={1120} w={1012} h={620} r={1} from={[1, 0]} color={!live}>{live ? <Hall t={t} a={c} y={860} z={[0.98, 1.06]}><Air k={0.82} c="#15151F" /><Beam t={t} x={540} /><Ivy t={t} x={540} emo="cry" tears /></Hall> : <FlatlineInsert t={t} from={e("walk") + 9} />}</Panel><Tag t={t} at={c + 0.1} x={70} y={1010} text="1 HOUR LEFT" bg={RED} size={60} /></>; };
   const Blood: React.FC<P> = ({ t, a }) => { const c = w("blood", 1) - 0.05; return <>
     <Panel t={t} at={a} x={34} y={330} w={490} h={1410} r={-1} from={[-1, 0]} full={c}><Room t={t} a={a} y={760}><Doc t={t} x={600} light={WARD_LIGHT} emo="shocked" {...say(t, "DOCTOR")} /></Room></Panel>
     <Panel t={t} at={c} x={556} y={330} w={490} h={1410} r={1} from={[1, 0]} color><Tube t={t} cross={w("blood", 3)} z={0.86} /></Panel></>; };
   const Fake: React.FC<P> = ({ t, a }) => { const c = w("fake", 5) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={760} r={1} full={c}><Hall t={t} a={a} z={[1.4, 1.6]}><Brett t={t} x={540} face={0.2} emo="scared" pose="slump" /></Hall></Panel>
     <Panel t={t} at={c} x={34} y={1120} w={1012} h={620} r={-1} from={[0, 1]} color><Tube t={t} cross={0} who="?" at={c + 0.2} z={0.62} dy={-190} /></Panel></>; };
-  const IvyP: React.FC<P> = ({ t, a }) => { const c = w("ivy", 9) - 0.06; return <>
+  const IvyP: React.FC<P> = ({ t, a }) => { const c = w("ivy", live ? 11 : 9) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={840} r={-1} full={c}><Room t={t} a={a} z={[1.7, 2.05]} y={720}><Ivy t={t} x={600} face={-0.15} light={WARD_LIGHT} pose={[[0, "handOnChest"], [c - 0.3, "thumbToSelf"]]} emo={[[0, "sad"], [c - 0.2, "determined"]]} tears {...say(t, "IVY")} /></Room></Panel>
     <Panel t={t} at={c} x={34} y={1200} w={1012} h={540} r={1} from={[1, 0]}><Bed t={t} a={c} emo="shocked" tears z={[1.25, 1.35]} y={940} /></Panel><Tag t={t} at={w("ivy", 0) + 0.1} x={70} y={t < c ? 1400 : 1040} text="IVY'S BLOOD" bg={RED} size={54} /></>; };
-  const No: React.FC<P> = ({ t, a }) => { const c = w("no", 4) - 0.08; return <>
+  const No: React.FC<P> = ({ t, a }) => { const c = w("no", live ? 9 : 4) - 0.08; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={560} r={1} full={c}><Room t={t} a={a} y={740} x={560} z={[1.3, 1.45]}><Ivy t={t} x={790} face={-0.35} light={WARD_LIGHT} emo="cry" tears /><Dad t={t} x={400} face={0.35} light={WARD_LIGHT} pose="reachOut" emo="scared" {...say(t, "DAD")} /></Room></Panel>
     <Panel t={t} at={c} x={34} y={920} w={1012} h={820} r={-1} from={[0, 1]} color over={<S><Focus t={t} x={490} y={620} r={820} c={RED} /></S>}><Stage cam={drift(t, c, C(600, 820, 1.35), C(600, 800, 1.6))}><AbsoluteFill style={GREY}><Ward t={t} showBed={false} /></AbsoluteFill><Plane><g style={GREY}><Dad t={t} x={600} light={WARD_LIGHT} pose="handOnChest" emo="determined" tears {...say(t, "DAD")} /></g><Bean t={t} x={545} y={1110} s={0.95} /></Plane></Stage></Panel>
-    <Tag t={t} at={w("no", 5)} x={600} y={1640} text="YOUR KIDNEY" bg={RED} size={48} r={3} /></>; };
-  return { duration, Film: film({ ep: "kidney3a", L: m.L, duration, accent: "#FF4B60", title: ["I GAVE HIM MY KIDNEY", "NOW I NEED ONE"], titleUntil: pre("recap") - 0.25, hit: [w("keep", 9), w("blood", 3)], part: [pre("told"), pre("keep")], label: "PART 3",
-    pages: [[0, Die], [pre("recap"), K.Recap("recap", "", 13, 7)], [pre("told"), Told], [pre("pay"), Pay], [pre("keep"), Keep], [pre("walk"), Walk], [pre("blood"), Blood], [pre("fake"), Fake], [pre("ivy"), IvyP], [pre("no"), No], [pre("vote"), K.Vote]] }) }; void s; };
+    <Tag t={t} at={w("no", live ? 10 : 5)} x={600} y={1640} text="YOUR KIDNEY" bg={RED} size={48} r={3} /></>; };
+  const Now: React.FC<P> = ({ t, a }) => { const c = w("now", 2) - 0.06; return <>
+    <Panel t={t} at={a} x={34} y={330} w={1012} h={800} r={-1} full={c}><Room t={t} a={a} y={720} z={[1.6, 1.85]}><Doc t={t} x={600} light={WARD_LIGHT} pose="pointAt" emo="worried" {...say(t, "DOCTOR")} /></Room></Panel>
+    <Panel t={t} at={c} x={34} y={1160} w={1012} h={580} r={1} from={[1, 0]} color><FlatlineInsert t={t} from={w("now", 5)} /></Panel></>; };
+  const Page = film({ ep: live ? "kidney3" : "kidney3a", L: m.L, duration, accent: "#FF4B60", title: live ? ["HE HAS MY KIDNEY", "I HAVE 1 HOUR"] : ["I GAVE HIM MY KIDNEY", "NOW I NEED ONE"], titleUntil: pre("recap") - 0.25, hit: [w("keep", 9), w("blood", 3)], part: [pre("told"), pre("keep")], label: "PART 3",
+    pages: [[0, Die], [pre("recap"), K.Recap("recap", "", 13, 7)], [pre("told"), Told], [pre("pay"), Pay], [pre("keep"), Keep], [pre("walk"), Walk], [pre("blood"), Blood], [pre("fake"), Fake], [pre("ivy"), IvyP], [pre("no"), No], ...(live ? [[pre("now"), Now] as [number, React.FC<P>]] : []), [pre("vote"), K.Vote]] });
+  return { duration, Film: (() => <Pale.Provider value={live ? 0.42 : 0}><Page /></Pale.Provider>) as React.FC }; void s; };
 
 // ---------- version b ----------
 export const FilmB = (tl: any, lips: any) => { const m = timing(tl, lips), { e, w, pre, say } = m, K = mk(m), duration = e("vote") + 0.55;
