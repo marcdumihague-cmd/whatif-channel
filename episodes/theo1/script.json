@@ -1,0 +1,114 @@
+{
+ "title": "My Crush Texts Her Dead Brother. I Answer (Part 1)",
+ "series": "theo",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "CARLA": "vera",
+  "MAYA": "waitress",
+  "THEO": "you"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "hall",
+   "who": "CARLA",
+   "text": "You've been texting her as her dead brother?!",
+   "hit": true
+  },
+  {
+   "id": "freak",
+   "scene": "hall",
+   "who": "CARLA",
+   "text": "You sick little freak!"
+  },
+  {
+   "id": "every",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "Every night, your crush texts her dead brother's number. But that number is yours now."
+  },
+  {
+   "id": "miss",
+   "scene": "night",
+   "who": "MAYA",
+   "text": "Theo? I miss you so much."
+  },
+  {
+   "id": "answer",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "And one night, you answered."
+  },
+  {
+   "id": "alive",
+   "scene": "night",
+   "who": "MAYA",
+   "text": "I knew it! You're alive!",
+   "hit": true
+  },
+  {
+   "id": "smile",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "You wanted to tell her. But she smiled for the first time in a year."
+  },
+  {
+   "id": "deal",
+   "scene": "hall",
+   "who": "CARLA",
+   "text": "So text her this. Sign the house over to Aunt Carla.",
+   "say": "So text her this: sign the house over to Aunt Carla!"
+  },
+  {
+   "id": "or",
+   "scene": "hall",
+   "who": "CARLA",
+   "text": "Or she finds out it was you. Ten seconds!",
+   "hit": true
+  },
+  {
+   "id": "sign",
+   "scene": "kitchen",
+   "who": "MAYA",
+   "text": "If Theo says sign, I'll sign."
+  },
+  {
+   "id": "buzz",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "Your thumb is on send. Then your phone buzzes."
+  },
+  {
+   "id": "who",
+   "scene": "phone",
+   "who": "THEO",
+   "text": "That's my old number. Who are you?",
+   "hit": true
+  },
+  {
+   "id": "he",
+   "scene": "phone",
+   "who": "NARRATOR",
+   "text": "Theo is alive."
+  },
+  {
+   "id": "dont",
+   "scene": "boat",
+   "who": "THEO",
+   "text": "Don't tell Maya! Aunt Carla thinks she got rid of me.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Tell Maya, and Carla goes after him? Or send the lie, and Maya loses her home? A or B?"
+  }
+ ]
+}

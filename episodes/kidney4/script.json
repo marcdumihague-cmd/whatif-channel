@@ -19,8 +19,8 @@
   {
    "id": "hook",
    "scene": "ward",
-   "who": "DOCTOR",
-   "text": "He's refusing both kidneys! He's going to die!",
+   "who": "IVY",
+   "text": "You refused both kidneys?! You're going to die!",
    "hit": true
   },
   {
