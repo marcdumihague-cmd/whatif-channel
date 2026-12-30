@@ -1,10 +1,11 @@
 # kidney3: "I Secretly Gave My Crush's Dad My Kidney" Part 3, PROFILE cut (Ghost)
-**Status: finished and checked 2026-12-30, planned 18:00 UTC (user approved the profile post).**
+**Status: planned 2026-12-30 18:00 UTC (user approved the profile post); posted only with a PASS in quality.md.**
 Built from trial kidney3a, the better one: at 2.6 h 8,541 views, 3,989 reached, 17.3% skipped, 31.0 of 42 s watched, 6.5% likes. Part 2's vote: A (expose Brett) 224, both 48, B 16.
 What changed after reading the trial's comments:
 - 2 viewers saw a hole: Ivy matches, so why didn't she give her own dad a kidney? Now: "He told me I wasn't a match for Dad."
 - Many answered "take nothing". Now her dad offers it himself ("I've had mine. Take yours back!") and the doctor closes the third way ("Refuse both, and you're dead tonight").
 - First use of the cartoon light (`video/src/gk/light.tsx`): paler sets, Brett's shadow, one beam. New title and music.
+- The first cut looked too much like the trial in its first 18 s and reused 10 of 12 recordings. Now: own drawings for the first 22 s, every line recorded again, a shorter recap.
 
 ## Instagram
 ```
