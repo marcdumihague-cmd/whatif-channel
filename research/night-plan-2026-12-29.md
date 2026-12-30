@@ -20,5 +20,16 @@ lockedin's hotdog1 and forgot1: checked, pass.
 Posting 2026-12-30 (UTC), 7 trials + the profile post: 08:00 hear1, 09:00 kidney3a, 10:00 will1, 11:00 kidney3b, 12:00 hotdog1, 13:00 jail1, 15:00 forgot1 (or 12-31). Old plan: 08:00 hear1 | then ~1 h apart: kidney3a, will1, kidney3b, jail1, the others' trials | evening ~18:00 kidney3 on the profile.
 Comment rounds: 22:18, 23:28, 01:15 (own tasks).
 
+## Trial queue 2026-12-30 (one per hour, run by a scheduled task at xx:05, 09-15 UTC; skip what is already in youtube/ghost-posts.md; 08:00 hear1 has its own task)
+```
+09 scripts/ghost-trial.sh kidney3a "A = take Ivy's kidney 💔" "B = take yours back from her dad 😳"
+10 scripts/ghost-trial.sh will1 "A = sign it over, read dad's letter 💌" "B = let it burn, keep the house 🔥"
+11 scripts/ghost-trial.sh kidney3b "A = take Ivy's kidney 💔" "B = take yours back from her dad 😳"
+12 scripts/ghost-trial.sh hotdog1 "A = tell Jade 🫣" "B = steal the tape 📼"
+13 scripts/ghost-trial.sh jail1 "A = show her the video 📱" "B = keep it and own him 😈"
+15 scripts/ghost-trial.sh forgot1 "A = tell her 💔" "B = steal the ticket 🎟️"
+12-31: blind1 "A = let Walt tell them 👴" "B = take the handcuffs, catch the thief 🚔"
+```
+
 ## Needs the user
 (nothing yet)
