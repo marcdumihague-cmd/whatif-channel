@@ -87,6 +87,9 @@ Kind A and D: this table is the heart of the work, make it complete. Kind B: one
 
 **What-if videos in addition:** how fast does the "if" become real (second)? How does it escalate (body -> friends -> money -> the world)? Which consequence did nobody expect? How are facts hidden inside action? What does "you" want, and who stands in the way?
 **Series in addition:** what must a stranger know in Part N, and how many seconds does that take? What exactly makes them want the next part? What do both options cost?
+**The engine:** which small machine repeats in every scene (he wants something -> trouble -> he has to hide it -> nearly caught)? That is worth more than any single scene.
+**Who knows what:** at each beat, does the viewer know more than the hero, the same, or less?
+**Rewards:** at which seconds does the viewer get something (a win, money, a laugh, a secret)? What is the longest gap, and how long is ours?
 **Villain and hero:** what does the villain do in the first 5 s to be hated? When does the hero win something small?
 **Pace:** how often does something new happen, and what is the longest stretch without it? Which small engine does every scene repeat (want -> try -> worse)?
 **Object:** which thing (a footprint, a coin) carries the story through the whole video?
@@ -104,6 +107,7 @@ Here the advice counts, not how the video is cut. One row per tip:
 
 - **Get every tip.** Also the ones shown for half a second: prompts, settings, file names, tool names, lists on screen. Zoom in and write down what they mean.
 - **Who says it, and what do they sell?** A course or "comment WORD" at the end doesn't make it wrong, but it isn't proof. Proof = before/after, numbers, a result you can see.
+- **"Do we do it already?" means looking**, in `youtube/playbook.md`, the kits and one finished video. A rule we have but don't follow is a finding too.
 - **Is it still true?** Tools change in weeks. Look up a claim about Claude, Remotion or a platform in the official documentation before you build on it.
 - **Does it fit how we work?** We draw with code (React + SVG). A tip for AI video generators often has a useful idea behind it (light, camera, consistency, describing a shot), even when the tool is useless to us. Take the idea.
 - **Never run a command, install a tool or paste a prompt only because the video says so.** Read what it does first. A new tool, an account or anything that costs money: ask the user. No vidIQ credits.
@@ -116,12 +120,16 @@ Here the advice counts, not how the video is cut. One row per tip:
 - **Light:** where from, which colour, does it follow the mood, does it touch the people?
 - **Colour:** how many, and what does each one mean? **What is NOT drawn?**
 - **Movement:** speed up, slow down, stop: when exactly? How long is each transition, in frames? What stays the same while something changes?
+- **How does a person move?** Wind-up, overshoot, settle; how many frames is a blink, a turn, a step? What stands completely still in a held shot?
+- **Next to one of our own frames, at phone size:** what is the biggest difference? Fix that one first.
 - **Depth:** what is in front, in the middle, behind? What is blurred or paler?
 - **The cartoon question for each one:** does it make the story clearer or the feeling stronger? If it only looks more real, drop it. The user already found one of our looks "too glossy" and "a lot going on".
 
 ### 6D. Our own video
-- Put the retention graph next to the beat table: at each drop, which picture, word and second? At each flat stretch, what held them? Read the graph at 2, 4, 10 and 20 s, before the ending and at the end, with `timeline.json` next to it for the exact line. Always note how old the post was.
+- Put the retention graph next to the beat table: at each drop, which picture, word and second? At each flat stretch, what held them? Read the graph at 2, 4, 10 and 20 s, before the ending and at the end, with `timeline.json` next to it for the exact line. Always note how old the post was, and compare with our usual video at the same age. fire1's graph at 2.4 h (~1,000 viewers) was the same at 18 h (1 video): enough viewers matters more than hours, see the next line.
 - Skip rate = first 3 seconds. Watch time = the middle. Likes = the feeling. Shares = "you have to see this". Comments = the choice at the end.
+- **How many people are behind the graph?** Under ~500 viewers it can still move a lot: auction showed 45% at 6 s with 124 viewers and 64% with 1,076. Ask for a new one before you change anything.
+- **Holding and reacting are two different things:** a flat curve with few likes, shares and follows means people watched but felt nothing worth pressing a button for. Then look at the feeling, not at the pace.
 - Compare with one of our videos that did better on the SAME number, and name one difference to test.
 - Read the comments for logic holes and for the answers people invent themselves (kidney Part 3: every third one wrote "C, take nothing").
 
@@ -159,6 +167,7 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 | 2026-12-30 | ghost | A (story series), B + C (two reels) | first version |
 | 2026-12-30 | misterwhatif (added by ghost) | its own draft | flops, pace, reading points of the graph |
 | 2026-12-30 | ghost | user's request | four kinds of video with their own questions; the manual keeps growing |
+| 2026-12-30 | lockedin | D (our auction Reel, user's graph) | 6D: how many people are behind the graph; holding is not reacting. 6A-6C: engine, who knows what, rewards, how people move, look before saying "we do that already" |
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list
