@@ -126,7 +126,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **P16 ★** Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Things held up count too (forgot1: a ticket over her eye for 2.5 s). Look at every LOWER panel first (N: 3 of 3
   finished films checked on 2026-12-30 had a caption, card or object over a mouth or eye there)
 - **P17** Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U)
-- **P18** Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right.
+- **P18** Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right. Name tags in a lower panel count too. (N: jail1 had 4 at y 1800, under the caption)
 - **P19** Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U)
 - **P20** One or two colours that MEAN something, the same meaning all the way through.
 - **P21** Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H)
