@@ -118,6 +118,10 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 - **A new person without drawing one (misterwhatif, 2026-12-29, `video/src/mp/index.tsx`):** give the film its own entry and recolour an existing character
   there with `Object.assign(CAST.DOCTOR, ...)` / `FIT`. The doctor became a school cleaner: `bare` (no mask) and `cap` colour in the head, `apron` colour in the body
   (hides the stethoscope), yellow gloves. Other films keep the original doctor because only this entry changes it.
+- **Old-photo look and other tricks from blind1 (ghost, 2026-12-30, `video/src/gk/Blind.tsx`; not tested on views yet):** an SVG filter turns the whole film brown and
+  cream; a second one lets one colour through, so a colour can ARRIVE as the reveal. Hats and glasses go on any head through a React context (`BlindMan` in `head.tsx`).
+  Someone sitting = the same actor 210 px lower, chair back behind, blanket and chair arms in front, hands in the lap. Never put an `Actor` inside a `<g>` that sets
+  `stroke`: every part inherits the outline and the person turns black (wrap it in `<g stroke="none">`). Pull-back reveal: hold the close-up ~1 s, then 1 s back.
 - `face` below 0 MIRRORS the whole body: the `R` arm lands on the other side of the screen. For a hand on the left of the screen on
   somebody facing left, pose the `L` arm.
 
