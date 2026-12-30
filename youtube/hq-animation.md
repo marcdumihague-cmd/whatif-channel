@@ -100,7 +100,7 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 - `pose` and `emo` take one value or a list of `[time, value]`; the body eases between them with anticipation and overshoot.
 - **Poses:** stand, slump, handsPockets, fists, crossArms, handsOnHips, handOnChest, handsClasped, pointAt, phoneToEar, holdPhone,
   cheer, reachOut, hug, armAround, wipeTears, leanPush, typing, pressKey, shrug, thumbToSelf, holdHand, bed. A custom pose object works too.
-- **Emotions:** neutral, happy, love, smug, angry, furious, sad, cry, shocked, scared, worried, determined, laugh, asleep.
+- **Emotions:** neutral, happy, love, smug, angry, furious, sad, cry, shocked, scared, worried, determined, laugh, asleep. `shocked`, `furious` and `cry` keep the mouth OPEN in silence: on a listener 0.5 s at most, then `worried` / `sad` + `tears`; on a speaker start them when the line starts.
 - `face` / `turn` from -1 (left) to 1 (right). `outfit="gown"` puts anyone in a hospital gown. `run={1}` runs. Feet stand at `FLOOR` (1690);
   faces of a standing teen are near y 690-740.
 - `say(t, who)` (copy it from `video/src/lt/Film.tsx`) feeds the mouth through `lipAt()` in `core.tsx`: see "Lip-sync" above.

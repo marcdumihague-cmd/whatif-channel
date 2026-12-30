@@ -9,6 +9,8 @@ in the finished film costs a new render. So:
 - **Before each step, read the questions of that stage first**, then make it: stage 1 before choosing the idea, 2 before writing, 3 before voicing, 4 before drawing the first shot (P16: plan where the caption sits BEFORE placing a
   face), 6 before the title and caption.
 - **After each step, answer them** from what you really made, before starting the next one.
+- **AT THE END, GO THROUGH THE WHOLE LIST AGAIN ON THE FINISHED FILE (U, 2026-12-30: "don't remove the part of checking the checklist at the end also, that is vital").** Stage 1 to 7, top to bottom, with the final mp4 open;
+  every earlier answer that no longer fits is rewritten. Using the list along the way never replaces this. Something changed after it? Then the end check is done again on the new file.
 
 **How it works**
 1. When you start a video: `python3 scripts/quality-check.py new <name> reel|short|long` makes `episodes/<name>/quality.md` with every question below that fits.
@@ -138,7 +140,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **P25** The best shot of the video: which second? Is it on the most important line? If not, move it.
 - **P26 [reel]** The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice.
 - **P27** Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots in paint1 and mop1 had passed two earlier checks)
-- **P28** A big word that leaves the screen: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until={cut} />}`); ending it earlier only drops the letters on the face in the same shot.
+- **P28** A big word that leaves the screen, the hook title too: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until={cut} />}`); ending it earlier only drops the letters on the face in the same shot.
 
 - **P29** Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1, Mia was bald in 1 of 9 photos)
 - **P30** When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 showed a lonely bike)

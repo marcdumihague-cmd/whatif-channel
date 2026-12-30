@@ -40,7 +40,7 @@ const Maid: React.FC<P> = ({ t, b }) => <>
     </Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
-  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="NOBODY KNOWS" l2="SHE'S MY MOM" until={b - 0.35} y={290} /></AbsoluteFill>
+  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="NOBODY KNOWS" l2="SHE'S MY MOM" until={b} y={290} /></AbsoluteFill>
 </>;
 const M1 = f("mom", 0.42);
 const MomShot: React.FC<P> = ({ t, a, b }) => <>
@@ -110,7 +110,7 @@ const REED_POINT = { lean: 8, hip: 16, sh: 8, tilt: -4, head: 3, feet: [-104, 10
 const Fired: React.FC<P> = ({ t, a, b }) => { const c = f("fired", 0.42), n = pre("never"); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 870, 1.12, 1), C(560, 850, 1.2, 0)], [c, face(800, 590, 1.75, -2), face(800, 585, 1.95, 0)], [n, face(270, 760, 1.75, 1), face(270, 755, 2.05, 0)]]), [c, n])}>
     <Cafeteria t={t}><Actor who="DOCTOR" t={t} x={270} pose="handsClasped" emo={[[0, "worried"], [n, "cry"]]} tears={t > n} face={0.25} turn={0.35} {...LI} {...say(t, "MOM")} />
-      <Actor who="HALE" t={t} x={810} pose={[[0, REED_POINT], [n - 0.35, "crossArms"]]} emo="furious" face={-0.3} turn={-0.35} {...LI} {...say(t, "REED")} /></Cafeteria>
+      <Actor who="HALE" t={t} x={810} pose={[[0, REED_POINT], [n - 0.35, "crossArms"]]} emo={[[0, "determined"], [s("fired") + 0.12, "furious"]]} face={-0.3} turn={-0.35} {...LI} {...say(t, "REED")} /></Cafeteria>
   </Stage>
   <FX.Grade mood={t > n ? "cold" : "emergency"} o={0.35} />
   {t < c && <FX.Slam t={t} at={f("fired", 0.18)} until={c} text="FIRED" c={RED} y={320} />}
@@ -125,7 +125,7 @@ const Wink: React.FC<P> = ({ t, a, b }) => <>
 const K1 = f("film", 0.5);
 const FilmShot: React.FC<P> = ({ t, a, b }) => t < K1 ? <>
   <Stage cam={cuts(t, b, [[a, C(540, 860, 1.25, 1), C(620, 830, 1.42, 0)]])}>
-    <Cafeteria t={t}><Actor who="NOAH" t={t} x={860} pose="slump" emo={[[0, "sad"], [a + 0.6, "shocked"]]} face={-0.3} turn={-0.45} {...LI} /><Actor who="NORA" t={t} x={450} pose="holdPhone" emo="determined" face={0.25} turn={0.35} {...LI} {...say(t, "NORA")} /></Cafeteria>
+    <Cafeteria t={t}><Actor who="NOAH" t={t} x={860} pose="slump" emo={[[0, "sad"], [a + 0.5, "shocked"], [a + 1.0, "worried"]]} face={-0.3} turn={-0.45} {...LI} /><Actor who="NORA" t={t} x={450} pose="holdPhone" emo="determined" face={0.25} turn={0.35} {...LI} {...say(t, "NORA")} /></Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.4} />
 </> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - K1)})` }}><Clip t={t} k={clamp((t - K1) / Math.max(0.6, b - K1 - 0.15))} /></svg></AbsoluteFill>;

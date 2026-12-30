@@ -92,142 +92,149 @@ S32★ | yes | Against kidney1: its villain takes something you gave with your b
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
-V01★ |  | 
+V01★ | yes | hear.py on the voice track: all 14 lines match the script, word for word ("$30 million", "$9,000"). No WARNING left. For the user's ear: "Oh dear. I don't remember." (37.2 s), the joke hangs on its tone.
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
-V02★ |  | 
+V02★ | yes | mix.py: first line -13.0 dB, the others up to -17.0 dB, 21.5 dB above music and effects.
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
-V03★ |  | 
+V03★ | yes | "Burn" starts at 0.0 s in the timeline.
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
-V04 |  | 
+V04 | yes | Cole young and cruel, Gran an old woman, Noah a boy, Nora a girl, narrator apart: five different reference voices. I cannot listen: a human ear has to confirm it.
 <!-- Same character = same voice in every part. No `act` on recurring characters. (U) -->
-V05 |  | 
+V05 | yes | Noah, Nora, Cole and the narrator use the same reference files as fire1 and mop1; no act lines.
 <!-- Emotional lines have "!" or a `say` that carries the feeling; no flat reading on the most important line. -->
-V06 |  | 
+V06 | yes | "Burn it all!", "Wait!", "Because it was her husband's! Give it back!" carry the "!"; the quiet ones (31.2 s, 37.2 s) are calm on purpose.
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
-V07 |  | 
+V07 | no | 128 words in 45.6 s = 168 a minute, fine, but there is no real silence before "I painted a copy": 0.2 s only. Next film: 0.6 s before the twist.
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
-V08★ |  | 
+V08★ | yes | hf-check: music and effects above 3 kHz at -53.6 dB. Fire is a low rumble.
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
-V09 |  | 
+V09 | yes | 120 bpm, D minor (Dm C Bb A); mop1 is Am F G Em at 108, so not the same music.
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
-V10 |  | 
+V10 | yes | Fire under the yard, frame on the barrel, boots scraping at 13 s, a slam on $5 and on $9,000, the cloth dropping at 33.2 s.
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
-P01★ |  | 
+P01★ | fixed | 0, 0.1, 0.5, 1.0, 1.5 s looked at: Gran crying with open eyes, painting over the fire, Cole's angry face. Was: smaller people, one blinking. From 1.0 s Cole laughs in close-up.
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. (U) -->
-P02★ |  | 
+P02★ | yes | "Burn it all!" is there on frame 0, title "HE'S BURNING $30,000,000" says the price that nobody says until 4.8 s. The title was missing before this check.
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
-P03★ |  | 
+P03★ | yes | "He" = the one who holds the painting over the fire, alone in close-up from 1.0 s. No one else can be meant.
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
-P04 |  | 
+P04 | yes | A photo flies into the fire 0.0-0.5 s, cut to Cole's laugh at 0.95 s.
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
-P05★ |  | 
+P05★ | yes | Without sound: he burns her things, phone says 30M, he wipes boots on it, boy offers $5, he asks $9,000 or fire, two easels with ? ?, $0? / $30,000,000? over the painting. Clear.
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
-P06★ |  | 
+P06★ | fixed | Busiest frames: 24.5-25 s ($9,000, splash, Cole) and the vote. One slam and one caption each; the YOU tag no longer shares a frame with $5.
 <!-- The eye lands on the right thing first. The set is paler or darker than the person; no sign, door or pattern fights with the face. (U + H) -->
-P07★ |  | 
+P07★ | yes | Pink-yellow house is blurred and paler than the people. In the open the eye goes title, painting, fire.
 <!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, extras don't resemble the main cast. -->
-P08 |  | 
+P08 | yes | YOU at 15.4 s, "NORA, YOUR CRUSH" at 21 s, Gran in purple. YOU comes late; before that he is only the narrator's "you" and a shocked face at 14.5 s.
 <!-- A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds. -->
-P09 |  | 
+P09 | no | Two places: the yard and the room with the easels, plus the phone at 6.5 s. The whole story is one fight at one fire; a third place would only add a jump.
 <!-- Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U) -->
-P10 |  | 
+P10 | yes | Boots on the painting on "wipes his muddy boots", price tag on "worth 30 million", second canvas uncovered on "I painted a copy", money in hand on "every dollar".
 <!-- Pointing hands, looks and props point at the thing the line is about. -->
-P11 |  | 
+P11 | yes | Cole's hand holds the painting over the fire, Noah's hand holds the $5 to him, Gran's hand on Noah's chest on "pulls you close".
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
-P12★ |  | 
-<!-- Emotion: cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line. -->
-P13★ |  | 
+P12★ | yes | Every half second looked at: two arms, hands whole, no head cut off since the cameras were re-framed. Cole's arm at 13 s and 25 s is bent, not long. Gran blinks 0.1 s on "Let", not on the twist.
+<!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
+P13★ | fixed | Gran at 0 s was talking-open while Cole spoke, now closed with tears. "This is hideous" was a sad face, now angry brows and disgust. Noah's gritted teeth at 19 s and 42 s read as fear.
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
-P14 |  | 
+P14 | yes | Mud stays on the painting from 14 s to the end and is absent before and on the two canvases (Gran's memory). Same clothes and evening sky.
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
-P15 |  | 
-<!-- Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) -->
-P16★ |  | 
+P15 | yes | SEARCHING, MATCH FOUND, "The Blue Cat", 1931, COLLEGE MONEY: $9,000, vote cards: spelled right, whole, no logos.
+<!-- Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Things held  -->
+P16★ | yes | All four sheets, lower rows too: no text on a face. Vote cards end above the hair, the pill sits on the fire under the painting. $9,000 lands on Cole's hair for 0.3 s at 24.5 s, not on his face.
 <!-- Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U) -->
-P17 |  | 
+P17 | yes | Only $5 and $9,000 as big words. The price tag has a job (it says why his ignorance hurts) and turns into the question at 36 s.
 <!-- Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right. -->
-P18 |  | 
+P18 | yes | Title sits at 180-370 px, captions at about 1560 of 1920, vote cards from 210 px. Pill at 1360 px, left of the buttons.
 <!-- Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U) -->
-P19 |  | 
+P19 | yes | Matte cartoon kit with soft shade, no gloss, evening light only.
 <!-- One or two colours that MEAN something, the same meaning all the way through. -->
-P20 |  | 
+P20 | yes | Green = what it is worth, red = worth nothing or gone ($0?, card B). Purple sky and orange fire everywhere.
 <!-- Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H) -->
-P21 |  | 
+P21 | yes | Evening with one fire; the only pale scene is Gran's memory at 33 s, on the twist.
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
-P22★ |  | 
+P22★ | yes | Fire, balloons-coloured tree, embers and photos move; in the narrator's lines the painting swings over the fire. Quietest: Noah with his phone 26.5-28.7 s.
 <!-- Camera: a calm drift, the big move saved for the reveal. No shake. (U) -->
-P23 |  | 
+P23 | yes | Slow push-ins, no shake. The cut to the pale room is the big one.
 <!-- Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line. -->
-P24 |  | 
+P24 | yes | Shocked Noah at 14.5 s after the boots, Noah's fear at 19 s, Nora and Gran at 21 s, Noah at 35 s after the twist.
 <!-- The best shot of the video: which second? Is it on the most important line? If not, move it. -->
-P25 |  | 
+P25 | yes | 33.2-34.8 s: the cloth drops and there are two identical cats. It is on "I painted a copy", the most important line.
 <!-- The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice. -->
-P26 |  | 
+P26 | yes | 40.0-45.6 s, both faces, "every dollar you have" / "and pray it's the copy", the price flips between $0? and $30,000,000?.
 <!-- Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots -->
-P27 |  | 
-<!-- A big word that leaves the screen: do its falling letters cross a face in the next shot? End it ~0.3 s before the cut. -->
-P28 |  | 
+P27 | fixed | Six cameras re-framed (secret, five, which, Nora, price, vote): Cole's head was cut at the start or the end of the move. Now whole in every half second.
+<!-- A big word that leaves the screen: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until= -->
+P28 | fixed | $9,000 fell apart over Cole's face; it now ends on the cut at 25.4 s. The title falls at 2.0 s above his hair.
+<!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
+P29 | yes | Small pictures: the photo that burns at 0.0-0.5 s shows two plain heads, too small for faces on purpose; the cat on the phone is the same drawing as the painting.
+<!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
+P30 | yes | Cole's boot is seen on the painting at 13.0-14.3 s while mud stripes appear.
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ |  | 
+F01★ | yes | 92 frames, one every half second, looked at in order. Seen: 13.0 s boot starts 0.3 s before the narrator's word (fine), 18.5 s caption over the painting's lower frame, 15.0 s wipe crosses "Wait!" for 0.2 s.
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
-F02★ |  | 
+F02★ | yes | Purple wipe 14.9-15.2 s, ink splash 23.4-23.7 s, star burst 39.4-39.7 s: each under 0.4 s, nothing half-drawn left after.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
-F03★ |  | 
+F03★ | yes | Strips at 0, 18.9 and 31.8 s: closed on "b" of burn, open on "all", round on "Why", closed in the pause. Lip score 0.65.
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
-F04 |  | 
+F04 | yes | Word by word, two lines at most, white with dark edge on yard, phone and wood.
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
-F05★ |  | 
+F05★ | yes | Retold without sound: he burns a $30M painting without knowing, the boy could buy it, grandma has painted a copy, nobody knows which one hangs over the fire. Words alone make sense too.
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
-F06 |  | 
+F06 | yes | Shots 1-3 s. Longest: vote 5.6 s, with cards, price flip, his laugh and the pill inside it. Phone 2.4 s with the match at 7.3 s.
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
-F07 |  | 
+F07 | yes | Last word at 45.1 s, end 45.6 s, everything moves. It can run into "Burn it all!".
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
-F08★ |  | 
+F08★ | yes | Never posted anywhere; the version Ghost had is replaced: new title, opening framing, faces, ten cameras.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 |  | 
+F09 | yes | After the last change the whole film was rendered and all 92 frames looked at again.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
-K01★ |  | 
+K01★ | yes | "He's burning my grandma's things over 2 days of late rent. He has NO idea what that painting is worth": works alone, says nothing about the copy.
 <!-- Exactly 3 hashtags, never #pov. Instagram/TikTok `#animation #crush #storytime`, YouTube `#shorts #animation #crush`. (U) -->
-K02★ |  | 
+K02★ | yes | #animation #crush #storytime
 <!-- Both options and "Follow for Part N" in the caption, and two separate option comments ready, 2-6 words each, a hot verb first. -->
-K03 |  | 
+K03 | yes | Caption has "Pay him $9,000 or let it burn? Comment A or B" and "Follow for Part 2"; two option comments are in packaging.md.
 <!-- Right channel, right order: this account has all earlier parts, and the previous one is up. (U) -->
-K07 |  | 
+K07 | yes | Part 1 of a new series; a trial on Ghost first. My own account gets a new cut only after 24 h of numbers.
 <!-- Time: not within an hour of another trial, never 22:00-06:00 UTC. The user's yes for a Ghost profile post. (U) -->
-K08 |  | 
+K08 | yes | Trial planned 2027-01-01 13:05 UTC by Ghost, one a day from me, no profile post.
 
 ## Stage 7
 <!-- First 3 seconds -->
-G01★ |  | 
+G01★ | 8 | Weakest at 0.0 s: three things (Gran, painting, Cole) before the close-up at 1.0 s.
 <!-- Story: I want to know what happens next, all the way -->
-G02★ |  | 
+G02★ | 8 | Weakest at 6.8-10.4 s: the phone explains and nobody fights for 3.6 s.
 <!-- Villain and injustice: I'm angry -->
-G03★ |  | 
+G03★ | 8 | Weakest at 18 s, where he laughs like any bully; the boots at 13 s are the real cruelty.
 <!-- Feeling: something touches me -->
-G04★ |  | 
+G04★ | 7 | Weakest at 21 s: "her husband's" is the feeling and gets 1.5 s, with no picture of him.
 <!-- Easy to follow, also without sound -->
-G05★ |  | 
+G05★ | 9 | Weakest at 36 s: you must hold "copy" and "which one" together.
 <!-- Drawing: faces, bodies, light, colours -->
-G06★ |  | 
+G06★ | 8 | Weakest: the same yard behind nearly everything.
 <!-- Movement and rhythm: never boring -->
-G07★ |  | 
+G07★ | 8 | Weakest at 26.5-28.7 s: he only looks down at his phone.
 <!-- Voice, sound, mouths -->
-G08★ |  | 
+G08★ | 8 | Weakest: no silence before the twist, and nobody human here has heard it.
 <!-- Ending: I want to comment or see the next part -->
-G09★ |  | 
+G09★ | 9 | Weakest: B voters may think of "do both" by bargaining; the line gives no room for it.
 <!-- New: nothing on our accounts looks or feels like this one -->
-G10★ |  | 
+G10★ | 9 | Weakest: Cole as bully in a college jacket is known from fire1 and mop1.
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
-Z01★ |  | 
+Z01★ | fixed | 1) 0 s: no title, small crying-open Gran: title, closer, tears. 2) 10.6 s: sad face on "This is hideous": angry. 3) 6.8-10.4 s slow phone: kept, it is the reason to care; next film makes it a person's line.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ |  | 
+Z02★ | yes | The $30M is on screen from the first frame, faces fit the words, no cut heads, no letters on faces. Before: price at 4.8 s and six shots with a cut head.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
-Z03★ |  | 
+Z03★ | yes | Yes: the clearest choice we have, and the twist is one picture. What stops it from a 10 is the one place and the missing silence.
+<!-- What did this list miss, or ask for nothing? Change the question now, on `main` (new example, new question, or one less), and name it here. "Nothing"  -->
+Z05★ | yes | It missed the edges of camera moves and falling letters: P27 and P28 are new, with this film as the example; S27 got the hidden "both" from mop1.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 |  | 
+Z04 | no | Asked with the hand-over on 2026-12-30: Ghost looks at this file before it trials it on 01-01.
+VERDICT: PASS 2026-12-30 13:23 UTC [77d130667bf536f0c3c748ed02d97d04]
