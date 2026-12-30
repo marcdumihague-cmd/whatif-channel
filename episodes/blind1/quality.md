@@ -66,7 +66,7 @@ S18 | yes | no scene is there only for sharing
 <!-- Mostly people talking to each other; the narrator only bridges. Dialogue lines 2-8 words, everything sayable in one breath. (U) -->
 S19 | yes | 7 spoken lines, 5 by the narrator
 <!-- A 12-year-old understands every line on first hearing. No word needs a dictionary. -->
-S20 | yes | everyday words
+S20 | yes | read all 12 lines again: hardest words are "handcuffs" and "faking", both known at 12
 <!-- Each character sounds different: cover the names, can you still tell who speaks? -->
 S21 | yes | Preston shouts and sneers, Nell is hurt, Walt is calm and dry
 <!-- Numbers are digits in `text` and spelled out in `say` where the ear must catch them. No line ends on a weak short word. -->
@@ -96,7 +96,7 @@ V01★ | yes | the finished file was transcribed: every word right. Not heard by
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
 V02★ | yes | line 1 -12.7 LUFS, the others -13.3 to -16.0
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
-V03★ | yes | 0.00 s
+V03★ | yes | measured: the first word "Thief!" starts at 0.00 s
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
 V04 | yes | from the cast: an old man's voice for Walt, a young one for Preston; not heard by us
 <!-- Same character = same voice in every part. No `act` on recurring characters. (U) -->
@@ -237,4 +237,4 @@ Z03★ | yes | yes for a trial: the best twist of our new Part 1s, clean picture
 Z05★ | yes | P13 (crying listener) and P28 (falling letters) found mistakes here too, so they stay
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | called finished this morning; the fresh look today found three mistakes in it
-VERDICT: NOT YET 2026-12-30 13:43 UTC, 2 open
+VERDICT: PASS 2026-12-30 13:47 UTC [3f2a77dd71aa24895cc9c9981718f80f]
