@@ -92,7 +92,7 @@ S32★ | yes | against kidney1: a better twist and the viewer knows more, but le
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
-V01★ |  | 
+V01★ | yes | the finished file was transcribed: every word right. Not heard by us
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
 V02★ | yes | line 1 -12.7 LUFS, the others -13.3 to -16.0
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
@@ -237,3 +237,4 @@ Z03★ | yes | yes for a trial: the best twist of our new Part 1s, clean picture
 Z05★ | yes | P13 (crying listener) and P28 (falling letters) found mistakes here too, so they stay
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | called finished this morning; the fresh look today found three mistakes in it
+VERDICT: NOT YET 2026-12-30 13:43 UTC, 2 open
