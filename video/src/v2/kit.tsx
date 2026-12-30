@@ -432,7 +432,7 @@ export const Captions: React.FC<{ t: number; lines: { who: string; text: string;
   const chunk = chunks.find((c) => c.includes(cur)) ?? chunks[0];
   const color = colors[line.who] ?? "#FFFFFF";
   return (
-    <div style={{ position: "absolute", left: 120, right: 120, top: y, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 68, lineHeight: 1.1, letterSpacing: -0.5 }}>
+    <div style={{ position: "absolute", left: 120, right: 120, top: y, textAlign: "center", textWrap: "balance", fontFamily: font, fontWeight: 900, fontSize: 68, lineHeight: 1.1, letterSpacing: -0.5 }}>
       {chunk.map((i) => {
         const on = i === cur, k = on ? pop(t, times[i]) : 1;
         return (
