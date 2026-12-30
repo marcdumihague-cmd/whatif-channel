@@ -207,8 +207,5 @@ After every video we study and every video of ours with 24 h numbers, in the sam
 | Date | Chat | Learned from | What changed |
 |---|---|---|---|
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
-<<<<<<< HEAD
-=======
 | 2026-12-30 | misterwhatif | mop1 and paint1, both already called finished | S25/S26 can be n/a in Part 1; "first" = hidden "both" (S27); P27 edges of a camera move; P28 falling letters |
->>>>>>> origin/main
 | 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | made WITH the list from the first idea on, `mistakes`, Z05 (user); improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |
