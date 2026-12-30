@@ -84,5 +84,9 @@
  "dean": {
   "text": "Hey, relax, man. Nobody's ever gonna find out, okay? It's your word against mine. And who do you think they're gonna believe?",
   "design": "An eighteen year old American male with a low, smooth, slightly raspy voice, athletic and confident, speaking quickly and clearly. Emotion: cocky, threatening under a friendly smile, desperate when scared."
+  },
+ "toby": {
+  "text": "Wait, please, please don't tell anybody. I didn't mean to do it. I just forgot, and now everybody is looking for him.",
+  "design": "A real nine year old American boy with a small, high, soft child's voice, unbroken, slightly breathless. He is scared and close to tears, pleading quietly. Emotion: afraid, sorry, begging."
  }
 }
