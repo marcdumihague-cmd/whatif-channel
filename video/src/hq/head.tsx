@@ -64,6 +64,23 @@ const EMO: Record<Emo, Partial<A>> = {
   laugh: { o: 0, cl: -1.15, lo: 0.8, by: 13, ba: -8, ck: 1, bl: 0.6, mw: 1.5, mc: 14, mo: 42, th: 1, p: 2.8, sq: 1.02, pit: -0.7 },
   asleep: { o: 0, cl: 0.8, by: -1, ba: -3, mc: 1, mw: 0.7, mo: 4, pit: 0.8, rol: 7 },
 };
+// Stronger acting (user, 2026-12-30: "work on the facial expressions"): eyes squeeze, brows travel twice as far, mouths fill the lower face, and the feeling stays in the mouth while they talk.
+// Opt in per film, so finished films don't change: <BigFaces.Provider value={true}>.
+export const BigFaces = React.createContext(false);
+const BIG: Partial<Record<Emo, Partial<A>>> = {
+  happy: { o: 0.8, lo: 0.8, by: 13, mw: 1.6, mc: 18, mo: 25 },
+  love: { pu: 1.4, ir: 1.18, by: 15, ba: -11, mc: 18, mw: 1.25, lo: 0.5, rol: 9 },
+  smug: { o: 0.72, lo: 0.46, ang: 0.26, asy: 24, by: -3, ba: 8, mc: 12, sk: 1.3, mw: 1.3, pit: -0.9, rol: -8 },
+  angry: { o: 0.86, lo: 0.46, ang: 0.8, by: -13, ba: 21, bs: 10, mc: -14, mw: 1.35, mo: 16, nw: 0.9 },
+  furious: { o: 1.12, lo: 0.42, ang: 0.92, pu: 0.45, by: -15, ba: 27, bs: 13, mc: -15, mw: 1.7, mo: 50, sq: 1.04, bl: 0.9 },
+  sad: { o: 0.8, lo: 0.12, ang: -0.7, by: 9, ba: -25, bs: 8, mc: -18, mw: 1.1, te: 0.6, pit: 1, rol: 7 },
+  cry: { o: 0.74, lo: 0.42, ang: -0.8, by: 7, ba: -29, bs: 11, mc: -21, mw: 1.55, mo: 34, nw: 0.8 },
+  shocked: { o: 1.66, pu: 0.38, ir: 0.7, by: 33, bar: 2.2, mo: 60, mw: 0.82, sq: 1.1 },
+  scared: { o: 1.46, pu: 0.34, ir: 0.66, by: 20, ba: -28, bs: 9, mw: 1.5, mc: -13, mo: 22 },
+  worried: { o: 1.06, ang: -0.6, by: 10, ba: -25, bs: 9, mc: -13, mw: 1 },
+  determined: { o: 0.86, lo: 0.38, ang: 0.68, by: -12, ba: 18, bs: 8, mc: -8, mw: 1.1 },
+  laugh: { by: 18, mw: 1.75, mc: 19, mo: 56, sq: 1.04, pit: -1.1 },
+};
 // mouth shapes: w width, o opening px, p squareness, th upper teeth, tb both teeth rows, to tongue, tu tongue tip up, gv lip under teeth
 type Vis = { w: number; o: number; p: number; th: number; tb: number; to: number; tu: number; gv: number };
 const V0: Vis = { w: 1, o: 0, p: 2.2, th: 0, tb: 0, to: 0, tu: 0, gv: 0 };
@@ -114,10 +131,10 @@ export const skinTones = (who: Who, light: Light = DAY) => toner(light)(CAST[who
 // ---------- pose ----------
 const FAR: [number, number][] = [[-246, -4], [-200, 0], [-160, 3], [-140, 0], [-122, -6], [-98, 3], [-62, 3], [-34, 15], [-14, 32]];
 const NEAR: [number, number][] = [[-246, 2], [-200, 4], [-160, 12], [-122, 19], [-92, 17], [-58, 10], [-30, 16], [-14, 26]];
-const pose = (q: HeadProps) => {
+const pose = (q: HeadProps, big = false) => {
   const { who, t, emo, look = { x: 0, y: 0 }, lip, talk, tears, seed = who.charCodeAt(0) + who.length } = q, D = CAST[who], L = q.light ?? DAY, T = toner(L), sw = clamp(q.swing ?? 0, -2, 2);
   const key = keyed(t, emo), s = key.since, changed = key.a !== key.b;
-  const k = !changed || s > 1.2 ? 1 : s < 0.07 ? -0.13 * sin((PI * s) / 0.07) : spring(s, 0.07, 0.42), a = { ...N, ...EMO[key.a] }, b = { ...N, ...EMO[key.b] };
+  const k = !changed || s > 1.2 ? 1 : s < 0.07 ? -0.13 * sin((PI * s) / 0.07) : spring(s, 0.07, 0.42), a = { ...N, ...EMO[key.a], ...(big && BIG[key.a]) }, b = { ...N, ...EMO[key.b], ...(big && BIG[key.b]) };
   const e = Object.fromEntries(Object.keys(N).map((x) => [x, lerp(a[x as keyof A], b[x as keyof A], k)])) as A;
   if (tears) e.te = max(e.te, 0.85);
   // laughing shakes, crying sobs, sleeping breathes
@@ -138,7 +155,7 @@ const pose = (q: HeadProps) => {
   let v = lip?.v ?? "X", o = lip?.o ?? 0, speaking = !!lip && v !== "X";
   if (!lip && talk) { const n = t * 6.4 + seed, j = floor(n), f = n - j; v = "BCDHECGFA"[floor(rnd(j + seed) * 9)]; o = sin(PI * clamp(f * 1.05)) * (0.45 + 0.55 * rnd(j * 5 + 1)) * (noise(t * 1.1, seed) > -0.62 ? 1 : 0); speaking = o > 0.02; }
   const m = { ...V0, w: 1, o: e.mo, p: e.p, th: e.th, tb: e.tb, to: e.mo > 20 ? 0.8 : 0.2 };
-  if (speaking) { const z = { ...V0, ...VIS[v] }, big = 1 + clamp(e.mo / 90, 0, 0.35); m.w = z.w; m.o = z.o * (0.3 + 0.7 * clamp(o)) * big; m.p = z.p; m.th = z.th; m.tb = max(z.tb, z.th && e.nw > 0.5 ? 0.7 : 0); m.to = z.to; m.tu = z.tu; m.gv = z.gv; }
+  if (speaking) { const z = { ...V0, ...VIS[v] }, loud = 1 + clamp(e.mo / (big ? 70 : 90), 0, big ? 0.75 : 0.35); m.w = z.w; m.o = z.o * (0.3 + 0.7 * clamp(o)) * loud; m.p = z.p; m.th = z.th; m.tb = max(z.tb, z.th && e.nw > 0.5 ? 0.7 : 0); m.to = z.to; m.tu = z.tu; m.gv = z.gv; }
   const pitch = e.pit + look.y * 0.25 + noise(t * 0.5, seed + 9) * 0.09, dy = pitch * 8, jaw = m.o * 0.64;
   const trem = e.shk * 1.3, rol = e.rol * (turn < 0 ? -1 : 1) + noise(t * 0.55, seed) * 1.1 - sw * 2 + noise(t * 17, seed) * trem * 0.4, ox = noise(t * 21, seed + 1) * trem, oy = noise(t * 0.7, seed + 2) * 1.5 - ha * 5 + slp * sin(t * 1.7) * 2;
   const ant = changed && s < 0.07 ? sin((PI * s) / 0.07) * 0.02 : 0, sq = e.sq - ant + noise(t * 0.8, seed + 4) * 0.003;
@@ -150,7 +167,7 @@ const pose = (q: HeadProps) => {
   const hp = (x: number, y: number, f = 0): P => [f >= 0 ? lerp(x * (1 - 0.03 * abs(turn)) - 5 * turn, X(clamp(x, -96, 96)) + (x - clamp(x, -96, 96)), f) : x + 22 * turn * f, y + dy * (f > 0 ? 0.75 * f : 0.6 * f)];
   // follow-through: tips lag, every lock on its own clock
   const flow = (p: P[], id: number, amp = 1): P[] => p.map(([x, y], j) => { const u = j / (p.length - 1), w = u * u * amp; return [x + w * (noise(t * 0.9 - u * 0.7 + id * 0.37, id + seed) * 3.4 - sw * 17) - w * rol * 0.35, y + w * (noise(t * 0.8 - u * 0.5, id + seed + 40) * 1.8 - abs(sw) * 3 - ha * 3)]; });
-  return { D, L, T, e, m, X, turn, th, gx, gy, dy, jaw, xf, face, hp, flow, sw, t, seed, who, sk: T(D.skin, 1, 0.13), hr: who === "BRETT" ? soft(T(D.hair, 1, 0.1)) : T(D.hair), lau, gown: q.outfit === "gown" };
+  return { big, D, L, T, e, m, X, turn, th, gx, gy, dy, jaw, xf, face, hp, flow, sw, t, seed, who, sk: T(D.skin, 1, 0.13), hr: who === "BRETT" ? soft(T(D.hair, 1, 0.1)) : T(D.hair), lau, gown: q.outfit === "gown" };
 };
 type Pose = ReturnType<typeof pose>;
 
@@ -317,7 +334,7 @@ const Eye: React.FC<{ q: Pose; S: number; id: string }> = ({ q, S, id }) => {
 };
 
 const Brow: React.FC<{ q: Pose; S: number; o?: number }> = ({ q, S, o = 1 }) => {
-  const { D, e, X, T, dy, L } = q, y = D.ey + dy - D.bg - e.by - (S > 0 ? e.asy : -e.asy * 0.35), c = T(D.brow), w = D.bw;
+  const { D, e, X, T, dy, L } = q, y = D.ey + dy - D.bg - e.by - (S > 0 ? e.asy : -e.asy * 0.35), c = T(D.brow), w = D.bw * (q.big ? 1.3 : 1);
   const p: P[] = [[X(S * (D.ex - D.ew * 0.5 + 1 - e.bs)), y + 2 + (e.ba + D.ba) * 0.95], [X(S * (D.ex - D.ew * 0.12 - e.bs * 0.6)), y - 1 - 2 * e.bar * (D.arch ?? 1) + e.ba * 0.4], [X(S * (D.ex + D.ew * 0.24)), y - 3 - 4 * e.bar * (D.arch ?? 1) - e.ba * 0.2], [X(S * (D.ex + D.ew * 0.62)), y + 5 - e.ba * 0.42]];
   const pr = (k: number) => w * (k < 0.12 ? 0.6 + k * 3.3 : 1 - ((k - 0.12) / 0.88) ** 1.7 * 0.88);
   return <g opacity={o}>
@@ -347,8 +364,8 @@ const Nose: React.FC<{ q: Pose }> = ({ q }) => {
 };
 
 const mouthGeo = (q: Pose) => {
-  const { D, e, m, X, dy, t } = q, w = D.hw * 1.15 * m.w * lerp(1, e.mw, m.o > 0 && m.w < 0.8 ? 0.45 : 1), y0 = D.my + dy + (m.gv ? -1 : 0) - max(0, e.mc) * 0.12, op = max(0, m.o) * 1.13, wob = (u: number) => e.wob * (sin(u * 7 + t * 11) * 1.8 + noise(t * 9 + u * 2, 7) * 1.6) * (1 - 0.4 * abs(u));
-  const mc = e.mc * (m.w < 0.8 ? 0.4 : 1), bend = (u: number) => -mc * (u * u - 0.4) * (1 + e.sk * 0.95 * u) - e.sk * (u > 0 ? 7 * u * u : -1.5 * u * u), xx = (u: number, z = 7) => X(u * w + e.sk * 4, z * (1 - u * u) + 1);
+  const { D, e, m, X, dy, t } = q, w = D.hw * 1.15 * m.w * lerp(1, e.mw, m.o > 0 && m.w < 0.8 ? (q.big ? 0.7 : 0.45) : 1), y0 = D.my + dy + (m.gv ? -1 : 0) - max(0, e.mc) * 0.12, op = max(0, m.o) * 1.13, wob = (u: number) => e.wob * (sin(u * 7 + t * 11) * 1.8 + noise(t * 9 + u * 2, 7) * 1.6) * (1 - 0.4 * abs(u));
+  const mc = e.mc * (m.w < 0.8 ? (q.big ? 0.8 : 0.4) : 1), bend = (u: number) => -mc * (u * u - 0.4) * (1 + e.sk * 0.95 * u) - e.sk * (u > 0 ? 7 * u * u : -1.5 * u * u), xx = (u: number, z = 7) => X(u * w + e.sk * 4, z * (1 - u * u) + 1);
   const yU = (u: number) => y0 + bend(u) * (op > 6 && e.mc > 0 ? 0.8 : 1) + wob(u) - op * 0.2 * (1 - abs(u) ** (m.p + 0.4)) - e.nw * 2 * (1 - u * u);
   const yL = (u: number) => y0 + bend(u) + wob(u + 0.3) * 0.7 + op * 0.8 * (1 - abs(u) ** m.p) ** (m.p > 2.9 ? 0.6 : 0.8);
   const rd = clamp((0.98 - w / (D.hw * 1.15)) / 0.15) * clamp(op / 10) * (e.tb > 0.5 && m.w === 1 ? 0 : 1), oval = (u: number) => Math.sqrt(max(0, 1 - u * u)); // small open mouths become real O shapes
@@ -414,7 +431,7 @@ const Tears: React.FC<{ q: Pose }> = ({ q }) => {
   return <g opacity={clamp((e.te - 0.5) * 4)}>{[-1, 1].map((S) => {
     const p: P[] = [[X(S * (D.ex + 4)), D.ey + dy + D.eL * (1 - e.lo * 1.4) + 1], [X(S * (D.ex + 8), 4), D.ey + dy + 26], [X(S * (D.ex + 5), 3), D.ey + dy + 50], [X(S * (D.ex - 2), 2), -44 + q.jaw * 0.5], [X(S * (D.ex - 12)), -28 + q.jaw]], f = (t * 0.62 + rnd(seed + S)) % 1, g = f < 0.25 ? f * 0.5 : 0.125 + ((f - 0.25) / 0.75) ** 1.7 * 0.9, a = at(p, g), r = 6.4 * clamp(f * 6) * clamp((1 - f) * 8), g2 = ((t * 0.41 + rnd(seed + S + 9)) % 1) ** 1.5, b = at(p, g2);
     return <g key={S}>
-      <path d={ribbon(p, (k) => 8.5 * (1 - k * 0.4) + noise(k * 6 + t * 2, S + 4) * 0.8, { b: 0.96 })} fill="#A9DBFF" opacity={0.45} /><path d={ribbon(p, (k) => 2.2 * (1 - k * 0.6), { b: 0.94, off: () => 2 })} fill="#FFF" opacity={0.85} />
+      <path d={ribbon(p, (k) => (q.big ? (8 + k * 5) * Math.sqrt(1 - clamp((k - 0.82) / 0.18) ** 2) : 8.5 * (1 - k * 0.4)) + noise(k * 6 + t * 2, S + 4) * 0.8, { b: 0.96 })} fill={q.big ? "#BCE6FF" : "#A9DBFF"} opacity={q.big ? 1 : 0.45} stroke={q.big ? INK : "none"} strokeWidth={2.2} strokeLinejoin="round" /><path d={ribbon(p, (k) => 2.2 * (1 - k * 0.6), { b: 0.94, off: () => 2 })} fill="#FFF" opacity={0.85} />
       <path d={`M${f1(a[0])} ${f1(a[1] - r * 2.1)}q${f1(r * 1.5)} ${f1(r * 2)} 0 ${f1(r * 3.3)}q${f1(-r * 1.5)} ${f1(-r * 1.3)} 0 ${f1(-r * 3.3)}`} fill="#CFEFFF" stroke="#5C86B8" strokeWidth={1} /><circle cx={a[0] - 1} cy={a[1] + 1} r={r * 0.3} fill="#FFF" /><circle cx={b[0]} cy={b[1]} r={3.2 * sin(PI * g2)} fill="#E6F7FF" />
     </g>;
   })}</g>;
@@ -475,7 +492,7 @@ const Defs: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
 const shades = (q: Pose, off: number): P[] => { const sd = -q.L.side, j = q.jaw, x = (v: number) => q.X(sd * (v + off)); return [[x(20), -262], [x(48), -212], [x(58), -170], [x(50), -146], [x(60), -120], [x(60), -98], [x(42), -78], [x(34), -60], [x(36), -44 + j * 0.5], [x(16), -18 + j], [x(8), 10 + j], [sd * 150, 10 + j], [sd * 150, -262]]; };
 
 export const HeadBack: React.FC<HeadProps> = (p) => {
-  const id = React.useId().replace(/:/g, "") + "_", q = pose(p), { hp, hr, T } = q, who = q.D.bare && !q.D.bun ? "NORA" : HAIR[q.who] ?? q.who, c = q.D.bun ? hr : who === "DOCTOR" ? T("#2F9C98") : who === "BRETT" ? T("#B5863A") : hr;
+  const id = React.useId().replace(/:/g, "") + "_", q = pose(p, React.useContext(BigFaces)), { hp, hr, T } = q, who = q.D.bare && !q.D.bun ? "NORA" : HAIR[q.who] ?? q.who, c = q.D.bun ? hr : who === "DOCTOR" ? T("#2F9C98") : who === "BRETT" ? T("#B5863A") : hr;
   if (who === "IVY" || who === "NORA") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-112, -160], [-116, -60], [-122, 40], [-108, 130], [-50, 176], [10, 184], [60, 178], [112, 136], [124, 40], [118, -60], [114, -160], [60, -240]].map(([x, y]) => hp(x, y, -1)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /><Locks q={q} L={who === "NORA" ? NORA_BACK : IVY_BACK} id={130} c={{ h: hr.l, l: hr.m, m: hr.s, s: hr.d, d: hr.d }} /></g>;
   if (who === "LNORA") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-108, -170], [-114, -90], [-106, -22], [-60, 4], [0, 8], [60, 4], [106, -22], [114, -90], [108, -170], [60, -240]].map(([x, y]) => hp(x, y, -0.8)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /></g>;
   // back of the skull and nape: only seen when the head turns; bun = hair tied low, at the side
@@ -496,7 +513,7 @@ const Blind: React.FC<{ q: Pose; k: number }> = ({ q, k }) => { const { X, D, dy
   {k < 100 && <g opacity={clamp((100 - k) / 12)}><path d={`M${f1(X(-88))} ${f1(y - 8)}L${f1(X(88))} ${f1(y - 8)}`} strokeWidth={7} fill="none" />{c.map((x, i) => <g key={i}><circle cx={x} cy={y} r={33} fill="#17141C" strokeWidth={6} /><path d={`M${f1(x - 17)} ${f1(y + 4)}Q${f1(x - 15)} ${f1(y - 17)} ${f1(x + 4)} ${f1(y - 19)}`} stroke="#FFF" strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.85} /></g>)}</g>}</g>; };
 const pt2 = (p: P) => `${f1(p[0])} ${f1(p[1])}`;
 export const Head: React.FC<HeadProps> = (p) => { const blind = React.useContext(BlindMan);
-  const id = React.useId().replace(/:/g, "") + "_", q = pose(p), { D, e, L, X, sk, who, T, face, turn, dy, t } = q, fp = sp(face, true, 0.155), doc = who === "DOCTOR", sd = -L.side;
+  const id = React.useId().replace(/:/g, "") + "_", q = pose(p, React.useContext(BigFaces)), { D, e, L, X, sk, who, T, face, turn, dy, t } = q, fp = sp(face, true, 0.155), doc = who === "DOCTOR", sd = -L.side;
   const cheek = (S: number, dx = 0): P => [X(S * (D.ex + 9 + dx)), D.ey + dy + 34 - e.ck * 4], sweat = (t * 0.35 + 0.2) % 1, hairOf = HAIR[who] ?? who, fringe = hairOf === "ME" ? ME_FRINGE : hairOf === "IVY" ? IVY_BANGS : hairOf === "LNORA" ? LNORA_BANGS : hairOf === "NORA" ? NORA_BANGS : hairOf === "MILO" ? MILO_FRINGE : [];
   return (
     <g transform={q.xf}>
