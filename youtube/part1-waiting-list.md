@@ -19,7 +19,7 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 | Part 1 | Story in one line | Villain | Look | Made by | Status |
 |---|---|---|---|---|---|
 | hear1 | Everyone thinks you're deaf; you hear him steal your $80,000 | Blake, friend | cut paper, colour | lockedin | checked, trial 12-30 |
-| hotdog1 | Your crush robs the gas station with a banana; you're in the hot dog suit | the boss, who takes her house | night noir, colour | lockedin | checked by ghost, trial 12-30 |
+| hotdog1 | Your crush robs the gas station with a banana; you're in the hot dog suit | the boss, who takes her house | night noir, colour | lockedin | checked by ghost, trial 12-30; trial 12-30: 1.9 h 1,687 views / 1,211 reached, skip 33.1%, 1.5% likes, nearly stopped: not continued unless 24 h changes it |
 | forgot1 | Your girlfriend forgot the last year; her ex says he's her boyfriend, for her $2,000,000 | Tyler, the ex | soft pastel | lockedin | quality check PASS, new version on media 12-30; trial 12-30 or 12-31 |
 | will1 | Your stepmom throws you out; at midnight the house is yours | Vera, stepmother | navy + gold print, full screen | ghost | checked, trial 12-30 |
 | jail1 | You did a year in jail for her brother's crash | Dean, her brother | black-and-white comic, orange | ghost | checked, trial 12-30 |
