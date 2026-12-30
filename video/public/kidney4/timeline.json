@@ -1,0 +1,275 @@
+{
+ "duration": 44.61,
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "ward",
+   "who": "DOCTOR",
+   "text": "He's refusing both kidneys! He's going to die!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.453,
+   "at": [
+    0.0,
+    0.18,
+    0.34,
+    0.76,
+    1.54,
+    1.66,
+    1.8,
+    1.98
+   ]
+  },
+  {
+   "id": "said",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Ivy's kidney could kill Ivy. Taking yours back kills her dad. So many of you said: take neither.",
+   "start": 2.633,
+   "end": 8.305,
+   "at": [
+    2.63,
+    3.15,
+    3.33,
+    3.57,
+    3.85,
+    4.82,
+    4.95,
+    5.13,
+    5.33,
+    5.53,
+    5.69,
+    6.55,
+    6.71,
+    6.85,
+    7.01,
+    7.07,
+    7.61,
+    7.81
+   ]
+  },
+  {
+   "id": "beg",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "No! Take mine! I can't lose you!",
+   "hit": true,
+   "start": 8.485,
+   "end": 12.346,
+   "at": [
+    8.48,
+    10.02,
+    10.16,
+    11.11,
+    11.14,
+    11.46,
+    11.64
+   ]
+  },
+  {
+   "id": "shake",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You shake your head. And you sign one last paper.",
+   "start": 12.526,
+   "end": 15.363,
+   "at": [
+    12.53,
+    12.73,
+    12.91,
+    13.09,
+    13.87,
+    13.91,
+    13.99,
+    14.21,
+    14.43,
+    14.71
+   ]
+  },
+  {
+   "id": "loser",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "Is the loser dead yet? I've got a party tonight.",
+   "hit": true,
+   "say": "Is the loser dead yet? I've got a party tonight!",
+   "start": 15.543,
+   "end": 17.932,
+   "at": [
+    15.54,
+    15.84,
+    15.96,
+    16.14,
+    16.46,
+    16.88,
+    16.96,
+    17.04,
+    17.12,
+    17.34
+   ]
+  },
+  {
+   "id": "faked",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "You faked your blood test! He lost his last day because of you!",
+   "start": 18.112,
+   "end": 22.264,
+   "at": [
+    18.11,
+    18.77,
+    18.81,
+    19.09,
+    19.33,
+    20.37,
+    20.41,
+    20.59,
+    20.79,
+    20.95,
+    21.29,
+    21.57,
+    21.77
+   ]
+  },
+  {
+   "id": "click",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Click. Handcuffs.",
+   "start": 22.444,
+   "end": 23.698,
+   "at": [
+    22.44,
+    22.91
+   ]
+  },
+  {
+   "id": "wait",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "Wait! He can have my kidney!",
+   "hit": true,
+   "start": 23.878,
+   "end": 25.84,
+   "at": [
+    23.88,
+    24.64,
+    24.74,
+    24.86,
+    25.04,
+    25.2
+   ]
+  },
+  {
+   "id": "late",
+   "scene": "ward",
+   "who": "DOCTOR",
+   "text": "You were never even a match.",
+   "start": 26.02,
+   "end": 27.626,
+   "at": [
+    26.02,
+    26.3,
+    26.4,
+    26.56,
+    26.84,
+    27.0
+   ]
+  },
+  {
+   "id": "back",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "You're the loser, Brett.",
+   "hit": true,
+   "start": 27.806,
+   "end": 29.918,
+   "at": [
+    27.81,
+    28.51,
+    28.61,
+    28.89
+   ]
+  },
+  {
+   "id": "stops",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Your heart stops. Ivy never lets go of your hand.",
+   "start": 30.098,
+   "end": 33.301,
+   "at": [
+    30.1,
+    30.48,
+    30.62,
+    31.86,
+    31.88,
+    32.2,
+    32.44,
+    32.6,
+    32.72,
+    32.8
+   ]
+  },
+  {
+   "id": "year",
+   "scene": "park",
+   "who": "NARRATOR",
+   "text": "One year later, her dad runs again. With your kidney.",
+   "start": 33.651,
+   "end": 37.0,
+   "at": [
+    33.65,
+    33.99,
+    34.19,
+    34.59,
+    34.65,
+    34.87,
+    35.15,
+    36.26,
+    36.31,
+    36.45
+   ]
+  },
+  {
+   "id": "girl",
+   "scene": "park",
+   "who": "NARRATOR",
+   "text": "And this little girl? That last paper gave her your heart.",
+   "start": 37.18,
+   "end": 40.533,
+   "at": [
+    37.18,
+    37.52,
+    37.66,
+    37.9,
+    38.98,
+    39.04,
+    39.22,
+    39.56,
+    39.82,
+    39.96,
+    40.1
+   ]
+  },
+  {
+   "id": "end",
+   "scene": "park",
+   "who": "NARRATOR",
+   "text": "You saved them both. Would you have done it?",
+   "start": 40.713,
+   "end": 43.41,
+   "at": [
+    40.71,
+    41.27,
+    41.45,
+    41.73,
+    42.83,
+    42.85,
+    42.97,
+    43.03,
+    43.17
+   ]
+  }
+ ]
+}
