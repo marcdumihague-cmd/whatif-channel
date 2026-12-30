@@ -19,6 +19,7 @@ import { T } from "../tw/sets";
 import { ME, ELLA, DAD } from "../ow/Short";
 import { Office, pale } from "../o3/Short";
 
+const SUIT: Look = { ...ME, outfit: "suit", top: "#6B5B4A", under: "#D7434F" }; // the "borrowed suit" of the TV night
 const TL = timeline as Timeline, TLY = timelineYT as Timeline;
 const IG = lines(TL, lips), YTL = lines(TLY, lipsYT);
 // shortcut: module-level cut switch (YT = the TikTok/YouTube cut, no vote card), set by each export before it renders; fine while each render shows one composition
@@ -145,7 +146,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={770} y={985} s={0.92} look={ANCHOR} mood="shocked" t={t} p={pose("holdBoth", { turn: 0.4 })} seed={7} cut={800} />
           <Desk />
           <Sofa />
-          <Person x={1140} y={985} s={0.92} look={ME} mood="smug" t={t} p={pose("sit", { turn: -0.4 })} flip seed={1} cut={900} />
+          <Person x={1140} y={985} s={0.92} look={SUIT} mood="smug" t={t} p={pose("sit", { turn: -0.4 })} flip seed={1} cut={900} />
           <Person x={960} y={985} s={0.92} look={DAD} mood="angry" t={t} p={pose("point", { turn: 0.4, lean: 6 })} {...say(t, "DAD")} seed={5} sweat />
         </TalkShow>
       </VFrame>
@@ -203,7 +204,7 @@ const Studio: React.FC<ShotProps> = ({ t, t1 }) => {
       <VFrame t={t} cam={cuts(t, [[S(5), C(970, 600, 1.75), C(970, 585, 1.9)]], t1)}>
         <TalkShow t={t} screen={<ScreenInner t={t} mode="thief" />}>
           <Sofa />
-          <Person x={1140} y={985} s={0.92} look={ME} mood="deadpan" t={t} p={pose("sit", { turn: -0.4 })} flip seed={1} cut={900} />
+          <Person x={1140} y={985} s={0.92} look={SUIT} mood="deadpan" t={t} p={pose("sit", { turn: -0.4 })} flip seed={1} cut={900} />
           <Person x={960} y={985} s={0.92} look={DAD} mood="smug" t={t} p={pose("sit", { turn: 0.4, aR: 70, eR: 40 })} {...say(t, "DAD")} seed={5} cut={900} />
         </TalkShow>
       </VFrame>
@@ -230,7 +231,7 @@ const Studio: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={770} y={985} s={0.92} look={ANCHOR} mood={t < S(6) ? "deadpan" : "worried"} t={t} p={pose(t < S(6) ? "point" : "stand", { turn: 0.4 })} {...say(t, "HOST")} seed={7} cut={800} />
           <Desk />
           <Sofa />
-          <Person x={1140} y={985} s={0.92} look={ME} mood={t >= S(6) ? "determined" : "neutral"} t={t} p={t >= S(6) ? pose("sit", { turn: -0.4, aR: 120, eR: 30 }) : pose("sit", { turn: -0.4 })} flip {...say(t, "YOU")} seed={1} cut={900}
+          <Person x={1140} y={985} s={0.92} look={SUIT} mood={t >= S(6) ? "determined" : "neutral"} t={t} p={t >= S(6) ? pose("sit", { turn: -0.4, aR: 120, eR: 30 }) : pose("sit", { turn: -0.4 })} flip {...say(t, "YOU")} seed={1} cut={900}
             hold={t >= F(6, 0.4) ? PHONE : undefined} />
           <Person x={960} y={985} s={0.92} look={DAD} mood="smug" t={t} p={pose("sit", { turn: 0.4 })} seed={5} cut={900} />
         </TalkShow>
@@ -308,14 +309,14 @@ const Payoff: React.FC<ShotProps> = ({ t, t1 }) => {
           <Person x={770} y={985} s={0.92} look={ANCHOR} mood={t < S(11) ? "angry" : "deadpan"} t={t} p={pose(t < S(11) ? "point" : "hips", { turn: 0.4 })} {...say(t, "HOST")} seed={7} cut={800} />
           <Desk />
           <Sofa />
-          <Person x={1140} y={985} s={0.92} look={ME} mood="determined" t={t} p={t >= S(11) ? pose("point", { turn: -0.4 }) : pose("sit", { turn: -0.4 })} flip {...say(t, "YOU")} seed={1} cut={t >= S(11) ? undefined : 900} />
+          <Person x={1140} y={985} s={0.92} look={SUIT} mood="determined" t={t} p={t >= S(11) ? pose("point", { turn: -0.4 }) : pose("sit", { turn: -0.4 })} flip {...say(t, "YOU")} seed={1} cut={t >= S(11) ? undefined : 900} />
           <Person x={dadX} y={985} s={0.92} look={pale(1)} mood={t >= F(11, 0.6) ? "cry" : "shocked"} t={t} p={dadP} flip={t >= F(12, 0.45)} seed={5} sweat tear={t >= S(11)} cut={t < S(9) + 0.4 ? 900 : undefined} />
         </TalkShow>
       </VFrame>
       {t < S(10) && <BigWord t={t} at={F(9, 0.45)} text="FOR MONEY?" c="#FF6B6B" top={420} size={140} />}
       {t >= S(11) && t < F(11, 0.6) && (
         <div style={{ position: "absolute", left: 80, right: 80, top: 380, padding: "22px 30px", borderRadius: 30, background: "#FBF4E2", border: "8px solid #0B0E1A", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, S(11), S(11) + 0.3))}) rotate(2deg)` }}>
-          <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>PART 1 · HIS PORCH</div>
+          <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>HIS PORCH</div>
           <div style={{ fontSize: 56, color: "#0B0E1A", lineHeight: 1.15 }}>"Kid, you can't even afford her dinner."</div>
         </div>
       )}
@@ -337,7 +338,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
         <Backstage t={t}>
-          <Person x={640 + 200 * w} y={985} look={ME} mood={turned ? "shocked" : "happy"} t={t} p={w > 0 && w < 1 ? pose(walk(t), { turn: 0.4 }) : pose("stand", { turn: 0.4 })} seed={1} />
+          <Person x={640 + 200 * w} y={985} look={SUIT} mood={turned ? "shocked" : "happy"} t={t} p={w > 0 && w < 1 ? pose(walk(t), { turn: 0.4 }) : pose("stand", { turn: 0.4 })} seed={1} />
           <Person x={1140} y={985} look={UNCLE} mood={turned ? "smug" : "deadpan"} t={t} p={pose(turned ? "holdUp" : "stand", { turn: turned ? -0.4 : 0.8 })} flip={turned} {...say(t, "UNCLE")} seed={21}
             hold={turned ? <g transform="rotate(-6)"><rect x={-40} y={-56} width={80} height={104} rx={4} fill="#F7F3EA" stroke="#0B0E1A" strokeWidth={4} />{[0, 1, 2, 3].map((i) => <rect key={i} x={-28} y={-38 + i * 18} width={56} height={6} fill="#8A8FA3" />)}<rect x={-28} y={30} width={30} height={8} fill="#C8343F" /></g> : undefined} />
         </Backstage>
@@ -354,7 +355,7 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
     <VFrame t={t} cam={cuts(t, [[0, C(980, 560, 1.6), C(980, 545, 1.75)]], t1)}>
       <Backstage t={t}>
-        <Person x={840} y={985} look={ME} mood="determined" t={t} p={pose("hips", { turn: 0.4 })} seed={1} />
+        <Person x={840} y={985} look={SUIT} mood="determined" t={t} p={pose("hips", { turn: 0.4 })} seed={1} />
         <Person x={1140} y={985} look={UNCLE} mood="smug" t={t} p={pose("hips", { turn: -0.4 })} flip seed={21} />
       </Backstage>
     </VFrame>
@@ -367,7 +368,7 @@ const worth = (t: number) => (t >= F(14, 0.55) ? 0 : 2400000000 * ease(t, 0.2, 1
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, studio: Studio, clip: Clip, payoff: Payoff, twist: Twist, end: End };
 const Main: React.FC = () => (
   <VShell titles={{ recap: "PREVIOUSLY", studio: "LIVE", twist: "BACKSTAGE" }} timeline={YT ? TLY : TL} name={YT ? "own4yt" : "own4"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD", HOST: "#FF9FB0", UNCLE: "#FF6B6B" }} bg="#1E2236"
-    hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={Math.round(worth(t))} moving={(t > 0.2 && t < 1.6) || (t >= F(14, 0.55) && t < F(14, 0.55) + 0.6)} c={t >= F(14, 0.55) ? "#FF6B6B" : "#6BFFA6"} />} />
+    hud={(t) => <TopCounter t={t} label="WHAT I OWN" value={Math.round(worth(t))} moving={(t > 0.2 && t < 1.6) || (t >= F(14, 0.55) && t < F(14, 0.55) + 0.6)} c={t >= F(14, 0.55) ? "#FF6B6B" : "#6BFFA6"} />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
 export const ShortYT: React.FC = () => { YT = true; HOOK = ["I EXPOSED HER DAD", "ON LIVE TV"]; return <Main />; };

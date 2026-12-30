@@ -115,6 +115,13 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 - A blazer over a shirt = `kind: "cardigan"` in a dark colour. `kind: "dress"` (fitted waist, wide skirt) and `outfit="prom"` are new.
 - Check them with a cast sheet before writing any shot: `ENTRY=src/lt/cast.tsx ... node sheet.mjs Cast 0.1,1.1,2.1 <outDir>`.
 - Taken casts: ghost = Ivy, Brett, Mr. Hale; misterwhatif = `NOAH`, `NORA`, `COLE`; lockedin = `MILO`, `LNORA` (its own Nora), `TANNER`.
+- **A new person without drawing one (misterwhatif, 2026-12-29, `video/src/mp/index.tsx`):** give the film its own entry and recolour an existing character
+  there with `Object.assign(CAST.DOCTOR, ...)` / `FIT`. The doctor became a school cleaner: `bare` (no mask) and `cap` colour in the head, `apron` colour in the body
+  (hides the stethoscope), yellow gloves. Other films keep the original doctor because only this entry changes it.
+- **Old-photo look and other tricks from blind1 (ghost, 2026-12-30, `video/src/gk/Blind.tsx`; not tested on views yet):** an SVG filter turns the whole film brown and
+  cream; a second one lets one colour through, so a colour can ARRIVE as the reveal. Hats and glasses go on any head through a React context (`BlindMan` in `head.tsx`).
+  Someone sitting = the same actor 210 px lower, chair back behind, blanket and chair arms in front, hands in the lap. Never put an `Actor` inside a `<g>` that sets
+  `stroke`: every part inherits the outline and the person turns black (wrap it in `<g stroke="none">`). Pull-back reveal: hold the close-up ~1 s, then 1 s back.
 - `face` below 0 MIRRORS the whole body: the `R` arm lands on the other side of the screen. For a hand on the left of the screen on
   somebody facing left, pose the `L` arm.
 
@@ -159,6 +166,15 @@ Example of a page where the balance was fixed: `kd/Film2.tsx`.
 - Silent reaction panel (540 px high): zoom 1.2-1.3 and move the camera so the eyes sit in the top third; the caption covers the middle.
 - New person in 5 lines: copy a cast entry, and point `HAIR` in `hq/head.tsx` at whose hairstyle they borrow (own colour).
 - Who is on the phone matters: a stolen song's video shows the THIEF playing, only the hidden clip shows you.
+- **Two-colour print (`will1`, 2026-12-29):** `<Print>` puts filter `url(#duo)` over the whole picture: navy + ice blue, and only orange/gold survives. Full-screen
+  shots, no panels. Give the gold one meaning (what your dad left you: light, money, fire). A third ink for the comic page: `<Who ink="kOrange">` (`jail1`: the jail jumper).
+- **Ready-made sets in `gk/sets.tsx`:** porch with banner, crashed car, cell + bars, will, clock, portrait, letter over a fire, burning barrel, envelopes, suitcase, salon.
+- **An insert the whole story hangs on** (a blood tube with a name on it, `Tube` in `kd/Film3.tsx`): the name gets crossed out on the exact word. One picture explains the twist without sound.
+- **An organ or prop seen inside somebody** (`Bean`): draw it over the grey actor in the accent colour, at the belt, pulsing; label it once ("YOUR KIDNEY").
+- **What stills showed on four films in one night:** captions sit at y ~1550, so in a panel under the middle of the page move the camera DOWN the scene (higher `y`, zoom 1.1-1.3) until
+  the chin is above y 1480; a tag above y 1300 never meets a caption; signs behind a person need the person at `s={0.88}`; under vote cards put the faces 200 px lower.
+- **Vote cards: parallel words, max 2 short lines** ("IVY'S KIDNEY" / "YOUR KIDNEY"); a longer title slides under the round A/B badge.
+- `film({label: "PART 3"})` changes the part tag; hits, sound cues and cuts all come from `w("id", i)`, so when a line changes, recount its word numbers first.
 - `Tag` = label, `Focus` = manga speed lines, `Belly`, `Truck`, `Lot`, `Form` = drawings made for that story.
 - Red only for what matters: the scar, the lie, the money, the blood.
 
@@ -319,3 +335,6 @@ Agents only when the user asks for them.
 - 2026-12-27 (misterwhatif, late night): fourth look `toon`, what a new look costs, two more mistakes (hood hair, captions over name plates).
 - 2026-12-27 (misterwhatif, late night): real word times for every film through the shared caption function; pause fix in `wordtimes.py`.
 - 2026-12-28 (ghost, `twinkd`, `songkd`): comic page with 1-2 meaning colours, black page, shared shell `gk/page.tsx`, borrowed hairstyles.
+- 2026-12-29 (ghost, `will1`, `jail1`, `kidney3a`, `kidney3b`): two-colour print, orange ink, 12 sets, story inserts, where captions and faces go.
+- 2026-12-30 (misterwhatif, own entry, paint1; not tested on views yet): a grandma from the kit's doctor (`video/src/pt/index.tsx`: silver hair, `age: 1`, purple cap + cardigan); a prop that hangs straight from any hand
+  (`Held` in `video/src/pt/Film.tsx`: turn it back by the hand's angle); a price tag only the viewer sees (`Price` in `video/src/pt/sets.tsx`), a fire barrel and a front yard at dusk to reuse.

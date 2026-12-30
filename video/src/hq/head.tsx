@@ -70,7 +70,7 @@ const V0: Vis = { w: 1, o: 0, p: 2.2, th: 0, tb: 0, to: 0, tu: 0, gv: 0 };
 const VIS: Record<string, Partial<Vis>> = { X: {}, A: { w: 0.94 }, B: { w: 1.1, o: 15, p: 3.2, tb: 1 }, C: { w: 1.08, o: 28, th: 1, to: 0.7 }, D: { w: 1.12, o: 46, p: 2.4, th: 1, to: 1 }, E: { w: 0.7, o: 30, p: 2, to: 0.5, th: 0.4 }, F: { w: 0.42, o: 15, p: 2 }, G: { w: 0.98, o: 12, p: 2.4, th: 1, gv: 1 }, H: { w: 0.98, o: 26, th: 0.8, to: 0.6, tu: 1 } };
 
 // ---------- cast ----------
-type D = { skin: string; hair: string; iris: string; lips: number; out: P[]; ex: number; ey: number; ew: number; eH: number; eL: number; ir: number; tilt: number; lash: number; bw: number; bg: number; ba: number; brow: string; arch?: number; lid?: number; st?: number; ny: number; nw: number; nz: number; my: number; hw: number; age: number };
+type D = { skin: string; hair: string; iris: string; lips: number; out: P[]; ex: number; ey: number; ew: number; eH: number; eL: number; ir: number; tilt: number; lash: number; bw: number; bg: number; ba: number; brow: string; arch?: number; lid?: number; st?: number; ny: number; nw: number; nz: number; my: number; hw: number; age: number; bare?: boolean; cap?: string }; // bare, cap: the DOCTOR's head without the mask, and the colour of the cap (a cleaner's headscarf)
 export const CAST: Record<Who, D> = {
   ME: { skin: "#F5C6A2", hair: "#4A2C22", iris: "#3FA562", lips: 0, out: [[0, -246], [48, -236], [80, -200], [87, -160], [84, -124], [79, -92], [62, -58], [33, -30], [12, -21]], ex: 41, ey: -115, ew: 53, eH: 28, eL: 12, ir: 19.5, tilt: 2, lash: 0.35, bw: 10, bg: 39, ba: 0, brow: "#3A2019", ny: -77, nw: 8, nz: 18, my: -51, hw: 21, age: 0 },
   IVY: { skin: "#FCD2B6", hair: "#A8432A", iris: "#1FA39B", lips: 1, out: [[0, -244], [48, -234], [79, -200], [86, -160], [85, -122], [83, -94], [66, -59], [30, -28], [8, -20]], ex: 43, ey: -112, ew: 59, eH: 33, eL: 13, ir: 22.5, tilt: 4, lash: 1, bw: 7.5, bg: 42, ba: 1, brow: "#8A3322", ny: -74, nw: 6, nz: 15, my: -49, hw: 17, age: 0 },
@@ -389,7 +389,7 @@ const Mouth: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
 };
 
 const Moustache: React.FC<{ q: Pose }> = ({ q }) => {
-  const { D, m, e, X, T, L } = q, { yU, xx, op } = mouthGeo(q), c = T("#B4B2BE"), top = D.ny + q.dy * 1.1 + 9 - e.nw * 2, lift = op * 0.1, cy = (S: number) => yU(S) + 3;
+  const { D, m, e, X, T, L } = q, { yU, xx, op } = mouthGeo(q), c = T(D.hair === "#A9A8B4" ? "#B4B2BE" : D.hair), top = D.ny + q.dy * 1.1 + 9 - e.nw * 2, lift = op * 0.1, cy = (S: number) => yU(S) + 3;
   const lk = (S: number, i: number): P[] => { const f = i / 5, tx = S * (7 + f * (D.hw * max(0.8, m.w * e.mw) * 0.95 + 13)), end = lerp(yU(S * f * 0.7) + 8 - lift, cy(S) + 9, f); return [[X(S * (2 + f * 3), 17), top - 1 + f * 2], [X(S * (7 + f * 15), 15), top + 5 - f * 2], [X(tx * 0.92, 11 - f * 6), lerp(top, end, 0.62 - f * 0.12)], [X(tx + S * f * 4, 10 - f * 6), end - f * 2]]; };
   const base: P[] = [[X(0, 18), top - 1], [X(17, 14), top + 3], [X(D.hw * max(0.8, m.w * e.mw) * 0.85 + 9, 6), cy(1) + 1], [X(D.hw * 0.7, 10), yU(0.6) + 3], [X(0, 14), yU(0) + 2 - lift], [X(-D.hw * 0.7, 10), yU(-0.6) + 3], [X(-D.hw * max(0.8, m.w * e.mw) * 0.85 - 9, 6), cy(-1) + 1], [X(-17, 14), top + 3]];
   return <g>
@@ -438,7 +438,7 @@ const Mask: React.FC<{ q: Pose; id: string }> = ({ q, id }) => { // surgical mas
   </g>;
 };
 const Cap: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
-  const { hp, T, L, t, X, dy } = q, c = T("#2F9C98"), sd = -L.side, up: P[] = [[-88, -156], [-104, -198], [-98, -246], [-60, -280], [0, -290], [60, -282], [100, -248], [106, -198], [89, -156]], out = up.map(([x, y], i) => { const h = hp(x, y, 0.05); return [h[0] + noise(t * 0.8 + i, 3) * 0.8, h[1]] as P; });
+  const { hp, T, L, t, X, dy } = q, c = T(q.D.cap ?? "#2F9C98"), sd = -L.side, up: P[] = [[-88, -156], [-104, -198], [-98, -246], [-60, -280], [0, -290], [60, -282], [100, -248], [106, -198], [89, -156]], out = up.map(([x, y], i) => { const h = hp(x, y, 0.05); return [h[0] + noise(t * 0.8 + i, 3) * 0.8, h[1]] as P; });
   const lo: P[] = [[84, -164], [56, -186], [0, -196], [-56, -186], [-84, -164]], line = lo.map(([x, y]) => hp(x, y, 0.9)), d = sp([...out, ...line], true, 0.15);
   return <g>
     <Locks q={q} id={230} L={[[[[-80, -172], [-92, -146], [-84, -112], [-90, -92]], 13, 0.3, 0.7], [[[80, -172], [92, -146], [84, -112], [91, -90]], 13, 0.3, 0.7]]} />
@@ -475,7 +475,7 @@ const Defs: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
 const shades = (q: Pose, off: number): P[] => { const sd = -q.L.side, j = q.jaw, x = (v: number) => q.X(sd * (v + off)); return [[x(20), -262], [x(48), -212], [x(58), -170], [x(50), -146], [x(60), -120], [x(60), -98], [x(42), -78], [x(34), -60], [x(36), -44 + j * 0.5], [x(16), -18 + j], [x(8), 10 + j], [sd * 150, 10 + j], [sd * 150, -262]]; };
 
 export const HeadBack: React.FC<HeadProps> = (p) => {
-  const id = React.useId().replace(/:/g, ""), q = pose(p), { hp, hr, T } = q, who = HAIR[q.who] ?? q.who, c = who === "DOCTOR" ? T("#2F9C98") : who === "BRETT" ? T("#B5863A") : hr;
+  const id = React.useId().replace(/:/g, ""), q = pose(p), { hp, hr, T } = q, who = q.D.bare ? "NORA" : HAIR[q.who] ?? q.who, c = who === "DOCTOR" ? T("#2F9C98") : who === "BRETT" ? T("#B5863A") : hr;
   if (who === "IVY" || who === "NORA") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-112, -160], [-116, -60], [-122, 40], [-108, 130], [-50, 176], [10, 184], [60, 178], [112, 136], [124, 40], [118, -60], [114, -160], [60, -240]].map(([x, y]) => hp(x, y, -1)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /><Locks q={q} L={who === "NORA" ? NORA_BACK : IVY_BACK} id={130} c={{ h: hr.l, l: hr.m, m: hr.s, s: hr.d, d: hr.d }} /></g>;
   if (who === "LNORA") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-108, -170], [-114, -90], [-106, -22], [-60, 4], [0, 8], [60, 4], [106, -22], [114, -90], [108, -170], [60, -240]].map(([x, y]) => hp(x, y, -0.8)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /></g>;
   // back of the skull and nape: only seen when the head turns
@@ -537,12 +537,12 @@ export const Head: React.FC<HeadProps> = (p) => { const blind = React.useContext
       {/* far-side features first */}
       {(turn > 0 ? [1, -1] : [-1, 1]).map((S) => <g key={S} clipPath={turn * S > 0.7 ? `url(#${id}f)` : undefined}><Eye q={q} S={S} id={id} /></g>)}
       <Nose q={q} />
-      {!doc && <Mouth q={q} id={id} />}
+      {(!doc || D.bare) && <Mouth q={q} id={id} />}
       {who === "HALE" && <Moustache q={q} />}
       {who === "NOAH" && <Glasses q={q} />}
       {e.bl > 0.55 && (who === "IVY" || e.sp > 0.4) && [-1, 1].map((S) => [0, 1, 2].map((i) => { const c = cheek(S, i * 7 - 9); return <path key={`${S}${i}`} d={ribbon([[c[0] + 3, c[1] - 4], [c[0] - 2, c[1] + 5]], tip2(2.4))} fill="#D8404E" opacity={0.6 * e.bl} />; }))}
       <Tears q={q} />
-      {doc && <Mask q={q} id={id} />}
+      {doc && !D.bare && <Mask q={q} id={id} />}
       {doc ? <Cap q={q} id={id} /> : <HairFront q={q} id={id} />}
       {[-1, 1].map((S) => <Brow key={S} q={q} S={S} />)}
       {(who === "MILO" || who === "SAM") && <RoundGlasses q={q} />}

@@ -11,6 +11,8 @@ def align(ws, heard, start, end):  # ws = written words, heard = [(word, seconds
     for i, j, n in difflib.SequenceMatcher(None, [clean(w) for w in ws], [clean(w) for w, _ in heard], autojunk=False).get_matching_blocks():
         for k in range(n):
             at[i + k] = heard[j + k][1]
+    if not ws:
+        return []  # a silent line (the end screen)
     at[0] = start
     known = [i for i, a in enumerate(at) if a is not None] + [len(ws)]
     for a, b in zip(known, known[1:]):

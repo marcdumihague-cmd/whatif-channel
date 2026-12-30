@@ -121,6 +121,8 @@ export const FPS = 30;
 
 export const Root = () => (
   <>
+    <Composition id="OwnFull" component={OwnFull} durationInFrames={Math.ceil(OWNF_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
+    <Still id="OwnFullThumb" component={OwnFullThumb} width={1280} height={720} />
     <Composition id="TestScene" component={TestScene} durationInFrames={Math.ceil(timeline.duration * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="OneMinute" component={OneMinute} durationInFrames={Math.ceil(OM_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Composition id="OneMinuteThumb" component={OneMinuteThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
@@ -203,8 +205,6 @@ export const Root = () => (
     <Composition id="GhostFull" component={GhostFull} durationInFrames={Math.ceil(GHF_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
     <Still id="GhostFullThumb" component={GhostFullThumb} width={1280} height={720} />
     <Still id="GhostFullThumb2" component={GhostFullThumb2} width={1280} height={720} />
-    <Composition id="OwnFull" component={OwnFull} durationInFrames={Math.ceil(OWNF_DURATION * FPS)} fps={FPS} width={1920} height={1080} />
-    <Still id="OwnFullThumb" component={OwnFullThumb} width={1280} height={720} />
     <Composition id="Ghost12" component={Ghost12} durationInFrames={Math.ceil(GH12_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Ghost11YT" component={Ghost11YT} durationInFrames={Math.ceil(GH11Y_DURATION * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Own1" component={Own1} durationInFrames={Math.ceil(OWN1_DURATION * FPS)} fps={FPS} width={1080} height={1920} />

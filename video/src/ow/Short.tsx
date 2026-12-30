@@ -134,8 +134,8 @@ const Door1: React.FC<ShotProps> = ({ t, t1 }) => {
       </VFrame>
       <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#FFE14A" until={S(1) - 0.1} top={390} />
       {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 300, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 1</div>}
-      {t >= S(1) && <BigWord t={t} at={S(1) + 0.3} text="HE WORKS FOR ME" c="#6BFFA6" top={430} size={120} />}
-      {t >= S(1) && <Label t={t} at={F(1, 0.5)} y={1250} text="HER DAD · VANCE MOTORS" bg="#FFE14A" />}
+      {t >= S(1) && <BigWord t={t} at={S(1) + 0.3} text="HE WORKS FOR ME" c="#6BFFA6" top={430} size={104} />}
+      {!React.useContext(LongCtx).on && t >= S(1) && <Label t={t} at={F(1, 0.5)} y={1250} text="HER DAD · VANCE MOTORS" bg="#FFE14A" />}
     </AbsoluteFill>
   );
 };

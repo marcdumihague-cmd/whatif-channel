@@ -1,48 +1,40 @@
-# Packaging: own series, Parts 1-4 (long YouTube video, 16:9, 3:16)
+# The long "I own his company" video: what to upload on YouTube
 
-File: `video/out/ownfull.mp4` (1920x1080, comp `OwnFull`). Thumbnail: `video/out/ownfull-thumb.png` (comp `OwnFullThumb`,
-at 125 s). Made 2026-12-20 at the user's request ("give me a long video for youtube").
+File: `ownfull.mp4` (16:9). 7 min 12 s. Thumbnail: `thumb-A.png`. Spares: `thumb-B.png` (reads fastest when small, so the best second one for Test & compare on a computer) and `thumb-C.png`.
 
-## How it is edited (built like the GHOST Full Story, `episodes/ghostfull/packaging.md`)
-- Cold open on Part 4's live TV ("He's a thief!"), then "How does a 16 year old end up on live TV with her dad? 1 month
-  ago, you were just the broke kid on her porch." The video is one open loop that closes at Part 4.
-- Cut: hook cards, PART badges, "previously" recaps, vote endings, follow pills, the Part 1 top-comment card.
-- 4 new narrator bridges where a part ended on a vote, plus a closing question and an end screen (6 s of music).
-- Chapter cards: PART 1 THE SECRET / PART 2 THE DEAL / PART 3 FIRED / PART 4 LIVE TV.
-- Length: 3:16, because the series has 4 parts so far. Under 8:00, so no mid-roll ads; the 8+ min Full Story comes
-  when the series ends.
+**Title**
+My Crush's Dad Doesn't Know I'm His Boss
 
-## Title
-`My Crush's Dad Doesn't Know I Own His Company (Parts 1-4)` (57 chars).
-Why: the series title viewers know from the Shorts (own1 774K on IG); "(Parts 1-4)" and not "(Full Story)" because the
-story isn't finished and the title must not promise an ending. No vidIQ (user rule 2026-12-16).
+**Description**
+Her dad said I can't even afford her dinner. He has no idea I own the company he works for. 😳
+I'm 16. My grandpa left me 2.4 billion dollars, and nobody knows. Not my crush. Not her dad. And somebody inside my own company wants it all.
 
-## Thumbnail
-You (hoodie, arms crossed), Ella crying, her dad on his knees, the whole office with phones (Part 3's firing); 3 words
-"I OWN HIS COMPANY" + a "$2.4 BILLION" tag. Same pattern as the GHOST Full Story thumbnail: one moment that is the
-premise, a big emotion, 2-4 words (`research/what-wins-2026-12-03.md`).
+The full story, with a brand-new ending.
 
-## Description
-```
-I'm 16. My grandpa just left me his company: 4,000 workers and $2.4 billion. Nobody knows. Not even the girl I like. And her dad just told me I can't even afford her dinner.
+Would you forgive her dad? Tell me in the comments 👇
 
-He has no idea he works for me.
+0:00 Too broke for his daughter
+0:55 The deal
+1:27 The fake date
+1:57 Fired
+2:36 Live TV
+3:24 The test
+4:34 The bail
+5:11 The traitor
+5:38 The vote
+6:27 The dinner
 
-Parts 1-4 in one video: the secret, the layoff list with his name on top, the deal he made with his own daughter, firing him in front of 400 people, and the live TV interview where he called me a thief.
+Subscribe for the next story.
 
-Would you fight him in court, or ask her dad for help? Tell me in the comments.
-
-0:00 Live TV
-0:13 Part 1: The Secret
-1:00 Part 2: The Deal
-1:32 Part 3: Fired
-2:21 Part 4: Live TV
-
-Subscribe for a new story every day.
 #animation #crush #storytime
-```
 
-## Tags
-```
-my crush's dad, i own his company, secret billionaire, animated story, crush story, storytime animation, revenge story, billionaire at 16, full story, rich kid story
-```
+**Tags**
+animated story, secretly rich, secret billionaire, my crush, story animation, animated stories, crush story, billionaire story, he doesn't know, storytime animation, full story
+
+## Where each choice comes from
+- **Title:** the series name that got 837,428 views on Instagram ("...Doesn't Know I Own His Company"), made shorter: 40 characters, so a phone shows all of it (the long version loses
+  "Own His Company"). "They don't know" is in the current winners too (481K views in 3 weeks). With thumbnail C use "My Crush's Dad Doesn't Know I Own His Company" instead, so BOSS isn't in both.
+- **Thumbnail:** `research/thumbnails-own-2026-12-29.md`.
+- **Tags:** the words in the titles of the videos YouTube shows for "secret billionaire animated story". Tags matter very little; no search-volume numbers were looked up (that costs vidIQ credits).
+- **Description:** the first two lines are what people see before "more": her dad's insult and the secret, the same promise as the title. Chapters start at 0:00 and are all longer than 10 s, YouTube's own rule for showing them.
+- **Length:** 7:12, not stretched to 8: mid-roll ads need 8 minutes, but the story ends here and padding costs watch time.

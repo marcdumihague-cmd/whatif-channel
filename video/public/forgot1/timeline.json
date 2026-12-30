@@ -1,0 +1,318 @@
+{
+ "duration": 47.967,
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "s",
+   "who": "TYLER",
+   "text": "Hi, baby! It's me. Your boyfriend!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.666,
+   "at": [
+    0.0,
+    0.36,
+    0.96,
+    1.18,
+    1.72,
+    1.88
+   ]
+  },
+  {
+   "id": "lie",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "He's lying. Her boyfriend is you.",
+   "start": 2.826,
+   "end": 4.814,
+   "at": [
+    2.83,
+    3.17,
+    3.81,
+    3.87,
+    4.15,
+    4.37
+   ]
+  },
+  {
+   "id": "bike",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Yesterday, Mia fell off her bike. She lost one year. The year she met you.",
+   "start": 4.974,
+   "end": 9.219,
+   "at": [
+    4.97,
+    5.49,
+    5.79,
+    6.13,
+    6.33,
+    6.41,
+    7.15,
+    7.21,
+    7.39,
+    7.67,
+    8.19,
+    8.33,
+    8.49,
+    8.67,
+    8.85
+   ]
+  },
+  {
+   "id": "know",
+   "scene": "s",
+   "who": "MIA",
+   "text": "Sorry. Do I know you?",
+   "start": 9.379,
+   "end": 11.349,
+   "at": [
+    9.38,
+    10.38,
+    10.44,
+    10.56,
+    10.78
+   ]
+  },
+  {
+   "id": "nobody",
+   "scene": "s",
+   "who": "TYLER",
+   "text": "Him? He just brings the flowers.",
+   "start": 11.509,
+   "end": 13.635,
+   "at": [
+    11.51,
+    12.23,
+    12.31,
+    12.45,
+    12.69,
+    12.89
+   ]
+  },
+  {
+   "id": "ex",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Tyler is her ex. She dumped him a year ago. She forgot that too.",
+   "start": 13.795,
+   "end": 17.445,
+   "at": [
+    13.79,
+    14.05,
+    14.29,
+    14.39,
+    15.2,
+    15.2,
+    15.34,
+    15.54,
+    15.6,
+    15.78,
+    16.39,
+    16.45,
+    16.66,
+    17.05
+   ]
+  },
+  {
+   "id": "photos",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You reach for her phone. You have 900 photos together.",
+   "start": 17.605,
+   "end": 20.448,
+   "at": [
+    17.61,
+    17.82,
+    17.98,
+    18.16,
+    18.27,
+    19.0,
+    19.02,
+    19.12,
+    19.39,
+    19.89
+   ]
+  },
+  {
+   "id": "gone",
+   "scene": "s",
+   "who": "TYLER",
+   "text": "Not anymore. I deleted them all.",
+   "hit": true,
+   "start": 20.608,
+   "end": 22.813,
+   "at": [
+    20.61,
+    20.93,
+    21.77,
+    21.87,
+    22.13,
+    22.37
+   ]
+  },
+  {
+   "id": "why",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Why? Because of this. The morning she fell, Mia won 2 million dollars.",
+   "start": 22.973,
+   "end": 27.204,
+   "at": [
+    22.97,
+    23.85,
+    23.87,
+    23.99,
+    24.45,
+    24.59,
+    24.81,
+    25.07,
+    25.77,
+    25.77,
+    26.03,
+    26.35,
+    26.75
+   ]
+  },
+  {
+   "id": "ticket",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "She doesn't remember that either.",
+   "start": 27.364,
+   "end": 28.918,
+   "at": [
+    27.36,
+    27.72,
+    27.98,
+    28.14,
+    28.42
+   ]
+  },
+  {
+   "id": "sign",
+   "scene": "s",
+   "who": "TYLER",
+   "text": "Just sign here, baby. It's for the hospital.",
+   "start": 29.078,
+   "end": 31.737,
+   "at": [
+    29.08,
+    29.44,
+    29.7,
+    29.96,
+    30.82,
+    30.88,
+    30.98,
+    31.08
+   ]
+  },
+  {
+   "id": "not",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "It's not. It gives him everything.",
+   "start": 31.897,
+   "end": 33.935,
+   "at": [
+    31.9,
+    32.28,
+    32.74,
+    32.84,
+    32.98,
+    33.14
+   ]
+  },
+  {
+   "id": "stop",
+   "scene": "s",
+   "who": "YOU",
+   "text": "Mia, don't sign that!",
+   "hit": true,
+   "start": 34.095,
+   "end": 35.332,
+   "at": [
+    34.09,
+    34.62,
+    34.77,
+    34.95
+   ]
+  },
+  {
+   "id": "doc",
+   "scene": "s",
+   "who": "DOCTOR",
+   "text": "Careful! One big shock, and she could forget everything.",
+   "start": 35.492,
+   "end": 39.041,
+   "at": [
+    35.49,
+    36.37,
+    36.51,
+    36.77,
+    37.53,
+    37.61,
+    37.77,
+    37.89,
+    38.25
+   ]
+  },
+  {
+   "id": "safe",
+   "scene": "s",
+   "who": "MIA",
+   "text": "That's so weird. Why do I feel safe with you?",
+   "start": 39.201,
+   "end": 42.164,
+   "at": [
+    39.2,
+    39.67,
+    39.74,
+    40.64,
+    40.76,
+    40.88,
+    40.98,
+    41.35,
+    41.42,
+    41.62
+   ]
+  },
+  {
+   "id": "pen",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "And the pen touches the paper.",
+   "start": 42.324,
+   "end": 43.808,
+   "at": [
+    42.32,
+    42.6,
+    42.68,
+    42.84,
+    43.14,
+    43.34
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Tell her the truth? Or steal the ticket? A or B?",
+   "start": 43.968,
+   "end": 46.767,
+   "at": [
+    43.97,
+    44.15,
+    44.25,
+    44.37,
+    44.91,
+    44.95,
+    45.15,
+    45.33,
+    45.87,
+    45.99,
+    46.33
+   ]
+  }
+ ]
+}

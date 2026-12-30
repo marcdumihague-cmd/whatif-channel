@@ -27,6 +27,8 @@ def talk_db(v, l):  # how loud a line is, pauses not counted
 def level_lines(v):  # every line equally loud, the FIRST line 4 dB louder than all the rest (user rule, 2026-12-28)
     v = v.copy()
     for i, l in enumerate(L):
+        if not l["text"]:  # the silent hold under an end screen
+            continue
         a, b = int(l["start"] * SR), int(l["end"] * SR)
         for _ in range(2):  # the limiter takes a little off, so level twice
             v[a:b] = limit(v[a:b] * min(4, 10 ** (((-13 if i == 0 else -17) - talk_db(v, l)) / 20)), 0.9)
@@ -38,7 +40,8 @@ def limit(x, top):  # soft-edged peak limiter: loud without crackling
     return (x * uniform_filter1d(np.minimum(1, top / np.maximum(env_, 1e-6)), int(0.005 * SR))).astype(np.float32)
 
 
-if not name.endswith("full"):  # a long cut's voice.wav already holds the parts' mixed sound
+MIXED = name.endswith("full") and name != "ownfull"  # these long cuts' voice.wav already holds the parts' mixed sound
+if not MIXED:
     voice = level_lines(voice)
     sf.write(pub / "voice-level.wav", voice, SR)  # scripts/hf-check.py compares the mix with this
 n = len(voice)
@@ -512,6 +515,54 @@ elif name == "hundredfull":  # the long cut (tts/long.py): the parts' own effect
     for c in json.loads((pub / "edit.json").read_text())["cards"]:
         place(sfx, swoosh(), c["at"] / 30 - 0.25, 0.12)
     quiets = []
+elif name == "own8":  # cues mirror video/src/o8/Short.tsx (the long cut's new scenes); soft and low
+    at_ = lambda s, f=0.0: next(l["start"] + (l["end"] - l["start"]) * f for l in L if l["text"].startswith(s))
+    beat_, buzz, cash = es("heart/beat"), es("phone/vibrate"), es("chips/stack")
+    place(sfx, es("book/place"), at_("Sign the layoff"), 0.25)
+    place(sfx, thump(), at_("One signature", 0.6), 0.35)  # the pen goes down
+    place(sfx, whoosh(0.7), at_("Then you turn", 0.5), 0.25)  # the chair turns
+    for k in range(3): place(sfx, es("plate/ceramic", seed=k + 1), at_("3 lobsters!") + 0.2 + k * 0.12, 0.22)
+    place(sfx, es("laugh/crowd"), at_("I am so, so", 0.9), 0.06)
+    place(sfx, cash, at_("The bill is", 0.75), 0.25)
+    for k in range(5): place(sfx, beat_, at_("Was any of that") + k * 0.8, 0.22)
+    for k in range(6): place(sfx, buzz, at_("By midnight") + k * 0.35, 0.18)
+    place(sfx, impact(), at_("By midnight", 0.6), 0.25)
+    place(sfx, thump(), at_("No. He gets", 0.45), 0.35)
+    for f in (0.5, 0.64, 0.8): place(sfx, thump(), at_("Only 3 people", f), 0.3)
+    for k in range(5): place(sfx, es("book/place", seed=k + 1), at_("You open the company", 0.3) + k * 0.5, 0.14)  # pages
+    place(sfx, whoosh(0.8), at_("8 a.m."), 0.15)
+    for k in range(8): place(sfx, thump(), at_("All in favor", 0.75) + 0.2 + k * 0.16, 0.12)  # hands up
+    for k in range(4): place(sfx, beat_, at_("The real books?") + k * 0.8, 0.28)
+    place(sfx, es("door/opening"), at_("Then the door"), 0.35)
+    place(sfx, es("gasp/breath"), at_("I am. And", 0.5), 0.2)
+    place(sfx, click(), at_("He puts his phone", 0.85), 0.3)
+    for k in range(5): place(sfx, beat_, at_("You idiot!") + k * 0.75, 0.25)
+    for k in range(8): place(sfx, thump(), at_("One by one") + 0.3 + k * 0.24, 0.12)  # hands down
+    place(sfx, thump(), at_("Vera. I finally", 0.6), 0.35)
+    place(sfx, es("crowd/cheer"), at_("Security walks", 0.5), 0.12)
+    for k in range(5): place(sfx, es("step/concrete", seed=k, events=1), at_("Her dad doesn't") + 0.3 + k * 0.5, 0.18)
+    place(sfx, whoosh(0.6), at_("That night, you finally", 0.6), 0.12)  # the envelope opens
+    place(sfx, thump(), at_("Um. Your card", 0.6), 0.35)
+    place(sfx, cash, at_("She pays."), 0.22)
+elif name == "ownfull":  # the long cut: each part's own effects (stem.wav = voice + effects, so the effects are the difference), laid where
+    # video/src/owl/Long.tsx shows that part's picture (each line owns half the pause on either side), + a swoosh per chapter
+    stems = {}
+    for j, l in enumerate(L):
+        part, base = l["src"][0], l["src"][2]
+        if part not in stems:
+            d = ROOT / "video/public" / ("own1yt" if part == 1 else f"own{part}")
+            st, vo = [sf.read(d / f, dtype="float32")[0] for f in ("stem.wav", "voice-level.wav" if part == 8 else "voice.wav")]
+            stems[part] = st[:len(vo)] - vo[:len(st)]
+        a = 0 if j == 0 else (E(j - 1) + S(j)) / 2
+        b = n / SR if j == len(L) - 1 else (E(j) + S(j + 1)) / 2
+        src0 = int(max(0, base + a - S(j)) * SR)
+        seg = stems[part][src0:src0 + int(b * SR) - int(a * SR)]
+        sfx[int(a * SR):int(a * SR) + len(seg)] += seg
+        if l.get("chapter"):
+            place(sfx, swoosh(), S(j) - 0.4, 0.12)
+    at_ = lambda s: next(l["start"] for l in L if l["text"].startswith(s))
+    quiets = [(at_(a) - 0.1, at_(b)) for a, b in (("Was any of that", "2.4 billion dollars. And your"), ("Then the door opens. It's Ella", "I am. And"), ("Put the kid on", "One by one"),
+                                                  ("That night, you finally", "So you take her"), ("The bank froze", "You own 2.4"))]
 elif name == "choice":  # cues mirror video/src/ch/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     beat_ = es("heart/beat")
@@ -903,7 +954,7 @@ elif name == "texts1":  # cues mirror video/src/tx/Film.tsx; soft and low
     for k in range(6): place(sfx, beat_, S(I["last"]) + k * 0.7, 0.32)
     for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["last"]) - 0.1, E(I["last"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("dog1", "scholar1", "fire1", "quiz1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr,qz}/Film.tsx; soft and low
+elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1", "paint1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr,qz}/Film.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -928,6 +979,18 @@ elif name in ("dog1", "scholar1", "fire1", "quiz1"):  # night work 2026-12-27; c
         for k, q in enumerate((0, 0.14, 0.28)): place(sfx, bell(0.4), F("wins", 0.36) + q, 0.12)
         place(sfx, whoosh(0.5), F("tape", 0.56) + 0.5, 0.2); place(sfx, thump(), S(I["him"]) + 0.08, 0.45)
         quiets += [(E(I["ask"]), S(I["wins"])), (S(I["dumb"]) - 0.1, E(I["dumb"])), (S(I["tell"]) - 0.1, E(I["tell"]))]
+    elif name == "mop1":  # tray and lunch hit the floor, a slam per big word, the cart rolls in, the watch drops in the clip
+        place(sfx, thump(), 0.02, 0.45); place(sfx, thump(), F("yes", 0.42), 0.45); place(sfx, thump(), F("fired", 0.18), 0.5)
+        place(sfx, whoosh(0.8), F("kneel", 0.55), 0.18); place(sfx, thump(), F("know", 0.6), 0.25); place(sfx, thump(), F("watch", 0.62), 0.3)
+        place(sfx, whoosh(0.7), S(I["cart"]), 0.25); place(sfx, thump(), F("film", 0.81), 0.35)
+        for k in range(4): place(sfx, beat_, S(I["never"]) + k * 0.65, 0.3)
+        quiets += [(S(I["dont"]) - 0.1, E(I["dont"])), (S(I["yes"]) - 0.1, E(I["yes"])), (S(I["never"]) - 0.1, E(I["never"]))]
+    elif name == "paint1":  # low fire under the yard shots, the frame hits the barrel, boots scrape, a slam per big word, the cloth drops
+        bed(0, S(I["idea"]), 0.1); bed(F("idea", 0.62), E(I["dog"]), 0.08); bed(S(I["price"]), E(I["price"]), 0.14); bed(F("which", 0.45), E(I["which"]), 0.12); bed(S(I["vote"]), E(I["vote"]), 0.07)
+        place(sfx, thump(), 0.55, 0.35); place(sfx, thump(), F("secret", 0.5) + 0.1, 0.45); place(sfx, thump(), F("idea", 0.3), 0.25)
+        for q in (0.4, 0.75, 1.1): place(sfx, whoosh(0.4), S(I["boots"]) + q, 0.22)
+        place(sfx, thump(), F("price", 0.32), 0.45); place(sfx, whoosh(0.7), F("copy", 0.57) + 0.3, 0.25); place(sfx, thump(), F("copy", 0.57) + 0.65, 0.4)
+        quiets += [(S(I["copy"]) - 0.1, E(I["copy"])), (S(I["which"]) - 0.1, E(I["forget"]))]
     elif name == "scholar1":
         place(sfx, thump(), F("lying", 0.3), 0.4); place(sfx, whoosh(0.6), F("why", 0.6), 0.25)
         for q in (0.45, 0.62, 0.8): place(sfx, thump(), F("change", 0.12) + q, 0.22)
@@ -988,6 +1051,28 @@ elif name == "hear1":  # cues mirror video/src/nk/hear1.tsx; soft and low
     place(sfx, thump(), S(I["car"]) + 0.35, 0.3)  # the empty box opens
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.25)
     quiets = [(S(I["cant"]) - 0.1, E(I["face"])), (S(I["lean"]) - 0.1, E(I["look"]))]
+elif name in ("hotdog1", "forgot1"):  # cues mirror video/src/nk/<name>.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    W = lambda k, i: L[I[k]]["at"][i]  # when word i is said (tts/wordtimes.py)
+    beat_ = es("heart/beat")
+    place(sfx, impact(), 0.0, 0.3)
+    if name == "hotdog1":
+        for k in range(4): place(sfx, beat_, S(I["idea"]) + k * 0.5, 0.3)
+        place(sfx, thump(), W("banana", 2), 0.45)  # it's a banana
+        place(sfx, thump(), S(I["reg"]) + 0.15, 0.35)  # the drawer
+        for k in range(4): place(sfx, knock() * 0.5, W("reg", 8) + k * 0.2, 0.2)  # the code
+        place(sfx, es("door/opening"), W("reg", 10), 0.25)  # the safe
+        for k in range(4): place(sfx, beat_, W("best", 1) + k * 0.45, 0.35)
+        place(sfx, es("door/opening"), S(I["boss"]) - 0.25, 0.3); place(sfx, impact(), W("tape", 16), 0.3)  # she walks in; the bars
+        quiets = [(S(I["please"]) - 0.1, E(I["please"])), (S(I["voice"]) - 0.1, E(I["kiss"])), (E(I["best"]), E(I["boss"]))]
+    else:
+        place(sfx, whoosh(1.2), S(I["bike"]), 0.12); place(sfx, thump(), W("bike", 2), 0.45)  # she falls
+        place(sfx, whoosh(1.0), W("bike", 6), 0.12)  # the photos fly off
+        place(sfx, thump(), W("gone", 3), 0.4)
+        place(sfx, whoosh(0.8), W("not", 1), 0.12)  # his thumb slides away
+        for k in range(5): place(sfx, beat_, W("safe", 3) + k * 0.6, 0.3)
+        quiets = [(S(I["know"]) - 0.1, E(I["know"])), (S(I["safe"]) - 0.1, E(I["pen"]))]
+    for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.25)
 elif name in ("kidney2", "kidney2yt"):  # cues mirror video/src/kd/Film2.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
@@ -1094,10 +1179,14 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "dog1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "scholar1": (100, [[130.81, 164.81, 196.0], [110.0, 130.81, 164.81], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]]),  # C Am F G
         "fire1": (122, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
+        "mop1": (108, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 196.0, 246.94]]),  # Am F G Em
+        "paint1": (120, [[146.83, 174.61, 220.0], [130.81, 164.81, 196.0], [116.54, 146.83, 174.61], [110.0, 138.59, 164.81]]),  # Dm C Bb A
         "quiz1": (126, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),
         "lift": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
         "auction": (104, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
+        "hotdog1": (124, [[146.83, 174.61, 220.0], [196.0, 233.08, 293.66], [116.54, 146.83, 174.61], [110.0, 138.59, 164.81]]),  # Dm Gm Bb A
+        "forgot1": (100, [[174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [130.81, 164.81, 196.0]]),  # F Dm Bb C
         "hear1": (112, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66]]),  # Am F C G
         "party": (116, [[130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]])}  # C Am F G; letters = F C Dm Bb: each version its own bed
 music = beat(n, *BEDS.get(name, ()))
@@ -1111,14 +1200,14 @@ level = 0.16 - 0.07 * speech  # louder, livelier bed (was 0.10 - 0.05 under the 
 for quiet in quiets:
     a, b = int(quiet[0] * SR), int(quiet[1] * SR)
     level[a:b] *= 0.35
-if not name.endswith("full"):  # nothing competes with the first line
+if not MIXED:  # nothing competes with the first line
     k = int(L[0]["end"] * SR)
     level[:k] *= 0.5; sfx[:k] *= 0.4
 mix = voice + music * level + sfx
 peak = np.max(np.abs(mix))
 mix = limit(mix * 1.6, 0.85)  # about -15 LUFS: other people's reels are that loud, ours were -20
-if not name.endswith("full"):  # self-check: nobody should have to strain to hear the first line
-    db = [talk_db(voice, l) for l in L]
+if not MIXED:  # self-check: nobody should have to strain to hear the first line
+    db = [talk_db(voice, l) for l in L if l["text"]]
     k = int(L[0]["end"] * SR)
     clear = 20 * np.log10(np.std(voice[:k]) / np.std(music[:k] * level[:k] + sfx[:k]))
     print("first line %.1f dB, the others up to %.1f dB; %.1f dB above the music and effects" % (db[0], max(db[1:]), clear))

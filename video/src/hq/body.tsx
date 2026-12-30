@@ -178,7 +178,7 @@ const BUILD: Record<Who, Build> = {
   VERA: { sw: 112, cw: 98, ww: 90, hw: 98, sp: 346, leg: [244, 220], arm: [182, 170], k: 0.92, nw: 27 },
   JUNE: { sw: 106, cw: 92, ww: 80, hw: 90, sp: 336, leg: [240, 216], arm: [176, 164], k: 0.85, nw: 25 },
 };
-type Fit = { kind: "dress" | "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string; letter?: string };
+type Fit = { kind: "dress" | "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string; letter?: string; apron?: string };
 export const FIT: Record<Who, Fit> = {
   ME: { kind: "hoodie", top: "#2C4273", sleeve: "#2C4273", rib: "#243762", under: "#2C4273", pants: "#2A3350", shoe: "#ECEEF4", sole: "#FFFFFF" },
   IVY: { kind: "jacket", top: "#7A55B8", sleeve: "#7A55B8", rib: "#66459E", under: "#F6C6D0", pants: "#34456E", shoe: "#F4DCE2", sole: "#FFFFFF" },
@@ -392,7 +392,8 @@ const Torso: React.FC<{ S: Skel; lag: P; fit: Fit; lit: Lit; cast: string; mirro
     <path d={open([T(-0.98, 0.95), T(0, 0.965), T(0.98, 0.95)])} fill="none" stroke={t.deep} strokeWidth={2} />
     <path d={blade(T(-0.72, 0.72), T(-0.7, 0.92), 3, 3) + blade(T(0.74, 0.72), T(0.72, 0.92), -3, 3)} fill={t.deep} /></g>}</Cel>
     <g transform={`translate(${pt(T(-0.42, 0.27))}) rotate(${F(S.tc + lag[0] * 0.4)}) scale(${mirror} 1)`}><rect x={-23} y={-6} width={46} height={62} rx={6} fill={INK} /><rect x={-19.5} y={-2.5} width={39} height={55} rx={4} fill={tones("#F4F6FB", lit.l).mid} /><rect x={-19.5} y={-2.5} width={39} height={11} fill="#3C6FC4" /><rect x={-13} y={13} width={17} height={20} rx={3} fill="#C9A48C" /><path d="M8 16h8M8 23h8M-13 40h28M-13 46h18" stroke="#8B93A8" strokeWidth={2.6} /><path d="M0 -14V-2" stroke={INK} strokeWidth={7} /></g>
-    {fit.glove && <g fill="none" strokeLinecap="round">{[[INK, 14], [dark("#3A3F58", lit.l.dim ?? 0), 8.5], ["#7E88A8", 2.5]].map(([q, w]) => <path key={w} d={open([c(-nw - 14, -8), c(-nw - 22, 50), c(-34 + cx, 120), add(c(-30 + cx, 176), lag, 0.5)]) + open([c(nw + 14, -8), c(nw + 24, 50), c(48 + cx, 118), add(c(54 + cx, 168), lag, 0.5)])} stroke={q as string} strokeWidth={w as number} />)}<circle cx={add(c(-30 + cx, 184), lag, 0.5)[0]} cy={add(c(-30 + cx, 184), lag, 0.5)[1]} r={15} fill="#C6CCDC" stroke={INK} strokeWidth={5} /></g>}</g>;
+    {fit.apron && <Cel d={shut([T(-0.5, 0.2), T(0, 0.215), T(0.5, 0.2)], [T(0.8, 0.52), T(0.84, 1.02), T(0, 1.035), T(-0.84, 1.02), T(-0.8, 0.52)])} c={fit.apron} lit={lit} sh={16} li={40} ink={5} />}
+    {fit.glove && !fit.apron && <g fill="none" strokeLinecap="round">{[[INK, 14], [dark("#3A3F58", lit.l.dim ?? 0), 8.5], ["#7E88A8", 2.5]].map(([q, w]) => <path key={w} d={open([c(-nw - 14, -8), c(-nw - 22, 50), c(-34 + cx, 120), add(c(-30 + cx, 176), lag, 0.5)]) + open([c(nw + 14, -8), c(nw + 24, 50), c(48 + cx, 118), add(c(54 + cx, 168), lag, 0.5)])} stroke={q as string} strokeWidth={w as number} />)}<circle cx={add(c(-30 + cx, 184), lag, 0.5)[0]} cy={add(c(-30 + cx, 184), lag, 0.5)[1]} r={15} fill="#C6CCDC" stroke={INK} strokeWidth={5} /></g>}</g>;
   if (kd === "dress") return <g>{neck}<Cel d={body(74)} c={fit.top} lit={lit} f={G()} hi={glow()} sh={28}>{(t) => <g><path d={G().sh} fill={t.sh} opacity={0.6} /><g opacity={0.8}><Cast t={t} />{chin(t)}</g>
     {[-0.62, -0.28, 0.08, 0.44, 0.76].map((u, i) => <path key={u} d={blade(T(u * 0.62, 0.5), T(u, 1.03), (i % 2 ? -6 : 6), 15)} fill={i % 2 ? t.sh : t.deep} opacity={i % 2 ? 0.9 : 0.4} />)}
     <path d={open(...nk(80))} fill="none" stroke={t.hi} strokeWidth={5} />

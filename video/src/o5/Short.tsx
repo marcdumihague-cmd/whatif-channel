@@ -71,7 +71,6 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
       <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#6BFFA6" until={S(1) - 0.1} top={1130} />
       {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 1020, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 5</div>}
       {t >= S(1) && <Label t={t} at={S(1) + 0.3} y={1250} text="HE SAYS HE'S GRANDPA'S SON" bg="#FF6B6B" />}
-      {t >= S(1) && <BigWord t={t} at={F(1, 0.6)} text="TODAY" c="#FFE14A" top={420} size={150} />}
     </AbsoluteFill>
   );
 };
@@ -182,7 +181,7 @@ const Result: React.FC<ShotProps> = ({ t, t1 }) => {
         </VFrame>
         {t < F(9, 0.5) && (
           <div style={{ position: "absolute", left: 80, right: 80, top: 380, padding: "22px 30px", borderRadius: 30, background: "#FBF4E2", border: "8px solid #0B0E1A", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, S(9), S(9) + 0.3))}) rotate(2deg)` }}>
-            <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>PART 4 · BACKSTAGE</div>
+            <div style={{ fontSize: 34, color: "#8A6A4C", letterSpacing: 3 }}>BACKSTAGE</div>
             <div style={{ fontSize: 60, color: "#0B0E1A", lineHeight: 1.15 }}>"That will is fake."</div>
           </div>
         )}
@@ -274,7 +273,7 @@ const worth = (t: number) => (t < back() ? 0 : 2400000000 * ease(t, back(), back
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, court: CourtShot, result: Result, twist: Twist, end: End };
 const Main: React.FC = () => (
   <VShell titles={{ recap: "PREVIOUSLY", court: "COURT", twist: "THEN" }} timeline={YT ? TLY : TL} name={YT ? "own5yt" : "own5"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD", JUDGE: "#E9D9A8", UNCLE: "#FF6B6B" }} bg="#2A1E14"
-    hud={(t) => <TopCounter t={t} label="WHAT I SECRETLY OWN" value={Math.round(worth(t))} moving={t >= back() && t < back() + 1.4} c={t < back() ? "#FF6B6B" : "#6BFFA6"} />} />
+    hud={(t) => <TopCounter t={t} label="WHAT I OWN" value={Math.round(worth(t))} moving={t >= back() && t < back() + 1.4} c={t < back() ? "#FF6B6B" : "#6BFFA6"} />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
 export const ShortYT: React.FC = () => { YT = true; HOOK = ["THE DNA TEST IS IN", "$2.4 BILLION ON IT"]; return <Main />; };

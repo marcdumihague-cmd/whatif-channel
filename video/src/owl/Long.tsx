@@ -1,4 +1,4 @@
-// own series, The Full Story (1920x1080): Parts 1-4 re-edited for YouTube, built like video/src/gl/Long.tsx.
+// own series, The Full Story (1920x1080): Parts 1-7 + the new scenes (o8) re-edited for YouTube, built like video/src/gl/Long.tsx.
 // The edit lives in episodes/ownfull/build.py: each line reuses a part's own recording (src = [part, line, start]) or is a
 // new narrator line shown over a part's picture (vis = [part, time]). Here every frame finds its line, works out that
 // part's own time, and plays the part's shots in 16:9 through LongCtx (v2/vertical.tsx): pass "world" = the set at full
@@ -14,13 +14,17 @@ import { ShortYT as P1 } from "../ow/Short";
 import { Short as P2 } from "../o2/Short";
 import { Short as P3 } from "../o3/Short";
 import { Short as P4 } from "../o4/Short";
+import { Short as P5 } from "../o5/Short";
+import { Short as P6 } from "../o6/Short";
+import { Short as P7 } from "../o7/Short";
+import { Short as P8 } from "../o8/Short";
 
 type Line = { scene: string; who: string; text: string; start: number; end: number; src?: [number, number, number]; vis?: [number, number]; chapter?: string; endcard?: boolean };
 const L = (timeline as unknown as { lines: Line[] }).lines;
 export const DURATION = (timeline as { duration: number }).duration;
-const PARTS: Record<number, React.FC> = { 1: P1, 2: P2, 3: P3, 4: P4 };
+const PARTS: Record<number, React.FC> = { 1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8 };
 const SUBS: Record<number, number> = {};
-const COLORS = { ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD", ASSIST: "#C9CFE0", HOST: "#F7A8C8", UNCLE: "#FF8A8A", NARRATOR: "#FFFFFF" };
+const COLORS = { ELLA: "#F2B33D", DAD: "#9FD3F0", YOU: "#7FE3DD", ASSIST: "#C9CFE0", VERA: "#C9CFE0", JUDGE: "#D9B8FF", GRANDPA: "#FFC48A", WAITRESS: "#A8E6A1", HOST: "#F7A8C8", UNCLE: "#FF8A8A", NARRATOR: "#FFFFFF" };
 
 // quiet: no part titles or big words over a chapter card or a new bridge line (they would pop mid-shot)
 // the line whose stretch holds t (each line owns half of the pause on either side) and that part's own time
@@ -37,9 +41,9 @@ const Chapter: React.FC<{ t: number; at: number; text: string }> = ({ t, at, tex
   const k = Math.min(1, pop(t, at)), out = ease(t, at + 1.75, at + 2.1);
   const [part, name] = text.split(" · ");
   return (
-    <div style={{ position: "absolute", top: 330, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, opacity: 1 - out, transform: `scale(${1.5 - 0.5 * k})` }}>
+    <div style={{ position: "absolute", top: 44, left: 60, right: 460, textAlign: "center", fontFamily: font, fontWeight: 900, opacity: 1 - out, transform: `scale(${1.5 - 0.5 * k})` }}>
       <span style={{ display: "inline-block", padding: "6px 26px", borderRadius: 14, background: "#FFE14A", border: "6px solid #0B0E1A", fontSize: 46, color: "#0B0E1A", transform: "rotate(-3deg)" }}>{part}</span>
-      <div style={{ marginTop: 10, fontSize: 120, color: "#FFFFFF", WebkitTextStroke: "16px #0B0E1A", paintOrder: "stroke fill", letterSpacing: 4 }}>{name}</div>
+      <br /><div style={{ display: "inline-block", marginTop: -6, padding: "0 34px", borderRadius: 22, background: "rgba(11,14,26,0.93)", fontSize: 108, color: "#FFFFFF", WebkitTextStroke: "16px #0B0E1A", paintOrder: "stroke fill", letterSpacing: 4 }}>{name}</div>
     </div>
   );
 };
@@ -67,11 +71,11 @@ export const Long: React.FC = () => {
       <LongCtx.Provider value={{ on: true, pass: "world", t: w.t, quiet, subs }}>
         <AbsoluteFill style={{ visibility: "hidden" }}><Part /></AbsoluteFill>
       </LongCtx.Provider>
-      {!L[w.j].endcard && <LongCtx.Provider value={{ on: true, pass: "over", t: w.t, quiet, subs }}>
+      {!(L[w.j].endcard && !L[w.j].text) && <LongCtx.Provider value={{ on: true, pass: "over", t: w.t, quiet, subs }}>
         <div style={{ position: "absolute", left: OV.ox, top: OV.oy, width: 1080, height: 1920, transform: `scale(${OV.s})`, transformOrigin: "0 0" }}><Part /></div>
       </LongCtx.Provider>}
       {L.map((l, i) => l.chapter ? <Chapter key={i} t={t} at={l.start - 0.2} text={l.chapter} /> : null)}
-      <EndScreen t={t} at={L.find((l) => l.endcard)!.start - 0.2} />
+      <EndScreen t={t} at={L.find((l) => l.endcard)!.end - 0.2} />
       <Captions t={t} lines={L.filter((l) => l.text)} colors={COLORS} />
       <Audio src={staticFile("ownfull/mix.wav")} />
     </AbsoluteFill>

@@ -11,8 +11,8 @@ Two new series Part 1s on top of hear1. Quality before number. Nothing gets post
 | B | STEAL THE TAPE (the boss sleeps next to it) | STEAL THE TICKET (now you look like the thief) |
 
 - [x] scripts, premises claimed
-- [ ] voices (one job at a time)
-- [ ] hotdog1 film, stills checked, rendered, every half second checked
-- [ ] forgot1 film, stills checked, rendered, every half second checked
-- [ ] captions + packaging, `scripts/to-ghost.sh hotdog1 forgot1`, message ghost
-- [ ] comments on auction (3 h round), then delete the hourly task
+- [x] voices (one job at a time)
+- [x] hotdog1 film, stills checked, rendered, every half second checked
+- [x] forgot1 film, stills checked, rendered, every half second checked
+- [x] captions + packaging, `scripts/to-ghost.sh hotdog1 forgot1`, message ghost
+- [x] comments on auction (3 h round), done by its own reminder at 22:42 UTC; hourly task deleted once the videos were handed over
