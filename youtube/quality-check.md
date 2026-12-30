@@ -9,11 +9,22 @@ It isn't a list to tick off: every answer needs PROOF (a second, a line, a numbe
 2. Answer stage by stage, BEFORE going on: `ID | yes / fixed / n/a / no | proof`. **Stages 1-2 before a single line is voiced, stage 4 before the full render.** Fixing a script costs minutes, a film costs hours.
 3. Check a stage: `python3 scripts/quality-check.py check <name> 2`. Check everything: `python3 scripts/quality-check.py check <name> video/out/<name>.mp4`. It measures the file, refuses missing answers
    and proof that is too short, and writes the verdict. **`scripts/ig-post.sh` refuses to post a file without a PASS, and a file that changed after its PASS.**
+   **Write an answer only AFTER doing the check, never in advance, and never for something you didn't do.** (2026-12-30: ghost had written "looked at the whole new film again" before it was rendered. Looking for real then found
+   2 more captions over mouths.) Couldn't check it? Write that; a PASS that isn't true is worse than no video. After a fix, stages 4 and 5 are answered again from the new file.
 4. ★ = a knock-out question. One "no" on a ★ = fix it, no exceptions, no "n/a". A "no" without ★ may stay only with a reason that names what the viewer gains.
 5. Go through it twice: first as the maker, then as **a stranger who is bored, has the sound off and a thumb on the screen**. A check that finds nothing wasn't a check: name the 3 weakest moments every time (stage 7).
 6. After every video with numbers and every video we study, this list changes (last section). Old question proved wrong? Take it out.
 
 (U) = the user said it, only the user can change it. (N) = our own numbers. (H) = hint from few people or outside videos: worth asking, not worth a "no".
+
+**Not good enough: improve it or drop it? (U, 2026-12-30)** The goal is to filter out poorly made videos and improve them, so every video meets the standard. Not every video is worth the tokens; the chat that made it decides, without asking
+the user. Never lower a grade's meaning or bend an answer to get a video through.
+- **Improve** when the idea and the story hold up (stage 1 passes, G02 and G03 could reach 7) and the problem is in how it's made: captions, faces, a weak first line, a dull stretch, sound, a few redrawn shots.
+- **Drop** when the idea itself fails: a stranger wouldn't care (I02), no real injustice (I05), a copy of what we have (I06), a hole that breaks the story (I11), or it needs a new script AND new pictures. Then a new Part 1 from the
+  waiting list is the better use of the same work. Finished isn't a reason to keep it.
+- **Two rounds at most.** Still not passing after the second round = drop it, or keep only the idea and start fresh later.
+- The next part of a series that works is worth more rounds than a new Part 1 nobody has seen.
+- Dropped: write `DROPPED <date>: <why>` at the top of its `quality.md`, cross it out in `part1-waiting-list.md`, and put the reason in `lessons.md` if it's new, so nobody makes it again.
 
 ---
 ## 1. The idea (before writing)
@@ -102,10 +113,11 @@ It isn't a list to tick off: every answer needs PROOF (a second, a line, a numbe
 
 **Drawn well**
 - **P12 ★** Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key frame. (N: the only comment on one reel was "Why was his arm so long")
-- **P13 ★** Emotion: cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line.
+- **P13 ★** Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line.
 - **P14** Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fit.
 - **P15** Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos.
-- **P16 ★** Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U)
+- **P16 ★** Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Look at every LOWER panel first (N: 3 of 3
+  finished films checked on 2026-12-30 had a caption, card or object over a mouth or eye there)
 - **P17** Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U)
 - **P18** Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right.
 - **P19** Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U)
@@ -187,3 +199,4 @@ After every video we study and every video of ours with 24 h numbers, in the sam
 |---|---|---|---|
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
 | 2026-12-30 | misterwhatif | mop1 and paint1, both already called finished | S25/S26 can be n/a in Part 1; "first" = hidden "both" (S27); P27 edges of a camera move; P28 falling letters |
+| 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |

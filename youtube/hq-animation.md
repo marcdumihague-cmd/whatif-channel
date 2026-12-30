@@ -320,6 +320,9 @@ Agents only when the user asks for them.
 - **Angry or sad eyebrows are easy to swap.** Angry = inner ends down; sad = inner ends up. Look at one still of each.
 - **A slow push-in crops anything near the edge** (a clock, a poster). Check the last frame of the shot, not only the first.
 
+- **Lower panels of a comic page: the caption (y about 1500-1610) covered the mouth in 3 finished films** (2026-12-30). A lower panel of 520-560 high is too small for a face AND the caption: make it `y={1060} h={680}`
+  (upper one `h={700}`) and raise the camera's `y` by about 100, so the chin ends above y 1440. The follow pill then sits on the seam (`top: -318`).
+
 ## Cartoon light: one light idea per shot (`video/src/gk/light.tsx`, 2026-12-30)
 
 From a reel the user sent (`research/reel-lessons-2026-12-30.md`), tried on our comic, **not proven on viewers yet**. User: use it to improve the animation, but these are cartoons, more
