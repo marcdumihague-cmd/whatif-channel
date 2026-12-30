@@ -116,7 +116,7 @@ V10 | yes | Tray and lunch hit the floor at 0 s, a thump on MY MOM, on 5,000 (hi
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
 P01★ | fixed | 0, 0.1, 0.5, 1.0, 1.5 s looked at: Mom crying with open eyes on her knees, his finger at her, spaghetti under his shoe. Was smaller, Mom's mouth open as if she spoke.
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. (U) -->
-P02★ | yes | "Pick it up, maid." on frame 0; title "NOBODY KNOWS SHE'S MY MOM" says the secret the line doesn't. It was missing before this check.
+P02★ | yes | "Pick it up, maid." on frame 0; title "NOBODY KNOWS SHE'S MY MOM" says the secret the line doesn't. All of it hot pink-red since 12-30 (user rule), clear against the blue window and beige wall at 0, 0.6 and 1.5 s.
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
 P03★ | yes | "She" can only be the woman on the floor, the only woman in the shot.
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
@@ -152,7 +152,7 @@ P18 | yes | Title 180-370 px, captions about 1560 of 1920, cards from 210 px, pi
 <!-- Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U) -->
 P19 | yes | Matte cartoon kit with soft shade, no gloss.
 <!-- One or two colours that MEAN something, the same meaning all the way through. -->
-P20 | yes | Warm cafeteria, blue for night and trouble, gold only for MOM (title, MY MOM), red for FIRED and card B.
+P20 | yes | Warm cafeteria, blue for night and trouble, gold for MY MOM, red for FIRED and card B; the opening title is pink-red so it is seen at once.
 <!-- Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H) -->
 P21 | yes | Warm by day, cold in the night corridor and from the moment the watch is found (23 s on).
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
@@ -192,7 +192,7 @@ F07 | yes | Last word at 44.7 s, end 45.3 s, still moving; can run into "Pick it
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Never posted; the version Ghost had is replaced: new title, last line, option B, mop, faces, cameras.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | After the last changes (Mom, big words, faces) the whole film was rendered again and all 90 frames of the new file looked at, in order, plus strips at 0, 13.5, 26.5 and 29.6 s. Nothing left to fix.
+F09 | yes | After the last changes (Mom, big words, faces) the whole film was rendered again and all 90 frames of the new file looked at, in order, plus strips at 0, 13.5, 26.5 and 29.6 s. Nothing left to fix. Only the opening title changed colour on 12-30: the new file was compared frame by frame with the one looked at before (same picture from 4 s to the end, same sound) and the first seconds were looked at again.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -237,4 +237,4 @@ Z03★ | yes | Yes, as a trial: the injustice is clear in 1 s and the best line 
 Z05 | yes | S27 (hidden "both" through "first"), P27 and P28 came from this film; today P28 also names the hook title, which falls like any big word.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | Ghost looked at every half second on 2026-12-30 (previous version): story and option B good; Mom too young, splashes too big, open mouth at 18 s. All three changed.
-VERDICT: PASS 2026-12-30 13:49 UTC [e85d831e6216d682a0fe5562606200bf]
+VERDICT: PASS 2026-12-30 19:34 UTC [c4e5ce8c202c8d6f517f0351f841b41a]
