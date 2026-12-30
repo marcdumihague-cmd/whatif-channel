@@ -9,6 +9,8 @@ in the finished film costs a new render. So:
 - **Before each step, read the questions of that stage first**, then make it: stage 1 before choosing the idea, 2 before writing, 3 before voicing, 4 before drawing the first shot (P16: plan where the caption sits BEFORE placing a
   face), 6 before the title and caption.
 - **After each step, answer them** from what you really made, before starting the next one.
+- **AT THE END, GO THROUGH THE WHOLE LIST AGAIN ON THE FINISHED FILE (U, 2026-12-30: "don't remove the part of checking the checklist at the end also, that is vital").** Stage 1 to 7, top to bottom, with the final mp4 open;
+  every earlier answer that no longer fits is rewritten. Using the list along the way never replaces this. Something changed after it? Then the end check is done again on the new file.
 
 **How it works**
 1. When you start a video: `python3 scripts/quality-check.py new <name> reel|short|long` makes `episodes/<name>/quality.md` with every question below that fits.
@@ -126,7 +128,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **P16 ★** Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Things held up count too (forgot1: a ticket over her eye for 2.5 s). Look at every LOWER panel first (N: 3 of 3
   finished films checked on 2026-12-30 had a caption, card or object over a mouth or eye there)
 - **P17** Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U)
-- **P18** Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right.
+- **P18** Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right. Name tags in a lower panel count too. (N: jail1 had 4 at y 1800, under the caption)
 - **P19** Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U)
 - **P20** One or two colours that MEAN something, the same meaning all the way through.
 - **P21** Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H)
@@ -151,7 +153,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **F05 ★** Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense?
 - **F06** Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one.
 - **F07** The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start.
-- **F08 ★** It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, music)?
+- **F08 ★** It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, music)? Lay both films side by side at the same seconds and compare the voice files with md5sum. (N: kidney3 reused 10 of 12 recordings)
 - **F09** Fixed something? Then the WHOLE file was looked at again, not only the fixed second.
 
 ## 6. Packaging
