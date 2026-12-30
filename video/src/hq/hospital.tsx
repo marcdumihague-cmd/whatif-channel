@@ -7,7 +7,7 @@ type Pt = [number, number];
 const FONT = "'Liberation Sans', Arial, Helvetica, sans-serif";
 const f1 = (n: number) => n.toFixed(1);
 const pts = (a: Pt[]) => a.map((p) => f1(p[0]) + "," + f1(p[1])).join(" ");
-const useUid = () => React.useId().replace(/:/g, "");
+const useUid = () => React.useId().replace(/:/g, "") + "_";
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 
 // ---------- perspective ----------

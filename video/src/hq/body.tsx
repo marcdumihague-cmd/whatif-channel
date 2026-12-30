@@ -51,7 +51,7 @@ const folds = (): Folds => ({ sh: "", ink: "" });
 const crease = (f: Folds, a: P, b: P, bend: number, w = 12, ink = 2.2) => { f.sh += wedge(a, b, bend, w * 1.25); if (ink) f.ink += wedge(a, mid(a, b, 0.82), bend * 0.8, ink * 1.5); };
 // One cel: heavy ink behind (heavier away from the light), then rim, shadow, mid and light shapes made by sliding the silhouette toward the light.
 const Cel: React.FC<{ d: string | string[]; c: string; lit: Lit; line?: string; ink?: number; sh?: number; li?: number; rim?: number; f?: Folds; hi?: string; joint?: string; children?: (t: Tone) => React.ReactNode }> = ({ d, c, lit, line, ink = 8, sh = 18, li = 48, rim = 5, f, hi, joint, children }) => {
-  const id = "b" + React.useId().replace(/:/g, ""), T = tones(c, lit.l), D = Array.isArray(d) ? d.join("") : d, mv = (k: number) => `translate(${F(lit.dx * k)} ${F(lit.dy * k)})`;
+  const id = "b" + React.useId().replace(/:/g, "") + "_", T = tones(c, lit.l), D = Array.isArray(d) ? d.join("") : d, mv = (k: number) => `translate(${F(lit.dx * k)} ${F(lit.dy * k)})`;
   return (
     <g>
       <path d={line ?? D} transform={mv(-1.6)} fill="none" stroke={INK} strokeWidth={ink} strokeLinejoin="round" strokeLinecap="round" />
@@ -438,7 +438,7 @@ export type ActorProps = { who: Who; t: number; x: number; y?: number; s?: numbe
 // The touching hand (armAround) or arm (hug) alone: same props as the Actor, drawn after the person being touched.
 export const TouchHand: React.FC<ActorProps> = (p) => <Actor {...p} part="touch" />;
 export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face = 0, pose, emo, turn = face, look, lip, talk, light = DAY, tears, seed = who.length * 3 + who.charCodeAt(0), outfit = "default", walk = 0, run = 0, inBed = false, holdR, holdL, shadow = true, part }) => {
-  const id = "s" + React.useId().replace(/:/g, ""), mirror = face < 0 ? -1 : 1, fit = who === "HALE" && outfit === "home" ? CARDI : outfit === "gown" ? FIT.HALE : (outfit === "prom" && PROM[who]) || FIT[who], o: Opt = { who, pose, face, walk, run, seed, bed: inBed, hood: fit.kind === "hoodie" };
+  const id = "s" + React.useId().replace(/:/g, "") + "_", mirror = face < 0 ? -1 : 1, fit = who === "HALE" && outfit === "home" ? CARDI : outfit === "gown" ? FIT.HALE : (outfit === "prom" && PROM[who]) || FIT[who], o: Opt = { who, pose, face, walk, run, seed, bed: inBed, hood: fit.kind === "hoodie" };
   const S = solve(t, o), S1 = solve(t - 0.07, o), S2 = solve(t - 0.15, o), v = (a: Skel, b: Skel): P => [b.N[0] - a.N[0], b.N[1] - a.N[1]], v1 = v(S, S1), v2 = v(S1, S2), nz = noise(t * 0.7, seed) * 3; // loose cloth trails where the chest was
   const lag: P = [clamp(v1[0] * 0.55 + v2[0] * 0.45 + nz - S.tc * 0.5, -46, 46), clamp(v1[1] * 0.6 + v2[1] * 0.4, -40, 40)], lit: Lit = { dx: light.side * mirror * 0.86, dy: -0.52, l: light }, skin = "@" + who;
   const pocketed = [S.R, S.L].filter((a) => a.s === "pocket"), hoodie = fit.kind === "hoodie";

@@ -475,7 +475,7 @@ const Defs: React.FC<{ q: Pose; id: string }> = ({ q, id }) => {
 const shades = (q: Pose, off: number): P[] => { const sd = -q.L.side, j = q.jaw, x = (v: number) => q.X(sd * (v + off)); return [[x(20), -262], [x(48), -212], [x(58), -170], [x(50), -146], [x(60), -120], [x(60), -98], [x(42), -78], [x(34), -60], [x(36), -44 + j * 0.5], [x(16), -18 + j], [x(8), 10 + j], [sd * 150, 10 + j], [sd * 150, -262]]; };
 
 export const HeadBack: React.FC<HeadProps> = (p) => {
-  const id = React.useId().replace(/:/g, ""), q = pose(p), { hp, hr, T } = q, who = q.D.bare ? "NORA" : HAIR[q.who] ?? q.who, c = who === "DOCTOR" ? T("#2F9C98") : who === "BRETT" ? T("#B5863A") : hr;
+  const id = React.useId().replace(/:/g, "") + "_", q = pose(p), { hp, hr, T } = q, who = q.D.bare ? "NORA" : HAIR[q.who] ?? q.who, c = who === "DOCTOR" ? T("#2F9C98") : who === "BRETT" ? T("#B5863A") : hr;
   if (who === "IVY" || who === "NORA") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-112, -160], [-116, -60], [-122, 40], [-108, 130], [-50, 176], [10, 184], [60, 178], [112, 136], [124, 40], [118, -60], [114, -160], [60, -240]].map(([x, y]) => hp(x, y, -1)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /><Locks q={q} L={who === "NORA" ? NORA_BACK : IVY_BACK} id={130} c={{ h: hr.l, l: hr.m, m: hr.s, s: hr.d, d: hr.d }} /></g>;
   if (who === "LNORA") return <g transform={q.xf}><path d={sp(q.flow([[-60, -240], [-108, -170], [-114, -90], [-106, -22], [-60, 4], [0, 8], [60, 4], [106, -22], [114, -90], [108, -170], [60, -240]].map(([x, y]) => hp(x, y, -0.8)), 9, 0), true)} fill={hr.s} stroke={INK} strokeWidth={3.4} /></g>;
   // back of the skull and nape: only seen when the head turns
@@ -496,7 +496,7 @@ const Blind: React.FC<{ q: Pose; k: number }> = ({ q, k }) => { const { X, D, dy
   {k < 100 && <g opacity={clamp((100 - k) / 12)}><path d={`M${f1(X(-88))} ${f1(y - 8)}L${f1(X(88))} ${f1(y - 8)}`} strokeWidth={7} fill="none" />{c.map((x, i) => <g key={i}><circle cx={x} cy={y} r={33} fill="#17141C" strokeWidth={6} /><path d={`M${f1(x - 17)} ${f1(y + 4)}Q${f1(x - 15)} ${f1(y - 17)} ${f1(x + 4)} ${f1(y - 19)}`} stroke="#FFF" strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.85} /></g>)}</g>}</g>; };
 const pt2 = (p: P) => `${f1(p[0])} ${f1(p[1])}`;
 export const Head: React.FC<HeadProps> = (p) => { const blind = React.useContext(BlindMan);
-  const id = React.useId().replace(/:/g, ""), q = pose(p), { D, e, L, X, sk, who, T, face, turn, dy, t } = q, fp = sp(face, true, 0.155), doc = who === "DOCTOR", sd = -L.side;
+  const id = React.useId().replace(/:/g, "") + "_", q = pose(p), { D, e, L, X, sk, who, T, face, turn, dy, t } = q, fp = sp(face, true, 0.155), doc = who === "DOCTOR", sd = -L.side;
   const cheek = (S: number, dx = 0): P => [X(S * (D.ex + 9 + dx)), D.ey + dy + 34 - e.ck * 4], sweat = (t * 0.35 + 0.2) % 1, hairOf = HAIR[who] ?? who, fringe = hairOf === "ME" ? ME_FRINGE : hairOf === "IVY" ? IVY_BANGS : hairOf === "LNORA" ? LNORA_BANGS : hairOf === "NORA" ? NORA_BANGS : hairOf === "MILO" ? MILO_FRINGE : [];
   return (
     <g transform={q.xf}>

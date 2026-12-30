@@ -169,6 +169,8 @@ P26 | yes | Dean behind bars under A, worried Dean at the door under B; on scree
 P27 | yes | in the half-second frames: Dean's hair is cut off at the top at 28 s, no eyes or mouths are; all tags whole
 <!-- A big word that leaves the screen: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until= -->
 P28 | fixed | the title now leaves on the cut, checked with 15 pictures a second at 1.7-2.5 s
+P29 | yes | opened at full size: the car at 6.3 s, the video on the phone at 30.5 s, the fire at 24.8 s. Faces complete; the steering wheel in the phone video floats a little in front of him
+P30 | no | Dean is shown driving, begging and laughing, but the crash itself is never seen, only the broken windscreen after it. If this works, Part 2 opens with the video and shows it
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
@@ -233,4 +235,4 @@ Z03★ | yes | yes for a trial: clear, hateful villain, clean pictures. Not our 
 Z05★ | yes | P18 now names the tags in lower panels; P13 and P28 were tested here and stay
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | looked at once more after a break and two other films; that second look found the title letters and Lia's face
-VERDICT: NOT YET 2026-12-30 13:33 UTC, 2 open
+VERDICT: PASS 2026-12-30 13:34 UTC [d70a0b92d1babd413d8d43d2865863f0]
