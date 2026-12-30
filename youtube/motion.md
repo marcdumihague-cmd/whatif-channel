@@ -1,5 +1,8 @@
 # Motion and visual vocabulary
 
+**What still counts (checked 2026-12-30).** Movement, clarity and sound rules count for every video. The drawing itself: vertical films use the comic and film styles in `youtube/hq-animation.md` (its rules win there: fewer texts,
+one overlay at a time, matte, no title cards, page changes instead); long 16:9 videos use the v2 kit described below.
+
 From reference screenshots the user picked (an established "what if" story channel). Use the
 techniques, never their character design or exact look: our cast is our own.
 
@@ -62,7 +65,7 @@ Everything above ~2 kHz in an effect is cut (`tts/mix.py` low-passes every effec
 
 **Hype kit (user tip, 2026-12-02), in every video and Short, never loud:**
 - **Title cards**: a yellow slammed ribbon with the scene's name (1-3 words: "DAY 1", "BUSTED") for 1.4 s at the
-  scene change, over the moving picture. `titles` prop on `Shell` (16:9) and `VShell` (Shorts).
+  scene change, over the moving picture. `titles` prop on `Shell`. Only in 16:9 videos (vertical films use page changes since 2026-12-27).
 - **Airy swoosh** on every scene change (automatic in `tts/mix.py`).
 - **Metallic riser** building for 1.6 s into a dramatic line, and an **impact hit** (deep boom) on it: mark the
   line `"hit": true` in `script.json`.

@@ -1,5 +1,9 @@
 # What makes a "what if" story video break out
 
+**What still counts (checked 2026-12-30).** This file was made for the long 16:9 "what if" videos. For those, everything here counts. For vertical series parts, which is what all 3 channels make now, use rules A, A2, B, 1, 2, 3, 6 and
+the hook and payoff rules; length, endings and chapters come from `youtube/quality-check.md`. What our own reels proved since then: the engine that breaks out is **"you did something huge in secret, a liar takes the
+credit, and the person you love believes him"** (3 of 6 reels passed 100,000; kidney1 454K, own1 638K), and a dilemma where both choices hurt fills the comments (1,100+).
+
 Research for the channel (2026-11-11). Read before writing any script; `/yt-script` should apply
 these on top of `voice.md`.
 

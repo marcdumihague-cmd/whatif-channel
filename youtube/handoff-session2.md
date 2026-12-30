@@ -1,5 +1,8 @@
 # Hand-over to session 2: the user's new Instagram account + the GHOST series
 
+**Written 2026-12-04, partly history (checked 2026-12-30).** Today: GHOST is finished; the kidney series runs now (`youtube/ghost-series.md`), session 2 runs the trials of all 3 channels, and the account is @ghost.animatedstories. The current jobs are in `CLAUDE.md` ("Several sessions at once") and every video passes
+`youtube/quality-check.md`. The commands and traps below still work.
+
 Written by session 1 on 2026-12-04. Session 2: read this first, then follow it. Everything you need is in this repo;
 nothing from session 1's machine carries over (rendered videos and voice recordings are not in git).
 

@@ -1,0 +1,186 @@
+# Quality check: every video, every chat, every time
+
+**User rule (2026-12-30): no video goes anywhere (trial, profile, YouTube, TikTok, the user's hands) before it has passed this check.** It holds what we learned from every video so far.
+It isn't a list to tick off: every answer needs PROOF (a second, a line, a number). "Looks good" is not an answer. Quality beats the schedule: a video that isn't ready is posted later or never.
+
+**How it works**
+1. When you start a video: `python3 scripts/quality-check.py new <name> reel|short|long` makes `episodes/<name>/quality.md` with every question below that fits.
+   reel = Instagram series part or trial; short = vertical cut for YouTube/TikTok; long = 16:9 or full-story YouTube video.
+2. Answer stage by stage, BEFORE going on: `ID | yes / fixed / n/a / no | proof`. **Stages 1-2 before a single line is voiced, stage 4 before the full render.** Fixing a script costs minutes, a film costs hours.
+3. Check a stage: `python3 scripts/quality-check.py check <name> 2`. Check everything: `python3 scripts/quality-check.py check <name> video/out/<name>.mp4`. It measures the file, refuses missing answers
+   and proof that is too short, and writes the verdict. **`scripts/ig-post.sh` refuses to post a file without a PASS, and a file that changed after its PASS.**
+4. ★ = a knock-out question. One "no" on a ★ = fix it, no exceptions, no "n/a". A "no" without ★ may stay only with a reason that names what the viewer gains.
+5. Go through it twice: first as the maker, then as **a stranger who is bored, has the sound off and a thumb on the screen**. A check that finds nothing wasn't a check: name the 3 weakest moments every time (stage 7).
+6. After every video with numbers and every video we study, this list changes (last section). Old question proved wrong? Take it out.
+
+(U) = the user said it, only the user can change it. (N) = our own numbers. (H) = hint from few people or outside videos: worth asking, not worth a "no".
+
+---
+## 1. The idea (before writing)
+- **I01 ★** Say the story in 3 sentences. Is it a story (someone wants something, someone stands in the way, it gets worse), not a gag or a statistic? (U; 30-second sketches killed three lockedin reels)
+- **I02 ★** Would a stranger who never saw the account care within 5 seconds? What exactly makes them care? (N: own1 needs no backstory, 638K; Ghost Parts 6-11 needed it, 4-29K)
+- **I03** Which two are in the premise: a person close to you, money, love, views, survival, public humiliation? (U)
+- **I04** What does the viewer secretly wish for here (being proven right, being rich, being seen by the crush)? Who gives it to them, and when?
+- **I05 ★** What is the injustice? Name the villain, his lie or cruelty, and why a normal person would be furious. (N: "you did something huge in secret + a liar takes the credit" passed 100K with 3 of 6 reels)
+- **I06 ★** Is it really different from everything on this account and from what the other two chats are making? Compared with: waiting list, posts log, last 10 videos. (N: Instagram blocked heart2c as a copy, 5 views; the same template three times in 4 days fell from 27.8K to 4.1K)
+- **I07** Is it somewhere real, with a real problem (hospital, job, school, family), rather than a superpower? (N: a grounded money event beat a superpower on the same account)
+- **I08** What have similar videos done lately? Name 2 winners and the ONE thing borrowed from them. Never their characters, lines or look.
+- **I09 [reel]** Can this carry 6+ parts? Write one line for each of the next 3 parts.
+- **I10** What are we testing with this video, and which number should move? One named thing. If the last video failed: what is different this time?
+- **I11 ★** Logic: list the 3 smartest objections a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two viewers asked why Ivy didn't give her own dad a kidney)
+
+## 2. The script (before voicing)
+**The first 5 seconds**
+- **S01 ★** Read only line 1. Is it the most shocking, cruel or unbelievable sentence of the video, best shouted by a character? (U)
+- **S02 ★** No scene-setting ("This morning", "One day", "It's Monday"), no "imagine", no promise of what comes, no narrator explaining the premise. (U)
+- **S03 ★** What does the viewer know after 1, 3 and 5 seconds? Write the three answers. The villain's threat or insult is heard by second 5. (N: every curve loses most of its people before second 5-6)
+- **S04** Seconds 3-6 keep the fight going: no jump back in time, no neutral speaker, no rule line. (N: rule line after the hook cost ~40%)
+- **S05** Which question is open after 5 seconds, and at which second is it answered?
+
+**The story**
+- **S06 ★** Put "but" or "so" between every two lines. Where only "and then" fits, rewrite. (H, two outside reels)
+- **S07 ★** Beat map with seconds: hook, each peak, each breath, twist, ending. No stretch over ~8 seconds without something new; at least 3 steps where it gets worse. (N, U)
+- **S08** One moment in the middle where the viewer believed the wrong thing and it snaps. Which second? (H)
+- **S09** Two escalations in the last 20 seconds. (N: Ghost Part 1)
+- **S10 ★** Read every line and ask: would anybody notice if it was gone? Cut those. No repeated information, no recap in the last third. (U)
+- **S11 ★** The villain is hateful for what he DOES, the insult really hurts, and he isn't a copy of the villain in our other series. (U)
+- **S12** Why does the lie work? One line makes it believable. (N: "he says he's her boyfriend" was weak until one line explained it)
+- **S13** The crush or victim is a person with her own want, not a prize. Everyone is introduced the first time they appear.
+- **S14** One moment of real feeling (fear, shame, loyalty, love). Which line? Does somebody ACT on it, not only say it?
+- **S15 ★** Reveal or revenge planned first: it happens on screen, slowly, 6-10 seconds; the villain PAYS (his own words back, visible humiliation) before any mercy. n/a only if this part has none. (U: "completely undramatic")
+- **S16** An object planted early that comes back with a new meaning. Which one, which seconds?
+- **S17** A number that climbs, falls or runs out (money, time, votes), if the story has one. At least 3 changes.
+- **S18** No scene exists only "to be shared". No obvious bait. (U)
+
+**The words**
+- **S19** Mostly people talking to each other; the narrator only bridges. Dialogue lines 2-8 words, everything sayable in one breath. (U)
+- **S20** A 12-year-old understands every line on first hearing. No word needs a dictionary.
+- **S21** Each character sounds different: cover the names, can you still tell who speaks?
+- **S22** Numbers are digits in `text` and spelled out in `say` where the ear must catch them. No line ends on a weak short word.
+- **S23** 45-60 seconds for a reel, 15-20 lines (series parts from ~40 s are fine when nothing is missing). Longer only if every second earns it. (U)
+- **S24** Never "That's real"; real facts name their study, and every fact has a source. No gag more than 2-3 times. (U)
+
+**Series parts and endings**
+- **S25 ★ [reel]** Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. (U)
+- **S26 ★ [reel]** The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. (U)
+- **S27 ★ [reel]** Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "both" 714 of 1,148 votes on kidney1; "take nothing" from every third viewer on kidney 3; 22-0 and 16-0 votes when B promised nothing)
+- **S28 ★ [reel]** For each option: the next 2-3 parts in one line each. Neither ends the story early. (U)
+- **S29 [reel]** The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U)
+- **S30 ★ [short] [long]** No word about voting, comments deciding or "you voted"; it ends on "Which one would you pick?" or "What would you do?". No reference to a part this channel doesn't have. (U)
+- **S31** The title's and hook card's promise is paid off. In which second?
+
+**Script against our best**
+- **S32 ★** Put it next to the best video of this account (Ghost: kidney1, 454K; own1, 638K). First line, stakes by second 5, villain, twist, choice: on which point is ours weaker, and what did you change?
+
+## 3. Voice and sound
+- **V01 ★** Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen)
+- **V02 ★** Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U)
+- **V03 ★** The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1)
+- **V04** The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don't sound alike. (U)
+- **V05** Same character = same voice in every part. No `act` on recurring characters. (U)
+- **V06** Emotional lines have "!" or a `say` that carries the feeling; no flat reading on the most important line.
+- **V07** 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment.
+- **V08 ★** Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U)
+- **V09** Music fits the mood, has its own chords (not those of the last video), and never covers a word.
+- **V10** Every visible event has its sound (door, steps, heartbeat), and no sound without a picture.
+
+## 4. Picture (on stills, before the full render)
+**The first frame**
+- **P01 ★** Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s.
+- **P02 ★** The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. (U)
+- **P03 ★** Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it)
+- **P04** Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels)
+
+**Clear for everyone**
+- **P05 ★** Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U)
+- **P06 ★** One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to keep track of")
+- **P07 ★** The eye lands on the right thing first. The set is paler or darker than the person; no sign, door or pattern fights with the face. (U + H)
+- **P08** People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, extras don't resemble the main cast.
+- **P09** A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds.
+- **P10** Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U)
+- **P11** Pointing hands, looks and props point at the thing the line is about.
+
+**Drawn well**
+- **P12 ★** Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key frame. (N: the only comment on one reel was "Why was his arm so long")
+- **P13 ★** Emotion: cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line.
+- **P14** Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fit.
+- **P15** Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos.
+- **P16 ★** Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U)
+- **P17** Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U)
+- **P18** Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right.
+- **P19** Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U)
+- **P20** One or two colours that MEAN something, the same meaning all the way through.
+- **P21** Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H)
+
+**Alive**
+- **P22 ★** Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U)
+- **P23** Camera: a calm drift, the big move saved for the reveal. No shake. (U)
+- **P24** Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line.
+- **P25** The best shot of the video: which second? Is it on the most important line? If not, move it.
+- **P26 [reel]** The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice.
+
+## 5. The finished file (watch all of it)
+- **F01 ★** Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistakes that a still every 4 s had missed)
+- **F02 ★** Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word.
+- **F03 ★** Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0.5 or more. (U)
+- **F04** Captions word by word with the voice, two lines at most, readable on light and dark.
+- **F05 ★** Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense?
+- **F06** Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one.
+- **F07** The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start.
+- **F08 ★** It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, music)?
+- **F09** Fixed something? Then the WHOLE file was looked at again, not only the fixed second.
+
+## 6. Packaging
+- **K01 ★** Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist.
+- **K02 ★** Exactly 3 hashtags, never #pov. Instagram/TikTok `#animation #crush #storytime`, YouTube `#shorts #animation #crush`. (U)
+- **K03 [reel]** Both options and "Follow for Part N" in the caption, and two separate option comments ready, 2-6 words each, a hot verb first.
+- **K04 [short] [long]** Title: under 60 characters, first person or the searched phrase, the stake in the first 40. Where does each choice come from (research, our own numbers)? (U)
+- **K05 ★ [long]** Thumbnail at phone size: a MOMENT, not a pose; 1-2 big faces with one clear feeling, the object with the secret, 0-4 words that aren't in the title. Compared next to 5 current winners. (U, N: a posed one got 1 click in 125)
+- **K06 [short] [long]** Description, tags and best time to post in Spain time, everything ready to copy. TikTok as one block. (U)
+- **K07** Right channel, right order: this account has all earlier parts, and the previous one is up. (U)
+- **K08** Time: not within an hour of another trial, never 22:00-06:00 UTC. The user's yes for a Ghost profile post. (U)
+
+## 6b. Only for long videos
+- **L01 ★ [long]** The series is finished, and the whole story is in it. (U)
+- **L02 [long]** The first 30 seconds show the strongest conflict of the WHOLE story, not Part 1's beginning.
+- **L03 [long]** No "Part 3", no recaps, no votes, no doubled scenes left from the short parts. It feels like one film. (U)
+- **L04 [long]** Something new every 60-90 seconds: a twist, a place, a gain or a loss. Which minute is the weakest, and what was done about it?
+- **L05 [long]** Rebuilt for 16:9: cards, letters and phones don't sit on faces, no empty sides, no vertical picture in the middle.
+- **L06 [long]** Chapters from the real timeline, first at 0:00. The whole film watched at 2 pictures a second.
+- **L07 [long]** The ending pays off the first scene, then one question to the viewer.
+
+## 7. The verdict
+Grade 1-10 against our best video, with the second where it is weakest. **Under 7 = fix it before posting.** Be stricter than you like: the viewers are.
+- **G01 ★** First 3 seconds
+- **G02 ★** Story: I want to know what happens next, all the way
+- **G03 ★** Villain and injustice: I'm angry
+- **G04 ★** Feeling: something touches me
+- **G05 ★** Easy to follow, also without sound
+- **G06 ★** Drawing: faces, bodies, light, colours
+- **G07 ★** Movement and rhythm: never boring
+- **G08 ★** Voice, sound, mouths
+- **G09 ★** Ending: I want to comment or see the next part
+- **G10 ★** New: nothing on our accounts looks or feels like this one
+- **Z01 ★** The 3 weakest moments with their seconds, and what was done about each one.
+- **Z02 ★** What got better BECAUSE of this check? (nothing = do stage 5 again)
+- **Z03 ★** The honest question: would I send this to the user as the best we can do right now? Why?
+- **Z04** Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one task later.
+
+---
+## After posting (not needed for the PASS, but the video isn't done without it)
+1. Comments: hours 0-2 all, hours 2-5 some, next day some. Read them for logic holes and invented options.
+2. `scripts/reel-stats.py` at 2-3 h, 24 h and 72 h: skip rate, views, reach, watch, likes, saves. What matters most, from 40 finished trials and 1.5 million people: likes per person reached (+0.65), seconds
+   watched (+0.51), saves (+0.49), skip rate (-0.40). 5%+ likes = it works; over 30% skip on a trial = the opening is the problem. The 2-3 h numbers are only a first sign.
+3. Compare the grades above with the numbers. Did we give a 9 to something people left? Then our eye was wrong: write down why, and change the question.
+4. Small numbers are noise: under ~1,000 people reached it's a guess; judge a retention graph from ~500 viewers on.
+
+## Keeping this list good (user rule, 2026-12-30: "I want this checklist to be edited every time a video is analyzed")
+After every video we study and every video of ours with 24 h numbers, in the same hour:
+1. Did a mistake get through? Add the question that would have caught it, with the example.
+2. Did we learn something new from a studied video? Add it as (H); make it (N) when our own videos confirm it (say how many people); delete it when they don't.
+3. Did a question never find anything in 10 videos, or say the same as another one? Merge or delete it. A list nobody reads carefully protects nothing.
+4. New IDs go at the end of their stage; never reuse an old ID. Change it on `main`, add a line below, then go through `youtube/keep-updated.md`.
+
+| Date | Chat | Learned from | What changed |
+|---|---|---|---|
+| 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
