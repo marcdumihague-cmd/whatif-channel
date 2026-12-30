@@ -12,7 +12,7 @@ Order (finish one completely before the next: voice, every half second, mouths, 
 - [ ] kidney3 (profile cut: best of the two + what the trials teach; new cut, never the same file)
 - [x] kidney2yt (41.7 s, -14.8) and own7yt (52.4 s, -14.9): final, checked, on media, packaging written
 - [x] user 22:47 UTC: study the mafia-boss series completely -> `research/mafia-boss-study-2026-12-29.md` (main). Hints only. Missing: sound/words, last 30 s of Ep 2
-- [ ] NEXT (hourly task): one more own Part 1, to post 12-31, built around the study: use T1, T3-T6 of that study (locked camera, more cuts, viewer in on the secret, planted object, pull-back reveal, named side character) only if there is time (list says 2 are in the making already) (stronger first 5 seconds than songkd)
+- [x] blind1 [final, checked: 37.4 s, -14.7 LUFS, on media]: extra own Part 1 with T1, T3-T6 of the study, trial 12-31
 - [ ] check what sessions 1 and 3 send (media branch); long video and thumbnail from session 3
 - [ ] morning message for the user: what is ready, what needs them
 

@@ -1,5 +1,5 @@
 # Packaging: blind1 (Instagram trial, Ghost account)
-**Status: in production 2026-12-30, trial planned for 2026-12-31.**
+**Status: final, 37.4 s, -14.7 LUFS, every half second and the mouths checked 2026-12-30, on `media`. Trial 2026-12-31.**
 Title: I Got Framed For Robbing A Blind Man (Part 1)
 Hook on screen: FRAMED FOR ROBBING / A BLIND MAN
 Look: old brown photo with no colour at all; blue comes in at the reveal ("Blue looks good on you, kid") and stays
