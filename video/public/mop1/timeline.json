@@ -1,5 +1,5 @@
 {
- "duration": 45.614,
+ "duration": 45.918,
  "lines": [
   {
    "id": "maid",
@@ -7,16 +7,7 @@
    "who": "COLE",
    "text": "Pick it up, maid. With your hands!",
    "start": 0.0,
-   "end": 1.948,
-   "at": [
-    0.0,
-    0.16,
-    0.28,
-    0.54,
-    0.98,
-    1.14,
-    1.3
-   ]
+   "end": 1.951
   },
   {
    "id": "mom",
@@ -24,77 +15,32 @@
    "who": "NARRATOR",
    "text": "That's your mom. And nobody at this school knows.",
    "hit": true,
-   "start": 2.108,
-   "end": 4.802,
-   "at": [
-    2.11,
-    2.37,
-    2.45,
-    3.35,
-    3.39,
-    3.63,
-    3.83,
-    3.93,
-    4.17
-   ]
+   "start": 2.111,
+   "end": 4.817
   },
   {
    "id": "floors",
    "scene": "caf",
    "who": "NARRATOR",
    "text": "She scrubs these floors, so you can study here for free.",
-   "start": 4.962,
-   "end": 7.795,
-   "at": [
-    4.96,
-    5.48,
-    5.82,
-    5.96,
-    6.24,
-    6.56,
-    6.66,
-    6.76,
-    6.96,
-    7.18,
-    7.32
-   ]
+   "start": 4.977,
+   "end": 7.811
   },
   {
    "id": "dont",
    "scene": "caf",
    "who": "NARRATOR",
    "text": "She looks at you, and shakes her head. Don't.",
-   "start": 7.955,
-   "end": 10.645,
-   "at": [
-    7.96,
-    8.5,
-    8.62,
-    8.79,
-    8.94,
-    9.13,
-    9.31,
-    9.5,
-    10.18
-   ]
+   "start": 7.971,
+   "end": 10.661
   },
   {
    "id": "know",
    "scene": "caf",
    "who": "COLE",
    "text": "What are you staring at? You know her?",
-   "start": 10.805,
-   "end": 13.361,
-   "at": [
-    10.8,
-    11.42,
-    11.53,
-    11.62,
-    11.88,
-    12.56,
-    12.72,
-    12.87
-   ]
+   "start": 10.821,
+   "end": 13.377
   },
   {
    "id": "yes",
@@ -102,132 +48,56 @@
    "who": "YOU",
    "text": "Yeah. She's my mom.",
    "hit": true,
-   "start": 13.521,
-   "end": 15.342,
-   "at": [
-    13.52,
-    14.57,
-    14.76,
-    14.86
-   ]
+   "start": 13.537,
+   "end": 15.34
   },
   {
    "id": "kneel",
    "scene": "floor",
    "who": "NARRATOR",
    "text": "You get down on the floor next to her. And then your crush does too.",
-   "start": 15.602,
-   "end": 19.166,
-   "at": [
-    15.6,
-    15.82,
-    15.96,
-    16.18,
-    16.36,
-    16.44,
-    16.66,
-    16.9,
-    17.1,
-    17.64,
-    17.76,
-    17.88,
-    18.02,
-    18.3,
-    18.54
-   ]
+   "start": 15.6,
+   "end": 19.129
   },
   {
    "id": "watch",
    "scene": "floor",
    "who": "COLE",
    "text": "Cute. Now ask your mom where my 5,000 dollar watch is.",
-   "start": 19.326,
-   "end": 23.04,
-   "at": [
-    19.33,
-    20.33,
-    20.37,
-    20.65,
-    20.79,
-    20.99,
-    21.13,
-    21.44,
-    21.67,
-    21.95,
-    22.45
-   ]
+   "start": 19.289,
+   "end": 23.01
   },
   {
    "id": "cart",
    "scene": "cart",
    "who": "NARRATOR",
    "text": "It's in her cleaning cart. The whole cafeteria gasps.",
-   "start": 23.3,
-   "end": 26.288,
-   "at": [
-    23.3,
-    23.62,
-    23.7,
-    23.8,
-    24.0,
-    24.76,
-    24.9,
-    25.04,
-    25.38
-   ]
+   "start": 23.27,
+   "end": 26.252
   },
   {
    "id": "fired",
    "scene": "fired",
    "who": "REED",
    "text": "You're fired. And your son is out of this school.",
-   "start": 26.548,
-   "end": 29.605,
-   "at": [
-    26.55,
-    27.24,
-    27.89,
-    27.99,
-    28.11,
-    28.41,
-    28.59,
-    28.77,
-    28.87,
-    28.99
-   ]
+   "start": 26.512,
+   "end": 29.571
   },
   {
    "id": "never",
    "scene": "fired",
    "who": "MOM",
    "text": "I never touched it. I swear.",
-   "start": 29.765,
-   "end": 31.586,
-   "at": [
-    29.77,
-    29.98,
-    30.14,
-    30.45,
-    30.95,
-    31.17
-   ]
+   "start": 29.731,
+   "end": 31.548
   },
   {
    "id": "wink",
    "scene": "fired",
    "who": "NARRATOR",
    "text": "Behind him, Cole is smiling at you.",
-   "start": 31.746,
-   "end": 33.633,
-   "at": [
-    31.75,
-    32.03,
-    32.51,
-    32.65,
-    32.85,
-    33.09,
-    33.33
-   ]
+   "start": 31.708,
+   "end": 33.603
   },
   {
    "id": "film",
@@ -235,50 +105,16 @@
    "who": "NORA",
    "text": "Noah. I was filming the whole time. Look who put it there.",
    "hit": true,
-   "start": 33.893,
-   "end": 39.056,
-   "at": [
-    33.89,
-    35.59,
-    35.63,
-    35.93,
-    36.01,
-    36.27,
-    36.43,
-    37.67,
-    37.85,
-    38.03,
-    38.27,
-    38.39
-   ]
+   "start": 33.863,
+   "end": 39.0
   },
   {
    "id": "vote",
    "scene": "vote",
    "who": "NARRATOR",
-   "text": "Play it on the big screen, right now? Or make Cole scrub this floor first? A or B?",
-   "start": 39.316,
-   "end": 44.414,
-   "at": [
-    39.32,
-    39.52,
-    39.62,
-    39.7,
-    39.78,
-    39.92,
-    40.2,
-    40.46,
-    41.31,
-    41.38,
-    41.56,
-    41.82,
-    42.14,
-    42.34,
-    42.6,
-    43.49,
-    43.62,
-    43.9
-   ]
+   "text": "Play it on the big screen, right now? Or delete it, if Cole scrubs these floors all year? A or B?",
+   "start": 39.26,
+   "end": 44.718
   }
  ]
 }
