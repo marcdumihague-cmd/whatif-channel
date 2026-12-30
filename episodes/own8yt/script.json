@@ -1,0 +1,165 @@
+{
+ "title": "My Crush's Dad Doesn't Know I Own His Company (Part 8, the finale, vertical)",
+ "series": "own",
+ "pace": {
+  "gap": 0.12,
+  "scene_gap": 0.2
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "VERA": "mom",
+  "YOU": "you",
+  "ELLA": "lily",
+  "DAD": "older",
+  "GRANDPA": "grandpa",
+  "WAITRESS": "waitress"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "vote",
+   "who": "VERA",
+   "text": "All in favor of removing the child?",
+   "take": "episodes/ownfull/takes/p8_37.wav",
+   "speed": 1,
+   "hit": true
+  },
+  {
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Every single hand goes up.",
+   "take": "episodes/ownfull/takes/p8_38.wav",
+   "speed": 1
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own this company. And Vera wants to steal it."
+  },
+  {
+   "scene": "proof",
+   "who": "YOU",
+   "text": "She paid that thief's bail! With my money! I have proof!"
+  },
+  {
+   "scene": "proof",
+   "who": "VERA",
+   "text": "Screenshots. From a 16 year old."
+  },
+  {
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "Then the door opens. It's Ella's dad. Again.",
+   "take": "episodes/ownfull/takes/p8_42.wav",
+   "speed": 1
+  },
+  {
+   "scene": "door",
+   "who": "VERA",
+   "text": "Security! That man is a criminal!",
+   "take": "episodes/ownfull/takes/p8_43.wav",
+   "speed": 1
+  },
+  {
+   "scene": "door",
+   "who": "DAD",
+   "text": "I am. And she's the one who paid me.",
+   "take": "episodes/ownfull/takes/p8_44.wav",
+   "speed": 1,
+   "hit": true
+  },
+  {
+   "scene": "play",
+   "who": "VERA",
+   "text": "Put the kid on TV. Call him a thief. I'll pay for everything.",
+   "take": "episodes/ownfull/takes/p8_46.wav",
+   "speed": 1
+  },
+  {
+   "scene": "prison",
+   "who": "VERA",
+   "text": "You idiot! You'll go to prison too!",
+   "take": "episodes/ownfull/takes/p8_47.wav",
+   "speed": 1
+  },
+  {
+   "scene": "prison",
+   "who": "DAD",
+   "text": "I know. I have a daughter.",
+   "take": "episodes/ownfull/takes/p8_48.wav",
+   "speed": 1,
+   "hit": true
+  },
+  {
+   "scene": "hands",
+   "who": "NARRATOR",
+   "text": "One by one, the hands go down.",
+   "take": "episodes/ownfull/takes/p8_49.wav",
+   "speed": 1
+  },
+  {
+   "scene": "list",
+   "who": "YOU",
+   "text": "Vera. I finally signed your list.",
+   "take": "episodes/ownfull/takes/p8_50.wav",
+   "speed": 1
+  },
+  {
+   "scene": "list",
+   "who": "YOU",
+   "text": "It only has 1 name on it now.",
+   "take": "episodes/ownfull/takes/p8_51.wav",
+   "speed": 1,
+   "hit": true
+  },
+  {
+   "scene": "car",
+   "who": "DAD",
+   "text": "Kid. Take her to dinner. Somewhere nice.",
+   "take": "episodes/ownfull/takes/p8_54.wav",
+   "speed": 1
+  },
+  {
+   "scene": "dinner",
+   "who": "NARRATOR",
+   "text": "So you take her to dinner.",
+   "take": "episodes/ownfull/takes/p8_58.wav",
+   "speed": 1
+  },
+  {
+   "scene": "dinner",
+   "who": "WAITRESS",
+   "text": "Um. Your card got declined.",
+   "take": "episodes/ownfull/takes/p8_59.wav",
+   "speed": 1,
+   "hit": true
+  },
+  {
+   "scene": "dinner",
+   "who": "NARRATOR",
+   "text": "The bank froze every account. For the investigation.",
+   "take": "episodes/ownfull/takes/p8_60.wav",
+   "speed": 1
+  },
+  {
+   "scene": "dinner",
+   "who": "ELLA",
+   "text": "You own 2.4 billion dollars. And you can't even afford my dinner.",
+   "take": "episodes/ownfull/takes/p8_61.wav",
+   "speed": 1,
+   "hit": true
+  },
+  {
+   "scene": "dinner",
+   "who": "NARRATOR",
+   "text": "She pays. 23 dollars. Best dinner of your life.",
+   "take": "episodes/ownfull/takes/p8_62.wav",
+   "speed": 1
+  },
+  {
+   "scene": "ask",
+   "who": "NARRATOR",
+   "text": "Would you forgive her dad?"
+  }
+ ]
+}

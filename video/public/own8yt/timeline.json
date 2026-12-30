@@ -1,0 +1,398 @@
+{
+ "duration": 56.286,
+ "lines": [
+  {
+   "scene": "vote",
+   "who": "VERA",
+   "text": "All in favor of removing the child?",
+   "take": "episodes/ownfull/takes/p8_37.wav",
+   "speed": 1,
+   "hit": true,
+   "start": 0.0,
+   "end": 1.509,
+   "at": [
+    0.0,
+    0.18,
+    0.28,
+    0.42,
+    0.64,
+    0.82,
+    1.06
+   ]
+  },
+  {
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Every single hand goes up.",
+   "take": "episodes/ownfull/takes/p8_38.wav",
+   "speed": 1,
+   "start": 1.629,
+   "end": 3.128,
+   "at": [
+    1.63,
+    2.01,
+    2.25,
+    2.53,
+    2.73
+   ]
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own this company. And Vera wants to steal it.",
+   "start": 3.328,
+   "end": 8.43,
+   "at": [
+    3.33,
+    3.73,
+    5.39,
+    5.39,
+    5.39,
+    5.63,
+    5.77,
+    6.99,
+    6.99,
+    7.17,
+    7.45,
+    7.63,
+    7.85
+   ]
+  },
+  {
+   "scene": "proof",
+   "who": "YOU",
+   "text": "She paid that thief's bail! With my money! I have proof!",
+   "start": 8.63,
+   "end": 11.907,
+   "at": [
+    8.63,
+    9.23,
+    9.41,
+    9.77,
+    9.95,
+    10.17,
+    10.41,
+    10.59,
+    11.19,
+    11.29,
+    11.41
+   ]
+  },
+  {
+   "scene": "proof",
+   "who": "VERA",
+   "text": "Screenshots. From a 16 year old.",
+   "start": 12.027,
+   "end": 14.21,
+   "at": [
+    12.03,
+    13.05,
+    13.09,
+    13.19,
+    13.39,
+    13.8
+   ]
+  },
+  {
+   "scene": "door",
+   "who": "NARRATOR",
+   "text": "Then the door opens. It's Ella's dad. Again.",
+   "take": "episodes/ownfull/takes/p8_42.wav",
+   "speed": 1,
+   "start": 14.41,
+   "end": 16.999,
+   "at": [
+    14.41,
+    14.57,
+    14.71,
+    14.87,
+    15.69,
+    15.75,
+    15.99,
+    16.59
+   ]
+  },
+  {
+   "scene": "door",
+   "who": "VERA",
+   "text": "Security! That man is a criminal!",
+   "take": "episodes/ownfull/takes/p8_43.wav",
+   "speed": 1,
+   "start": 17.119,
+   "end": 19.265,
+   "at": [
+    17.12,
+    18.14,
+    18.24,
+    18.46,
+    18.66,
+    18.74
+   ]
+  },
+  {
+   "scene": "door",
+   "who": "DAD",
+   "text": "I am. And she's the one who paid me.",
+   "take": "episodes/ownfull/takes/p8_44.wav",
+   "speed": 1,
+   "hit": true,
+   "start": 19.385,
+   "end": 22.044,
+   "at": [
+    19.39,
+    19.87,
+    20.58,
+    20.65,
+    20.97,
+    21.07,
+    21.25,
+    21.39,
+    21.59
+   ]
+  },
+  {
+   "scene": "play",
+   "who": "VERA",
+   "text": "Put the kid on TV. Call him a thief. I'll pay for everything.",
+   "take": "episodes/ownfull/takes/p8_46.wav",
+   "speed": 1,
+   "start": 22.244,
+   "end": 25.531,
+   "at": [
+    22.24,
+    22.44,
+    22.54,
+    22.7,
+    22.86,
+    23.52,
+    23.7,
+    23.86,
+    23.9,
+    24.46,
+    24.58,
+    24.7,
+    24.84
+   ]
+  },
+  {
+   "scene": "prison",
+   "who": "VERA",
+   "text": "You idiot! You'll go to prison too!",
+   "take": "episodes/ownfull/takes/p8_47.wav",
+   "speed": 1,
+   "start": 25.731,
+   "end": 28.302,
+   "at": [
+    25.73,
+    26.49,
+    27.11,
+    27.25,
+    27.35,
+    27.45,
+    27.61
+   ]
+  },
+  {
+   "scene": "prison",
+   "who": "DAD",
+   "text": "I know. I have a daughter.",
+   "take": "episodes/ownfull/takes/p8_48.wav",
+   "speed": 1,
+   "hit": true,
+   "start": 28.422,
+   "end": 29.758,
+   "at": [
+    28.42,
+    28.76,
+    28.92,
+    29.08,
+    29.22,
+    29.3
+   ]
+  },
+  {
+   "scene": "hands",
+   "who": "NARRATOR",
+   "text": "One by one, the hands go down.",
+   "take": "episodes/ownfull/takes/p8_49.wav",
+   "speed": 1,
+   "start": 29.958,
+   "end": 32.062,
+   "at": [
+    29.96,
+    30.32,
+    30.52,
+    31.16,
+    31.2,
+    31.38,
+    31.66
+   ]
+  },
+  {
+   "scene": "list",
+   "who": "YOU",
+   "text": "Vera. I finally signed your list.",
+   "take": "episodes/ownfull/takes/p8_50.wav",
+   "speed": 1,
+   "start": 32.262,
+   "end": 34.321,
+   "at": [
+    32.26,
+    32.94,
+    33.08,
+    33.4,
+    33.72,
+    33.88
+   ]
+  },
+  {
+   "scene": "list",
+   "who": "YOU",
+   "text": "It only has 1 name on it now.",
+   "take": "episodes/ownfull/takes/p8_51.wav",
+   "speed": 1,
+   "hit": true,
+   "start": 34.441,
+   "end": 36.445,
+   "at": [
+    34.44,
+    34.94,
+    35.08,
+    35.47,
+    35.6,
+    35.8,
+    35.96,
+    36.06
+   ]
+  },
+  {
+   "scene": "car",
+   "who": "DAD",
+   "text": "Kid. Take her to dinner. Somewhere nice.",
+   "take": "episodes/ownfull/takes/p8_54.wav",
+   "speed": 1,
+   "start": 36.645,
+   "end": 38.912,
+   "at": [
+    36.65,
+    37.3,
+    37.43,
+    37.55,
+    37.65,
+    37.8,
+    38.15
+   ]
+  },
+  {
+   "scene": "dinner",
+   "who": "NARRATOR",
+   "text": "So you take her to dinner.",
+   "take": "episodes/ownfull/takes/p8_58.wav",
+   "speed": 1,
+   "start": 39.112,
+   "end": 40.157,
+   "at": [
+    39.11,
+    39.29,
+    39.39,
+    39.53,
+    39.63,
+    39.73
+   ]
+  },
+  {
+   "scene": "dinner",
+   "who": "WAITRESS",
+   "text": "Um. Your card got declined.",
+   "take": "episodes/ownfull/takes/p8_59.wav",
+   "speed": 1,
+   "hit": true,
+   "start": 40.277,
+   "end": 42.386,
+   "at": [
+    40.28,
+    41.3,
+    41.42,
+    41.54,
+    41.72
+   ]
+  },
+  {
+   "scene": "dinner",
+   "who": "NARRATOR",
+   "text": "The bank froze every account. For the investigation.",
+   "take": "episodes/ownfull/takes/p8_60.wav",
+   "speed": 1,
+   "start": 42.506,
+   "end": 45.303,
+   "at": [
+    42.51,
+    42.63,
+    42.83,
+    43.07,
+    43.47,
+    44.37,
+    44.41,
+    44.49
+   ]
+  },
+  {
+   "scene": "dinner",
+   "who": "ELLA",
+   "text": "You own 2.4 billion dollars. And you can't even afford my dinner.",
+   "take": "episodes/ownfull/takes/p8_61.wav",
+   "speed": 1,
+   "hit": true,
+   "start": 45.423,
+   "end": 49.591,
+   "at": [
+    45.42,
+    45.86,
+    46.3,
+    47.1,
+    47.69,
+    48.36,
+    48.4,
+    48.52,
+    48.72,
+    48.8,
+    48.98,
+    49.16
+   ]
+  },
+  {
+   "scene": "dinner",
+   "who": "NARRATOR",
+   "text": "She pays. 23 dollars. Best dinner of your life.",
+   "take": "episodes/ownfull/takes/p8_62.wav",
+   "speed": 1,
+   "start": 49.711,
+   "end": 53.573,
+   "at": [
+    49.71,
+    50.07,
+    51.09,
+    51.38,
+    52.55,
+    52.61,
+    52.87,
+    53.07,
+    53.15
+   ]
+  },
+  {
+   "scene": "ask",
+   "who": "NARRATOR",
+   "text": "Would you forgive her dad?",
+   "start": 53.773,
+   "end": 55.086,
+   "at": [
+    53.77,
+    54.07,
+    54.19,
+    54.43,
+    54.71
+   ]
+  }
+ ]
+}

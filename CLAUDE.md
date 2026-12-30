@@ -200,6 +200,9 @@ Rounds at ~30 min, 1 h, 2 h (all), 3 h, 4 h, 5 h (some), next day (some).
 **Hashtags (user rule, 2026-12-12):** exactly THREE hashtags on every video on every platform, never #pov
 (TikTok/Instagram `#animation #crush #storytime`, YouTube `#shorts #animation #crush`).
 
+**When the user sends a video to learn from (user, 2026-12-30, every chat):** follow the step-by-step manual `youtube/reverse-engineering.md` (skill `study-video`, tool `scripts/study-video.sh`). Findings are hints until
+our own videos confirm them; every picture tip gets a cartoon version: "these stories are still meant to be cartoons and more realistic does not always mean better."
+
 **Before every post (user's standing rule):** before the user posts any video anywhere (YouTube,
 TikTok, Instagram), give them the title, thumbnail, description and tags (or caption and hashtags)
 for that platform, each backed by research done for that video: keyword search volume and

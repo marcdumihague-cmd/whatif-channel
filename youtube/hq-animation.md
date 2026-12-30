@@ -320,6 +320,21 @@ Agents only when the user asks for them.
 - **Angry or sad eyebrows are easy to swap.** Angry = inner ends down; sad = inner ends up. Look at one still of each.
 - **A slow push-in crops anything near the edge** (a clock, a poster). Check the last frame of the shot, not only the first.
 
+## Cartoon light: one light idea per shot (`video/src/gk/light.tsx`, 2026-12-30)
+
+From a reel the user sent (`research/reel-lessons-2026-12-30.md`), tried on our comic, **not proven on viewers yet**. User: use it to improve the animation, but these are cartoons, more
+realistic isn't automatically better. So flat shapes and hard edges only: no shine, no 3D, no realistic reflections.
+
+| Part | What it does | When |
+|---|---|---|
+| `Air` | makes the set behind a person paler (or darker), so signs and doors stop fighting with the face | behind every speaking person; first child of the set, `k` 0.35-0.5 |
+| `Cast` | the person's own big flat shadow on the wall | the villain's threat, 1-2 shots a video (it draws the actor twice) |
+| `Beam` | one hard cone of light with slow dust, over a dark `Air` (`k={0.82} c="#15151F"`) | the loneliest moment, once |
+| `Wipe` | same shot, same pose, two states; a ragged line sweeps up and leaves the truth behind it | the reveal, once |
+
+See them all: in `video/`, `REMOTION_CHROME=<chrome> ENTRY=src/gk/lighttest.tsx node sheet.mjs LightTest 0.1,1.1,2.1,3.1,4.1,5 out/light` (1 = without, 2 = Air, 3 = Air + Cast, 4 = without, 5 = Beam, 6 = Wipe).
+Also: the mood of the light follows the story (pale = safe, dark = danger) and touches the people too, not only the wall; one drifting thing per scene at most, never in front of a face.
+
 ## What changed
 
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
@@ -338,3 +353,4 @@ Agents only when the user asks for them.
 - 2026-12-29 (ghost, `will1`, `jail1`, `kidney3a`, `kidney3b`): two-colour print, orange ink, 12 sets, story inserts, where captions and faces go.
 - 2026-12-30 (misterwhatif, own entry, paint1; not tested on views yet): a grandma from the kit's doctor (`video/src/pt/index.tsx`: silver hair, `age: 1`, purple cap + cardigan); a prop that hangs straight from any hand
   (`Held` in `video/src/pt/Film.tsx`: turn it back by the hand's angle); a price tag only the viewer sees (`Price` in `video/src/pt/sets.tsx`), a fire barrel and a front yard at dusk to reuse.
+- 2026-12-30 (ghost): cartoon light (`gk/light.tsx`): Air, Cast, Beam, Wipe.

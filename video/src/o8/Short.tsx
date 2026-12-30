@@ -20,8 +20,8 @@ import { Court } from "../g5/Short";
 const TL = timeline as Timeline;
 const { S, E, F, find, say } = lines(TL, lips);
 export const DURATION = TL.duration;
-const GRANDPA: Look = { ...OWNER, skin: "#F0C3A2", hair: "#D8DBE2", beard: "#D8DBE2", top: "#C8503F", under: "#F3E8D0" };
-const WAIT: Look = { ...AVA, top: "#2F8C8A", outfit: "apron", under: "#FFFFFF", hairStyle: "bob", freckles: false };
+export const GRANDPA: Look = { ...OWNER, skin: "#F0C3A2", hair: "#D8DBE2", beard: "#D8DBE2", top: "#C8503F", under: "#F3E8D0" };
+export const WAIT: Look = { ...AVA, top: "#2F8C8A", outfit: "apron", under: "#FFFFFF", hairStyle: "bob", freckles: false };
 const INK = "#0B0E1A", RED = "#E5484D", GREEN = "#6BFFA6", GOLD = "#FFE14A";
 
 // ---------- overlays in screen pixels ----------
@@ -43,10 +43,10 @@ const Row: React.FC<{ a: string; b: string; c?: string; on?: boolean }> = ({ a, 
 
 // ---------- props held in a hand ----------
 const ENV = <g transform="rotate(-6)"><rect x={-64} y={-44} width={128} height={86} rx={6} fill="#F2E6C8" stroke={INK} strokeWidth={4} /><path d="M -64 -44 L 0 6 L 64 -44" fill="none" stroke={INK} strokeWidth={4} /><circle cx={0} cy={8} r={15} fill="#C8343F" stroke={INK} strokeWidth={3} /></g>;
-const PAPER = <g transform="rotate(-5)"><rect x={-46} y={-60} width={92} height={118} rx={4} fill="#FBFAF5" stroke={INK} strokeWidth={4} />{[0, 1, 2, 3, 4].map((i) => <rect key={i} x={-33} y={-44 + i * 18} width={i % 2 ? 50 : 66} height={7} fill={i ? "#8A8FA3" : "#C8343F"} />)}</g>;
-const CELL = (c = "#9FD3F0") => <g transform="rotate(-8)"><rect x={-24} y={-46} width={48} height={86} rx={8} fill="#1B1E2B" /><rect x={-19} y={-40} width={38} height={70} rx={4} fill={c} /></g>;
+export const PAPER = <g transform="rotate(-5)"><rect x={-46} y={-60} width={92} height={118} rx={4} fill="#FBFAF5" stroke={INK} strokeWidth={4} />{[0, 1, 2, 3, 4].map((i) => <rect key={i} x={-33} y={-44 + i * 18} width={i % 2 ? 50 : 66} height={7} fill={i ? "#8A8FA3" : "#C8343F"} />)}</g>;
+export const CELL = (c = "#9FD3F0") => <g transform="rotate(-8)"><rect x={-24} y={-46} width={48} height={86} rx={8} fill="#1B1E2B" /><rect x={-19} y={-40} width={38} height={70} rx={4} fill={c} /></g>;
 const LAPTOP = <g transform="translate(-20 -10)"><rect x={-90} y={-100} width={180} height={112} rx={8} fill="#2A2D3C" stroke={INK} strokeWidth={4} /><rect x={-80} y={-90} width={160} height={92} fill="#BFE6F5" /><rect x={-104} y={12} width={208} height={16} rx={6} fill="#3A3F52" /></g>;
-const CASH = <g transform="rotate(-10)">{[0, 1].map((i) => <g key={i} transform={`translate(${i * 12} ${-i * 12})`}><rect x={-46} y={-24} width={92} height={48} rx={4} fill="#8FD19E" stroke={INK} strokeWidth={4} /><circle r={13} fill="#E3F2E6" /></g>)}</g>;
+export const CASH = <g transform="rotate(-10)">{[0, 1].map((i) => <g key={i} transform={`translate(${i * 12} ${-i * 12})`}><rect x={-46} y={-24} width={92} height={48} rx={4} fill="#8FD19E" stroke={INK} strokeWidth={4} /><circle r={13} fill="#E3F2E6" /></g>)}</g>;
 const BAG = <g><rect x={-46} y={-20} width={92} height={84} rx={6} fill="#F2E6C8" stroke={INK} strokeWidth={4} /><path d="M -20 -20 Q 0 -60 20 -20" fill="none" stroke={INK} strokeWidth={6} /><text x={0} y={32} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={22} fill={INK}>STEAK</text></g>;
 
 // ---------- sets ----------
@@ -77,7 +77,7 @@ const Restaurant: React.FC<{ t: number; children?: React.ReactNode; table?: Reac
   </>
 );
 // the boardroom for the vote: 8 directors behind the table; up(i) = how high director i holds a hand (0..1)
-const VoteRoom: React.FC<{ t: number; up: (i: number) => number; mood?: Mood; screen: [string, string, string]; children?: React.ReactNode }> = ({ t, up, mood = "deadpan", screen, children }) => (
+export const VoteRoom: React.FC<{ t: number; up: (i: number) => number; mood?: Mood; screen: [string, string, string]; scr?: [number, number]; children?: React.ReactNode }> = ({ t, up, mood = "deadpan", screen, scr = [960, 1], children }) => (
   <>
     <Layer d={0.5} blur={1.6}>
       <Grad id="vrW" x={-200} y={0} w={2320} h={1000} from="#2A3048" to="#1E2236" />
@@ -86,8 +86,9 @@ const VoteRoom: React.FC<{ t: number; up: (i: number) => number; mood?: Mood; sc
       <Shafts x={-180} y={90} w={820} h={800} skew={-260} t={t} o={0.18} />
     </Layer>
     <Layer d={0.8} blur={0.4}>
-      <rect x={680} y={110} width={560} height={270} rx={14} fill={INK} /><rect x={694} y={124} width={532} height={242} rx={8} fill="#14203A" />
-      <T x={960} y={215} s={46} w={900} c="#FFFFFF" ls={2}>{screen[0]}</T><T x={960} y={305} s={60} w={900} c={screen[2]} ls={2}>{screen[1]}</T>
+      {/* scr: a close-up in the vertical cut moves the screen behind the person it shows and shrinks it, so its words stay whole */}
+      <g transform={`translate(${960 + (scr[0] - 960) * 0.8} 245) scale(${scr[1]}) translate(-960 -245)`}><rect x={680} y={110} width={560} height={270} rx={14} fill={INK} /><rect x={694} y={124} width={532} height={242} rx={8} fill="#14203A" />
+      <T x={960} y={215} s={46} w={900} c="#FFFFFF" ls={2}>{screen[0]}</T><T x={960} y={305} s={60} w={900} c={screen[2]} ls={2}>{screen[1]}</T></g>
       {[230, 410, 590, 770, 1150, 1330, 1510, 1690].map((x, i) => { const u = up(i); return <Person key={x} x={x} y={880} s={0.8} look={extra(i * 3 + 2)} mood={mood} t={t + i * 0.4} p={pose("sit", { aR: 14 + 152 * u, eR: -40 + 46 * u })} seed={40 + i} shadow={false} />; })}
       <rect x={-200} y={780} width={2320} height={36} rx={10} fill="#5E4630" /><rect x={-200} y={816} width={2320} height={120} fill="#3A2818" />
     </Layer>
@@ -98,7 +99,7 @@ const VoteRoom: React.FC<{ t: number; up: (i: number) => number; mood?: Mood; sc
     <Layer d={1.25} blur={4}><Dust t={t} n={10} o={0.25} /></Layer>
   </>
 );
-const PoliceCar: React.FC<{ x: number; t: number }> = ({ x, t }) => (
+export const PoliceCar: React.FC<{ x: number; t: number }> = ({ x, t }) => (
   <g transform={`translate(${x} 975)`}><GroundShadow x={0} y={6} rx={330} />
     <path d="M -310 -20 L -310 -110 Q -300 -140 -230 -146 L -150 -236 Q -140 -250 -110 -250 L 110 -250 Q 140 -250 160 -232 L 230 -146 Q 310 -136 316 -90 L 316 -20 Z" fill="#F4F6FA" stroke={INK} strokeWidth={6} />
     <rect x={-310} y={-112} width={626} height={42} fill="#20264A" /><T x={0} y={-80} s={34} w={900} c="#FFFFFF" ls={8}>POLICE</T>
@@ -107,7 +108,7 @@ const PoliceCar: React.FC<{ x: number; t: number }> = ({ x, t }) => (
     <rect x={-60} y={-274} width={56} height={26} rx={8} fill={Math.sin(t * 9) > 0 ? "#FF4B4B" : "#7A1F28"} /><rect x={4} y={-274} width={56} height={26} rx={8} fill={Math.sin(t * 9) > 0 ? "#1F3A7A" : "#4B8BFF"} />
     <Bloom x={Math.sin(t * 9) > 0 ? -34 : 34} y={-262} r={210} color={Math.sin(t * 9) > 0 ? "#FF4B4B" : "#4B8BFF"} o={0.4} /></g>
 );
-const Outside: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => (
+export const Outside: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => (
   <>
     <Layer d={0.4} blur={2}><Grad id="osS" x={-200} y={0} w={2320} h={900} from="#6F9BE0" to="#FFE0B0" />{Array.from({ length: 12 }, (_, i) => <rect key={i} x={-180 + i * 200} y={300 + (i % 3) * 80} width={150} height={640} fill="#8FA6CC" />)}</Layer>
     <Layer d={0.8} blur={0.6}>
@@ -403,10 +404,10 @@ const Table: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
   <g><rect x={700} y={800} width={520} height={34} rx={12} fill="#F2F4F8" stroke={INK} strokeWidth={5} /><rect x={930} y={834} width={60} height={200} fill="#8A8FA3" />{children}</g>
 );
 const Burger: React.FC<{ x: number }> = ({ x }) => <g transform={`translate(${x} 790)`}><ellipse cx={0} cy={6} rx={66} ry={10} fill="#FFFFFF" stroke="#C9CFE0" strokeWidth={3} /><path d="M -40 -26 Q 0 -72 40 -26 Z" fill="#E0A858" /><rect x={-42} y={-26} width={84} height={9} fill="#5FA86A" /><rect x={-40} y={-17} width={80} height={11} fill="#6A3A24" /><rect x={-38} y={-6} width={76} height={11} rx={5} fill="#E0A858" /></g>;
-const DinnerSet: React.FC<{ t: number; me: Mood; ella: Mood; children?: React.ReactNode; hold?: React.ReactNode; card?: boolean }> = ({ t, me, ella, children, hold, card }) => (
+export const DinnerSet: React.FC<{ t: number; me: Mood; ella: Mood; children?: React.ReactNode; hold?: React.ReactNode; card?: boolean; talk?: { talk?: boolean; lip?: any } }> = ({ t, me, ella, children, hold, card, talk }) => (
   <Diner t={t} night>{children}
     <Person x={790} y={985} look={ME} mood={me} t={t} p={pose("sit", { turn: 0.4, ...(card ? { aR: 96, eR: 20 } : {}) })} seed={1} sweat={card} />
-    <Person x={1130} y={985} look={ELLA} mood={ella} t={t} p={pose("sit", { turn: -0.4, ...(hold ? { aR: 92, eR: 24 } : {}) })} flip {...say(t, "ELLA")} seed={3} hold={hold} />
+    <Person x={1130} y={985} look={ELLA} mood={ella} t={t} p={pose("sit", { turn: -0.4, ...(hold ? { aR: 92, eR: 24 } : {}) })} flip {...(talk ?? say(t, "ELLA"))} seed={3} hold={hold} />
     <Table><Burger x={800} /><Burger x={1110} /></Table></Diner>
 );
 const Dinner: React.FC<ShotProps> = ({ t, t0, t1 }) => {
