@@ -50,6 +50,8 @@ Reference for the animation code: `kit-reference.md` in this folder. Worked exam
 
 ## 2. Pick the idea (rules A, A2, B in `youtube/viral-notes.md`)
 
+**First read stage 1 of `youtube/quality-check.md` and run `scripts/quality-check.py mistakes`; answer it when this step is done.**
+
 1. Candidates: the backlog in `youtube/episodes.md`, plus new ones. A good premise:
    - pulls on a person (crush, parent, best friend, your own body), not markets or strangers;
    - has an extreme or unique framing (twice, 10x, the only one): our strongest tested title feature (1.78x);
@@ -69,6 +71,8 @@ Reference for the animation code: `kit-reference.md` in this folder. Worked exam
    `research/README.md`. Pick one idea yourself and go on; do not stop to ask.
 
 ## 3. Write the script
+
+**First read stage 2 of `youtube/quality-check.md`; answer it when this step is done.**
 
 File: `episodes/<name>/script.json` (`<name>` = one short lowercase word). Shape (copy `episodes/twice/script.json`):
 
@@ -133,6 +137,8 @@ needed; ends on the question.
 
 ## 4. Start the voice, then build while it runs
 
+**First read stage 3 of `youtube/quality-check.md`; answer it when this step is done.**
+
 ```bash
 python3 scripts/estimate-timeline.py <name>
 nohup scripts/voice-chain.sh <name> > $SCRATCH/voice-<name>.log 2>&1 &
@@ -147,6 +153,8 @@ nohup scripts/voice-chain.sh <name> > $SCRATCH/voice-<name>.log 2>&1 &
   commit them (a stop hook requires a clean tree). `*.wav` files are gitignored.
 
 ## 5. Build the animation (v2 kit)
+
+**First read stage 4 of `youtube/quality-check.md`; answer it when this step is done.**
 
 Read `kit-reference.md` now. Files to create: `video/src/<xx>/sets.tsx`, `Episode.tsx`, `Thumb.tsx`
 (`<xx>` = 2 letters), registered in `video/src/Root.tsx` like `Twice`, `TwiceThumb`.
@@ -215,6 +223,8 @@ Fix, `tsc`, re-render only the changed seconds, look again. Also render the thum
 
 ## 8. Render
 
+**First read stage 5 of `youtube/quality-check.md`; answer it when this step is done.**
+
 ```bash
 nohup scripts/render.sh <name> <Comp> > $SCRATCH/render-<name>.log 2>&1 &
 until grep -qE "RENDER-DONE|rror" $SCRATCH/render-<name>.log; do sleep 30; done
@@ -230,6 +240,8 @@ until grep -qE "RENDER-DONE|rror" $SCRATCH/render-<name>.log; do sleep 30; done
 - Only then `rm -rf video/out/<name>-chunks`. Copy the thumbnail to `video/out/<name>-thumb.png`.
 
 ## 9. Packaging (`episodes/<name>/packaging.md`, copy the layout of `episodes/twice/packaging.md`)
+
+**First read stage 6 of `youtube/quality-check.md`; answer it when this step is done.**
 
 1. **Title**: score 4-5 candidates with
    `python3 .claude/skills/yt-package/title.py --title "<t>" --thumb "<thumbnail words>"`.
