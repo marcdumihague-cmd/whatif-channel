@@ -75,9 +75,9 @@ S22 |  |
 S23 |  | 
 <!-- Never "That's real"; real facts name their study, and every fact has a source. No gag more than 2-3 times. (U) -->
 S24 |  | 
-<!-- Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. (U) -->
+<!-- Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. n/a only -->
 S25★ |  | 
-<!-- The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. (U) -->
+<!-- The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. n/a only for Part 1. (U) -->
 S26★ |  | 
 <!-- Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "bo -->
 S27★ |  | 
@@ -137,13 +137,13 @@ P10 |  |
 P11 |  | 
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
 P12★ |  | 
-<!-- Emotion: cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line. -->
+<!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
 P13★ |  | 
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
 P14 |  | 
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
 P15 |  | 
-<!-- Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) -->
+<!-- Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Look at ever -->
 P16★ |  | 
 <!-- Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U) -->
 P17 |  | 
@@ -165,6 +165,10 @@ P24 |  |
 P25 |  | 
 <!-- The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice. -->
 P26 |  | 
+<!-- Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots -->
+P27 |  | 
+<!-- A big word that leaves the screen: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until= -->
+P28 |  | 
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
@@ -225,6 +229,7 @@ Z01★ |  |
 Z02★ |  | 
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
 Z03★ |  | 
+<!-- What did this list miss, or ask for nothing? Change the question now, on `main` (new example, new question, or one less), and name it here. "Nothing"  -->
+Z05★ |  | 
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 |  | 
-VERDICT: NOT YET 2026-12-30 13:00 UTC, 116 open

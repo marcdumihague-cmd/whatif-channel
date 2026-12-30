@@ -44,7 +44,7 @@ export const film = (o: { ep: string; L: Line[]; pages: [number, React.FC<P>][];
       <AbsoluteFill style={{ backgroundImage: "radial-gradient(circle, #D5D5DE 22%, transparent 26%)", backgroundSize: "22px 22px" }} />
       {n > 0 && <AbsoluteFill style={{ background: "#0D0D14", backgroundImage: "radial-gradient(circle, #2A2A36 22%, transparent 26%)", backgroundSize: "22px 22px", opacity: n }} />}
       <AbsoluteFill style={{ transform: `translate(${Math.sin(t * 90) * slam}px, ${Math.cos(t * 77) * slam}px) scale(${1 + ease(t, a, b) * 0.025})` }}><Page t={t} a={a} b={b} /></AbsoluteFill>
-      {t < o.titleUntil + 0.6 && <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1={o.title[0]} l2={o.title[1]} until={o.titleUntil} y={300} c={o.accent} /></AbsoluteFill>}
+      {t < o.titleUntil && <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1={o.title[0]} l2={o.title[1]} until={1e6} y={300} c={o.accent} /></AbsoluteFill>}
       {t >= o.part[0] && t < o.part[1] && <div style={{ position: "absolute", left: 60, top: 226, fontFamily: FX.font, fontWeight: 900, fontSize: 46, color: "#FFF", background: INK, border: "4px solid #FFF", padding: "8px 22px", transform: "rotate(-2deg)" }}>{o.label ?? "PART 1"}</div>}
       <FX.Captions t={t} lines={o.L} colors={Object.fromEntries(o.L.map((l) => [l.who, o.accent]))} />
     </AbsoluteFill>
