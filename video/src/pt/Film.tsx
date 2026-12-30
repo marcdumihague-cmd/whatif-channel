@@ -65,9 +65,9 @@ const Idea: React.FC<P> = ({ t, a, b }) => { const fan = Math.sin(t * 11) * 12; 
 </>; };
 const D1 = f("dog", 0.42);
 const Dog: React.FC<P> = ({ t, a, b }) => <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(590, 850, 1.25, -2), C(590, 840, 1.36, 0)], [D1, face(760, 620, 1.75, 3), face(755, 615, 1.95, 4)]]), [D1])}>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 850, 1.2, -2), C(555, 840, 1.28, 0)], [D1, face(760, 620, 1.75, 3), face(755, 615, 1.95, 4)]]), [D1])}>
     <Yard t={t}><Actor who="COLE" t={t} x={760} pose={{ lean: -6, hip: 10, sh: 10, head: -6, feet: [-104, 100], R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 300, y: 150, h: 80, s: "grip", z: 1 } }} emo={[[0, "worried"], [D1, "laugh"]]} face={-0.35} turn={-0.4} {...LI} {...say(t, "COLE")} holdL={<Held h={-80} tip={Math.sin(t * 3) * 6} s={0.8} dy={100} />} />
-      {t < D1 && <Price t={t} at={a - 1} x={330} y={690} s={0.8} />}</Yard>
+      {t < D1 && <Price t={t} at={a - 1} x={350} y={690} s={0.8} />}</Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
 </>;

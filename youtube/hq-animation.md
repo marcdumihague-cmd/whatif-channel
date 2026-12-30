@@ -336,3 +336,5 @@ Agents only when the user asks for them.
 - 2026-12-27 (misterwhatif, late night): real word times for every film through the shared caption function; pause fix in `wordtimes.py`.
 - 2026-12-28 (ghost, `twinkd`, `songkd`): comic page with 1-2 meaning colours, black page, shared shell `gk/page.tsx`, borrowed hairstyles.
 - 2026-12-29 (ghost, `will1`, `jail1`, `kidney3a`, `kidney3b`): two-colour print, orange ink, 12 sets, story inserts, where captions and faces go.
+- 2026-12-30 (misterwhatif, own entry, paint1; not tested on views yet): a grandma from the kit's doctor (`video/src/pt/index.tsx`: silver hair, `age: 1`, purple cap + cardigan); a prop that hangs straight from any hand
+  (`Held` in `video/src/pt/Film.tsx`: turn it back by the hand's angle); a price tag only the viewer sees (`Price` in `video/src/pt/sets.tsx`), a fire barrel and a front yard at dusk to reuse.
