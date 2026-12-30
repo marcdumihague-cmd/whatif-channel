@@ -27,7 +27,7 @@ export const BandCard: React.FC<{ t: number; at: number; children: React.ReactNo
 };
 export const BigWord: React.FC<{ t: number; at: number; text: string; c?: string; top?: number; size?: number; ltop?: number }> = ({ t, at, text, c = "#FFFFFF", top: top0 = 760, size = 200, ltop }) => {
   const lc = React.useContext(LongCtx), top = lc.on && ltop ? ltop : top0; // ltop: where it sits in the 16:9 long cut
-  if (t < at || lc.quiet) return null; // a long-cut chapter card or bridge line says it already
+  if (t < at || lc.quiet || (lc.on && top >= 1290)) return null; // a long-cut chapter card or bridge line says it already; from 1290 down it would sit on the 16:9 captions
   const k = pop(t, at);
   return <div style={{ position: "absolute", top, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: size, color: c, WebkitTextStroke: `${size * 0.12}px #0B0E1A`, paintOrder: "stroke fill", transform: `scale(${2.2 - 1.2 * Math.min(1, k)}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5) }}>{text}</div>;
 };
@@ -45,7 +45,7 @@ export const Follow: React.FC<{ t: number; at: number; text?: string; top?: numb
 // the frame-1 text hook: two lines in a box, gone by `until`
 export const HookCard: React.FC<{ t: number; l1: string; l2: string; until?: number; c?: string; top?: number }> = ({ t, l1, l2, until = 3, c = "#6BFFA6", top = 300 }) => React.useContext(LongCtx).on || t > until ? null : (
   <div style={{ position: "absolute", top, left: 50, right: 50, padding: "24px 10px 28px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
-    <div style={{ fontSize: 84, color: "#FFFFFF" }}>{l1}</div>
+    <div style={{ fontSize: 84, color: c }}>{l1}</div>
     <div style={{ fontSize: 92, color: c, marginTop: 8 }}>{l2}</div>
   </div>
 );

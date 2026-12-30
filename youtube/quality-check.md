@@ -107,7 +107,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 ## 4. Picture (on stills, before the full render)
 **The first frame**
 - **P01 ★** Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s.
-- **P02 ★** The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. (U)
+- **P02 ★** The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. The whole title is ONE vibrant colour that stands out from what is behind it, never white; you see it in the first second. (U)
 - **P03 ★** Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it)
 - **P04** Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels)
 

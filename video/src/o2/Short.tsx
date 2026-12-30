@@ -136,7 +136,7 @@ const Door: React.FC<ShotProps> = ({ t, t1 }) => {
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
         <Porch t={t} day>
-          <Person x={1060} y={985} look={ME} mood={t >= S(10) ? "shocked" : "happy"} t={t} p={pose(t >= S(10) ? "facepalm" : "stand", { turn: -0.4 })} flip {...say(t, "YOU")} seed={1} />
+          <Person x={1060} y={985} look={ME} mood={t >= S(10) ? "shocked" : "worried"} t={t} p={pose(t >= S(10) ? "facepalm" : "stand", { turn: -0.4 })} flip {...say(t, "YOU")} seed={1} />
           <Person x={380 + 440 * k} y={985} look={ELLA} mood={t >= S(11) ? "angry" : "cry"} t={t} p={k < 1 ? pose(walk(t), { turn: 0.4 }) : pose(t >= S(11) ? "point" : "phone", { turn: 0.4 })} {...say(t, "ELLA")} seed={3} tear={t < S(11)} />
         </Porch>
       </VFrame>
