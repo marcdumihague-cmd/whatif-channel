@@ -1,40 +1,41 @@
 // Ghost's profile picture (GhostPic, 1080x1080, checked as a circle) and YouTube banner (GhostBanner, 2560x1440; phones show only the
-// middle 1546x423, computers the middle 2560x423). House style: black-and-white comic, red is the only colour. ENTRY=src/brand/ghost.tsx
+// middle 1546x423, computers the middle 2560x423). The ghost is the channel's mascot: no characters and no drawing style of any one
+// series, so it stays true whatever comes next (user, 2026-12-30). ENTRY=src/brand/ghost.tsx
 import React from "react";
 import { AbsoluteFill, Still, registerRoot } from "remotion";
-import { Actor, ActorProps } from "../hq/body";
-import { DAY, INK } from "../hq/core";
+import { INK } from "../hq/core";
 import { font } from "../hq/fx";
 
-const BW = "grayscale(1) contrast(1.55) brightness(1.16)", RED = "#F01530";
-const Dots: React.FC<{ s?: number }> = ({ s = 26 }) => <AbsoluteFill style={{ backgroundImage: "radial-gradient(circle, #8E0218 30%, transparent 34%)", backgroundSize: `${s}px ${s}px`, WebkitMaskImage: "linear-gradient(200deg, transparent 30%, #000 100%)", opacity: 0.55 }} />;
-// one person, bust height: (x, y) = where the middle of the face lands
-const Bust: React.FC<{ x: number; y: number; z: number } & Omit<ActorProps, "t" | "x">> = ({ x, y, z, ...p }) =>
-  <g transform={`translate(${x} ${y}) scale(${z}) translate(-540 -760)`} style={{ filter: BW }}><Actor t={1.42} x={540} light={DAY} shadow={false} {...p} /></g>;
-// "you" under a ghost sheet: the face looks out of the hole, the ghost's own eyes sit on the hood. Face at 0,0
-const sheet = (h: number) => `M-410 ${h} C-420 420 -352 150 -346 -40 C-338 -300 -190 -448 0 -448 C190 -448 338 -300 346 -40 C352 150 420 420 410 ${h} C360 ${h-60} 300 ${h-60} 262 ${h} C220 ${h+50} 160 ${h+50} 122 ${h} C86 ${h-50} 24 ${h-50} -14 ${h} C-54 ${h+50} -112 ${h+50} -150 ${h} C-190 ${h-50} -240 ${h-50} -278 ${h} C-316 ${h+50} -376 ${h+50} -410 ${h} Z`; // h = how far the wavy hem hangs
-const Ghost: React.FC<{ x: number; y: number; z: number; h?: number }> = ({ x, y, z, h = 700 }) => <g transform={`translate(${x} ${y}) scale(${z})`}>
-  <path d={sheet(h)} fill="#FFF" stroke={INK} strokeWidth={22} strokeLinejoin="round" />
-  <clipPath id="sheet"><path d={sheet(h)} /></clipPath>
-  <path clipPath="url(#sheet)" d="M170 -420 C290 -260 300 -60 290 120 C284 260 300 440 330 760 L480 760 L480 -420 Z" fill="#C9C9D8" />
-  {h > 600 && <path d="M-250 330 C-236 420 -240 500 -262 590 M-120 360 C-104 460 -108 560 -122 640 M110 360 C100 460 104 540 118 620" fill="none" stroke="#C9C9D8" strokeWidth={14} strokeLinecap="round" />}
-  <ellipse cx={-78} cy={-322} rx={32} ry={48} fill={INK} /><ellipse cx={78} cy={-322} rx={32} ry={48} fill={INK} />
-  <clipPath id="hole"><ellipse cx={0} cy={10} rx={222} ry={246} /></clipPath>
-  <g clipPath="url(#hole)"><rect x={-300} y={-300} width={600} height={700} fill="#24202F" /><Bust who="ME" x={0} y={78} z={1.72} pose="stand" emo="smug" turn={0.06} /></g>
-  <ellipse cx={0} cy={10} rx={222} ry={246} fill="none" stroke={INK} strokeWidth={18} />
+const RED = "#F01530", SHADE = "#C9C9D8";
+const Dots: React.FC<{ s: number }> = ({ s }) => <AbsoluteFill style={{ backgroundImage: "radial-gradient(circle, #8E0218 30%, transparent 34%)", backgroundSize: `${s}px ${s}px`, WebkitMaskImage: "linear-gradient(200deg, transparent 30%, #000 100%)", opacity: 0.55 }} />;
+const SHEET = "M-410 455 C-420 330 -352 150 -346 -40 C-338 -300 -190 -448 0 -448 C190 -448 338 -300 346 -40 C352 150 420 330 410 455 C360 395 300 395 262 455 C220 505 160 505 122 455 C86 405 24 405 -14 455 C-54 505 -112 505 -150 455 C-190 405 -240 405 -278 455 C-316 505 -376 505 -410 455 Z";
+type Mood = "sly" | "shock" | "love" | "angry";
+const line = { fill: "none", stroke: INK, strokeWidth: 26, strokeLinecap: "round" as const };
+const Eye: React.FC<{ x: number; rx?: number; ry?: number }> = ({ x, rx = 52, ry = 82 }) => <g><ellipse cx={x} cy={-95} rx={rx} ry={ry} fill={INK} /><ellipse cx={x + 16} cy={-95 - ry * 0.42} rx={rx * 0.32} ry={rx * 0.38} fill="#FFF" /></g>;
+const HEART = "M0 62 C-90 0 -84 -66 -40 -66 C-14 -66 0 -44 0 -30 C0 -44 14 -66 40 -66 C84 -66 90 0 0 62 Z";
+const FACE: Record<Mood, React.ReactNode> = {
+  sly: <><Eye x={-122} /><Eye x={122} /><path d="M-206 -214 L-60 -196" {...line} /><path d="M56 -232 C100 -274 160 -276 206 -240" {...line} /><path d="M-96 92 C-20 150 90 140 146 44" {...line} /><path d="M126 34 C142 34 158 42 166 54" {...line} strokeWidth={20} /></>,
+  shock: <><Eye x={-122} rx={62} ry={96} /><Eye x={122} rx={62} ry={96} /><path d="M-200 -250 C-160 -290 -110 -290 -76 -262 M76 -262 C110 -290 160 -290 200 -250" {...line} /><ellipse cx={0} cy={108} rx={58} ry={84} fill={INK} /></>,
+  love: <><path d={HEART} transform="translate(-122 -95) scale(1.25)" fill={RED} stroke={INK} strokeWidth={14} /><path d={HEART} transform="translate(122 -95) scale(1.25)" fill={RED} stroke={INK} strokeWidth={14} /><path d="M-92 70 C-60 176 60 176 92 70 Z" fill={INK} stroke={INK} strokeWidth={22} strokeLinejoin="round" /></>,
+  angry: <><Eye x={-122} ry={68} /><Eye x={122} ry={68} /><path d="M-226 -226 L-58 -164 M226 -226 L58 -164" {...line} strokeWidth={32} /><path d="M-88 126 C-50 70 50 70 88 126" {...line} /></>,
+};
+const Ghost: React.FC<{ x: number; y: number; z: number; r?: number; mood: Mood }> = ({ x, y, z, r = 0, mood }) => <g transform={`translate(${x} ${y}) rotate(${r}) scale(${z})`}>
+  <path d={SHEET} fill="#FFF" stroke={INK} strokeWidth={26} strokeLinejoin="round" />
+  <clipPath id={"c" + mood}><path d={SHEET} /></clipPath>
+  <path clipPath={`url(#c${mood})`} d="M190 -420 C290 -260 300 -60 296 120 C292 260 310 380 340 560 L480 560 L480 -420 Z" fill={SHADE} />
+  <path d={SHEET} fill="none" stroke={INK} strokeWidth={26} strokeLinejoin="round" />
+  {FACE[mood]}
 </g>;
 
 const Pic: React.FC = () => <AbsoluteFill style={{ background: RED }}><Dots s={34} />
-  <svg viewBox="0 0 1080 1080" width={1080} height={1080} style={{ position: "absolute" }}><Ghost x={540} y={508} z={0.93} h={455} /></svg></AbsoluteFill>;
+  <svg viewBox="0 0 1080 1080" width={1080} height={1080} style={{ position: "absolute" }}><Ghost x={540} y={525} z={0.93} mood="sly" /></svg></AbsoluteFill>;
 
 const Banner: React.FC = () => <AbsoluteFill style={{ background: RED }}><Dots s={30} />
   <svg viewBox="0 0 2560 1440" width={2560} height={1440} style={{ position: "absolute" }}>
-    <Bust who="HALE" outfit="home" x={250} y={842} z={1} pose="crossArms" emo="furious" face={0.25} />
-    <Bust who="BRETT" x={2320} y={872} z={1} pose="crossArms" emo="smug" face={-0.25} />
-    <Bust who="IVY" x={1895} y={770} z={1.08} pose="handOnChest" emo="shocked" face={-0.2} />
-    <Ghost x={690} y={752} z={0.5} />
+    <Ghost x={262} y={730} z={0.33} r={-7} mood="angry" /><Ghost x={682} y={716} z={0.38} mood="sly" />
+    <Ghost x={1880} y={716} z={0.38} mood="shock" /><Ghost x={2300} y={730} z={0.33} r={7} mood="love" />
   </svg>
-  <div style={{ position: "absolute", left: 860, width: 860, top: 560, textAlign: "center", fontFamily: font, fontWeight: 900, color: "#FFF", paintOrder: "stroke fill", lineHeight: 1 }}>
+  <div style={{ position: "absolute", left: 850, width: 860, top: 560, textAlign: "center", fontFamily: font, fontWeight: 900, color: "#FFF", paintOrder: "stroke fill", lineHeight: 1 }}>
     <div style={{ fontSize: 210, letterSpacing: -4, WebkitTextStroke: `30px ${INK}` }}>GHOST</div>
     <div style={{ display: "inline-block", marginTop: 14, padding: "10px 30px", fontSize: 58, background: INK, transform: "rotate(-1.5deg)" }}>ANIMATED STORIES</div>
   </div></AbsoluteFill>;

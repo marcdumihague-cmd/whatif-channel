@@ -36,25 +36,25 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
   "Locked In | Animated Stories": series name + searched words ("animated", "crush", "story" are the top terms in
   `research/hashtags-crush-stories-2026-12-04.md`).
 - Username: **@ghost.animatedstories** (set by the user 2026-12-04). IG user id 17841453463285166.
-- Bio, new 2026-12-30 (117/150). The old one was about the GHOST series, which is finished. The new one names what all our hits share (kidney1, own1, ghost1: you did
-  something huge, she doesn't know), so it stays true when a series ends:
-  Your crush has no idea what you did. 🤫
-  Animated stories with a twist
-  New parts often · you decide what happens next 👇
-- YouTube channel, also called ghost.animatedstories (user, 2026-12-30). Description (453/1000), nothing about voting there:
-  Your crush has no idea what you did for her. 🤫
+- **Rule (user, 2026-12-30): the bio, description and pictures are for the whole channel, not one series, and must stay true for every future series; the animation style can change too.**
+  So: no crush, no plot, no characters, no drawing style in them.
+- Bio, new 2026-12-30 (105/150):
+  Animated stories with twists you won't see coming 👻
+  New parts all the time
+  You decide what happens next 👇
+- YouTube channel, also called ghost.animatedstories (user, 2026-12-30). Description (388/1000), nothing about voting there:
+  Animated stories with twists you won't see coming. 👻
 
-  GHOST makes animated stories where YOU are the main character. You have a huge secret, somebody else takes the credit, and sooner or later the truth comes out.
+  Secrets, lies, revenge, love and really bad decisions. Every story starts with one moment that changes everything, and it never ends the way you think.
 
-  👻 Short animated stories, told in parts
+  📱 Short stories, told in parts
   🎬 The full story in one long video when a series is finished
-  💔 Crushes, liars, secret money and very bad decisions
 
   Subscribe so you don't miss the next part.
 
   What would you do? Tell me in the comments 👇
-- Profile picture (both accounts) and YouTube banner: `youtube/ghost-profile/` (`video/src/brand/ghost.tsx`): "you" in a ghost sheet, black and white on red, checked as a circle down to 48 px.
-  The banner's middle 1546x423 (all a phone shows) holds the ghost, the name and the crush. Replaces the old GHOST mask picture.
+- Profile picture (both accounts) and YouTube banner: `youtube/ghost-profile/` (`video/src/brand/ghost.tsx`): a mascot, one sly little ghost, white on red; the banner has the ghost in 4 moods
+  (angry, sly, shocked, in love) around GHOST / ANIMATED STORIES. The middle 1546x423 is all a phone shows. Replaces the old GHOST mask picture.
 - Category: Digital creator. Professional account (needed for the API). No link for now. Pin Part 1 once posted.
 
 ## Vote log
