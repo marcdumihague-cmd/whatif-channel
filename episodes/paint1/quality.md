@@ -116,7 +116,7 @@ V10 | yes | Fire under the yard, frame on the barrel, boots scraping at 13 s, a 
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
 P01★ | fixed | 0, 0.1, 0.5, 1.0, 1.5 s looked at: Gran crying with open eyes, painting over the fire, Cole's angry face. Was: smaller people, one blinking. From 1.0 s Cole laughs in close-up.
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. (U) -->
-P02★ | yes | "Burn it all!" is there on frame 0, title "HE'S BURNING $30,000,000" says the price that nobody says until 4.8 s. The title was missing before this check.
+P02★ | yes | "Burn it all!" is there on frame 0, title "HE'S BURNING $30,000,000" says the price that nobody says until 4.8 s. All of it bright green since 12-30 (user rule), clear against the purple sky and brown roof.
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
 P03★ | yes | "He" = the one who holds the painting over the fire, alone in close-up from 1.0 s. No one else can be meant.
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
@@ -192,7 +192,7 @@ F07 | yes | Last word at 45.1 s, end 45.6 s, everything moves. It can run into "
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Never posted anywhere; the version Ghost had is replaced: new title, opening framing, faces, ten cameras.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | After the last change the whole film was rendered and all 92 frames looked at again.
+F09 | yes | After the last change the whole film was rendered and all 92 frames looked at again. Only the opening title changed colour on 12-30: the new file was compared frame by frame with the one looked at before (same picture from 4 s to the end, same sound) and the first seconds were looked at again.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -237,4 +237,4 @@ Z03★ | yes | Yes: the clearest choice we have, and the twist is one picture. W
 Z05★ | yes | It missed the edges of camera moves and falling letters: P27 and P28 are new, with this film as the example; S27 got the hidden "both" from mop1.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | no | Asked with the hand-over on 2026-12-30: Ghost looks at this file before it trials it on 01-01.
-VERDICT: PASS 2026-12-30 13:23 UTC [77d130667bf536f0c3c748ed02d97d04]
+VERDICT: PASS 2026-12-30 19:35 UTC [c651a1291b054d4fb8fd1cb5db1086b2]

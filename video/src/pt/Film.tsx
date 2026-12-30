@@ -45,7 +45,7 @@ const Burn: React.FC<P> = ({ t, b }) => { const k = clamp((t - 0.05) / 0.5), k2 
     </Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.3} />
-  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="HE'S BURNING" l2="$30,000,000" until={b - 0.4} y={290} c="#3DDC84" /></AbsoluteFill>
+  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="HE'S BURNING" l2="$30,000,000" until={b - 0.4} y={290} c="#8CFF3F" /></AbsoluteFill>
 </>; };
 const S1 = f("secret", 0.5);
 const Secret: React.FC<P> = ({ t, a, b }) => <>

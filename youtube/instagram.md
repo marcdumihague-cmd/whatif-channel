@@ -41,14 +41,13 @@ Posting: `scripts/ig-post.sh <video> <name> "<caption>"` (public copy on the `me
 
 ## Profile, misterwhatif12 (2026-12-04, session 3)
 API check: bio was EMPTY, name field "misterwhatif", link = the YouTube channel. Visitors arrive from a $100 series
-part (the only Reels getting comments), so the bio sells the series + the vote, with searched words up front.
+part (the only Reels getting comments), so the bio sells the vote, with searched words up front. Never one series in it (user, 2026-12-30): it stays true for every future series.
 - Name field (30 max, searchable): **What If | Animated Stories** (26). "animated" + "stories" are the niche words
   (`research/hashtags-crush-stories-2026-12-04.md`: #animation, #storytime lead).
-- Bio (120/150):
-  > Animated POV stories 💸 money, crushes, bad bets
-  > Now: $100 to $10,000 by prom (or I'm fired)
+- Bio (live, checked 2026-12-30):
+  > Animated POV stories
   > YOU vote what happens next 👇
-- Pin: $100 Part 1, Part 2, then the best standalone (laugh, most views). Update line 2 when a new series starts.
+- Pin: $100 Part 1, Part 2, then the best standalone (laugh, most views).
 - Link: keep the YouTube channel. The older bio at the top of this file is superseded.
 
 ## Vote comments (user OK 2026-12-05)

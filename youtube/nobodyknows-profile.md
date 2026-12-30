@@ -17,3 +17,6 @@ Instagram's edit screen is the real check.
 **The user sets these** (the API can't change profile fields). The API account id stays the same, so posting keeps working.
 **Cast of this account:** Milo (you: curls, round gold glasses, mustard hoodie), Nora (black bob, yellow clip), Tanner (rich kid, slicked hair).
 In `video/src/hq/` as `MILO`, `LNORA`, `TANNER`; never use them on another account.
+**Checked 2026-12-30 against the user's rule "bio, description and picture are for the whole channel, nothing from one series":** name and bio name no
+series. The picture shows Milo, so check it again before a series makes him (or somebody else) its main character. The live profile
+still has the old mall-series name and bio ("Locked In") until the user changes it in the app.

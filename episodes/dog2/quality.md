@@ -116,7 +116,7 @@ V10 | yes | Water, bucket, scratching at the door, handcuffs and the page change
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
 P01★ | yes | 0, 0.1, 0.5, 1.0, 1.5 s looked at: Cole shouting down from the jetty, boy and dog in the water; from 1.0 s his furious face large and whole.
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. (U) -->
-P02★ | yes | "Give me the dog," is there on frame 0. Title "I SAVED HER DOG / HE GOT $50,000" adds the injustice nobody has said yet.
+P02★ | yes | "Give me the dog," is there on frame 0. Title "I SAVED HER DOG / HE GOT $50,000" adds the injustice nobody has said yet; all of it gold, clear against the purple sky.
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
 P03★ | yes | "I" is the one in the water holding the dog, "he" the one above him. The first frame can't be read the other way round.
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
@@ -192,7 +192,7 @@ F07 | yes | Last word ends at 50.16 s, film at 50.7 s, all still moving. It can 
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Laid next to dog1-trial.mp4 every 5 s: other drawing style, opening, sets, dog, cast and end. Audio md5 differs, all 19 lines are new recordings. dog1 itself was only a trial on Ghost.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | After Ghost's two fixes the whole film was rendered again, all 102 frames looked at and all 19 lines transcribed again.
+F09 | yes | After Ghost's two fixes the whole film was rendered again, all 102 frames looked at and all 19 lines transcribed again. Only the opening title changed colour on 12-30: the new file was compared frame by frame with the one looked at before (same picture from 4 s to the end, same sound) and the first seconds were looked at again.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -237,4 +237,4 @@ Z03★ | yes | Yes: a real choice, a villain you want to see fall, a story that 
 Z05 | n/a | nothing new this time
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | Ghost looked at every half second and mouth strips on 2026-12-30: yes to posting after two fixes (whole head at 1.0-1.9 s, label HER DAD). Both done.
-VERDICT: PASS 2026-12-30 19:01 UTC [c98acbdce16af1fbfe73f28a13bb0773]
+VERDICT: PASS 2026-12-30 19:35 UTC [d4dd380190aaf6f47cd346421e05e77d]

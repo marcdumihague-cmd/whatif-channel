@@ -43,7 +43,7 @@ const Maid: React.FC<P> = ({ t, b }) => <>
     </Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
-  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="NOBODY KNOWS" l2="SHE'S MY MOM" until={b} y={290} /></AbsoluteFill>
+  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="NOBODY KNOWS" l2="SHE'S MY MOM" until={b} y={290} c="#FF2E63" /></AbsoluteFill>
 </>;
 const M1 = f("mom", 0.42);
 const MomShot: React.FC<P> = ({ t, a, b }) => <>

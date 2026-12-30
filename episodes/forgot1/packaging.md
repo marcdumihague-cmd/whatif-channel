@@ -24,3 +24,4 @@ A: tell her. B: steal the ticket. Which one? Follow for Part 2.
 Option comments:
 - `A = tell her the truth 💔`
 - `B = steal the ticket 🎫`
+- Trial on Ghost, 4.5 h (2026-12-30 ~19:35 UTC, numbers from ghost): 2,687 views, 1,830 reached, skip 29.3%, 23.6 s watched of 49, 2.8% likes, 50 comments (2.7% of reach), nearly all A. Nearly stopped (+153 in the last hour). Verdict at 24 h (12-31 15:07 UTC); no Part 2 before that.
