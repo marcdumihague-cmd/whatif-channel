@@ -3,6 +3,13 @@
 **User rule (2026-12-30): no video goes anywhere (trial, profile, YouTube, TikTok, the user's hands) before it has passed this check.** It holds what we learned from every video so far.
 It isn't a list to tick off: every answer needs PROOF (a second, a line, a number). "Looks good" is not an answer. Quality beats the schedule: a video that isn't ready is posted later or never.
 
+**Make the video WITH this list, don't only test it afterwards (U, 2026-12-30: "have this checklist in mind when starting to make a video and throughout the process").** A mistake avoided costs nothing, a mistake found
+in the finished film costs a new render. So:
+- **Before the idea:** run `python3 scripts/quality-check.py mistakes`: the questions our own videos failed most often. Keep those in mind the whole way.
+- **Before each step, read the questions of that stage first**, then make it: stage 1 before choosing the idea, 2 before writing, 3 before voicing, 4 before drawing the first shot (P16: plan where the caption sits BEFORE placing a
+  face), 6 before the title and caption.
+- **After each step, answer them** from what you really made, before starting the next one.
+
 **How it works**
 1. When you start a video: `python3 scripts/quality-check.py new <name> reel|short|long` makes `episodes/<name>/quality.md` with every question below that fits.
    reel = Instagram series part or trial; short = vertical cut for YouTube/TikTok; long = 16:9 or full-story YouTube video.
@@ -178,6 +185,8 @@ Grade 1-10 against our best video, with the second where it is weakest. **Under 
 - **Z01 ★** The 3 weakest moments with their seconds, and what was done about each one.
 - **Z02 ★** What got better BECAUSE of this check? (nothing = do stage 5 again)
 - **Z03 ★** The honest question: would I send this to the user as the best we can do right now? Why?
+- **Z05 ★** What did this list miss, or ask for nothing? Change the question now, on `main` (new example, new question, or one less), and name it here. "Nothing" needs a reason. (U: "PLEASE keep improving this checklist... the quality
+  of the video depends on it")
 - **Z04** Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one task later.
 
 ---
@@ -199,4 +208,4 @@ After every video we study and every video of ours with 24 h numbers, in the sam
 |---|---|---|---|
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
 | 2026-12-30 | misterwhatif | mop1 and paint1, both already called finished | S25/S26 can be n/a in Part 1; "first" = hidden "both" (S27); P27 edges of a camera move; P28 falling letters |
-| 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |
+| 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | made WITH the list from the first idea on, `mistakes`, Z05 (user); improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |
