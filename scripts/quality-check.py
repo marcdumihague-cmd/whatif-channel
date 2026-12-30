@@ -161,6 +161,7 @@ def selftest():
     assert any("grade 6" in b for b in judge(good.replace("| 8 |", "| 6 |"), qs))
     all_q = questions(); ids = re.findall(r"^- \*\*([A-Z]\d\d)", (ROOT / "youtube/quality-check.md").read_text(), re.M)
     assert len(ids) == len(all_q) > 90, "a question is written in a form the script can't read, or an ID is used twice"
+    assert not re.search(r"^(<{7}|>{7}) ", (ROOT / "youtube/quality-check.md").read_text(), re.M), "merge conflict left in the checklist"
     assert "L01" in questions("long") and "L01" not in questions("reel") and "S27" not in questions("short")
     print("selftest ok:", len(all_q), "questions;", {k: len(questions(k)) for k in ("reel", "short", "long")})
 
