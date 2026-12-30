@@ -8,7 +8,7 @@ What changed after reading the trial's comments:
 
 ## Instagram
 ```
-He has my kidney. I have one hour left. And the blood in Brett's test wasn't even his 💔 Part 3
+The only one who could save me told me to die. But the blood in his test wasn't even his 💔 Part 3
 
 Take Ivy's kidney and she might never wake up. Or take yours back, and her dad dies. A or B 👇 Follow for Part 4 🔥
 

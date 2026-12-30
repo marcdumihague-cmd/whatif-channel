@@ -1,0 +1,265 @@
+{
+ "duration": 46.978,
+ "lines": [
+  {
+   "id": "die",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "Fine. Then die, loser!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.419,
+   "at": [
+    0.0,
+    1.01,
+    1.1,
+    1.92
+   ]
+  },
+  {
+   "id": "recap",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You gave your crush's dad a kidney. Now your last one is failing. And Brett is the only match.",
+   "start": 2.599,
+   "end": 8.562,
+   "at": [
+    2.6,
+    3.24,
+    3.4,
+    3.59,
+    3.92,
+    4.16,
+    4.3,
+    5.44,
+    5.44,
+    5.58,
+    5.76,
+    5.98,
+    6.08,
+    6.96,
+    7.02,
+    7.2,
+    7.5,
+    7.62,
+    7.82
+   ]
+  },
+  {
+   "id": "told",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You voted to expose him. So now he wants you dead.",
+   "start": 8.742,
+   "end": 11.653,
+   "at": [
+    8.74,
+    8.96,
+    9.16,
+    9.38,
+    9.66,
+    10.55,
+    10.6,
+    10.74,
+    10.84,
+    11.0,
+    11.18
+   ]
+  },
+  {
+   "id": "pay",
+   "scene": "hall",
+   "who": "DAD",
+   "text": "Please, Brett! I'll pay you anything! Just save him!",
+   "start": 11.953,
+   "end": 15.372,
+   "at": [
+    11.95,
+    12.49,
+    13.31,
+    13.39,
+    13.55,
+    13.69,
+    14.65,
+    14.69,
+    15.01
+   ]
+  },
+  {
+   "id": "keep",
+   "scene": "hall",
+   "who": "BRETT",
+   "text": "Keep your money, old man. I want to watch him lose.",
+   "hit": true,
+   "start": 15.552,
+   "end": 18.461,
+   "at": [
+    15.55,
+    15.77,
+    15.93,
+    16.33,
+    16.39,
+    17.01,
+    17.05,
+    17.23,
+    17.39,
+    17.63,
+    17.83
+   ]
+  },
+  {
+   "id": "walk",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "And your only kidney walks out the door. One hour left.",
+   "start": 18.641,
+   "end": 22.199,
+   "at": [
+    18.64,
+    18.9,
+    18.98,
+    19.18,
+    19.48,
+    19.82,
+    20.06,
+    20.18,
+    21.08,
+    21.18,
+    21.5
+   ]
+  },
+  {
+   "id": "blood",
+   "scene": "lab",
+   "who": "DOCTOR",
+   "text": "Wait. This isn't Brett's blood!",
+   "hit": true,
+   "start": 22.499,
+   "end": 24.392,
+   "at": [
+    22.5,
+    23.25,
+    23.34,
+    23.62,
+    23.99
+   ]
+  },
+  {
+   "id": "fake",
+   "scene": "lab",
+   "who": "NARRATOR",
+   "text": "He never took the test. He handed in somebody else's.",
+   "start": 24.572,
+   "end": 27.405,
+   "at": [
+    24.57,
+    24.87,
+    25.01,
+    25.21,
+    25.33,
+    26.21,
+    26.23,
+    26.45,
+    26.61,
+    26.81
+   ]
+  },
+  {
+   "id": "ivy",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "It's mine! He told me I wasn't a match for Dad. So take my kidney.",
+   "hit": true,
+   "start": 27.705,
+   "end": 31.923,
+   "at": [
+    27.7,
+    27.98,
+    29.09,
+    29.12,
+    29.34,
+    29.5,
+    29.66,
+    29.95,
+    30.0,
+    30.14,
+    30.36,
+    30.86,
+    30.96,
+    31.08,
+    31.26
+   ]
+  },
+  {
+   "id": "no",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "No! She has her whole life. I've had mine. Take yours back!",
+   "hit": true,
+   "start": 32.103,
+   "end": 37.044,
+   "at": [
+    32.1,
+    33.24,
+    33.32,
+    33.5,
+    33.68,
+    33.88,
+    34.88,
+    35.04,
+    35.18,
+    36.04,
+    36.18,
+    36.42
+   ]
+  },
+  {
+   "id": "now",
+   "scene": "ward",
+   "who": "DOCTOR",
+   "text": "Choose now. Refuse both, and you're dead tonight.",
+   "start": 37.224,
+   "end": 39.918,
+   "at": [
+    37.22,
+    37.52,
+    38.14,
+    38.38,
+    38.74,
+    39.0,
+    39.18,
+    39.34
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Take Ivy's kidney, and she might never wake up? Or take yours back, and her dad dies? A or B?",
+   "start": 40.098,
+   "end": 45.778,
+   "at": [
+    40.1,
+    40.34,
+    40.7,
+    40.92,
+    41.14,
+    41.26,
+    41.4,
+    41.56,
+    41.76,
+    42.39,
+    42.44,
+    42.64,
+    42.82,
+    43.65,
+    43.7,
+    43.8,
+    43.98,
+    44.96,
+    45.06,
+    45.24
+   ]
+  }
+ ]
+}
