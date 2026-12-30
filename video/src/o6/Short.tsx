@@ -139,8 +139,8 @@ const Proof: React.FC<ShotProps> = ({ t, t1 }) => {
     const card = t >= F(6, 0.3);
     return (
       <AbsoluteFill>
-        <VFrame t={t} cam={cuts(t, [[S(6), C(1140, 520, 2.3), C(1140, 505, 2.5)]], t1)}>
-          <Front t={t} uncle={<Person x={1170} y={985} look={UNCLE} mood="smug" t={t} p={pose("holdUp", { turn: -0.4 })} flip {...say(t, "UNCLE")} seed={21} hold={PHONE} />} />
+        <VFrame t={t} cam={cuts(t, [[S(6), C(1180, 520, 2.2), C(1180, 505, 2.35)]], t1)}>
+          <Front t={t} uncle={<Person x={1310} y={985} look={UNCLE} mood="smug" t={t} p={pose("holdUp", { turn: -0.4 })} flip {...say(t, "UNCLE")} seed={21} hold={PHONE} />} />
         </VFrame>
         {card && <Transfer t={t} at={F(6, 0.3)} checks={0} />}
       </AbsoluteFill>
@@ -200,11 +200,11 @@ const Proof: React.FC<ShotProps> = ({ t, t1 }) => {
 
 // the bank transfer, big: name, bank, signature tick in one by one
 const Transfer: React.FC<{ t: number; at: number; checks: number; top?: number }> = ({ t, at, checks, top = 1130 }) => (
-  <div style={{ position: "absolute", left: 90, right: 90, top, padding: "20px 34px 26px", borderRadius: 34, background: "#FFFFFF", border: "10px solid #0B0E1A", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, at, at + 0.25) * 1.1)}) rotate(-2deg)` }}>
+  <div style={{ position: "absolute", left: 90, right: 90, top, padding: "14px 34px 18px", borderRadius: 34, background: "#FFFFFF", border: "10px solid #0B0E1A", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, at, at + 0.25) * 1.1)}) rotate(-2deg)` }}>
     <div style={{ fontSize: 36, color: "#6B7390", letterSpacing: 3 }}>BANK TRANSFER</div>
-    <div style={{ fontSize: 110, color: "#1FA463", lineHeight: 1.05 }}>$50,000</div>
+    <div style={{ fontSize: 84, color: "#1FA463", lineHeight: 1 }}>$50,000</div>
     {["FROM: RICK DAWSON", "BANK: HIS OWN", "SIGNED: R. DAWSON"].map((l, i) => (
-      <div key={l} style={{ fontSize: 44, color: i < checks ? "#C8343F" : "#0B0E1A", marginTop: 6 }}>{i < checks ? "✔ " : "· "}{l}</div>
+      <div key={l} style={{ fontSize: 40, lineHeight: 1.1, color: i < checks ? "#C8343F" : "#0B0E1A", marginTop: 2 }}>{i < checks ? "✔ " : "· "}{l}</div>
     ))}
   </div>
 );

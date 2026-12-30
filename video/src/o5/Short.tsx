@@ -71,7 +71,6 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
       <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#6BFFA6" until={S(1) - 0.1} top={1130} />
       {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 1020, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 5</div>}
       {t >= S(1) && <Label t={t} at={S(1) + 0.3} y={1250} text="HE SAYS HE'S GRANDPA'S SON" bg="#FF6B6B" />}
-      {t >= S(1) && <BigWord t={t} at={F(1, 0.6)} text="TODAY" c="#FFE14A" top={420} size={150} />}
     </AbsoluteFill>
   );
 };

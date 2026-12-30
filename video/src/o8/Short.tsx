@@ -261,13 +261,14 @@ const Three: React.FC<ShotProps> = ({ t, t0, t1 }) => (
 );
 const Books: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const a = A("You open the company"), b = A("50,000 dollars. From"), c = A("And the TV show?"), d = A("Also us.");
+  const hour = Math.min(3, Math.max(0, Math.floor((t - a - 0.4) / 0.75)));
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(1110, 540, 2.0), C(1100, 520, 2.3)], [a, C(1010, 590, 1.4), C(1010, 580, 1.55)], [b, C(900, 560, 1.8), C(900, 545, 2.0)], [c, C(1110, 540, 2.0), C(1110, 530, 2.1)], [d, C(900, 560, 1.9), C(900, 550, 2.05)]]} tint="#3A5FC8" over={<>
       <Word t={t} at={at("Wait. We were", 0.72)} until={a} text="WHERE FROM?" c={GOLD} y={110} />
-      <Tag t={t} at={a + 0.4} until={b} x={110} y={110} text={["11 PM", "1 AM", "3 AM", "5 AM"][Math.min(3, Math.max(0, Math.floor((t - a - 0.4) / 0.75)))]} />
-      <Pop t={t} at={b + 0.2} x={70} y={200} w={600} rot={-2} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>COMPANY BOOKS · MONEY OUT</div>
+      <Tag t={t} at={a + 0.4} until={b} x={110} y={110} text={["12 AM", "2 AM", "4 AM", "5 AM"][hour]} />
+      <Pop t={t} at={b + 0.2} x={70} y={40} w={600} rot={-2} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>COMPANY BOOKS · MONEY OUT</div>
         <Row a="FAKE HEIR" b="$50,000" c={RED} /><Row a="TV SHOW" b="$400,000" c={RED} on={t > d + 0.1} /><Row a="HIS BAIL" b="$1,000,000" c={RED} on={t > d + 0.7} /></Pop></>}>
-      <Bedroom t={t} clock={t < b ? "11:52" : "5:41"} day="THU" night><Person x={880} y={985} look={ME} mood={t > b ? "angry" : t > a ? "sleepy" : "worried"} t={t} p={pose("hold", { turn: 0.4 })} {...say(t, "YOU")} seed={1} hold={LAPTOP} /><Person x={1110} y={985} look={ELLA} mood={t > b ? "shocked" : "worried"} t={t} p={pose(t < a ? "think" : "hold", { turn: -0.4 })} flip {...say(t, "ELLA")} seed={3} hold={t > a ? PAPER : undefined} /></Bedroom>
+      <Bedroom t={t} clock={t < a ? "11:52" : t < b ? ["12:07", "2:15", "4:02", "5:20"][hour] : "5:41"} day={t < a ? "WED" : "THU"} night><Person x={880} y={985} look={ME} mood={t > b ? "angry" : t > a ? "sleepy" : "worried"} t={t} p={pose("hold", { turn: 0.4 })} {...say(t, "YOU")} seed={1} hold={LAPTOP} /><Person x={1110} y={985} look={ELLA} mood={t > b ? "shocked" : "worried"} t={t} p={pose(t < a ? "think" : "hold", { turn: -0.4 })} flip {...say(t, "ELLA")} seed={3} hold={t > a ? PAPER : undefined} /></Bedroom>
     </Shot>
   );
 };
@@ -275,7 +276,7 @@ const Sign: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const s = A("And every page"), v = A("The woman who");
   return t < v ? (
     <Shot t={t} t1={v} segs={[[t0, C(960, 580, 1.4), C(960, 560, 1.6)], [s, C(880, 520, 2.1), C(880, 510, 2.35)]]} tint="#3A5FC8" over={<>
-      <Pop t={t} at={s + 0.5} x={70} y={330} w={600} rot={-3} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>APPROVED BY</div><svg width={530} height={170}><text x={20} y={118} fontFamily="'Brush Script MT', 'Comic Sans MS', cursive" fontStyle="italic" fontSize={112} fill="#1F2F8A" clipPath="url(#sgn)">V. Stone</text><clipPath id="sgn"><rect width={530 * ease(t, s + 0.7, s + 1.7)} height={170} /></clipPath><path d="M 20 146 L 500 146" stroke={INK} strokeWidth={5} /></svg></Pop></>}>
+      <Pop t={t} at={s + 0.5} x={70} y={330} w={600} rot={-3} bg="#FBFAF5"><div style={{ fontSize: 34, color: "#6B7390" }}>APPROVED BY</div><svg width={530} height={170}><svg width={530 * ease(t, s + 0.7, s + 1.7)} height={170}><text x={20} y={118} fontFamily="'Brush Script MT', 'Comic Sans MS', cursive" fontStyle="italic" fontSize={112} fill="#1F2F8A">V. Stone</text></svg><path d="M 20 146 L 500 146" stroke={INK} strokeWidth={5} /></svg></Pop></>}>
       <Bedroom t={t} clock="5:43" day="THU" night><Person x={880} y={985} look={ME} mood="determined" t={t} p={pose("hold", { turn: 0.4 })} {...say(t, "YOU")} seed={1} hold={LAPTOP} /><Person x={1110} y={985} look={ELLA} mood="shocked" t={t} p={pose("holdBoth", { turn: -0.4 })} flip seed={3} /></Bedroom>
     </Shot>
   ) : (
@@ -304,7 +305,6 @@ const Proof: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const b = A("Screenshots."), c = A("The real books?");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(830, 520, 2.0), C(840, 505, 2.2)], [b, C(1100, 510, 2.05), C(1100, 500, 2.3)], [c, C(960, 570, 1.35), C(960, 540, 1.55)]]} over={<>
-      <Word t={t} at={at("Screenshots.", 0.72)} until={c} text="“FAKE.”" c="#FF6B6B" y={110} size={130} />
       <Pop t={t} at={c + 0.5} x={530} y={16} w={860} bg="#14203A" bd={RED}><div style={{ fontSize: 34, color: "#9FD3F0" }}>COMPANY BOOKS</div><div style={{ fontSize: 66, color: RED }}>0 RECORDS FOUND</div><div style={{ fontSize: 32, color: "#FFFFFF" }}>deleted 6:00 AM</div><div style={{ height: 80 }} /></Pop></>}>
       <VoteRoom t={t} up={HANDS(t)} screen={YES(t)}>
         <Person x={820} y={985} look={ME} mood={t > c ? "shocked" : "angry"} t={t} p={pose(t > c ? "slump" : "holdUp", { turn: 0.4 })} {...say(t, "YOU")} seed={1} hold={t > c ? undefined : CELL("#FFFFFF")} />
@@ -345,7 +345,7 @@ const Prison: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const d = A("I know. I have");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(1090, 520, 2.1), C(1090, 505, 2.3)], [d, C(1340, 510, 2.2), C(1340, 480, 2.8)]]} over={
-      <Pop t={t} at={at("I know. I have", 0.45)} x={120} y={330} w={560} rot={-2} bg="#FBF4E2"><div style={{ fontSize: 32, color: "#8A6A4C", letterSpacing: 2 }}>DAY 1 · SAME ROOM</div><div style={{ fontSize: 50, lineHeight: 1.12 }}>"Please. Whoever you are. I have a daughter."</div></Pop>}>
+      <Pop t={t} at={at("I know. I have", 0.45)} x={120} y={16} w={560} rot={-2} bg="#FBF4E2"><div style={{ fontSize: 32, color: "#8A6A4C", letterSpacing: 2 }}>DAY 1 · SAME ROOM</div><div style={{ fontSize: 50, lineHeight: 1.12 }}>"Please. Whoever you are. I have a daughter."</div></Pop>}>
       <VoteRoom t={t} up={HANDS(t)} mood="shocked" screen={YES(t)}>
         <Person x={800} y={985} look={ME} mood="worried" t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
         <Person x={1090} y={985} look={VERA} mood="angry" t={t} p={pose(t < d ? "point" : "stand", { turn: 0.4 })} {...say(t, "VERA")} seed={8} sweat />
@@ -414,7 +414,7 @@ const Dinner: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(960, 610, 1.3), C(960, 600, 1.45)], [w, C(980, 520, 1.9), C(980, 510, 2.05)], [b, C(800, 560, 2.0), C(800, 545, 2.3)], [e, C(1130, 560, 2.0), C(1120, 545, 2.35)], [p, C(960, 600, 1.35), C(960, 590, 1.5)]]} over={<>
       <Pop t={t} at={at("Um. Your card", 0.6)} until={e} x={70} y={330} w={470} rot={-4} bg="#1B1E2B" bd={RED}><div style={{ fontSize: 34, color: "#9FD3F0" }}>YOUR CARD</div><div style={{ fontSize: 66, color: RED }}>DECLINED</div></Pop>
-      <Pop t={t} at={at("You own 2.4", 0.55)} until={p} x={130} y={320} w={560} rot={-2} bg="#FBF4E2"><div style={{ fontSize: 32, color: "#8A6A4C", letterSpacing: 2 }}>HER DAD · DAY 1</div><div style={{ fontSize: 50, lineHeight: 1.12 }}>"Kid, you can't even afford her dinner."</div></Pop>
+      <Pop t={t} at={at("You own 2.4", 0.55)} until={p} x={130} y={36} w={560} rot={-2} bg="#FBF4E2"><div style={{ fontSize: 32, color: "#8A6A4C", letterSpacing: 2 }}>HER DAD · DAY 1</div><div style={{ fontSize: 50, lineHeight: 1.12 }}>"Kid, you can't even afford her dinner."</div></Pop>
       <Word t={t} at={at("She pays.", 0.25)} text="$23" c={GREEN} y={110} size={150} /></>}>
       <DinnerSet t={t} me={t > p ? "love" : t > e ? "nervous" : t > w ? "shocked" : "happy"} ella={t > w && t < e ? "shocked" : "laugh"} card={t > w && t < e} hold={t > p ? CASH : undefined}>
         {t > w - 1 && t < e && <Person x={960} y={960} look={WAIT} mood="nervous" t={t} p={pose("hold")} {...say(t, "WAITRESS")} seed={22} hold={<g><rect x={-30} y={-50} width={60} height={80} rx={8} fill="#1B1E2B" stroke={INK} strokeWidth={3} /><rect x={-22} y={-42} width={44} height={28} fill={RED} /></g>} />}
