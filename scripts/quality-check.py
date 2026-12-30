@@ -4,6 +4,7 @@
   quality-check.py check <name> <stage 1-7>        are all answers up to this stage there and good?
   quality-check.py check <name> <video.mp4>        everything + measures the file; writes the verdict
   quality-check.py gate <name> <video.mp4>         exit 1 unless exactly this file has a PASS (scripts/ig-post.sh calls it)
+  quality-check.py mistakes                        which questions our videos failed most often (read before a new video)
   quality-check.py selftest
 """
 import json, re, subprocess, sys
@@ -104,8 +105,20 @@ def measure(name, kind, f):
     return bad, look + ["measured: " + "; ".join(info)]
 
 
+def mistakes():
+    qs, hits = questions(), {}
+    cards = [c for c in sorted((ROOT / "episodes").glob("*/quality.md")) if re.search(r"^[A-Z]\d\d★? \| *\w", c.read_text(), re.M)]
+    for c in cards:
+        for q, _, why in re.findall(r"^([A-Z]\d\d)★? \| *(fixed|no|[1-6]) *\|(.*)$", c.read_text(), re.M):
+            hits.setdefault(q, []).append(f"{c.parent.name}: {why.strip()}")
+    print(f"{len(cards)} answered checks")
+    for q, h in sorted(hits.items(), key=lambda x: -len(x[1])):
+        print(f"{len(h)}x {q} {qs[q][2][:90] if q in qs else '(question removed)'}\n    " + "\n    ".join(x[:160] for x in h[-3:]))
+
+
 def main(a):
     if a[:1] == ["selftest"]: return selftest()
+    if a[:1] == ["mistakes"]: return mistakes()
     if len(a) < 3 or a[0] not in ("new", "check", "gate"): sys.exit(__doc__)
     cmd, name, arg = a[:3]
     card = ROOT / "episodes" / name / "quality.md"

@@ -8,7 +8,7 @@ import { Stage, Cam, NIGHT, camMove, clamp, ease, lerp, lipAt } from "../hq/core
 import { Actor } from "../hq/body";
 import * as FX from "../hq/fx";
 import { School } from "../tx/sets";
-import { Cafeteria, CAF_LIGHT, Spill, Tray, Cart, Clip } from "./sets";
+import { Cafeteria, CAF_LIGHT, Spill, Tray, Cart, Clip, Mop } from "./sets";
 
 type Line = { id: string; scene: string; who: string; text: string; start: number; end: number };
 const L = tl.lines as Line[];
@@ -32,14 +32,15 @@ const Mom: React.FC<{ t: number } & Partial<React.ComponentProps<typeof Actor>>>
 
 const O1 = f("maid", 0.42);
 const Maid: React.FC<P> = ({ t, b }) => <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[0, C(560, 900, 1.0, -1), C(560, 910, 1.08, 0)], [O1, face(790, 610, 1.75, 3), face(785, 605, 2.0, 4)]], 1.3), [0.05, O1])}>
+  <Stage cam={FX.kick(t, cuts(t, b, [[0, C(540, 985, 1.13, -1), C(545, 985, 1.2, 0)], [O1, face(790, 610, 1.75, 3), face(785, 605, 2.0, 4)]], 1.3), [0.05, O1])}>
     <Cafeteria t={t}>
-      <Mom t={t} x={235} emo={[[0, "shocked"], [0.7, "sad"]]} face={0.25} turn={0.35} />
+      <Mom t={t} x={265} emo={[[0, "shocked"], [0.7, "sad"]]} face={0.25} turn={0.35} />
       <Spill x={520} y={1705} k={ease(t, -0.35, 0.05)} />
-      <Actor who="COLE" t={t} x={840} seed={4} pose={{ lean: 14, hip: 10, sh: 8, tilt: -4, head: 8, feet: [-104, 100], R: { x: -168, y: 384, h: 4, s: "fist" }, L: { x: 235, y: 262, h: 38, s: "point", z: 1, u: 0.86, f: 0.9, hs: 1.5, fl: true } }} emo={[[-2, "angry"], [O1, "laugh"]]} face={-0.35} turn={[[0, -0.45], [O1, -0.2]]} {...LI} {...say(t, "COLE")} holdR={<g transform="translate(0 40) rotate(-64)"><Tray /></g>} />
+      <Actor who="COLE" t={t} x={810} seed={6} pose={{ lean: 14, hip: 10, sh: 8, tilt: -4, head: 8, feet: [-104, 100], R: { x: -168, y: 384, h: 4, s: "fist" }, L: { x: 235, y: 262, h: 38, s: "point", z: 1, u: 0.86, f: 0.9, hs: 1.5, fl: true } }} emo={[[-2, "angry"], [O1, "laugh"]]} face={-0.35} turn={[[0, -0.45], [O1, -0.2]]} {...LI} {...say(t, "COLE")} holdR={<g transform="translate(0 40) rotate(-64)"><Tray /></g>} />
     </Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
+  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="NOBODY KNOWS" l2="SHE'S MY MOM" until={b - 0.35} y={290} /></AbsoluteFill>
 </>;
 const M1 = f("mom", 0.42);
 const MomShot: React.FC<P> = ({ t, a, b }) => <>
@@ -48,13 +49,13 @@ const MomShot: React.FC<P> = ({ t, a, b }) => <>
       : <Actor who="NOAH" t={t} x={540} pose="stand" emo={[[0, "shocked"], [M1 + 0.8, "scared"]]} face={-0.2} turn={-0.2} {...LI} />}</Cafeteria>
   </Stage>
   <FX.Grade mood={t < M1 ? "golden" : "cold"} o={0.45} />
-  <FX.NameTag t={t} at={a + 0.1} until={M1} text="YOUR MOM" x={560} y={420} c="#FFB84A" />
+  <FX.NameTag t={t} at={M1 + 0.1} until={b - 0.3} text="YOU" x={540} y={270} c="#E8842E" />
 </>;
 const Floors: React.FC<P> = ({ t, a, b }) => { const c = f("floors", 0.6), sw = Math.sin((t - a) * 5); return <>
   <Stage cam={cuts(t, b, [[a, C(540, 960, 1.05, -1), C(540, 920, 1.2, 0)], [c, C(560, 900, 1.25, 1), C(560, 880, 1.36, 0)]])}>
     <School t={t} banner={false}>{t < c ? <Actor who="DOCTOR" t={t} x={470} pose={{ lean: 10, hip: 10, sh: 4, head: 8, feet: [-110, 90], R: { x: 90 + sw * 50, y: 260, h: 40, s: "grip", z: 1 }, L: { x: 180 + sw * 50, y: 330, h: -40, s: "grip", z: 1 } }} emo="sad" face={0.3} turn={0.35} light={NIGHT} />
       : <><Actor who="NOAH" t={t} x={360} pose="holdPhone" emo="determined" face={0.2} turn={0.2} light={NIGHT} /><Actor who="DOCTOR" t={t} x={760} pose="handsClasped" emo="love" face={-0.3} turn={-0.35} light={NIGHT} /></>}
-      {t < c && <g transform={`translate(${700 + sw * 90} 1700) rotate(${-16 + sw * 5})`} stroke="#1A1428" strokeLinejoin="round"><path d="M0 -20V-900" stroke="#1A1428" strokeWidth={30} /><path d="M0 -20V-900" stroke="#C99A62" strokeWidth={17} /><path d="M-110 20Q-90 -80 0 -84Q90 -80 110 20Q0 44 -110 20Z" fill="#E8EDF5" strokeWidth={9} />{[-60, -20, 20, 60].map((x) => <path key={x} d={`M${x * 0.5} -76L${x} 22`} strokeWidth={5} />)}</g>}</School>
+      {t < c && <g transform={`translate(${730 + sw * 90} 1700) rotate(${-14 + sw * 5})`}><Mop sw={Math.cos((t - a) * 5)} /></g>}</School>
   </Stage>
   <FX.Grade mood="night" o={0.8} />
   <FX.TimeCard t={t} at={a + 0.05} until={a + 1.2} text="EVERY NIGHT" y={230} />
@@ -92,7 +93,7 @@ const Kneel: React.FC<P> = ({ t, a, b }) => { const c = f("kneel", 0.55), w = ea
   <FX.NameTag t={t} at={c + 0.8} until={b} text="NORA, YOUR CRUSH" x={640} y={430} c="#F0708F" />
 </>; };
 const WatchShot: React.FC<P> = ({ t, a, b }) => { const c = f("watch", 0.55); return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 850, 1.15, 1), C(560, 830, 1.25, 0)], [c, face(700, 610, 1.8, -3), face(700, 605, 2.05, -4)]]), [c])}>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 850, 1.15, 1), C(560, 830, 1.25, 0)], [c, face(700, 560, 1.7, -3), face(700, 555, 1.9, -4)]]), [c])}>
     <Cafeteria t={t}><Actor who="NOAH" t={t} x={180} pose={KNEEL} emo="angry" face={0.35} turn={0.5} look={{ x: 0.4, y: -0.6 }} {...LI} />
       <Actor who="COLE" t={t} x={700} pose={[[0, "crossArms"], [c, { sh: 10, lean: -3, R: { x: -150, y: 440, h: -2, s: "relaxed" }, L: { x: 190, y: 10, h: 176, s: "open", z: 2 } }]]} emo={[[0, "smug"], [c, "angry"], [c + 0.8, "smug"]]} face={-0.2} turn={-0.2} {...LI} {...say(t, "COLE")} /></Cafeteria>
   </Stage>
@@ -105,14 +106,15 @@ const CartShot: React.FC<P> = ({ t, a, b }) => { const c = f("cart", 0.5); retur
   </Stage>
   <FX.Grade mood={t < c ? "golden" : "cold"} o={0.5} />
 </>; };
+const REED_POINT = { lean: 8, hip: 16, sh: 8, tilt: -4, head: 3, feet: [-104, 100] as [number, number], R: { x: -168, y: 384, h: 4, s: "fist" as const }, L: { x: 262, y: 120, h: 86, s: "point" as const, z: 1 as const, u: 0.74, f: 0.8, hs: 1.5, fl: true } };
 const Fired: React.FC<P> = ({ t, a, b }) => { const c = f("fired", 0.42), n = pre("never"); return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 870, 1.12, 1), C(560, 850, 1.2, 0)], [c, face(800, 590, 1.75, -2), face(800, 585, 1.95, 0)], [n, face(330, 760, 1.75, 1), face(330, 755, 2.05, 0)]]), [c, n])}>
-    <Cafeteria t={t}><Actor who="DOCTOR" t={t} x={330} pose="handsClasped" emo={[[0, "shocked"], [n, "cry"]]} tears={t > n} face={0.25} turn={0.35} {...LI} {...say(t, "MOM")} />
-      <Actor who="HALE" t={t} x={810} pose={[[0, "pointAt"], [n - 0.35, "crossArms"]]} emo="furious" face={-0.3} turn={-0.35} {...LI} {...say(t, "REED")} /></Cafeteria>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 870, 1.12, 1), C(560, 850, 1.2, 0)], [c, face(800, 590, 1.75, -2), face(800, 585, 1.95, 0)], [n, face(270, 760, 1.75, 1), face(270, 755, 2.05, 0)]]), [c, n])}>
+    <Cafeteria t={t}><Actor who="DOCTOR" t={t} x={270} pose="handsClasped" emo={[[0, "shocked"], [n, "cry"]]} tears={t > n} face={0.25} turn={0.35} {...LI} {...say(t, "MOM")} />
+      <Actor who="HALE" t={t} x={810} pose={[[0, REED_POINT], [n - 0.35, "crossArms"]]} emo="furious" face={-0.3} turn={-0.35} {...LI} {...say(t, "REED")} /></Cafeteria>
   </Stage>
   <FX.Grade mood={t > n ? "cold" : "emergency"} o={0.35} />
   <FX.Slam t={t} at={f("fired", 0.18)} until={c + 0.5} text="FIRED" c={RED} y={320} />
-  <FX.NameTag t={t} at={a + 0.05} until={f("fired", 0.18) - 0.25} text="THE PRINCIPAL" x={760} y={560} c="#33384E" />
+  <FX.NameTag t={t} at={c + 0.75} until={n - 0.3} text="THE PRINCIPAL" x={540} y={330} c="#33384E" />
 </>; };
 const Wink: React.FC<P> = ({ t, a, b }) => <>
   <Stage cam={cuts(t, b, [[a, C(600, 760, 1.3, 0), face(700, 620, 2.2, -4)]])}>
@@ -122,21 +124,22 @@ const Wink: React.FC<P> = ({ t, a, b }) => <>
 </>;
 const K1 = f("film", 0.5);
 const FilmShot: React.FC<P> = ({ t, a, b }) => t < K1 ? <>
-  <Stage cam={cuts(t, b, [[a, C(540, 860, 1.25, 1), face(520, 740, 1.8, 0)]])}>
+  <Stage cam={cuts(t, b, [[a, C(540, 860, 1.25, 1), C(620, 830, 1.42, 0)]])}>
     <Cafeteria t={t}><Actor who="NOAH" t={t} x={860} pose="slump" emo={[[0, "sad"], [a + 0.6, "shocked"]]} face={-0.3} turn={-0.45} {...LI} /><Actor who="NORA" t={t} x={450} pose="holdPhone" emo="determined" face={0.25} turn={0.35} {...LI} {...say(t, "NORA")} /></Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.4} />
 </> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - K1)})` }}><Clip t={t} k={clamp((t - K1) / Math.max(0.6, b - K1 - 0.15))} /></svg></AbsoluteFill>;
 const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.42), r = f("vote", 0.8); return <>
-  <Stage cam={cuts(t, b, [[a, C(540, 830, 1.04, 0), C(545, 810, 1.1, 0)], [q, C(800, 640, 1.45, 2), C(800, 640, 1.6, 3)], [r, C(540, 820, 1.04, 0), C(540, 810, 1.1, 0)]], 0.7)}>
+  <Stage cam={cuts(t, b, [[a, C(540, 830, 1.04, 0), C(545, 810, 1.1, 0)], [q, C(790, 900, 1.2, 2), C(790, 900, 1.28, 3)], [r, C(540, 820, 1.04, 0), C(540, 810, 1.1, 0)]], 0.7)}>
     <Cafeteria t={t}>
       <Actor who="NORA" t={t} x={545} pose="holdPhone" emo={[[0, "determined"], [q, "angry"]]} face={0.1} turn={[[0, 0], [q, 0.4], [r, 0]]} {...LI} />
       <Actor who="NOAH" t={t} x={200} pose="fists" emo="determined" face={0.3} turn={[[0, 0.4], [r, 0.05]]} {...LI} />
-      <Actor who="COLE" t={t} x={885} pose={[[0, "crossArms"], [q, "slump"]]} emo={[[0, "smug"], [q + 0.1, "scared"]]} face={-0.3} turn={-0.35} {...LI} />
+      <Actor who="COLE" t={t} x={870} pose={[[0, "crossArms"], [q, { lean: 10, hip: 10, sh: 4, head: 8, feet: [-104, 90], R: { x: 60, y: 270, h: 40, s: "grip", z: 1 }, L: { x: 150, y: 340, h: -40, s: "grip", z: 1 } }]]} emo={[[0, "smug"], [q + 0.1, "cry"]]} face={-0.3} turn={-0.35} {...LI} />
+      {t > q + 0.15 && <g transform={`translate(${1000 + Math.sin(t * 5) * 30} 1720) rotate(-8)`}><Mop sw={Math.cos(t * 5)} len={700} /></g>}
     </Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
-  <FX.VoteCards t={t} at={s("vote") + 0.05} a={["PLAY IT", "on the big screen"]} b={["MAKE HIM SCRUB", "on his knees first"]} />
+  <FX.VoteCards t={t} at={s("vote") + 0.05} a={["PLAY IT", "on the big screen"]} b={["DELETE IT", "he scrubs all year"]} />
   <FX.FollowPill t={t} at={f("vote", 0.6)} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} />
 </>; };
 const LIST: [number, React.FC<P>][] = [[0, Maid], [pre("mom"), MomShot], [pre("floors"), Floors], [pre("dont"), Dont], [pre("know"), Know], [pre("yes"), Yes], [pre("kneel"), Kneel], [pre("watch"), WatchShot], [pre("cart"), CartShot], [pre("fired"), Fired], [pre("wink"), Wink], [pre("film"), FilmShot], [pre("vote"), Vote]];
