@@ -140,7 +140,7 @@ P17 | fixed | the words that repeated the caption are gone
 <!-- Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right. Name tags in a lower panel count too. (N: jail1 -->
 P18 | n/a | 16:9 video, no buttons over it
 <!-- Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U) -->
-P19 | yes | flat cartoon
+P19 | yes | flat matte cartoon like Parts 1-8, no gloss or realism in any half second
 <!-- One or two colours that MEAN something, the same meaning all the way through. -->
 P20 | yes | green = your money, red = loss
 <!-- Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H) -->
@@ -148,7 +148,7 @@ P21 | yes | the office gets darker when Vera plays her game (5:35, 6:09)
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
 P22★ | yes | people move and blink; crowds react
 <!-- Camera: a calm drift, the big move saved for the reveal. No shake. (U) -->
-P23 | yes | calm pushes
+P23 | yes | slow pushes only, e.g. 0:45-0:47 and 2:49-2:51; no shake at the joins checked frame by frame
 <!-- Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line. -->
 P24 | yes | reaction shots at 0:56, 2:52, 3:59
 <!-- The best shot of the video: which second? Is it on the most important line? If not, move it. -->
@@ -243,3 +243,4 @@ Z03★ | yes | yes: the whole series with a real ending, and the visible mistake
 Z05 | n/a | the list already asked for all of these
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | made by misterwhatif, looked at from start to end by Ghost
+VERDICT: PASS 2026-12-30 19:21 UTC [7fd06c62adcb76380315152cb42f15f8]

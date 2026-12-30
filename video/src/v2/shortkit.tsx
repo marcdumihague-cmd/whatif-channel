@@ -45,7 +45,7 @@ export const Follow: React.FC<{ t: number; at: number; text?: string; top?: numb
 // the frame-1 text hook: two lines in a box, gone by `until`
 export const HookCard: React.FC<{ t: number; l1: string; l2: string; until?: number; c?: string; top?: number }> = ({ t, l1, l2, until = 3, c = "#6BFFA6", top = 300 }) => React.useContext(LongCtx).on || t > until ? null : (
   <div style={{ position: "absolute", top, left: 50, right: 50, padding: "24px 10px 28px", borderRadius: 36, background: "rgba(11,14,26,0.92)", border: "6px solid #FFE14A", textAlign: "center", fontFamily: font, fontWeight: 900, lineHeight: 1.0, opacity: t > until - 0.3 ? (until - t) / 0.3 : 1 }}>
-    <div style={{ fontSize: 84, color: "#FFFFFF" }}>{l1}</div>
+    <div style={{ fontSize: 84, color: c }}>{l1}</div>
     <div style={{ fontSize: 92, color: c, marginTop: 8 }}>{l2}</div>
   </div>
 );

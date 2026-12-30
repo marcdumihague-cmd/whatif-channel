@@ -420,9 +420,9 @@ const rowsOf = (s: string, size: number, room: number): string[] => { // splits 
   for (let i = 1; i < w.length; i++) { const r = [w.slice(0, i).join(" "), w.slice(i).join(" ")], m = Math.max(width(r[0], size), width(r[1], size)); if (m < bw) { bw = m; best = r; } }
   return best;
 };
-export const HookTitle: React.FC<{ t: number; l1: string; l2: string; until: number; c?: string; y?: number }> = ({ t, l1, l2, until, c = "#FFD23F", y = 1300 }) => { // readable from frame 0
+export const HookTitle: React.FC<{ t: number; l1: string; l2: string; until: number; c?: string; y?: number }> = ({ t, l1, l2, until, c = "#FFD23F", y = 1300 }) => { // readable from frame 0; every row in ONE vibrant colour, never white (user, 2026-12-30: white on a white page gets missed)
   if (t > until + 0.4) return null;
-  const rows = [...rowsOf(l1, 74, 900).map((s) => ({ s, max: 104, c: "#FFFFFF" })), ...rowsOf(l2, 96, 900).map((s) => ({ s, max: 142, c }))].map((r) => ({ ...r, size: fit(r.s, r.max, 900) }));
+  const rows = [...rowsOf(l1, 74, 900).map((s) => ({ s, max: 104, c })), ...rowsOf(l2, 96, 900).map((s) => ({ s, max: 142, c }))].map((r) => ({ ...r, size: fit(r.s, r.max, 900) }));
   const tot = rows.reduce((a, r) => a + r.size * 1.06, 0); let Y = y - tot / 2, n = 0;
   const last = rows[rows.length - 1], lw = width(last.s, last.size), s = (twos(t) >> 2) % 2, under = easeOut(t, 0.25, 0.6) * (1 - ease(t, until, until + 0.2));
   return (
