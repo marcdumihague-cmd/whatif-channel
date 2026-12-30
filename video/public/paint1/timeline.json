@@ -1,0 +1,276 @@
+{
+ "duration": 46.275,
+ "lines": [
+  {
+   "id": "burn",
+   "scene": "yard",
+   "who": "COLE",
+   "text": "Burn it all! You're 2 days late, grandma!",
+   "start": 0.0,
+   "end": 2.607,
+   "at": [
+    0.0,
+    0.24,
+    0.38,
+    1.08,
+    1.32,
+    1.36,
+    1.6,
+    1.88
+   ]
+  },
+  {
+   "id": "secret",
+   "scene": "yard",
+   "who": "NARRATOR",
+   "text": "That ugly painting in his hand? It's worth 30 million dollars.",
+   "hit": true,
+   "start": 2.767,
+   "end": 6.622,
+   "at": [
+    2.77,
+    2.97,
+    3.21,
+    3.61,
+    3.85,
+    3.95,
+    4.94,
+    5.05,
+    5.42,
+    5.55,
+    5.83
+   ]
+  },
+  {
+   "id": "idea",
+   "scene": "yard",
+   "who": "NARRATOR",
+   "text": "You found out 10 minutes ago. He has no idea.",
+   "start": 6.782,
+   "end": 10.427,
+   "at": [
+    6.78,
+    7.18,
+    7.36,
+    7.56,
+    7.9,
+    8.1,
+    9.28,
+    9.36,
+    9.48,
+    9.68
+   ]
+  },
+  {
+   "id": "dog",
+   "scene": "yard",
+   "who": "COLE",
+   "text": "This is hideous. I wouldn't hang it in my dog's house.",
+   "start": 10.587,
+   "end": 13.359,
+   "at": [
+    10.59,
+    10.79,
+    11.1,
+    11.85,
+    11.89,
+    12.13,
+    12.31,
+    12.41,
+    12.51,
+    12.59,
+    12.95
+   ]
+  },
+  {
+   "id": "boots",
+   "scene": "yard",
+   "who": "NARRATOR",
+   "text": "Then he wipes his muddy boots on it.",
+   "start": 13.519,
+   "end": 15.194,
+   "at": [
+    13.52,
+    13.7,
+    13.82,
+    14.02,
+    14.2,
+    14.38,
+    14.64,
+    14.92
+   ]
+  },
+  {
+   "id": "five",
+   "scene": "deal",
+   "who": "YOU",
+   "text": "Wait! I'll buy it. 5 dollars.",
+   "start": 15.454,
+   "end": 17.561,
+   "at": [
+    15.45,
+    16.09,
+    16.21,
+    16.37,
+    16.83,
+    16.91
+   ]
+  },
+  {
+   "id": "why",
+   "scene": "deal",
+   "who": "COLE",
+   "text": "For this trash? Why do you want it so bad?",
+   "start": 17.721,
+   "end": 21.068,
+   "at": [
+    17.72,
+    18.48,
+    18.66,
+    19.6,
+    19.72,
+    19.82,
+    19.88,
+    20.06,
+    20.16,
+    20.36
+   ]
+  },
+  {
+   "id": "nora",
+   "scene": "deal",
+   "who": "NORA",
+   "text": "Because it was her husband's! Give it back!",
+   "start": 21.228,
+   "end": 23.922,
+   "at": [
+    21.23,
+    21.53,
+    21.65,
+    21.73,
+    22.25,
+    23.13,
+    23.13,
+    23.29
+   ]
+  },
+  {
+   "id": "price",
+   "scene": "fire",
+   "who": "COLE",
+   "text": "Then it's 9,000 dollars. Or it burns.",
+   "hit": true,
+   "start": 24.182,
+   "end": 26.886,
+   "at": [
+    24.18,
+    24.36,
+    24.54,
+    25.1,
+    25.99,
+    26.04,
+    26.24
+   ]
+  },
+  {
+   "id": "all",
+   "scene": "fire",
+   "who": "NARRATOR",
+   "text": "That's everything you saved for college. And your grandma pulls you close.",
+   "start": 27.046,
+   "end": 30.982,
+   "at": [
+    27.05,
+    27.31,
+    27.53,
+    27.77,
+    27.95,
+    28.21,
+    29.31,
+    29.43,
+    29.53,
+    29.81,
+    30.13,
+    30.31
+   ]
+  },
+  {
+   "id": "copy",
+   "scene": "gran",
+   "who": "GRAN",
+   "text": "Let it burn, sweetheart. I painted a copy.",
+   "hit": true,
+   "start": 31.242,
+   "end": 35.026,
+   "at": [
+    31.24,
+    32.02,
+    32.29,
+    32.64,
+    33.74,
+    33.84,
+    34.1,
+    34.3
+   ]
+  },
+  {
+   "id": "which",
+   "scene": "gran",
+   "who": "YOU",
+   "text": "Grandma. Which one is he holding?",
+   "start": 35.186,
+   "end": 37.083,
+   "at": [
+    35.19,
+    36.2,
+    36.27,
+    36.45,
+    36.57,
+    36.65
+   ]
+  },
+  {
+   "id": "forget",
+   "scene": "gran",
+   "who": "GRAN",
+   "text": "Oh dear. I don't remember.",
+   "start": 37.243,
+   "end": 39.94,
+   "at": [
+    37.24,
+    38.08,
+    38.68,
+    38.72,
+    38.98
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Pay him every dollar you have? Or let it burn, and pray it's the copy? A or B?",
+   "start": 40.2,
+   "end": 45.075,
+   "at": [
+    40.2,
+    40.42,
+    40.6,
+    40.78,
+    41.16,
+    41.34,
+    41.94,
+    42.08,
+    42.22,
+    42.3,
+    42.56,
+    42.88,
+    43.08,
+    43.34,
+    43.44,
+    44.22,
+    44.32,
+    44.56
+   ]
+  }
+ ]
+}

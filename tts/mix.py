@@ -847,7 +847,7 @@ elif name == "texts1":  # cues mirror video/src/tx/Film.tsx; soft and low
     for k in range(6): place(sfx, beat_, S(I["last"]) + k * 0.7, 0.32)
     for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["last"]) - 0.1, E(I["last"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr,qz}/Film.tsx; soft and low
+elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1", "paint1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr,qz}/Film.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -878,6 +878,12 @@ elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1"):  # night work 2026-
         place(sfx, whoosh(0.7), S(I["cart"]), 0.25); place(sfx, thump(), F("film", 0.81), 0.35)
         for k in range(4): place(sfx, beat_, S(I["never"]) + k * 0.65, 0.3)
         quiets += [(S(I["dont"]) - 0.1, E(I["dont"])), (S(I["yes"]) - 0.1, E(I["yes"])), (S(I["never"]) - 0.1, E(I["never"]))]
+    elif name == "paint1":  # low fire under the yard shots, the frame hits the barrel, boots scrape, a slam per big word, the cloth drops
+        bed(0, S(I["idea"]), 0.1); bed(F("idea", 0.62), E(I["dog"]), 0.08); bed(S(I["price"]), E(I["price"]), 0.14); bed(F("which", 0.45), E(I["which"]), 0.12); bed(S(I["vote"]), E(I["vote"]), 0.07)
+        place(sfx, thump(), 0.55, 0.35); place(sfx, thump(), F("secret", 0.5) + 0.1, 0.45); place(sfx, thump(), F("idea", 0.3), 0.25)
+        for q in (0.4, 0.75, 1.1): place(sfx, whoosh(0.4), S(I["boots"]) + q, 0.22)
+        place(sfx, thump(), F("price", 0.32), 0.45); place(sfx, whoosh(0.7), F("copy", 0.57) + 0.3, 0.25); place(sfx, thump(), F("copy", 0.57) + 0.65, 0.4)
+        quiets += [(S(I["copy"]) - 0.1, E(I["copy"])), (S(I["which"]) - 0.1, E(I["forget"]))]
     elif name == "scholar1":
         place(sfx, thump(), F("lying", 0.3), 0.4); place(sfx, whoosh(0.6), F("why", 0.6), 0.25)
         for q in (0.45, 0.62, 0.8): place(sfx, thump(), F("change", 0.12) + q, 0.22)
@@ -999,6 +1005,7 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "scholar1": (100, [[130.81, 164.81, 196.0], [110.0, 130.81, 164.81], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]]),  # C Am F G
         "fire1": (122, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "mop1": (108, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 196.0, 246.94]]),  # Am F G Em
+        "paint1": (120, [[146.83, 174.61, 220.0], [130.81, 164.81, 196.0], [116.54, 146.83, 174.61], [110.0, 138.59, 164.81]]),  # Dm C Bb A
         "quiz1": (126, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),
         "lift": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
