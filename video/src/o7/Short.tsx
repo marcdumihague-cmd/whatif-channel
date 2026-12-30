@@ -8,6 +8,8 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import timeline from "../../public/own7/timeline.json";
 import lips from "../../public/own7/lips.json";
+import timelineYT from "../../public/own7yt/timeline.json";
+import lipsYT from "../../public/own7yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, walk, font, extra, Look, Layer, Grad } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
@@ -17,9 +19,14 @@ import { Bedroom } from "../tw/sets";
 import { ME, ELLA } from "../ow/Short";
 import { pale, GUARD } from "../o3/Short";
 
-const TL = timeline as Timeline;
-const { S, F, say } = lines(TL, lips);
-export const DURATION = TL.duration;
+const TL = timeline as Timeline, TLY = timelineYT as Timeline;
+const IG = lines(TL, lips), YTL = lines(TLY, lipsYT);
+// shortcut: module-level cut switch (YT = the TikTok/YouTube cut, no vote card), set by each export before it renders; fine while each render shows one composition
+let YT = false;
+const cur = () => (YT ? YTL : IG);
+const S = (i: number) => cur().S(i), F = (i: number, k: number) => cur().F(i, k);
+const say = (t: number, who: string) => cur().say(t, who);
+export const DURATION = TL.duration, DURATION_YT = TLY.duration;
 
 const ORANGE = "#F07A2A";
 const INMATE = (k: number): Look => ({ ...pale(k), top: ORANGE, outfit: "tee", pants: ORANGE, under: undefined });
@@ -67,11 +74,11 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
     const you = t >= F(0, 0.45);
     return (
       <AbsoluteFill>
-        <VFrame t={t} cam={you ? cuts(t, [[F(0, 0.45), C(860, 520, 2.2), C(860, 505, 2.4)]], t1) : cuts(t, [[0, C(1060, 530, 2.0), C(1060, 515, 2.2)]], t1)}>
+        <VFrame t={t} cam={you ? cuts(t, [[F(0, 0.45), C(860, 445, 2.2), C(860, 435, 2.35)]], t1) : cuts(t, [[0, C(1060, 445, 2.0), C(1060, 435, 2.15)]], t1)}>
           <Visit t={t}><Me t={t} mood={you ? "smug" : "deadpan"} /><Dad t={t} mood="cry" p={pose(you ? "phone" : "holdBoth", { turn: -0.4 })} hold={you ? PHONE : null} /></Visit>
         </VFrame>
-        <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#6BFFA6" until={S(1) - 0.1} top={1130} />
-        {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 1020, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 7</div>}
+        <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#6BFFA6" until={S(1) - 0.1} top={300} />
+        {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 1330, left: 60, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 7</div>}
       </AbsoluteFill>
     );
   }
@@ -99,10 +106,10 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
   const w = ease(t, S(3), F(3, 0.8)), k = ease(t, S(3), S(3) + 0.8), bar = (n: number) => `${Math.round((n / 652) * 100 * k)}%`;
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cuts(t, [[S(3) - 0.1, C(900, 590, 1.45), C(900, 580, 1.55)]], t1)}>
-        <Visit t={t}><Ella t={t} x={600 + 190 * w} mood="sad" p={w < 1 ? pose(walk(t, 0.8), { turn: 0.4 }) : pose("holdBoth", { turn: 0.4 })} /><Me t={t} /><Dad t={t} mood="shocked" /></Visit>
+      <VFrame t={t} cam={cuts(t, [[S(3) - 0.1, C(888, 590, 1.25), C(888, 580, 1.32)]], t1)}>
+        <Visit t={t}><Ella t={t} x={560 + 160 * w} mood="sad" p={w < 1 ? pose(walk(t, 0.8), { turn: 0.4 }) : pose("holdBoth", { turn: 0.4 })} /><Me t={t} /><Dad t={t} mood="shocked" /></Visit>
       </VFrame>
-      <div style={{ position: "absolute", left: 70, right: 70, top: 1100, borderRadius: 40, background: "#FFFFFF", border: "10px solid #0B0E1A", transform: `scale(${Math.min(1, ease(t, S(3), S(3) + 0.3))}) rotate(-2deg)`, fontFamily: font, fontWeight: 900, padding: "22px 30px" }}>
+      {!YT && <div style={{ position: "absolute", left: 70, right: 70, top: 1100, borderRadius: 40, background: "#FFFFFF", border: "10px solid #0B0E1A", transform: `scale(${Math.min(1, ease(t, S(3), S(3) + 0.3))}) rotate(-2deg)`, fontFamily: font, fontWeight: 900, padding: "22px 30px" }}>
         <div style={{ fontSize: 38, color: "#6B7390" }}>YOUR VOTE · PART 6</div>
         {([["B  LEAVE HIM IN JAIL", 652, "#6BFFA6"], ["A  PAY HIS BAIL", 14, "#FF6B6B"]] as const).map(([l, n, c]) => (
           <div key={l} style={{ marginTop: 14 }}>
@@ -111,7 +118,7 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
           </div>
         ))}
         <div style={{ marginTop: 16, fontSize: 40, color: "#C8343F" }}>+ "ASK ELLA FIRST"</div>
-      </div>
+      </div>}
     </AbsoluteFill>
   );
 };
@@ -130,11 +137,11 @@ const VisitShot: React.FC<ShotProps> = ({ t, t1 }) => {
     const up = ease(t, S(5), S(5) + 0.5);
     return (
       <AbsoluteFill>
-        <VFrame t={t} cam={cuts(t, [[S(5) - 0.1, C(880, 500, 2.2), C(880, 485, 2.4)]], t1)}>
-          <Visit t={t}><Ella t={t} x={790} mood="worried" /><Me t={t} mood="deadpan" p={pose(up < 1 ? "hold" : "holdUp", { turn: 0.4 })} hold={CHECK} /><Dad t={t} mood="shocked" /></Visit>
+        <VFrame t={t} cam={cuts(t, [[S(5) - 0.1, C(842, 520, 1.7), C(842, 510, 1.82)]], t1)}>
+          <Visit t={t}><Ella t={t} x={735} mood="worried" /><Me t={t} mood="deadpan" p={pose(up < 1 ? "hold" : "holdUp", { turn: 0.4 })} hold={CHECK} /><Dad t={t} mood="shocked" /></Visit>
         </VFrame>
         {t >= F(5, 0.35) && (
-          <div style={{ position: "absolute", left: 120, right: 120, top: 1150, padding: "18px 20px 24px", borderRadius: 30, background: "#E8F6EA", border: "10px solid #0B0E1A", textAlign: "center", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, F(5, 0.35), F(5, 0.35) + 0.25) * 1.15)}) rotate(-2deg)` }}>
+          <div style={{ position: "absolute", left: 120, right: 120, top: 1270, padding: "18px 20px 24px", borderRadius: 30, background: "#E8F6EA", border: "10px solid #0B0E1A", textAlign: "center", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, F(5, 0.35), F(5, 0.35) + 0.25) * 1.15)}) rotate(-2deg)` }}>
             <div style={{ fontSize: 40, color: "#6B7390", letterSpacing: 3 }}>HIS BAIL</div>
             <div style={{ fontSize: 130, color: "#1FA463", lineHeight: 1 }}>$1,000,000</div>
           </div>
@@ -159,10 +166,10 @@ const Payoff: React.FC<ShotProps> = ({ t, t1 }) => {
     const give = ease(t, F(7, 0.6), F(7, 0.85));
     return (
       <AbsoluteFill>
-        <VFrame t={t} cam={cuts(t, [[S(7) - 0.1, C(900, 540, 1.85), C(880, 525, 2.0)]], t1)}>
+        <VFrame t={t} cam={cuts(t, [[S(7) - 0.1, C(862, 540, 1.6), C(862, 530, 1.7)]], t1)}>
           <Visit t={t}>
             <Me t={t} mood="smug" p={pose(give > 0.5 ? "stand" : give > 0 ? "reach" : "holdUp", { turn: give > 0 ? -0.4 : 0.4 })} hold={give > 0.5 ? null : CHECK} />
-            <Ella t={t} x={790} mood={give > 0.5 ? "shocked" : "sad"} p={pose(give > 0.5 ? "hold" : "holdBoth", { turn: 0.4 })} hold={give > 0.5 ? CHECK : undefined} />
+            <Ella t={t} x={730} mood={give > 0.5 ? "shocked" : "sad"} p={pose(give > 0.5 ? "hold" : "holdBoth", { turn: 0.4 })} hold={give > 0.5 ? CHECK : undefined} />
             <Dad t={t} mood={give > 0.5 ? "shocked" : "nervous"} hold={null} p={pose("stand", { turn: -0.4 })} />
           </Visit>
         </VFrame>
@@ -244,16 +251,17 @@ const End: React.FC<ShotProps> = ({ t, t1 }) => (
         <Person x={1000} y={985} look={ME} mood="determined" t={t} p={pose("phone", { turn: 0.2 })} seed={1} hold={CELL} />
       </Bedroom>
     </VFrame>
-    <Vote t={t} at={S(15) - 0.1} a={["FIND THE TRAITOR", "in your company"]} b={["MAKE HER DAD", "talk"]} top={330} />
+    <Vote t={t} at={S(15) - 0.1} a={["FIND THE TRAITOR", "in your company"]} b={["MAKE HER DAD TALK", "who paid him?"]} top={330} />
     <Follow t={t} at={F(15, 0.6)} text="+ Follow for Part 8" top={1430} />
   </AbsoluteFill>
 );
 
 const shots: Record<string, React.FC<ShotProps>> = { hook: Hook, recap: Recap, visit: VisitShot, payoff: Payoff, twist: Twist, end: End };
 const Main: React.FC = () => (
-  <VShell titles={{ recap: "PREVIOUSLY", twist: "THAT NIGHT" }} timeline={TL} name="own7" shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#F07A2A", YOU: "#7FE3DD" }} bg="#2A2F38"
+  <VShell titles={{ recap: "PREVIOUSLY", twist: "THAT NIGHT" }} timeline={YT ? TLY : TL} name={YT ? "own7yt" : "own7"} shots={shots} colors={{ ELLA: "#F2B33D", DAD: "#F07A2A", YOU: "#7FE3DD" }} bg="#2A2F38"
     hud={(t) => <TopCounter t={t} label="WHAT I OWN" value={2400000000} moving={false} c="#6BFFA6" />} />
 );
 // shortcut: a module-level card, set by each export before it renders; fine while each render shows one composition
-export const Short: React.FC = () => { HOOK = ["HE TRIED TO STEAL MY $2.4B", "NOW HE NEEDS MY MONEY"]; return <Main />; };
-export const ShortFollow: React.FC = () => { HOOK = ["YOU VOTED: JAIL", "ELLA GETS A SAY"]; return <Main />; };
+export const Short: React.FC = () => { YT = false; HOOK = ["HE TRIED TO STEAL MY $2.4B", "NOW HE NEEDS MY MONEY"]; return <Main />; };
+export const ShortFollow: React.FC = () => { YT = false; HOOK = ["YOU VOTED: JAIL", "ELLA GETS A SAY"]; return <Main />; };
+export const ShortYT: React.FC = () => { YT = true; HOOK = ["HE TRIED TO STEAL MY $2.4B", "NOW HE NEEDS MY MONEY"]; return <Main />; };
