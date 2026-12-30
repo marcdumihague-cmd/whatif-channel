@@ -24,7 +24,7 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 | will1 | Your stepmom throws you out; at midnight the house is yours | Vera, stepmother | navy + gold print, full screen | ghost | checked, trial 12-30 |
 | jail1 | You did a year in jail for her brother's crash | Dean, her brother | black-and-white comic, orange | ghost | checked, trial 12-30 |
 | mop1 | The bully makes the school cleaner pick up his food; she's your mom, and nobody knows | Cole, rich bully | animated-film (HQ), warm school cafeteria | misterwhatif | voiced, drawn and checked in stills; renders after the long own video (night of 12-29) |
-| blind1 | Her boyfriend plants her blind grandpa's gold watch on you; the grandpa can see, he's faking it to catch a thief | Preston, her boyfriend | sepia print, only blue | ghost | in the making, trial 12-31 |
+| blind1 | Her boyfriend plants her blind grandpa's gold watch on you; the grandpa can see, he's faking it to catch a thief | Preston, her boyfriend | sepia print, only blue | ghost | checked, trial 12-31 |
 | dog1, scholar1 | see their packaging.md | | cut paper / soft | misterwhatif | on trial since 12-29, verdict 12-30 evening |
 
 ## Waiting (passed the trial, no channel free yet)
