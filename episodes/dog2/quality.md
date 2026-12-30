@@ -114,13 +114,13 @@ V10 | yes | Water, bucket, scratching at the door, handcuffs and the page change
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
-P01★ | yes | 0, 0.1, 0.5, 1.0, 1.5 s looked at: Cole shouting down from the jetty, boy and dog in the water; close-up of the two scared faces from 1.0 s.
+P01★ | yes | 0, 0.1, 0.5, 1.0, 1.5 s looked at: Cole shouting down from the jetty, boy and dog in the water; from 1.0 s his furious face large and whole.
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. (U) -->
 P02★ | yes | "Give me the dog," is there on frame 0. Title "I SAVED HER DOG / HE GOT $50,000" adds the injustice nobody has said yet.
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
 P03★ | yes | "I" is the one in the water holding the dog, "he" the one above him. The first frame can't be read the other way round.
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
-P04 | fixed | Before: one shot for 1.9 s. Now a cut to the close-up at 1.0 s on "or drown!".
+P04 | fixed | Before: one shot for 1.9 s. Now a cut at 1.0 s to Cole's face on "or drown!".
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
 P05★ | yes | Without sound: threat at the lake, poster $50,000, he takes the dog, pours a bucket, girl adores him, cheque, kiss, boy left in the water, 2 A.M., dog at the door, accused, cuffs, camera, clip, crying boy, A or B.
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
@@ -128,7 +128,7 @@ P06★ | yes | Busiest: 46.5 s with three people, two cards and a caption. One l
 <!-- The eye lands on the right thing first. The set is paler or darker than the person; no sign, door or pattern fights with the face. (U + H) -->
 P07★ | yes | Backgrounds are blurred and paler; the eye goes to the faces. At 35 s it goes to the dog's red collar and its camera.
 <!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, a parent looks a generation older than the child -->
-P08 | yes | YOU at 3.5 s, NORA, YOUR CRUSH at 8.7 s, TOBY, HER BROTHER at 35.2 s. Dad has grey hair and a moustache and hands out the cheque; he has no label.
+P08 | fixed | YOU at 3.5 s, NORA, YOUR CRUSH at 8.7 s, HER DAD at 13.3 s (added after Ghost's look, so Toby's "Dad" lands), TOBY, HER BROTHER at 35.2 s.
 <!-- A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds. -->
 P09 | yes | Jetty (0 s), her garden (8 s), the cabin at night (20 s), the camera's own film (37.5 s).
 <!-- Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U) -->
@@ -136,7 +136,7 @@ P10 | yes | Bucket tips on "pours", kiss mark on "kisses", scratches on "scratch
 <!-- Pointing hands, looks and props point at the thing the line is about. -->
 P11 | yes | Cole points out of the frame at Noah on "stole him"; Toby's hand is on the dog on "her little brother".
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
-P12★ | yes | Every half second looked at: two arms, whole hands, no cut heads except Cole's on purpose at 1.0-1.9 s, where his shouting mouth hangs over them.
+P12★ | fixed | Every half second looked at: two arms, whole hands, no cut heads. Cole's head was cut at the eyes at 1.0-1.9 s in the version Ghost saw; now whole.
 <!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
 P13★ | fixed | Cole blinked on "Because", now the blink is 0.2 s earlier. Nora cries with a closed mouth when others talk, Toby too. Cole's fear at 46.5 s turns into a grin on "go to jail".
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
@@ -176,7 +176,7 @@ P30 | yes | You see Noah in the water and Cole pouring the bucket; the jump itse
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | fixed | All 102 half seconds looked at twice. First round found: 1.0 s no cut, 10.5 s a strip of the lake across the garden, 27.0 s blink, 36.0 s label on the dog, 45.5 s Toby cut in half, 48 s handcuffs behind the caption.
+F01★ | fixed | All 102 half seconds looked at, three rounds. Found: 1.0 s no cut, then a cut-off head, 10.5 s a strip of the lake across the garden, 27.0 s blink, 36.0 s label on the dog, 45.5 s Toby cut in half, 48 s handcuffs behind the caption, 13 s dad without a label.
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
 F02★ | yes | Ink at 19.5 s, purple wipe 41.0 s, white flash 46.0 s: each under 0.4 s and nothing left over.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
@@ -192,7 +192,7 @@ F07 | yes | Last word ends at 50.16 s, film at 50.7 s, all still moving. It can 
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Laid next to dog1-trial.mp4 every 5 s: other drawing style, opening, sets, dog, cast and end. Audio md5 differs, all 19 lines are new recordings. dog1 itself was only a trial on Ghost.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | After the six fixes the whole film was rendered again and all 102 frames looked at again.
+F09 | yes | After Ghost's two fixes the whole film was rendered again, all 102 frames looked at and all 19 lines transcribed again.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -208,7 +208,7 @@ K08 | yes | Planned for 2026-12-31 between 12:00 and 14:00 UTC, after Ghost has 
 
 ## Stage 7
 <!-- First 3 seconds -->
-G01★ | 9 | Weakest at 0.5 s: he and the dog are small in the lower corner until the close-up at 1.0 s.
+G01★ | 9 | Weakest at 1.0-1.9 s: the scared boy and dog are out of the picture while he shouts; they are back at 2.9 s.
 <!-- Story: I want to know what happens next, all the way -->
 G02★ | 9 | Weakest at 13-16.8 s: dad's cheque takes 3.7 s and we already know he will pay.
 <!-- Villain and injustice: I'm angry -->
@@ -222,19 +222,19 @@ G06★ | 8 | Weakest at 33 s: a hand and handcuffs from the edge instead of a re
 <!-- Movement and rhythm: never boring -->
 G07★ | 8 | Weakest at 31-33 s: Nora stands still with her arms down.
 <!-- Voice, sound, mouths -->
-G08★ | 8 | Weakest: Toby's voice is new and no human has heard it yet.
+G08★ | 8 | Weakest: Toby's voice is a new designed child voice; the words are right but nobody has listened to it.
 <!-- Ending: I want to comment or see the next part -->
 G09★ | 9 | Weakest at 47.5 s: "go to jail" costs something, but the words don't say for how long.
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 8 | Weakest: the story is known from Ghost's trial; the lake, the clip and the brother's price are new.
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
-Z01★ | fixed | 1) 0-1.9 s one shot: close-up at 1.0 s added. 2) 45.5 s Toby cut in half in his own scene: camera re-framed. 3) 13-16.8 s cheque: kept, the money is the title's promise.
+Z01★ | fixed | 1) 0-1.9 s one shot: Cole's face on "or drown!". 2) 45.5 s Toby cut in half: re-framed. 3) 13-16.8 s cheque: kept, the money is the title's promise, and dad now has a label.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ | yes | The threat now lands on two scared faces, nothing covers the dog or cuts the brother, and the lake no longer shows through the garden.
+Z02★ | yes | The threat now has a whole furious face, nothing covers the dog or cuts the brother, dad is named, and the lake no longer shows through the garden.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
 Z03★ | yes | Yes: a real choice, a villain you want to see fall, a story that already held 6,494 people. What keeps it from a 10 is the officer who is only a hand.
 <!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
 Z05 | n/a | nothing new this time
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 | no | Asked with the hand-over on 2026-12-30; it is not posted before Ghost has answered.
-VERDICT: PASS 2026-12-30 18:50 UTC [9ff1446a907e785844fcfaa0855ee7f6]
+Z04 | yes | Ghost looked at every half second and mouth strips on 2026-12-30: yes to posting after two fixes (whole head at 1.0-1.9 s, label HER DAD). Both done.
+VERDICT: PASS 2026-12-30 19:01 UTC [c98acbdce16af1fbfe73f28a13bb0773]

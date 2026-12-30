@@ -38,7 +38,7 @@ const Swimmer: React.FC<{ t: number; x: number; y?: number; dog?: boolean } & Pa
 const GRAB = (g: number) => ({ lean: 26, crouch: 310, hip: 20, sh: 12, head: -8, feet: [-120, 150] as [number, number], R: { x: -150, y: 300, h: 20, s: "fist" as const }, L: { x: 292, y: 505 + g, h: 10, s: "fist" as const, z: 1 as const, u: 1.2, f: 1.2, fl: true, touch: "arm" as const } });
 const O1 = f("drown", 0.52);
 const Drown: React.FC<P> = ({ t, b }) => { const g = Math.sin(t * 7) * 8, cole = { who: "COLE" as const, t, x: 810, y: DECK + 10, pose: GRAB(g), emo: "furious" as const, face: -0.35, turn: -0.45, look: { x: -0.7, y: 0.6 }, ...D, ...say(t, "COLE") }; return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[0, C(545, 950, 1.06, -1), C(555, 950, 1.12, 0)], [O1, C(400, 1200, 1.55, 2), C(400, 1210, 1.75, 3)]], 1.4), [0.05, O1])}>
+  <Stage cam={FX.kick(t, cuts(t, b, [[0, C(545, 950, 1.06, -1), C(555, 950, 1.12, 0)], [O1, C(690, 620, 1.65, 3), C(680, 610, 1.9, 5)]], 1.4), [0.05, O1])}>
     <Lake t={t} inWater={<><Swimmer t={t} x={255} face={0.35} turn={0.45} look={{ x: 0.7, y: -0.6 }} /><TouchHand {...cole} /><Splash x={420} y={WL + 60} t={t} n={12} /></>}><Jetty /><Actor {...cole} /></Lake>
   </Stage>
   <FX.Grade mood="golden" o={0.3} />
@@ -80,6 +80,7 @@ const Money: React.FC<P> = ({ t, a, b }) => <>
       : <><Actor who="HALE" t={t} x={250} pose={[[0, "stand"], [M1 + 0.1, "cheer"]]} emo="happy" face={0.25} turn={0.3} {...D} {...say(t, "DAD")} /><Holding thing={<g transform="translate(780 1030) rotate(4) scale(0.8)"><Check /></g>} who="COLE" t={t} x={780} pose={HOLD} emo="smug" face={-0.2} turn={-0.2} {...D} /></>}</Lake>
   </Stage>
   <FX.Grade mood="golden" o={0.45} />
+  <FX.NameTag t={t} at={a + 0.15} until={M1 - 0.25} text="HER DAD" x={600} y={335} c="#4E8A5A" />
 </>;
 const K1 = f("kiss", 0.42);
 const Kiss: React.FC<P> = ({ t, a, b }) => t < K1 ? <>
