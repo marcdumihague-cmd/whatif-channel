@@ -56,11 +56,11 @@ const Hand: React.FC<P> = ({ t, a }) => { const c = w("hand", 2) - 0.05, near = 
     <clipPath id="pocket"><rect x={0} y={1042} width={1080} height={86} /></clipPath><g clipPath="url(#pocket)"><g transform={`translate(392 ${lerp(1008, 1090, k)})`}><path d="M0 -60V4" stroke={INK} strokeWidth={12} /><path d="M0 -60V4" stroke="#FFE08A" strokeWidth={6} /><Watch t={t} s={0.78} /></g></g><path d="M352 1128H446" {...K} strokeWidth={8} />
     <Pres t={t} x={760} face={-0.5} pose={PLANT} emo="smug" look={{ x: 0.5, y: 0 }} /></Shot><Label t={t} at={w("hand", 2) + 0.85} y={165} text="HER BOYFRIEND" /></>; };
 const Read: React.FC<P> = ({ t, a }) => { const c = w("read", 7) - 0.08, d = w("read", 10) - 0.05; return t >= d
-  ? <Shot t={t} a={d} at={[540, 800, 2.3]}><Nell t={t} x={540} face={-0.15} pose="handOnChest" emo="cry" tears {...say(t, "NELL")} /></Shot> : t < c
-  ? <><Shot t={t} a={a} at={[540, 850, 1.75]}><Nell t={t} x={540} face={-0.25} pose="handOnChest" emo="cry" tears {...say(t, "NELL")} /></Shot><Label t={t} at={a + 0.12} y={330} text="YOUR CRUSH" /></>
+  ? <Shot t={t} a={d} at={[540, 800, 2.3]}><Nell t={t} x={540} face={-0.15} pose="handOnChest" emo="worried" tears {...say(t, "NELL")} /></Shot> : t < c
+  ? <><Shot t={t} a={a} at={[540, 850, 1.75]}><Nell t={t} x={540} face={-0.25} pose="handOnChest" emo="worried" tears {...say(t, "NELL")} /></Shot><Label t={t} at={a + 0.12} y={330} text="YOUR CRUSH" /></>
   : <Shot t={t} a={c} at={[540, 860, 1.6]}><You t={t} x={540} face={0.2} pose="holdPhone" emo="shocked" look={{ x: 0, y: 0.7 }} holdR={<g transform="translate(0 -30)"><Watch t={t} s={1.1} /></g>} /></Shot>; };
 const Poor: React.FC<P> = ({ t, a }) => { const c = w("poor", 3) - 0.06; return t < c
-  ? <Shot t={t} a={a} at={[540, 850, 1.4]}><Nell t={t} x={760} face={-0.2} emo="cry" tears /><Pres t={t} x={400} face={0.35} pose="armAround" emo="smug" {...say(t, "PRESTON")} /></Shot>
+  ? <Shot t={t} a={a} at={[540, 850, 1.4]}><Nell t={t} x={760} face={-0.2} emo="worried" tears /><Pres t={t} x={400} face={0.35} pose="armAround" emo="smug" {...say(t, "PRESTON")} /></Shot>
   : <Shot t={t} a={c} at={[470, 790, 2.1]}><Pres t={t} x={470} face={0.2} pose="crossArms" emo="smug" {...say(t, "PRESTON")} /></Shot>; };
 const One: React.FC<P> = ({ t, a }) => { const c = w("walt", 7) - 0.1, d = w("walt", 8) - 0.05; return <>{t < d
   ? <Shot t={t} a={a} at={[540, 1180, 0.98]}><Walt t={t} x={540} emo="neutral" /></Shot>
@@ -72,7 +72,7 @@ const Alone: React.FC<P> = ({ t, a }) => { const c = w("alone", 3) - 0.05; retur
 // the door swings shut on the two of them
 const DoorP: React.FC<P> = ({ t, a }) => { const c = w("door", 3) - 0.08, k = clamp((t - a) / (w("door", 2) + 0.12 - a)) ** 2, v = 1 - k; return t < c
   ? <Look t={t}>{svg(<g {...K}><rect x={-100} y={-100} width={1300} height={2200} fill="#8A7460" stroke="none" />{many(9, (i) => <path key={i} d={`M${-40 + i * 145} -100V2100`} stroke="#7A6450" strokeWidth={10} />)}<rect x={210} y={300} width={660} height={1500} fill="#F4E8D0" /><rect x={260} y={350} width={560} height={1450} fill="#FFFDF4" />
-      <clipPath id="dr"><rect x={260} y={350} width={560} height={1450} /></clipPath><g clipPath="url(#dr)" stroke="none" strokeWidth={1} strokeLinejoin="miter" strokeLinecap="butt"><Pres t={t} x={640} y={1790} s={0.95} face={-0.2} emo="smug" /><Nell t={t} x={420} y={1790} s={0.95} face={0.1} emo="cry" tears /></g>
+      <clipPath id="dr"><rect x={260} y={350} width={560} height={1450} /></clipPath><g clipPath="url(#dr)" stroke="none" strokeWidth={1} strokeLinejoin="miter" strokeLinecap="butt"><Pres t={t} x={640} y={1790} s={0.95} face={-0.2} emo="smug" /><Nell t={t} x={420} y={1790} s={0.95} face={0.1} emo="worried" tears /></g>
       <path d={`M260 350L${lerp(100, 820, k)} ${350 - 70 * v}V${1800 + 90 * v}L260 1800Z`} fill="#6A4C36" /><path d={`M${lerp(230, 340, k)} ${430 - 20 * v}L${lerp(130, 740, k)} ${430 - 55 * v}V${1000 - 10 * v}L${lerp(230, 340, k)} 1000ZM${lerp(230, 340, k)} 1090L${lerp(130, 740, k)} ${1090 + 10 * v}V${1710 + 60 * v}L${lerp(230, 340, k)} 1710Z`} fill="#7E5C42" strokeWidth={5} /><circle cx={lerp(125, 780, k)} cy={1060} r={24} fill="#FFD45E" /></g>)}</Look>
   : <Shot t={t} a={c} at={[540, 1060, 2.3]}><Walt t={t} x={540} emo={[[0, "neutral"], [w("door", 5), "smug"]]} glasses={100 * ease(t, w("door", 5) - 0.1, e("door") + 0.1)} /></Shot>; };
 // he looks at you, and the picture gets its colour back while the camera pulls away
@@ -95,11 +95,11 @@ const Cops: React.FC<P> = ({ t, a }) => { const c = w("cops", 3) - 0.05; return 
 const CUFFED = { ...POSES.stand, R: { x: -46, y: 300, h: 40, s: "fist" as const, u: 0.86, f: 0.9 }, L: { x: 46, y: 300, h: -40, s: "fist" as const, u: 0.86, f: 0.9 } };
 const Cuffs = <g transform="translate(540 1135)" fill="none" stroke={INK}>{[-1, 1].map((k) => <g key={k}><circle cx={k * 58} r={42} strokeWidth={26} /><circle cx={k * 58} r={42} strokeWidth={13} stroke="#F4EFE6" /></g>)}<path d="M-18 0H18" strokeWidth={14} /></g>;
 const Vote: React.FC<P> = ({ t, a }) => { const b = w("vote", 12); return <>
-  <Panel t={t} at={a} x={34} y={330} w={490} h={850} r={-1} from={[-1, 0]} color><Shot t={t} a={a} at={[540, 730, 1.4]}><Walt t={t} x={540} emo="determined" glasses={100} /></Shot></Panel>
-  <Panel t={t} at={a} x={556} y={330} w={490} h={850} r={1} from={[1, 0]} color><Shot t={t} a={a} at={[540, 500, 1.4]} police><You t={t} x={540} pose="stand" emo={[[0, "worried"], [b, "determined"]]} /></Shot></Panel>
-  <Panel t={t} at={a} x={34} y={1210} w={1012} h={530} r={-0.6} from={[0, 1]} color><Shot t={t} a={a} at={[540, 830, 0.88]} police><Nell t={t} x={210} face={0.3} emo="cry" tears /><Pres t={t} x={880} face={-0.25} emo={[[0, "smug"], [b, "worried"]]} /><You t={t} x={540} pose={CUFFED} emo="scared" />{Cuffs}</Shot></Panel>
+  <Panel t={t} at={a} x={34} y={330} w={490} h={700} r={-1} from={[-1, 0]} color><Shot t={t} a={a} at={[540, 730, 1.4]}><Walt t={t} x={540} emo="determined" glasses={100} /></Shot></Panel>
+  <Panel t={t} at={a} x={556} y={330} w={490} h={700} r={1} from={[1, 0]} color><Shot t={t} a={a} at={[540, 500, 1.4]} police><You t={t} x={540} pose="stand" emo={[[0, "worried"], [b, "determined"]]} /></Shot></Panel>
+  <Panel t={t} at={a} x={34} y={1060} w={1012} h={680} r={-0.6} from={[0, 1]} color><Shot t={t} a={a} at={[540, 868, 0.86]} police><Nell t={t} x={210} face={0.3} emo="worried" tears /><Pres t={t} x={880} face={-0.25} emo={[[0, "smug"], [b, "worried"]]} /><You t={t} x={540} pose={CUFFED} emo="scared" />{Cuffs}</Shot></Panel>
   <FX.VoteCards t={t} at={s("vote") + 0.1} a={["TELL THEM", "lose $3,000,000"]} b={["HANDCUFFS", "catch the thief"]} />
-  <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 2" /></AbsoluteFill></>; };
+  <AbsoluteFill style={{ top: -318 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 2" /></AbsoluteFill></>; };
 
-export const Film = film({ ep: "blind1", L, duration, accent: "#FFC23C", title: ["FRAMED FOR ROBBING", "A BLIND MAN"], titleUntil: e("thief") - 0.45, hit: [w("cops", 1)], part: [pre("read"), pre("poor")],
+export const Film = film({ ep: "blind1", L, duration, accent: "#FFC23C", title: ["FRAMED FOR ROBBING", "A BLIND MAN"], titleUntil: e("thief"), hit: [w("cops", 1)], part: [pre("read"), pre("poor")],
   pages: [[0, Hook], [pre("hand"), Hand], [pre("read"), Read], [pre("poor"), Poor], [pre("walt"), One], [pre("alone"), Alone], [pre("door"), DoorP], [pre("blue"), Blue], [pre("see"), See], [pre("money"), Money], [pre("cops"), Cops], [pre("vote"), Vote]] });
