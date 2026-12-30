@@ -12,7 +12,7 @@ Ready by the morning of 2026-12-30. Post nothing. No vidIQ credits. Quality befo
    - [x] (whole final file viewed, 01:20 UTC) render (`scripts/render.sh ownfull OwnFull`), view the whole file, eyes check.
 2. [x] THUMBNAIL: read `research/thumbnails-2026-12-27.md`, look at current winners, 3 different ones, check at 320x180, recommend one.
 3. [x] Title, description, chapters, tags: `episodes/ownfull/packaging.md`. File to the user; one message to Ghost.
-4. [ ] (mop1 done, on `media` 01:25 UTC; second one next) TRIALS: one or two new series Part 1s (different story and look) -> `scripts/to-ghost.sh`, message Ghost.
+4. [x] (mop1 and paint1 done, both on `media`) TRIALS: one or two new series Part 1s (different story and look) -> `scripts/to-ghost.sh`, message Ghost.
 5. Meanwhile: fire1 reply rounds 22:07, 23:05 UTC and 12-30 11:00 UTC (some only); 24 h verdict 12-30 18:08 UTC.
 When all is done: delete the hourly task (trig_011iWCrUb2sbeVWjWku1GhpS).
 
