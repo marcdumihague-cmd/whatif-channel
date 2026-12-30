@@ -1,5 +1,8 @@
 # Hand-over to session 3: misterwhatif
 
+**Written 2026-12-04/05, partly history (checked 2026-12-30).** The $100 series is finished, session 3 makes series only, its trials run on Ghost until 200 followers, and no TikTok hand-overs. The current jobs are in
+`CLAUDE.md` ("Several sessions at once") and every video passes `youtube/quality-check.md`.
+
 Written by session 1 on 2026-12-04. Session 3: read this first. Everything is in this repo. Rendered videos
 (`video/out/*.mp4`) and voice recordings are not in git: re-render from the code if you need a file.
 

@@ -1,4 +1,6 @@
-# Playbook: the checklist every Short and series part must pass
+# Playbook: what works, with the numbers behind it
+
+**The checklist to go through for every video is `youtube/quality-check.md` (user, 2026-12-30). This file holds the reasons and numbers behind it; read it before writing. Where the two differ, the newer line wins and the older one gets fixed the same hour (`youtube/keep-updated.md`).**
 
 Distilled from `youtube/lessons.md` (400+ lines) on 2026-12-04, at the user's request ("apply everything you have
 learned; keep learning after every video"). Read this before writing any script; tick every box before rendering.
@@ -46,8 +48,8 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
       number; a money number beat a views number 3.4x (2026-12-08) With two dollar cards, "I + what I did + $" ("I SUED MY BULLY FOR
       $1,000,000") beat the event/crowd card ("$1,000,000 COURT CASE / THE WHOLE SCHOOL CAME") 5.3x (2026-12-09).
 - [ ] Twist flips what the viewer believed AND raises the stakes; no boring twist.
-- [ ] Ending: Part 1 = "the top comment decides" (no options); Part 2+ = two tempting, risky options, "Vote in the
-      comments", and "You guys voted for ___" early; standalone = A/B one-word question.
+- [ ] Ending: EVERY series part, Part 1 included, ends on two tempting, risky options (heart1, kidney1: 1,100+ comments; the user, 2026-12-27: "the two
+      options at the end are very good, learn from them"); from Part 2 on "You voted ___" early. YouTube cuts: no vote words at all.
 - [ ] The two options rule each other out (misterwhatif 2026-12-28): if a viewer can answer "both", rewrite one (app1: "sue him and then build a better one" got 12 likes, the options 3 and 2).
 - [ ] Vote options keep the series going (user 2026-12-05): neither option may end the story early; each one opens
       a new problem or raises the stakes; for each, write down the next 2-3 parts. Only the last 1-2 parts may end it.
@@ -55,7 +57,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
       ends. ~5 s of voice, 20 words max. Details go on the on-screen vote boxes, not in the voice line. GHOST Part 2's
       12 s ending ("...in front of 5 million people. Mom too... Tonight.") was too long: that's where people click off.
 - [ ] Series Part N stands alone: stake first, then a ~4-line catch-up over action (Part 2 v1 lost new viewers).
-- [ ] Length: Shorts 45-65 s; series parts 50-75 s (82M "Seed" series parts are 42-49 s).
+- [ ] Length: Shorts 45-65 s; series parts 42-60 s (82M "Seed" parts are 42-49 s, kidney1 42.6 s; user, 2026-12-22: 45 to 60 seconds).
 - [ ] Never "That's real"; name the source. Numbers the ear must catch get a spelled-out `say`.
 - [ ] Don't end a line on a weak short word; emotional lines get a `say` with "!" / CAPS.
 - [ ] No `act` on recurring characters. 3-6 `hit` lines in a Short.
@@ -74,7 +76,8 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 
 ## C. Picture
 - [ ] Frame 1 = the payoff image already happening + a 3-5 word text hook on a solid box (+ PART badge); no setup.
-      The crush is on screen in frame 1 and SHE says line 1 to "you" (offer, threat or dare). lockedin 2026-12-05/07:
+      Whoever says line 1 is in the frame, big, mouth open: the villain insulting you (kidney1, 454K; own1, 638K) or the crush. Older numbers for
+      "the crush says line 1" (small samples, replaced as the default 2026-12-27): lockedin 2026-12-05/07:
       crush-first openings fake 1,553 and mall1 1,364 views; a stranger (choice 184), you on the floor (cringe 298) or
       you alone with a phone (balance ~190) all died at ~200. NOT the whole cause: `away` (crush-first, 2026-12-07 20:05
       UTC) also stopped at 198 views / 138 reach with a higher like rate (2.2%) and watch share (50%) than fake. Keep the
@@ -96,7 +99,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Background people move and change expression; nobody frozen with an open mouth.
 - [ ] Big words only for the hook, money and stakes; never over a face (top ~420 or a free area).
 - [ ] No end card and no spoken outro question after the payoff (laugh: -25 points on YouTube at the outro line): the vote rides the last story shot; a small "+ Follow" pill near the vote (never over captions).
-- [ ] Title cards at scene changes; hype kit (swoosh, riser, hit).
+- [ ] Hype kit sounds (swoosh, riser, hit), soft. Title cards at scene changes only in 16:9 videos; in vertical films the page or shot change does that job (user, 2026-12-27/28: "a lot going on", fewer splash texts).
 
 ## D. Sound
 - [ ] Upbeat 116 bpm bed; soft low effects only; `hf-check` under -40 dB; earshot foley low-passed.
@@ -114,18 +117,17 @@ Quality gate, every video, before ANY post (trial or main):
       beat every ~3 s, two escalations in the last 20 s, short ending. Worse on any point = rewrite before voicing.
 - [ ] Cut every line that doesn't move the story (read each line and ask "would anyone notice if it was gone?").
 - [ ] A series keeps its premise: the title's promise must still be what the part is about.
-- [ ] Stills of EVERY second of the final render (not ~20 frames): every character fully in frame, nothing overlapping,
+- [ ] Frames of EVERY HALF SECOND of the final render (a still every 4 s missed 10 mistakes, 2026-12-30): every character fully in frame, nothing overlapping,
       every shot obvious with the sound off, motion in every shot. Fix and re-render the changed part.
 - [ ] Re-read the whole video once more as a viewer before posting: would I watch to the end? If not, fix it.
 - [ ] Pretty different from everything already posted on this account, trials included: no shared scenes, voice recordings or script (heart2c was blocked as "already posted", 2026-12-27)
 - [ ] Never upload a file that is already live as a trial as the follower post (likely unoriginal-content hit): graduate
       the trial in the app ("Share to profile", the user) or post a new cut.
-- [ ] Trial reels (any account that can post them): render THREE files, 2 trials + 1 follower cut that differs from both
-      (its own frame-1 card and end card). Claude posts the follower cut itself at the slot; never make the daily post
-      wait on the user's "Share to profile" tap (the API can't do it). GHOST Part 5 missed its slot that way (2026-12-09).
+- [ ] Trials: each a DIFFERENT video, or a version with several big changes at once (user, 2026-12-19/27; replaces "2 trials + 1 follower cut" of the same video). The profile
+      post is always its own new cut. The daily post never waits on a tap from the user.
 - [ ] Contact sheet every ~2.5 s; ask "where / who / what" for every tile; fix and re-check changed seconds.
 - [ ] Render one at a time (a render + the voice chain together is slow); free disk first.
-- [ ] Packaging with research: title scored (title.py), 5 researched hashtags, caption linted (ig-caption), follow
+- [ ] Packaging with research: title scored (title.py), exactly 3 hashtags (user, 2026-12-12), caption linted (ig-caption), follow
       line in the caption, pinned A/B comments, cover frame = crush + money/stake.
 
 - [ ] **eyes check (all channels, 2026-12-17, `research/eyes-study-own1-2026-12-17.md`):** `eyes index video/out/<name>.mp4`,
@@ -176,9 +178,8 @@ tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach l
 7. (user, 2026-12-05) After every insights check: push only what's NEW (grep lessons/playbook/research first);
    a repeat finding gets at most a one-line "confirmed again" with its numbers, never a re-written lesson.
 6. (from GHOST Part 1, 60K views + 859 follows on a new account, `research/ghost1-why-it-worked-2026-12-05.md`)
-   Series Part 1 ends "The most liked comment decides what happens next", on a dilemma with an obvious 3-word
-   answer; give the viewer a secret by second 5; line 1 is an insult or threat; two escalations in the last 20 s;
-   post 18:30-20:00 UTC; judge a reel at 12-24 h, not 1 h.
+   End on a dilemma with an obvious 3-word answer; give the viewer a secret by second 5; line 1 is an insult or threat; two escalations
+   in the last 20 s; judge a reel at 12-24 h, not 1 h.
 8. (2026-12-17, `research/eyes-study-own1-2026-12-17.md`) **Judge a trial by likes/reach at 2-3 h, not watch %.** Every
    trial kept 55-69% watch, hit or flop; likes/reach separated them: own1 6.5%, GHOST's best parts 3.6-5.3%, stalled
    parts 2.2-3.3%. 5%+ = it's working, continue it. Under 3.5% = the premise isn't landing with strangers: make a new

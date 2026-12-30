@@ -12,6 +12,7 @@ cd "$(dirname "$0")/.."
 src=$1; name=$2; caption=$3
 IG=${IG_ID:-17841432027796042}; LOG=${LOG:-youtube/instagram-posts.md}; API=https://graph.facebook.com/v23.0
 [ -f "$src" ] || { echo "no such video: $src"; exit 1; }
+python3 scripts/quality-check.py gate "${name%-trial}" "$src"  # user rule 2026-12-30: nothing is posted without a passed youtube/quality-check.md
 tmp=$(mktemp -d); wt=$tmp/wt
 ffmpeg -v error -y -i "$src" -c:v libx264 -preset slow -crf 26 -pix_fmt yuv420p -r 30 -c:a aac -b:a 128k -ar 44100 -movflags +faststart "$tmp/$name.mp4"
 git fetch -q origin media

@@ -19,6 +19,8 @@ Reference for the animation code: `kit-reference.md` in this folder. Worked exam
 
 ## 0. Rules that never bend
 
+0. **Every video passes `youtube/quality-check.md`, stage by stage** (`scripts/quality-check.py new <name> long`), before anybody gets the file.
+
 1. **Never upload anything.** The user publishes. Deliver files and text only.
 2. **Never get around YouTube's bot check**, never use the user's cookies or login. A 403 or "confirm
    you're not a bot" means stop that search.
@@ -277,7 +279,7 @@ says in one line that the full video is on the channel. (The old "cold open + pr
    contact sheet, render `npx remotion render src/index.ts <Comp> out/<name>-short.mp4 --concurrency 4`.
 6. Packaging (`episodes/<name>/packaging.md`): a Shorts title scored with `title.py` that matches how the format
    is searched, a description with the hook and the fact source, tags, a TikTok caption and an Instagram caption
-   (hook + question + 4-5 hashtags). Set the episode as the Short's "Related video".
+   (hook + question + exactly 3 hashtags). Set the episode as the Short's "Related video".
 
 ## 11. Finish
 

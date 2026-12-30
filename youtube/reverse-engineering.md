@@ -153,6 +153,9 @@ Then plan the test: one new thing per video, and say before posting which number
 4. Tell the user in a few lines: what was learned, what we'll change, in which video they'll see it. Not the whole study.
 5. After the test video has 24 h of numbers, go back to the study and write next to the test: worked, didn't, or not clear yet, with the number of people. **A study nobody goes back to was a waste.**
 
+**Always, in the same hour:** put what we learned into `youtube/quality-check.md` as a question (H = hint), and go through `youtube/keep-updated.md` (user, 2026-12-30: "I want this checklist to be edited every time a
+video is analyzed").
+
 ## 10. Make this manual better (every study, every chat)
 Right after the study, before you tell the user, ask yourself:
 1. What did I look at that no question here told me to? **Add that question** to its kind (6A-6D), in one line.

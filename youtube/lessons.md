@@ -4,6 +4,7 @@ Every lesson learned while making the channel, from the user's feedback and from
 **Read this before starting any work. Add to it the same day something is learned**, however
 small: one line, the date, and where it came from (user = the user said so; us = we found out).
 Rules the user gave are not up for debate; lessons we found ourselves can be revised with evidence.
+This is a diary: an older line can be out of date. The newest line wins, and what counts today is in `youtube/quality-check.md` (see `youtube/keep-updated.md`).
 
 ## Writing
 
@@ -377,14 +378,14 @@ Rules the user gave are not up for debate; lessons we found ourselves can be rev
 - Don't: put people of the far layer (a balcony) in a close-up: parallax pushes them out of frame. For the close-up, draw them on the subject plane behind a railing; show the far-layer version only in the wide shot.
 - Do: give a BigWord an end (`t < S(next)`): it has no `until` and otherwise stays on for the whole shot.
 - Whisper writes "3 percent" as "3%": that WARNING is a spelling difference, not a voice slip.
-- Do (user 2026-12-04): a series' Part 1 ends with NO options, just "The top comment decides what we do next" (an open question gets more and freer comments); A/B options start from Part 2.
+- (REPLACED 2026-12-27: every part ends on two options) Do (user 2026-12-04): a series' Part 1 ends with NO options, just "The top comment decides what we do next" (an open question gets more and freer comments); A/B options start from Part 2.
 - Don't: put emoji in on-screen text: the render browser has no emoji font.
 
 ## 2026-12-04
 - Don't (user: "those are not good"): pick hashtags by feel. Count the hashtags on the most-viewed videos in the niche this month, weighted by views, and use the top 3-5 (`research/hashtags-crush-stories-2026-12-04.md`). Max 5 on Instagram (reported cap since Dec 2025).
 - Do (user 2026-12-04): ask for the follow without drawing attention away: no spoken line; a faint handle under the HUD all video, a small Instagram-blue "+ Follow for Part 2" button that pops in ~1 s after the end box, and one caption line "Follow so you don't miss Part 2".
 - Do: when a vote asks for something the teen cast can't legally do (a casino), keep the vote but move it into the story's world (Max's own roulette table at his party): the vote is honoured, nothing illegal is shown as normal, and the doubter runs the game (a natural rigged-table twist).
-- Do (user 2026-12-04): research the NUMBER of hashtags too, not only which. Result (`research/hashtag-count-2026-12-04.md`): Instagram 5, TikTok 5, YouTube Shorts 3-4 (first 3 show above the title); more never helped in our 183-video sample; no #fyp.
+- (REPLACED 2026-12-12: exactly 3 hashtags) Do (user 2026-12-04): research the NUMBER of hashtags too, not only which. Result (`research/hashtag-count-2026-12-04.md`): Instagram 5, TikTok 5, YouTube Shorts 3-4 (first 3 show above the title); more never helped in our 183-video sample; no #fyp.
 - Meta tokens from the Unified-login "Generate access tokens" rows are per Instagram account (one row = one account); Graph API Explorer tokens can't reach Instagram accounts without a linked Facebook Page. Another account's public numbers come free through business_discovery. curl needs -g for {...} field queries.
 - 2026-12-04: Third-party skills get a read-only review before install (clone to scratchpad, read every file, run nothing). Rejected wheelry/deep-skill-finder: it sends task descriptions and a persistent client id to deepskill.market, self-updates from GitHub, installs remote skills, uploads usage reports/attachments, and its SKILL.md pressures the agent (mandatory first-run hook, "must be the last output", "don't say cron", weekly scheduled task). We already have SearchSkills/SearchPlugins.
 - 2026-12-04: Sound tool review (read-only). earshot (Leonxlnx, MIT): safe; offline, code-rendered foley from public-domain recordings, optional Hugging Face models, Gemini upload only with explicit consent; worth a trial once disk is freed (base install ~350 MB). sfxwright (m4bwav, MIT): safe, stdlib-only, only talks to a local ComfyUI; useful for its click/seam/av-sync checks. openverse-api: archived server code, nothing to install; api.openverse.org is blocked by our network, and Freesound sounds carry per-file licences (CC0 ok, BY needs credit, NC not allowed on a monetized channel).

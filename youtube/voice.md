@@ -6,6 +6,9 @@ The channel's narrator voice. Read by every yt-* skill in this repo. Template:
 Reference: a ~10 min "what if you were reborn with all your memories" story video the user picked
 as the model. Only the patterns below are taken from it. Never reuse its lines, characters or plot.
 
+**What still counts (checked 2026-12-30).** Everything below is for the long 16:9 narrator videos. In vertical series parts (all 3 channels) these differ: people talk to each other and the narrator only bridges; no time
+stamp as the first words; ~45-60 seconds; the end is two choices plus "Follow for Part N" (Instagram) or "Which one would you pick?" (YouTube/TikTok). The user's rules count for both.
+
 ## Who I am talking to
 
 One person who loves a "what would actually happen?" story and will stay for ten minutes if it

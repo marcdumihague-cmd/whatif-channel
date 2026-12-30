@@ -13,6 +13,11 @@ Read this file, `youtube/episodes.md`, `youtube/lessons.md` and `youtube/playboo
 memory: update `youtube/episodes.md` whenever an episode changes status, and update this file when
 a decision about the channel changes.
 
+**QUALITY CHECK (user rule, 2026-12-30, every chat, every video):** no video goes anywhere (trial, profile, YouTube, TikTok, the user) before it passed `youtube/quality-check.md`: 100+ questions in 7 stages,
+each answered with proof, in `episodes/<name>/quality.md` (`scripts/quality-check.py new|check`). Stages 1-2 come before the voice, stage 4 before the render. `scripts/ig-post.sh` refuses a file without a PASS.
+**KEEP EVERYTHING UP TO DATE (user rule, 2026-12-30):** `youtube/keep-updated.md` lists every document that has to change when we learn something, and which one for which kind of news. Go through it after every
+studied video, every result and every message with a new rule. A new rule REPLACES the old one everywhere, the same hour: no old rule may stay written down as if it still counted.
+
 **Log every lesson (user's standing rule):** every do and every don't, from the user's feedback or
 from our own mistakes, however small, goes into `youtube/lessons.md` the same day, then gets committed
 and pushed.
@@ -91,7 +96,7 @@ Rejected: Kokoro (flat, user found it not entertaining), Chatterbox (word slips)
 was rejected (401); untested. Comparison scripts: `tts/compare/`.
 
 **First line (user rule, 2026-12-28):** the most important line of any video: never hard to hear, always the loudest (`tts/mix.py` enforces it), and never scene-setting like "This morning...".
-Every video: the first 2 seconds carry the stake (striking moving image + the stake as the first sentence); a second open loop runs through the main payoff and closes with a twist in the last 20 seconds; no recap in the last third (user feedback 2026-11-16, `youtube/viral-notes.md`); ends on a "what would you do?" question; no promise line ("in the next 30 days you'll...") and the fewest possible words on context and rules: as much action as possible, Shorts most of all (user rule 2026-12-02); no gag repeated more than 2-3 times; less explaining, more action; wish-fulfilment situations; money, girls, views or survival in it, ideally as the premise; most videos show "you" exploiting the situation to make large amounts of money, even when the premise isn't about money (user rules, `youtube/voice.md`). Scripts weave in things the average viewer has seen on YouTube (money-making videos, famous creators); graphics keep episode 5's detail level with one premise motif (user rules, see `youtube/voice.md` and `youtube/motion.md`). Characters never stand blinking while the narrator talks: every line plays over visible action, and the graphics themselves must entertain (user rule 2026-12-03, `youtube/motion.md`). Every shot must be impossible to misunderstand (defining objects, establishing views, labels; see `youtube/motion.md`). Sound effects: soft and low only, never high-pitched (user rule, see `youtube/motion.md`). **Hype kit (user tip 2026-12-02, every video and Short):** title cards at scene changes (`titles` prop on `Shell`/`VShell`) and three soft synthesised effects from `tts/mix.py`: an airy swoosh on every scene change, a metallic riser building into each dramatic line and an impact hit on it (mark the line `"hit": true` in `script.json`; 3-6 per Short, one every ~40-60 s in a long video). Facts: never say "That's real"; name the study instead (see `youtube/voice.md`).
+Every video: the first 2 seconds carry the stake (striking moving image + the stake as the first sentence); a second open loop runs through the main payoff and closes with a twist in the last 20 seconds; no recap in the last third (user feedback 2026-11-16, `youtube/viral-notes.md`); ends on a "what would you do?" question; no promise line ("in the next 30 days you'll...") and the fewest possible words on context and rules: as much action as possible, Shorts most of all (user rule 2026-12-02); no gag repeated more than 2-3 times; less explaining, more action; wish-fulfilment situations; money, girls, views or survival in it, ideally as the premise; most videos show "you" exploiting the situation to make large amounts of money, even when the premise isn't about money (user rules, `youtube/voice.md`). Scripts weave in things the average viewer has seen on YouTube (money-making videos, famous creators); graphics keep episode 5's detail level with one premise motif (user rules, see `youtube/voice.md` and `youtube/motion.md`). Characters never stand blinking while the narrator talks: every line plays over visible action, and the graphics themselves must entertain (user rule 2026-12-03, `youtube/motion.md`). Every shot must be impossible to misunderstand (defining objects, establishing views, labels; see `youtube/motion.md`). Sound effects: soft and low only, never high-pitched (user rule, see `youtube/motion.md`). **Hype kit (user tip 2026-12-02, every video and Short):** title cards at scene changes in 16:9 videos (`titles` prop on `Shell`; vertical films use the page change instead) and three soft synthesised effects from `tts/mix.py`: an airy swoosh on every scene change, a metallic riser building into each dramatic line and an impact hit on it (mark the line `"hit": true` in `script.json`; 3-6 per Short, one every ~40-60 s in a long video). Facts: never say "That's real"; name the study instead (see `youtube/voice.md`).
 
 Music: an upbeat 116 bpm bed generated by `tts/mix.py` (`beat()`, since 2026-12-03; the old slow pad made videos sleepy).
 
@@ -121,13 +126,8 @@ channels get it. First read `youtube/lessons.md`, `youtube/playbook.md` and `res
 a new finding, a number that confirms or breaks an existing rule (then update that rule, don't add a duplicate).
 Nothing new? Log just the stats row.
 
-**The GHOST series (2026-12-04):** "My Crush Doesn't Know I'm Her Favorite YouTuber (Part N)", vertical, on the
-user's new third account, run by session 2. Bible and vote log: `youtube/ghost-series.md`; hand-over: `youtube/handoff-session2.md`.
-
-**The $100 series (user request, 2026-12-02, next after the soulmate Short):** vertical Shorts. One main character
-starts with $100 to prove someone wrong by making money, with a crush involved. Part 1 ends: "the most liked comment
-decides what I do next"; from Part 2 on, every part ends on 2 options voted on in the comments (two pinned option
-comments, most likes wins). Plan and vote log: `youtube/crush-series.md`.
+**Finished series:** GHOST ("My Crush Doesn't Know I'm Her Favorite YouTuber", 11 parts, `youtube/ghost-series.md`), the $100 series (`youtube/crush-series.md`) and the own series (8 parts). Running on Ghost: the
+kidney series ("I Secretly Gave My Crush's Dad My Kidney"). How to read votes: every A and B comment counts, one per person.
 **Vote options keep the series going (user rule, 2026-12-05):** every option at the end of a series part must lead to more parts. No option may let the story wrap up early (win the bet, expose the villain, confess and get the girl) before the planned end. Each choice opens a new problem, raises the stakes or brings in a new obstacle. Only the last 1-2 parts of a series may offer options that end it. Check both options before writing them: "if this wins, what are the next 2-3 parts?" If one has no answer, change it.
 
 Nothing is ever uploaded by Claude, with ONE exception (user OK, 2026-12-03): Claude may post Reels (Trial Reels once the account has enough followers;
@@ -140,24 +140,15 @@ misterwhatif (duplicates count as unoriginal content).
 new third account**, so they can post Trial Reels. Every packaging and posting choice serves follows: a follow
 nudge in every video and caption, series parts that make people want the next one, and a steady posting rhythm.
 
-**lockedin DEADLINE (user, 2026-12-16): one lockedin Reel over 100,000 views by 2026-12-26, or the user deletes the
-channel.** Quality has gone down and recent Reels did badly. Do NOT use vidIQ credits (user, 2026-12-16). Plan and daily
-log: `research/100k-plan-2026-12-16.md`.
+**No vidIQ credits (user, 2026-12-16).**
 **lockedin rebrand (user, 2026-12-27):** new videos use the HQ animated-film style with the account's own cast (Milo, Nora, Tanner), and the
 account gets a new name and picture not tied to the mall series: "Nobody Knows" (`youtube/nobodyknows-profile.md`; the user sets it in the
 app). The 2026-12-26 deadline above passed without a 100K Reel; the user chose to go on with the new style.
 **lockedin makes SERIES now, no more standalones (user, 2026-12-29):** "I am changing the lockedin account from standalone videos to series." This
 replaces every "standalone only" line about lockedin in this file. One video at a time and quality first still count; a Part 1 that doesn't work is
 dropped, and series rules apply (2 vote options that rule each other out, parts in order).
-**lockedin: ONE video at a time, quality first (user, 2026-12-20, replaces the daily Part 1s):** "stop producing so
-many videos and focus a lot on one video... start changing stuff until something works." Three Part 1s in a row stalled
-at 145-396 views (rich1, rent1, fake1). Each new lockedin video gets several days of work and visible changes in quality,
-and differs from the last in what we're testing. **Standalones never end on 2 options or "the comments decide"** (user,
-2026-12-20): end on the payoff and one short "What would you do?"; a long vote ending gives viewers time to swipe away.
-**lockedin may post series Part 1s again (user, 2026-12-16, replaces "standalones only"):** "post new Part 1's until one
-works and then keep going with that one, stop making the series that don't work." Each new premise gets a Part 1
-built on GHOST Part 1's engine (`research/ghost1-why-it-worked-2026-12-05.md`); the first one that breaks out gets Part 2,
-3...; a Part 1 that doesn't work is dropped, never continued.
+**lockedin: ONE video at a time, quality first (user, 2026-12-20):** several days of work and visible changes in quality per video, each testing something new. A Part 1 that
+works gets Part 2, 3...; one that doesn't is dropped, never continued (user, 2026-12-16).
 
 **Money goal (set in stone, user 2026-12-04):** Instagram pays nothing per view, so the money engine is the YouTube
 Partner Program on ONE YouTube channel: every vertical part also goes up there as a Short, and once a series is finished (user, 2026-12-26: never a partial "Parts 1-4" video) a
@@ -249,14 +240,9 @@ Shorts + $100 series / the GHOST series / lockedin.animatedstories). Rules:
   followers at that day's time slot, post the 2 option comments, read insights, log, push. This replaces the "wait
   until the previous Reel is flat, otherwise ask" rule for these two accounts. Each session keeps its own daily
   scheduled task so the cycle runs even when the user is away. YouTube/TikTok uploads stay with the user (give them the
-  file + packaging every day). **For the week 2026-12-08 to 2026-12-15 the main posts rotate through set time slots to
-  find the best posting time:** plan, slots and log in `research/posting-times-2026-12.md`; on 2026-12-15 write the
-  result into `youtube/playbook.md`.
-- **GHOST account: new Part 1s until one works (user, 2026-12-16):** the user gave 10 days (to 2026-12-26) to get ONE video over 100,000 views or the channel is deleted. The GHOST series ("My Crush Doesn't Know I'm Her Favorite YouTuber") is stopped after Part 11. Session 2 posts brand-new Part 1s (fresh stories a stranger understands cold, 1-2 days of work each) until one works (~20,000 views in 24 h, >=50% watch), then continues only that series; series that don't work are dropped. Log: `youtube/ghost-series.md` "New starts".
-- **misterwhatif12 daily posting PAUSED (user, 2026-12-15):** the user is posting something from another chat; session 3 makes and posts no new $100 parts until the user says so (daily scheduled task disabled).
-  **Lifted for new series (user, 2026-12-20):** the $100 series is over; session 3 may start a new series on misterwhatif12
-  whenever one stalls or doesn't work, judge it, drop it if it fails and try another: "keep making changes until something
-  works, and keep learning from it." First: "I Can See Everyone's Bank Balance" (`episodes/bank1/`).
+  file + packaging every day).
+- **New series (user, 2026-12-16/20, every channel):** when a series stalls or a Part 1 fails, drop it and take the next Part 1 from `youtube/part1-waiting-list.md`; continue only what works
+  (about 20,000 views in 24 h and 5%+ likes on a trial). "Keep making changes until something works, and keep learning from it."
 - **misterwhatif's trial reels go up on Ghost (user, 2026-12-28), until misterwhatif12 has enough followers for Trial Reels (200); then this rule
   ends:** session 3 sends its finished videos to session 2 (`media` branch + caption). Session 2 decides which ones to post as trials on Ghost, posts
   them, sends the numbers back at ~3 h and 24 h, and tells session 3 what to post and what not to post on misterwhatif12. Session 3 tells session 2
