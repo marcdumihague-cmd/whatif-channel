@@ -10,4 +10,17 @@
 - Research: nobody in our repo has it; no keyword volume (no vidIQ credits, user rule).
 - NOT posted. lockedin's own version must be a new cut.
 - Title title.py 98/100, thumbnail words "WHO ARE YOU?".
-- Final: 47.9 s, 31 shots, 38 cuts/min, -14.9 LUFS, music above 3 kHz -51.0 dB. Every half second looked at; every line transcribed right. Mostly one hospital room (wall colour changes, street, photos, close-ups break it up).
+- Final (2026-12-30, third version, after the quality check): 49.2 s, 31 shots, 37.6 cuts/min, -14.9 LUFS, music above 3 kHz -51.2 dB. Answers: `quality.md`.
+- Changed against the first version on `media`: Mia really falls off the bike, "Your phone is dead. So you reach for hers." (new line + shot), your face after "I deleted them all", the ticket no longer hides her eye and its price fits, YOU sign, his arm in frame 0, one bald photo, the form's title stays whole.
+
+Caption:
+```
+She forgot the last year. So he told her he was her boyfriend.
+
+A: tell her. B: steal the ticket. Which one? Follow for Part 2.
+
+#animation #crush #storytime
+```
+Option comments:
+- `A = tell her the truth 💔`
+- `B = steal the ticket 🎫`

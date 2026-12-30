@@ -45,7 +45,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **I08** What have similar videos done lately? Name 2 winners and the ONE thing borrowed from them. Never their characters, lines or look.
 - **I09 [reel]** Can this carry 6+ parts? Write one line for each of the next 3 parts.
 - **I10** What are we testing with this video, and which number should move? One named thing. If the last video failed: what is different this time?
-- **I11 ★** Logic: list the 3 smartest objections a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two viewers asked why Ivy didn't give her own dad a kidney)
+- **I11 ★** Logic: list the 3 smartest objections a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two viewers asked why Ivy didn't give her own dad a kidney) Ask it about everyday tools too: his own phone, the police, a doctor, her parents (forgot1: "show her the photos on YOUR phone")
 
 ## 2. The script (before voicing)
 **The first 5 seconds**
@@ -123,7 +123,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **P13 ★** Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line.
 - **P14** Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fit.
 - **P15** Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos.
-- **P16 ★** Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Look at every LOWER panel first (N: 3 of 3
+- **P16 ★** Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Things held up count too (forgot1: a ticket over her eye for 2.5 s). Look at every LOWER panel first (N: 3 of 3
   finished films checked on 2026-12-30 had a caption, card or object over a mouth or eye there)
 - **P17** Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U)
 - **P18** Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right.
@@ -139,6 +139,9 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **P26 [reel]** The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice.
 - **P27** Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots in paint1 and mop1 had passed two earlier checks)
 - **P28** A big word that leaves the screen: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until={cut} />}`); ending it earlier only drops the letters on the face in the same shot.
+
+- **P29** Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1, Mia was bald in 1 of 9 photos)
+- **P30** When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 showed a lonely bike)
 
 ## 5. The finished file (watch all of it)
 - **F01 ★** Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistakes that a still every 4 s had missed)
@@ -209,3 +212,4 @@ After every video we study and every video of ours with 24 h numbers, in the sam
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
 | 2026-12-30 | misterwhatif | mop1 and paint1, both already called finished | S25/S26 can be n/a in Part 1; "first" = hidden "both" (S27); P27 edges of a camera move; P28 falling letters |
 | 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | made WITH the list from the first idea on, `mistakes`, Z05 (user); improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |
+| 2026-12-30 | lockedin | forgot1, called finished before; 11 fixes in 2 rounds | I11 everyday tools; P16 things held up; P29 small pictures; P30 the person is in the action |

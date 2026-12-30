@@ -7,7 +7,16 @@
    "who": "COLE",
    "text": "Pick it up, maid. With your hands!",
    "start": 0.0,
-   "end": 1.951
+   "end": 1.951,
+   "at": [
+    0.0,
+    0.16,
+    0.28,
+    0.54,
+    1.02,
+    1.14,
+    1.3
+   ]
   },
   {
    "id": "mom",
@@ -16,7 +25,18 @@
    "text": "That's your mom. And nobody at this school knows.",
    "hit": true,
    "start": 2.111,
-   "end": 4.817
+   "end": 4.817,
+   "at": [
+    2.11,
+    2.37,
+    2.45,
+    3.35,
+    3.39,
+    3.63,
+    3.85,
+    3.95,
+    4.17
+   ]
   },
   {
    "id": "floors",
@@ -24,7 +44,20 @@
    "who": "NARRATOR",
    "text": "She scrubs these floors, so you can study here for free.",
    "start": 4.977,
-   "end": 7.811
+   "end": 7.811,
+   "at": [
+    4.98,
+    5.5,
+    5.82,
+    5.98,
+    6.26,
+    6.58,
+    6.68,
+    6.78,
+    6.98,
+    7.18,
+    7.34
+   ]
   },
   {
    "id": "dont",
@@ -32,7 +65,18 @@
    "who": "NARRATOR",
    "text": "She looks at you, and shakes her head. Don't.",
    "start": 7.971,
-   "end": 10.661
+   "end": 10.661,
+   "at": [
+    7.97,
+    8.51,
+    8.63,
+    8.81,
+    8.95,
+    9.15,
+    9.33,
+    9.51,
+    10.21
+   ]
   },
   {
    "id": "know",
@@ -40,7 +84,17 @@
    "who": "COLE",
    "text": "What are you staring at? You know her?",
    "start": 10.821,
-   "end": 13.377
+   "end": 13.377,
+   "at": [
+    10.82,
+    11.44,
+    11.54,
+    11.64,
+    11.9,
+    12.6,
+    12.74,
+    12.88
+   ]
   },
   {
    "id": "yes",
@@ -49,7 +103,13 @@
    "text": "Yeah. She's my mom.",
    "hit": true,
    "start": 13.537,
-   "end": 15.34
+   "end": 15.34,
+   "at": [
+    13.54,
+    14.58,
+    14.78,
+    14.88
+   ]
   },
   {
    "id": "kneel",
@@ -57,7 +117,24 @@
    "who": "NARRATOR",
    "text": "You get down on the floor next to her. And then your crush does too.",
    "start": 15.6,
-   "end": 19.129
+   "end": 19.129,
+   "at": [
+    15.6,
+    15.82,
+    15.96,
+    16.18,
+    16.36,
+    16.44,
+    16.66,
+    16.9,
+    17.1,
+    17.66,
+    17.76,
+    17.9,
+    18.02,
+    18.3,
+    18.54
+   ]
   },
   {
    "id": "watch",
@@ -65,7 +142,20 @@
    "who": "COLE",
    "text": "Cute. Now ask your mom where my 5,000 dollar watch is.",
    "start": 19.289,
-   "end": 23.01
+   "end": 23.01,
+   "at": [
+    19.29,
+    20.29,
+    20.35,
+    20.61,
+    20.75,
+    20.95,
+    21.11,
+    21.41,
+    21.64,
+    21.91,
+    22.43
+   ]
   },
   {
    "id": "cart",
@@ -73,7 +163,18 @@
    "who": "NARRATOR",
    "text": "It's in her cleaning cart. The whole cafeteria gasps.",
    "start": 23.27,
-   "end": 26.252
+   "end": 26.252,
+   "at": [
+    23.27,
+    23.59,
+    23.67,
+    23.77,
+    23.97,
+    24.83,
+    24.87,
+    25.01,
+    25.33
+   ]
   },
   {
    "id": "fired",
@@ -81,7 +182,19 @@
    "who": "REED",
    "text": "You're fired. And your son is out of this school.",
    "start": 26.512,
-   "end": 29.571
+   "end": 29.571,
+   "at": [
+    26.51,
+    27.2,
+    27.85,
+    27.95,
+    28.07,
+    28.37,
+    28.55,
+    28.73,
+    28.83,
+    28.95
+   ]
   },
   {
    "id": "never",
@@ -89,7 +202,15 @@
    "who": "MOM",
    "text": "I never touched it. I swear.",
    "start": 29.731,
-   "end": 31.548
+   "end": 31.548,
+   "at": [
+    29.73,
+    29.95,
+    30.11,
+    30.41,
+    30.91,
+    31.14
+   ]
   },
   {
    "id": "wink",
@@ -97,7 +218,16 @@
    "who": "NARRATOR",
    "text": "Behind him, Cole is smiling at you.",
    "start": 31.708,
-   "end": 33.603
+   "end": 33.603,
+   "at": [
+    31.71,
+    31.97,
+    32.47,
+    32.61,
+    32.81,
+    33.05,
+    33.29
+   ]
   },
   {
    "id": "film",
@@ -106,7 +236,21 @@
    "text": "Noah. I was filming the whole time. Look who put it there.",
    "hit": true,
    "start": 33.863,
-   "end": 39.0
+   "end": 39.0,
+   "at": [
+    33.86,
+    35.5,
+    35.62,
+    35.89,
+    35.98,
+    36.24,
+    36.4,
+    37.76,
+    37.82,
+    38.02,
+    38.24,
+    38.36
+   ]
   },
   {
    "id": "vote",
@@ -114,7 +258,30 @@
    "who": "NARRATOR",
    "text": "Play it on the big screen, right now? Or delete it, if Cole scrubs these floors all year? A or B?",
    "start": 39.26,
-   "end": 44.718
+   "end": 44.718,
+   "at": [
+    39.26,
+    39.46,
+    39.58,
+    39.66,
+    39.74,
+    39.86,
+    40.12,
+    40.4,
+    40.96,
+    41.12,
+    41.32,
+    41.76,
+    41.86,
+    42.06,
+    42.58,
+    42.7,
+    42.98,
+    43.3,
+    43.87,
+    43.98,
+    44.3
+   ]
   }
  ]
 }
