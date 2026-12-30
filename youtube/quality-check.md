@@ -61,9 +61,9 @@ It isn't a list to tick off: every answer needs PROOF (a second, a line, a numbe
 - **S24** Never "That's real"; real facts name their study, and every fact has a source. No gag more than 2-3 times. (U)
 
 **Series parts and endings**
-- **S25 ★ [reel]** Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. (U)
-- **S26 ★ [reel]** The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. (U)
-- **S27 ★ [reel]** Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "both" 714 of 1,148 votes on kidney1; "take nothing" from every third viewer on kidney 3; 22-0 and 16-0 votes when B promised nothing)
+- **S25 ★ [reel]** Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. n/a only for Part 1. (U)
+- **S26 ★ [reel]** The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. n/a only for Part 1. (U)
+- **S27 ★ [reel]** Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "both" 714 of 1,148 votes on kidney1; "take nothing" from every third viewer on kidney 3; 22-0 and 16-0 votes when B promised nothing) The word "first" in an option is a hidden "both" (mop1)
 - **S28 ★ [reel]** For each option: the next 2-3 parts in one line each. Neither ends the story early. (U)
 - **S29 [reel]** The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U)
 - **S30 ★ [short] [long]** No word about voting, comments deciding or "you voted"; it ends on "Which one would you pick?" or "What would you do?". No reference to a part this channel doesn't have. (U)
@@ -118,6 +118,8 @@ It isn't a list to tick off: every answer needs PROOF (a second, a line, a numbe
 - **P24** Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line.
 - **P25** The best shot of the video: which second? Is it on the most important line? If not, move it.
 - **P26 [reel]** The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice.
+- **P27** Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots in paint1 and mop1 had passed two earlier checks)
+- **P28** A big word that leaves the screen: do its falling letters cross a face in the next shot? End it ~0.3 s before the cut.
 
 ## 5. The finished file (watch all of it)
 - **F01 ★** Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistakes that a still every 4 s had missed)
@@ -184,3 +186,4 @@ After every video we study and every video of ours with 24 h numbers, in the sam
 | Date | Chat | Learned from | What changed |
 |---|---|---|---|
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
+| 2026-12-30 | misterwhatif | mop1 and paint1, both already called finished | S25/S26 can be n/a in Part 1; "first" = hidden "both" (S27); P27 edges of a camera move; P28 falling letters |
