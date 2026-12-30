@@ -51,7 +51,6 @@ import { Short as Ghost9, DURATION as GH9_DURATION, ShortYT as Ghost9YT, ShortTr
 import { Short as Ghost10, DURATION as GH10_DURATION, ShortYT as Ghost10YT, ShortTrial as Ghost10Trial, ShortFollow as Ghost10Follow, DURATION_YT as GH10Y_DURATION } from "./g10/Short";
 import { Short as Ghost12, DURATION as GH12_DURATION } from "./g12/Short";
 import { Long as GhostFull, Thumb2 as GhostFullThumb2, Thumb as GhostFullThumb, DURATION as GHF_DURATION } from "./gl/Long";
-import { Long as OwnFull, Thumb as OwnFullThumb, DURATION as OWNF_DURATION } from "./owl/Long";
 import { Short as Ghost11, DURATION as GH11_DURATION, ShortYT as Ghost11YT, ShortTrial as Ghost11Trial, ShortFollow as Ghost11Follow, DURATION_YT as GH11Y_DURATION } from "./g11/Short";
 import { Short as Own1, ShortFollow as Own1Follow, ShortYT as Own1YT, DURATION as OWN1_DURATION, DURATION_YT as OWN1Y_DURATION } from "./ow/Short";
 import { Short as Own2, ShortFollow as Own2Follow, ShortYT as Own2YT, DURATION as OWN2_DURATION, DURATION_YT as OWN2Y_DURATION } from "./o2/Short";
