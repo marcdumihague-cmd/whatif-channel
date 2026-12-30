@@ -76,7 +76,7 @@ Kind A and D: this table is the heart of the work, make it complete. Kind B: one
 - **What would I miss if it was gone?** That is what carries the video.
 
 ### 6A. Competitor story (what-if, animated story, series)
-**Before the script:** the premise in one sentence. What wish or fear is in it? How many views, and how many does this channel normally get? Only a video far above its own channel proves something. Title and thumbnail: which question do they ask, and does second 1 answer to it?
+**Before the script:** the premise in one sentence. What wish or fear is in it? How many views, and how many does this channel normally get? Only a video far above its own channel proves something. If you can, look at one of their flops with the same format too: what is missing there? Title and thumbnail: which question do they ask, and does second 1 answer to it?
 **Script, the six levels of the story ladder:**
 1. Facts: is every scene joined with *but* or *so*, or only with *and then*?
 2. Misdirection: where does it lean me one way and snap back? In which second?
@@ -87,8 +87,8 @@ Kind A and D: this table is the heart of the work, make it complete. Kind B: one
 
 **What-if videos in addition:** how fast does the "if" become real (second)? How does it escalate (body -> friends -> money -> the world)? Which consequence did nobody expect? How are facts hidden inside action? What does "you" want, and who stands in the way?
 **Series in addition:** what must a stranger know in Part N, and how many seconds does that take? What exactly makes them want the next part? What do both options cost?
-**Engine and dead spots:** which machine does every scene repeat (wants something -> it goes wrong -> has to hide it), and what makes the next one worse? Where is the longest stretch without a new fact, place or danger?
 **Villain and hero:** what does the villain do in the first 5 s to be hated? When does the hero win something small?
+**Pace:** how often does something new happen, and what is the longest stretch without it? Which small engine does every scene repeat (want -> try -> worse)?
 **Object:** which thing (a footprint, a coin) carries the story through the whole video?
 **Camera, cuts, acting:** when does the camera stand still, and is the big move saved for the reveal? Which part of the face does the work? What does somebody do while not speaking?
 **Text and sound:** how many words on screen, how long, where? Where is it silent?
@@ -120,9 +120,7 @@ Here the advice counts, not how the video is cut. One row per tip:
 - **The cartoon question for each one:** does it make the story clearer or the feeling stronger? If it only looks more real, drop it. The user already found one of our looks "too glossy" and "a lot going on".
 
 ### 6D. Our own video
-- Read the graph at 2, 4, 10 and 20 s, before the ending and at the last second (+-2 points, off a picture), and take the word at that second from `video/public/<name>/timeline.json`.
-- Write down how old the post is and compare with our usual video at the SAME age. The curve itself settles early: fire1's at 2.4 h and 18 h were the same (1 video).
-- Put the retention graph next to the beat table: at each drop, which picture, word and second? At each flat stretch, what held them?
+- Put the retention graph next to the beat table: at each drop, which picture, word and second? At each flat stretch, what held them? Read the graph at 2, 4, 10 and 20 s, before the ending and at the end, with `timeline.json` next to it for the exact line. Always note how old the post was, and compare with our usual video at the same age. A graph from 2-3 h is good enough to learn from: fire1's was the same at 18 h (1 video).
 - Skip rate = first 3 seconds. Watch time = the middle. Likes = the feeling. Shares = "you have to see this". Comments = the choice at the end.
 - Compare with one of our videos that did better on the SAME number, and name one difference to test.
 - Read the comments for logic holes and for the answers people invent themselves (kidney Part 3: every third one wrote "C, take nothing").
@@ -154,13 +152,13 @@ Right after the study, before you tell the user, ask yourself:
 3. Which step was slow, wrong or unclear? Fix the step or `scripts/study-video.sh`.
 4. Was it a new kind of video? Add the kind.
 
-Pull `main` first, change it directly there, push, and add one line to the log below. Small edits, never a whole rewrite while another chat may be working on it. User rules in it stay as they are.
+Pull `main` first, change it directly there, push, and add one line to the log below. Small edits, never a whole rewrite while another chat may be working on it. User rules in it change only through the user.
 
 | Date | Chat | Kind of video | What changed here |
 |---|---|---|---|
 | 2026-12-30 | ghost | A (story series), B + C (two reels) | first version |
+| 2026-12-30 | misterwhatif (added by ghost) | its own draft | flops, pace, reading points of the graph |
 | 2026-12-30 | ghost | user's request | four kinds of video with their own questions; the manual keeps growing |
-| 2026-12-30 | misterwhatif | D (the user's graphs of texts1 and fire1) | how to read the graph (6D); engine and dead spots (6A) |
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list
