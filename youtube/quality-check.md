@@ -115,7 +115,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **P05 ★** Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U)
 - **P06 ★** One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to keep track of")
 - **P07 ★** The eye lands on the right thing first. The set is paler or darker than the person; no sign, door or pattern fights with the face. (U + H)
-- **P08** People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, extras don't resemble the main cast.
+- **P08** People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, a parent looks a generation older than the child without sound (N: the mom in mop1 looked like a classmate), extras don't resemble the main cast.
 - **P09** A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds.
 - **P10** Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U)
 - **P11** Pointing hands, looks and props point at the thing the line is about.

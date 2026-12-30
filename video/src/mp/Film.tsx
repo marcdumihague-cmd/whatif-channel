@@ -30,6 +30,9 @@ const RED = "#FF5266", LI = { light: CAF_LIGHT };
 const KNEEL = { lean: 14, crouch: 300, hip: -20, sh: 6, head: 6, feet: [-150, 120] as [number, number], R: { x: 60, y: 330, h: 20, s: "relaxed" as const, z: 1 as const }, L: { x: 190, y: 330, h: -10, s: "relaxed" as const, z: 1 as const } };
 const Mom: React.FC<{ t: number } & Partial<React.ComponentProps<typeof Actor>>> = ({ t, ...p }) => <Actor who="DOCTOR" t={t} x={330} pose={KNEEL} emo="sad" {...LI} {...p} {...say(t, "MOM")} />;
 
+// the two big words, small and high enough that the ink never reaches a face
+const Word: React.FC<{ children: React.ReactNode }> = ({ children }) => <AbsoluteFill className="word" style={{ transform: "scale(0.62)", transformOrigin: "50% 210px" }}><style>{".word svg{overflow:visible}"}</style>{children}</AbsoluteFill>;
+
 const O1 = f("maid", 0.42);
 const Maid: React.FC<P> = ({ t, b }) => <>
   <Stage cam={FX.kick(t, cuts(t, b, [[0, C(540, 940, 1.13, -1), C(545, 940, 1.18, 0)], [O1, face(790, 610, 1.75, 3), face(785, 605, 2.0, 4)]], 1.3), [0.05, O1])}>
@@ -65,7 +68,6 @@ const Dont: React.FC<P> = ({ t, a, b }) => { const w = Math.sin(Math.max(0, t - 
     <Cafeteria t={t}><Mom t={t} emo={[[0, "sad"], [f("dont", 0.3), "worried"]]} face={0.15} turn={0.15 + w} tears look={{ x: 0.5, y: -0.4 }} /></Cafeteria>
   </Stage>
   <FX.Grade mood="cold" o={0.5} />
-  <FX.Slam t={t} at={f("dont", 0.86)} until={b} text="DON'T." c="#9FD3FF" y={330} />
 </>; };
 const Know: React.FC<P> = ({ t, a, b }) => { const c = f("know", 0.6); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 890, 1.12, 1), C(560, 870, 1.2, 0)], [c, face(800, 610, 1.8, 3), face(800, 605, 2.0, 4)]]), [c])}>
@@ -79,13 +81,13 @@ const Yes: React.FC<P> = ({ t, a, b }) => { const c = f("yes", 0.42); return <>
     <Cafeteria t={t}><Actor who="NOAH" t={t} x={540} pose="fists" emo={[[0, "worried"], [a + 0.25, "determined"]]} face={0.2} turn={0.2} {...LI} {...say(t, "YOU")} /></Cafeteria>
   </Stage>
   <FX.Grade mood="emergency" o={0.2} />
-  <FX.Slam t={t} at={c} until={b} text="MY MOM" c="#FFD23F" y={310} />
+  <Word><FX.Slam t={t} at={c} until={b} text="MY MOM" c="#FFD23F" y={310} /></Word>
 </>; };
 const Kneel: React.FC<P> = ({ t, a, b }) => { const c = f("kneel", 0.55), w = ease(t, c - 0.1, c + 0.7); return <>
   <Stage cam={cuts(t, b, [[a, C(400, 1150, 1.15, -1), C(400, 1150, 1.25, 0)], [c, C(560, 1130, 1.1, 1), C(560, 1140, 1.22, 0)]])}>
     <Cafeteria t={t} behind={t > c && <FX.HeartBits x={860} y={1050} t={t} at={c + 0.9} n={12} />}>
-      <Mom t={t} x={530} emo={[[0, "shocked"], [a + 0.9, "love"]]} face={-0.2} turn={[[0, -0.35], [c + 0.3, 0.35]]} tears />
-      <Actor who="NOAH" t={t} x={170} pose={[[0, "stand"], [a + 0.15, KNEEL]]} emo={[[0, "determined"], [c + 0.4, "shocked"]]} face={0.3} turn={0.4} {...LI} />
+      <Mom t={t} x={530} emo={[[0, "shocked"], [a + 0.5, "love"]]} face={-0.2} turn={[[0, -0.35], [c + 0.3, 0.35]]} tears />
+      <Actor who="NOAH" t={t} x={170} pose={[[0, "stand"], [a + 0.15, KNEEL]]} emo={[[0, "determined"], [c + 0.4, "love"]]} face={0.3} turn={0.4} {...LI} />
       {w > 0 && <Actor who="NORA" t={t} x={lerp(1240, 900, w)} pose={w < 1 ? "stand" : [[0, "stand"], [c + 0.7, KNEEL]]} walk={w < 1 ? 1 : 0} emo="determined" face={-0.3} turn={-0.4} {...LI} />}
       <Spill x={560} y={1720} k={1} /></Cafeteria>
   </Stage>
@@ -98,7 +100,6 @@ const WatchShot: React.FC<P> = ({ t, a, b }) => { const c = f("watch", 0.55); re
       <Actor who="COLE" t={t} x={700} pose={[[0, "crossArms"], [c, { sh: 10, lean: -3, R: { x: -150, y: 440, h: -2, s: "relaxed" }, L: { x: 190, y: 10, h: 176, s: "open", z: 2 } }]]} emo={[[0, "smug"], [c, "angry"], [c + 0.8, "smug"]]} face={-0.2} turn={-0.2} {...LI} {...say(t, "COLE")} /></Cafeteria>
   </Stage>
   <FX.Grade mood="emergency" o={0.25} />
-  <FX.Slam t={t} at={f("watch", 0.62)} until={b} text="$5,000 WATCH" c="#FFD23F" y={320} />
 </>; };
 const CartShot: React.FC<P> = ({ t, a, b }) => { const c = f("cart", 0.5); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(540, 1240, 1.5, -2), C(520, 1220, 2.1, 0)], [c, C(540, 900, 1.05, 2), C(540, 890, 1.16, 0)]]), [a + 0.05, c])}>
@@ -113,7 +114,7 @@ const Fired: React.FC<P> = ({ t, a, b }) => { const c = f("fired", 0.42), n = pr
       <Actor who="HALE" t={t} x={810} pose={[[0, REED_POINT], [n - 0.35, "crossArms"]]} emo={[[0, "determined"], [s("fired") + 0.12, "furious"]]} face={-0.3} turn={-0.35} {...LI} {...say(t, "REED")} /></Cafeteria>
   </Stage>
   <FX.Grade mood={t > n ? "cold" : "emergency"} o={0.35} />
-  {t < c && <FX.Slam t={t} at={f("fired", 0.18)} until={c} text="FIRED" c={RED} y={320} />}
+  {t < c && <Word><FX.Slam t={t} at={f("fired", 0.18)} until={c} text="FIRED" c={RED} y={320} /></Word>}
   <FX.NameTag t={t} at={c + 0.15} until={n - 0.3} text="THE PRINCIPAL" x={540} y={330} c="#33384E" />
 </>; };
 const Wink: React.FC<P> = ({ t, a, b }) => <>
