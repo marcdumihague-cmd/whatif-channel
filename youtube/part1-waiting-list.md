@@ -26,12 +26,13 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 | mop1 | The bully makes the school cleaner pick up his food; she's your mom, and nobody knows | Cole, rich bully | animated-film (HQ), warm school cafeteria | misterwhatif | finished, NEW version 2026-12-30 (45.3 s, quality check round 1: title, faces, option B); the older file on `media` is replaced; trial 12-31 13:05 UTC. A Part 2 must not use a planted object again (blind1 has one too) |
 | paint1 | The landlord's son burns your grandma's things; the ugly painting in his hand is worth $30,000,000, only you know, and grandma painted a copy | Cole, landlord's son | animated-film (HQ), front yard at dusk, fire light | misterwhatif | finished, NEW version 2026-12-30 (quality check round 1: title, faces, cameras); the older file on `media` is replaced; trial 2027-01-01 13:05 UTC. No new misterwhatif Part 1 until the verdicts |
 | blind1 | Her boyfriend plants her blind grandpa's gold watch on you; the grandpa can see, he's faking it to catch a thief | Preston, her boyfriend | sepia print, only blue | ghost | checked, trial 12-31 |
-| dog1, scholar1 | see their packaging.md | | cut paper / soft | misterwhatif | on trial since 12-29, verdict 12-30 evening |
+| dog1 | You save her dog, a rich liar takes the $50,000; the dog wore a camera | Chase | cut paper | misterwhatif | **given to misterwhatif12 on 12-30** (21.6 h: 11,158 views, 6,494 people, skip 23.2%, 4.8% likes, 411 comments; votes A 262, B 5): rebuild with a B that tempts and no way to "just cut the clip" |
 
 ## Waiting (passed the trial, no channel free yet)
 | Part 1 | Numbers (24 h) | For |
 |---|---|---|
 | songkd | 23 h: 16,847 views, 10,115 people, skip 24.9%, 3.2% likes, 621 comments (was called failed at 2-4 h with 3,414: too early) | ghost's, in reserve while the kidney series runs |
+| scholar1 | 21 h: 9,793 views, 5,874 people, skip 24.9%, 3.8% likes, 194 comments (A 102, B 2) | misterwhatif's reserve, after dog1 |
 | medal1 | 21,274 views, 12,741 people reached, 3.1% likes | already used: misterwhatif's fire1 is built on it |
 
 ## Didn't work (don't make again)
