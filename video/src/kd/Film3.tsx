@@ -32,11 +32,11 @@ const mk = (m: Tm) => { const { s, e, f, w, say } = m;
     <Panel t={t} at={d} x={34} y={1060} w={1012} h={680} r={-0.8} from={[0, 1]}><Hall t={t} a={d} z={[1.35, 1.5]}><Brett t={t} x={540} pose="handsOnHips" /></Hall></Panel>
     <Tag t={t} at={a + 0.15} x={60} y={930} text="YOUR KIDNEY" bg={RED} size={42} />{t > c && <Tag t={t} at={c + 0.1} x={820} y={930} text="YOU" bg="#FFF" c={INK} size={42} />}</>; };
   const Vote: React.FC<P> = ({ t, a }) => { const b = w("vote", id3 ? 7 : 8); return <>
-    <Panel t={t} at={a} x={34} y={330} w={490} h={850} r={-1} from={[-1, 0]}><AbsoluteFill style={{ transform: "translateY(210px)" }}><Bed t={t} a={a} who="IVY" emo="asleep" z={[1.25, 1.35]} /></AbsoluteFill></Panel>
-    <Panel t={t} at={a + 0.12} x={556} y={330} w={490} h={850} r={1} from={[1, 0]} color><AbsoluteFill style={GREY}><AbsoluteFill style={{ transform: "translateY(210px)" }}><Bed t={t} a={a} who="HALE" emo="asleep" z={[1.25, 1.35]} /></AbsoluteFill></AbsoluteFill><S><Bean t={t} x={560} y={1290} s={0.8} /></S></Panel>
-    <Panel t={t} at={a + 0.22} x={34} y={1210} w={1012} h={530} r={-0.6}><Bed t={t} a={a} emo={[[0, "scared"], [b, "cry"]]} tears={t > b} z={[1.35, 1.5]} /></Panel>
+    <Panel t={t} at={a} x={34} y={330} w={490} h={700} r={-1} from={[-1, 0]}><AbsoluteFill style={{ transform: "translateY(275px)" }}><Bed t={t} a={a} who="IVY" emo="asleep" z={[1.25, 1.35]} /></AbsoluteFill></Panel>
+    <Panel t={t} at={a + 0.12} x={556} y={330} w={490} h={700} r={1} from={[1, 0]} color><AbsoluteFill style={GREY}><AbsoluteFill style={{ transform: "translateY(275px)" }}><Bed t={t} a={a} who="HALE" emo="asleep" z={[1.25, 1.35]} /></AbsoluteFill></AbsoluteFill><S><Bean t={t} x={560} y={1290} s={0.8} /></S></Panel>
+    <Panel t={t} at={a + 0.22} x={34} y={1060} w={1012} h={680} r={-0.6}><AbsoluteFill style={{ transform: "translateY(-55px)" }}><Bed t={t} a={a} emo={[[0, "scared"], [b, "worried"]]} tears={t > b} z={[1.35, 1.5]} /></AbsoluteFill></Panel>
     <FX.VoteCards t={t} at={s("vote") + 0.1} a={["IVY'S KIDNEY", "she may not wake up"]} b={["YOUR KIDNEY", "her dad dies"]} />
-    <AbsoluteFill style={{ top: -215 }}><FX.FollowPill t={t} at={f("vote", 0.66)} text="Follow for Part 4" /></AbsoluteFill></>; };
+    <AbsoluteFill style={{ top: -318 }}><FX.FollowPill t={t} at={f("vote", 0.66)} text="Follow for Part 4" /></AbsoluteFill></>; };
   const id3 = !m.L.some((l) => l.id === "die"); void e; void say;
   return { Recap, Vote }; };
 
