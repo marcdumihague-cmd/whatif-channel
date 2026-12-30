@@ -14,7 +14,7 @@ memory: update `youtube/episodes.md` whenever an episode changes status, and upd
 a decision about the channel changes.
 
 **QUALITY CHECK (user rule, 2026-12-30, every chat, every video):** no video goes anywhere (trial, profile, YouTube, TikTok, the user) before it passed `youtube/quality-check.md`: 100+ questions in 7 stages,
-each answered with proof, in `episodes/<name>/quality.md` (`scripts/quality-check.py new|check`). **Use it from the first idea on (user, 2026-12-30): read a stage's questions BEFORE making that part, answer them after**, and improve the list with every video (question Z05). `scripts/ig-post.sh` refuses a file without a PASS.
+each answered with proof, in `episodes/<name>/quality.md` (`scripts/quality-check.py new|check`). **Use it from the first idea on (user, 2026-12-30): read a stage's questions BEFORE making that part, answer them after**, **and go through the WHOLE list again on the finished file (user, same day: "that is vital"; never skipped)**, and improve the list with every video (question Z05). `scripts/ig-post.sh` refuses a file without a PASS.
 Not good enough = improve it if the idea holds up, drop it if it isn't worth the tokens; the chat decides (user, 2026-12-30; how: `youtube/quality-check.md`).
 **KEEP EVERYTHING UP TO DATE (user rule, 2026-12-30):** `youtube/keep-updated.md` lists every document that has to change when we learn something, and which one for which kind of news. Go through it after every
 studied video, every result and every message with a new rule. A new rule REPLACES the old one everywhere, the same hour: no old rule may stay written down as if it still counted.

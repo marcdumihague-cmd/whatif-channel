@@ -19,7 +19,7 @@ Reference for the animation code: `kit-reference.md` in this folder. Worked exam
 
 ## 0. Rules that never bend
 
-0. **Every video passes `youtube/quality-check.md`, stage by stage** (`scripts/quality-check.py new <name> long`), before anybody gets the file.
+0. **Every video passes `youtube/quality-check.md`, stage by stage while making it, and the whole list once more on the finished file** (`scripts/quality-check.py new <name> long`), before anybody gets the file.
 
 1. **Never upload anything.** The user publishes. Deliver files and text only.
 2. **Never get around YouTube's bot check**, never use the user's cookies or login. A 403 or "confirm
