@@ -110,7 +110,7 @@ V08★ | yes | hf-check: music and effects above 3 kHz at -52.2 dB.
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
 V09 | yes | 108 bpm, A minor (Am F G Em); paint1 is Dm C Bb A at 120.
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
-V10 | yes | Tray and lunch hit the floor at 0 s, the cart rolls in at 23 s, the watch drops in the clip at 37.7 s, a slam per big word.
+V10 | yes | Tray and lunch hit the floor at 0 s, a thump on MY MOM, on 5,000 (his hand goes up) and on FIRED, the cart rolls in at 23 s, the watch drops in the clip at 37.7 s.
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
@@ -124,11 +124,11 @@ P04 | yes | Cut at 0.75 s from the wide shot to Cole laughing.
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
 P05★ | yes | Without sound: bully makes cleaner pick up food, title says it is his mom, night corridor, boy kneels beside her, watch in the cart, FIRED, phone clip shows him planting it, two cards. Clear.
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
-P06★ | yes | Busiest: 21-22.5 s ($5,000 WATCH, splash, Cole) and the vote. One big word and one caption each.
+P06★ | yes | Busiest: 26.9-27.7 s (FIRED, two people) and the vote. One big word and one caption each.
 <!-- The eye lands on the right thing first. The set is paler or darker than the person; no sign, door or pattern fights with the face. (U + H) -->
 P07★ | yes | Cafeteria is blurred and paler than the people; the eye goes title, Cole, finger, Mom.
-<!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, extras don't resemble the main cast. -->
-P08 | yes | YOU at 2.9 s, "NORA, YOUR CRUSH" at 18 s, "THE PRINCIPAL" at 27.4 s. The "YOUR MOM" tag went: title and voice say it.
+<!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, a parent looks a generation older than the child -->
+P08 | fixed | YOU at 2.9 s, "NORA, YOUR CRUSH" at 18 s, "THE PRINCIPAL" at 27.4 s. Ghost saw that Mom looked as young as Noah; now greying hair in a bun, lines and bags under the eyes: a generation older at first sight.
 <!-- A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds. -->
 P09 | no | Cafeteria, night corridor (4.6 s), phone clip (35.8 s). From 7.6 to 35.8 s it is one room: one fight in front of everyone is the point.
 <!-- Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U) -->
@@ -138,21 +138,21 @@ P11 | yes | Cole points at Mom, the principal points at Mom, Cole's hand in the 
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
 P12★ | fixed | The principal's pointing arm was long and is now shorter. Hands whole in every half second, no head cut off. The mop now has strings; it looked like a shovel.
 <!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
-P13★ | fixed | Second round: Noah's mouth hung open for 2 s while Nora spoke, now a 0.5 s gasp and then worried with a closed mouth. The principal's mouth was open 0.4 s before his line, now closed. Mom at 0 s closed with tears.
+P13★ | fixed | Noah's mouth hung open for 2 s while Nora spoke, now a 0.5 s gasp, then closed; at 18 s he now smiles at Nora. The principal's mouth is closed until his line. Mom at 0 s closed with tears.
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
 P14 | yes | Same clothes everywhere, red cap and gloves on Mom, spaghetti stays in the wide shots, cart in the corner after it came in.
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
 P15 | yes | EVERY NIGHT, YOU, NORA YOUR CRUSH, FIRED, THE PRINCIPAL, REC 12:04, cards: spelled right and whole. REC moved off the window line.
 <!-- Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Things held  -->
-P16★ | yes | All sheets, lower rows too: no text on a face. The splash of the big words drips onto hair, not eyes. FIRED covers both faces for 0.1 s while it lands at 26.9 s.
+P16★ | fixed | All sheets, lower rows too: no text on a face. The two big words are a third smaller and higher, their ink stops above the faces.
 <!-- Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U) -->
-P17 | yes | Four big words (DON'T, MY MOM, $5,000 WATCH, FIRED): each is the turn of its scene. One less would do: DON'T.
-<!-- Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right. -->
+P17 | fixed | Was four big words (DON'T, MY MOM, $5,000 WATCH, FIRED), now two: MY MOM and FIRED. The caption already says the others.
+<!-- Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right. Name tags in a lower panel count too. (N: jail1 -->
 P18 | yes | Title 180-370 px, captions about 1560 of 1920, cards from 210 px, pill about 1350 px and left of the buttons.
 <!-- Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U) -->
 P19 | yes | Matte cartoon kit with soft shade, no gloss.
 <!-- One or two colours that MEAN something, the same meaning all the way through. -->
-P20 | no | Warm cafeteria and blue night work, but gold is used for MY MOM and for the $5,000 WATCH: two meanings.
+P20 | yes | Warm cafeteria, blue for night and trouble, gold only for MOM (title, MY MOM), red for FIRED and card B.
 <!-- Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H) -->
 P21 | yes | Warm by day, cold in the night corridor and from the moment the watch is found (23 s on).
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
@@ -168,7 +168,7 @@ P26 | yes | 39.3-45.3 s, three faces, "on the big screen" / "he scrubs all year"
 <!-- Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots -->
 P27 | fixed | The watch, principal, Nora and vote cameras were moved: Cole's and Nora's heads were cut at the end of the move.
 <!-- A big word that leaves the screen, the hook title too: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cu -->
-P28 | fixed | FIRED ends on the cut (27.75 s). Second round: the title's letters fell across Cole's hair at 1.8 s, now it ends on the cut as well.
+P28 | fixed | FIRED and the hook title both end on the cut, so no letters fall over a face.
 <!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
 P29 | yes | Phone clip opened at full size: face, hand and watch are complete. The children in the back have eyes and mouths.
 <!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
@@ -180,7 +180,7 @@ F01★ | yes | 90 frames, one every half second, looked at in order. Found: Noah
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
 F02★ | yes | Ink drip 4.4-4.8 s, purple wipe 7.4-7.7 s, star bursts 22.5 s and 38.5 s: each under 0.5 s, nothing left behind.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
-F03★ | yes | Strips at 0, 26.5 and 34.4 s: closed on "p" of up, open on "hands", round on "No-", closed in the pause after it. Lip score 0.64.
+F03★ | yes | Strips at 0, 13.5, 26.5 and 29.6 s: closed on "p" of up, teeth on "Yeah", principal closed until his line, Mom open on "never", closed on the pause. Lip score 0.64.
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
 F04 | yes | Word by word, two lines at most, white with dark edge.
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
@@ -192,7 +192,7 @@ F07 | yes | Last word at 44.7 s, end 45.3 s, still moving; can run into "Pick it
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Never posted; the version Ghost had is replaced: new title, last line, option B, mop, faces, cameras.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | After the second round (mouths, title) all 90 frames of the new file were looked at again, plus strips at 0.9, 26.4 and 34 s.
+F09 | yes | After the last changes (Mom, big words, faces) the whole film was rendered again and all 90 frames of the new file looked at, in order, plus strips at 0, 13.5, 26.5 and 29.6 s. Nothing left to fix.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -230,11 +230,11 @@ G10★ | 7 | Weakest: a planted object and a phone clip as proof were in blind1 
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
 Z01★ | fixed | 1) 0 s: no title, small faces: title, closer. 2) 41 s: option B let people answer "both": now the clip is gone if he scrubs. 3) 34-35.7 s: Noah seemed to talk: closed mouth.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ | yes | A real choice at the end, the secret on screen from the first frame, a mop that is a mop, no wrong mouths, no cut heads.
+Z02★ | yes | A real choice at the end, the secret on screen from the first frame, a mom who looks like a mom, a mop that is a mop, no wrong mouths, no cut heads, half the splash words.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
 Z03★ | yes | Yes, as a trial: the injustice is clear in 1 s and the best line has the best picture. Its weak side is that the proof by phone is known.
-<!-- What did this list miss, or ask for nothing? Change the question now, on `main` (new example, new question, or one less), and name it here. "Nothing"  -->
-Z05★ | yes | S27 (hidden "both" through "first"), P27 and P28 came from this film; today P28 also names the hook title, which falls like any big word.
+<!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
+Z05 | yes | S27 (hidden "both" through "first"), P27 and P28 came from this film; today P28 also names the hook title, which falls like any big word.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 | no | Asked with the hand-over on 2026-12-30: Ghost looks at this file before it trials it on 12-31.
-VERDICT: PASS 2026-12-30 13:30 UTC [60e5ea1e37439c97c4342a4cc9d791ba]
+Z04 | yes | Ghost looked at every half second on 2026-12-30 (previous version): story and option B good; Mom too young, splashes too big, open mouth at 18 s. All three changed.
+VERDICT: PASS 2026-12-30 13:49 UTC [e85d831e6216d682a0fe5562606200bf]
