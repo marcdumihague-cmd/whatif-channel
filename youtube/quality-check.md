@@ -131,7 +131,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **P25** The best shot of the video: which second? Is it on the most important line? If not, move it.
 - **P26 [reel]** The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice.
 - **P27** Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots in paint1 and mop1 had passed two earlier checks)
-- **P28** A big word that leaves the screen: do its falling letters cross a face in the next shot? End it ~0.3 s before the cut.
+- **P28** A big word that leaves the screen: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until={cut} />}`); ending it earlier only drops the letters on the face in the same shot.
 
 ## 5. The finished file (watch all of it)
 - **F01 ★** Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistakes that a still every 4 s had missed)

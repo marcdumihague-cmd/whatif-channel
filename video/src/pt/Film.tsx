@@ -38,7 +38,7 @@ const O1 = f("burn", 0.36);
 const Burn: React.FC<P> = ({ t, b }) => { const k = clamp((t - 0.05) / 0.5), k2 = clamp((t - 1.0) / 0.55); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[0, C(548, 955, 1.08, -1), C(548, 955, 1.13, 0)], [O1, face(900, 620, 1.65, 3), face(895, 615, 1.85, 4)]], 1.3), [0.5, O1])}>
     <Yard t={t}>
-      <Gran t={t} emo={[[0, "shocked"], [1, "cry"]]} tears />
+      <Gran t={t} emo="worried" tears seed={9} />
       <Barrel t={t} x={480} boost={1 + 0.35 * Math.max(0, 1 - Math.abs(t - 0.75) * 2)} />
       {k < 1 && <g transform={`translate(${lerp(760, 500, k)} ${1080 - Math.sin(k * Math.PI) * 170 + k * 230}) rotate(${-k * 230})`} stroke="#1A1428" strokeWidth={7}><rect x={-80} y={-58} width={160} height={116} rx={6} fill="#FFF6E0" /><rect x={-62} y={-42} width={124} height={84} fill="#8FD0F0" /><circle cx={-18} cy={-2} r={20} fill="#F0C29C" /><circle cx={24} cy={2} r={18} fill="#B97A50" /></g>}
       <Over t={t} emo={[[-2, "angry"], [O1, "laugh"]]} />
@@ -107,11 +107,11 @@ const NoraShot: React.FC<P> = ({ t, a, b }) => { const c = f("nora", 0.6); retur
   <FX.NameTag t={t} at={a + 0.1} until={c} text="NORA, YOUR CRUSH" x={600} y={400} c="#F0708F" />
 </>; };
 const PriceShot: React.FC<P> = ({ t, a, b }) => { const c = f("price", 0.62); return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, face(910, 640, 1.55, 2), face(900, 640, 1.7, 3)], [c, C(560, 1010, 1.2, -2), C(550, 1010, 1.38, 0)]]), [c])}>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, face(910, 640, 1.55, 2), face(900, 640, 1.7, 3)], [c, C(560, 1010, 1.2, -2), C(585, 1010, 1.3, 0)]]), [c])}>
     <Yard t={t}><Barrel t={t} x={480} boost={t > c ? 1.25 : 1} /><Over t={t} mud={1} emo={[[0, "smug"], [c, "laugh"]]} /></Yard>
   </Stage>
   <FX.Grade mood="emergency" o={0.3} />
-  <FX.Slam t={t} at={f("price", 0.32)} until={c - 0.32} text="$9,000" c="#FFD23F" y={310} />
+  {t < c && <FX.Slam t={t} at={f("price", 0.32)} until={c} text="$9,000" c="#FFD23F" y={310} />}
 </>; };
 const All: React.FC<P> = ({ t, a, b }) => { const c = f("all", 0.52); return <>
   <Stage cam={cuts(t, b, [[a, face(540, 700, 1.6, -1), face(540, 695, 1.8, 0)], [c, C(500, 860, 1.25, 1), C(480, 800, 1.5, 0)]])}>
@@ -141,7 +141,7 @@ const Forget: React.FC<P> = ({ t, a, b }) => <>
   <FX.Grade mood="golden" o={0.45} />
 </>;
 const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.38), r = f("vote", 0.82), odd = Math.floor(t * 2.6) % 2 === 1; return <>
-  <Stage cam={cuts(t, b, [[a, C(540, 850, 1.04, 0), C(545, 840, 1.1, 0)], [q, C(555, 845, 1.1, -2), C(550, 850, 1.17, 0)], [r, C(540, 850, 1.04, 0), C(540, 840, 1.1, 0)]], 0.7)}>
+  <Stage cam={cuts(t, b, [[a, C(540, 805, 1.04, 0), C(545, 800, 1.1, 0)], [q, C(555, 800, 1.1, -2), C(550, 795, 1.17, 0)], [r, C(540, 805, 1.04, 0), C(540, 800, 1.1, 0)]], 0.7)}>
     <Yard t={t}><Actor who="NOAH" t={t} x={145} pose={[[0, "reachOut"], [q, "fists"]]} emo={[[0, "worried"], [q, "scared"], [r, "determined"]]} face={0.3} turn={0.35} {...LI} holdL={t < q ? <g transform="rotate(60)"><Cash /></g> : undefined} />
       <Barrel t={t} x={480} boost={t > q && t < r ? 1.3 : 1} /><Over t={t} x={930} mud={1} emo={[[0, "smug"], [q, "laugh"], [r, "smug"]]} ps={0.72} price={a - 1} text={odd ? "$0 ?" : "$30,000,000 ?"} c={odd ? "#FF5266" : "#3DDC84"} /></Yard>
   </Stage>
