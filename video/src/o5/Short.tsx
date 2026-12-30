@@ -63,13 +63,13 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
-        <Court t={t} shown={0} bench={<Judge t={t} p={pose("holdUp")} hold={ENVELOPE} />}>
+        <Court t={t} shown={0} plate={650} bench={<Judge t={t} p={pose("holdUp")} hold={ENVELOPE} />}>
           <Person x={820} y={985} s={0.92} look={ME} mood="worried" t={t} p={pose("stand", { turn: 0.3 })} seed={1} />
           <Person x={1100} y={985} s={0.92} look={UNCLE} mood="smug" t={t} p={pose("hips", { turn: -0.3 })} flip seed={21} />
         </Court>
       </VFrame>
-      <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#6BFFA6" until={S(1) - 0.1} top={1130} />
-      {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 1020, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 5</div>}
+      <HookCard t={t} l1={HOOK[0]} l2={HOOK[1]} c="#6BFFA6" until={S(1) - 0.1} top={1240} />
+      {!React.useContext(LongCtx).on && <div style={{ position: "absolute", top: 1130, left: 50, zIndex: 3, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)", display: t > S(1) - 0.1 ? "none" : "block" }}>PART 5</div>}
       {t >= S(1) && <Label t={t} at={S(1) + 0.3} y={1250} text="HE SAYS HE'S GRANDPA'S SON" bg="#FF6B6B" />}
     </AbsoluteFill>
   );
@@ -80,7 +80,7 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
   if (t < S(3)) return (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[S(2), C(980, 560, 1.6), C(980, 545, 1.75)]], t1)}>
-        <Court t={t} shown={0}>
+        <Court t={t} shown={0} plate={650}>
           <Person x={840} y={985} look={ME} mood={t > F(2, 0.55) ? "shocked" : "neutral"} t={t} p={pose("stand", { turn: 0.4 })} seed={1} />
           <Person x={1110} y={985} look={UNCLE} mood="smug" t={t} p={pose("holdUp", { turn: -0.4 })} flip seed={21} hold={WILL} />
         </Court>
@@ -93,7 +93,7 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[S(3), C(860, 580, 1.5), C(920, 565, 1.6)]], t1)}>
-        <Court t={t} shown={0}>
+        <Court t={t} shown={0} plate={650}>
           <Person x={700 + 260 * w} y={985} look={ME} mood="determined" t={t} p={w < 1 ? pose(walk(t), { turn: 0.4 }) : pose("stand", { turn: 0.4 })} seed={1} />
         </Court>
       </VFrame>
@@ -116,7 +116,7 @@ const Recap: React.FC<ShotProps> = ({ t, t1 }) => {
 const CourtShot: React.FC<ShotProps> = ({ t, t1 }) => {
   if (t >= S(6) - 0.1) return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cuts(t, [[S(6) - 0.1, C(960, 600, 1.4), C(980, 590, 1.5)]], t1)}>
+      <VFrame t={t} cam={cuts(t, [[S(6) - 0.1, C(960, 600, 1.4), C(980, 590, 1.5)], [F(6, 0.5), C(1140, 580, 2.1), C(1140, 570, 2.25)]], t1)}>
         <Crowd t={t} phones />
       </VFrame>
       <Label t={t} at={S(6) + 0.3} y={1250} text="3 DAYS LATER · THE WHOLE CITY" bg="#FFE14A" />
@@ -130,7 +130,7 @@ const CourtShot: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
-        <Court t={t} shown={0}>
+        <Court t={t} shown={0} plate={650}>
           <Person x={840} y={985} look={ME} mood={you ? "determined" : "neutral"} t={t} p={you ? pose("holdUp", { turn: 0.4 }) : pose("stand", { turn: 0.4 })} {...say(t, "YOU")} seed={1} hold={you ? SWAB : undefined} />
           <Person x={1110} y={985} look={UNCLE} mood={you ? "worried" : "smug"} t={t} p={pose(you ? "stand" : "think", { turn: -0.4 })} flip {...say(t, "UNCLE")} seed={21} />
         </Court>
@@ -145,7 +145,7 @@ const CourtShot: React.FC<ShotProps> = ({ t, t1 }) => {
 const Result: React.FC<ShotProps> = ({ t, t1 }) => {
   if (t < S(8)) return (
     <AbsoluteFill>
-      <VFrame t={t} cam={cuts(t, [[S(7), C(960, 540, 2.5), C(960, 525, 2.7)]], t1)}>
+      <VFrame t={t} cam={cuts(t, [[S(7), C(960, 435, 2.3), C(960, 428, 2.45)]], t1)}>
         <Court t={t} shown={0} bench={<Judge t={t} p={pose("holdUp")} hold={PAPER} />} />
       </VFrame>
       {t >= F(7, 0.6) && (
@@ -161,7 +161,7 @@ const Result: React.FC<ShotProps> = ({ t, t1 }) => {
     return (
       <AbsoluteFill>
         <VFrame t={t} cam={cuts(t, [[S(8), C(1100, 520, 2.4), C(1100, 500, 2.7)]], t1)}>
-          <Court t={t} shown={0}>
+          <Court t={t} shown={0} plate={650}>
             <Person x={1110} y={985} look={paleU(drain)} mood="shocked" t={t} p={pose("slump", { turn: -0.2 })} flip seed={21} sweat />
           </Court>
         </VFrame>
@@ -174,7 +174,7 @@ const Result: React.FC<ShotProps> = ({ t, t1 }) => {
     return (
       <AbsoluteFill>
         <VFrame t={t} cam={cuts(t, [[S(9), C(990, 560, 1.8), C(1000, 545, 2.0)]], t1)}>
-          <Court t={t} shown={0}>
+          <Court t={t} shown={0} plate={650}>
             <Person x={820 + 80 * step} y={985} look={ME} mood="determined" t={t} p={step < 1 ? pose(walk(t, 0.6), { turn: 0.4 }) : pose("point", { turn: 0.4 })} {...say(t, "YOU")} seed={1} />
             <Person x={1110} y={985} look={paleU(1)} mood="cry" t={t} p={pose("holdBoth", { turn: -0.4, head: -10 })} flip seed={21} sweat tear={t > F(9, 0.6)} />
           </Court>
@@ -202,7 +202,7 @@ const Result: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[S(10), C(1000, 560, 1.6), C(1040, 545, 1.7)]], t1)}>
-        <Court t={t} shown={0}>
+        <Court t={t} shown={0} plate={650}>
           <Person x={800} y={985} look={ME} mood="deadpan" t={t} p={pose("hips", { turn: 0.4 })} seed={1} />
           <Person x={960 + 160 * out} y={985} look={GUARD} mood="deadpan" t={t} p={out > 0 ? pose(walk(t, 0.6), { turn: -0.4 }) : pose("stand", { turn: -0.4 })} flip seed={31} />
           <Person x={1080 + 160 * out} y={985} look={paleU(1)} mood="cry" t={t} p={out > 0 ? pose(walk(t, 0.6), "holdBoth", { turn: -0.4, head: -14 }) : pose("holdBoth", { turn: -0.4, head: -14 })} flip seed={21} sweat tear hold={CUFFS} />
@@ -247,7 +247,7 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cam}>
-        <Court t={t} shown={0}>
+        <Court t={t} shown={0} plate={650}>
           <Person x={980} y={985} look={GUARD} mood="deadpan" t={t} p={pose("reach", { turn: 0.4 })} seed={31} />
           <Person x={1120} y={985} look={paleU(1)} mood={point ? "angry" : "shocked"} t={t} p={point ? pose("point", { turn: 0.4 }) : pose("holdBoth", { turn: 0.4 })} {...say(t, "UNCLE")} seed={21} sweat hold={point ? undefined : CUFFS} />
         </Court>

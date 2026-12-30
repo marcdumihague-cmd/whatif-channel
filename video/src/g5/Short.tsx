@@ -45,7 +45,7 @@ const Screen: React.FC<{ shown: number; t: number; subs?: number }> = ({ shown, 
 );
 
 // the courtroom, front view: wood walls, the seal, the judge's bench, the screen; children = people (judge first)
-export const Court: React.FC<{ t: number; shown: number; children?: React.ReactNode; bench?: React.ReactNode }> = ({ t, shown, children, bench }) => (
+export const Court: React.FC<{ t: number; shown: number; children?: React.ReactNode; bench?: React.ReactNode; plate?: number }> = ({ t, shown, children, bench, plate = 700 }) => (
   <>
     <Layer d={0.4} blur={1.4}>
       <Grad id="courtW" x={-200} y={0} w={2320} h={900} from="#7A5434" to="#4E3420" />
@@ -61,7 +61,7 @@ export const Court: React.FC<{ t: number; shown: number; children?: React.ReactN
       {bench}
       <rect x={740} y={640} width={440} height={345} fill="#5A3A22" stroke="#2A1A10" strokeWidth={6} />
       <rect x={740} y={620} width={440} height={30} fill="#7A5434" stroke="#2A1A10" strokeWidth={6} />
-      <rect x={880} y={700} width={160} height={50} rx={6} fill="#C9A24A" /><text x={960} y={736} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#3A2A14">JUDGE</text>
+      <rect x={880} y={plate} width={160} height={50} rx={6} fill="#C9A24A" /><text x={960} y={plate + 36} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#3A2A14">JUDGE</text>
       {children}
     </Layer>
     <Layer d={1.25} blur={4}><Dust t={t} n={14} o={0.3} /></Layer>
