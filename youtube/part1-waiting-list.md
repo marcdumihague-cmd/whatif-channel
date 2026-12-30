@@ -31,6 +31,7 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 ## Waiting (passed the trial, no channel free yet)
 | Part 1 | Numbers (24 h) | For |
 |---|---|---|
+| songkd | 23 h: 16,847 views, 10,115 people, skip 24.9%, 3.2% likes, 621 comments (was called failed at 2-4 h with 3,414: too early) | ghost's, in reserve while the kidney series runs |
 | medal1 | 21,274 views, 12,741 people reached, 3.1% likes | already used: misterwhatif's fire1 is built on it |
 
 ## Didn't work (don't make again)
@@ -39,5 +40,4 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 | deal1 | 5,883 | 2.8% |
 | quiz1 | 2,371 | 1.0% |
 | clock1 | 1,657 | 0.9% |
-| twinkd | 2,059 (4.6 h) | 1.7% |
-| songkd | 2,843 (2.3 h) | 3.1%, half gone in 5 s |
+| twinkd | 2,542 (25 h) | 1.7% |
