@@ -72,7 +72,7 @@ S21 | yes | Cole gives orders and mocks, the principal is cold and short, Mom pl
 <!-- Numbers are digits in `text` and spelled out in `say` where the ear must catch them. No line ends on a weak short word. -->
 S22 | yes | "5,000 dollar" is digits; lines end on "hands", "knows", "mom", "watch is", "swear", "there".
 <!-- 45-60 seconds for a reel, 15-20 lines (series parts from ~40 s are fine when nothing is missing). Longer only if every second earns it. (U) -->
-S23 |  | 
+S23 | yes | 45.3 s, 14 lines, 139 words. One line under 15: every line changes something, and a 15th would only explain.
 <!-- Never "That's real"; real facts name their study, and every fact has a source. No gag more than 2-3 times. (U) -->
 S24 | yes | No fact is claimed and no joke is repeated.
 <!-- Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. n/a only -->
@@ -84,7 +84,7 @@ S27★ | fixed | The old B ("make him scrub it first") let people say "both". No
 <!-- For each option: the next 2-3 parts in one line each. Neither ends the story early. (U) -->
 S28★ | yes | A: the big screen goes black halfway, his father owns the school, Mom is blamed again. B: he scrubs, then says Nora blackmailed him, and the proof is deleted.
 <!-- The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U) -->
-S29 |  | 
+S29 | yes | Vote line 39.3-44.7 s, 19 words, follow pill on screen instead of spoken.
 <!-- The title's and hook card's promise is paid off. In which second? -->
 S31 | yes | "Nobody knows she's my mom" is said at 2.1 s and paid off at 14.4 s when he tells everybody.
 <!-- Put it next to the best video of this account (Ghost: kidney1, 454K; own1, 638K). First line, stakes by second 5, villain, twist, choice: on which poi -->
@@ -92,142 +92,149 @@ S32★ | yes | Against kidney1: same kind of injustice (a liar is believed). Our
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
-V01★ |  | 
+V01★ | yes | hear.py on the voice track: all 14 lines match the script, "$5,000 watch" too. It hears "A or B" as "or be"; voice.py had it right per line. For the user's ear: the last three words.
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
-V02★ |  | 
+V02★ | yes | mix.py: first line -13.0 dB, the others up to -17.0 dB, 19.2 dB above music and effects.
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
-V03★ |  | 
+V03★ | yes | "Pick" starts at 0.0 s in the timeline.
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
-V04 |  | 
+V04 | yes | Cole, Noah, Nora, Mom, the principal and the narrator have six different reference voices. I cannot listen: a human ear has to confirm it.
 <!-- Same character = same voice in every part. No `act` on recurring characters. (U) -->
-V05 |  | 
+V05 | yes | Noah, Nora, Cole and the narrator use the same reference files as fire1 and paint1; no act lines.
 <!-- Emotional lines have "!" or a `say` that carries the feeling; no flat reading on the most important line. -->
-V06 |  | 
+V06 | yes | "With your hands!" has the "!"; "Yeah. She's my mom." is quiet and short on purpose.
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
-V07 |  | 
+V07 | no | 139 words in 45.3 s = 184 a minute, inside the range, but there is no real silence before "Yeah. She's my mom." (0.16 s). Next film: 0.6 s before the biggest line.
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
-V08★ |  | 
+V08★ | yes | hf-check: music and effects above 3 kHz at -52.2 dB.
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
-V09 |  | 
+V09 | yes | 108 bpm, A minor (Am F G Em); paint1 is Dm C Bb A at 120.
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
-V10 |  | 
+V10 | yes | Tray and lunch hit the floor at 0 s, the cart rolls in at 23 s, the watch drops in the clip at 37.7 s, a slam per big word.
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
-P01★ |  | 
+P01★ | fixed | 0, 0.1, 0.5, 1.0, 1.5 s looked at: Mom crying with open eyes on her knees, his finger at her, spaghetti under his shoe. Was smaller, Mom's mouth open as if she spoke.
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. (U) -->
-P02★ |  | 
+P02★ | yes | "Pick it up, maid." on frame 0; title "NOBODY KNOWS SHE'S MY MOM" says the secret the line doesn't. It was missing before this check.
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
-P03★ |  | 
+P03★ | yes | "She" can only be the woman on the floor, the only woman in the shot.
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
-P04 |  | 
+P04 | yes | Cut at 0.75 s from the wide shot to Cole laughing.
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
-P05★ |  | 
+P05★ | yes | Without sound: bully makes cleaner pick up food, title says it is his mom, night corridor, boy kneels beside her, watch in the cart, FIRED, phone clip shows him planting it, two cards. Clear.
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
-P06★ |  | 
+P06★ | yes | Busiest: 21-22.5 s ($5,000 WATCH, splash, Cole) and the vote. One big word and one caption each.
 <!-- The eye lands on the right thing first. The set is paler or darker than the person; no sign, door or pattern fights with the face. (U + H) -->
-P07★ |  | 
+P07★ | yes | Cafeteria is blurred and paler than the people; the eye goes title, Cole, finger, Mom.
 <!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, extras don't resemble the main cast. -->
-P08 |  | 
+P08 | yes | YOU at 2.9 s, "NORA, YOUR CRUSH" at 18 s, "THE PRINCIPAL" at 27.4 s. The "YOUR MOM" tag went: title and voice say it.
 <!-- A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds. -->
-P09 |  | 
+P09 | no | Cafeteria, night corridor (4.6 s), phone clip (35.8 s). From 7.6 to 35.8 s it is one room: one fight in front of everyone is the point.
 <!-- Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U) -->
-P10 |  | 
+P10 | yes | Mop on "scrubs these floors", kneeling on "get down on the floor", watch in the cart on "cleaning cart", his hand on "look who put it there", mop in his hand on "scrubs these floors all year".
 <!-- Pointing hands, looks and props point at the thing the line is about. -->
-P11 |  | 
+P11 | yes | Cole points at Mom, the principal points at Mom, Cole's hand in the clip goes to the cart.
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
-P12★ |  | 
-<!-- Emotion: cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line. -->
-P13★ |  | 
+P12★ | fixed | The principal's pointing arm was long and is now shorter. Hands whole in every half second, no head cut off. The mop now has strings; it looked like a shovel.
+<!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
+P13★ | fixed | Second round: Noah's mouth hung open for 2 s while Nora spoke, now a 0.5 s gasp and then worried with a closed mouth. The principal's mouth was open 0.4 s before his line, now closed. Mom at 0 s closed with tears.
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
-P14 |  | 
+P14 | yes | Same clothes everywhere, red cap and gloves on Mom, spaghetti stays in the wide shots, cart in the corner after it came in.
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
-P15 |  | 
-<!-- Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) -->
-P16★ |  | 
+P15 | yes | EVERY NIGHT, YOU, NORA YOUR CRUSH, FIRED, THE PRINCIPAL, REC 12:04, cards: spelled right and whole. REC moved off the window line.
+<!-- Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Things held  -->
+P16★ | yes | All sheets, lower rows too: no text on a face. The splash of the big words drips onto hair, not eyes. FIRED covers both faces for 0.1 s while it lands at 26.9 s.
 <!-- Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U) -->
-P17 |  | 
+P17 | yes | Four big words (DON'T, MY MOM, $5,000 WATCH, FIRED): each is the turn of its scene. One less would do: DON'T.
 <!-- Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right. -->
-P18 |  | 
+P18 | yes | Title 180-370 px, captions about 1560 of 1920, cards from 210 px, pill about 1350 px and left of the buttons.
 <!-- Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U) -->
-P19 |  | 
+P19 | yes | Matte cartoon kit with soft shade, no gloss.
 <!-- One or two colours that MEAN something, the same meaning all the way through. -->
-P20 |  | 
+P20 | no | Warm cafeteria and blue night work, but gold is used for MY MOM and for the $5,000 WATCH: two meanings.
 <!-- Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H) -->
-P21 |  | 
+P21 | yes | Warm by day, cold in the night corridor and from the moment the watch is found (23 s on).
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
-P22★ |  | 
+P22★ | yes | The crowd at the tables moves, dust in the light, mop sweeping. Quietest: Noah 2.9-4.4 s, he breathes and the camera moves.
 <!-- Camera: a calm drift, the big move saved for the reveal. No shake. (U) -->
-P23 |  | 
+P23 | yes | Slow push-ins, no shake; the big step is the jump into the phone clip at 35.8 s.
 <!-- Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line. -->
-P24 |  | 
+P24 | yes | Mom's look at 8 s, Noah's face at 13 s, both gasp at 24.5 s, Mom at 29.6 s, Cole's smile at 31.7 s.
 <!-- The best shot of the video: which second? Is it on the most important line? If not, move it. -->
-P25 |  | 
+P25 | yes | 13.8-15.3 s: "She's my mom", his angry face alone in the picture, on the most important line.
 <!-- The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice. -->
-P26 |  | 
+P26 | yes | 39.3-45.3 s, three faces, "on the big screen" / "he scrubs all year", and Cole gets the mop when B is read.
 <!-- Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots -->
-P27 |  | 
-<!-- A big word that leaves the screen: do its falling letters cross a face in the next shot? End it ~0.3 s before the cut. -->
-P28 |  | 
+P27 | fixed | The watch, principal, Nora and vote cameras were moved: Cole's and Nora's heads were cut at the end of the move.
+<!-- A big word that leaves the screen, the hook title too: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cu -->
+P28 | fixed | FIRED ends on the cut (27.75 s). Second round: the title's letters fell across Cole's hair at 1.8 s, now it ends on the cut as well.
+<!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
+P29 | yes | Phone clip opened at full size: face, hand and watch are complete. The children in the back have eyes and mouths.
+<!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
+P30 | yes | In the clip his hand is seen laying the watch in the cart at 37.5-38 s; Noah and Nora are seen kneeling.
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ |  | 
+F01★ | yes | 90 frames, one every half second, looked at in order. Found: Noah's open mouth 34-35.7 s, principal's open mouth 26.5 s, falling title 1.8 s: all three fixed.
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
-F02★ |  | 
+F02★ | yes | Ink drip 4.4-4.8 s, purple wipe 7.4-7.7 s, star bursts 22.5 s and 38.5 s: each under 0.5 s, nothing left behind.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
-F03★ |  | 
+F03★ | yes | Strips at 0, 26.5 and 34.4 s: closed on "p" of up, open on "hands", round on "No-", closed in the pause after it. Lip score 0.64.
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
-F04 |  | 
+F04 | yes | Word by word, two lines at most, white with dark edge.
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
-F05★ |  | 
+F05★ | yes | Retold without sound (see P05). Words alone: clear who, where, what he loses and the choice.
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
-F06 |  | 
+F06 | yes | Shots 1-3 s; longest without a cut: the vote 6 s, with cards, Cole's change, the mop and the pill.
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
-F07 |  | 
+F07 | yes | Last word at 44.7 s, end 45.3 s, still moving; can run into "Pick it up".
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
-F08★ |  | 
+F08★ | yes | Never posted; the version Ghost had is replaced: new title, last line, option B, mop, faces, cameras.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 |  | 
+F09 | yes | After the second round (mouths, title) all 90 frames of the new file were looked at again, plus strips at 0.9, 26.4 and 34 s.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
-K01★ |  | 
+K01★ | yes | "He made the cleaner scrub the floor with her hands. She's my mom": works alone, true, the filmed proof is not given away.
 <!-- Exactly 3 hashtags, never #pov. Instagram/TikTok `#animation #crush #storytime`, YouTube `#shorts #animation #crush`. (U) -->
-K02★ |  | 
+K02★ | yes | #animation #crush #storytime
 <!-- Both options and "Follow for Part N" in the caption, and two separate option comments ready, 2-6 words each, a hot verb first. -->
-K03 |  | 
+K03 | yes | "Comment A or B", "Follow for Part 2" in the caption; what A and B are is in the film and in two option comments (packaging.md).
 <!-- Right channel, right order: this account has all earlier parts, and the previous one is up. (U) -->
-K07 |  | 
+K07 | yes | Part 1 of a new series; a trial on Ghost first. My own account gets a new cut only after 24 h of numbers.
 <!-- Time: not within an hour of another trial, never 22:00-06:00 UTC. The user's yes for a Ghost profile post. (U) -->
-K08 |  | 
+K08 | yes | Trial planned 2026-12-31 13:05 UTC by Ghost, 5 h after blind1, no profile post.
 
 ## Stage 7
 <!-- First 3 seconds -->
-G01★ |  | 
+G01★ | 9 | Weakest at 0.0 s: Cole's angry mouth is still closed on the very first frame.
 <!-- Story: I want to know what happens next, all the way -->
-G02★ |  | 
+G02★ | 8 | Weakest at 5-7.8 s: the night corridor steps out of the fight for 3 s.
 <!-- Villain and injustice: I'm angry -->
-G03★ |  | 
+G03★ | 9 | Weakest at 19-21 s: "Cute" is mild after the spaghetti.
 <!-- Feeling: something touches me -->
-G04★ |  | 
+G04★ | 9 | Weakest at 15.5 s: Mom's surprise is short before Nora comes.
 <!-- Easy to follow, also without sound -->
-G05★ |  | 
+G05★ | 8 | Weakest at 38 s: the clip gives 1 s to see the watch land.
 <!-- Drawing: faces, bodies, light, colours -->
-G06★ |  | 
+G06★ | 8 | Weakest: the same windows behind most shots.
 <!-- Movement and rhythm: never boring -->
-G07★ |  | 
+G07★ | 8 | Weakest at 2.9-4.4 s: he only stands and looks.
 <!-- Voice, sound, mouths -->
-G08★ |  | 
+G08★ | 8 | Weakest: no silence before "Yeah. She's my mom.", and nobody human here has heard it.
 <!-- Ending: I want to comment or see the next part -->
-G09★ |  | 
+G09★ | 8 | Weakest: A is the hero's choice; B needs a second to see why it is tempting.
 <!-- New: nothing on our accounts looks or feels like this one -->
-G10★ |  | 
+G10★ | 7 | Weakest: a planted object and a phone clip as proof were in blind1 and jail1 as well.
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
-Z01★ |  | 
+Z01★ | fixed | 1) 0 s: no title, small faces: title, closer. 2) 41 s: option B let people answer "both": now the clip is gone if he scrubs. 3) 34-35.7 s: Noah seemed to talk: closed mouth.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ |  | 
+Z02★ | yes | A real choice at the end, the secret on screen from the first frame, a mop that is a mop, no wrong mouths, no cut heads.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
-Z03★ |  | 
+Z03★ | yes | Yes, as a trial: the injustice is clear in 1 s and the best line has the best picture. Its weak side is that the proof by phone is known.
+<!-- What did this list miss, or ask for nothing? Change the question now, on `main` (new example, new question, or one less), and name it here. "Nothing"  -->
+Z05★ | yes | S27 (hidden "both" through "first"), P27 and P28 came from this film; today P28 also names the hook title, which falls like any big word.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 |  | 
+Z04 | no | Asked with the hand-over on 2026-12-30: Ghost looks at this file before it trials it on 12-31.
+VERDICT: PASS 2026-12-30 13:30 UTC [60e5ea1e37439c97c4342a4cc9d791ba]
