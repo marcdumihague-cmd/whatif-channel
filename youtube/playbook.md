@@ -56,6 +56,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] The ending is SHORT (user 2026-12-05): the 2 options in a few words each, then "follow for Part N", then the video
       ends. ~5 s of voice, 20 words max. Details go on the on-screen vote boxes, not in the voice line. GHOST Part 2's
       12 s ending ("...in front of 5 million people. Mom too... Tonight.") was too long: that's where people click off.
+      Hint 2026-12-30 (kidney2 + kidney3a, 2 curves): the last 4 s lose 11-18 points, from the middle of the narrator's options line on. Options line 4 s at most, both cards on screen from its first word, stop right after "A or B?".
 - [ ] Series Part N stands alone: stake first, then a ~4-line catch-up over action (Part 2 v1 lost new viewers).
 - [ ] Length: Shorts 45-65 s; series parts 42-60 s (82M "Seed" parts are 42-49 s, kidney1 42.6 s; user, 2026-12-22: 45 to 60 seconds).
 - [ ] Never "That's real"; name the source. Numbers the ear must catch get a spelled-out `say`.

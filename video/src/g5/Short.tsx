@@ -12,7 +12,7 @@ import lipsYT from "../../public/ghost5yt/lips.json";
 import { ease } from "../ll/kit";
 import { Person, pose, MOM, HOST, OWNER, extra, font, Look, Layer, Grad, Bloom, Dust } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
-import { VFrame, VShell } from "../v2/vertical";
+import { VFrame, VShell, LongCtx } from "../v2/vertical";
 import { PlusMoney, TopCounter, BigWord, HookCard, Follow, Label, Vote } from "../v2/shortkit";
 import { Hallway } from "../tw/sets";
 import { LawOffice } from "../me/sets";
@@ -45,7 +45,7 @@ const Screen: React.FC<{ shown: number; t: number; subs?: number }> = ({ shown, 
 );
 
 // the courtroom, front view: wood walls, the seal, the judge's bench, the screen; children = people (judge first)
-export const Court: React.FC<{ t: number; shown: number; children?: React.ReactNode; bench?: React.ReactNode }> = ({ t, shown, children, bench }) => (
+export const Court: React.FC<{ t: number; shown: number; children?: React.ReactNode; bench?: React.ReactNode; plate?: number }> = ({ t, shown, children, bench, plate = 700 }) => (
   <>
     <Layer d={0.4} blur={1.4}>
       <Grad id="courtW" x={-200} y={0} w={2320} h={900} from="#7A5434" to="#4E3420" />
@@ -61,7 +61,7 @@ export const Court: React.FC<{ t: number; shown: number; children?: React.ReactN
       {bench}
       <rect x={740} y={640} width={440} height={345} fill="#5A3A22" stroke="#2A1A10" strokeWidth={6} />
       <rect x={740} y={620} width={440} height={30} fill="#7A5434" stroke="#2A1A10" strokeWidth={6} />
-      <rect x={880} y={700} width={160} height={50} rx={6} fill="#C9A24A" /><text x={960} y={736} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#3A2A14">JUDGE</text>
+      <rect x={880} y={plate} width={160} height={50} rx={6} fill="#C9A24A" /><text x={960} y={plate + 36} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#3A2A14">JUDGE</text>
       {children}
     </Layer>
     <Layer d={1.25} blur={4}><Dust t={t} n={14} o={0.3} /></Layer>
@@ -90,7 +90,7 @@ export const Gallery: React.FC<{ t: number; children?: React.ReactNode }> = ({ t
 const make = (TL: Timeline, lp: Parameters<typeof lines>[1], yt: boolean, hook: [string, string] = ["I SUED MY BULLY", "FOR $1,000,000"], alt = false) => {
 const { S, F, say } = lines(TL, lp);
 const subs = (t: number) => Math.round(5090000 + t * 700);
-const Part: React.FC<{ t: number }> = ({ t }) => t > S(1) ? null : (
+const Part: React.FC<{ t: number }> = ({ t }) => React.useContext(LongCtx).on || t > S(1) ? null : (
   <div style={{ position: "absolute", top: 300, left: 50, zIndex: 2, padding: "10px 30px", borderRadius: 20, background: "#FFE14A", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 68, color: "#0B0E1A", transform: "rotate(-4deg)" }}>PART 5</div>
 );
 
