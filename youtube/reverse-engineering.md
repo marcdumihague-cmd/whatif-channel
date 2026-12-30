@@ -126,7 +126,7 @@ Here the advice counts, not how the video is cut. One row per tip:
 - **The cartoon question for each one:** does it make the story clearer or the feeling stronger? If it only looks more real, drop it. The user already found one of our looks "too glossy" and "a lot going on".
 
 ### 6D. Our own video
-- Put the retention graph next to the beat table: at each drop, which picture, word and second? At each flat stretch, what held them? Read the graph at 2, 4, 10 and 20 s, before the ending and at the end, with `timeline.json` next to it for the exact line. Always note how old the post was, and compare with our usual video at the same age. A graph from 2-3 h is good enough to learn from: fire1's was the same at 18 h (1 video).
+- Put the retention graph next to the beat table: at each drop, which picture, word and second? At each flat stretch, what held them? Read the graph at 2, 4, 10 and 20 s, before the ending and at the end, with `timeline.json` next to it for the exact line. Always note how old the post was, and compare with our usual video at the same age. fire1's graph at 2.4 h (~1,000 viewers) was the same at 18 h (1 video): enough viewers matters more than hours, see the next line.
 - Skip rate = first 3 seconds. Watch time = the middle. Likes = the feeling. Shares = "you have to see this". Comments = the choice at the end.
 - **How many people are behind the graph?** Under ~500 viewers it can still move a lot: auction showed 45% at 6 s with 124 viewers and 64% with 1,076. Ask for a new one before you change anything.
 - **Holding and reacting are two different things:** a flat curve with few likes, shares and follows means people watched but felt nothing worth pressing a button for. Then look at the feeling, not at the pace.
