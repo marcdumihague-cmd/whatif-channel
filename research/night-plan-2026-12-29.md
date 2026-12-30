@@ -9,12 +9,12 @@ Order (finish one completely before the next: voice, every half second, mouths, 
 - [x] jail1 [final, checked: 37.3 s, -14.3 LUFS, on media] (own trial, comic + orange)
 - [x] kidney3a [final, checked: 42.4 s, -15.0 LUFS] (trial version 1 of Part 3)
 - [x] kidney3b [final, checked: 42.0 s, -14.9 LUFS, on media] (trial version 2: other opening, other surprise, other look)
-- [ ] kidney3 (profile cut: best of the two + what the trials teach; new cut, never the same file)
+- [ ] (from ~13:00 UTC, by the trial task) kidney3 (profile cut: best of the two + what the trials teach; new cut, never the same file)
 - [x] kidney2yt (41.7 s, -14.8) and own7yt (52.4 s, -14.9): final, checked, on media, packaging written
 - [x] user 22:47 UTC: study the mafia-boss series completely -> `research/mafia-boss-study-2026-12-29.md` (main). Hints only. Missing: sound/words, last 30 s of Ep 2
 - [x] blind1 [final, checked: 37.4 s, -14.7 LUFS, on media]: extra own Part 1 with T1, T3-T6 of the study, trial 12-31
 - [x] sessions 1 and 3: hear1, hotdog1, forgot1 checked; long own video (7:12): thumbnails A/B/C and packaging checked 00:50 UTC, pass; session 3 finishes the render and hands it to the user itself (I have not seen the video). mop1 follows
-- [ ] morning message for the user: what is ready, what needs them
+- [ ] morning message for the user (own task, 07:00 UTC)
 
 lockedin's hotdog1 and forgot1: checked, pass.
 Posting 2026-12-30 (UTC), 7 trials + the profile post: 08:00 hear1, 09:00 kidney3a, 10:00 will1, 11:00 kidney3b, 12:00 hotdog1, 13:00 jail1, 15:00 forgot1 (or 12-31). Old plan: 08:00 hear1 | then ~1 h apart: kidney3a, will1, kidney3b, jail1, the others' trials | evening ~18:00 kidney3 on the profile.
