@@ -72,3 +72,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
 - `thumbnails-2026-12-27.md`: thumbnail research: how to read an early click rate, two big studies, what 23 animated-story winners (10M-59M) do, checklist for our long videos
 - `thumbnails-own-2026-12-29.md`: thumbnails and titles of the current "secretly rich" winners (873K, 481K in 3 weeks; 20 thumbnails looked at): the irony tag, MSA's new recipe, our 3 for the long own video
 - `mafia-boss-study-2026-12-29.md`: second-by-second study of a "secret mafia boss at school" animated series the user sent (39.6K saves, 27.4K shares): pace, camera, story engine, cut toolbox, and 8 things to TEST (hints, 1 series, not rules). Tool: `scripts/shot-moves.py`
+- `reel-lessons-2026-12-30.md`: two reels the user sent (the six-level "story ladder", the "12 words" of 3D light) taken apart, each tip with its cartoon version and a test list. How to do such a study: `youtube/reverse-engineering.md`
