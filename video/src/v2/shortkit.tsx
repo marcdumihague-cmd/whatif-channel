@@ -27,7 +27,7 @@ export const BandCard: React.FC<{ t: number; at: number; children: React.ReactNo
 };
 export const BigWord: React.FC<{ t: number; at: number; text: string; c?: string; top?: number; size?: number; ltop?: number }> = ({ t, at, text, c = "#FFFFFF", top: top0 = 760, size = 200, ltop }) => {
   const lc = React.useContext(LongCtx), top = lc.on && ltop ? ltop : top0; // ltop: where it sits in the 16:9 long cut
-  if (t < at || lc.quiet) return null; // a long-cut chapter card or bridge line says it already
+  if (t < at || lc.quiet || (lc.on && top >= 1290)) return null; // a long-cut chapter card or bridge line says it already; from 1290 down it would sit on the 16:9 captions
   const k = pop(t, at);
   return <div style={{ position: "absolute", top, left: 0, right: 0, textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: size, color: c, WebkitTextStroke: `${size * 0.12}px #0B0E1A`, paintOrder: "stroke fill", transform: `scale(${2.2 - 1.2 * Math.min(1, k)}) rotate(-3deg)`, opacity: Math.min(1, k * 1.5) }}>{text}</div>;
 };

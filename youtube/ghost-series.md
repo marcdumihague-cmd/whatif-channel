@@ -36,12 +36,25 @@ hf-check ok, sheet checked (fixed "$" on the subscriber counter, PART badge), re
   "Locked In | Animated Stories": series name + searched words ("animated", "crush", "story" are the top terms in
   `research/hashtags-crush-stories-2026-12-04.md`).
 - Username: **@ghost.animatedstories** (set by the user 2026-12-04). IG user id 17841453463285166.
-- Bio (132/150):
-  Animated POV stories 👻
-  My crush doesn't know I'm her favorite YouTuber
-  New parts often · the top comment decides what happens next 👇
-- Profile picture: `video/out/ghost-avatar.png` (comp `GhostAvatar`): you, smug, GHOST's glowing mask beside your face,
-  "GHOST" under it; checked as a 110 px circle.
+- Bio, new 2026-12-30 (117/150). The old one was about the GHOST series, which is finished. The new one names what all our hits share (kidney1, own1, ghost1: you did
+  something huge, she doesn't know), so it stays true when a series ends:
+  Your crush has no idea what you did. 🤫
+  Animated stories with a twist
+  New parts often · you decide what happens next 👇
+- YouTube channel, also called ghost.animatedstories (user, 2026-12-30). Description (453/1000), nothing about voting there:
+  Your crush has no idea what you did for her. 🤫
+
+  GHOST makes animated stories where YOU are the main character. You have a huge secret, somebody else takes the credit, and sooner or later the truth comes out.
+
+  👻 Short animated stories, told in parts
+  🎬 The full story in one long video when a series is finished
+  💔 Crushes, liars, secret money and very bad decisions
+
+  Subscribe so you don't miss the next part.
+
+  What would you do? Tell me in the comments 👇
+- Profile picture (both accounts) and YouTube banner: `youtube/ghost-profile/` (`video/src/brand/ghost.tsx`): "you" in a ghost sheet, black and white on red, checked as a circle down to 48 px.
+  The banner's middle 1546x423 (all a phone shows) holds the ghost, the name and the crush. Replaces the old GHOST mask picture.
 - Category: Digital creator. Professional account (needed for the API). No link for now. Pin Part 1 once posted.
 
 ## Vote log
