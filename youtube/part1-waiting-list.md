@@ -49,4 +49,5 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 - Judge the video that is up now (kidney3 on the profile, 12-30 18:03 UTC) at 24 h, against kidney2's 98,385 views at 24 h; never at 1-2 h (songkd went from 3,414 at 4 h to 16,847 at 23 h).
 - Flops: Part 4 is the finale: the comments chose NEITHER kidney (many really wrote "C, neither"), "you" die, Brett and her dad pay for it, the end. Make it now so it is ready.
 - Works: the normal Part 4 from the A/B vote.
-- The new series after it: the best Part 1 trial at that moment (jail1, blind1, songkd), profile post with the user's yes.
+- The finale is ready: `kidney4` (PASS, on `media`).
+- The new series after it is in COLOUR with stronger faces (user, 2026-12-30): theo1 first; if its trial fails, the best other Part 1 redrawn in colour. Profile post with the user's yes.
