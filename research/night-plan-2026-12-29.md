@@ -30,6 +30,7 @@ Comment rounds: 22:18, 23:28, 01:15 (own tasks).
 15 scripts/ghost-trial.sh forgot1 "A = tell her 💔" "B = steal the ticket 🎟️"
 12-31 (own task): 08:05 blind1, 13:05 mop1 (misterwhatif, 45.0 s, -14.7 LUFS, checked 01:25 UTC: pass)
 2027-01-01 13:05 (own task): paint1 (misterwhatif, 45.6 s, -14.4 LUFS, checked 01:50 UTC: pass, strong)
+TikTok hand-off 12-31 at 16:00 Spain: own8yt (finale of the own series, by misterwhatif, 55.7 s, -14.7 LUFS, checked every half second 06:45 UTC: pass; file on `media`, caption in main episodes/own8yt/packaging.md). Then kidney2yt from 01-01.
 ```
 
 ## Needs the user
