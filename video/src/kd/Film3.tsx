@@ -44,7 +44,7 @@ const mk = (m: Tm) => { const { s, e, f, w, say } = m;
 export const FilmA = (tl: any, lips: any, live = false) => { // live = the profile cut (kidney3): new lines, new title, cartoon light
   const m = timing(tl, lips), { s, e, w, pre, say } = m, K = mk(m), duration = e("vote") + 0.55;
   const Die: React.FC<P> = ({ t }) => { const c = w("die", 2) - 0.06; return <>
-    <Panel t={t} at={0} x={34} y={330} w={1012} h={840} r={-1} full={c} over={<S><Focus t={t} x={500} y={860} r={780} /></S>}><Room t={t} a={-1} y={640} z={[1.5, 1.72]} r={2}><Brett t={t} x={600} pose="pointAt" face={-0.25} emo="furious" {...say(t, "BRETT")} /></Room></Panel>
+    <Panel t={t} at={0} x={34} y={330} w={1012} h={840} r={-1} full={c} over={<S><Focus t={t} x={500} y={860} r={780} /></S>}><Room t={t} a={-1} y={640} z={[1.5, 1.72]} r={2}><Brett t={t} x={600} seed={live ? 31 : undefined} pose="pointAt" face={-0.25} emo="furious" {...say(t, "BRETT")} /></Room></Panel>
     <Panel t={t} at={c} x={34} y={1200} w={1012} h={540} r={1} from={[1, 0]}><Bed t={t} a={c} emo="shocked" z={[1.25, 1.35]} y={940} /></Panel><Tag t={t} at={c + 0.1} x={70} y={1640} text="YOU" bg="#FFF" c={INK} size={46} /></>; };
   const Told: React.FC<P> = ({ t, a }) => { const c = w("told", 5) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={live ? 560 : 800} r={1} full={c}><Bed t={t} a={a} pose="pointAt" emo="furious" z={[1.35, 1.6]} /></Panel>
@@ -66,7 +66,7 @@ export const FilmA = (tl: any, lips: any, live = false) => { // live = the profi
     <Panel t={t} at={c} x={34} y={1120} w={1012} h={620} r={-1} from={[0, 1]} color><Tube t={t} cross={0} who="?" at={c + 0.2} z={0.62} dy={-190} /></Panel></>; };
   const IvyP: React.FC<P> = ({ t, a }) => { const c = w("ivy", live ? 11 : 9) - 0.06; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={840} r={-1} full={c}><Room t={t} a={a} z={[1.7, 2.05]} y={720}><Ivy t={t} x={600} face={-0.15} light={WARD_LIGHT} pose={[[0, "handOnChest"], [c - 0.3, "thumbToSelf"]]} emo={[[0, "sad"], [c - 0.2, "determined"]]} tears {...say(t, "IVY")} /></Room></Panel>
-    <Panel t={t} at={c} x={34} y={1200} w={1012} h={540} r={1} from={[1, 0]}><Bed t={t} a={c} emo="shocked" tears z={[1.25, 1.35]} y={940} /></Panel><Tag t={t} at={w("ivy", 0) + 0.1} x={70} y={t < c ? 1400 : 1040} text="IVY'S BLOOD" bg={RED} size={54} /></>; };
+    <Panel t={t} at={c} x={34} y={1200} w={1012} h={540} r={1} from={[1, 0]}><Bed t={t} a={c} emo="shocked" tears z={[1.25, 1.35]} y={940} /></Panel><Tag t={t} at={w("ivy", 0) + 0.1} x={70} y={t < c ? (live ? 1290 : 1400) : 1040} text="IVY'S BLOOD" bg={RED} size={54} /></>; };
   const No: React.FC<P> = ({ t, a }) => { const c = w("no", live ? 9 : 4) - 0.08; return <>
     <Panel t={t} at={a} x={34} y={330} w={1012} h={560} r={1} full={c}><Room t={t} a={a} y={740} x={560} z={[1.3, 1.45]}><Ivy t={t} x={790} face={-0.35} light={WARD_LIGHT} emo="cry" tears /><Dad t={t} x={400} face={0.35} light={WARD_LIGHT} pose="reachOut" emo="scared" {...say(t, "DAD")} /></Room></Panel>
     <Panel t={t} at={c} x={34} y={920} w={1012} h={820} r={-1} from={[0, 1]} color over={<S><Focus t={t} x={490} y={620} r={820} c={RED} /></S>}><Stage cam={drift(t, c, C(600, 820, 1.35), C(600, 800, 1.6))}><AbsoluteFill style={GREY}><Ward t={t} showBed={false} /></AbsoluteFill><Plane><g style={GREY}><Dad t={t} x={600} light={WARD_LIGHT} pose="handOnChest" emo="determined" tears {...say(t, "DAD")} /></g><Bean t={t} x={545} y={1110} s={0.95} /></Plane></Stage></Panel>
