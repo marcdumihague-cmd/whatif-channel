@@ -151,7 +151,7 @@ const BED: Partial<Record<PoseName, Partial<Pose>>> = {
 
 // ---------- builds and clothes ----------
 type Build = { sw: number; cw: number; ww: number; hw: number; sp: number; leg: P; arm: P; k: number; nw: number };
-const BUILD: Record<Who, Build> = {
+export const BUILD: Record<Who, Build> = {
   ME: { sw: 126, cw: 110, ww: 100, hw: 104, sp: 372, leg: [250, 228], arm: [194, 180], k: 1, nw: 32 },
   IVY: { sw: 104, cw: 90, ww: 78, hw: 88, sp: 334, leg: [240, 216], arm: [176, 164], k: 0.84, nw: 25 },
   HALE: { sw: 150, cw: 140, ww: 142, hw: 134, sp: 394, leg: [258, 238], arm: [204, 188], k: 1.14, nw: 45 },

@@ -1,0 +1,140 @@
+{
+ "title": "I Saved Her Dog. He Got $50,000 (Part 1)",
+ "series": "dog",
+ "part": 1,
+ "facts": [],
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "NORA": "lily",
+  "COLE": "rich3",
+  "DAD": "older",
+  "COP": "man",
+  "TOBY": "toby"
+ },
+ "lines": [
+  {
+   "id": "drown",
+   "scene": "jetty",
+   "who": "COLE",
+   "text": "Give me the dog, or drown!",
+   "hit": true
+  },
+  {
+   "id": "dived",
+   "scene": "jetty",
+   "who": "NARRATOR",
+   "text": "That's your crush's dog. You jumped in to save him."
+  },
+  {
+   "id": "bucket",
+   "scene": "jetty",
+   "who": "NARRATOR",
+   "text": "So Cole grabs him, and pours a bucket over his own head."
+  },
+  {
+   "id": "cole",
+   "scene": "bank",
+   "who": "NORA",
+   "text": "Cole! You jumped in for him?"
+  },
+  {
+   "id": "foryou",
+   "scene": "bank",
+   "who": "COLE",
+   "text": "For you? I'd drown."
+  },
+  {
+   "id": "money",
+   "scene": "bank",
+   "who": "DAD",
+   "text": "50,000 dollars, son! And a party for you on Saturday!"
+  },
+  {
+   "id": "kiss",
+   "scene": "bank",
+   "who": "NARRATOR",
+   "text": "She kisses him. And you're still in the water.",
+   "hit": true
+  },
+  {
+   "id": "scratch",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "But at 2 a.m., something scratches at your door."
+  },
+  {
+   "id": "found",
+   "scene": "home",
+   "who": "YOU",
+   "text": "Biscuit? How did you find me?"
+  },
+  {
+   "id": "why",
+   "scene": "home",
+   "who": "NORA",
+   "text": "Why is my dog in your house?"
+  },
+  {
+   "id": "stole",
+   "scene": "home",
+   "who": "COLE",
+   "text": "Because he stole him! Arrest him!",
+   "hit": true
+  },
+  {
+   "id": "pulled",
+   "scene": "home",
+   "who": "YOU",
+   "text": "I pulled him out of the lake!"
+  },
+  {
+   "id": "wet",
+   "scene": "home",
+   "who": "NORA",
+   "text": "Cole was soaking wet, Noah."
+  },
+  {
+   "id": "hands",
+   "scene": "home",
+   "who": "COP",
+   "text": "Hands behind your back."
+  },
+  {
+   "id": "cam",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "But her little brother put a camera on that collar.",
+   "hit": true,
+   "pause": 0.65
+  },
+  {
+   "id": "filmed",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "It filmed Cole. And it filmed who left the gate open."
+  },
+  {
+   "id": "please",
+   "scene": "home",
+   "who": "TOBY",
+   "text": "Please don't. Dad will send me away."
+  },
+  {
+   "id": "cut",
+   "scene": "home",
+   "who": "YOU",
+   "text": "I can cut you out. But not tonight."
+  },
+  {
+   "id": "vote",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "Play it now? Or go to jail, and play it at his party? A or B?"
+  }
+ ]
+}

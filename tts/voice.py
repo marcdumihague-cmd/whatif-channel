@@ -178,7 +178,7 @@ def voice(line: dict) -> np.ndarray:
 chunks, timeline, t = [], [], 0.0
 for i, line in enumerate(script["lines"]):
     if i:
-        gap = SCENE_GAP if line["scene"] != script["lines"][i - 1]["scene"] else GAP
+        gap = line.get("pause", SCENE_GAP if line["scene"] != script["lines"][i - 1]["scene"] else GAP)  # "pause": seconds of silence before a big line
         chunks.append(np.zeros(int(gap * SR), dtype=np.float32))
         t += gap
     audio = faster(cached(line))
