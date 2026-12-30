@@ -87,6 +87,7 @@ Kind A and D: this table is the heart of the work, make it complete. Kind B: one
 
 **What-if videos in addition:** how fast does the "if" become real (second)? How does it escalate (body -> friends -> money -> the world)? Which consequence did nobody expect? How are facts hidden inside action? What does "you" want, and who stands in the way?
 **Series in addition:** what must a stranger know in Part N, and how many seconds does that take? What exactly makes them want the next part? What do both options cost?
+**Engine and dead spots:** which machine does every scene repeat (wants something -> it goes wrong -> has to hide it), and what makes the next one worse? Where is the longest stretch without a new fact, place or danger?
 **Villain and hero:** what does the villain do in the first 5 s to be hated? When does the hero win something small?
 **Object:** which thing (a footprint, a coin) carries the story through the whole video?
 **Camera, cuts, acting:** when does the camera stand still, and is the big move saved for the reveal? Which part of the face does the work? What does somebody do while not speaking?
@@ -119,6 +120,8 @@ Here the advice counts, not how the video is cut. One row per tip:
 - **The cartoon question for each one:** does it make the story clearer or the feeling stronger? If it only looks more real, drop it. The user already found one of our looks "too glossy" and "a lot going on".
 
 ### 6D. Our own video
+- Read the graph at 2, 4, 10 and 20 s, before the ending and at the last second (+-2 points, off a picture), and take the word at that second from `video/public/<name>/timeline.json`.
+- Write down how old the post is and compare with our usual video at the SAME age. The curve itself settles early: fire1's at 2.4 h and 18 h were the same (1 video).
 - Put the retention graph next to the beat table: at each drop, which picture, word and second? At each flat stretch, what held them?
 - Skip rate = first 3 seconds. Watch time = the middle. Likes = the feeling. Shares = "you have to see this". Comments = the choice at the end.
 - Compare with one of our videos that did better on the SAME number, and name one difference to test.
@@ -157,6 +160,7 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 |---|---|---|---|
 | 2026-12-30 | ghost | A (story series), B + C (two reels) | first version |
 | 2026-12-30 | ghost | user's request | four kinds of video with their own questions; the manual keeps growing |
+| 2026-12-30 | misterwhatif | D (the user's graphs of texts1 and fire1) | how to read the graph (6D); engine and dead spots (6A) |
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list
