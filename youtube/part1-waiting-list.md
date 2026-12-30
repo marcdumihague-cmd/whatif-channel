@@ -27,6 +27,7 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 | paint1 | The landlord's son burns your grandma's things; the ugly painting in his hand is worth $30,000,000, only you know, and grandma painted a copy | Cole, landlord's son | animated-film (HQ), front yard at dusk, fire light | misterwhatif | finished, NEW version 2026-12-30 (quality check round 1: title, faces, cameras); the older file on `media` is replaced; trial 2027-01-01 13:05 UTC. No new misterwhatif Part 1 until the verdicts |
 | blind1 | Her boyfriend plants her blind grandpa's gold watch on you; the grandpa can see, he's faking it to catch a thief | Preston, her boyfriend | sepia print, only blue | ghost | checked, trial 12-31 |
 | dog1 | You save her dog, a rich liar takes the $50,000; the dog wore a camera | Chase | cut paper | misterwhatif | **given to misterwhatif12 on 12-30** (21.6 h: 11,158 views, 6,494 people, skip 23.2%, 4.8% likes, 411 comments; votes A 262, B 5): rebuild with a B that tempts and no way to "just cut the clip"; rebuilt as `dog2`, planned on misterwhatif12 for 12-31 |
+| theo1 | Your crush texts her dead brother every night; that number is yours now and you answered. Her aunt finds out and makes you text her the house away. Then the real brother writes: he's alive | Carla, her aunt | COLOUR, comic page, stronger faces (user, 2026-12-30) | ghost | PASS, trial posted 12-30 20:18 UTC (media 18141630226814921); Ghost's next series if the kidney series ends |
 
 ## Waiting (passed the trial, no channel free yet)
 | Part 1 | Numbers (24 h) | For |
@@ -48,4 +49,5 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 - Judge the video that is up now (kidney3 on the profile, 12-30 18:03 UTC) at 24 h, against kidney2's 98,385 views at 24 h; never at 1-2 h (songkd went from 3,414 at 4 h to 16,847 at 23 h).
 - Flops: Part 4 is the finale: the comments chose NEITHER kidney (many really wrote "C, neither"), "you" die, Brett and her dad pay for it, the end. Make it now so it is ready.
 - Works: the normal Part 4 from the A/B vote.
-- The new series after it: the best Part 1 trial at that moment (jail1, blind1, songkd), profile post with the user's yes.
+- The finale is ready: `kidney4` (PASS, on `media`).
+- The new series after it is in COLOUR with stronger faces (user, 2026-12-30): theo1 first; if its trial fails, the best other Part 1 redrawn in colour. Profile post with the user's yes.

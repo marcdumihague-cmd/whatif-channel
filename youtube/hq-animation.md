@@ -100,6 +100,7 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 - `pose` and `emo` take one value or a list of `[time, value]`; the body eases between them with anticipation and overshoot.
 - **Poses:** stand, slump, handsPockets, fists, crossArms, handsOnHips, handOnChest, handsClasped, pointAt, phoneToEar, holdPhone,
   cheer, reachOut, hug, armAround, wipeTears, leanPush, typing, pressKey, shrug, thumbToSelf, holdHand, bed. A custom pose object works too.
+- **Stronger faces (user, 2026-12-30; use in every NEW film):** wrap the film in `<BigFaces.Provider value={true}>` (from `head.tsx`): twice the brow travel, squeezed eyes, bigger mouths, cartoon tears, and the feeling stays in the mouth during speech. Off by default so finished films keep their look. Sheet of all emotions, old next to new: `ENTRY=src/hq/test/faces.tsx`, comp `Faces`.
 - **Emotions:** neutral, happy, love, smug, angry, furious, sad, cry, shocked, scared, worried, determined, laugh, asleep. `shocked`, `furious` and `cry` keep the mouth OPEN in silence: on a listener 0.5 s at most, then `worried` / `sad` + `tears`; on a speaker start them when the line starts.
 - **A parent:** `age: 0.95` (bags, crow's feet), greying hair and `bun: true` (hair tied low) on a `bare` DOCTOR; `age: 1` adds forehead lines and reads as a grandmother; 0.55 with long hair reads as a classmate (`video/src/mp/index.tsx`).
 - `face` / `turn` from -1 (left) to 1 (right). `outfit="gown"` puts anyone in a hospital gown. `run={1}` runs. Feet stand at `FLOOR` (1690);

@@ -1,0 +1,110 @@
+{
+ "title": "I Secretly Gave My Crush's Dad My Kidney (Part 4, the end)",
+ "series": "heart",
+ "part": 4,
+ "version": "finale, only if Part 3 flops (user, 2026-12-30)",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.35
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "IVY": "lily",
+  "DAD": "older",
+  "BRETT": "kai",
+  "DOCTOR": "woman2"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "You refused both kidneys?! You're going to die!",
+   "hit": true
+  },
+  {
+   "id": "said",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Ivy's kidney could kill Ivy. Taking yours back kills her dad. So many of you said: take neither."
+  },
+  {
+   "id": "beg",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "No! Take mine! I can't lose you!",
+   "hit": true
+  },
+  {
+   "id": "shake",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You shake your head. And you sign one last paper."
+  },
+  {
+   "id": "loser",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "Is the loser dead yet? I've got a party tonight.",
+   "hit": true,
+   "say": "Is the loser dead yet? I've got a party tonight!"
+  },
+  {
+   "id": "faked",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "You faked your blood test! He lost his last day because of you!"
+  },
+  {
+   "id": "click",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Click. Handcuffs."
+  },
+  {
+   "id": "wait",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "Wait! He can have my kidney!",
+   "hit": true
+  },
+  {
+   "id": "late",
+   "scene": "ward",
+   "who": "DOCTOR",
+   "text": "You were never even a match."
+  },
+  {
+   "id": "back",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "You're the loser, Brett.",
+   "hit": true
+  },
+  {
+   "id": "stops",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Your heart stops. Ivy never lets go of your hand."
+  },
+  {
+   "id": "year",
+   "scene": "park",
+   "who": "NARRATOR",
+   "text": "One year later, her dad runs again. With your kidney."
+  },
+  {
+   "id": "girl",
+   "scene": "park",
+   "who": "NARRATOR",
+   "text": "And this little girl? That last paper gave her your heart."
+  },
+  {
+   "id": "end",
+   "scene": "park",
+   "who": "NARRATOR",
+   "text": "You saved them both. Would you have done it?"
+  }
+ ]
+}

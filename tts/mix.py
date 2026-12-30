@@ -682,6 +682,113 @@ elif name in ("ghost6", "ghost6yt"):  # cues mirror video/src/g6/Short.tsx; ears
     for k in range(5):
         place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
     quiets = [(S(10) - 0.4, S(10))]
+elif name in ("ghost7", "ghost7yt"):  # cues mirror video/src/g7/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("switch/lamp"), 0.2, 0.22)  # the ring light, live
+    chips = es("chips/stack")
+    for k in range(5):
+        place(sfx, chips, S(3) + 0.2 + k * (S(5) - S(3) - 0.6) / 5, 0.22)  # each Super Chat lands
+    place(sfx, es("crowd/cheer"), S(5) + 0.1, 0.12)  # the chat goes wild (soft)
+    place(sfx, es("plate/ceramic"), S(6) + 0.4, 0.18)  # the restaurant
+    place(sfx, es("step/floorboard"), S(9) - 0.5, 0.25)  # Jace walks up
+    place(sfx, es("book/place"), S(10) + 0.1, 0.25)  # the paid bill on the table
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(9) - 0.3, S(9))]
+elif name in ("ghost8", "ghost8yt"):  # cues mirror video/src/g8/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("phone/vibrate"), 0.3, 0.25)  # the call to the restaurant
+    place(sfx, es("chips/stack"), S(1) + 0.4, 0.22)  # SOLD
+    place(sfx, es("plate/ceramic"), S(3) + 0.3, 0.18)  # the restaurant
+    place(sfx, es("step/floorboard"), S(8) + 0.2, 0.25)  # Jace walks out
+    place(sfx, es("book/place"), F(8, 0.55), 0.25)  # page 2
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(10) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(9) - 0.3, S(9))]
+elif name in ("ghost9", "ghost9yt"):  # cues mirror video/src/g9/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("plate/ceramic"), 0.3, 0.2)  # opening night
+    place(sfx, es("chips/stack"), S(4) + 0.3, 0.22)  # $40,000
+    place(sfx, es("plate/ceramic"), S(5) + 0.2, 0.18)  # Zoe's family table
+    place(sfx, es("book/place"), S(7) + 0.3, 0.22)  # the receipt
+    place(sfx, es("step/floorboard"), S(8) + 0.2, 0.25)  # Jace walks in
+    place(sfx, es("book/place"), S(9) + 0.4, 0.25)  # the debt papers
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(9) - 0.3, S(9))]
+elif name in ("ghost10", "ghost10yt"):  # cues mirror video/src/g10/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("book/place"), 0.3, 0.22)  # Dad's papers on the desk
+    place(sfx, es("book/place", seed=2), F(2, 0.75), 0.3)  # the VOID stamp
+    place(sfx, es("chips/stack"), S(4) + 0.3, 0.2)  # the debt drains to $0
+    place(sfx, es("step/floorboard"), S(7) - 0.1, 0.25)  # Zoe bursts in
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(8) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(5) - 0.3, S(5))]
+elif name in ("ghost11", "ghost11yt"):  # cues mirror video/src/g11/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("chips/stack"), 0.35, 0.2)  # the debt drains to $0
+    place(sfx, es("crowd/cheer"), S(2) + 0.2, 0.1)  # 400 masks on the floor
+    place(sfx, es("door/opening"), S(5) - 0.1, 0.25)  # the chaperone walks in
+    for k in range(4):
+        place(sfx, es("step/floorboard", seed=k, events=1), S(5) + 0.3 + k * 0.4, 0.2)  # Dad's steps across the floor
+    place(sfx, es("gasp/breath"), S(7) + 0.1, 0.2)  # Jace
+    beat_ = es("heart/beat")
+    for k in range(5):
+        place(sfx, beat_, S(8) + k * 0.7, 0.3)  # a heartbeat under the vote
+    quiets = [(S(6) - 0.3, S(6))]
+elif name in ("ghostfull", "ownfull"):  # the long cut: each part's own effects (its sfx.wav stem, `mix.py <part> --stem`), laid where
+    # video/src/gl/Long.tsx shows that part's picture (each line owns half the pause on either side), + a swoosh per chapter
+    stems = {}
+    for j, l in enumerate(L):
+        part, base = (l["src"][0], l["src"][2]) if "src" in l else l["vis"]
+        if part not in stems:
+            if name == "ghostfull":
+                stems[part] = sf.read(ROOT / "video/public" / ("ghost12" if part == 12 else f"ghost{part}yt") / "sfx.wav", dtype="float32")[0]
+            else:  # own parts keep stem.wav = voice + effects: the effects are the difference
+                d = ROOT / "video/public" / ("own1yt" if part == 1 else f"own{part}")
+                st, vo = sf.read(d / "stem.wav", dtype="float32")[0], sf.read(d / "voice.wav", dtype="float32")[0]
+                stems[part] = st[:len(vo)] - vo[:len(st)]
+        a = 0 if j == 0 else (E(j - 1) + S(j)) / 2
+        b = n / SR if j == len(L) - 1 else (E(j) + S(j + 1)) / 2
+        src0 = int(max(0, base + a - S(j)) * SR)
+        seg = stems[part][src0:src0 + int(b * SR) - int(a * SR)]
+        sfx[int(a * SR):int(a * SR) + len(seg)] += seg
+        if l.get("chapter"):
+            place(sfx, swoosh(), S(j) - 0.4, 0.12)
+elif name == "ghost12":  # cues mirror video/src/g12/Short.tsx (the FINAL); earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    beat_ = es("heart/beat")
+    for k in range(4):
+        place(sfx, beat_, S(3) + k * 0.6, 0.3)  # you reach for your mask
+    place(sfx, es("gasp/breath"), S(4) + 0.4, 0.2)  # the mask comes off
+    place(sfx, es("chips/stack"), S(5) + 0.3, 0.2)  # the debt climbs back
+    place(sfx, es("crowd/cheer"), S(7) + 0.1, 0.08)  # 400 masks turn around
+    place(sfx, es("phone/vibrate"), S(8) + 0.2, 0.25)  # the clip trends
+    place(sfx, es("chips/stack", seed=1), F(9, 0.55), 0.2)  # +$1,000,000
+    place(sfx, es("door/opening"), S(10) + 0.2, 0.25)  # Jace's door
+    place(sfx, es("chips/stack", seed=2), F(10, 0.5), 0.2)  # paid: the debt drains to $0
+    for k in range(4):
+        place(sfx, es("step/concrete", seed=k, events=1), S(12) + 0.4 + k * 0.4, 0.18)  # Dad walks up
+    place(sfx, es("crowd/cheer", seed=1), S(15) + 0.2, 0.1)  # THE END
+    quiets = [(S(4) - 0.3, S(4))]
+elif name == "own1":  # cues mirror video/src/ow/Short.tsx; earshot foley, soft and low
+    F = lambda i, f: S(i) + (E(i) - S(i)) * f
+    place(sfx, es("chips/stack"), 0.35, 0.2)  # what you secretly own climbs to $2.4 billion
+    place(sfx, es("book/place"), S(2) + 0.2, 0.25)  # the will on the desk
+    for k in range(4):
+        place(sfx, es("step/concrete", seed=k, events=1), 0.15 + S(6) + k * 0.33, 0.18)  # you walk into the boardroom
+    place(sfx, es("book/place", seed=2), S(7) + 0.3, 0.25)  # the layoff list
+    place(sfx, es("phone/vibrate"), S(9) - 0.4, 0.3)  # Ella calls
+    place(sfx, es("door/opening"), S(10) + 0.3, 0.25)  # her dad walks in
+    beat_ = es("heart/beat")
+    for k in range(6):
+        place(sfx, beat_, S(11) + k * 0.7, 0.3)  # a heartbeat under the begging and the question
+    quiets = [(S(8) - 0.3, S(8))]
 elif name == "bg1":  # cues mirror video/src/bg/Short.tsx; earshot foley, soft and low
     F = lambda i, f: S(i) + (E(i) - S(i)) * f
     place(sfx, es("bag/drop"), 0.35, 0.25)  # you catch the falling sign
@@ -978,7 +1085,7 @@ elif name in ("hotdog1", "forgot1"):  # cues mirror video/src/nk/<name>.tsx; sof
         for k in range(5): place(sfx, beat_, W("safe", 3) + k * 0.6, 0.3)
         quiets = [(S(I["know"]) - 0.1, E(I["know"])), (S(I["safe"]) - 0.1, E(I["pen"]))]
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.25)
-elif name == "kidney2":  # cues mirror video/src/kd/Film2.tsx; soft and low
+elif name in ("kidney2", "kidney2yt"):  # cues mirror video/src/kd/Film2.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -988,6 +1095,26 @@ elif name == "kidney2":  # cues mirror video/src/kd/Film2.tsx; soft and low
     place(sfx, es("door/opening"), F("match", 0.62), 0.2)  # Brett walks in
     for k in range(7): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(E(I["fall"]) - 0.4, E(I["doc"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name in ("medal1", "twin1", "clock1", "deal1"):  # cues mirror video/src/sf/<film>.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    if name == "medal1":
+        for a, b in (("medal", "medal"), ("eli", "got")):  # the fire, a low rumble
+            d = E(I[b]) - S(I[a]) if a != b else 2.4
+            place(sfx, flyby(d), S(I[a]), 0.22)
+        place(sfx, impact(), F("prize", 0.05), 0.2); place(sfx, impact(), F("prize", 0.22), 0.2)  # medal, cheque
+    if name == "twin1":
+        place(sfx, thump(), S(I["lift"]) + 0.65, 0.5)  # the doors close
+        for k in range(5): place(sfx, beat_, S(I["hand"]) + k * 0.8, 0.3)
+        place(sfx, click(), F("bet", 0.2), 0.3)
+    if name == "clock1":
+        for k in range(int((E(I["me"]) - F("drop", 0.62)) / 1.0)): place(sfx, beat_, F("drop", 0.62) + k, 0.32)  # her clock runs
+        place(sfx, es("car_engine/start"), S(I["ride"]) - 0.1, 0.18)
+    if name == "deal1":
+        place(sfx, thump(), F("take", 0.75), 0.35); place(sfx, whoosh(0.7), F("cut", 0.55), 0.3); place(sfx, thump(), F("paid", 0.5), 0.5)  # cheque, torn photo, stamp
+    for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
+    quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
@@ -1001,14 +1128,79 @@ elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft 
         place(sfx, click(), F("date", 0.55), 0.3)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name in ("will1", "jail1", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "theo1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    ask = "vote" if "vote" in I else "end"  # kidney4 has no vote
+    quiets = [(S(I[ask]) - 0.2, E(I[ask]) + 0.3)]
+    if name == "will1":
+        place(sfx, es("bag/drop"), F("out", 0.62) + 0.55, 0.3)  # your suitcase lands
+        for k in range(4): place(sfx, click(), S(I["hour"]) + 0.2 + k * 0.5, 0.25); place(sfx, click(), S(I["clock"]) - 0.1 + k * 0.33, 0.3)  # the clock
+        place(sfx, impact(), E(I["clock"]) - 0.12, 0.25)  # midnight
+        place(sfx, flyby(E(I["letter"]) - F("letter", 0.3)), F("letter", 0.3), 0.2)  # the fire under the letter
+        quiets.append((E(I["party"]), S(I["letter"]) + 0.2))
+    elif name == "jail1":
+        place(sfx, thump(), S(I["year"]) + 0.1, 0.45)  # the cell door
+        place(sfx, es("door/opening"), S(I["wrote"]) - 0.1, 0.15)
+        place(sfx, flyby(E(I["burn"]) - F("burn", 0.5)), F("burn", 0.5), 0.22)  # the letters burn
+        place(sfx, click(), F("phone", 0.45), 0.35)  # the old phone turns on
+    elif name == "blind1":
+        place(sfx, es("bag/drop"), F("hand", 0.2), 0.25)  # the watch drops into your pocket
+        place(sfx, thump(), F("door", 0.42), 0.45)  # the door shuts
+        for k in range(3): place(sfx, beat_, S(I["blue"]) - 0.5 + k * 0.5, 0.3)
+        quiets.append((F("door", 0.5), S(I["blue"]) + 0.15))  # silence before he sees you
+        place(sfx, thump(), F("money", 0.5), 0.3)  # the empty safe
+        for k in range(3): place(sfx, thump(), S(I["cops"]) - 0.25 + k * 0.3, 0.35)  # knocks
+    elif name in ("kidney3", "kidney3a"):
+        for k in range(4): place(sfx, beat_, F("walk", 0.6) + k * 0.6, 0.32)  # one hour left
+        place(sfx, click(), F("blood", 0.75), 0.3)
+        quiets.append((E(I["walk"]) - 0.3, E(I["blood"])))
+    elif name == "theo1":
+        place(sfx, click(), F("answer", 0.75), 0.35)  # you send it
+        for k in range(6): place(sfx, click(), F("deal", 0.4) + 0.12 + k * 0.22, 0.2)  # the lie types itself
+        for k in range(3): place(sfx, beat_, F("or", 0.72) + k * 0.5, 0.32)  # ten seconds
+        for k in range(3): place(sfx, beat_, S(I["buzz"]) + k * 0.6, 0.35)
+        for k in range(3): place(sfx, thump(), F("buzz", 0.85) + k * 0.16, 0.3)  # the phone buzzes
+        quiets.append((F("buzz", 0.6), E(I["he"]) + 0.2))  # silence for the message and "Theo is alive"
+    elif name == "kidney4":
+        place(sfx, thump(), S(I["click"]) + 0.05, 0.4)  # the handcuffs
+        for k in range(3): place(sfx, beat_, S(I["back"]) + k * 0.5, 0.3)
+        place(sfx, thump(), F("stops", 0.28), 0.35)  # flatline
+        quiets.append((S(I["stops"]) - 0.1, E(I["stops"]) + 0.3))
+        for k in range(4): place(sfx, beat_, F("girl", 0.6) + k * 0.5, 0.35)  # your heart, in her
+    else:
+        for k in range(3): place(sfx, beat_, 0.1 + k * 0.45, 0.3)
+        place(sfx, thump(), F("where", 0.5), 0.35)  # flatline
+        place(sfx, es("car_engine/start"), S(I["thanks"]) - 0.1, 0.18)
+        for k in range(5): place(sfx, beat_, S(I["ten"]) + k * 0.6, 0.32)
+        place(sfx, thump(), F("match", 0.88), 0.35)  # the heart cracks
+        quiets.append((S(I["match"]) - 0.1, E(I["match"])))
+    for k in range(6): place(sfx, beat_, S(I[ask]) + k * 0.7, 0.3)
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
 sfx = sosfilt(butter(4, 2000, fs=SR, output="sos"), sfx).astype(np.float32)  # cut everything above ~2 kHz
+if "--stem" in sys.argv:  # the effects alone, for the long cut (video/src/gl) to reuse
+    sf.write(pub / "sfx.wav", sfx, SR)
 sf.write(pub / "stem.wav", (voice + sfx).astype(np.float32), SR)  # voice + effects, no music: the long cut (tts/long.py) re-beds it
 BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [164.81, 196.0, 246.94]]),  # Am F Dm Em
+        "song1": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
+        "medal1": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
+        "twin1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
+        "clock1": (100, [[130.81, 155.56, 196.0], [103.83, 130.81, 155.56], [116.54, 138.59, 174.61], [98.0, 123.47, 146.83]]),  # Cm Ab Bbm G
+        "deal1": (108, [[220.0, 261.63, 329.63], [146.83, 174.61, 220.0], [196.0, 246.94, 293.66], [130.81, 164.81, 196.0]]),  # Am Dm G C
         "kidney1yt": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "kidney2": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
+        "kidney2yt": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
+        "will1": (110, [[146.83, 174.61, 220.0], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [116.54, 146.83, 174.61]]),  # Dm F C Bb
+        "blind1": (114, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
+        "jail1": (118, [[220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63]]),  # Am C G F
+        "kidney3": (124, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
+        "theo1": (108, [[174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [130.81, 164.81, 196.0]]),  # F Dm Bb C
+        "kidney4": (112, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
+        "kidney3a": (128, [[164.81, 196.0, 246.94], [146.83, 185.0, 220.0], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # Em D C D
+        "kidney3b": (120, [[164.81, 196.0, 246.94], [220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [123.47, 155.56, 185.0]]),  # Em Am C B
         "twinkd": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "songkd": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb
         "kidney1": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),
