@@ -1,5 +1,5 @@
 {
- "duration": 46.331,
+ "duration": 43.962,
  "lines": [
   {
    "id": "boots",
@@ -22,41 +22,41 @@
    "id": "idea",
    "scene": "yard",
    "who": "NARRATOR",
-   "text": "You found out 10 minutes ago. He has no idea.",
+   "text": "You just found out. He has no idea.",
    "start": 5.233,
-   "end": 8.865
+   "end": 7.724
   },
   {
    "id": "burn",
    "scene": "yard",
    "who": "COLE",
    "text": "You're 2 days late with the rent. So it all burns!",
-   "start": 9.025,
-   "end": 12.196
+   "start": 7.884,
+   "end": 11.055
   },
   {
    "id": "five",
    "scene": "deal",
    "who": "YOU",
    "text": "Wait! I'll buy it. 5 dollars.",
-   "start": 12.456,
-   "end": 14.563
+   "start": 11.315,
+   "end": 13.422
   },
   {
    "id": "why",
    "scene": "deal",
    "who": "COLE",
    "text": "For this trash? Why do you want it so bad?",
-   "start": 14.723,
-   "end": 18.047
+   "start": 13.582,
+   "end": 16.906
   },
   {
    "id": "nora",
    "scene": "deal",
    "who": "NORA",
    "text": "Because it's all she has left of him! Give it back!",
-   "start": 18.207,
-   "end": 21.264
+   "start": 17.066,
+   "end": 20.123
   },
   {
    "id": "price",
@@ -64,16 +64,16 @@
    "who": "COLE",
    "text": "Then it's 9,000 dollars. Or it burns.",
    "hit": true,
-   "start": 21.524,
-   "end": 24.22
+   "start": 20.383,
+   "end": 23.079
   },
   {
    "id": "all",
    "scene": "fire",
    "who": "NARRATOR",
    "text": "That's everything you saved for college. And your grandma pulls you close.",
-   "start": 24.38,
-   "end": 28.322
+   "start": 23.239,
+   "end": 27.181
   },
   {
    "id": "copy",
@@ -82,32 +82,32 @@
    "pause": 0.75,
    "text": "Let it burn, sweetheart. I painted it.",
    "hit": true,
-   "start": 29.072,
-   "end": 32.413
+   "start": 27.931,
+   "end": 31.265
   },
   {
    "id": "which",
    "scene": "gran",
    "who": "YOU",
    "text": "Grandma. You painted the 30 million dollar cat?",
-   "start": 32.573,
-   "end": 35.703
+   "start": 31.425,
+   "end": 34.558
   },
   {
    "id": "forget",
    "scene": "gran",
    "who": "GRAN",
    "text": "And 12 more. They're in the basement.",
-   "start": 35.863,
-   "end": 38.831
+   "start": 34.718,
+   "end": 37.693
   },
   {
    "id": "vote",
    "scene": "vote",
    "who": "NARRATOR",
-   "text": "Show him what he's burning? Or say nothing, and empty his basement tonight? A or B?",
-   "start": 39.091,
-   "end": 45.131
+   "text": "Show him? Or say nothing, and empty his basement tonight? A or B?",
+   "start": 37.953,
+   "end": 42.762
   }
  ]
 }

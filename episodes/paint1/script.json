@@ -8,7 +8,7 @@
  "lines": [
   {"id": "boots", "scene": "yard", "who": "COLE", "text": "Your dead husband's painting? Nice doormat, grandma!"},
   {"id": "secret", "scene": "yard", "who": "NARRATOR", "text": "That painting is worth 30 million dollars.", "hit": true},
-  {"id": "idea", "scene": "yard", "who": "NARRATOR", "text": "You found out 10 minutes ago. He has no idea."},
+  {"id": "idea", "scene": "yard", "who": "NARRATOR", "text": "You just found out. He has no idea."},
   {"id": "burn", "scene": "yard", "who": "COLE", "text": "You're 2 days late with the rent. So it all burns!"},
   {"id": "five", "scene": "deal", "who": "YOU", "text": "Wait! I'll buy it. 5 dollars."},
   {"id": "why", "scene": "deal", "who": "COLE", "text": "For this trash? Why do you want it so bad?"},
@@ -18,6 +18,6 @@
   {"id": "copy", "scene": "gran", "who": "GRAN", "pause": 0.75, "text": "Let it burn, sweetheart. I painted it.", "hit": true},
   {"id": "which", "scene": "gran", "who": "YOU", "text": "Grandma. You painted the 30 million dollar cat?"},
   {"id": "forget", "scene": "gran", "who": "GRAN", "text": "And 12 more. They're in the basement."},
-  {"id": "vote", "scene": "vote", "who": "NARRATOR", "text": "Show him what he's burning? Or say nothing, and empty his basement tonight? A or B?"}
+  {"id": "vote", "scene": "vote", "who": "NARRATOR", "text": "Show him? Or say nothing, and empty his basement tonight? A or B?"}
  ]
 }

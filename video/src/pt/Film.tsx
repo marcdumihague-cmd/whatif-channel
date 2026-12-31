@@ -49,7 +49,7 @@ const Burn: React.FC<P> = ({ t, a, b }) => { const k = clamp((t - O1 - 0.45) / 0
 const S1 = f("secret", 0.5);
 const Secret: React.FC<P> = ({ t, a, b }) => <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(625, 1040, 1.28, -2), C(625, 1030, 1.36, 0)], [S1, C(630, 1000, 1.3, 1), C(625, 990, 1.42, 0)]]), [S1 + 0.1])}>
-    <Yard t={t}><Barrel t={t} x={480} boost={0.7} /><Over t={t} mud={1} emo="smug" price={S1 + 0.1} /></Yard>
+    <Yard t={t}><Barrel t={t} x={480} boost={0.7} /><Over t={t} mud={1} emo="smug" price={S1 + 0.1} x={960} ps={0.82} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.4} />
   <FX.Sparks x={330} y={680} t={t} at={S1 + 0.12} c="#7CFFB2" n={16} />
@@ -136,15 +136,17 @@ const Forget: React.FC<P> = ({ t, a, b }) => t < G1 ? <>
   <FX.Grade mood="golden" o={0.45} />
 </> : <Cellar t={t} a={G1} count />;
 const Cellar: React.FC<{ t: number; a: number; count?: boolean }> = ({ t, a, count }) => <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.05 * (t - a)})` }}><g transform={count ? undefined : "translate(0 130)"}><Basement t={t} at={count ? a : -9} /></g>{!count && <rect width={1080} height={134} fill="#2A2450" />}{count && <Price t={t} at={a + 0.1} x={540} y={250} s={1.35} text={money((t - a - 0.1) / 0.85)} />}</svg><AbsoluteFill style={{ boxShadow: "inset 0 0 220px 80px #14123A" }} /></AbsoluteFill>;
-const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.32), h = f("vote", 0.56), r = f("vote", 0.84), hot = r + 0.2; // A: you point at it; B: the cellar; then it catches fire and you smile
+const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.2), h = f("vote", 0.42), r = f("vote", 0.84), hot = r + 0.2; // A: you point at it; B: the cellar; then it catches fire and you smile
   return t >= h && t < r ? <><Cellar t={t} a={h} />{cards(t)}</> : <>
   <Stage cam={cuts(t, b, [[a, C(540, 805, 1.04, 0), C(545, 800, 1.1, 0)], [q, C(555, 800, 1.1, -2), C(550, 795, 1.17, 0)], [r, C(540, 805, 1.04, 0), C(540, 800, 1.1, 0)]], 0.7)}>
-    <Yard t={t}><Actor who="NOAH" t={t} x={145} pose={[[0, "pointAt"], [q, "stand"]]} emo={[[0, "determined"], [q, "smug"], [hot + 0.1, "happy"]]} face={0.3} turn={0.35} {...LI} />
+    <Yard t={t}><Actor who="NOAH" t={t} x={145} pose={[[0, { lean: 6, sh: 8, head: 4, R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 175, y: 60, h: 0, s: "grip", z: 1 } }], [q + 0.15, "stand"]]} holdL={t < q + 0.15 ? <Phone /> : undefined} emo={[[0, "determined"], [q, "smug"], [hot + 0.1, "happy"]]} face={0.3} turn={0.35} {...LI} />
       <Barrel t={t} x={480} /><Over t={t} x={930} mud={1} burn={clamp((t - hot) / 0.7)} emo={[[0, "smug"], [q, "laugh"], [r, "smug"], [hot + 0.2, "laugh"]]} ps={0.72} price={a - 1} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
   {cards(t)}
 </>; };
+// "Show him": the match on your phone, held up in his face
+const Phone: React.FC = () => <g transform="translate(6 -70)" stroke="#1A1428" strokeWidth={7}><rect x={-74} y={-128} width={148} height={250} rx={20} fill="#2B2F48" /><rect x={-60} y={-112} width={120} height={218} rx={10} fill="#FFFFFF" strokeWidth={4} /><g transform="translate(0 -34)"><Cat s={0.3} /></g><rect x={-54} y={48} width={108} height={42} rx={9} fill="#10A858" strokeWidth={4} /><text y={80} textAnchor="middle" fontFamily={FX.font} fontWeight={900} fontSize={34} fill="#FFFFFF" stroke="none">$30M</text></g>;
 const cards = (t: number) => <><FX.VoteCards t={t} at={s("vote") + 0.05} a={["SHOW HIM", "what he is burning"]} b={["SAY NOTHING", "empty his basement"]} />
   <FX.FollowPill t={t} at={f("vote", 0.62)} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} /></>;
 const SHOTS: [string, React.FC<P>][] = [["boots", Boots], ["secret", Secret], ["idea", Idea], ["burn", Burn], ["five", Five], ["why", Why], ["nora", NoraShot], ["price", PriceShot], ["all", All], ["copy", Copy], ["which", Which], ["forget", Forget], ["vote", Vote]];
