@@ -1,0 +1,105 @@
+{
+ "title": "I Was Switched At Birth With My Bully (Part 1)",
+ "series": "switch",
+ "part": 1,
+ "pace": {
+  "gap": 0.2,
+  "scene_gap": 0.32,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "TRENT": "rich3",
+  "NURSE": "grandma",
+  "YOU": "you"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "spot",
+   "scene": "lot",
+   "who": "TRENT",
+   "text": "Get your trash mom off my parking spot!",
+   "hit": true
+  },
+  {
+   "id": "his",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "She isn't your mom. She's his.",
+   "hit": true
+  },
+  {
+   "id": "punch",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "But nobody knows that yet. So you stand up for her, and he knocks you out."
+  },
+  {
+   "id": "know",
+   "scene": "ward",
+   "who": "NURSE",
+   "text": "Oh no. I know you."
+  },
+  {
+   "id": "paid",
+   "scene": "ward",
+   "who": "NURSE",
+   "text": "2 boys, born the same night. I was paid to switch you.",
+   "say": "Two boys, born the same night. I was paid to switch you."
+  },
+  {
+   "id": "hair",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Look at his hair. Now look at hers.",
+   "hit": true
+  },
+  {
+   "id": "yours",
+   "scene": "house",
+   "who": "NARRATOR",
+   "text": "So the cars, the mansion, 2 billion dollars? That's all yours.",
+   "say": "So the cars, the mansion, two billion dollars? That's all yours."
+  },
+  {
+   "id": "year",
+   "scene": "ward",
+   "who": "TRENT",
+   "text": "So she told you. I've known for a year.",
+   "hit": true
+  },
+  {
+   "id": "open",
+   "scene": "ward",
+   "who": "TRENT",
+   "text": "Open your mouth, and that waitress sleeps on the street!"
+  },
+  {
+   "id": "mom",
+   "scene": "ward",
+   "who": "YOU",
+   "text": "That waitress is your mom."
+  },
+  {
+   "id": "band",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "And the nurse kept your baby bracelet. With his last name on it."
+  },
+  {
+   "id": "want",
+   "scene": "ward",
+   "who": "TRENT",
+   "text": "Wait! What do you want?!",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Tell his parents tonight? Or switch lives with him for 30 days? A or B?",
+   "say": "Tell his parents tonight? Or switch lives with him for thirty days? A or B?"
+  }
+ ]
+}

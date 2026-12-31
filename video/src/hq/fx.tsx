@@ -427,7 +427,7 @@ export const HookTitle: React.FC<{ t: number; l1: string; l2: string; until: num
   const last = rows[rows.length - 1], lw = width(last.s, last.size), s = (twos(t) >> 2) % 2, under = easeOut(t, 0.25, 0.6) * (1 - ease(t, until, until + 0.2));
   return (
     <Screen>
-      {under > 0.02 && <><path d={brush(540 - lw * 0.47, 540 + lw * 0.45, y + tot / 2 + 14, 30, 8 + s, under)} fill={INK} /><path d={brush(540 - lw * 0.45, 540 + lw * 0.43, y + tot / 2 + 12, 15, 8 + s, under)} fill={mix(c, "#FF4D78", 0.75)} /></>}
+      {under > 0.02 && <><path d={brush(540 - lw * 0.47, 540 + lw * 0.45, y + tot / 2 + 14, 30, 8 + s, under)} fill={INK} /><path d={brush(540 - lw * 0.45, 540 + lw * 0.43, y + tot / 2 + 12, 15, 8 + s, under)} fill={mix(c, "#FF4D78", c === "#38B6FF" ? 0 : 0.75)} /></>}
       {rows.map((r, ri) => {
         const g = layout(r.s, r.size, -r.size * 0.012), base = n, cy = Y + r.size * 0.53; n += g.length; Y += r.size * 1.06;
         return (

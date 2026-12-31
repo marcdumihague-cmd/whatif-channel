@@ -1,0 +1,290 @@
+{
+ "duration": 42.99,
+ "lines": [
+  {
+   "id": "arms",
+   "scene": "church",
+   "who": "RYDER",
+   "text": "He died in my arms!",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.473,
+   "at": [
+    0.0,
+    0.16,
+    0.4,
+    0.66,
+    0.76
+   ]
+  },
+  {
+   "id": "yours",
+   "scene": "church",
+   "who": "NARRATOR",
+   "text": "That's your funeral. And you're standing right behind him.",
+   "hit": true,
+   "start": 1.673,
+   "end": 4.341,
+   "at": [
+    1.67,
+    1.93,
+    2.01,
+    2.93,
+    2.97,
+    3.07,
+    3.35,
+    3.65,
+    3.85
+   ]
+  },
+  {
+   "id": "hand",
+   "scene": "church",
+   "who": "RYDER",
+   "text": "I held his hand until the very end!",
+   "start": 4.541,
+   "end": 6.947,
+   "at": [
+    4.54,
+    4.88,
+    5.1,
+    5.3,
+    5.58,
+    5.84,
+    6.1,
+    6.44
+   ]
+  },
+  {
+   "id": "knife",
+   "scene": "mountain",
+   "who": "NARRATOR",
+   "text": "He held a knife. And he cut your rope.",
+   "hit": true,
+   "start": 7.267,
+   "end": 9.713,
+   "at": [
+    7.27,
+    7.57,
+    7.73,
+    7.85,
+    8.45,
+    8.57,
+    8.67,
+    8.87,
+    9.05
+   ]
+  },
+  {
+   "id": "snow",
+   "scene": "mountain",
+   "who": "NARRATOR",
+   "text": "The snow caught you. It took you 3 days to get home.",
+   "say": "The snow caught you. It took you three days to get home.",
+   "start": 9.913,
+   "end": 12.872,
+   "at": [
+    9.91,
+    10.05,
+    10.23,
+    10.55,
+    11.17,
+    11.25,
+    11.39,
+    11.68,
+    11.77,
+    12.05,
+    12.27,
+    12.37
+   ]
+  },
+  {
+   "id": "watch",
+   "scene": "church",
+   "who": "NARRATOR",
+   "text": "Now he's wearing your watch, and hugging your mom.",
+   "start": 13.192,
+   "end": 15.766,
+   "at": [
+    13.19,
+    13.61,
+    13.79,
+    13.97,
+    14.13,
+    14.75,
+    14.91,
+    15.05,
+    15.29
+   ]
+  },
+  {
+   "id": "son",
+   "scene": "church",
+   "who": "RYDER",
+   "text": "Don't cry. I'm your son now.",
+   "start": 15.966,
+   "end": 18.018,
+   "at": [
+    15.97,
+    16.27,
+    16.95,
+    17.15,
+    17.23,
+    17.45
+   ]
+  },
+  {
+   "id": "will",
+   "scene": "will",
+   "who": "LAWYER",
+   "text": "His company, worth 40 million dollars, goes to his best friend.",
+   "say": "His company, worth forty million dollars, goes to his best friend.",
+   "start": 18.338,
+   "end": 21.754,
+   "at": [
+    18.34,
+    18.62,
+    18.9,
+    19.49,
+    19.68,
+    20.14,
+    20.66,
+    20.7,
+    20.92,
+    21.04,
+    21.2
+   ]
+  },
+  {
+   "id": "dead",
+   "scene": "church",
+   "who": "RYDER",
+   "text": "You were always worth more dead.",
+   "hit": true,
+   "start": 22.074,
+   "end": 23.9,
+   "at": [
+    22.07,
+    22.35,
+    22.47,
+    22.73,
+    23.09,
+    23.31
+   ]
+  },
+  {
+   "id": "cond",
+   "scene": "will",
+   "who": "LAWYER",
+   "text": "On one condition. You live in his house, alone, for 7 nights.",
+   "say": "On one condition. You live in his house, alone, for seven nights.",
+   "start": 24.22,
+   "end": 28.158,
+   "at": [
+    24.22,
+    24.54,
+    24.68,
+    25.6,
+    25.64,
+    25.8,
+    25.94,
+    26.08,
+    26.58,
+    27.28,
+    27.52,
+    27.6
+   ]
+  },
+  {
+   "id": "wrote",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "He doesn't know that you wrote that last night.",
+   "start": 28.478,
+   "end": 30.518,
+   "at": [
+    28.48,
+    28.78,
+    29.06,
+    29.2,
+    29.38,
+    29.46,
+    29.62,
+    29.82,
+    30.02
+   ]
+  },
+  {
+   "id": "with",
+   "scene": "house",
+   "who": "NARRATOR",
+   "text": "Or that he won't be alone in there.",
+   "hit": true,
+   "start": 30.838,
+   "end": 32.377,
+   "at": [
+    30.84,
+    31.14,
+    31.28,
+    31.38,
+    31.56,
+    31.64,
+    31.82,
+    32.0
+   ]
+  },
+  {
+   "id": "hug",
+   "scene": "church",
+   "who": "MOM",
+   "text": "I just want to hug him one more time.",
+   "start": 32.697,
+   "end": 34.871,
+   "at": [
+    32.7,
+    33.04,
+    33.43,
+    33.5,
+    33.6,
+    33.76,
+    33.94,
+    34.08,
+    34.26
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "church",
+   "who": "NARRATOR",
+   "text": "Hug her now, and lose your only chance to prove it? Or stay dead, and haunt him for 7 nights? A or B?",
+   "say": "Hug her now, and lose your only chance to prove it? Or stay dead, and haunt him for seven nights? A or B?",
+   "start": 35.071,
+   "end": 41.79,
+   "at": [
+    35.07,
+    35.47,
+    35.63,
+    36.23,
+    36.39,
+    36.55,
+    36.73,
+    36.93,
+    37.19,
+    37.41,
+    37.65,
+    38.21,
+    38.25,
+    38.43,
+    38.97,
+    39.11,
+    39.33,
+    39.49,
+    39.76,
+    39.85,
+    40.57,
+    41.25,
+    41.31
+   ]
+  }
+ ]
+}

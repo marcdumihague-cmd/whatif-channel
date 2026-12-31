@@ -1169,7 +1169,7 @@ elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft 
         place(sfx, click(), F("date", 0.55), 0.3)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "theo1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
+elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "theo1", "funeral1", "switch1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -1218,6 +1218,28 @@ elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidne
         for k in range(3): place(sfx, beat_, S(I["buzz"]) + k * 0.6, 0.35)
         for k in range(3): place(sfx, thump(), F("buzz", 0.85) + k * 0.16, 0.3)  # the phone buzzes
         quiets.append((F("buzz", 0.6), E(I["he"]) + 0.2))  # silence for the message and "Theo is alive"
+    elif name == "funeral1":
+        at_ = lambda k, n: L[I[k]]["at"][n]  # when word n is said
+        for k in range(3): place(sfx, swoosh(0.22), at_("knife", 5) + k * 0.19, 0.2)  # the blade goes back and forth
+        place(sfx, es("cloth/tear"), at_("knife", 8) - 0.05, 0.22); place(sfx, flyby(1.0), at_("knife", 8) + 0.1, 0.3)  # the rope, the fall
+        place(sfx, thump(), at_("snow", 2), 0.5)  # you land in the snow
+        for k in range(5): place(sfx, es("step/powder"), at_("snow", 4) + k * 0.34, 0.3)
+        place(sfx, es("paper/ball"), S(I["will"]) + 0.05, 0.14); place(sfx, thump(), at_("will", 3), 0.4)  # the will, the amount
+        for k in range(7): place(sfx, click(), at_("cond", 9) - 0.3 + k * 0.15, 0.3)  # seven nights
+        for k in range(8): place(sfx, click(), S(I["wrote"]) + 0.05 + k * 0.13, 0.16)  # you type
+        place(sfx, thump(), S(I["with"]) + 0.42, 0.35)  # the light in the window
+        for k in range(3): place(sfx, beat_, at_("with", 5) - 0.1 + k * 0.45, 0.34)
+        quiets.append((E(I["cond"]) + 0.1, at_("wrote", 5)))  # it gets quiet before you hear who wrote it
+    elif name == "switch1":
+        at_ = lambda k, n: L[I[k]]["at"][n]
+        place(sfx, es("punch/body"), at_("punch", 12), 0.35); place(sfx, thump(), at_("punch", 12) + 0.02, 0.5)
+        place(sfx, es("bag/drop"), at_("paid", 6) + 0.1, 0.22)  # the money
+        place(sfx, swoosh(0.5), at_("paid", 10), 0.3)  # the babies change places
+        for k in range(6): place(sfx, es("chips/stack"), at_("yours", 4) + k * 0.12, 0.12)  # 2 billion
+        place(sfx, es("door/opening"), E(I["yours"]) + 0.05, 0.16)  # he is in the room
+        for k in range(3): place(sfx, beat_, at_("mom", 4) - 0.2 + k * 0.45, 0.32)
+        place(sfx, click(), at_("band", 9), 0.4)
+        quiets.append((E(I["open"]) - 0.05, S(I["band"]) + 0.1))  # his own words back, in silence
     elif name == "kidney4":
         for q in (3, 8): place(sfx, swoosh(0.2), L[I["said"]]["at"][q] + 0.05, 0.22); place(sfx, swoosh(0.2), L[I["said"]]["at"][q] + 0.21, 0.22)  # crossed out
         for k in range(4): place(sfx, click(), L[I["said"]]["at"][11] - 0.1 + k * 0.17, 0.25)  # the comments
@@ -1279,6 +1301,8 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "jail1": (118, [[220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63]]),  # Am C G F
         "kidney3": (124, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
         "theo1": (108, [[174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [130.81, 164.81, 196.0]]),  # F Dm Bb C
+        "funeral1": (96, [[130.81, 155.56, 196.0], [103.83, 130.81, 155.56], [155.56, 196.0, 233.08], [116.54, 146.83, 174.61]]),  # Cm Ab Eb Bb
+        "switch1": (122, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
         "kidney4": (112, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "kidney3a": (128, [[164.81, 196.0, 246.94], [146.83, 185.0, 220.0], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # Em D C D
         "kidney3b": (120, [[164.81, 196.0, 246.94], [220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [123.47, 155.56, 185.0]]),  # Em Am C B
