@@ -239,4 +239,55 @@ Z05 | yes | In lessons.md: bars of a cell sit at fixed places, so put a face bet
 Z04 | yes | Second look on the final sheet as a stranger: story clear without Part 1.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added without being asked: the bars open for you and close on him, the dark driver, the mom in the doorway at 15 s (seen again on a second watch), the video that turns into the call, the growing money, the cost of each choice under the cards.
+
+LOOKED AT [ab9f88d1a786218d3289d91865205c86]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | You let him |  | 
+LOOK 1.0 | to jail for you?! |  | 
+LOOK 2.0 | You did a |  | 
+LOOK 3.0 | year in jail for his |  | 
+LOOK 4.0 | for his crash. Now she's |  | 
+LOOK 5.0 | seen the video. |  | 
+LOOK 6.0 | He runs for |  | 
+LOOK 7.0 | for his car. But this |  | 
+LOOK 8.0 | But this time, you're in |  | 
+LOOK 9.0 | the driver's seat. |  | 
+LOOK 10.0 | Please, man! I |  | 
+LOOK 11.0 | can't go to prison! |  | 
+LOOK 12.0 | You did 1 year |  | 
+LOOK 13.0 | year for him. Now he |  | 
+LOOK 14.0 | he gets 10. |  | 
+LOOK 15.0 | You lost a whole |  | 
+LOOK 16.0 | whole year... for me? |  | 
+LOOK 17.0 | She finally hugs |  | 
+LOOK 18.0 | finally hugs you. But the |  | 
+LOOK 19.0 | is still playing. |  | 
+LOOK 20.0 | The night they |  | 
+LOOK 21.0 | locked you up, Dean called |  | 
+LOOK 22.0 | called his mom. |  | 
+LOOK 23.0 | Good. Let that |  | 
+LOOK 24.0 | that loser rot in there. |  | 
+LOOK 24.5 | loser rot in there. Nobody |  | 
+LOOK 25.0 | rot in there. Nobody will |  | 
+LOOK 25.5 | there. Nobody will miss him. |  | 
+LOOK 26.0 | Nobody will miss him. |  | 
+LOOK 26.5 | will miss him. |  | 
+LOOK 27.0 | $300,000. And Lia |  | 
+LOOK 27.5 | $300,000. And Lia |  | 
+LOOK 28.0 | $300,000. And Lia |  | 
+LOOK 28.5 | $300,000. And Lia |  | 
+LOOK 29.0 | $300,000. And Lia never hears |  | 
+LOOK 29.5 | Lia never hears that. |  | 
+LOOK 30.0 | never hears that. |  | 
+LOOK 30.5 | never hears that. |  | 
+LOOK 31.0 | Send her mom |  | 
+LOOK 31.5 | Send her mom to prison |  | 
+LOOK 32.0 | to prison too? Or take |  | 
+LOOK 32.5 | to prison too? Or take |  | 
+LOOK 33.0 | too? Or take the money, |  | 
+LOOK 33.5 | the money, and lie to |  | 
+LOOK 34.0 | and lie to Lia? A |  | 
+LOOK 34.5 | lie to Lia? A or |  | 
+LOOK 35.0 | Lia? A or B? |  | 
+LOOK 35.5 | A or B? |  | 
 VERDICT: PASS 2026-12-31 12:48 UTC [ab9f88d1a786218d3289d91865205c86]

@@ -239,7 +239,7 @@ F10★ | yes | Three rounds of 7 big pages; the words over the mouths at 3 s and
 G11★ | 8 | Weakest: 20-21 s, the cheer is short and stiff. The city crossed out until one haircut is left (26-29 s) is what makes you stay
 Z07★ | fixed | "The text is on his mouth": fixed. "Why would only one person match": that is the story's bad luck, said out loud. About the ending: "just lie, who cares": that is B. About a body: "kidneys sit in the back": seen from the front it lies at the side of the belly, scar and bandage are there
 
-LOOKED AT [5bb1199caafe42faa0e9069743cdec19]
+LOOKED AT [ac7ac34ddef84bd04acfdc8063bb9afb]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | You gave your | You before the grey building, a small red stain on your sweater, red title on top | ok
 LOOK 1.0 | your crush's dad a kidney. | Her dad laughs with a red kidney beating on his belly | ok
@@ -256,7 +256,7 @@ LOOK 11.0 | stitches are fresh. It was | Closer, he looks straight at you | ok
 LOOK 12.0 | It was you? | Below: your tired face for the first time in this scene | ok
 LOOK 13.0 | You saved my dad. | Ivy with her hand on her chest, wide eyes | ok
 LOOK 14.0 | saved my dad. And you | She closer, freckles, mouth open | ok
-LOOK 15.0 | let us laugh at you? | Below: she stands next to you with a hand on your arm, both faces free | ok
+LOOK 15.0 | let us laugh at you? | Below: she cries next to you with a hand on your arm, both mouths free above the words | ok
 LOOK 16.0 | Brett. The truck. | Dad points away, brows down, fist at his side | ok
 LOOK 17.0 | Brett. The truck. The money. | Same, mouth shut, he waits | ok
 LOOK 18.0 | truck. The money. Give it | Below: Brett sad in front of the red truck, -$500,000 | ok
@@ -295,4 +295,4 @@ LOOK 39.5 | Ivy, and live? Which one | Same, words on his jacket | ok
 LOOK 40.0 | Ivy, and live? Which one | Below: you in bed, sad, green tick in the pill | ok
 LOOK 40.5 | one would you pick? | Both cards bright, tears on your cheeks | ok
 LOOK 41.0 | would you pick? | Last picture: you with half-shut eyes between the two choices | ok
-VERDICT: NOT YET 2026-12-31 19:59 UTC, 10 open
+VERDICT: NOT YET 2026-12-31 20:16 UTC, 1 open
