@@ -68,6 +68,23 @@
   "text": "Are you serious right now? Three percent? Oh my gosh. Fine. But if we're stuck here, I'm getting free pizza.",
   "design": "A sixteen year old girl with a clear, warm teenage voice, witty and sarcastic but secretly amused, quick comebacks, a little breathless. Emotion: teasing, sarcastic, playful."
  },
+ "boy": {
+  "text": "Hey! Wait for me! I saw it, I really saw it, and I'm going to tell everybody what happened.",
+  "design": "A ten year old American boy with a high, small, clear child's voice. Honest, a little nervous, brave.",
+  "note": "Little brother in medal1 (seed 11)."
+ },
+ "vera": {
+  "text": "Oh, please. You really thought you could walk in here, in my house, and tell me what to do? How adorable. Now get out!",
+  "design": "A wealthy, elegant woman in her mid forties with a rich, cold, cutting voice in a lower female pitch, crisp and clear. Emotion: contemptuous, loud when angry, mocking sweetness."
+ },
+ "gwen": {
+  "text": "How dare you come back here, after everything you did to my family! Get off my porch, right now! I never want to see you again!",
+  "design": "An American mother in her late forties with a strong, warm but furious voice in a normal female pitch, raw with grief and anger, clear words. Emotion: furious, hurt, shouting."
+ },
+ "dean": {
+  "text": "Hey, relax, man. Nobody's ever gonna find out, okay? It's your word against mine. And who do you think they're gonna believe?",
+  "design": "An eighteen year old American male with a low, smooth, slightly raspy voice, athletic and confident, speaking quickly and clearly. Emotion: cocky, threatening under a friendly smile, desperate when scared."
+ },
  "toby": {
   "text": "Wait, please, please don't tell anybody. I didn't mean to do it. I just forgot, and now everybody is looking for him.",
   "design": "A real nine year old American boy with a small, high, soft child's voice, unbroken, slightly breathless. He is scared and close to tears, pleading quietly. Emotion: afraid, sorry, begging."
@@ -79,5 +96,21 @@
  "richard": {
   "text": "Thank you. Thank you all for coming. You have no idea what this means to me. Now smile, and stay out of my way.",
   "design": "A handsome, wealthy American man in his late forties with a deep, smooth, resonant low voice, polished like a politician, charming on the surface and ice cold underneath, speaking with authority. Emotion: controlled, commanding, contemptuous."
+ },
+ "victor": {
+  "text": "You really thought you could find me? Sit down. I've been waiting for this moment for a very long time.",
+  "design": "A man in his late thirties with a deep, smooth, charming voice that turns cold and threatening. Slow, confident, low pitch, clear American English."
+ },
+ "emma": {
+  "text": "Oh my gosh, look at this ring! I can't believe it, I'm so happy right now!",
+  "design": "A warm, happy young woman in her early twenties, bright and in love, soft natural American English, not shrill."
+  },
+ "rick": {
+  "text": "Listen, buddy. I got big money on this fight, and I never lose. You hear me? So hit him, and hit him hard.",
+  "design": "An American man in his fifties with a very deep, rough, gravelly male voice, a sneering bully with a thick chest, speaks loud and threatening, low pitch."
+ },
+ "nana": {
+  "text": "What are you waiting for, kid? An invitation? Hands up, chin down, and hit something before I get in there and do it myself!",
+  "design": "A tiny, feisty American grandmother in her mid seventies with a raspy, low, gravelly old woman's voice, a tough boxing coach who barks orders, quick, dry and very funny. Emotion: bossy, impatient, secretly loving."
  }
 }

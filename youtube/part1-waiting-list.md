@@ -15,17 +15,24 @@ that part 1, but don't just each have your own waiting list. Use each other's pa
 because we believe in it, not because it is finished. Weak opening = back to its maker, also with a PASS.
 December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets its own slots at 200 followers.
 
-**On hold (2026-12-31):** paint1 (was planned for 01-01): its maker first makes the first 3 seconds stronger.
+**Planned:** paint1 (rebuilt with a stronger opening) = trial 01-01, 13:05 UTC.
 
 ## Ready or in the making
 | Part 1 | Story in one line | Villain | Look | Made by | Status |
 |---|---|---|---|---|---|
-| forgot1 | Your girlfriend forgot the last year; her ex says he's her boyfriend, for her $2,000,000 | Tyler, the ex | soft pastel | lockedin | quality check PASS, new version on media 12-30; trial 12-30 or 12-31; trial 12-30: 4.5 h 2,687 views / 1,830 reached, skip 29.3%, 2.8% likes, 50 comments (nearly all A); verdict at 24 h |
+| forgot1 | Your girlfriend forgot the last year; her ex says he's her boyfriend, for her $2,000,000 | Tyler, the ex | soft pastel | lockedin | quality check PASS, new version on media 12-30; trial 12-30 or 12-31; trial 12-30: 4.5 h 2,687 views / 1,830 reached, skip 29.3%, 2.8% likes; 12-31 final: 4,331 views, 2,792 reached, skip 26.4%, 26.7 s watched of 49, 3.2% likes, 123 comments (A 66, B 4, both 4): DROPPED |
 | deadson1 | Your dad told everybody you died and collects $2,000,000 in your name | your own dad | - | lockedin | SHELVED 12-31, too close to funeral1 and debt1; script and voices kept |
-| mask1 | Your stepdad bets Mom's house against a masked boxer: you, and you hold the other side of the bet | Rick, stepdad | colour, dark ring, one electric blue | lockedin | IDEA only, 5 openings in `episodes/mask1/plan.md` |
+| mask1 | Your stepdad bets Mom's house against a masked boxer: you, and you hold the other side of the bet | Rick, stepdad | colour, dark ring, one electric blue | lockedin | FINISHED 12-31, 49.3 s, quality check PASS, on `media`, waiting for a Ghost trial |
 | will1 | Your stepmom throws you out; at midnight the house is yours | Vera, stepmother | navy + gold print, full screen | ghost | checked, trial 12-30 |
 | jail1 | You did a year in jail for her brother's crash | Dean, her brother | black-and-white comic, orange | ghost | checked, trial 12-30: 21 h 21,208 views, 20.5% skip, 4.1% likes, 250 A / 18 B. **Works.** Part 2 finished 12-31 |
 | mop1 | The bully makes the school cleaner pick up his food; she's your mom, and nobody knows | Cole, rich bully | animated-film (HQ), warm school cafeteria | misterwhatif | finished, NEW version 2026-12-30 (45.3 s, quality check round 1: title, faces, option B); the older file on `media` is replaced; trial 12-31 13:05 UTC. A Part 2 must not use a planted object again (blind1 has one too) |
+| funeral1 | "I Walked Into My Own Funeral": your partner cut your rope for $40,000,000 and cries at your coffin; you wrote the will | Ryder, business partner | black-and-white comic, only blue | ghost | PASS, trial 12-31 14:14 UTC |
+| switch1 | "I Was Switched At Birth With My Bully": he calls your mom trash, she's HIS mom | Trent, rich bully | full colour comic, red hair / black hair, purple | ghost | PASS, trial 12-31 ~15:20 UTC |
+| maid1 | "My Brother Tells Everyone I'm His Maid": it is your house, your company, your money | Tyler, little brother | full colour, turquoise = yours, pink = his | ghost | READY 12-31 (quality PASS, on `media`), not posted before the user says so |
+| neck1 | "He Gave Her My Dead Mom's Necklace": you're the detective who hid under the bed, your sister is marrying the man with 4 fingers | Victor, the fiancé | black and white, only the necklace is red | ghost | READY 12-31 (quality PASS, on `media`), not posted before the user says so |
+| debt1 | "My Dad Faked His Death And I Paid For It": a dead man can't own a house | your own dad | full colour, night pool, turquoise | ghost | READY 12-31 (quality PASS, on `media`), not posted before the user says so |
+| sister1 | "My Sister Doesn't Know I'm Her Brother" | open | open | ghost | idea, made the night of 01-01 |
+| legs1 | blamed for her accident; you are secretly rich and strong enough to win at any moment | open | open | ghost | idea, made the night of 01-01 |
 | paint1 | "He Wiped His Boots On My Grandma's $30,000,000 Painting": the landlord's son is burning her things over 2 days of rent; she whispers that she painted it, and 12 more are in his basement | Cole, landlord's son | animated-film (HQ), front yard at dusk, fire light | misterwhatif | REBUILT 2026-12-31 on the user's new series rules (new opening, power twist, both options wanted, 6 parts planned in `episodes/paint1/packaging.md`); finished 14:05 UTC, PASS, on `media`; Ghost decides about a slot |
 | blind1 | Her boyfriend plants her blind grandpa's gold watch on you; the grandpa can see, he's faking it to catch a thief | Preston, her boyfriend | sepia print, only blue | ghost | checked, trial 12-31 |
 | dog1 | You save her dog, a rich liar takes the $50,000; the dog wore a camera | Chase | cut paper | misterwhatif | **given to misterwhatif12 on 12-30** (21.6 h: 11,158 views, 6,494 people, skip 23.2%, 4.8% likes, 411 comments; votes A 262, B 5): rebuild with a B that tempts and no way to "just cut the clip"; rebuilt as `dog2`, planned on misterwhatif12 for 12-31 |
@@ -62,9 +69,9 @@ Rules that came with it: `CLAUDE.md`, "How a new series must be built". All made
 |---|---|---|
 | now, trial on Ghost, the best one goes on the Ghost profile on 01-01 | `funeral1` | I Walked Into My Own Funeral |
 | now, trial on Ghost | `switch1` | I Was Switched At Birth With My Bully |
-| night of 12-31, only make | `maid1` | My Brother Tells Everyone I'm His Maid |
-| night of 12-31, only make | `neck1` | He Gave Her My Dead Mom's Necklace |
-| night of 12-31, only make | `debt1` | My Dad Faked His Death And I Paid For It |
+| done 12-31, not posted | `maid1` | My Brother Tells Everyone I'm His Maid |
+| done 12-31, not posted | `neck1` | He Gave Her My Dead Mom's Necklace |
+| done 12-31, not posted | `debt1` | My Dad Faked His Death And I Paid For It |
 | night of 01-01, only make | `sister1` | My Sister Doesn't Know I'm Her Brother |
 | night of 01-01, only make, the main character needs real power (rich, a boss, very strong) | `legs1` | (one sentence about being blamed for her accident) |
 

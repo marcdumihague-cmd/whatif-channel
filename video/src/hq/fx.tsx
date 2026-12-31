@@ -441,8 +441,8 @@ export const HookTitle: React.FC<{ t: number; l1: string; l2: string; until: num
     </Screen>
   );
 };
-export const Slam: React.FC<{ t: number; at: number; until: number; text: string; c: string; y?: number }> = ({ t, at, until, text, c, y = 640 }) => { // hits exactly at `at` (starts flying in 0.12 s before)
-  const u = t - at; if (u < -0.13 || t > until + 0.45) return null;
+export const Slam: React.FC<{ t: number; at: number; until: number; text: string; c: string; y?: number; pop?: boolean }> = ({ t, at, until, text, c, y = 640, pop }) => { // hits exactly at `at` (starts flying in 0.12 s before; `pop` = no flight, for quick counters)
+  const u = t - at; if (u < (pop ? 0 : -0.13) || t > until + 0.45) return null;
   const size = fit(text, 330, 900), g = layout(text, size, -size * 0.005), tw = width(text, size), fly = clamp(-u / 0.12), z = 1 + 2.4 * fly * fly, out = Math.max(0, t - until);
   const sq = u >= 0 ? Math.exp(-u * 11) * Math.cos(u * 30) : -0.25 * fly, ink = u < 0 ? 0 : easeOut(u, -0.03, 0.13), gone = clamp(out / 0.3), s = twos(t) >> 1, burst = easeOut(u, 0, 0.5);
   const sway = u > 0 ? noise(t * 1.3, 5) * 1.1 : 0, R = Math.min(400, tw * 0.45);
