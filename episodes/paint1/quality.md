@@ -130,7 +130,7 @@ P07★ | yes | Pink-yellow house is blurred and paler than the people. In the op
 <!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, extras don't resemble the main cast. -->
 P08 | yes | YOU at 15.4 s, "NORA, YOUR CRUSH" at 21 s, Gran in purple. YOU comes late; before that he is only the narrator's "you" and a shocked face at 14.5 s.
 <!-- A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds. -->
-P09 | no | Two places: the yard and the room with the easels, plus the phone at 6.5 s. The whole story is one fight at one fire; a third place would only add a jump.
+P09 | fixed | The yard, the phone in your hand (6.7 s), the old photo (22 s), your room at night with the jar (27 s) and the room with the easels (34 s).
 <!-- Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U) -->
 P10 | yes | Boots on the painting on "wipes his muddy boots", price tag on "worth 30 million", second canvas uncovered on "I painted a copy", money in hand on "every dollar".
 <!-- Pointing hands, looks and props point at the thing the line is about. -->
@@ -156,7 +156,7 @@ P20 | yes | Green = what it is worth, red = worth nothing or gone ($0?, card B).
 <!-- Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H) -->
 P21 | yes | Evening with one fire; the only pale scene is Gran's memory at 33 s, on the twist.
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
-P22★ | yes | Fire, balloons-coloured tree, embers and photos move; in the narrator's lines the painting swings over the fire. Quietest: Noah with his phone 26.5-28.7 s.
+P22★ | yes | Fire, tree, embers and photos move; in the narrator's lines the painting swings over the fire, at 27 s bills go into the jar. Quietest: Grandma 29-31 s, she pulls him close.
 <!-- Camera: a calm drift, the big move saved for the reveal. No shake. (U) -->
 P23 | yes | Slow push-ins, no shake. The cut to the pale room is the big one.
 <!-- Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line. -->

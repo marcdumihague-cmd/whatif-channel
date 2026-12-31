@@ -36,8 +36,16 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | paint1 (misterwhatif) | 22 s: the old photo of Grandpa, and the cat really looked like that | laugh and feel at once | | | |
 | 12-31 | paint1 (misterwhatif) | 27 s: the $9,000 is a jar he filled for 3 summers, and he hugs it at the vote | option A hurts | | | |
 | 12-31 | paint1 (misterwhatif) | 45 s: the painting catches fire and the painted cat notices | laugh, rewatch, comments | | | |
+| 12-31 | blind1 (ghost) | 0.8 s: the camera jumps onto your face, his finger in it | fewer people leave in the first 3 s | | | |
+| 12-31 | blind1 (ghost) | 10.3 s: your tears after "He's poor, babe. That's what they do." | feeling after an insult | | | |
+| 12-31 | blind1 (ghost) | 13.5 s: he waves his hand in front of the blind man; Walt doesn't move | a laugh in the slowest spot, and he looks great later | | | |
+| 12-31 | blind1 (ghost) | 24.5 s: a sleeve takes the last money out of the safe, no face | a clue for who looks closely | | | |
+| 12-31 | blind1 (ghost) | 33.7 s: the handcuffs snap shut on the word "handcuffs" | the choice feels real | | | |
+| 12-31 | blind1 (ghost) | 36 s: Walt calmly slides his dark glasses back on | the last second isn't dead | | | |
 
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |
 |---|---|---|
 | Someone who knows the truth but can't talk (pet, baby) reacts to every lie | dog2 | any story with a liar |
+| the villain's own phone, watch or mirror shows what he hides, only the viewer sees it | blind1 | any liar story |
+| the same line said twice in one video by two people, the second time it means the opposite ("the police are here, thief!") | blind1 | a payoff part, when the villain is caught |

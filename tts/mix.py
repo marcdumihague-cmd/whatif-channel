@@ -1152,6 +1152,10 @@ elif name in ("will1", "jail1", "blind1", "kidney3", "kidney3a", "kidney3b", "ki
         place(sfx, flyby(E(I["burn"]) - F("burn", 0.5)), F("burn", 0.5), 0.22)  # the letters burn
         place(sfx, click(), F("phone", 0.45), 0.35)  # the old phone turns on
     elif name == "blind1":
+        at_ = lambda k, n: L[I[k]]["at"][n]  # when word n is said
+        place(sfx, swoosh(0.35), at_("thief", 1) - 0.2, 0.3)  # the camera jumps to your face
+        place(sfx, swoosh(0.5), at_("money", 4) + 0.3, 0.25)  # the hand takes the last money
+        place(sfx, click(), at_("vote", 15) + 0.06, 0.5); place(sfx, thump(), at_("vote", 15) + 0.06, 0.35)  # the handcuffs close
         place(sfx, es("bag/drop"), F("hand", 0.2), 0.25)  # the watch drops into your pocket
         place(sfx, thump(), F("door", 0.42), 0.45)  # the door shuts
         for k in range(3): place(sfx, beat_, S(I["blue"]) - 0.5 + k * 0.5, 0.3)
