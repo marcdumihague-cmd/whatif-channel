@@ -58,7 +58,7 @@ export const Tag: React.FC<{ t: number; at: number; x: number; y: number; text: 
 // ---------- drawings this story needs ----------
 const T3 = ["#FFFFFF", "#C9C9D2", "#7C7C8A"]; // paper, mid tone, shadow
 // a torso with the shirt pulled up by a fist: a bandage, and what is under it
-export const Belly: React.FC<{ t: number; peel?: number; stain?: number; scar?: boolean; varsity?: boolean; z?: number; dy?: number }> = ({ t, peel = 0, stain = 0, scar, varsity, z = 1, dy = 0 }) => {
+export const Belly: React.FC<{ t: number; peel?: number; stain?: number; scar?: boolean; varsity?: boolean; gown?: boolean; z?: number; dy?: number }> = ({ t, peel = 0, stain = 0, scar, varsity, gown, z = 1, dy = 0 }) => {
   const br = Math.sin(t * 2.3) * 5;
   return (
     <S>
@@ -68,11 +68,11 @@ export const Belly: React.FC<{ t: number; peel?: number; stain?: number; scar?: 
         <path d="M640 640C700 860 690 1100 700 1330L812 1330C780 1040 850 900 830 640Z" fill={T3[1]} stroke="none" />
         <path d="M268 1330C300 1040 230 900 250 640L300 660C286 900 340 1060 330 1330Z" fill={T3[1]} stroke="none" /><path d="M540 780V1010M300 800Q350 842 420 846M780 800Q730 842 660 846M330 1190Q400 1262 480 1286M750 1190Q680 1262 600 1286" fill="none" strokeWidth={7} opacity={0.55} />
         <path d="M528 1082Q542 1064 556 1084Q552 1120 540 1124Q530 1118 528 1082Z" fill={T3[2]} strokeWidth={8} />
-        <path d="M226 1290Q540 1350 856 1290L960 2600H130Z" fill="#3A3A48" /><path d="M540 1330V1480Q500 1560 470 1700M330 1360Q340 1440 256 1490M750 1360Q740 1440 830 1490" fill="none" strokeWidth={8} /><circle cx={540} cy={1376} r={17} fill="#D8D8E0" strokeWidth={7} /><path d="M232 1330Q540 1390 850 1330" fill="none" stroke="#FFF" strokeWidth={6} strokeDasharray="22 16" />
-        <path d={`M196 560C300 ${690 + br} 420 700 540 672C660 700 800 ${690 + br} 890 560L960 -500H120Z`} fill={varsity ? "#4A4A58" : "#2A2A38"} />
+        <path d="M226 1290Q540 1350 856 1290L960 2600H130Z" fill={gown ? "#D3D3DE" : "#3A3A48"} /><path d="M540 1330V1480Q500 1560 470 1700M330 1360Q340 1440 256 1490M750 1360Q740 1440 830 1490" fill="none" strokeWidth={8} /><circle cx={540} cy={1376} r={17} fill="#D8D8E0" strokeWidth={7} /><path d="M232 1330Q540 1390 850 1330" fill="none" stroke="#FFF" strokeWidth={6} strokeDasharray="22 16" />
+        <path d={`M196 560C300 ${690 + br} 420 700 540 672C660 700 800 ${690 + br} 890 560L960 -500H120Z`} fill={gown ? "#DCDCE6" : varsity ? "#4A4A58" : "#2A2A38"} />
         {[260, 380, 520, 660, 780].map((x, i) => <path key={x} d={`M${x} ${420 + (i % 2) * 20}Q${x + 26} 540 ${x + (i - 2) * 14} 640`} fill="none" stroke="#8B8B9A" strokeWidth={8} />)}
-        <path d={`M168 ${660 + br}Q300 ${742 + br} 540 ${712 + br}Q780 ${742 + br} 914 ${660 + br}L900 ${600 + br}Q700 ${690 + br} 540 ${662 + br}Q380 ${690 + br} 182 ${600 + br}Z`} fill={varsity ? "#FFFFFF" : "#3C3C4C"} />
-        <g transform={`translate(812 ${650 + br}) rotate(-18)`}><path d="M-70 -46Q-10 -86 62 -52Q92 -4 70 52Q10 84 -58 58Q-92 6 -70 -46Z" fill={T3[0]} /><path d="M-52 -14H22M-56 16H24M-44 42H20" strokeWidth={8} fill="none" /><path d="M62 -52L330 -150V80L70 52Z" fill={varsity ? "#FFFFFF" : "#2A2A38"} /></g>
+        <path d={`M168 ${660 + br}Q300 ${742 + br} 540 ${712 + br}Q780 ${742 + br} 914 ${660 + br}L900 ${600 + br}Q700 ${690 + br} 540 ${662 + br}Q380 ${690 + br} 182 ${600 + br}Z`} fill={gown ? "#C6C6D2" : varsity ? "#FFFFFF" : "#3C3C4C"} />
+        <g transform={`translate(812 ${650 + br}) rotate(-18)`}><path d="M-70 -46Q-10 -86 62 -52Q92 -4 70 52Q10 84 -58 58Q-92 6 -70 -46Z" fill={T3[0]} /><path d="M-52 -14H22M-56 16H24M-44 42H20" strokeWidth={8} fill="none" /><path d="M62 -52L330 -150V80L70 52Z" fill={gown ? "#FFFFFF" : varsity ? "#FFFFFF" : "#2A2A38"} /></g>
         {scar ? <g transform="translate(395 1010) rotate(24)"><path d="M-130 0Q0 22 130 -4" fill="none" stroke={RED} strokeWidth={17} />{[-104, -62, -20, 22, 64, 106].map((x) => <path key={x} d={`M${x} -26L${x + 4} 30`} stroke={INK} strokeWidth={8} />)}</g> : <>
           {peel > 0 && <path d="M286 930H500V1090H286Z" fill={T3[0]} stroke="none" />}
           <g transform={`translate(286 930) rotate(${peel * 74 + (peel ? Math.sin(t * 5) * 3 : 0)})`}>

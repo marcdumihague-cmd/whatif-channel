@@ -1,0 +1,28 @@
+{
+ "title": "I Secretly Gave My Crush's Dad My Kidney (Part 4, the end)",
+ "series": "heart",
+ "part": 4,
+ "version": "second ending, 2026-12-31: the user deleted the first one (\"The ending is horrible\") and asked for: the main character survives, payback, a cash reward spent on his crush",
+ "pace": {"gap": 0.16, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "IVY": "lily", "DAD": "older", "BRETT": "kai", "DOCTOR": "woman2", "YOU": "you"},
+ "facts": [],
+ "lines": [
+  {"id": "dead", "scene": "hall", "who": "BRETT", "text": "Is the loser dead yet? I've got a party tonight!", "hit": true},
+  {"id": "recap", "scene": "ward", "who": "NARRATOR", "text": "You gave your crush's dad a kidney. Brett took the credit. Now you're dying."},
+  {"id": "neither", "scene": "ward", "who": "NARRATOR", "text": "Ivy's kidney, or her dad's? So many of you said: take neither. So you did."},
+  {"id": "ocean", "scene": "ward", "who": "IVY", "text": "No! You promised to show me the ocean!"},
+  {"id": "live", "scene": "hall", "who": "NARRATOR", "text": "Then Brett goes live. To play the hero."},
+  {"id": "second", "scene": "hall", "who": "BRETT", "text": "I'd give him my kidney in a second! Too bad I'm not a match."},
+  {"id": "match", "scene": "hall", "who": "DOCTOR", "text": "We tested your real blood this time. You are.", "hit": true},
+  {"id": "what", "scene": "hall", "who": "BRETT", "text": "Wait. What?!"},
+  {"id": "world", "scene": "hall", "who": "DAD", "text": "3 million people just heard you, hero.", "say": "Three million people just heard you, hero."},
+  {"id": "real", "scene": "op", "who": "NARRATOR", "text": "So this time, the bandage is real. And you wake up."},
+  {"id": "money", "scene": "wake", "who": "BRETT", "text": "Where's my 500,000 dollars?", "say": "Where's my five hundred thousand dollars?"},
+  {"id": "cuffs", "scene": "wake", "who": "NARRATOR", "text": "Click. The police know about the fake blood test."},
+  {"id": "son", "scene": "wake", "who": "DAD", "text": "That money goes to the man who really saved me."},
+  {"id": "spend", "scene": "sea", "who": "NARRATOR", "text": "And you spend it on her. The ocean. And a house right on it.", "hit": true},
+  {"id": "who", "scene": "sea", "who": "IVY", "text": "Who paid for all this?"},
+  {"id": "donor", "scene": "sea", "who": "YOU", "text": "Some secret donor."},
+  {"id": "end", "scene": "sea", "who": "NARRATOR", "text": "Would you have taken Brett's kidney?"}
+ ]
+}

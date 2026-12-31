@@ -228,4 +228,71 @@ Z05 | yes | a card can say "sound from the mix list" while the list has nothing:
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | made 12-23, checked 12-30, looked at with fresh eyes today: that found all of this
 Z06★ | yes | Round 1, made: palm banging on the glass with hand marks; your company with you in front; he pays the fake heir; Ella's face at "I'm your dad"; the check stops at the glass; his face at "far away from you"; he walks out of jail; somebody in the dark presses SEND; the ending shows both choices. Round 2 on the new file, made: "yesterday he called you a thief" as live TV. Round 3, whole file again: naming the shadow would spoil Part 8, more laughing inmates would only repeat. Round 4, made: the person in the dark is a real shadow without a face (was a dark face with bright eyes); the whole new file was looked at again. Nothing else found
+
+LOOKED AT [1aaeb6db5fa2641121772bbfcf67b023]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | Kid! Pay my |  | 
+LOOK 1.0 | Pay my bail! I'll give |  | 
+LOOK 2.0 | give you anything! |  | 
+LOOK 3.0 | Yesterday he called |  | 
+LOOK 4.0 | you a thief. Today he's |  | 
+LOOK 5.0 | thief. Today he's begging. Through |  | 
+LOOK 6.0 | he's begging. Through glass. |  | 
+LOOK 7.0 | You're 16. You |  | 
+LOOK 8.0 | You're 16. You secretly |  | 
+LOOK 9.0 | You're 16. You secretly |  | 
+LOOK 10.0 | own his company. He paid |  | 
+LOOK 11.0 | paid a man to steal |  | 
+LOOK 12.0 | to steal it. |  | 
+LOOK 13.0 | leave him in jail. But |  | 
+LOOK 14.0 | in jail. But Ella gets |  | 
+LOOK 15.0 | gets a say. |  | 
+LOOK 16.0 | Ella, baby. Tell |  | 
+LOOK 17.0 | baby. Tell him to pay. |  | 
+LOOK 18.0 | him to pay. I'm your |  | 
+LOOK 19.0 | (no voice) |  | 
+LOOK 20.0 | is 1 million dollars. Your |  | 
+LOOK 21.0 | dollars. Your bail. |  | 
+LOOK 22.0 | Yes! Give it |  | 
+LOOK 23.0 | it to me! Slide it |  | 
+LOOK 24.0 | Slide it under! |  | 
+LOOK 25.0 | You said I |  | 
+LOOK 26.0 | can't even afford her dinner. |  | 
+LOOK 27.0 | afford her dinner. So it's |  | 
+LOOK 28.0 | So it's hers. |  | 
+LOOK 29.0 | for my own place, Dad. |  | 
+LOOK 30.0 | own place, Dad. Far away |  | 
+LOOK 31.0 | Far away from you. |  | 
+LOOK 32.0 | The guard drags him |  | 
+LOOK 33.0 | drags him back. Past every |  | 
+LOOK 34.0 | back. Past every laughing inmate. |  | 
+LOOK 35.0 | every laughing inmate. |  | 
+LOOK 36.0 | Ella! Ella, wait! |  | 
+LOOK 37.0 | Ella! Ella, wait! |  | 
+LOOK 38.0 | That night, your phone |  | 
+LOOK 39.0 | your phone buzzes. |  | 
+LOOK 39.5 | He's out. Somebody |  | 
+LOOK 40.0 | He's out. Somebody paid |  | 
+LOOK 40.5 | He's out. Somebody paid |  | 
+LOOK 41.0 | He's out. Somebody paid |  | 
+LOOK 41.5 | paid his bail. |  | 
+LOOK 42.0 | paid his bail. |  | 
+LOOK 42.5 | Who would pay |  | 
+LOOK 43.0 | would pay a million dollars |  | 
+LOOK 43.5 | a million dollars for him? |  | 
+LOOK 44.0 | a million dollars for him? |  | 
+LOOK 44.5 | (no voice) |  | 
+LOOK 45.0 | The bank says it came |  | 
+LOOK 45.5 | it came from your company. |  | 
+LOOK 46.0 | from your company. Your own |  | 
+LOOK 46.5 | company. Your own account. |  | 
+LOOK 47.0 | Your own account. |  | 
+LOOK 47.5 | Find the traitor |  | 
+LOOK 48.0 | the traitor in your company, |  | 
+LOOK 48.5 | in your company, or make |  | 
+LOOK 49.0 | in your company, or make |  | 
+LOOK 49.5 | her dad talk? Which one |  | 
+LOOK 50.0 | her dad talk? Which one |  | 
+LOOK 50.5 | talk? Which one would you |  | 
+LOOK 51.0 | would you pick? |  | 
 VERDICT: PASS 2026-12-31 09:09 UTC [1aaeb6db5fa2641121772bbfcf67b023]

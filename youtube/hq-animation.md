@@ -349,6 +349,12 @@ Also: the mood of the light follows the story (pale = safe, dark = danger) and t
 - **Match cut:** the same `Actor` at the same x, y and scale in two sets, with the same camera (`C(350, 830, 4.2)`): the eyes stay exactly in place and only the world changes.
 - **Close-ups of a table** (key, slip): use a real hand shape with a sleeve and a shadow side (`Hand` in `mk/sets.tsx`), a blob looks cheap next to the people.
 
+## From black and white to colour (`video/src/kd/Film4b.tsx`, 2026-12-31, ghost: `kidney4b`; not proven on views yet)
+- Keep ONE thing in colour in the black and white film: the thing the hero promises (here a blue postcard of the ocean). At the payoff the camera pushes into it and the next shot is in full colour.
+- Give a villain who demands something a second panel with the face of the person he demands it from; a still money shot became the funniest one.
+- Things that lay on top of each other in the first render: red crosses over the comments, tags over faces, comments over his chin, captions over the check. Leave the lower third of a panel empty for the caption and put crosses on chests, never on faces.
+- A character who only listens keeps the mouth shut: `emo="furious"` opens it, `emo="angry"` doesn't.
+
 ## What changed
 
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
