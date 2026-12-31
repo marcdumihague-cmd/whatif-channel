@@ -1194,7 +1194,7 @@ elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft 
         place(sfx, click(), F("date", 0.55), 0.3)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "theo1", "funeral1", "switch1", "maid1", "neck1", "debt1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
+elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "kidney4b", "theo1", "funeral1", "switch1", "maid1", "neck1", "debt1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -1297,6 +1297,15 @@ elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidne
         for k in range(3): place(sfx, swoosh(0.2), at_("own", (9, 11, 12)[k]) - 0.1, 0.2); place(sfx, es("stamp/press"), at_("own", 15) - 0.05 + k * 0.12, 0.25)
         place(sfx, es("switch/industrial"), E(I["lights"]) - 0.22, 0.32); place(sfx, thump(), E(I["lights"]) - 0.2, 0.4)
         quiets.append((E(I["best"]) - 0.05, S(I["forgot"]) + 0.2))
+    elif name == "kidney4b":
+        W = lambda k, i: L[I[k]]["at"][i]
+        for q in (10, 11): place(sfx, swoosh(0.2), W("neither", q) + 0.02, 0.22)  # both crossed out
+        for k in range(4): place(sfx, click(), W("neither", 5) - 0.1 + k * 0.17, 0.25)  # the comments
+        for k in range(3): place(sfx, beat_, S(I["what"]) + k * 0.45, 0.3)
+        place(sfx, thump(), S(I["cuffs"]) + 0.05, 0.4)  # the handcuffs
+        for a, b in ((W("spend", 6) - 0.2, E(I["end"]) + 0.6),):  # the sea: slow soft breath of low noise
+            t = sec(b - a); x = np.convolve(rng.normal(0, 1, len(t)), np.ones(40) / 40, mode="same")
+            place(sfx, x * (0.45 + 0.55 * np.sin(2 * np.pi * t / 4.2) ** 2) * np.minimum(1, np.minimum(t / 0.4, (b - a - t) / 0.4)), a, 0.16)
     elif name == "kidney4":
         for q in (3, 8): place(sfx, swoosh(0.2), L[I["said"]]["at"][q] + 0.05, 0.22); place(sfx, swoosh(0.2), L[I["said"]]["at"][q] + 0.21, 0.22)  # crossed out
         for k in range(4): place(sfx, click(), L[I["said"]]["at"][11] - 0.1 + k * 0.17, 0.25)  # the comments
@@ -1363,6 +1372,7 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "maid1": (116, [[130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63]]),  # C G Am F
         "neck1": (100, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [123.47, 155.56, 185.0]]),  # Em C Am B
         "debt1": (120, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [164.81, 207.65, 246.94]]),  # Am F C E
+        "kidney4b": (116, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb: it ends well
         "kidney4": (112, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "kidney3a": (128, [[164.81, 196.0, 246.94], [146.83, 185.0, 220.0], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # Em D C D
         "kidney3b": (120, [[164.81, 196.0, 246.94], [220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [123.47, 155.56, 185.0]]),  # Em Am C B

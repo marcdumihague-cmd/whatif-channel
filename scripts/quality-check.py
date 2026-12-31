@@ -9,6 +9,7 @@
   quality-check.py selftest
 """
 import json, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,7 +76,7 @@ def big_pictures(name, kind, card, f):
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("*.png"): old.unlink()
     size = "960:-2" if kind == "long" else "460:-2"
-    for i, t in enumerate(ts): run("ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(f), "-frames:v", "1", "-vf", f"scale={size}", str(out / f"f{i:03}.png"))
+    with ThreadPoolExecutor(4) as pool: list(pool.map(lambda it: run("ffmpeg", "-v", "error", "-y", "-ss", str(it[1]), "-i", str(f), "-frames:v", "1", "-vf", f"scale={size}", str(out / f"f{it[0]:03}.png")), enumerate(ts)))
     run("ffmpeg", "-v", "error", "-y", "-i", str(out / "f%03d.png"), "-vf", f"tile={'2x2' if kind == 'long' else '4x2'}:padding=8", str(out / "page%02d.png"))
     for old in out.glob("f*.png"): old.unlink()
     rows = [f"LOOKED AT [{fingerprint(f)}]", "<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->"]

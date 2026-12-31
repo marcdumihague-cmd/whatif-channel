@@ -52,10 +52,12 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | mask1 (lockedin), not posted yet | 4.8 s: you lift the mask for us only, behind his back | the viewer shares the secret | | | |
 | 12-31 | mask1 (lockedin), not posted yet | 39.3 s: the same eyes twice in exactly the same place, in the mask and at breakfast, then 0.85 s of silence | goosebumps, you understand it with him | | | |
 | 12-31 | mask1 (lockedin), not posted yet | 44 s: he finally holds the cereal box next to your face and sees it, planted at 7 and 13 s | the ending pays off something everybody could have noticed, people watch again | | | |
-| (waits) | kidney4 (ghost) | 1.0 s: the camera jumps onto her shouting face | fewer people leave in the first 3 s | | | |
-| (waits) | kidney4 (ghost) | 5 and 7 s: Ivy, then her dad, crossed out in red as the prices are named | the choice is clear without sound | | | |
-| (waits) | kidney4 (ghost) | 19-23 s: a sick little girl stands behind the villain, nobody mentions her; at 38.6 s she is the one who gets your heart | tears, people watch again | | | |
-| (waits) | kidney4 (ghost) | 43.7 s: only the little girl sees your ghost and waves at you | the last second is remembered | | | |
+| 12-31, deleted by the user after 1 h | kidney4 (ghost) | 1.0 s: the camera jumps onto her shouting face | fewer people leave in the first 3 s | | | |
+| 12-31, deleted by the user after 1 h | kidney4 (ghost) | 5 and 7 s: Ivy, then her dad, crossed out in red as the prices are named | the choice is clear without sound | | | |
+| 12-31, deleted by the user after 1 h | kidney4 (ghost) | 19-23 s: a sick little girl stands behind the villain, nobody mentions her; at 38.6 s she is the one who gets your heart | tears, people watch again | | | |
+| 12-31, deleted by the user after 1 h | kidney4 (ghost) | 43.7 s: only the little girl sees your ghost and waves at you | the last second is remembered | | | |
+| 12-31 | kidney4b (ghost) | 17-30 s: a live video with a running counter and comments that turn from "hero!!!" to "hero? prove it" | the trap is clear without sound | | | |
+| 12-31 | kidney4b (ghost) | the only blue thing in a black and white film is her postcard of the ocean; at 44 s it comes true and the whole film turns to full colour | the last 8 s are remembered and shared | | | |
 | (hand-over 12-31) | own6yt (TikTok, YouTube) | 11.5 s: the officer swings the handcuffs in front of him before he is arrested | the slow recap gets a threat | | | |
 | (hand-over 12-31) | own6yt (TikTok, YouTube) | 6.3, 25.3, 34.9 s: cut to the daughter each time something hits her | feeling, shorter shots | | | |
 | (hand-over 01-01) | own7yt (TikTok, YouTube) | 0-1.3 s: he bangs on the glass four times and leaves hand marks | fewer people leave in the first 3 s | | | |
