@@ -70,7 +70,7 @@ const Cel: React.FC<{ d: string | string[]; c: string; lit: Lit; line?: string; 
 };
 
 // ---------- hands: wrist at 0,0, fingers toward +y, thumb toward +x ----------
-export type HandShape = "relaxed" | "open" | "fist" | "point" | "thumb" | "phone" | "chest" | "grip" | "flat" | "type" | "clasp" | "wrap" | "pocket" | "none";
+export type HandShape = "relaxed" | "open" | "fist" | "point" | "thumb" | "phone" | "chest" | "grip" | "flat" | "type" | "clasp" | "wrap" | "glove" | "pocket" | "none";
 type Part = { p?: P[]; w?: number[]; blob?: P[]; bare?: boolean };
 const fin = (x: number, y: number, a: number, l: number, w: number, curl = 0, curl2 = curl): Part => { const p0: P = [x, y], p1 = add(p0, dir(a), l * 0.42), p2 = add(p1, dir(a + curl), l * 0.32), p3 = add(p2, dir(a + curl + curl2), l * 0.26); return { p: [p0, p1, p2, p3], w: [w, w * 1.02, w * 0.93, w * 0.74] }; };
 const PALM: P[] = [[-14, -10], [-17, 8], [-25, 30], [-28, 48], [-18, 57], [2, 60], [21, 56], [26, 42], [23, 22], [15, 6], [14, -10]];
@@ -88,6 +88,7 @@ const HANDS: Record<Exclude<HandShape, "pocket" | "none">, { parts: Part[]; ink?
   thumb: { parts: [{ p: [[14, 22], [38, 20], [56, 14], [68, 6]], w: [11, 9.8, 9.6, 7.6] }, { blob: FIST, bare: true }, ...knuck()], ink: blade([22, 34], [16, 14], 3, 1.6) },
   phone: { parts: [{ blob: [[-13, -10], [-14, 6], [-12, 26], [4, 34], [14, 84], [30, 84], [35, 62], [32, 32], [22, 8], [13, -10]], bare: true }, ...[82, 68, 54, 40].map((y, i): Part => ({ p: [[28, y - 4], [8, y], [-10, y + 2], [-23 + i * 2 + (i === 0 ? 4 : 0), y - 1]], w: [8, 8.2, 7.8, 6.4] }))] },
   wrap: { parts: [{ blob: [[-27, -12], [-31, 0], [-28, 14], [0, 18], [28, 14], [31, 0], [26, -13], [0, -17]], bare: true }, fin(-22, 2, -5, 44, 7.6, 4), fin(-8, 4, -2, 53, 8.2, 3), fin(7, 4, 2, 53, 8.4, 1), fin(21, 1, 6, 46, 8.2, -2)] }, // fingers coming round an arm from behind
+  glove: { parts: [{ blob: [[-22, -26], [-26, 6], [-48, 26], [-56, 62], [-44, 98], [-6, 112], [36, 104], [54, 74], [48, 34], [26, 6], [22, -26]], bare: true }, { blob: [[18, 22], [44, 14], [64, 30], [66, 58], [50, 76], [30, 62]] }], ink: blade([-34, 74], [26, 82], 6, 2) + blade([-24, 8], [24, 8], 3, 2) }, // boxing glove: takes the colour of fit.glove
   clasp: { parts: [{ blob: [[-15, 110], [-20, 92], [-29, 74], [-27, 52], [0, 46], [27, 52], [28, 74], [18, 92], [15, 110]], bare: true }, { blob: [[-15, -10], [-20, 8], [-29, 24], [-28, 46], [0, 54], [27, 48], [28, 26], [18, 8], [15, -10]], bare: true },
     ...[20, 7, -7, -20].flatMap((x, i): Part[] => [{ p: [[x - 6, 60], [x - 6, 42], [x - 5, 27 + i * 2]], w: [7, 7.6, 6.4] }, { p: [[x, 42], [x + 1, 62], [x + 1, 77 - i * 2]], w: [7, 7.6, 6.4] }]), { p: [[24, 74], [34, 58], [32, 40]], w: [8.5, 9, 7] }, { p: [[25, 24], [38, 38], [39, 56]], w: [8.5, 9, 7] }] },
 };
@@ -182,7 +183,7 @@ export const BUILD: Record<Who, Build> = {
   VERA: { sw: 112, cw: 98, ww: 90, hw: 98, sp: 346, leg: [244, 220], arm: [182, 170], k: 0.92, nw: 27 },
   JUNE: { sw: 106, cw: 92, ww: 80, hw: 90, sp: 336, leg: [240, 216], arm: [176, 164], k: 0.85, nw: 25 },
 };
-type Fit = { kind: "dress" | "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string; letter?: string; apron?: string };
+type Fit = { kind: "dress" | "hoodie" | "varsity" | "jacket" | "cardigan" | "gown" | "scrubs" | "tee"; top: string; sleeve: string; rib: string; under: string; pants: string; shoe: string; sole: string; short?: boolean; glove?: string; letter?: string; apron?: string; stripes?: string; emblem?: string; belt?: string };
 export const FIT: Record<Who, Fit> = {
   ME: { kind: "hoodie", top: "#2C4273", sleeve: "#2C4273", rib: "#243762", under: "#2C4273", pants: "#2A3350", shoe: "#ECEEF4", sole: "#FFFFFF" },
   IVY: { kind: "jacket", top: "#7A55B8", sleeve: "#7A55B8", rib: "#66459E", under: "#F6C6D0", pants: "#34456E", shoe: "#F4DCE2", sole: "#FFFFFF" },
@@ -214,7 +215,7 @@ export const FIT: Record<Who, Fit> = {
   ELI: { kind: "hoodie", top: "#2FA866", sleeve: "#2FA866", rib: "#23864F", under: "#2FA866", pants: "#2F3A56", shoe: "#FFFFFF", sole: "#FFFFFF" },
   CARLA: { kind: "cardigan", top: "#C2185B", sleeve: "#C2185B", rib: "#96124A", under: "#FFE9C9", pants: "#2A1A2E", shoe: "#2A1A2E", sole: "#FFFFFF" },
 };
-const PROM: Partial<Record<Who, Fit>> = { REED: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#2F6BFF", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, JACE: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#F0202E", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, ZOE: { kind: "dress", top: "#F4F4F8", sleeve: "#F4F4F8", rib: "#F4F4F8", under: "#F4F4F8", pants: "#F4F4F8", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, LNORA: { kind: "dress", top: "#3F6FE0", sleeve: "#3F6FE0", rib: "#3F6FE0", under: "#3F6FE0", pants: "#3F6FE0", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, TANNER: { ...FIT.TANNER, top: "#8E1F3A", sleeve: "#8E1F3A", rib: "#7A1830", pants: "#1E1B2C" } }; // outfit="prom"
+export const PROM: Partial<Record<Who, Fit>> = { REED: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#2F6BFF", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, JACE: { kind: "cardigan", top: "#23232E", sleeve: "#23232E", rib: "#15151C", under: "#F0202E", pants: "#1E1E28", shoe: "#15151C", sole: "#0E0E14" }, ZOE: { kind: "dress", top: "#F4F4F8", sleeve: "#F4F4F8", rib: "#F4F4F8", under: "#F4F4F8", pants: "#F4F4F8", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, LNORA: { kind: "dress", top: "#3F6FE0", sleeve: "#3F6FE0", rib: "#3F6FE0", under: "#3F6FE0", pants: "#3F6FE0", shoe: "#E9EDF8", sole: "#C9D2EA", short: true }, TANNER: { ...FIT.TANNER, top: "#8E1F3A", sleeve: "#8E1F3A", rib: "#7A1830", pants: "#1E1B2C" } }; // outfit="prom"
 const CARDI: Fit = { kind: "cardigan", top: "#2F6249", sleeve: "#2F6249", rib: "#25503C", under: "#E9E6F0", pants: "#5D5148", shoe: "#5A3826", sole: "#2E2230" };
 
 // ---------- motion ----------
@@ -393,6 +394,12 @@ const Torso: React.FC<{ S: Skel; lag: P; fit: Fit; lit: Lit; cast: string; mirro
   if (hood) {
       const str = (s: 1 | -1) => { const a = c(cx + s * 25, 80), l1 = 92 + s * 7, sw = (k: number): P => [lag[0] * k + s * 3 * k, l1 * k * (1 - Math.abs(lag[0]) * 0.002) + lag[1] * 0.4 * k], q = [a, add(a, sw(0.5)), add(a, sw(1))]; return <g key={s}><path d={open(q)} fill="none" stroke={INK} strokeWidth={11} strokeLinecap="round" /><path d={open(q)} fill="none" stroke={tones("#E8EAF2", lit.l).mid} strokeWidth={5.5} strokeLinecap="round" /><path d={open([q[2], add(q[2], [lag[0] * 0.14, 16])])} stroke={INK} strokeWidth={12} strokeLinecap="round" /><path d={open([q[2], add(q[2], [lag[0] * 0.14, 15])])} stroke={tones("#B9BECD", lit.l).mid} strokeWidth={6.5} strokeLinecap="round" /></g>; };
   return <g>{neck}{rib()}<Cel d={body(60)} c={fit.top} lit={lit} f={G()} hi={glow()} sh={26}>{(t) => <g><Cast t={t} />{chin(t)}</g>}</Cel>{!S.pocket && <Pocket T={T} c={fit.top} lit={lit} />}{str(-1)}{str(1)}</g>; }
+  // a plain T-shirt: stripes = vertical bars, emblem = a crescent on the chest, belt = the waistband of boxing shorts
+  if (kd === "tee") return <g>{neck}<Cel d={body(58)} c={fit.top} lit={lit} f={G(true)} hi={glow()} sh={26}>{(t) => <g>
+    {fit.stripes && [-0.8, -0.4, 0, 0.4, 0.8].map((u) => <path key={u} d={open([T(u, 0), T(u, 0.5), T(u, 1.05)])} fill="none" stroke={tones(fit.stripes!, lit.l).mid} strokeWidth={24} />)}
+    <Cast t={t} />{chin(t)}<path d={open(...nk(62))} fill="none" stroke={tones(fit.rib, lit.l).mid} strokeWidth={13} />
+    {fit.emblem && <g transform={`translate(${pt(T(0.02, 0.36))}) rotate(${F(S.tc - 14)}) scale(${mirror} 1)`}><path d="M18 -46A48 48 0 1 0 18 46A38 38 0 1 1 18 -46Z" fill={fit.emblem} stroke={INK} strokeWidth={5} strokeLinejoin="round" /></g>}</g>}</Cel>
+    {fit.belt && rib(0.97, fit.belt)}</g>;
   if (kd === "scrubs") return <g>{neck}<Cel d={body(82, true)} c={fit.top} lit={lit} f={G()} hi={glow()} sh={26}>{(t) => <g><Cast t={t} />{chin(t)}
     <path d={open(...nk(94, true))} fill="none" stroke={t.sh} strokeWidth={15} /><path d={open(...nk(104, true))} fill="none" stroke={t.deep} strokeWidth={2.2} />
     <path d={box(T(0.28, 0.24), T(0.66, 0.24), T(0.66, 0.39), T(0.47, 0.42), T(0.28, 0.39))} fill="none" strokeLinejoin="round" stroke={t.deep} strokeWidth={2.6} /><path d={open([T(0.28, 0.265), T(0.66, 0.265)])} stroke={t.deep} strokeWidth={1.8} />
