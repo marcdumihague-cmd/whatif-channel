@@ -126,7 +126,7 @@ export const POSES = {
   handOnChest: mk({ lean: -2, head: 5, tilt: 3, sh: 5, R: { x: -34, y: 224, h: 122, s: "chest", u: 0.9 } }),
   handsClasped: mk({ lean: 3, sh: 9, head: 6, feet: [-58, 54], R: { x: -47, y: 226, h: 96, s: "clasp", u: 0.8, f: 0.88 }, L: { x: 50, y: 236, h: -96, s: "none", u: 0.8, f: 0.88 } }),
   pointAt: mk({ lean: 8, hip: 16, sh: 8, tilt: -4, head: 3, hx: 14, feet: [-104, 100], R: { x: -168, y: 384, h: 4, s: "fist" }, L: { x: 354, y: 66, h: 93, s: "point", z: 1, u: 0.74, f: 0.8, hs: 1.72, fl: true } }),
-  phoneToEar: mk({ lean: -1, hip: 12, tilt: 4, sh: 4, head: -5, R: { x: -138, y: -16, h: 171, s: "phone", z: 2, u: 0.84, f: 1.16 } }),
+  phoneToEar: mk({ lean: -1, hip: 12, tilt: 4, sh: 4, head: -5, R: { x: -172, y: -6, h: 171, s: "phone", z: 2, u: 0.84, f: 1.16 } }),
   holdPhone: mk({ lean: 2, sh: 2, head: 6, hx: 6, R: { x: -52, y: 226, h: 166, s: "phone", u: 0.92, f: 0.95 }, hip: 12 }),
   cheer: mk({ lean: -4, sh: 26, hip: 0, crouch: -2, head: -6, feet: [-104, 100], R: { x: -246, y: -262, h: 190, s: "fist", z: 2 }, L: { x: 284, y: -236, h: -196, s: "fist", z: 2 } }),
   reachOut: mk({ lean: 9, hip: 16, sh: 6, head: 2, hx: 12, feet: [-108, 96], R: { ...HANG, x: -186, y: 420 }, L: { x: 418, y: 128, h: 84, s: "open", z: 1, f: 1, fl: true } }),

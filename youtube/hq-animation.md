@@ -316,6 +316,9 @@ Agents only when the user asks for them.
 - Speed: no feTurbulence, feMorphology or large SVG filters, and blur on at most 2 layers per set.
 
 - **Rendering while voices are being made ran out of memory** and killed both voice jobs. One at a time, or render single chunks with `--concurrency 2`.
+- **A hug, a phone at the ear and a kiss on the cheek hide a face** (2026-12-31, jail2: the hero's whole face was behind her hair in the one tender moment, and the phone lay on the mom's eye). Stand the two 300+ apart in a hug
+  so both faces show; `phoneToEar` now keeps the phone beside the head, also with `BigFaces`. In the cell use `FaceBars` (person at x 620-645).
+- **A shot on two people must keep both to its last frame.** A push-in on her cut him in half in the couple's last scene (own8yt).
 - **Bars, posts and gates cross faces.** Leave a gap wider than the face (300 between bars for a face of 250) and put the hands on the bars, on top.
 - **Someone falling: check that the face is still in the picture.** Turning a body around the feet throws the head out of the frame.
 - **A held pet or box hides the mouth** if it sits at the chest: put its neck 200 or more below the person's neck.
