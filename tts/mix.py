@@ -994,20 +994,15 @@ elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1", "paint1"):  # night 
     elif name == "mop1":  # tray and lunch hit the floor, a slam per big word, the cart rolls in, the watch drops in the clip
         place(sfx, thump(), 0.02, 0.45); place(sfx, thump(), F("yes", 0.42), 0.45); place(sfx, thump(), F("fired", 0.18), 0.5)
         place(sfx, whoosh(0.8), F("kneel", 0.55), 0.18); place(sfx, thump(), F("know", 0.6), 0.25); place(sfx, thump(), F("watch", 0.62), 0.3)
-        place(sfx, whoosh(0.7), S(I["cart"]), 0.25); place(sfx, thump(), F("film", 0.78), 0.35)
+        place(sfx, whoosh(0.7), S(I["cart"]), 0.25); place(sfx, thump(), F("film", 0.81), 0.35)
         for k in range(4): place(sfx, beat_, S(I["never"]) + k * 0.65, 0.3)
-        place(sfx, es("plate/ceramic"), 0.03, 0.2); place(sfx, es("laugh/crowd"), F("know", 0.55), 0.1)  # everybody laughs, until you answer
-        for k in range(3): place(sfx, es("gasp/breath", seed=k + 1), F("cart", 0.6) + k * 0.09, 0.16)
-        place(sfx, es("metal/drop"), F("film", 0.78), 0.16)
-        quiets += [(S(I["dont"]) - 0.1, E(I["dont"])), (E(I["know"]) + 0.05, S(I["kneel"]) - 0.1), (S(I["never"]) - 0.1, E(I["never"]))]
+        quiets += [(S(I["dont"]) - 0.1, E(I["dont"])), (S(I["yes"]) - 0.1, E(I["yes"])), (S(I["never"]) - 0.1, E(I["never"]))]
     elif name == "paint1":  # low fire under the yard shots, the frame hits the barrel, boots scrape, a slam per big word, the cloth drops
         bed(0, S(I["idea"]), 0.1); bed(F("idea", 0.62), E(I["dog"]), 0.08); bed(S(I["price"]), E(I["price"]), 0.14); bed(F("which", 0.45), E(I["which"]), 0.12); bed(S(I["vote"]), E(I["vote"]), 0.07)
         place(sfx, thump(), 0.55, 0.35); place(sfx, thump(), F("secret", 0.5) + 0.1, 0.45); place(sfx, thump(), F("idea", 0.3), 0.25)
         for q in (0.4, 0.75, 1.1): place(sfx, whoosh(0.4), S(I["boots"]) + q, 0.22)
         place(sfx, thump(), F("price", 0.32), 0.45); place(sfx, whoosh(0.7), F("copy", 0.57) + 0.3, 0.25); place(sfx, thump(), F("copy", 0.57) + 0.65, 0.4)
-        place(sfx, es("splash/plunge"), S(I["boots"]) + 0.3, 0.1); place(sfx, click(), F("nora", 0.24), 0.3)  # mud; the old photo
-        place(sfx, es("water/sizzle"), F("vote", 0.82) + 0.25, 0.2); place(sfx, whoosh(0.8), F("vote", 0.82) + 0.2, 0.25)  # the corner catches fire
-        quiets += [(E(I["all"]) + 0.05, E(I["copy"])), (S(I["which"]) - 0.1, E(I["forget"]))]
+        quiets += [(S(I["copy"]) - 0.1, E(I["copy"])), (S(I["which"]) - 0.1, E(I["forget"]))]
     elif name == "scholar1":
         place(sfx, thump(), F("lying", 0.3), 0.4); place(sfx, whoosh(0.6), F("why", 0.6), 0.25)
         for q in (0.45, 0.62, 0.8): place(sfx, thump(), F("change", 0.12) + q, 0.22)
@@ -1186,28 +1181,6 @@ elif name in ("will1", "jail1", "blind1", "kidney3", "kidney3a", "kidney3b", "ki
         place(sfx, thump(), F("match", 0.88), 0.35)  # the heart cracks
         quiets.append((S(I["match"]) - 0.1, E(I["match"])))
     for k in range(6): place(sfx, beat_, S(I[ask]) + k * 0.7, 0.3)
-elif name in ("dog2", "dog2yt"):  # cues mirror video/src/dg/Film.tsx; soft and low, and never over a word that matters
-    I = {l["id"]: i for i, l in enumerate(L)}
-    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
-    beat_ = es("heart/beat"); bark = es("dog/bark"); wet = es("splash/plunge")
-    def growl(d=0.7):  # a throat at 85 Hz, fluttering
-        t = sec(d); x = np.sin(2 * np.pi * 85 * t + 2.2 * np.sin(2 * np.pi * 170 * t)) + 0.5 * np.sin(2 * np.pi * 255 * t)
-        return x * (0.55 + 0.45 * np.sin(2 * np.pi * 27 * t)) * np.sin(np.pi * t / d) ** 0.6
-    def scratch():  # one paw down a wooden door
-        t = sec(0.16); x = np.convolve(rng.normal(0, 1, len(t)), np.ones(14) / 14, mode="same")
-        return x * np.sin(np.pi * t / 0.16) * (0.6 + 0.4 * np.sin(2 * np.pi * 60 * t))
-    place(sfx, wet, 0.0, 0.16); place(sfx, bark, E(I["drown"]) - 0.02, 0.3); place(sfx, wet, S(I["dived"]) + 0.5, 0.2)
-    place(sfx, growl(), S(I["bucket"]) + 0.15, 0.2); place(sfx, es("water/pour"), F("bucket", 0.6), 0.35)
-    place(sfx, es("paper/rip"), F("money", 0.55) + 0.6, 0.4); place(sfx, growl(0.5), F("money", 0.55) + 0.75, 0.16)
-    place(sfx, wet, F("kiss", 0.42), 0.25)  # you, still in the water
-    for k in range(6): place(sfx, scratch(), S(I["scratch"]) + 0.1 + k * 0.3, 0.2)
-    place(sfx, es("door/creak"), S(I["found"]) - 0.35, 0.2); place(sfx, bark, F("found", 0.8), 0.22)
-    place(sfx, es("siren/pass"), S(I["why"]) - 0.3, 0.07)
-    place(sfx, es("metal/drop"), S(I["hands"]) + 0.1, 0.14); place(sfx, growl(), S(I["hands"]) + 0.38, 0.28); place(sfx, bark, E(I["hands"]) + 0.02, 0.24)
-    place(sfx, es("water/pour"), F("filmed", 0.18), 0.16); place(sfx, es("door/creak"), F("filmed", 0.52), 0.16)
-    place(sfx, growl(0.6), F("vote", 0.3), 0.14)
-    for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.28)
-    quiets = [(E(I["hands"]) + 0.2, S(I["cam"]) + 0.1), (S(I["please"]) - 0.1, E(I["please"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
