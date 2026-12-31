@@ -44,9 +44,17 @@ API check: bio was EMPTY, name field "misterwhatif", link = the YouTube channel.
 part (the only Reels getting comments), so the bio sells the vote, with searched words up front. Never one series in it (user, 2026-12-30): it stays true for every future series.
 - Name field (30 max, searchable): **What If | Animated Stories** (26). "animated" + "stories" are the niche words
   (`research/hashtags-crush-stories-2026-12-04.md`: #animation, #storytime lead).
-- Bio (live, checked 2026-12-30):
-  > Animated POV stories
-  > YOU vote what happens next 👇
+- Bio, new (asked for by the user 2026-12-31, given to them to paste, 114 of 150 characters; until then the old one is live: "Animated POV stories / YOU vote what happens next 👇"):
+  > Everyone laughs at you. Then they find out. 🤫
+  > Animated stories: YOU pick what happens next.
+  > Follow + vote A or B 👇
+  Why: line 1 is the feeling every one of our series shares (true for all, no plot); line 2 keeps the searched words and what makes us different; line 3 asks for the follow (goal: 200).
+- **YouTube channel description (same day; no votes on YouTube, so "What would you do?"):**
+  > What if it happened to you? Animated stories where YOU are the main character: everyone laughs at you, nobody knows your secret, and then it all turns around.
+  >
+  > Bullies, money, family, friends and choices you can't take back.
+  >
+  > Every story comes in parts. Subscribe so you don't miss how it ends, and tell me in the comments: what would you do?
 - Pin: $100 Part 1, Part 2, then the best standalone (laugh, most views).
 - Link: keep the YouTube channel. The older bio at the top of this file is superseded.
 

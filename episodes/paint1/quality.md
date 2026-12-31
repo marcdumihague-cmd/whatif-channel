@@ -240,4 +240,62 @@ Z05★ | yes | The list let a weak opening pass with "yes": a dispute over rent 
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | Ghost held it back on 12-31 for its first 3 seconds; asked again with the hand-over of this file.
 Z06★ | fixed | Looked again until nothing better came up (5 rounds today). Made: 5 openings written, the boot picked; 0 s the whole cat visible before the mud; "painter: never found" planted; 30 s young Grandma paints the cat that sits for her; 36 s 12 paintings with the price running to $360,000,000; 38 s the phone in his face; he smiles while it burns. Kept: old photo, jar, the painted cat noticing the fire.
-VERDICT: PASS 2026-12-31 14:07 UTC [bb1a7d510968983699bf3f282de6fa98]
+
+LOOKED AT [bb1a7d510968983699bf3f282de6fa98]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | Your dead husband's painting? Nice doorm |  | 
+LOOK 1.0 | Your dead husband's painting? Nice doorm |  | 
+LOOK 2.0 | Your dead husband's painting? Nice doorm |  | 
+LOOK 3.0 | That painting is worth 30 million dollar |  | 
+LOOK 4.0 | That painting is worth 30 million dollar |  | 
+LOOK 5.0 | That painting is worth 30 million dollar |  | 
+LOOK 6.0 | You just found out. He has no idea. |  | 
+LOOK 7.0 | You just found out. He has no idea. |  | 
+LOOK 8.0 | You're 2 days late with the rent. So it  |  | 
+LOOK 9.0 | You're 2 days late with the rent. So it  |  | 
+LOOK 10.0 | You're 2 days late with the rent. So it  |  | 
+LOOK 11.0 | You're 2 days late with the rent. So it  |  | 
+LOOK 12.0 | Wait! I'll buy it. 5 dollars. |  | 
+LOOK 13.0 | Wait! I'll buy it. 5 dollars. |  | 
+LOOK 14.0 | For this trash? Why do you want it so ba |  | 
+LOOK 15.0 | For this trash? Why do you want it so ba |  | 
+LOOK 16.0 | For this trash? Why do you want it so ba |  | 
+LOOK 17.0 | For this trash? Why do you want it so ba |  | 
+LOOK 18.0 | Because it's all she has left of him! Gi |  | 
+LOOK 19.0 | Because it's all she has left of him! Gi |  | 
+LOOK 20.0 | Because it's all she has left of him! Gi |  | 
+LOOK 21.0 | Then it's 9,000 dollars. Or it burns. |  | 
+LOOK 22.0 | Then it's 9,000 dollars. Or it burns. |  | 
+LOOK 23.0 | Then it's 9,000 dollars. Or it burns. |  | 
+LOOK 24.0 | That's everything you saved for college. |  | 
+LOOK 25.0 | That's everything you saved for college. |  | 
+LOOK 26.0 | That's everything you saved for college. |  | 
+LOOK 27.0 | That's everything you saved for college. |  | 
+LOOK 28.0 | Let it burn, sweetheart. I painted it. |  | 
+LOOK 29.0 | Let it burn, sweetheart. I painted it. |  | 
+LOOK 30.0 | Let it burn, sweetheart. I painted it. |  | 
+LOOK 31.0 | Let it burn, sweetheart. I painted it. |  | 
+LOOK 31.5 | Grandma. You painted the 30 million doll |  | 
+LOOK 32.0 | Grandma. You painted the 30 million doll |  | 
+LOOK 32.5 | Grandma. You painted the 30 million doll |  | 
+LOOK 33.0 | Grandma. You painted the 30 million doll |  | 
+LOOK 33.5 | Grandma. You painted the 30 million doll |  | 
+LOOK 34.0 | Grandma. You painted the 30 million doll |  | 
+LOOK 34.5 | Grandma. You painted the 30 million doll |  | 
+LOOK 35.0 | And 12 more. They're in the basement. |  | 
+LOOK 35.5 | And 12 more. They're in the basement. |  | 
+LOOK 36.0 | And 12 more. They're in the basement. |  | 
+LOOK 36.5 | And 12 more. They're in the basement. |  | 
+LOOK 37.0 | And 12 more. They're in the basement. |  | 
+LOOK 37.5 | And 12 more. They're in the basement. |  | 
+LOOK 38.0 | Show him? Or say nothing, and empty his  |  | 
+LOOK 38.5 | Show him? Or say nothing, and empty his  |  | 
+LOOK 39.0 | Show him? Or say nothing, and empty his  |  | 
+LOOK 39.5 | Show him? Or say nothing, and empty his  |  | 
+LOOK 40.0 | Show him? Or say nothing, and empty his  |  | 
+LOOK 40.5 | Show him? Or say nothing, and empty his  |  | 
+LOOK 41.0 | Show him? Or say nothing, and empty his  |  | 
+LOOK 41.5 | Show him? Or say nothing, and empty his  |  | 
+LOOK 42.0 | Show him? Or say nothing, and empty his  |  | 
+LOOK 42.5 | Show him? Or say nothing, and empty his  |  | 
+VERDICT: NOT YET 2026-12-31 18:35 UTC, 10 open

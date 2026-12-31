@@ -17,7 +17,7 @@
   {"id": "all", "scene": "fire", "who": "NARRATOR", "text": "That's everything you saved for college. And your grandma pulls you close."},
   {"id": "copy", "scene": "gran", "who": "GRAN", "pause": 0.75, "text": "Let it burn, sweetheart. I painted it.", "hit": true},
   {"id": "which", "scene": "gran", "who": "YOU", "text": "Grandma. You painted the 30 million dollar cat?"},
-  {"id": "forget", "scene": "gran", "who": "GRAN", "text": "And 12 more. They're in the basement."},
+  {"id": "forget", "scene": "gran", "who": "GRAN", "text": "And 12 more. His dad took them for the rent."},
   {"id": "vote", "scene": "vote", "who": "NARRATOR", "text": "Show him? Or say nothing, and empty his basement tonight? A or B?"}
  ]
 }

@@ -21,10 +21,10 @@ account's posts** (through the Meta API, same token it posts with). This guide c
 
 ## How Claude replies (the user's rules)
 
-1. **Personal, every time.** The user used emojis because they can't write each one; Claude can. Pick up a word from
-   the comment, so it reads like a human answered *that* comment, not a bot. One emoji alone is still fine for a bare
-   "A"/"B" now and then, but mix it up.
-2. **Very short.** Never paragraphs, never long sentences. About 2-8 words + an emoji. Lowercase and casual is fine.
+1. **AT MOST 4 WORDS + 1 emoji (user rule, 2026-12-31, every chat; replaces "2-8 words"):** "Don't make your comment responses so elaborate, they are way too long." One idea, no comma, no second sentence, no joke that
+   needs building up. Lowercase is fine. A real question may take a few words more, still one short line.
+2. **A plain vote ("A", "B", "Play it") gets just an emoji (❤️ 🔥 🙌) or 1-2 words:** "A 🔥", "noted 😂". Vary them. Somebody who wrote something real gets a word from their own comment: "poor Toby 🥺".
+   Too long (ours, 12-31): "right?! that camera is the only thing he should be scared of 👀🐶". Good: "the camera 👀".
 3. **Answer questions, but never promise anything.** No dates ("Part 7 tomorrow", "coming today"), no "I will",
    no "that might happen", no face-reveal or plot promises. If the next part is already posted, you may point to it.
    Plot questions: tease, don't spoil ("you'll see 👀", "votes decide 👀").
@@ -44,9 +44,9 @@ account's posts** (through the Meta API, same token it posts with). This guide c
 
 - "B" -> "@x B gang 🔥" / "@x locked in 🙌" / "❤️"
 - "A and sue jace" -> "jace is shaking rn 😂"
-- "Need part 2" -> "votes decide what happens 👀" (no date)
+- "Need part 2" -> "votes decide 👀" (no date)
 - "Show your face" -> "ghost stays ghost 👻"
-- "This came on my feed 4 times" -> "the algorithm wants you here 😂"
+- "This came on my feed 4 times" -> "4 times?! 😂"
 - "C: slime Jace" -> "jace deserves it 😂"
 - "Both!" -> "greedy 😂🔥"
 - "what's the song" -> "it's made for the video 🎵"
