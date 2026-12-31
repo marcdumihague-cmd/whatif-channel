@@ -1,0 +1,91 @@
+{
+ "title": "I Went To Jail For My Crush's Brother (Part 2)",
+ "series": "jail",
+ "part": 2,
+ "pace": {
+  "gap": 0.22,
+  "scene_gap": 0.38,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "MOM": "gwen",
+  "DEAN": "dean",
+  "LIA": "waitress"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "for",
+   "scene": "porch",
+   "who": "LIA",
+   "text": "You let him go to jail for you?!",
+   "hit": true
+  },
+  {
+   "id": "seen",
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "You did a year in jail for his crash. Now she's seen the video."
+  },
+  {
+   "id": "runs",
+   "scene": "drive",
+   "who": "NARRATOR",
+   "text": "He runs for his car. But this time, you're in the driver's seat.",
+   "hit": true
+  },
+  {
+   "id": "please",
+   "scene": "car",
+   "who": "DEAN",
+   "text": "Please, man! I can't go to prison!"
+  },
+  {
+   "id": "ten",
+   "scene": "car",
+   "who": "NARRATOR",
+   "text": "You did 1 year for him. Now he gets 10.",
+   "say": "You did one year for him. Now he gets ten."
+  },
+  {
+   "id": "lost",
+   "scene": "porch",
+   "who": "LIA",
+   "text": "You lost a whole year... for me?"
+  },
+  {
+   "id": "hug",
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "She finally hugs you. But the video is still playing."
+  },
+  {
+   "id": "call",
+   "scene": "phone",
+   "who": "NARRATOR",
+   "text": "The night they locked you up, Dean called his mom."
+  },
+  {
+   "id": "loser",
+   "scene": "phone",
+   "who": "MOM",
+   "text": "Good. Let that loser rot in there. Nobody will miss him.",
+   "hit": true
+  },
+  {
+   "id": "money",
+   "scene": "porch",
+   "who": "MOM",
+   "text": "$300,000. And Lia never hears that.",
+   "hit": true,
+   "say": "Three hundred thousand dollars. And Lia never hears that."
+  },
+  {
+   "id": "vote",
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "Send her mom to prison too? Or take the money, and lie to Lia? A or B?"
+  }
+ ]
+}
