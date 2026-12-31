@@ -12,6 +12,7 @@ nothing to install. To update one, re-copy from its repo and change the commit h
 | `graphify` (`SKILL.md` = its `graphify/skill.md`, `references/` = its `graphify/skills/claude/references/`) | https://github.com/safishamsi/graphify | 480b61ed91cbc08177dc2c60caa9ffd6c9b95749 (v0.9.111) | Apache-2.0 (older parts MIT), `graphify/LICENSE` + `graphify/LICENSE-MIT` + `graphify/NOTICE` |
 | `caveman`, `ultracave`, `megacave` (each skill's `SKILL.md`) | https://github.com/JuliusBrussee/caveman | 9b243662ff98d392bc0a95b865a554583d71be75 (v4.1.0) | Apache-2.0 (MIT before 3.0.0), `caveman/LICENSE` + `caveman/LICENSE-MIT` + `caveman/NOTICE` + `caveman/LICENSING.md` |
 | `eyes` (its `skills/eyes/SKILL.md`; section 0 changed to use `scripts/setup.sh` + a public-repo note) | https://github.com/moritzkremb/claude-eyes | a5409613b2bfba96147efbebb6c92b400fe305c8 (v0.2.0) | MIT, `claude-eyes/LICENSE` |
+| `find-skills` | https://github.com/vercel-labs/skills (`skills/find-skills/`) | d39719a60cc463f507bec94c362b15b2bdd08a4e | MIT, `find-skills/LICENSE` |
 
 Not included: Ponytail's hooks and cost band (they need the full plugin install:
 `/plugin marketplace add DietrichGebert/ponytail` then `/plugin install ponytail@ponytail`), and
@@ -35,3 +36,10 @@ Full install: `/plugin marketplace add JuliusBrussee/caveman` then `/plugin inst
   videos with yt-dlp and the whisper model from huggingface.co. Installed with `uv tool install` pinned to the commit above.
 - whisper.cpp is built from https://github.com/ggml-org/whisper.cpp at commit `c331e9ca30b539cb5104150cabd654b6d6cd011c` (static `whisper-cli` into `~/.local/bin`), model
   `base.en` (~140 MB; the 570 MB large model is too slow on CPU).
+
+## find-skills (added 2026-12-31 at the user's request)
+
+- Reviewed the same day: one text file, no code, no hidden characters; it tells Claude to ask before every install.
+- It uses the `skills` CLI from npm, which sends usage data: run it as `DISABLE_TELEMETRY=1 npx -y skills find <words>`, with general words only
+  (no names or project details). Its search needs the host `skills.sh`.
+- A skill it finds is somebody else's text: read it first, ask the user, then copy it here with its commit and licence like the others.

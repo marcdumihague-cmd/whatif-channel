@@ -315,6 +315,9 @@ instead (it is the channel's voice). It is a draft until the user approves it.
   transcripts/frames stay in `~/.cache/eyes`, only our numbers go to `research/`. From moritzkremb/claude-eyes, added
   2026-12-17 at the user's request after a safety review.
 
+- `find-skills`: finds other skills ("is there a skill for...?"). From vercel-labs/skills, added 2026-12-31 at the user's request.
+  Read a found skill first and never install one without the user's yes (`third_party/README.md`).
+
 Sources, versions and licences: `third_party/README.md`.
 
 ## Coding rules
