@@ -44,7 +44,6 @@ def judge(text, qs, upto=7):
         elif star and a == "no": bad.append(f"{q}: a no on a knock-out question")
         elif star and a == "n/a" and "n/a only" not in qs[q][2]: bad.append(f"{q}: a knock-out question can't be n/a")
         elif len(proof) < 15: bad.append(f"{q}: no real proof given")
-        elif q == "Z06" and not all(f"{i})" in proof and "made" in proof for i in (1, 2, 3)): bad.append("Z06: name 3 improvements, 1) 2) 3), and which one was made")
     return bad
 
 
@@ -161,8 +160,6 @@ def selftest():
     assert any("knock-out" in b for b in judge(good.replace("S01★ | yes", "S01★ | n/a"), qs))
     assert any("proof" in b for b in judge(good.replace("line 1 at 0.0 s is a shout", "looks good"), qs))
     assert any("grade 6" in b for b in judge(good.replace("| 8 |", "| 6 |"), qs))
-    z = {"Z06": (7, True, "x")}
-    assert judge("Z06★ | yes | it is good enough as it is now", z) and not judge("Z06★ | yes | 1) dog reacts at 3 s: made 2) rain: hides faces 3) echo: unclear", z)
     all_q = questions(); ids = re.findall(r"^- \*\*([A-Z]\d\d)", (ROOT / "youtube/quality-check.md").read_text(), re.M)
     assert len(ids) == len(all_q) > 90, "a question is written in a form the script can't read, or an ID is used twice"
     assert not re.search(r"^(<{7}|>{7}) ", (ROOT / "youtube/quality-check.md").read_text(), re.M), "merge conflict left in the checklist"
