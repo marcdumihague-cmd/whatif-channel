@@ -1,7 +1,8 @@
 // Places and props of "He's Burning My Grandma's Painting" (misterwhatif, HQ style): the front yard at dusk, the fire barrel, the ugly cat painting.
 import React from "react";
-import { Plane, INK, Light, clamp, noise, rnd, spring } from "../hq/core";
+import { Plane, DAY, INK, Light, clamp, noise, rnd, spring } from "../hq/core";
 import { font } from "../hq/fx";
+import { Actor } from "../hq/body";
 export const FIRE_LIGHT: Light = { side: -1, key: "#FFB46A", rim: "#FFD08A", amb: "#4A2F78", dim: 0.04 };
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 export const Flame: React.FC<{ t: number; x: number; y: number; h: number; w?: number; i?: number }> = ({ t, x, y, h, w = h * 0.36, i = 0 }) => {
@@ -18,16 +19,22 @@ export const Barrel: React.FC<{ t: number; x: number; y?: number; s?: number; bo
   <path d="M-152 -380Q0 -316 152 -380L144 -10Q0 48 -144 -10Z" fill="#5B6480" /><path d="M-150 -262Q0 -204 150 -262M-147 -130Q0 -72 147 -130" fill="none" stroke="#39405A" strokeWidth={14} /><path d="M-118 -350L-112 -20" stroke="#A9B4D2" strokeWidth={14} opacity={0.7} />
   {[-70, 0, 70].map((d, i) => <ellipse key={d} cx={d} cy={-90 + (i === 1 ? 12 : 0)} rx={17} ry={24} fill="#FF9B3A" strokeWidth={6} />)}
 </g>;
-// the $30,000,000 painting: a cross-eyed blue cat in a gold frame, centre at 0,0, about 330 x 390. mud 0..1 = boot stripes
-export const Cat: React.FC<{ s?: number; mud?: number }> = ({ s = 1, mud = 0 }) => <g transform={`scale(${s})`} stroke={INK} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round">
-  <rect x={-168} y={-200} width={336} height={400} rx={10} fill="#E8B83A" /><rect x={-152} y={-184} width={304} height={368} rx={6} fill="none" stroke="#FFE48C" strokeWidth={7} /><rect x={-128} y={-160} width={256} height={320} fill="#F2A7A0" />
-  <path d="M-124 60Q-40 20 124 70V156H-124Z" fill="#8CCB6E" strokeWidth={4} /><circle cx={82} cy={-112} r={26} fill="#FFD84A" strokeWidth={4} />
+// the cat itself: on the painting, and alive in the old photo
+const Puss: React.FC = () => <g stroke={INK} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round">
   <path d="M-74 156Q-92 60 -50 40H52Q92 62 76 156Z" fill="#4F86D9" /><path d="M74 130Q128 110 100 50" fill="none" stroke={INK} strokeWidth={27} /><path d="M74 130Q128 110 100 50" fill="none" stroke="#4F86D9" strokeWidth={14} />
   <path d="M-88 -30L-92 -124L-40 -84Q0 -98 42 -82L96 -128L88 -26Q80 62 0 62Q-82 60 -88 -30Z" fill="#5C97EA" />
   <ellipse cx={-36} cy={-26} rx={32} ry={36} fill="#FFFFFF" strokeWidth={5} /><ellipse cx={38} cy={-32} rx={27} ry={30} fill="#FFFFFF" strokeWidth={5} /><circle cx={-19} cy={-20} r={11} fill={INK} /><circle cx={24} cy={-38} r={10} fill={INK} />
   <path d="M-8 8H12L2 20Z" fill="#F0708F" strokeWidth={4} /><path d="M2 20Q-8 40 -34 30M2 20Q16 44 44 24" fill="none" strokeWidth={5} /><path d="M8 34Q12 58 26 52Q32 42 24 32Z" fill="#F0708F" strokeWidth={4} />
   <path d="M-60 10L-112 0M-60 20L-110 30M62 8L112 -4M62 18L110 26" strokeWidth={4} />
+</g>;
+// the $30,000,000 painting: a cross-eyed blue cat in a gold frame, centre at 0,0, about 330 x 390. mud 0..1 = boot stripes
+export const Cat: React.FC<{ s?: number; mud?: number; burn?: number; t?: number }> = ({ s = 1, mud = 0, burn = 0, t = 0 }) => <g transform={`scale(${s})`} stroke={INK} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round">
+  <rect x={-168} y={-200} width={336} height={400} rx={10} fill="#E8B83A" /><rect x={-152} y={-184} width={304} height={368} rx={6} fill="none" stroke="#FFE48C" strokeWidth={7} /><rect x={-128} y={-160} width={256} height={320} fill="#F2A7A0" />
+  <path d="M-124 60Q-40 20 124 70V156H-124Z" fill="#8CCB6E" strokeWidth={4} /><circle cx={82} cy={-112} r={26} fill="#FFD84A" strokeWidth={4} />
+  <Puss />
   {mud > 0 && range(4).map((i) => { const k = clamp(mud * 4 - i); return k > 0 && <path key={i} d={`M${-110 + i * 14} ${-70 + i * 52}q${70 * k} ${-26 + i * 5} ${120 * k} ${8}t${96 * k} ${-6}`} fill="none" stroke={i % 2 ? "#6B4226" : "#54321C"} strokeWidth={32} opacity={0.93} />; })}
+  {burn > 0 && <g transform={`translate(-168 200) scale(${burn})`}><path d="M-8 8V-150Q20 -120 34 -128Q50 -84 84 -92Q92 -50 130 -46Q134 -10 170 8Z" fill="#1C1020" /><path d="M0 -146Q24 -116 38 -122Q54 -78 88 -86Q96 -44 134 -40Q138 -8 166 2" fill="none" stroke="#FF8A2A" strokeWidth={9} /></g>}
+  {burn > 0 && [[-158, 40, 150], [-166, 130, 210], [-120, 210, 270], [-50, 212, 190], [10, 214, 130]].map(([x, y, h], i) => <Flame key={i} t={t} x={x} y={y} h={h * clamp(burn * 1.5 - (i === 2 ? 0 : i === 0 || i === 4 ? 0.5 : 0.2))} i={i} />)}
 </g>;
 // the price only you (and the viewer) can see
 export const Price: React.FC<{ t: number; at: number; x?: number; y?: number; s?: number; text?: string; c?: string }> = ({ t, at, x = 0, y = -290, s = 1, text = "$30,000,000", c = "#3DDC84" }) => { const k = spring(t, at, 0.45); return t < at ? null : <g transform={`translate(${x} ${y + Math.sin(t * 3) * 6}) scale(${s * k})`}>
@@ -79,3 +86,12 @@ export const Studio: React.FC<{ t: number; at: number }> = ({ t, at }) => { cons
     <text x={x} y={1440} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={150} fill="#FFD23F" stroke={INK} strokeWidth={22} paintOrder="stroke" opacity={d}>?</text></g>)}
   <g stroke={INK} strokeWidth={7}>{["#5C97EA", "#F0708F", "#FFD84A"].map((c, i) => <g key={c} transform={`translate(${430 + i * 100} 1640)`}><rect x={-38} y={-80} width={76} height={90} rx={8} fill="#FFFFFF" /><ellipse cy={-80} rx={38} ry={13} fill={c} /></g>)}</g>
 </g>; };
+
+// the old photo: him, her, the painting, and the cat that really looked like that
+export const Photo: React.FC<{ t: number; at: number }> = ({ t, at }) => { const k = clamp((t - at) / 0.16); return <g><rect width={1080} height={1920} fill="#3B2440" /><circle cx={540} cy={900} r={900} fill="#7A4A5C" opacity={0.6} />
+  <g transform={`translate(540 840) rotate(${-9 + 6 * k}) scale(${1.12 - 0.12 * k}) translate(-540 -900)`}><rect x={90} y={300} width={900} height={1230} rx={14} fill="#FFF8EA" stroke={INK} strokeWidth={9} /><clipPath id="ph"><rect x={135} y={345} width={810} height={960} /></clipPath>
+    <g clipPath="url(#ph)"><rect x={135} y={345} width={810} height={960} fill="#EBC48C" />{range(9).map((i) => <path key={i} d={`M${170 + i * 100} 345V1305`} stroke="#DDAE72" strokeWidth={30} />)}
+      <Actor who="HALE" t={t} x={330} y={1640} s={0.92} pose={{ sh: 6, L: { x: 120, y: 250, h: 40, s: "relaxed", z: 1 } }} emo="happy" face={0.2} turn={0.2} light={DAY} shadow={false} /><Actor who="LNORA" t={t} x={770} y={1640} s={0.96} pose="handsClasped" emo="love" face={-0.25} turn={-0.25} light={DAY} shadow={false} />
+      <g transform="translate(552 1010) rotate(3)"><Cat s={0.78} /></g><g transform="translate(845 1190) scale(0.86)"><Puss /></g></g>
+    <rect x={135} y={345} width={810} height={960} fill="#C98A3A" opacity={0.16} /><rect x={135} y={345} width={810} height={960} fill="none" stroke={INK} strokeWidth={7} />
+    <text x={540} y={1440} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={84} fill="#5B2E4A">GRANDPA, 1974</text></g></g>; };

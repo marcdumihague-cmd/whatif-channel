@@ -16,7 +16,7 @@
   {"id": "nora", "scene": "deal", "who": "NORA", "text": "Because it was her husband's! Give it back!"},
   {"id": "price", "scene": "fire", "who": "COLE", "text": "Then it's 9,000 dollars. Or it burns.", "hit": true},
   {"id": "all", "scene": "fire", "who": "NARRATOR", "text": "That's everything you saved for college. And your grandma pulls you close."},
-  {"id": "copy", "scene": "gran", "who": "GRAN", "text": "Let it burn, sweetheart. I painted a copy.", "hit": true},
+  {"id": "copy", "scene": "gran", "who": "GRAN", "pause": 0.75, "text": "Let it burn, sweetheart. I painted a copy.", "hit": true},
   {"id": "which", "scene": "gran", "who": "YOU", "text": "Grandma. Which one is he holding?"},
   {"id": "forget", "scene": "gran", "who": "GRAN", "text": "Oh dear. I don't remember."},
   {"id": "vote", "scene": "vote", "who": "NARRATOR", "text": "Pay him every dollar you have? Or let it burn, and pray it's the copy? A or B?"}

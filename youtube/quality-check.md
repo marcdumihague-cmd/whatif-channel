@@ -106,7 +106,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **V07** 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment.
 - **V08 ★** Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U)
 - **V09** Music fits the mood, has its own chords (not those of the last video), and never covers a word.
-- **V10** Every visible event has its sound (door, steps, heartbeat), and no sound without a picture.
+- **V10** Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. Proof = the film's own block in `tts/mix.py` (`grep '"<name>"' tts/mix.py`): without one it only has the default swoosh and hit. For film sounds (bark, splash, rip, pour, creak, gasp): `.venv-qwen/bin/earshot sounds`.
 
 ## 4. Picture (on stills, before the full render)
 **The first frame**

@@ -104,13 +104,13 @@ V05 | yes | Noah, Nora, Cole and the narrator use the same reference files as fi
 <!-- Emotional lines have "!" or a `say` that carries the feeling; no flat reading on the most important line. -->
 V06 | yes | "Burn it all!", "Wait!", "Because it was her husband's! Give it back!" carry the "!"; the quiet ones (31.2 s, 37.2 s) are calm on purpose.
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
-V07 | no | 128 words in 45.6 s = 168 a minute, fine, but there is no real silence before "I painted a copy": 0.2 s only. Next film: 0.6 s before the twist.
+V07 | fixed | 128 words in 46 s = 167 a minute; 0.75 s of silence before Grandma's "Let it burn", while she looks around, and the music stays off until she has said it.
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
 V08★ | yes | hf-check: music and effects above 3 kHz at -53.6 dB. Fire is a low rumble.
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
 V09 | yes | 120 bpm, D minor (Dm C Bb A); mop1 is Am F G Em at 108, so not the same music.
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
-V10 | yes | Fire under the yard, frame on the barrel, boots scraping at 13 s, a slam on $5 and on $9,000, the cloth dropping at 33.2 s.
+V10 | yes | Fire under the yard, frame on the barrel, mud under the boots, a click for the old photo, a slam on $5 and $9,000, the cloth, and a hiss when the corner catches fire.
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
@@ -214,15 +214,15 @@ G02★ | 8 | Weakest at 6.8-10.4 s: the phone explains and nobody fights for 3.6
 <!-- Villain and injustice: I'm angry -->
 G03★ | 8 | Weakest at 18 s, where he laughs like any bully; the boots at 13 s are the real cruelty.
 <!-- Feeling: something touches me -->
-G04★ | 7 | Weakest at 21 s: "her husband's" is the feeling and gets 1.5 s, with no picture of him.
+G04★ | 9 | "Her husband's" now shows him: the old photo at 22 s. Weakest at 27 s: the college money is only a label.
 <!-- Easy to follow, also without sound -->
 G05★ | 9 | Weakest at 36 s: you must hold "copy" and "which one" together.
 <!-- Drawing: faces, bodies, light, colours -->
-G06★ | 8 | Weakest: the same yard behind nearly everything.
+G06★ | 8 | The photo breaks the yard at 22 s. Weakest: the same yard behind the rest.
 <!-- Movement and rhythm: never boring -->
 G07★ | 8 | Weakest at 26.5-28.7 s: he only looks down at his phone.
 <!-- Voice, sound, mouths -->
-G08★ | 8 | Weakest: no silence before the twist, and nobody human here has heard it.
+G08★ | 8 | Silence before the twist. Weakest: nobody human here has heard it.
 <!-- Ending: I want to comment or see the next part -->
 G09★ | 9 | Weakest: B voters may think of "do both" by bargaining; the line gives no room for it.
 <!-- New: nothing on our accounts looks or feels like this one -->
@@ -237,4 +237,5 @@ Z03★ | yes | Yes: the clearest choice we have, and the twist is one picture. W
 Z05★ | yes | It missed the edges of camera moves and falling letters: P27 and P28 are new, with this film as the example; S27 got the hidden "both" from mop1.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | no | Asked with the hand-over on 2026-12-30: Ghost looks at this file before it trials it on 01-01.
+Z06★ | fixed | 1) 22 s: "her husband's" shows the old photo, and the cat in it really looked like that: made. 2) last second: the corner of the painting catches fire while you still have to choose: made. 3) 31.3 s: Grandma looks left and right in silence before she tells her secret: made. All seen in the new file.
 VERDICT: PASS 2026-12-30 19:35 UTC [c651a1291b054d4fb8fd1cb5db1086b2]
