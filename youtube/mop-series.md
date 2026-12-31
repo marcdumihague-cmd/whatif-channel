@@ -10,6 +10,8 @@ The school stands on Mom's land. 15 years ago she let Cole's dad build on it for
 In Part 1 the principal shouts "You're fired". So the bully's own lie gives her the school. One sentence, nothing to explain, and from then on the viewer knows she can win at any moment.
 Why she never said it: she didn't want Noah to be "the kid who owns the school"; she wanted him to be liked for himself.
 
+**Keep away from (Ghost, 12-31):** a father who turns up again (debt1) and "surprise, I own everything" with cards or switches (maid1). Mom's paper is a PROMISE that was broken.
+
 ## Part 2 (draft, about 43 s; no planted object, no recap)
 1. COLE: Press play, and your mom never works again!  *(he jumps for the phone; first picture: his hand over the lens, 300 people behind him)*
 2. NARRATOR: You all said play it. So you play it.
@@ -29,7 +31,7 @@ Why she never said it: she didn't want Noah to be "the kid who owns the school";
 Vote: `A = throw them both out 🚪` / `B = give Cole a job, he scrubs 🧹`. Out of the school or working in it: not both. Both are wins people want.
 
 ## What comes next
-- **3A (thrown out):** his dad smiles at the door: the paper only counts with the second signature. The man who signed it is your father, and Mom told you he was dead... (check with Ghost first: no copy of deadson1).
+- **3A (thrown out):** at the gate his dad turns around: "The land is yours. The building is mine. On Friday I tear it down." 4 days, 300 students, and Mom has a mop and a promise on paper.
 - **3B (Cole gets the job):** a cleaner has the keys to every room. That night the safe is open and the paper is gone.
 - **4:** 3 days until the judge. The whole school has seen the paper on 300 phones, and all 300 are afraid of his dad. Who dares to go first?
 - **5:** Nora's own dad works for him. She has to choose.
