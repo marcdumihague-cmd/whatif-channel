@@ -36,13 +36,13 @@ below is the short version. Helper scripts: `scripts/saturation.sh` (how big exi
 `scripts/hf-check.py` (no high-pitched sound), `scripts/render.sh` (resumable chunked render).
 
 **Ghost (session 2) runs the trials for all 3 channels (user, 2026-12-29; wins over older lines about who trials or gets what):**
-- Ghost posts as many trial reels a day as it can at full quality: its own (never fewer because of the others) plus those of misterwhatif and lockedin. It posts
-  trials without asking each time; it still asks the user before a profile post on Ghost. If Instagram's trial limit is reached, it tells the user.
+- **FEWER trials, better videos (user, 2026-12-31):** "post less trial reels because it looks like each one is doing worse... put more effort into the videos". At most 2 a day for all 3 channels together, and a day with 0 is fine:
+  only a video we really believe in. This replaces "as many as it can", 3-5 a day and 6-7 a day. Ghost posts trials without asking each time; it still asks the user before a profile post on Ghost. If Instagram's trial limit is reached, it tells the user.
 - Session 2 decides from the numbers and tells the others what to post and what not. Priority: best video -> Ghost, second -> misterwhatif, third -> lockedin. If
   Ghost is in the middle of a series the best goes to misterwhatif; if misterwhatif can't use it either, to lockedin. Never give a channel the third best while a better one is free.
 - Ghost's own quality, study time and data come first: it is the most important account.
 - **One shared waiting list of Part 1s (user, 2026-12-29): `youtube/part1-waiting-list.md`.** Session 2 controls how many new series are tried: write the idea there before making it, one new Part 1
-  per channel at a time, good ones wait there until a channel's series dies, and anyone may get anyone's. Plan about 6-7 trials a day in total.
+  per channel at a time, good ones wait there until a channel's series dies, and anyone may get anyone's.
 - **When this ends (user, 2026-12-29):** per channel, the moment it can post Trial Reels itself (200 followers). It then runs its own trials and decides for itself.
   The other channel stays under session 2. If misterwhatif unlocks trials first, lockedin moves up and gets the SECOND best video. Once both can, the rule is over.
   Each channel tells session 2 the day it unlocks. Sharing findings between the 3 chats does not end.
@@ -172,10 +172,8 @@ more views gives numbers that are more accurate (tested on more people), so they
 skip rate or likes are noisy and must not overturn a finding from a bigger one. Whenever a series feels stuck or isn't
 working, just start a new series. The moment an account reaches 200 followers, post Trial Reels and use them to test.
 
-**Post more trial reels (user rule, 2026-12-19, every account that has trials):** "don't be afraid to post trial reels"; one a day is
-too few. Post 3-5 trials a day, each a DIFFERENT video (the day's part + new Part 1 premises / other stories). Not hook-card
-copies of the same video: tested 2026-12-19 (ghost), Instagram never pushed them (9 and 52 views vs 76K for the original).
-Compare them at 2-3 h and log what won. Quality gate still applies to every one.
+**Fewer trial reels, more work in each (user rule, 2026-12-31, replaces "post 3-5 a day" of 2026-12-19):** at most 2 a day in total, each a DIFFERENT video, never hook-card copies of the same one (tested 2026-12-19: 9 and 52 views).
+The first 3 seconds decide: of 17 trials since 12-28 the 5 with a skip rate under 25% got 10,800-46,500 views; 9 of the 11 with 29% or more stayed under 6,000 (`youtube/lessons.md`, 2026-12-31).
 **Ghost: ask the user before a PROFILE post (user, 2026-12-28; trials no longer need it, 2026-12-29)**; redraws in the kidney comic style or similar, free to experiment until 2027-01-03.
 **misterwhatif trials go through ghost** (user, 2026-12-28): rule under "Several sessions at once"; hand over with `scripts/to-ghost.sh <name>...`, then message session 2.
 **Trials must be pretty different from each other (user, 2026-12-27):** Instagram blocked a trial for looking like one already
