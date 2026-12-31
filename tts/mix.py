@@ -557,6 +557,22 @@ elif name == "own6yt":  # cues mirror video/src/o6/Short.tsx (the vote-free cut)
     for k in range(2): place(sfx, thump(), S(12) - 0.25 + k * 0.17, 0.35)  # the judge's hammer
     for k in range(5): place(sfx, es("heart/beat"), S(15) + k * 0.75, 0.28)
     quiets = [(E(9) + 0.02, S(10)), (E(13), S(14) + 0.05)]
+elif name == "own7yt":  # cues mirror video/src/o7/Short.tsx (the vote-free cut); soft and low
+    at_ = lambda i, n: L[i]["at"][n]
+    for b in (0.05, 0.5, 0.86, 1.2): place(sfx, thump(), b + 0.03, 0.22)  # his palm on the glass
+    place(sfx, swoosh(0.35), at_(1, 6) - 0.15, 0.22)  # from live TV to jail
+    place(sfx, swoosh(0.35), at_(2, 3) - 0.15, 0.2)  # your company
+    place(sfx, swoosh(0.35), at_(2, 8) - 0.1, 0.22)  # back to the day he paid
+    place(sfx, es("paper/ball"), at_(5, 2), 0.2)  # the check comes out
+    place(sfx, swoosh(0.35), at_(6, 5), 0.2)  # it stops above the slot
+    place(sfx, es("gasp/breath"), at_(7, 9) + 0.3, 0.16)  # so it's hers
+    for k in range(6): place(sfx, es("step/concrete", seed=k, events=1), S(9) + 0.3 + k * 0.4, 0.14)  # the guard walks him off
+    for k in range(2): place(sfx, es("phone/vibrate"), at_(11, 4) + k * 0.35, 0.25)
+    place(sfx, es("door/opening"), S(12) - 0.1, 0.25)  # the jail door
+    for k in range(4): place(sfx, es("step/concrete", seed=k + 9, events=1), S(12) + 0.2 + k * 0.42, 0.15)
+    place(sfx, click(), at_(14, 8) + 0.3, 0.5); place(sfx, thump(), at_(14, 8) + 0.32, 0.3)  # SENT
+    for k in range(5): place(sfx, es("heart/beat"), S(15) + k * 0.75, 0.26)
+    quiets = [(E(6) + 0.02, S(7)), (E(13), S(14) + 0.05)]
 elif name == "own8yt":  # cues mirror video/src/o8v/Short.tsx (the vertical finale)
     at_ = lambda s, f=0.0: next(l["start"] + (l["end"] - l["start"]) * f for l in L if l["text"].startswith(s))
     beat_ = es("heart/beat")

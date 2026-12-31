@@ -48,6 +48,10 @@ and small tests (under ~1,000 people) count for nothing.
 | (waits) | kidney4 (ghost) | 43.7 s: only the little girl sees your ghost and waves at you | the last second is remembered | | | |
 | (hand-over 12-31) | own6yt (TikTok, YouTube) | 11.5 s: the officer swings the handcuffs in front of him before he is arrested | the slow recap gets a threat | | | |
 | (hand-over 12-31) | own6yt (TikTok, YouTube) | 6.3, 25.3, 34.9 s: cut to the daughter each time something hits her | feeling, shorter shots | | | |
+| (hand-over 01-01) | own7yt (TikTok, YouTube) | 0-1.3 s: he bangs on the glass four times and leaves hand marks | fewer people leave in the first 3 s | | | |
+| (hand-over 01-01) | own7yt (TikTok, YouTube) | 2.4 s: "yesterday he called you a thief" is shown as live TV, one cut later he is behind glass | yesterday against today, no still picture after the hook | | | |
+| (hand-over 01-01) | own7yt (TikTok, YouTube) | 23.3 s: you move the check to the slot and stop | tease before the payoff | | | |
+| (hand-over 01-01) | own7yt (TikTok, YouTube) | 46.3 s: somebody in the dark presses SEND, only an outline of a person we know | people guess in the comments | | | |
 
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |

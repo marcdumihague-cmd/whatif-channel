@@ -1,6 +1,6 @@
 # Packaging: own7yt (TikTok/YouTube cut of own Part 7, no vote)
-Changed lines: the recap ("You're 16. You secretly own his company...") and the end ("Which one would you pick?"). **Hand over at 16:00 Spain time, 2026-12-30.**
-File: `video/out/own7yt.mp4`, 52.4 s. Rendered again 2026-12-30 after the quality check: title and bail card no longer cover mouths, Ella is visible behind you, captions break evenly, card B is one phrase.
+Changed lines: the recap ("You're 16. You secretly own his company...") and the end ("Which one would you pick?"). **Hand over at 16:00 Spain time, 2027-01-01.**
+File: `video/out/own7yt.mp4`, 51.8 s. Improved 2026-12-31: ten new pictures, own sound effects, new title.
 
 ## TikTok
 ```

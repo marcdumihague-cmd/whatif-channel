@@ -30,7 +30,7 @@ S01★ | yes | "Kid! Pay my bail! I'll give you anything!" shouted by the dad
 <!-- No scene-setting ("This morning", "One day", "It's Monday"), no "imagine", no promise of what comes, no narrator explaining the premise. (U) -->
 S02★ | yes | first word at 0.0 s, no place or day in it
 <!-- What does the viewer know after 1, 3 and 5 seconds? Write the three answers. The villain's threat or insult is heard by second 5. (N: every curve lose -->
-S03★ | yes | 1 s: a man in jail begs. 3 s: from a kid. 5 s: he called that kid a thief yesterday
+S03★ | yes | 1 s: a man in jail clothes bangs on the glass and begs a kid. 3 s: he called that kid a thief on live TV. 5 s: now he is behind glass
 <!-- Seconds 3-6 keep the fight going: no jump back in time, no neutral speaker, no rule line. (N: rule line after the hook cost ~40%) -->
 S04 | no | 2.5-15 s the narrator talks (3 lines): recap that new viewers need, the slowest part
 <!-- Which question is open after 5 seconds, and at which second is it answered? -->
@@ -38,7 +38,7 @@ S05 | yes | will you pay? Answered at 24.6-28 s; then who did pay (39 s), open i
 <!-- Put "but" or "so" between every two lines. Where only "and then" fits, rewrite. (H, two outside reels) -->
 S06★ | yes | he begs BUT you remember; SO you bring the money; BUT it's for Ella; SO he is dragged off; BUT he gets out; and it was your own account
 <!-- Beat map with seconds: hook, each peak, each breath, twist, ending. No stretch over ~8 seconds without something new; at least 3 steps where it gets w -->
-S07★ | yes | beg 0, recap 7, Ella 13, plea 15.4, million 19, "give it" 21.6, to Ella 24.6, dragged 31.8, he's out 39, your account 44.6. Never over 6 s without news
+S07★ | yes | bangs 0, live TV 2.4, jail 4.6, your company 8.9, he pays the fake heir 10.6, Ella 13, plea 15.4, million 19, slide it 23.3, to Ella 24.6, dragged 31.8, he walks out 39, somebody sends the money 46.3
 <!-- One moment in the middle where the viewer believed the wrong thing and it snaps. Which second? (H) -->
 S08 | yes | 24.6-28 s: he thinks the money is for him, it is for Ella
 <!-- Two escalations in the last 20 seconds. (N: Ghost Part 1) -->
@@ -54,7 +54,7 @@ S13 | yes | Ella takes the money for her own place, away from him
 <!-- One moment of real feeling (fear, shame, loyalty, love). Which line? Does somebody ACT on it, not only say it? -->
 S14 | yes | Ella at 28-31 s: "Far away from you", and she takes the check
 <!-- Reveal or revenge planned first: it happens on screen, slowly, 6-10 seconds; the villain PAYS (his own words back, visible humiliation) before any mer -->
-S15★ | yes | 24.6-37 s: his own words from the porch come back, his daughter leaves him, the inmates laugh. 12 s
+S15★ | yes | 18-37 s: Ella's face, the million, the check stops at the glass, his own words back, the check is hers, his face, dragged past laughing inmates
 <!-- An object planted early that comes back with a new meaning. Which one, which seconds? -->
 S16 | yes | the $1,000,000: his bail at 20 s, hers at 27 s, and it is paid anyway at 44.6 s
 <!-- A number that climbs, falls or runs out (money, time, votes), if the story has one. At least 3 changes. -->
@@ -76,7 +76,7 @@ S24 | yes | a made-up story, no facts claimed; no running gag
 <!-- No word about voting, comments deciding or "you voted"; it ends on "Which one would you pick?" or "What would you do?". No reference to a part this ch -->
 S30★ | yes | ends on "Which one would you pick?"; the vote page of the Instagram version is gone; Parts 1-6 were handed over
 <!-- The title's and hook card's promise is paid off. In which second? -->
-S31 | yes | title "Now he needs my money": said at 0 s, shown at 19-28 s
+S31 | yes | title "He tried to rob me, now I can free him": 10.6 s shows the robbing, 19-24 s the choice to free him
 <!-- Put it next to the best video of this account (Ghost: kidney1, 454K; own1, 638K). First line, stakes by second 5, villain, twist, choice: on which poi -->
 S32★ | yes | against own1: same turn of power, but a late part needs a recap, which own1 doesn't. Can't be changed in Part 7
 
@@ -84,7 +84,7 @@ S32★ | yes | against own1: same turn of power, but a late part needs a recap, 
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
 V01★ | yes | the sound was transcribed: all words right ("traitor" was heard as "trader", it sounds the same). Not heard by us
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
-V02★ | yes | line 1 -12.4 dB, all others -13.5 to -15.8 dB
+V02★ | yes | mix.py: first line -13.1 dB, the others up to -17.0; about 17 dB above music and effects
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
 V03★ | yes | measured: the first line starts at 0.00 s
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
@@ -96,23 +96,23 @@ V06 | yes | "!" on the begging, "Give it to me!" and "Ella, wait!"
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
 V07 | yes | 172 words a minute; short pause before "That night" at 37 s
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
-V08★ | yes | hf-check -52.2 dB
+V08★ | yes | hf-check -51.8 dB on the new mix
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
 V09 | yes | same series music; every word was transcribed through it
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
-V10 | yes | from the mix list and the pictures; not heard by us
+V10 | fixed | this cut had no sound effects of its own (the old answer was wrong). Now: palm on glass, paper, guard's steps, phone, jail door, steps, click on SENT, heartbeat. Placed by word times, not heard by us
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
-P01★ | yes | looked at 0, 0.1, 0.5, 1.0, 1.5 s: big begging face, then yours. The mouth is still closed on the very first picture, open from 0.2 s
+P01★ | yes | looked at every 0.1 s from 0 to 1.6 s: orange man, arm swinging at the glass, white hand marks, your face half in the picture
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. (U) -->
-P02★ | yes | "Kid! Pay my bail!" on the first picture, title "He tried to steal my $2.4B, now he needs my money"
+P02★ | yes | "Kid! Pay my bail!" on the first picture; title in one green: HE TRIED TO ROB ME / NOW I CAN FREE HIM
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
-P03★ | yes | "HE" is the man in orange who begs; when your face comes at 1.1 s the title is known already
+P03★ | yes | "HE" is the man in orange who begs; you are shown at 1.1 s
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
-P04 | yes | cut to your face at 1.1 s
+P04 | yes | four bangs on the glass in 1.3 s, cut to your face at 1.1 s
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
-P05★ | yes | jail visiting room (label), check handed to Ella, guard pulls him away, phone at night: clear without sound
+P05★ | yes | without sound: glass, LIVE and the red bar, your company, cash handed over, check, jail door, SENT
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
 P06★ | yes | busiest: 20-21 s, three people and the bail card
 <!-- The eye lands on the right thing first. The set is paler or darker than the person; no sign, door or pattern fights with the face. (U + H) -->
@@ -120,45 +120,45 @@ P07★ | yes | grey room, orange and yellow clothes: the faces stand out
 <!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, a parent looks a generation older than the child -->
 P08 | yes | "16, secretly owns his company" under you; dad in orange. Ella isn't named by a label, dad says her name twice
 <!-- A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds. -->
-P09 | no | two places only: jail and your bedroom. It is a jail scene; the label gives the place at 3 s
+P09 | fixed | was only jail and bedroom; now also the TV office, your company outside, the jail at night and a dark office
 <!-- Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U) -->
-P10 | yes | check, guard, laughing inmates, phone alert and bank payment are shown at their words
+P10 | yes | thief, company, paid a man, bail, "slide it under", "he's out", "your own account" are each shown at their words
 <!-- Pointing hands, looks and props point at the thing the line is about. -->
-P11 | yes | dad reaches for Ella, the check goes from you to her
+P11 | yes | he bangs, points, pays; you hold the check at the glass and pull it to Ella; the guard drags him
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
-P12★ | yes | all frames looked at; the arm he reaches with at 35-37 s is long but not longer than his body
+P12★ | yes | all frames looked at; his hand stops at the glass now, it went through it in the first try
 <!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
-P13★ | fixed | your talking mouth was behind Ella's hair at 24.6-28 s; visible now. Shocked open mouths on dad (12-15 s) while the narrator talks are left
+P13★ | yes | strips of him (0-1.6 s) and Ella (30 s): mouths move with the words; his open mouth at 30.5 s is shock at her words
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
-P14 | yes | same clothes all through; jail clothes on dad since his arrest in Part 6
+P14 | yes | green jacket before jail and after it, orange inside
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
-P15 | yes | texts read: COUNTY JAIL VISITING ROOM, HIS BAIL $1,000,000, the porch quote, the news and the bank card
+P15 | yes | texts read: LIVE, "THIS KID IS A THIEF!", VANCE MOTORS, $50,000 THE FAKE HEIR, COUNTY JAIL, $1,000,000 SENT, news and bank card
 <!-- Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Things held  -->
-P16★ | fixed | the title covered your mouth (1-2 s), the bail card covered it too (20-21 s), Ella's face was hidden behind you (13-15 s): all three moved, looked at again in the last file
+P16★ | yes | title and cards sit above all faces; the live bar is under his chin; the jail sign is free above his head
 <!-- Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U) -->
-P17 | yes | BEGGING and GIVE IT! are the least needed; both small and above the heads
+P17 | fixed | BEGGING, "I'M YOUR DAD" and GIVE IT! taken out: the pictures say it
 <!-- Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right. Name tags in a lower panel count too. (N: jail1 -->
 P18 | yes | the counter is in the top 200 pixels, it only decorates; "Follow for Part 8" sits right at y 1430
 <!-- Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U) -->
 P19 | yes | flat cartoon, no gloss
 <!-- One or two colours that MEAN something, the same meaning all the way through. -->
-P20 | yes | green = money and what is yours, orange = him
+P20 | yes | green = money and yours, orange = him, red = live TV and the lie, blue-black = the traitor
 <!-- Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H) -->
-P21 | yes | light jail, dark night for the turn at 37 s
+P21 | yes | light jail, bright company, dark night for the turn
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
-P22★ | yes | walking in, reaching, dragging, camera moving in; you stand stillest at 47-51 s
+P22★ | yes | banging, walking out, check moving, camera moving in on every shot
 <!-- Camera: a calm drift, the big move saved for the reveal. No shake. (U) -->
 P23 | yes | slow push-ins only, no shake
 <!-- Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line. -->
-P24 | yes | dad's face after "So it's hers", yours after "paid in full"
+P24 | yes | Ella at "I'm your dad" (18 s), him at "far away from you" (30.4 s), you after "paid in full"
 <!-- The best shot of the video: which second? Is it on the most important line? If not, move it. -->
-P25 | yes | 26.8-28 s, the check in Ella's hand, dad's open mouth behind the glass
+P25 | yes | 24-28 s the check in Ella's hand; 30.4 s his pale face
 <!-- Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots -->
-P27 | yes | start and end of the changed camera moves looked at: no face you need is cut; dad is half in the picture at 19-28 s
+P27 | yes | start and end of every new camera move looked at in the last file
 <!-- A big word that leaves the screen, the hook title too: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cu -->
 P28 | yes | no falling letters; the title fades out by 2.4 s
 <!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
-P29 | yes | the check, the news card and the bank card read at full size
+P29 | yes | check, news card, bank card and the SENT screen read at full size
 <!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
 P30 | yes | the guard drags him in the picture, inmates laugh and point
 
@@ -166,21 +166,21 @@ P30 | yes | the guard drags him in the picture, inmates laugh and point
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
 F01★ | yes | every half second of the last file, 104 pictures, in order
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
-F02★ | yes | cuts at 1.1, 2.4, 6.9, 12, 15.3, 19, 21.5, 24.5, 28.2, 31.7, 35.2, 37.2 s: plain cuts, nothing half drawn in the pictures around them
+F02★ | yes | the new cuts at 1.1, 2.4, 4.6, 8.9, 10.6, 18, 23.3, 30.4, 39.2, 46.3, 49, 50.4 s: plain cuts, nothing half drawn
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
-F03★ | yes | strips of dad (0-1.6 s), you (24.6 and 42.2 s), Ella (28.3 s): mouths move with the words
+F03★ | yes | strips: mouths move with the words
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
 F04 | fixed | captions left one word alone on a line ("a", "you"); lines break evenly now, also in later videos of this kit
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
 F05★ | yes | without sound: clear. Words alone: clear, read in the transcript
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
-F06 | no | mostly 1.2-3.5 s; 7-12 s and 37-42 s are one shot for about 5 s
+F06 | yes | 0.9-3.5 s; nothing over 3.6 s any more
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
 F07 | yes | last word 51.2 s, end 51.8 s
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
-F08★ | yes | on Ghost Instagram as own7 (12-23) and inside the long film ownfull; never as a TikTok or a YouTube Short. This cut has another recap, ending and framing
+F08★ | yes | on Ghost Instagram as own7 (12-23) and inside ownfull; never as a TikTok or YouTube Short. This cut has another title, recap, ending and ten new pictures
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | the whole new file was looked at again after the changes
+F09 | yes | the whole new file was looked at again after the last render
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -198,33 +198,34 @@ K08 | yes | handed over at 16:00 Spain time; the user picks the moment
 
 ## Stage 7
 <!-- First 3 seconds -->
-G01★ | 8 | begging through glass is strong; the first picture still has a closed mouth
+G01★ | 9 | he bangs on the glass and leaves hand marks; the title gives you the power
 <!-- Story: I want to know what happens next, all the way -->
-G02★ | 8 | the recap at 7-15 s is the slow part
+G02★ | 8 | the recap is four quick pictures now
 <!-- Villain and injustice: I'm angry -->
-G03★ | 8 | he is more pitiful than hateful here
+G03★ | 8 | we see him lie on TV and pay the fake heir
 <!-- Feeling: something touches me -->
-G04★ | 7 | Ella's goodbye is short
+G04★ | 8 | her sad face at "I'm your dad", his at "far away from you"
 <!-- Easy to follow, also without sound -->
-G05★ | 8 | the last turn needs the words
+G05★ | 9 | every turn is shown now, also the last one
 <!-- Drawing: faces, bodies, light, colours -->
 G06★ | 7 | older, simpler drawing style than our new films
 <!-- Movement and rhythm: never boring -->
-G07★ | 7 | two shots of about 5 s with little movement
+G07★ | 9 | new picture every 2 s
 <!-- Voice, sound, mouths -->
-G08★ | 8 | clear and in sync, not heard by us
+G08★ | 8 | effects at last; measured, not heard
 <!-- Ending: I want to comment or see the next part -->
-G09★ | 8 | who paid is a good reason to see Part 8
+G09★ | 9 | a face in the dark that people can recognise from Part 1
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 7 | a late part of a known series
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
-Z01★ | fixed | 1) 1-2 s and 20-21 s: cards over mouths, fixed. 2) 13-15 s: Ella hidden, fixed. 3) 7-12 s: slow recap, kept, new viewers need it
+Z01★ | fixed | 1) 2.4-6.5 s one still picture right after the hook: live TV, then jail. 2) 7-12 s slow recap: company and payment. 3) 37-51 s you alone in your room for 14 s: jail door, dark office, both choices shown
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ | yes | three covered faces, a hidden talking mouth, lonely caption words and a card that broke its sentence in two
+Z02★ | yes | ten new pictures, sound effects that were missing, a two-line title in one colour
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
 Z03★ | yes | yes, for a series that is already drawn: redrawing it in the new style isn't worth it one part before the end
 <!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
-Z05 | n/a | nothing new this time: the list already asked for all of these mistakes
+Z05 | yes | a card can say "sound from the mix list" while the list has nothing: lesson of today in lessons.md
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 | yes | made 12-23, looked at with fresh eyes today: that found the six mistakes
-VERDICT: PASS 2026-12-30 14:16 UTC [bcd8adf148c55db30b37ea33e241b97f]
+Z04 | yes | made 12-23, checked 12-30, looked at with fresh eyes today: that found all of this
+Z06★ | yes | Round 1, made: palm banging on the glass with hand marks; your company with you in front; he pays the fake heir; Ella's face at "I'm your dad"; the check stops at the glass; his face at "far away from you"; he walks out of jail; somebody in the dark presses SEND; the ending shows both choices. Round 2 on the new file, made: "yesterday he called you a thief" as live TV. Round 3, whole file again: naming the shadow would spoil Part 8, more laughing inmates would only repeat. Nothing else found
+VERDICT: PASS 2026-12-31 08:35 UTC [5e8152a67ddbc50980496ec7ac9386d7]
