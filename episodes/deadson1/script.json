@@ -1,0 +1,135 @@
+{
+ "title": "My Dad Told Everyone I Died (Part 1)",
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.22,
+  "speed": 1.12
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "POPPY": "poppy",
+  "RICHARD": "richard",
+  "YOU": "you"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "s",
+   "who": "POPPY",
+   "text": "Daddy! That's my dead brother!",
+   "hit": true
+  },
+  {
+   "id": "deny",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "My son is dead! Get him out!",
+   "hit": true
+  },
+  {
+   "id": "truth",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You're his son. You're not dead. And you took this job to look him in the eye."
+  },
+  {
+   "id": "left",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "He walked out on your 8th birthday. New city. New wife. New story.",
+   "say": "He walked out on your eighth birthday. New city. New wife. New story."
+  },
+  {
+   "id": "speech",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "My little boy died in my arms."
+  },
+  {
+   "id": "money",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "So tonight, 300 strangers give him 2 million dollars. For a children's hospital in your name.",
+   "say": "So tonight, three hundred strangers give him two million dollars. For a children's hospital in your name."
+  },
+  {
+   "id": "nohosp",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "There is no hospital."
+  },
+  {
+   "id": "know",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "I know who you are.",
+   "hit": true
+  },
+  {
+   "id": "mom",
+   "scene": "s",
+   "who": "YOU",
+   "text": "Mom worked 3 jobs! You said you had nothing!",
+   "say": "Mom worked three jobs! You said you had nothing!"
+  },
+  {
+   "id": "worth",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "Alive, you cost me money. Dead, you're worth 2 million.",
+   "say": "Alive, you cost me money. Dead, you're worth two million.",
+   "hit": true
+  },
+  {
+   "id": "tell",
+   "scene": "s",
+   "who": "YOU",
+   "text": "I'll tell everyone!"
+  },
+  {
+   "id": "believe",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "Who will they believe? Me? Or the waiter?"
+  },
+  {
+   "id": "rain",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "And you're out in the rain. But somebody followed you."
+  },
+  {
+   "id": "scar",
+   "scene": "s",
+   "who": "POPPY",
+   "text": "You have the same scar."
+  },
+  {
+   "id": "night",
+   "scene": "s",
+   "who": "POPPY",
+   "text": "I say good night to you every day."
+  },
+  {
+   "id": "liar",
+   "scene": "s",
+   "who": "YOU",
+   "text": "He lied to you too."
+  },
+  {
+   "id": "ghosts",
+   "scene": "s",
+   "who": "POPPY",
+   "text": "Daddy's scared of ghosts.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Walk on stage right now? Or stay dead, and haunt him? A or B?"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+# mask1: "My Stepdad Doesn't Know He Bet Our House Against Me (Part 1)" (idea stage, 2026-12-31)
+
+Replaces `deadson1` (shelved the same day: too close to Ghost's `funeral1` and `debt1`). Nothing voiced or drawn until Ghost has read this.
+
+## The story in 3 sentences (I01)
+At home you're the "weakling" your stepdad laughs at; at night you're MIDNIGHT, a masked boxing champion nobody has ever beaten, and you leave the prize money in Mom's mailbox. Tonight he bets Mom's house on your opponent.
+He doesn't know two things: that it's you under the mask, and that Midnight takes every bet personally, so if you win, the house is YOURS.
+
+## The user's series rules (2026-12-31)
+| Rule | Here |
+|---|---|
+| Title = one continuous sentence | "My Stepdad Doesn't Know He Bet Our House Against Me". Shorter to compare: "My Stepdad Bet Our House Against Me" |
+| Can become a series | a new fight or bet each part; see the parts below |
+| The hero has POWER | undefeated, richer than the man who insults him, and one step from owning his house. He could end it with one punch, any second |
+| Twist clear at once | the mask comes up 3 cm in the ring: same bruise, same eyes as the boy at the dinner table |
+| Family, money, revenge, not a crush | stepdad, Mom, house, bets; no crush |
+
+- **You** are 18, thin in a big hoodie at home. Bad at one thing: Mom's spider in the bathtub makes you scream (a champion, and likeable; the study of the mafia series, a hint).
+- **Villain:** Rick, stepdad. Lives off Mom, takes the envelopes "from a stranger" out of the mailbox and bets them. His insult at breakfast is the same line you hear from him in the ring.
+- **Side character to love:** NANA, 74, tiny, your coach, the only one who knows. Shouts the worst advice ever.
+- **Planted object:** the house key on Rick's keyring. On the table at breakfast, on the betting table, in your glove at the end.
+- **Colour:** real colours at home; in the ring everything dark, and one electric blue that belongs only to Midnight (mask, glove tape, and the envelope in the mailbox: whoever looks closely gets it before Mom does).
+- Cartoon boxing: gloves, sweat and stars, no blood.
+
+## Next parts (I09, S28)
+- **A wins (knock him out, take the house):** 2: the new owner writes: rent is due Friday, and Rick has to beg a man in a mask. 3: he offers Midnight "the kid" as a servant to pay it. 4: Mom goes to thank the stranger who saved her house.
+- **B wins (go down, so he bets everything next week):** 2: Rick is rich for a week, throws you out, and Nana sells tickets for the rematch. 3: he bets the money he stole from Mom, all of it. 4: his bookmaker finds out who Midnight is.
+- Later for both: Rick hires a man to break Midnight's hand and picks "the weakling" to open the door; Mom sees the bruise; the unmasking is the finale, in front of everyone he ever laughed with.
+
+## Openings: 5 really different versions (line 1 + picture at 0 s)
+1. **He screams at you across the ropes.** RICK: "Break him! I bet my wife's house on this!" He hangs over the ropes, purple with rage, waving a house key, big in front; you in the mask take a hit and look straight at him.
+   NARRATOR: "That's your stepdad. And he has no idea it's you." *Known at 1 s: a man bet a house. 3 s: against you. 5 s: he doesn't know.*
+2. **The same insult twice.** Breakfast, RICK flicks your ear: "You couldn't hurt a fly!" HARD CUT on the word, same angle, you in the mask, 5,000 people: a man falls. *Premise in 2.5 s without explaining; the bet comes at 5 s.*
+3. **The bet itself.** RICK slams the key on the table: "The whole house! On the guy who kills Midnight!" The hand that takes the key wears a blue glove. *Money first; needs a second look.*
+4. **Nana.** NANA in your corner: "Your stepdad just bet your house against you. Hit something!" *Everything in one sentence, funny; but it is told, not seen.*
+5. **The unmasking threat.** RICK climbs in and grabs your mask: "Let's see who you are!" The mask comes up, freeze. *Biggest tension; gives away the finale, and the bet has to be explained after it.*
+
+**My pick: 1.** It has the most hateful man, the stake and movement in the first second; the cut of 2 comes right after it (second 5) as the answer to "who is he". Weak spot of 1: "against me" needs the narrator.
+
+## Beats (about 50 s, script comes after the opening is chosen)
+0-5 opening 1 | 5-9 breakfast: "You couldn't hurt a fly!" | 9-14 where Mom's money comes from: blue envelope, he takes it first | 14-20 he bets the envelope, loses, then the key goes on the table | 20-26 Nana: "Kid. You know who takes the other side of every
+bet on you?" "Me." | 26-34 you're winning; Rick offers your opponent something, and he goes for your bad hand | 34-40 you're down; between the ropes Rick laughs: "Stay down, weakling!", the breakfast word | 40-44 you get up. Everybody
+goes quiet. He sees your eyes. | 44-50 vote.
+
+**Vote (short, 3-4 s, the cost of each shown while it is said):** A = knock him out, and take his house. B = go down, and next week he bets everything. Two kinds of revenge people WANT; you can't do both.
+
+## Objections (I11)
+| "Why didn't..." | Answer |
+|---|---|
+| ...he recognise your voice or body? | Midnight never speaks; at home you wear a hoodie two sizes too big. He never really looks at you: that's the insult |
+| ...you tell Mom? | she'd make you stop, and your prize money pays her bills |
+| ...can he bet HER house? | he signed as her husband with her key; whether that counts is Part 2 (Mom didn't sign) |
+| ...you lose Mom the house? | you hold the other side of the bet: if you win, it's yours and she stays |
+
+## Checked
+- `scripts/saturation.sh` 2026-12-31: close family has demand ("Lazy Kid by Day, Ten-Time Champion by Night, His Family Never Knew" 327,583 views; "He Had No Idea I Was A Secret Agent" 18.7M). Nothing found with a bet of the family's own house.
+- Repo: no boxing or masked fighter in any episode. GHOST (masked YouTuber) shares the hidden identity, not the engine. own1: he doesn't know who owns the COMPANY; here the power is your fists and the bet, the villain lives in your kitchen.
+- **Test:** a hero with power + a new threat in every part. The number that should move: skip rate under 25% at 24 h, and likes over 3%.
