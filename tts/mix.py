@@ -544,6 +544,19 @@ elif name == "own8":  # cues mirror video/src/o8/Short.tsx (the long cut's new s
     place(sfx, whoosh(0.6), at_("That night, you finally", 0.6), 0.12)  # the envelope opens
     place(sfx, thump(), at_("Um. Your card", 0.6), 0.35)
     place(sfx, cash, at_("She pays."), 0.22)
+elif name == "own6yt":  # cues mirror video/src/o6/Short.tsx (the vote-free cut); soft and low
+    at_ = lambda i, n: L[i]["at"][n]
+    place(sfx, swoosh(0.35), at_(0, 5) - 0.15, 0.28)  # the camera jumps onto his face
+    for k in range(4): place(sfx, es("step/concrete", seed=k, events=1), S(2) + 0.1 + k * 0.4, 0.16)  # you walk to the front
+    place(sfx, es("metal/drop"), at_(2, 8) + 0.1, 0.12)  # the officer lifts the handcuffs
+    for k in range(3): place(sfx, click(), at_(7, k * 2), 0.4)  # name, bank, signature
+    place(sfx, es("gasp/breath"), at_(7, 5) + 0.35, 0.18)  # the whole row sees it
+    place(sfx, thump(), at_(8, 8), 0.4)  # "you're the thief"
+    place(sfx, click(), S(11) + 0.45, 0.45); place(sfx, thump(), S(11) + 0.45, 0.35)  # cuffed
+    for k in range(6): place(sfx, es("step/concrete", seed=k + 9, events=1), S(11) + 0.9 + k * 0.33, 0.13)  # they walk him out
+    for k in range(2): place(sfx, thump(), S(12) - 0.25 + k * 0.17, 0.35)  # the judge's hammer
+    for k in range(5): place(sfx, es("heart/beat"), S(15) + k * 0.75, 0.28)
+    quiets = [(E(9) + 0.02, S(10)), (E(13), S(14) + 0.05)]
 elif name == "own8yt":  # cues mirror video/src/o8v/Short.tsx (the vertical finale)
     at_ = lambda s, f=0.0: next(l["start"] + (l["end"] - l["start"]) * f for l in L if l["text"].startswith(s))
     beat_ = es("heart/beat")
@@ -1173,6 +1186,8 @@ elif name in ("will1", "jail1", "blind1", "kidney3", "kidney3a", "kidney3b", "ki
         for k in range(3): place(sfx, thump(), F("buzz", 0.85) + k * 0.16, 0.3)  # the phone buzzes
         quiets.append((F("buzz", 0.6), E(I["he"]) + 0.2))  # silence for the message and "Theo is alive"
     elif name == "kidney4":
+        for q in (3, 8): place(sfx, swoosh(0.2), L[I["said"]]["at"][q] + 0.05, 0.22); place(sfx, swoosh(0.2), L[I["said"]]["at"][q] + 0.21, 0.22)  # crossed out
+        for k in range(4): place(sfx, click(), L[I["said"]]["at"][11] - 0.1 + k * 0.17, 0.25)  # the comments
         place(sfx, thump(), S(I["click"]) + 0.05, 0.4)  # the handcuffs
         for k in range(3): place(sfx, beat_, S(I["back"]) + k * 0.5, 0.3)
         place(sfx, thump(), F("stops", 0.28), 0.35)  # flatline

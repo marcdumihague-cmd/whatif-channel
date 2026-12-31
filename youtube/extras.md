@@ -32,6 +32,12 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | blind1 (ghost) | 24.5 s: a sleeve takes the last money out of the safe, no face | a clue for who looks closely | | | |
 | 12-31 | blind1 (ghost) | 33.7 s: the handcuffs snap shut on the word "handcuffs" | the choice feels real | | | |
 | 12-31 | blind1 (ghost) | 36 s: Walt calmly slides his dark glasses back on | the last second isn't dead | | | |
+| (waits) | kidney4 (ghost) | 1.0 s: the camera jumps onto her shouting face | fewer people leave in the first 3 s | | | |
+| (waits) | kidney4 (ghost) | 5 and 7 s: Ivy, then her dad, crossed out in red as the prices are named | the choice is clear without sound | | | |
+| (waits) | kidney4 (ghost) | 19-23 s: a sick little girl stands behind the villain, nobody mentions her; at 38.6 s she is the one who gets your heart | tears, people watch again | | | |
+| (waits) | kidney4 (ghost) | 43.7 s: only the little girl sees your ghost and waves at you | the last second is remembered | | | |
+| (hand-over 12-31) | own6yt (TikTok, YouTube) | 11.5 s: the officer swings the handcuffs in front of him before he is arrested | the slow recap gets a threat | | | |
+| (hand-over 12-31) | own6yt (TikTok, YouTube) | 6.3, 25.3, 34.9 s: cut to the daughter each time something hits her | feeling, shorter shots | | | |
 
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |

@@ -58,7 +58,7 @@ S14 | yes | 9.6 s Ivy begs, 31 s she holds your hand; she acts, she doesn't only
 <!-- Reveal or revenge planned first: it happens on screen, slowly, 6-10 seconds; the villain PAYS (his own words back, visible humiliation) before any mer -->
 S15★ | yes | 19-31 s on screen: exposed, cuffed, turned down, and gets his own word back: "You're the loser, Brett."
 <!-- An object planted early that comes back with a new meaning. Which one, which seconds? -->
-S16 | yes | the last paper: signed at 15 s with the title hidden, read at 39.5 s
+S16 | yes | the last paper (signed 15 s, read 39.8 s) and the little girl: in the hall at 19-23 s, she gets your heart at 40 s
 <!-- A number that climbs, falls or runs out (money, time, votes), if the story has one. At least 3 changes. -->
 S17 | yes | your pulse 143, 30, 0 at 31-32 s
 <!-- No scene exists only "to be shared". No obvious bait. (U) -->
@@ -94,7 +94,7 @@ S32★ | yes | against kidney1: stronger feeling and a real pay-off, but no open
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
 V01★ | yes | final file transcribed, every word right. "Click. Handcuffs." had a low score first and was heard right in the file
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
-V02★ | yes | mix.py: first line -13.0 dB, others up to -17.0; 18.9 dB above music and effects
+V02★ | yes | first line -13.0 dB, others up to -17.0; 19.3 dB above music and effects
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
 V03★ | yes | voice starts at 0.0 s in the timeline, the mix check allows at most 0.3
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
@@ -106,11 +106,11 @@ V06 | yes | "!" on all shouted lines
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
 V07 | yes | 164 words a minute; music drops out when the heart stops at 31 s
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
-V08★ | yes | hf-check -53.0 dB
+V08★ | yes | hf-check -52.8 dB on the new mix
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
 V09 | yes | own chords Dm Bb F C at 112 bpm, blind1 has the same chords at 114 but was never on the profile; music far under the voice
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
-V10 | yes | cuffs, flatline, heartbeat under the girl
+V10 | yes | cuffs, flatline, heartbeat under the girl; new: soft strokes for the two crosses and ticks for the comments
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
@@ -120,7 +120,7 @@ P02★ | yes | caption from frame 0; title "YOU SAID NEITHER / NOW I'M DYING" al
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
 P03★ | fixed | title next to Ivy could read as if SHE is dying; "YOU" label and your bed come in at 2 s with "You're going to die"
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
-P04 | yes | mouth and focus lines at once, second panel at 2 s
+P04 | yes | mouth and focus lines at once, the camera jumps onto her face at 0.9 s, second panel at 2.2 s
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
 P05★ | yes | went shot by shot without the words: only the girl needs the text to explain her, the heart on her chest shows it
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
@@ -176,9 +176,9 @@ P30 | yes | the heart stopping and the walk away are shown happening
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | yes | 91 pictures looked at; found last round: empty right half, page edge, cut head; fixed. New: nothing
+F01★ | yes | every half second of the last file (06:41 UTC), 91 pictures; four new things right, nothing else moved
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
-F02★ | yes | page changes land in 0.3 s; at 28.8 s the lower panel comes 0.12 s later
+F02★ | yes | the new page changes at 38.5 and 39.8 s, the jump at 0.9 s and the crossings at 4.7 and 6.7 s looked at 10 a second: they land in 0.2 s
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
 F03★ | yes | strips at 0, 9.6 and 28.8 s: wide on "You", "No", closed between words
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
@@ -192,7 +192,7 @@ F07 | yes | ends 0.9 s after the last word, needed for the follow button
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | never posted anywhere
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | the whole file was looked at again after the last fixes
+F09 | yes | the whole new file was looked at again after each of the two renders of 2026-12-31
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -210,31 +210,32 @@ K08 | yes | earliest 12-31 evening, after the user's yes
 <!-- First 3 seconds -->
 G01★ | 8 | shouting face and "you're going to die"
 <!-- Story: I want to know what happens next, all the way -->
-G02★ | 8 | clear question, one flat stretch at 13.6-16.4 s
+G02★ | 8 | clear question; 13.6-16.4 s is still the quietest part
 <!-- Villain and injustice: I'm angry -->
 G03★ | 8 | "Is the loser dead yet?"
 <!-- Feeling: something touches me -->
-G04★ | 9 | hand held as the heart stops, heart in the girl
+G04★ | 9 | she stood there the whole time; hand held as the heart stops; she waves at you
 <!-- Easy to follow, also without sound -->
 G05★ | 8 | few words, one place at a time
 <!-- Drawing: faces, bodies, light, colours -->
 G06★ | 8 | clean comic; crying eyes look a bit sleepy, better faces come with the next series
 <!-- Movement and rhythm: never boring -->
-G07★ | 8 | new picture every 2 s
+G07★ | 9 | new picture every 2 s, and the still ones got a stroke or a jump
 <!-- Voice, sound, mouths -->
 G08★ | 8 | measured only, not heard
 <!-- Ending: I want to comment or see the next part -->
-G09★ | 8 | a question and a tear, but no next part
+G09★ | 9 | only the girl sees you: a last picture to talk about
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 8 | first finale where you die and live on
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
-Z01★ | fixed | 1) 2.6-5 s empty right half: Ivy's panel now fills the page. 2) 0 s masked doctor: now Ivy. 3) 28-29.5 s cut head: panel higher
+Z01★ | fixed | 1) 4.7-7.3 s two sleeping people, nothing happens: crossed out in red. 2) 7.7 s an empty white page for half a second: comments fly in at once, four instead of two. 3) 38-39.9 s two seconds of the same cheering: cut to her in the hospital
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ | yes | the first line changed speaker and the hook has a face now
+Z02★ | yes | the empty page, the still page and an ending that had no plant
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
 Z03★ | yes | yes: the story is closed, the villain pays, and it isn't cruel to viewers who liked "you"
 <!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
 Z05 | yes | a masked face can't open a video: goes in lessons.md, P01 covers the check already
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | second look after the re-render; the crying eyes at 9.6 s look sleepy, kept because all parts look like that
-VERDICT: PASS 2026-12-30 20:02 UTC [8f5b02b1a15d70bafaa3798dd4a74834]
+Z06★ | yes | Round 1, made: 0.9 s jump onto her face; 4.7 and 6.7 s both prices crossed out in red; 7.6 s four comments; 19-23 s the sick little girl stands behind the villain; 43.7 s only she sees your ghost and waves. Round 2 on the new file, made: 38.6 s back to her in the hall in her gown. Round 3, whole file again: thought of an empty party for Brett (cheap next to a death) and a longer goodbye (slower): both would make it weaker. Nothing else found
+VERDICT: PASS 2026-12-31 06:42 UTC [ad8ac63f76f39da4ca281b8d351c93b6]
