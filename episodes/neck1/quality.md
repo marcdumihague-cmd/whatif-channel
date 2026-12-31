@@ -243,4 +243,60 @@ Z05 | n/a | Nothing new that isn't in the list.
 Z04 | yes | Looked at again after finishing the debt film.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added unasked: his hands stay in his pockets in every scene, 4 fingers from frame 0, the wall full of hands, counted fingers, the boy covering his sister's eyes.
+
+LOOKED AT [aed6054a73e8192ff77f85e2617f7fd4]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | It was my |  | 
+LOOK 1.0 | It was my grandmother's! |  | 
+LOOK 2.0 | No. Your mom |  | 
+LOOK 3.0 | Your mom wore it, the |  | 
+LOOK 4.0 | the night she was killed. |  | 
+LOOK 5.0 | (no voice) |  | 
+LOOK 6.0 | You were 9. You |  | 
+LOOK 7.0 | hid under the bed, and |  | 
+LOOK 8.0 | all you saw was his |  | 
+LOOK 9.0 | his hand. With 4 fingers. |  | 
+LOOK 10.0 | With 4 fingers. |  | 
+LOOK 11.0 | you became a detective. You've |  | 
+LOOK 12.0 | a detective. You've looked for |  | 
+LOOK 13.0 | hand for 20 years. |  | 
+LOOK 14.0 | for 20 years. |  | 
+LOOK 15.0 | Isn't he perfect? We're getting |  | 
+LOOK 16.0 | We're getting married! |  | 
+LOOK 17.0 | She's your little |  | 
+LOOK 18.0 | your little sister. She was |  | 
+LOOK 19.0 | She was 4 that night. |  | 
+LOOK 20.0 | 4 that night. She doesn't |  | 
+LOOK 21.0 | any of it. |  | 
+LOOK 22.0 | You open the necklace. |  | 
+LOOK 23.0 | open the necklace. Your baby |  | 
+LOOK 24.0 | is still inside. |  | 
+LOOK 25.0 | So you're the |  | 
+LOOK 26.0 | the kid who was under |  | 
+LOOK 27.0 | under the bed. |  | 
+LOOK 28.0 | he didn't look at the |  | 
+LOOK 28.5 | at the waiters. All 6 |  | 
+LOOK 29.0 | at the waiters. All 6 |  | 
+LOOK 29.5 | All 6 of them are |  | 
+LOOK 30.0 | them are police. |  | 
+LOOK 30.5 | them are police. |  | 
+LOOK 31.0 | Arrest me, and |  | 
+LOOK 31.5 | Arrest me, and you'll never |  | 
+LOOK 32.0 | and you'll never know who |  | 
+LOOK 32.5 | know who paid me. |  | 
+LOOK 33.0 | who paid me. |  | 
+LOOK 33.5 | (no voice) |  | 
+LOOK 34.0 | Arrest him now, and |  | 
+LOOK 34.5 | Arrest him now, and break |  | 
+LOOK 35.0 | now, and break your sister's |  | 
+LOOK 35.5 | your sister's heart? Or let |  | 
+LOOK 36.0 | your sister's heart? Or let |  | 
+LOOK 36.5 | Or let the wedding go |  | 
+LOOK 37.0 | the wedding go on, and |  | 
+LOOK 37.5 | wedding go on, and find |  | 
+LOOK 38.0 | and find out who paid |  | 
+LOOK 38.5 | who paid him? A or |  | 
+LOOK 39.0 | who paid him? A or |  | 
+LOOK 39.5 | A or B? |  | 
+LOOK 40.0 | A or B? |  | 
 VERDICT: PASS 2026-12-31 15:06 UTC [aed6054a73e8192ff77f85e2617f7fd4]

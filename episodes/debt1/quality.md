@@ -243,4 +243,60 @@ Z05 | n/a | Nothing new that isn't in the list.
 Z04 | yes | Looked at again after the necklace film was finished.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added unasked: same curls and eyes for the brother, dad raises his glass on "To my kid!", the lights really go out, the debt money and the pool in one picture line.
+
+LOOKED AT [b9577041414ea72e8b84a9b2487f3b0b]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | My kid is |  | 
+LOOK 1.0 | is still paying for my |  | 
+LOOK 2.0 | for my funeral! What an |  | 
+LOOK 3.0 | What an idiot! |  | 
+LOOK 4.0 | You buried your dad 3 |  | 
+LOOK 5.0 | 3 years ago. |  | 
+LOOK 6.0 | He left you 200,000 |  | 
+LOOK 7.0 | you 200,000 dollars of debt. |  | 
+LOOK 8.0 | dollars of debt. You sold |  | 
+LOOK 9.0 | sold your car, and worked |  | 
+LOOK 10.0 | worked every night. |  | 
+LOOK 11.0 | Same time next |  | 
+LOOK 12.0 | time next month, kid. |  | 
+LOOK 13.0 | (no voice) |  | 
+LOOK 14.0 | tonight, you followed the man |  | 
+LOOK 15.0 | who takes your money. To |  | 
+LOOK 16.0 | money. To this house. |  | 
+LOOK 17.0 | To my kid! |  | 
+LOOK 18.0 | To my kid! The best |  | 
+LOOK 19.0 | best worker I ever had! |  | 
+LOOK 20.0 | But your dad |  | 
+LOOK 21.0 | dad forgot one thing. He's |  | 
+LOOK 22.0 | thing. He's dead. |  | 
+LOOK 23.0 | a dead man can't own |  | 
+LOOK 24.0 | own a house. The pool, |  | 
+LOOK 25.0 | house. The pool, the boat, |  | 
+LOOK 26.0 | the boat, 9 million dollars. |  | 
+LOOK 27.0 | 9 million dollars. It all |  | 
+LOOK 28.0 | goes to his only child. |  | 
+LOOK 29.0 | his only child. |  | 
+LOOK 29.5 | Daddy? There's somebody |  | 
+LOOK 30.0 | Daddy? There's somebody at |  | 
+LOOK 30.5 | There's somebody at the gate! |  | 
+LOOK 31.0 | at the gate! |  | 
+LOOK 31.5 | (no voice) |  | 
+LOOK 32.0 | So you're not his |  | 
+LOOK 32.5 | not his only child. |  | 
+LOOK 33.0 | his only child. |  | 
+LOOK 33.5 | (no voice) |  | 
+LOOK 34.0 | Turn off the lights. |  | 
+LOOK 34.5 | the lights. Now! |  | 
+LOOK 35.0 | the lights. Now! |  | 
+LOOK 35.5 | Walk in, and |  | 
+LOOK 36.0 | Walk in, and say, |  | 
+LOOK 36.5 | in, and say, hi, Dad? |  | 
+LOOK 37.0 | and say, hi, Dad? Or |  | 
+LOOK 37.5 | say, hi, Dad? Or take |  | 
+LOOK 38.0 | Dad? Or take it all |  | 
+LOOK 38.5 | all from him while he |  | 
+LOOK 39.0 | while he sleeps? A or |  | 
+LOOK 39.5 | while he sleeps? A or |  | 
+LOOK 40.0 | sleeps? A or B? |  | 
+LOOK 40.5 | A or B? |  | 
 VERDICT: PASS 2026-12-31 15:05 UTC [b9577041414ea72e8b84a9b2487f3b0b]
