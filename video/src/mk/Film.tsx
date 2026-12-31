@@ -35,11 +35,11 @@ const RickRopes: React.FC<{ t: number; x?: number; y?: number; key_?: boolean; k
 // 0: he screams at the man who hits you, waving Mom's key. The first punch lands at 0.25 s
 const H1 = 0.25, H2 = w("hook", "i");
 const Hook: React.FC<P> = ({ t, a, b }) => { const h3 = f("hook", 0.72), hits = [H1, h3], me = [[-9, GUARD], [H1, REEL], [H1 + 0.55, GUARD], [h3, REEL], [h3 + 0.5, GUARD]] as any, him = [[-9, PUNCH], [H1 + 0.25, GUARD], [h3 - 0.16, PUNCH], [h3 + 0.3, GUARD]] as any; return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(575, 900, 1.06, -2), C(570, 880, 1.14, 0)], [H2, C(640, 850, 1.3, 2), C(650, 820, 1.5, 3)]], 1.5), hits)}>
-    <Arena t={t} hype={1} screen={false} outside={<RickRopes t={t} x={600} emo="furious" />}>
-      <Midnight t={t} x={190} y={1930} s={1.16} pose={me} emo={[[0, "shocked"], [H1 + 0.6, "determined"], [h3, "shocked"], [h3 + 0.4, "angry"]]} face={0.45} turn={[[0, 0.5], [H1 + 0.7, 0.1]]} {...R} />
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(570, 900, 1.04, -2), C(560, 890, 1.08, 0)], [H2, C(545, 890, 1.08, 1), C(545, 880, 1.15, 2)]], 1.5), hits)}>
+    <Arena t={t} hype={1} screen={false} outside={<RickRopes t={t} x={700} emo="furious" />}>
+      <Midnight t={t} x={355} y={1930} s={1.12} pose={me} emo={[[0, "shocked"], [H1 + 0.6, "determined"], [h3, "shocked"], [h3 + 0.4, "angry"]]} face={0.45} turn={[[0, 0.5], [H1 + 0.7, 0.1]]} {...R} />
       <Rival t={t} x={1270} y={1990} s={1.16} pose={him} emo="angry" face={-0.5} turn={-0.6} {...R} />
-      {hits.map((h) => <React.Fragment key={h}><FX.Sparks x={400} y={1090} t={t} at={h} c="#FFD23F" n={26} /><FX.Shockwave x={400} y={1090} t={t} at={h} r={200} /></React.Fragment>)}
+      {hits.map((h) => <React.Fragment key={h}><FX.Sparks x={545} y={1070} t={t} at={h} c="#FFD23F" n={26} /><FX.Shockwave x={545} y={1070} t={t} at={h} r={200} /></React.Fragment>)}
     </Arena>
   </Stage>
   <FX.Grade mood="night" o={0.25} />
@@ -79,7 +79,7 @@ const Wins: React.FC<P> = ({ t, a, b }) => { const step = (e("wins") - a) * 0.62
     </Arena>
   </Stage>
   <FX.Grade mood="night" o={0.2} />
-  {!fin ? <FX.Slam key={i} t={t} at={hit + 0.02} until={st + step - 0.05} text={`${29 + i} - 0`} c="#FFE11F" y={330} /> : <FX.Slam t={t} at={end + 0.05} until={b} text="NEVER LOST" c="#FFE11F" y={330} />}
+  {!fin ? <FX.Slam key={i} pop={i > 0} t={t} at={i ? st : hit + 0.02} until={st + step - 0.05} text={`${29 + i} - 0`} c="#FFE11F" y={330} /> : <FX.Slam t={t} at={end + 0.05} until={b} text="NEVER LOST" c="#FFE11F" y={330} />}
 </>; };
 const MomEnv: React.FC<P> = ({ t, a, b }) => { const op = f("env", 0.12), c = w("env", "who"); return <>
   <Stage cam={cuts(t, b, [[a, C(560, 930, 1.05, -1), C(560, 910, 1.12, 0)], [c, C(555, 900, 1.24, 2), C(575, 890, 1.34, 1)]])}>
@@ -110,8 +110,8 @@ const Bank: React.FC<P> = ({ t, a, b }) => { const gr = f("bank", 0.24), bend = 
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(650, 900, 1.16, -1), C(640, 890, 1.24, 0)], [bend, C(260, 860, 1.42, 2), C(260, 860, 1.56, 1)]]), [gr])}>
     <Kitchen t={t} table={<Bowl x={210} />}>
       <Mom t={t} x={620} y={1800} pose={[[0, { R: { x: -90, y: 190, h: 120, s: "grip", z: 1 }, L: { x: 110, y: 180, h: -120, s: "grip", z: 1 } }], [gr, "slump"]] as any} emo={[[0, "happy"], [gr, "shocked"], [gr + 0.5, "worried"]]} face={0.2} turn={0.35} {...M} />
-      <Rick t={t} x={920} y={1800} s={1.04} pose={[[0, { lean: 12, sh: 8, head: 4, R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 260, y: 170, h: 100, s: "open", z: 1 } }], [gr + 0.08, { lean: -6, sh: 10, head: -6, R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 200, y: -60, h: 160, s: "grip", z: 1 } }]] as any} emo="smug" face={-0.35} turn={-0.4} {...M} {...say(t, "RICK")} />
-      <g transform={`translate(${lerp(655, 700, k)} ${lerp(1050, 700, k)}) rotate(${lerp(0, -14, k) + Math.sin(t * 6) * 4})`}><Env open={1} money s={0.9} /></g>
+      <Rick t={t} x={920} y={1800} s={1.04} pose={[[0, { lean: 12, sh: 8, head: 4, R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 260, y: 170, h: 100, s: "open", z: 1 } }], [gr + 0.08, { lean: -6, sh: 10, head: -6, R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 80, y: 250, h: 160, s: "grip", z: 1 } }]] as any} emo="smug" face={-0.35} turn={-0.4} {...M} {...say(t, "RICK")} />
+      <g transform={`translate(${lerp(655, 850, k)} ${lerp(1050, 1120, k)}) rotate(${lerp(0, -14, k) + Math.sin(t * 6) * 4})`}><Env open={1} money s={0.9} /></g>
       <You t={t} x={215} y={1880} s={1.02} pose={{ sh: 6, head: 6, lean: 4, R: { x: -90, y: 330, h: 40, s: "flat" }, L: { x: 130, y: 90, h: 180, s: "fist", z: 1 } }} emo={[[0, "neutral"], [gr, "worried"], [bend, "angry"]]} face={0.25} turn={0.4} {...M} holdL={<g><path d={`M0 40Q0 -20 ${ease(t, bend, bend + 0.3) * 60} -60`} stroke="#1A1428" strokeWidth={20} strokeLinecap="round" fill="none" /><path d={`M0 40Q0 -20 ${ease(t, bend, bend + 0.3) * 60} -60`} stroke="#D9DDEA" strokeWidth={10} strokeLinecap="round" fill="none" /><ellipse cx={ease(t, bend, bend + 0.3) * 78} cy={-64 + ease(t, bend, bend + 0.3) * 14} rx={22} ry={20} fill="#D9DDEA" stroke="#1A1428" strokeWidth={6} /></g>} />
     </Kitchen>
   </Stage>
@@ -193,20 +193,21 @@ const DownShot: React.FC<P> = ({ t, a, b }) => <>
 </>;
 const E1 = w("eyes", "and") - 0.08;
 const BREAK: React.FC<{ t: number }> = ({ t }) => <><Stage cam={C(350, 830, lerp(4.2, 4.5, ease(t, E2, E3)), 0)}><Kitchen t={t} bare><You t={t} x={350} y={1850} s={1.02} pose="stand" emo="neutral" face={0.12} turn={0.1} {...M} /></Kitchen></Stage><FX.Grade mood="flash" o={1} /></>;
-const MASKED: React.FC<{ t: number; a: number; b: number; emo: React.ComponentProps<typeof Actor>["emo"] }> = ({ t, a, b, emo }) => <><Stage cam={cuts(t, b, [[a, face(350, 795, 1.85, -8), face(350, 795, 2.2, 0)]], 0.5)}><Arena t={t} hype={0.3} screen={false}><Midnight t={t} x={350} y={1850} s={1.02} pose={{ ...GUARD, crouch: 0, hip: 8, R: { x: -190, y: 300, h: 20, s: "glove" }, L: { x: 190, y: 300, h: -20, s: "glove" } }} emo={emo} face={0.12} turn={[[0, 0.3], [a + 0.5, 0.1]]} look={{ x: 0, y: -0.5 }} {...R} /></Arena></Stage><FX.Grade mood="night" o={0.3} /></>;
+// still on the canvas: he pushes himself up a little, opens his eyes and looks up at Rick
+const FloorUp: React.FC<{ t: number; a: number; b: number }> = ({ t, a, b }) => { const k = easeOut(t, a + 0.15, a + 0.6); return <><Stage cam={cuts(t, b, [[a, C(800, 1440, 1.6, -3), C(850, 1430, 1.85, 0)]], 0.7)}><Arena t={t} hype={0.3} screen={false}><g transform={`translate(${lerp(-70, -40, k)} ${lerp(1700, 1770, k)}) rotate(${lerp(84, 76, k)})`}><Midnight t={t} x={0} y={0} s={0.98} pose={{ feet: [-60, 50], lean: 0, head: lerp(-6, -34, k), R: { x: -170, y: 200, h: 20, s: "glove", z: 1 }, L: { x: lerp(170, 250, k), y: lerp(190, 120, k), h: -60, s: "glove", z: 1 } }} emo={[[0, "asleep"], [a + 0.2, "determined"]]} face={-0.1} turn={-0.2} look={{ x: -1, y: -0.2 }} shadow={false} {...R} /></g></Arena></Stage><FX.Grade mood="night" o={0.3} /></>; };
 const E2 = w("eyes", "eyes") - 0.12, E3 = E2 + 0.66;
 const CLOSE: React.FC<{ t: number }> = ({ t }) => <><Stage cam={C(350, 830, lerp(3.9, 4.2, ease(t, E2 - 0.12, E2 + 0.24)), 0)}><Arena t={t} hype={0} screen={false}><Midnight t={t} x={350} y={1850} s={1.02} pose="stand" emo="determined" face={0.12} turn={0.1} {...R} /></Arena></Stage><FX.Grade mood="night" o={0.25} /></>;
-const Eyes: React.FC<P> = ({ t, a, b }) => t < E1 ? <MASKED t={t} a={a} b={E1} emo={[[0, "asleep"], [a + 0.12, "determined"]]} /> : t >= E2 - 0.12 && t < E2 + 0.24 ? <CLOSE t={t} /> : t >= E2 && t < E3 ? <BREAK t={t} /> : <>
+const Eyes: React.FC<P> = ({ t, a, b }) => t < E1 ? <FloorUp t={t} a={a} b={E1} /> : t >= E2 - 0.12 && t < E2 + 0.24 ? <CLOSE t={t} /> : t >= E2 && t < E3 ? <BREAK t={t} /> : <>
   <Stage cam={FX.kick(t, cuts(t, b, [[E1, C(590, 830, 1.5, 3), C(590, 800, 1.75, 0)], [E3, C(590, 780, 2.0, 0), C(590, 770, 2.3, -2)]]), [E3])}>
     <Arena t={t} hype={0.2} screen={false} outside={<RickRopes t={t} k={0.1} emo={[[0, "smug"], [E3 - 0.1, "shocked"]]} key_={false} pose={LEAN} />} />
   </Stage><FX.Grade mood="night" o={0.35} />
 </>;
 // the fly from breakfast is back, and sits down on his nose
-const Lands: React.FC<{ t: number; a: number; x: number; y: number }> = ({ t, a, x, y }) => { const k = ease(t, a, a + 0.6); return <g transform={`translate(${lerp(x + 330, x, k) + Math.sin(t * 11) * 50 * (1 - k)} ${lerp(y - 260, y, k) + Math.cos(t * 13) * 50 * (1 - k)})`}><Fly t={k < 1 ? t : 0.1} s={1.15} /></g>; };
+const Lands: React.FC<{ t: number; a: number; x: number; y: number }> = ({ t, a, x, y }) => { const k = ease(t, a, a + 0.3), wk = 1 - ease(t, a + 0.4, a + 0.75); y += 70 * wk; x += 26 * wk; return <g transform={`translate(${lerp(x + 330, x, k) + Math.sin(t * 11) * 50 * (1 - k)} ${lerp(y - 260, y, k) + Math.cos(t * 13) * 50 * (1 - k)})`}><Fly t={k < 1 ? t : 0.1 + (wk > 0 && wk < 1 ? Math.sin(t * 40) * 0.004 : 0)} s={1.15} /></g>; };
 const Wait: React.FC<P> = ({ t, a, b }) => { const c = w("wait", "eyes") - 0.05; return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(590, 770, 1.9, -2), C(590, 760, 2.15, 0)], [c, C(540, 860, 1.12, 0), C(530, 850, 1.24, 0)]]), [c])}>
     <Arena t={t} hype={0.1} screen={false} outside={<RickRopes t={t} x={t < c ? 560 : 700} k={0} emo="scared" pose={{ ...LEAN, L: { x: 250, y: 60, h: 110, s: "point", z: 1 } }} face={t < c ? 0.3 : -0.35} turn={t < c ? 0.25 : -0.45} key_={false} />}>
-      <Lands t={t} a={a} x={t < c ? 654 : 612} y={t < c ? 625 : 710} />{t >= c && <Midnight t={t} x={200} y={1950} s={1.12} pose={[[0, { ...GUARD, crouch: 120, lean: 20 }], [c, GUARD]] as any} emo="determined" face={0.4} turn={0.45} {...R} />}</Arena>
+      <Lands t={t} a={t < c ? a - 0.1 : a - 2} x={t < c ? 654 : 612} y={t < c ? 625 : 710} />{t >= c && <Midnight t={t} x={200} y={1950} s={1.12} pose={[[0, { ...GUARD, crouch: 120, lean: 20 }], [c, GUARD]] as any} emo="determined" face={0.4} turn={0.45} {...R} />}</Arena>
   </Stage><FX.Grade mood="emergency" o={0.18} />
 </>; };
 const V2 = w("vote", "or"), VS = w("vote", "so") - 0.05, V3 = w("vote", "a") - 0.05;

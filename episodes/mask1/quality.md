@@ -116,13 +116,13 @@ V10 | yes | mask1 block in tts/mix.py: punches, envelope, key, stamp, water, glo
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
-P01★ | yes | 0.0 s: a screaming man with a house key and your masked face with eyes wide open, a glove already in between
+P01★ | fixed | 0.0 s: screaming Rick with the house key, your whole masked face and both gloves; before, you were cut off at the left from 0.8 s
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. The whole title is ONE vibrant co -->
 P02★ | yes | caption from frame 1; title all gold on violet; it adds "stepdad" and "against me", which line 1 does not say
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
 P03★ | yes | "my stepdad" stands above Rick, "me" is the masked boy who gets hit; the label at 2.7 s confirms it
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
-P04 | yes | 0.3 s: the glove lands, the camera swings to Rick at 0.8 s
+P04 | yes | 0.3 s: the glove lands, second hit at 2.0 s; the camera pushes in softly and keeps you whole
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
 P05★ | fixed | the fall was only a black-and-white flash: now he is seen tipping over, being hit and landing (33.7-34.9 s)
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
@@ -174,11 +174,11 @@ P28 | yes | title gone at 2.6 s with the cut, no letters over the next face
 <!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
 P29 | yes | cereal box looked at big: hair, eyes, mask and mouth are there; crowd has no faces on purpose
 <!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
-P30 | fixed | foot grabbed, body tips, glove lands, back hits the floor: all drawn on the person
+P30 | fixed | fall drawn; and "You look up" showed you STANDING after lying down: now on the canvas, eyes open, head turned up
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | yes | 4 pictures a second of all 49.3 s, in order. Found before: Mom's mouth, 7 over the referee, blob hand, closed eyes
+F01★ | fixed | 4 pictures a second of the whole new file. Ghost found standing instead of lying (38.4 s), cut-off numbers (9 s), you half out of the opening, Mom's face covered (17.5 s)
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
 F02★ | yes | whip at 10.9 and 18.2 s, ink at 27.6 s, flash at 42.8 s: whole and about 0.2 s; no empty panel
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
@@ -188,13 +188,13 @@ F04 | yes | word by word, two lines at most, white with a dark edge on kitchen a
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
 F05★ | yes | without sound: man bets key on beating a masked boy, boy is his stepson, cheats, sees his eyes, choose. Words only also work
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
-F06 | yes | 49 shots, median 0.8 s, longest 2.2 s: fast, but the two silences let it breathe
+F06 | yes | 45 shots, median 0.93 s, longest 2.2 s: fast, but the two silences let it breathe
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
 F07 | yes | 1.15 s after "A or B?" with both people moving; ring to ring, so the loop fits
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | never posted; no line or drawing from another episode
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | rendered 4 times and the whole file looked at again after each one
+F09 | yes | rendered 5 times and the whole file looked at again after each one
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -232,7 +232,7 @@ G09★ | 8 | both choices are wins; weakest 45-47 s: three things on a plain bac
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 9 | first boxer on our accounts; weakest: a hidden identity itself is not new for us (GHOST)
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ | yes | 34 s no fall (drawn), 12.5 s mouth hidden (moved), 21 s blob hand (redrawn), 38.2 s closed eyes (open), 35.3 s 7 over a face (moved), 17.6 s wrong open mouth (shut); 28 s talk stays short
+Z01★ | yes | 38.4 s standing instead of lying (floor shot), 9 s number cut off (pops in place), 1 s you half gone (whole), 17.5 s Mom hidden (face free), 41 s only staring (fly walks at once), 21 s blob hand (redrawn); 28 s talk stays short
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | the fall, both silences, the same eyes twice, Mom's face, the hand, the tag: none of these were in the first version
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
@@ -240,7 +240,7 @@ Z03★ | yes | yes: power, villain and twist are clear in 6 s and the best pictu
 <!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
 Z05 | no | nothing new: P13, P16 and P30 of this list already ask for all three things that were wrong
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 | yes | goes to Ghost with this file; Ghost looks at it before deciding on a trial
+Z04 | yes | Ghost looked at version 1 every half second and named 5 things; all 5 changed in this file, which goes back to Ghost
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | asked 3 times, added: fly caught at breakfast and back on his nose, your cereal box beside him, mask lifted for us only, eyes twice, real fall. Last look: nothing better without a new script
-VERDICT: PASS 2026-12-31 14:38 UTC [54ee06ad2a354acba5a1327bbe997ada]
+VERDICT: PASS 2026-12-31 14:57 UTC [094c9e08c809d63b71a0ca61da2f5503]
