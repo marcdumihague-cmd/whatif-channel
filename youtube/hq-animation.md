@@ -364,3 +364,9 @@ Also: the mood of the light follows the story (pale = safe, dark = danger) and t
 - 2026-12-30 (ghost): cartoon light (`gk/light.tsx`): Air, Cast, Beam, Wipe.
 - **Three extras that cost under an hour (2026-12-31, blind1; not measured yet):** look THROUGH an object somebody wears (`Saw` in `gk/Blind.tsx`: the scene again, two round holes in a dark sheet); a small clue in an earlier shot that only makes sense the
   second time (his newspaper); a villain who gives himself away in the picture while his words say the opposite (bills fall out of his jacket as he shouts "thief"). The best ones came from looking for a DEAD second and asking what the people in it would really do there (wave a hand before a blind man, put the glasses back on). All of them, with their numbers: `youtube/extras.md`.
+- **Comic pages in full colour, learned on funeral1, switch1 (ghost, 2026-12-31):**
+  - Put a drawn person never inside a `<g>` that sets a stroke: every inner line inherits it and the face turns into a black scribble.
+  - Vote page: let its panels come in 0.1-0.35 s BEFORE the line starts (the lowest one first), otherwise the page is nearly empty for a third of a second.
+  - Somebody who isn't talking keeps the mouth shut: `cry`, `furious` and `laugh` open it, use `sad`, `angry`, `smug` for listeners.
+  - A caption of two lines covers a face in the lower panel: keep faces there above y 1450. Look at the page under the opening title too: it stays up into page 2, so no face, sign or word in the top third.
+  - When two people must be recognised as family, give them one strong shared thing (hair colour) and nobody else in the film the same.
