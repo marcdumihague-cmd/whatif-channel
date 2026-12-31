@@ -58,7 +58,7 @@ S14 | yes | "You read to my grandpa every Sunday. And you steal his watch?" She 
 <!-- Reveal or revenge planned first: it happens on screen, slowly, 6-10 seconds; the villain PAYS (his own words back, visible humiliation) before any mer -->
 S15★ | yes | the reveal is on screen for 6 s: glasses off, eyes, your hoodie turns blue. Preston pays later
 <!-- An object planted early that comes back with a new meaning. Which one, which seconds? -->
-S16 | yes | the black glasses: 1.2 s blind man, 18 s off, 29 s back on
+S16 | yes | the black glasses: 1.2 s blind man, 18 s off, 20.7 s we look through them, 29 s back on; the NEWS paper stuck in his chair at 11 s pays off at 22 s
 <!-- A number that climbs, falls or runs out (money, time, votes), if the story has one. At least 3 changes. -->
 S17 | no | 3 million and one year, but nothing climbs or runs out
 <!-- No scene exists only "to be shared". No obvious bait. (U) -->
@@ -172,13 +172,13 @@ P28 | fixed | the title leaves on the cut at 2.4 s, seen at 15 pictures a second
 <!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
 P29 | yes | newspaper, safe and the two at the door opened in the half-second frames: faces complete
 <!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
-P30 | yes | the hand drops the watch in the picture; the theft of the money is only the empty safe, he doesn't know who it was
+P30 | yes | Preston's hand drops the watch in the picture, twice; at 28.2 s stolen money falls out of his jacket while he shouts "thief"
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | yes | all 75 frames of the 13:32 file, in order
+F01★ | yes | all 75 frames of the 05:40 file, in order; three new pictures are right, nothing else moved
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
-F02★ | yes | 2.3, 10.8 and 30.0 s at 15 pictures a second: one empty page of about 0.1 s before the vote
+F02★ | yes | 20.5-22 and 27.8-29.4 s at 10 pictures a second: view through the glasses and falling bills are clean, no empty page
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
 F03★ | yes | strips at 0.1 s (Preston) and 26.5 s (Walt): open with the words, closed in between. Nell only from the half-second frames
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
@@ -192,7 +192,7 @@ F07 | yes | last word 36.8 s, end 37.4 s
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | never posted anywhere
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | the whole file was looked at again after the fixes
+F09 | yes | the whole new file was looked at again after the last render, 2026-12-31 05:42 UTC
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -220,21 +220,23 @@ G05★ | 9 | the empty safe needs the words
 <!-- Drawing: faces, bodies, light, colours -->
 G06★ | 8 | the same bookcase behind most shots
 <!-- Movement and rhythm: never boring -->
-G07★ | 7 | one room and a still camera, on purpose
+G07★ | 8 | one room, but now three pictures nobody expects; weakest 11-14.7 s
 <!-- Voice, sound, mouths -->
 G08★ | 8 | good silence before the twist; not heard by us
 <!-- Ending: I want to comment or see the next part -->
-G09★ | 8 | the last line is long
+G09★ | 8 | the last line is long; the falling money gives people something to write about
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 9 | the vote page is the one we always use
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
 Z01★ | fixed | 1) vote: captions over three faces, fixed. 2) Nell looked like she was speaking, fixed. 3) 11-14.7 s slow: kept, it sets up the twist
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ | yes | the vote page, Nell's mouth and the title letters
+Z02★ | yes | the vote page, Nell's mouth, the title letters; and the three extras in Z06
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
 Z03★ | yes | yes for a trial: the best twist of our new Part 1s, clean pictures
 <!-- What did this list miss, or ask for nothing? Change the question now, on `main` (new example, new question, or one less), and name it here. "Nothing"  -->
 Z05★ | yes | P13 (crying listener) and P28 (falling letters) found mistakes here too, so they stay
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | called finished this morning; the fresh look today found three mistakes in it
-VERDICT: PASS 2026-12-30 19:25 UTC [4ce5e866e64d1e99bf4d0230b82a2d84]
+<!-- "Is there a way I can improve it?" -->
+Z06★ | yes | 1) 20.7 s "He can see": we look through his dark glasses and see what he saw: made. 2) 11 s a newspaper sticks out of the blind man's chair, for who watches twice: made. 3) 28.2 s the thief shouts "thief" while stolen bills fall out of his jacket: made
+VERDICT: PASS 2026-12-31 05:41 UTC [393e0e830cf9db393c7b15051179545a]
