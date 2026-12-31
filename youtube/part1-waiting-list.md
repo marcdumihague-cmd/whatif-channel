@@ -55,6 +55,16 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 - The finale is ready: `kidney4` (PASS, on `media`).
 - The new series after it is in COLOUR with stronger faces (user, 2026-12-30): theo1 first; if its trial fails, the best other Part 1 redrawn in colour. Profile post with the user's yes.
 
-## 10 ideas sent to the user (2026-12-31, he picks 2; max 3 with "crush" in the title)
-1. My Best Friend Left Me On A Mountain. I Walked Into My Own Funeral. 2. I Raised My Little Brother. He Tells Everyone I'm The Maid. 3. I Was Switched At Birth With The Richest Kid In School. 4. My Mom Vanished 10 Years Ago. She Just Pulled Up To My Drive-Through.
-5. I've Paid My Dead Dad's Debt For 3 Years. He's Alive. 6. I Found $80,000 In A Locker. My Name Was On The Bag. 7. My Sister Doesn't Know I'm Her Brother. 8. My Crush's Boyfriend Gave Her My Dead Mom's Necklace. 9. My Crush Is Adopted. Only I Know Who Her Real Mom Is. 10. My Crush Can't Walk. Everyone Thinks It Was Me.
+## The user's choice from the 10 ideas (2026-12-31)
+Rules that came with it: `CLAUDE.md`, "How a new series must be built". All made by Ghost.
+| When | Part 1 | Title |
+|---|---|---|
+| now, trial on Ghost, the best one goes on the Ghost profile on 01-01 | `funeral1` | I Walked Into My Own Funeral |
+| now, trial on Ghost | `switch1` | I Was Switched At Birth With My Bully |
+| night of 12-31, only make | `maid1` | My Brother Tells Everyone I'm His Maid |
+| night of 12-31, only make | `neck1` | He Gave Her My Dead Mom's Necklace |
+| night of 12-31, only make | `debt1` | My Dad Faked His Death And I Paid For It |
+| night of 01-01, only make | `sister1` | My Sister Doesn't Know I'm Her Brother |
+| night of 01-01, only make, the main character needs real power (rich, a boss, very strong) | `legs1` | (one sentence about being blamed for her accident) |
+
+Not chosen: mom at the drive-through (a moment, no series), my name on the bag (twist not clear), my crush is adopted.
