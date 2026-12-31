@@ -20,7 +20,7 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 ## Ready or in the making
 | Part 1 | Story in one line | Villain | Look | Made by | Status |
 |---|---|---|---|---|---|
-| forgot1 | Your girlfriend forgot the last year; her ex says he's her boyfriend, for her $2,000,000 | Tyler, the ex | soft pastel | lockedin | quality check PASS, new version on media 12-30; trial 12-30 or 12-31; trial 12-30: 4.5 h 2,687 views / 1,830 reached, skip 29.3%, 2.8% likes, 50 comments (nearly all A); verdict at 24 h |
+| forgot1 | Your girlfriend forgot the last year; her ex says he's her boyfriend, for her $2,000,000 | Tyler, the ex | soft pastel | lockedin | quality check PASS, new version on media 12-30; trial 12-30 or 12-31; trial 12-30: 4.5 h 2,687 views / 1,830 reached, skip 29.3%, 2.8% likes; 12-31 final: 4,331 views, 2,792 reached, skip 26.4%, 26.7 s watched of 49, 3.2% likes, 123 comments (A 66, B 4, both 4): DROPPED |
 | deadson1 | Your dad told everybody you died and collects $2,000,000 in your name | your own dad | - | lockedin | SHELVED 12-31, too close to funeral1 and debt1; script and voices kept |
 | mask1 | Your stepdad bets Mom's house against a masked boxer: you, and you hold the other side of the bet | Rick, stepdad | colour, dark ring, one electric blue | lockedin | FINISHED 12-31, 49.3 s, quality check PASS, on `media`, waiting for a Ghost trial |
 | will1 | Your stepmom throws you out; at midnight the house is yours | Vera, stepmother | navy + gold print, full screen | ghost | checked, trial 12-30 |
