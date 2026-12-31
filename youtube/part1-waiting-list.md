@@ -11,9 +11,11 @@ that part 1, but don't just each have your own waiting list. Use each other's pa
 4. A failed Part 1 is crossed out with its numbers, so nobody makes it again.
 5. Sessions 1 and 3 may edit their own lines; session 2 decides the order and the owner.
 
-**Trial slots on Ghost: about 6-7 a day.** The user remembers a maximum of 200 trials a month. Two searches (2026-12-29) found no such number and nothing official: guides
-report 5 to 20 a day. 6-7 a day fits both, so we plan with it. More on single days is fine, mostly in the first 10-15 days of a month; count the month below. First Ghost's own (3-4), then the others (1-2 each).
+**Trial slots on Ghost: at most 2 a day for all 3 channels together, 0 is fine (user, 2026-12-31: "post less trial reels because it looks like each one is doing worse").** Replaces "6-7 a day". A video gets a slot
+because we believe in it, not because it is finished. Weak opening = back to its maker, also with a PASS.
 December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets its own slots at 200 followers.
+
+**On hold (2026-12-31):** paint1 (was planned for 01-01): its maker first makes the first 3 seconds stronger.
 
 ## Ready or in the making
 | Part 1 | Story in one line | Villain | Look | Made by | Status |
