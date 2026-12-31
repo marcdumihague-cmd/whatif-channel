@@ -77,6 +77,8 @@ and small tests (under ~1,000 people) count for nothing.
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |
 |---|---|---|
+| Just before the big moment the world turns grey and only ONE thing keeps its colour; back in colour at the hit | best-fighter study | any reveal or fight |
+| Draw the invisible: every lie, dodge or lost euro leaves a mark that stays, until the picture is full of them | best-fighter study | a liar, a secret skill, money |
 | Someone who knows the truth but can't talk (pet, baby) reacts to every lie | dog2 | any story with a liar |
 | the villain's own phone, watch or mirror shows what he hides, only the viewer sees it | blind1 | any liar story |
 | the same line said twice in one video by two people, the second time it means the opposite ("the police are here, thief!") | blind1 | a payoff part, when the villain is caught |

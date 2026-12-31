@@ -112,7 +112,7 @@ export const Hand: React.FC<{ at: P; h: number; s: HandShape; k: number; c: stri
 // Wrist targets in the chest frame of an average build: 0,0 = neck joint, shoulders near (-+128, 58), hips near y 370, x + = facing side.
 // R is the arm on the left of the screen (near arm when turned), L the other. Lengths u / f < 1 = foreshortened.
 export type Arm = { x: number; y: number; h: number; s: HandShape; z?: -1 | 1 | 2; b?: 1 | -1; u?: number; f?: number; hs?: number; w?: number; fl?: boolean; touch?: "hand" | "arm" }; // z: behind the body, in front, in front of the face; b = -1: elbow inward; w = how much it swings when walking, fl = the other side of the hand toward us, touch = what <TouchHand> repeats on top of the person being touched
-export type Pose = { lean: number; hip: number; crouch: number; sh: number; tilt: number; head: number; hx: number; feet: [number, number]; R: Arm; L: Arm };
+export type Pose = { lean: number; hip: number; crouch: number; sh: number; tilt: number; head: number; hx: number; feet: [number, number]; R: Arm; L: Arm; heel?: [number, number]; move?: Move }; // heel = degrees each heel is off the floor; move = how the body gets INTO this pose (see MOVES)
 const HANG: Arm = { x: -150, y: 438, h: -2, s: "relaxed", w: 1 }, m = (a: Arm): Arm => ({ ...a, x: -a.x, h: -a.h });
 const B0: Pose = { lean: 0, hip: 8, crouch: 4, sh: 0, tilt: 1.5, head: 0, hx: 0, feet: [-66, 64], R: HANG, L: m(HANG) };
 const mk = (p: Partial<Pose>): Pose => ({ ...B0, ...p });
@@ -222,6 +222,16 @@ const CARDI: Fit = { kind: "cardigan", top: "#2F6249", sleeve: "#2F6249", rib: "
 // ---------- motion ----------
 // how far along a pose change is, `s` seconds after it started: a small move the wrong way, a fast start, an overshoot, a settle
 const arrive = (s: number, delay: number, dur: number) => { const q = (s - delay) / dur; if (q <= 0) return 0; if (q < 0.2) return -0.07 * Math.sin((Math.PI * q) / 0.2); const w = (q - 0.2) * 1.5, v = (w * w) / (w + 0.1); return 1 - Math.exp(-4.6 * v) * Math.cos(5 * v); };
+// Fight and gesture timing, for poses with `move` (research/best-fighter-study-2026-12-31.md): [start, length] in seconds per body part, so the parts arrive one after another, then hold.
+// punch: heel, hip, chest, fist, speeding up until the fist lands PUNCH_LANDS s after the key. hit: put the key on the contact; head, chest, arms, feet last. snap: a gesture that is there in 5 pictures.
+export type Move = "punch" | "hit" | "snap";
+export const PUNCH_LANDS = 0.2;
+type BodyPart = "feet" | "hip" | "body" | "head" | "arm";
+const MOVES: Record<Move, Record<BodyPart, P> & { ease: (q: number) => number; wrist: number }> = {
+  punch: { feet: [0, 0.1], hip: [0.02, 0.12], body: [0.05, 0.13], head: [0.06, 0.14], arm: [0.08, PUNCH_LANDS - 0.08], ease: (q) => q * q * (1.6 - 0.6 * q), wrist: 10 },
+  hit: { head: [0, 0.1], body: [0.033, 0.2], arm: [0.1, 0.3], hip: [0.12, 0.3], feet: [0.2, 0.3], ease: (q) => 1 + 2.2 * (q - 1) ** 3 + 1.2 * (q - 1) ** 2, wrist: 35 },
+  snap: { hip: [0, 0.16], body: [0.02, 0.17], arm: [0.03, 0.19], head: [0.05, 0.18], feet: [0, 0.18], ease: (q) => (q <= 0 ? 0 : q < 0.3 ? -0.08 * Math.sin((Math.PI * q) / 0.3) : 1 + 2.2 * ((q - 1) / 0.7) ** 3 + 1.2 * ((q - 1) / 0.7) ** 2), wrist: 35 },
+};
 const wave = (keys: P[], p: number) => { p -= Math.floor(p); let i = 0; while (i < keys.length - 2 && p > keys[i + 1][0]) i++; // smooth looped curve through [phase, value] keys, first and last equal
   const n = keys.length - 1, g = (j: number): P => (j < 0 ? [keys[n + j][0] - 1, keys[n + j][1]] : j > n ? [keys[j - n][0] + 1, keys[j - n][1]] : keys[j]), a = g(i - 1), b = g(i), c = g(i + 1), d = g(i + 2), h = c[0] - b[0], k = (p - b[0]) / h;
   const m0 = ((c[1] - a[1]) / (c[0] - a[0])) * h, m1 = ((d[1] - b[1]) / (d[0] - b[0])) * h; return (2 * k ** 3 - 3 * k * k + 1) * b[1] + (k ** 3 - 2 * k * k + k) * m0 + (-2 * k ** 3 + 3 * k * k) * c[1] + (k ** 3 - k * k) * m1; };
@@ -240,31 +250,36 @@ const angleTo = (A: P, B: P) => Math.atan2(B[0] - A[0], B[1] - A[1]) / rad;
 const thick = (B: Build) => Math.sqrt(B.k) * lerp(1, B.hw / 104, 0.5); // leg width
 const solve = (t: number, o: Opt): Skel => {
   const B = BUILD[o.who], f = Math.abs(o.face), K = keyed<PoseName | Partial<Pose>>(t, o.pose), a = full(K.a, o.bed), b = full(K.b, o.bed), first = K.k === 1 && K.since > 1e8, at = (delay: number, dur = 0.5) => (first || K.a === K.b ? 1 : arrive(K.since, delay, dur));
-  const kb = at(0, 0.46), kh = at(0.07, 0.5), q = (g: (p: Pose) => number, k = kb) => lerp(g(a), g(b), k), ph = t * (o.run ? o.run * 1.45 : o.walk * 0.95) + o.seed * 0.13, gait = o.run ? 1 : o.walk ? 0.45 : 0, G = o.run ? RUN : WALK;
+  const mv = first || K.a === K.b || !b.move ? null : MOVES[b.move], by = (part: BodyPart, old: number) => (mv ? mv.ease(clamp((K.since - mv[part][0]) / mv[part][1])) : old);
+  const kb = by("body", at(0, 0.46)), kh = by("head", at(0.07, 0.5)), kp = by("hip", kb), kf = by("feet", kb), q = (g: (p: Pose) => number, k = kb) => lerp(g(a), g(b), k), ph = t * (o.run ? o.run * 1.45 : o.walk * 0.95) + o.seed * 0.13, gait = o.run ? 1 : o.walk ? 0.45 : 0, G = o.run ? RUN : WALK;
   const br = Math.sin(t * 1.9 + o.seed * 2.1) + 0.35 * Math.sin(t * 0.83 + o.seed), n = (r: number, i: number) => noise(t * r + i * 3.1, o.seed + i);
   const bob = o.run ? 30 + 24 * Math.cos(4 * Math.PI * (ph - 0.13)) : o.walk ? 4 + 6 * Math.cos(4 * Math.PI * (ph - 0.03)) : 0, tw = gait * Math.cos(2 * Math.PI * ph); // tw = 1 when the R foot is forward
-  const lean = q((p) => p.lean) + (o.run ? 10 * f + 3 : o.walk ? 2 : 0) + n(0.4, 1) * 0.7, crouch = q((p) => p.crouch) + bob, legs = B.leg[0] + B.leg[1];
-  const Pv: P = o.bed ? [0, 0] : [q((p) => p.hip) * (gait ? 0.2 : 1) + n(0.33, 2) * 7 + (gait ? (1 - f) * 12 * Math.sin(2 * Math.PI * ph) : 0), -58 - legs + 3 + crouch];
+  const lean = q((p) => p.lean) + (o.run ? 10 * f + 3 : o.walk ? 2 : 0) + n(0.4, 1) * 0.7, crouch = q((p) => p.crouch, kp) + bob, legs = B.leg[0] + B.leg[1];
+  const Pv: P = o.bed ? [0, 0] : [q((p) => p.hip, kp) * (gait ? 0.2 : 1) + n(0.33, 2) * 7 + (gait ? (1 - f) * 12 * Math.sin(2 * Math.PI * ph) : 0), -58 - legs + 3 + crouch];
   const tp = lean * 0.35 + (gait ? (1 - f) * 4 * Math.sin(2 * Math.PI * ph) : 0), tc = lean + br * 0.35, sc = B.sp / 372, M = add(Pv, rot([0, -B.sp * 0.42], tp)), N0 = add(M, rot([0, -B.sp * 0.58 - br * 2.2], tc)), N: P = add(N0, rot([q((p) => p.hx, kh) + f * 8, 0], tc));
   const c = (x: number, y: number) => add(N0, rot([x, y], tc)), p = (x: number, y: number) => add(Pv, rot([x, y], tp));
   const tilt = q((x) => x.tilt) + n(0.27, 3) * 0.8 - (1 - f) * tw * 3, up = q((x) => x.sh) * 0.9 + br * 2.6, shoulder = (s: 1 | -1): P => rot([s * (B.sw - 20) * (s < 0 ? 1 - 0.1 * f : 1 - 0.3 * f) - s * tw * 20 * f + 5 * f, 80 * sc - up], tilt);
   const arm = (s: 1 | -1): ArmJ => {
-    const S = shoulder(s), sol = (A0: Arm) => { const A = o.hood && A0.s === "pocket" ? { ...A0, x: s * 50, y: 340, h: -s * 40 } : A0.s === "pocket" ? { ...A0, x: s * B.hw * 0.72 } : A0; /* a hoodie has one pocket in front */ const l1 = B.arm[0] * (A.u ?? 1), l2 = B.arm[1] * (A.f ?? 1), W: P = [A.x * (Math.abs(A.x) > 60 && A.s !== "pocket" ? B.sw / 126 : 1) * (1 - 0.1 * f) + 20 * f, A.y * sc], th = angleTo(S, W), i = ik(S, W, l1, l2), pick = (e: number) => add(S, dir(e), l1), x = [th + i, th - i].sort((g, h) => s * 0.6 * (pick(h)[0] - pick(g)[0]) + pick(h)[1] - pick(g)[1])[A.b === -1 ? 1 : 0], E = pick(x), a1 = wrap(x, s * 50), a2 = angleTo(E, W);
-      return { a1, r: wrap(a2 - a1, -s * 78), h: wrap(A.h - a2, 0), l1, l2, hs: A.hs ?? 1, w: A.w ?? 0 }; };
-    const A = s < 0 ? a.R : a.L, C = s < 0 ? b.R : b.L, g = sol(A), h = sol(C), d0 = s < 0 ? 0.03 : 0.07, k1 = at(d0, 0.56), k2 = at(d0 + 0.05, 0.6), k3 = at(d0 + 0.1, 0.62), w = lerp(g.w, h.w, clamp(k1)) * gait, sw = s * tw; // the arm swings against its leg
+    const S = shoulder(s), elbow = (th: number, i: number, l1: number, b?: number) => { const pick = (e: number) => add(S, dir(e), l1); return [th + i, th - i].sort((g, h) => s * 0.6 * (pick(h)[0] - pick(g)[0]) + pick(h)[1] - pick(g)[1])[b === -1 ? 1 : 0]; }; // the lower, outer one
+    const sol = (A0: Arm, m?: Move) => { const A = o.hood && A0.s === "pocket" ? { ...A0, x: s * 50, y: 340, h: -s * 40 } : A0.s === "pocket" ? { ...A0, x: s * B.hw * 0.72 } : A0; /* a hoodie has one pocket in front */ const l1 = B.arm[0] * (A.u ?? 1), l2 = B.arm[1] * (A.f ?? 1), W: P = [A.x * (Math.abs(A.x) > 60 && A.s !== "pocket" ? B.sw / 126 : 1) * (1 - 0.1 * f) + 20 * f, A.y * sc], th = angleTo(S, W), i = ik(S, W, l1, l2), x = elbow(th, i, l1, A.b), E = add(S, dir(x), l1), a1 = wrap(x, s * 50), a2 = angleTo(E, W);
+      return { a1, r: wrap(a2 - a1, -s * 78), h: m ? clamp(wrap(A.h - a2, 0), -MOVES[m].wrist, MOVES[m].wrist) : wrap(A.h - a2, 0), W, l1, l2, hs: A.hs ?? 1, w: A.w ?? 0 }; };
+    const A = s < 0 ? a.R : a.L, C = s < 0 ? b.R : b.L, g = sol(A, a.move), h = sol(C, b.move), d0 = s < 0 ? 0.03 : 0.07, k1 = by("arm", at(d0, 0.56)), k2 = by("arm", at(d0 + 0.05, 0.6)), k3 = by("arm", at(d0 + 0.1, 0.62)), w = lerp(g.w, h.w, clamp(k1)) * gait, sw = s * tw; // the arm swings against its leg
     const free = o.run ? { a1: lerp(s * (30 - s * tw * 8), 4 + sw * 50, f), r: lerp(-s * (84 + s * tw * 62), 88 + sw * 16, f), h: 6 } : { a1: lerp(s * 9, 3 + sw * 46, f), r: lerp(-s * 10, 16 + sw * 26, f), h: 4 };
-    const a1 = lerp(lerp(g.a1, h.a1, k1), free.a1, Math.min(1, w * (o.run ? 1 : 2.2))) + n(0.5, 5 + s) * 1.3 + br * s * 0.5, r = lerp(lerp(g.r, h.r, k2), free.r, Math.min(1, w * (o.run ? 1 : 2.2))) + n(0.62, 9 + s) * 1.8, hh = lerp(g.h, h.h, k3) + n(0.8, 13 + s) * 2.5;
-    const thru = g.r * h.r < 0 && !w ? clamp((Math.abs(g.r - h.r) - 80) / 60) * Math.sin(Math.PI * clamp(k2)) : 0; // swinging from inward to outward it passes toward the camera, not down over the hips
+    // a move takes the wrist along a straight line and lets the elbow follow (blending the joint angles makes the fist loop); the wrist is straight by halfway
+    const line = mv && !w ? ((): { a1: number; r: number; h: number } => { const l1 = lerp(g.l1, h.l1, k1), l2 = lerp(g.l2, h.l2, k1), V = mid(g.W, h.W, k1), u = elbow(angleTo(S, V), ik(S, V, l1, l2), l1, (k1 > 0.5 ? C : A).b), E0 = add(S, dir(u), l1);
+      return { a1: u, r: wrap(angleTo(E0, V) - u, 0), h: lerp(g.h, h.h, clamp(k1 * 2)) }; })() : null;
+    const a1 = lerp(line ? line.a1 : lerp(g.a1, h.a1, k1), free.a1, Math.min(1, w * (o.run ? 1 : 2.2))) + n(0.5, 5 + s) * 1.3 + br * s * 0.5, r = lerp(line ? line.r : lerp(g.r, h.r, k2), free.r, Math.min(1, w * (o.run ? 1 : 2.2))) + n(0.62, 9 + s) * 1.8, hh = (line ? line.h : lerp(g.h, h.h, k3)) + n(0.8, 13 + s) * 2.5;
+    const thru = line ? 0 : g.r * h.r < 0 && !w ? clamp((Math.abs(g.r - h.r) - 80) / 60) * Math.sin(Math.PI * clamp(k2)) : 0; // swinging from inward to outward it passes toward the camera, not down over the hips
     const now = k1 > 0.45 ? C : A, E = add(S, dir(a1), lerp(g.l1, h.l1, k1)), W = add(E, dir(a1 + r), lerp(g.l2, h.l2, k2) * (o.run && w ? 0.9 : 1) * (1 - 0.88 * thru)), shp = now.s === "relaxed" && o.run ? "fist" : now.s;
     const press = shp === "type" || now.s === "point" && now.y > 300 ? Math.max(0, noise(t * 7 + s * 40, o.seed)) * 9 : 0;
     return { S: c(...S), E: c(...E), W: add(c(...W), [0, press]), h: a1 + r + hh - tc, s: shp, z: now.z ?? (s > 0 && now.w ? (gait && f > 0.4 ? -1 : 1) : 1), hs: lerp(g.hs, h.hs, k2), fl: !!now.fl, touch: now.touch, bend: r, side: s };
   };
   const leg = (s: 1 | -1): LegJ => {
-    const H = p(s * (B.hw * 0.96 - 54 * thick(B)) * (1 - 0.32 * f) - (s * tw * 12 * f), 8), pf = ph + (s < 0 ? 0 : 0.5), sn = s < 0 ? 0 : 1, depth = (s < 0 ? 6 : -10) * f, st = [q((x) => x.feet[0]), q((x) => x.feet[1])][sn] * (B.hw / 104) * (1 - 0.12 * f);
-    const gx = gait ? wave(G.x, pf) : 0, gy = gait ? wave(G.y, pf) : 0, sz = legs / 478, X = gait ? lerp(s * 46, gx * sz + 10, f) : st, Y = -58 + depth - (gait ? gy * sz + (1 - f) * -gx * 0.16 : 0);
+    const H = p(s * (B.hw * 0.96 - 54 * thick(B)) * (1 - 0.32 * f) - (s * tw * 12 * f), 8), pf = ph + (s < 0 ? 0 : 0.5), sn = s < 0 ? 0 : 1, depth = (s < 0 ? 6 : -10) * f, st = [q((x) => x.feet[0], kf), q((x) => x.feet[1], kf)][sn] * (B.hw / 104) * (1 - 0.12 * f);
+    const gx = gait ? wave(G.x, pf) : 0, gy = gait ? wave(G.y, pf) : 0, sz = legs / 478, step = mv && !gait ? Math.sin(Math.PI * clamp(kf)) * Math.min(34, Math.abs(b.feet[sn] - a.feet[sn]) * 0.4) : 0, heel = gait ? 0 : q((x) => x.heel?.[sn] ?? 0, kf), X = gait ? lerp(s * 46, gx * sz + 10, f) : st + heel * 0.35, Y = -58 + depth - heel * 1.1 - step - (gait ? gy * sz + (1 - f) * -gx * 0.16 : 0);
     const l1 = B.leg[0], l2 = B.leg[1], A: P = [X, Y], th = angleTo(H, A), i = ik(H, A, l1, l2), pick = (e: number) => add(H, dir(e), l1), fwd = gait || f > 0.45 ? 1 : s, x = [th + i, th - i].sort((g, h) => fwd * (pick(h)[0] - pick(g)[0]))[0], front = gait ? 1 - f : 0, kn = pick(x);
     const K2: P = front > 0.5 ? add(mid(H, A, 0.52), [s * 8, -gy * 0.1]) : o.run ? kn : o.walk ? mid(mid(H, A, l1 / (l1 + l2)), kn, 0.7) : mid(mid(H, A, l1 / (l1 + l2)), kn, 0.3 + 0.35 * f); // seen from the front a knee bends toward us
-    return { H, K: K2, A: gait || dist(H, A) < l1 + l2 ? A : add(H, dir(th), l1 + l2 - 1), r: gait ? wave(G.r, pf) * f : 0, dx: gait ? lerp(s * 0.2, 1, f) : lerp(s * 0.42, s < 0 ? 0.92 : 0.98, clamp(f * 1.15)), lift: gy };
+    return { H, K: K2, A: gait || dist(H, A) < l1 + l2 ? A : add(H, dir(th), l1 + l2 - 1), r: gait ? wave(G.r, pf) * f : heel, dx: gait ? lerp(s * 0.2, 1, f) : lerp(s * 0.42, s < 0 ? 0.92 : 0.98, clamp(f * 1.15)), lift: gy };
   };
   return { bed: o.bed, pocket: o.hood && full(K.b).R.s === "pocket", P: Pv, N, tp, tc, head: q((x) => x.head, kh) + lean * 0.35 + n(0.45, 20) * 1.4 + tw * 1.5, f, R: arm(-1), L: arm(1), lr: leg(-1), ll: leg(1), B, c, p };
 };

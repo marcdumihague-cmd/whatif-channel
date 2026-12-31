@@ -41,6 +41,7 @@ scripts/study-video.sh /path/video.mp4 /tmp/.../scratchpad/study1
 
 - **Phone recording with app buttons on it?** The buttons stand still and spoil the camera numbers. Cut them away first and run the command on the result. For an Instagram recording this fits (check one picture):
   `ffmpeg -i video.mp4 -vf "fps=30,crop=iw*0.84:ih*0.62:0:ih*0.1" -an clean.mp4`
+- **TikTok recording with the video in a small window?** Put the crop in front, `CROP=width:height:x:y scripts/study-video.sh ...`; keep only the animation. Without it the tool said "3 shots, camera still 0%"; with it 109 shots. `ffprobe` can give width and height the wrong way round for a phone: look at one picture first.
 - Captions somewhere else? Give the band as two extra numbers: top and height as parts of the picture, e.g. `... study1 0.70 0.12`.
 - `shots.txt` is a machine's guess. One long flight, a flash or a swap inside a picture confuse it. Trust your eyes on the sheets; use the numbers only to compare with ours (kidney1: 27 shots a minute, typical 1.8 s).
 
@@ -51,6 +52,20 @@ Where something happens faster than you can follow (a transition, a reveal, a jo
 ffmpeg -ss 11.0 -t 1 -i study1/steady.mp4 -vf "fps=8,scale=300:-2,tile=8x1" -frames:v 1 study1/zoom-11s.png
 ```
 Do that for the 5-8 most important moments. "They use a cool transition" is not a finding. "A ragged white line sweeps up in 0.5 s and leaves the new version under it" is.
+
+## 2b. How people move (kinds A and C, and every fight, fall or gesture of our own)
+Stills never show bad movement; pictures 1/30 s apart do. Pick 8-15 actions (a punch, a fall, a walk, a gesture, somebody talking, somebody reacting) and make a strip of each:
+```bash
+scripts/study-video.sh strip video.mp4 /tmp/.../punch.jpg 4.2 0.8 30      # start, seconds, pictures a second
+```
+Count pictures and write for each one:
+1. **Phases:** how many pictures for the wind-up, the fast part, the held pose, the way back? Which pose is held, and what still moves in it?
+2. **Order:** which body part moves first, which last (heel, hip, chest, head, arm, hand, cloth)?
+3. **Contact:** does the other one react on the same picture, before or after? How long is the contact held?
+4. **Path:** does the hand travel in a line, an arc or a loop? How far does the wrist bend from the forearm?
+5. **Weight:** which foot carries it, when do the knees bend, what slides?
+6. **The world:** what answers the movement (camera, cloth, dust, other people)?
+Then make the same strip of OUR version of that action and put it next to it. The difference is the finding.
 
 ## 3. Get the words
 - Sound in the file: `eyes index <file>`, then `eyes transcript <id>` (skill `eyes`). It also gives cuts, words a minute and loudness (`eyes dna <id>`).
@@ -172,11 +187,13 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 | 2026-12-30 | misterwhatif (added by ghost) | its own draft | flops, pace, reading points of the graph |
 | 2026-12-30 | ghost | user's request | four kinds of video with their own questions; the manual keeps growing |
 | 2026-12-30 | lockedin | D (our auction Reel, user's graph) | 6D: how many people are behind the graph; holding is not reacting. 6A-6C: engine, who knows what, rewards, how people move, look before saying "we do that already" |
+| 2026-12-31 | lockedin | A + C (boxing series, two TikTok recordings, user: "the movement of the people") | step 2b: movement in strips, phases, order, contact, wrist; `CROP=` and `strip` in the tool |
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list
 - [ ] I improved this manual, or can say why nothing had to change
 - [ ] I looked at every sheet, and zoomed into at least 5 moments
+- [ ] Movement: at least 8 actions seen picture by picture (kinds A and C), next to one of ours
 - [ ] The table for this kind is complete (beats, tips or changes)
 - [ ] Guesses are marked, missing sound is mentioned
 - [ ] Each tip has a cartoon version, or is dropped with a reason

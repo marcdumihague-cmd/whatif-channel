@@ -350,6 +350,19 @@ Also: the mood of the light follows the story (pale = safe, dark = danger) and t
 - **Match cut:** the same `Actor` at the same x, y and scale in two sets, with the same camera (`C(350, 830, 4.2)`): the eyes stay exactly in place and only the world changes.
 - **Close-ups of a table** (key, slip): use a real hand shape with a sleeve and a shadow side (`Hand` in `mk/sets.tsx`), a blob looks cheap next to the people.
 
+## A punch that looks real (`video/src/hq/fight.ts`, 2026-12-31, lockedin; not proven on views yet)
+From `research/best-fighter-study-2026-12-31.md`. **Every new fight uses this; old films stay as they are.**
+```tsx
+<Rival    x={760 + shove(t, hit)} pose={hurt(hit)}  face={-0.4} />
+<Midnight x={400}                 pose={punch(hit)} face={twist(t, hit)} />
+<ImpactFrame t={t} at={hit} x={..} y={..} />   // + kick(t, cam, [hit]) and the thud: all on the SAME second
+```
+- `punch(hit, [x, y])`: x, y = where the wrist lands, from the neck. A taller opponent needs a smaller y. Check one still at `hit`: the glove has to touch the jaw.
+- **`move` on any pose** says how the body gets INTO it: `"punch"` (heel, hip, chest, fist, speeding up, lands 0.2 s after the key), `"hit"` (key = contact; head, chest, arms, feet), `"snap"` (a gesture that is there in 5 pictures; then HOLD it while the line is said).
+  With `move` the wrist goes in a straight line, the elbow follows, and the hand bends at most 10 degrees from the forearm (35 in `hit` and `snap`). Without `move` nothing changes: soft, slow, good for sad or tired people and for getting up. `heel: [38, 0]` lifts the back heel.
+- Cut to the punch in the middle of the wind-up, hold the contact 3 pictures, let something else react (ropes, hats, the referee).
+- **Always look at every picture**, 0.5 s before to 1 s after: `src/hq/fighttest.tsx` shows old and new under each other.
+
 ## From black and white to colour (`video/src/kd/Film4b.tsx`, 2026-12-31, ghost: `kidney4b`; not proven on views yet)
 - Keep ONE thing in colour in the black and white film: the thing the hero promises (here a blue postcard of the ocean). At the payoff the camera pushes into it and the next shot is in full colour.
 - Give a villain who demands something a second panel with the face of the person he demands it from; a still money shot became the funniest one.

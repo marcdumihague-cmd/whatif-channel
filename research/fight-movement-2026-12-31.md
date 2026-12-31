@@ -2,7 +2,7 @@
 
 User, after mask1: "I want the wrist movement to be a bit more natural and realistic. For future fights in videos, find a way to make it more
 realistic. Study some real movement and look at competitors and the video I will send you." mask1 itself stays as it is.
-**Status: real movement read (search summaries, not the full papers), our own punch measured. Still open: the user's video, competitors' fights, the code.**
+**Status: done. Real movement read (search summaries, not the full papers), our punch measured, the user's videos studied (`best-fighter-study-2026-12-31.md`, 1 competitor), and the new punch is in the kit: `video/src/hq/fight.ts`. Still open: how it does in a posted video.**
 
 ## What our punch did (mask1, 42.55-43.55 s, looked at all 30 frames)
 1. The opponent flies BEFORE the glove arrives: sparks and his fall start on one frame, the glove reaches his height about 5 frames later.
@@ -17,7 +17,7 @@ realistic. Study some real movement and look at competitors and the video I will
 - Daily tasks (40 people): most need about 40 degrees of bending each way, 40 in total sideways: <https://mayoclinic.elsevierpure.com/en/publications/functional-ranges-of-motion-of-the-wrist-joint/>
 - Animators: four poses (wind-up, extension, contact, recovery), 10-16 frames in all: <https://wxndiipng.blogspot.com/2025/03/how-to-animate-character-punch-step-by.html>; the contact picture is held a little longer and the arm goes slightly further after it: <https://www.slynyrd.com/blog/2024/11/25/pixelblog-53-punches-and-kicks>
 
-## What to build before the next fight (first version, change it after the user's video)
+## What it had to do (built the same day)
 - **Wrist:** the hand angle belongs to the FOREARM: at most 10 degrees off in a punch, at most 40 in normal gestures; it lags 1-2 frames behind the forearm and settles.
 - **Punch:** the fist travels in a straight line from chin to target (blend the wrist POSITION, solve the elbow from it), wind-up 4-6 frames, 2-3 frames out, contact held 2-3 frames, back to the chin.
 - **Order:** back heel turns, hip, shoulder, then the fist, 1-2 frames apart; the other hand stays at the chin.

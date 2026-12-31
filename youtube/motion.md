@@ -46,6 +46,8 @@ episode which to keep; the motion rules above apply to both.
 
 ## Every line plays over action (the user's rule, 2026-12-03)
 
+**"Nothing is ever still" is about the PICTURE, not every limb (2026-12-31, hint from `research/best-fighter-study-2026-12-31.md`):** a person moves fast into a strong pose and holds it; in the hold the cloth, breath, face, camera or people behind keep moving. Gliding all the time looks weightless.
+
 Never characters standing and blinking while the narrator talks. Each narrated line is shown as something happening
 (a chase, a build, a fail, a reaction); background characters act (eat, film, whisper, turn); props move. No action
 to show = cut the line or make it dialogue.
