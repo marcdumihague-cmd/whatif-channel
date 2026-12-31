@@ -100,3 +100,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-31 | dog2 stats @2 h (14:07 UTC) | 2,415 views / 1,595 reach / 27.0 of 50.7 s (53%) / skip 23.7% / likes 1.9% / comments 1.1% / saves 0.2%; votes A 8, B 1. All 9 people answered. |
 | 2026-12-31 | dog2 stats @3 h (15:10 UTC) | 2,782 views / 1,739 reach / 26.8 of 50.7 s (53%) / skip 23.2% / likes 2.0% / comments 1.5% / saves 0.5% / reposts 0.1%; votes A 12, B 2, 1 own idea. fire1 at 3 h: 1,943 views, skip 32.6%, likes 3.0%. 2 more answered. |
 | 2026-12-31 | dog2 stats @4 h (16:10 UTC) | 3,098 views / 1,972 reach / 27.3 s / skip 23.5% / likes 2.0% / comments 1.6%; votes A 15, B 3. 3 more answered. |
+| 2026-12-31 | dog2 stats @5 h (17:10 UTC) | 3,281 views / 2,063 reach / 27.3 s / skip 23.4% / likes 1.9% / comments 1.7%; votes A 15, B 3 (no new comments in the last hour). Slowing down: +183 views in an hour. 2 more answered. |
