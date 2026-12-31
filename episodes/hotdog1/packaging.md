@@ -10,3 +10,4 @@
 - NOT posted. lockedin's own version must be a new cut.
 - Final: 46.2 s, 28 shots, 35 cuts/min, -14.6 LUFS, music above 3 kHz -50.8 dB. Every half second looked at; every line transcribed right.
 - Trial on Ghost, 1.9 h (2026-12-30 ~14:05 UTC, numbers from ghost): 1,687 views, 1,211 reached, skip 33.1%, 20.4 s watched of 46, 1.5% likes, 4 comments, 1 save; nearly stopped. Below the lines (5% likes, skip under 30%): no Part 2 unless the 24 h numbers turn it around. The skip rate points at the opening first.
+- **24 h verdict (2026-12-31, numbers from ghost): 1,790 views, skip 33.6%. DROPPED, no Part 2** (line: about 20,000 views and 5% likes).

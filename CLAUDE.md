@@ -174,6 +174,12 @@ working, just start a new series. The moment an account reaches 200 followers, p
 
 **Fewer trial reels, more work in each (user rule, 2026-12-31, replaces "post 3-5 a day" of 2026-12-19):** at most 2 a day in total, each a DIFFERENT video, never hook-card copies of the same one (tested 2026-12-19: 9 and 52 views).
 The first 3 seconds decide: of 17 trials since 12-28 the 5 with a skip rate under 25% got 10,800-46,500 views; 9 of the 11 with 29% or more stayed under 6,000 (`youtube/lessons.md`, 2026-12-31).
+**How a new series must be built (user, 2026-12-31, every chat):**
+- **Title = one short continuous sentence, never a full stop in the middle or at the end.** "It takes longer to read... people will scroll away." Good: "I Walked Into My Own Funeral", "My Brother Tells Everyone I'm His Maid".
+- **It has to be able to become a SERIES**, not one great moment ("great for the moment that she pulls up... but I don't see how you can turn that into a series"). Write the next parts before drawing.
+- **The main character has POWER**: a secret that makes the viewer sure he can win at any moment (rich, strong, holds the proof), "not just feeling bad for him the whole story".
+- **The twist is clear at once**: if the title needs explaining ("my name was on the bag"), drop it.
+- **Crush titles appeal less to the user now:** most new series are about family, friends, money, revenge.
 **Ghost: ask the user before a PROFILE post (user, 2026-12-28; trials no longer need it, 2026-12-29)**; redraws in the kidney comic style or similar, free to experiment until 2027-01-03.
 **misterwhatif trials go through ghost** (user, 2026-12-28): rule under "Several sessions at once"; hand over with `scripts/to-ghost.sh <name>...`, then message session 2.
 **Trials must be pretty different from each other (user, 2026-12-27):** Instagram blocked a trial for looking like one already

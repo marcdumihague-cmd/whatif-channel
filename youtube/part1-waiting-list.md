@@ -20,9 +20,8 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 ## Ready or in the making
 | Part 1 | Story in one line | Villain | Look | Made by | Status |
 |---|---|---|---|---|---|
-| hear1 | Everyone thinks you're deaf; you hear him steal your $80,000 | Blake, friend | cut paper, colour | lockedin | checked, trial 12-30 |
-| hotdog1 | Your crush robs the gas station with a banana; you're in the hot dog suit | the boss, who takes her house | night noir, colour | lockedin | checked by ghost, trial 12-30; trial 12-30: 1.9 h 1,687 views / 1,211 reached, skip 33.1%, 1.5% likes, nearly stopped: not continued unless 24 h changes it |
 | forgot1 | Your girlfriend forgot the last year; her ex says he's her boyfriend, for her $2,000,000 | Tyler, the ex | soft pastel | lockedin | quality check PASS, new version on media 12-30; trial 12-30 or 12-31; trial 12-30: 4.5 h 2,687 views / 1,830 reached, skip 29.3%, 2.8% likes, 50 comments (nearly all A); verdict at 24 h |
+| deadson1 | Your dad told everybody you died and collects $2,000,000 in your name; you are the waiter at that party | Richard, your own dad | colour, gold gala, one blue | lockedin | IDEA only, 5 openings in `episodes/deadson1/plan.md`; nothing made until Ghost has looked |
 | will1 | Your stepmom throws you out; at midnight the house is yours | Vera, stepmother | navy + gold print, full screen | ghost | checked, trial 12-30 |
 | jail1 | You did a year in jail for her brother's crash | Dean, her brother | black-and-white comic, orange | ghost | checked, trial 12-30: 21 h 21,208 views, 20.5% skip, 4.1% likes, 250 A / 18 B. **Works.** Part 2 finished 12-31 |
 | mop1 | The bully makes the school cleaner pick up his food; she's your mom, and nobody knows | Cole, rich bully | animated-film (HQ), warm school cafeteria | misterwhatif | finished, NEW version 2026-12-30 (45.3 s, quality check round 1: title, faces, option B); the older file on `media` is replaced; trial 12-31 13:05 UTC. A Part 2 must not use a planted object again (blind1 has one too) |
@@ -45,6 +44,8 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 | quiz1 | 2,371 | 1.0% |
 | clock1 | 1,657 | 0.9% |
 | twinkd | 2,542 (25 h) | 1.7% |
+| hear1 (skip 31.3%) | 2,563 | ~1.9% |
+| hotdog1 (skip 33.6%) | 1,790 | ~1.5% |
 
 ## Kidney series: plan if it flops (user, 2026-12-30)
 "If this next kidney video flops (does not get views) just say that the comments voted to not take either kidney and kill off the character and start a new series, have it ready."
@@ -54,6 +55,16 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 - The finale is ready: `kidney4` (PASS, on `media`).
 - The new series after it is in COLOUR with stronger faces (user, 2026-12-30): theo1 first; if its trial fails, the best other Part 1 redrawn in colour. Profile post with the user's yes.
 
-## 10 ideas sent to the user (2026-12-31, he picks 2; max 3 with "crush" in the title)
-1. My Best Friend Left Me On A Mountain. I Walked Into My Own Funeral. 2. I Raised My Little Brother. He Tells Everyone I'm The Maid. 3. I Was Switched At Birth With The Richest Kid In School. 4. My Mom Vanished 10 Years Ago. She Just Pulled Up To My Drive-Through.
-5. I've Paid My Dead Dad's Debt For 3 Years. He's Alive. 6. I Found $80,000 In A Locker. My Name Was On The Bag. 7. My Sister Doesn't Know I'm Her Brother. 8. My Crush's Boyfriend Gave Her My Dead Mom's Necklace. 9. My Crush Is Adopted. Only I Know Who Her Real Mom Is. 10. My Crush Can't Walk. Everyone Thinks It Was Me.
+## The user's choice from the 10 ideas (2026-12-31)
+Rules that came with it: `CLAUDE.md`, "How a new series must be built". All made by Ghost.
+| When | Part 1 | Title |
+|---|---|---|
+| now, trial on Ghost, the best one goes on the Ghost profile on 01-01 | `funeral1` | I Walked Into My Own Funeral |
+| now, trial on Ghost | `switch1` | I Was Switched At Birth With My Bully |
+| night of 12-31, only make | `maid1` | My Brother Tells Everyone I'm His Maid |
+| night of 12-31, only make | `neck1` | He Gave Her My Dead Mom's Necklace |
+| night of 12-31, only make | `debt1` | My Dad Faked His Death And I Paid For It |
+| night of 01-01, only make | `sister1` | My Sister Doesn't Know I'm Her Brother |
+| night of 01-01, only make, the main character needs real power (rich, a boss, very strong) | `legs1` | (one sentence about being blamed for her accident) |
+
+Not chosen: mom at the drive-through (a moment, no series), my name on the bag (twist not clear), my crush is adopted.
