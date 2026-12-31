@@ -1129,6 +1129,10 @@ elif name in ("kidney2", "kidney2yt"):  # cues mirror video/src/kd/Film2.tsx; so
     for k in range(5): place(sfx, beat_, F("stake", 0.1) + k * 0.6, 0.3)
     place(sfx, thump(), F("fall", 0.75), 0.5)  # you hit the ground
     for k in range(6): place(sfx, beat_, S(I["doc"]) + k * 0.7, 0.3)
+    if name == "kidney2yt":  # the city gets crossed out, one head is left; the truck drives off
+        for k in range(9): place(sfx, es("switch/lamp", seed=k + 1), S(I["match"]) + 0.12 + k * 0.17, 0.1)
+        place(sfx, hum(1.0), F("vote", 0.24), 0.12)  # the monitor stops
+        place(sfx, thump(), F("match", 0.42), 0.4); place(sfx, swoosh(0.7), F("keys", 0.68), 0.15)
     place(sfx, es("door/opening"), F("match", 0.62), 0.2)  # Brett walks in
     for k in range(7): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(E(I["fall"]) - 0.4, E(I["doc"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]

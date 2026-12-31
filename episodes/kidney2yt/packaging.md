@@ -1,6 +1,6 @@
 # Packaging: kidney2yt (TikTok/YouTube cut of kidney Part 2, no vote)
 Changed lines: no "You said both" (page removed), end line "Which one would you pick?". TikTok: next in line after own Part 7 (one Short a day).
-File: `video/out/kidney2yt.mp4`, 41.7 s, -14.8 LUFS, every half second checked 2026-12-29.
+File: `video/out/kidney2yt.mp4`, 41.7 s, improved 2026-12-31 (city search, readable title, cost of each choice), quality check PASS. **Hand over at 16:00 Spain time, 2027-01-03, after own Part 8.**
 
 ## TikTok
 ```

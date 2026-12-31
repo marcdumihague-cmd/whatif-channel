@@ -54,6 +54,8 @@ and small tests (under ~1,000 people) count for nothing.
 | (hand-over 01-01) | own7yt (TikTok, YouTube) | 46.3 s: somebody in the dark presses SEND, only an outline of a person we know | people guess in the comments | | | |
 | (hand-over 01-02) | own8yt (TikTok, YouTube) | 6.7 s: the shadow from the end of Part 7, the lamp goes on and it is Vera | people go back to Part 7 | | | |
 | (hand-over 01-02) | own8yt (TikTok, YouTube) | 53.7 s: his cell that night, a photo of the two of you at dinner while we ask "would you forgive her dad?" | comments, feeling at the end | | | |
+| (hand-over 01-03) | kidney2yt (TikTok, YouTube) | 26 s: the whole city as heads, crossed out until one haircut is left; then Brett walks in with that haircut | rewatches, comments about it | | | |
+| (hand-over 01-03) | kidney2yt (TikTok, YouTube) | 36 s: each choice shows its cost while it is said (the monitor stops / Ivy smiles at Brett), the other card fades | more A/B comments, less drop in the last 6 s | | | |
 
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |

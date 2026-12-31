@@ -95,12 +95,12 @@ const Form: React.FC<{ t: number; at: number }> = ({ t, at }) => { const k = eas
   </g></S>); };
 // the hospital car park: building, sky, wet ground, and the truck
 const CLOUDS = [[150, 330, 1.1], [760, 230, 1.5], [1180, 420, 0.9], [-260, 220, 1.2]];
-export const Lot: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, children }) => <>
+export const Lot: React.FC<{ t: number; sign?: boolean; children?: React.ReactNode }> = ({ t, sign = true, children }) => <>
   <Plane d={0.3}><rect x={-700} y={-300} width={2500} height={2600} fill="#EDEDF2" />
     {CLOUDS.map(([x, y, z], i) => <path key={i} transform={`translate(${x + t * 9} ${y}) scale(${z})`} d="M0 90Q-70 80 -50 26Q-30 -20 24 -4Q50 -70 122 -46Q180 -40 184 14Q250 10 244 60Q236 96 180 92Z" fill="#FFF" stroke={INK} strokeWidth={6} />)}</Plane>
   <Plane d={0.6}><g stroke={INK} strokeWidth={8}><rect x={-560} y={520} width={2200} height={760} fill="#C4C4CF" />
     {Array.from({ length: 4 }, (_, r) => Array.from({ length: 11 }, (_, c) => <rect key={`${r}${c}`} x={-500 + c * 194} y={570 + r * 168} width={128} height={104} fill={(r * 5 + c * 3) % 4 ? "#6E6E80" : "#F6F6FA"} strokeWidth={6} />))}
-    <rect x={250} y={410} width={580} height={130} fill="#FFF" /></g><text x={540} y={506} textAnchor="middle" fontFamily={FX.font} fontWeight={900} fontSize={88} fill={INK}>HOSPITAL</text></Plane>
+    {sign && <rect x={250} y={410} width={580} height={130} fill="#FFF" />}</g>{sign && <text x={540} y={506} textAnchor="middle" fontFamily={FX.font} fontWeight={900} fontSize={88} fill={INK}>HOSPITAL</text>}</Plane>
   <Plane><rect x={-700} y={1240} width={2500} height={1100} fill="#8E8E9C" /><path d="M-700 1240H1800" stroke={INK} strokeWidth={10} />{[-420, -60, 300, 660, 1020, 1380].map((x) => <path key={x} d={`M${x} 1290L${x - 130} 1900`} stroke="#FFF" strokeWidth={16} />)}
     {Array.from({ length: 26 }, (_, i) => <path key={i} d={`M${-600 + rnd(i) * 2300} ${1300 + rnd(i + 40) * 560}h${30 + rnd(i + 9) * 90}`} stroke={INK} strokeWidth={4} opacity={0.4} />)}</Plane>
   {children}
