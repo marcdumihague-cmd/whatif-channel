@@ -4,9 +4,9 @@ import { AbsoluteFill, Audio, getInputProps, staticFile, useCurrentFrame } from 
 import tl from "../../public/paint1/timeline.json";
 import lips from "../../public/paint1/lips.json";
 import { Stage, Cam, camMove, clamp, ease, lerp, lipAt } from "../hq/core";
-import { Actor, TouchHand } from "../hq/body";
+import { Actor } from "../hq/body";
 import * as FX from "../hq/fx";
-import { Barrel, Cat, FIRE_LIGHT, Jar, Photo, Price, Savings, Search, Studio, Yard } from "./sets";
+import { Barrel, Basement, Cat, FIRE_LIGHT, Past, Photo, Price, Savings, Search, Yard } from "./sets";
 
 type Line = { id: string; scene: string; who: string; text: string; start: number; end: number };
 const L = tl.lines as Line[];
@@ -34,13 +34,13 @@ const Over: React.FC<{ t: number; x?: number; emo: React.ComponentProps<typeof A
   {price !== undefined && <Price t={t} at={price} x={x - 465} y={760} s={ps} text={text} c={c} />}
 </>; };
 const O1 = f("burn", 0.58);
-const Burn: React.FC<P> = ({ t, a, b }) => { const k = clamp((t - O1 - 0.1) / 0.5); return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, face(900, 620, 1.65, 3), face(895, 615, 1.85, 4)], [O1, C(548, 955, 1.08, -1), C(548, 955, 1.15, 0)]], 1.3), [O1 + 0.5])}>
+const Burn: React.FC<P> = ({ t, a, b }) => { const k = clamp((t - O1 - 0.45) / 0.5); return <>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, face(900, 620, 1.65, 3), face(895, 615, 1.85, 4)], [O1, C(548, 955, 1.08, -1), C(548, 955, 1.15, 0)]], 1.3), [O1 + 0.9])}>
     <Yard t={t}>
       <Gran t={t} emo="worried" tears seed={9} />
-      <Barrel t={t} x={480} boost={1 + 0.4 * Math.max(0, 1 - Math.abs(t - O1 - 0.8) * 2)} />
-      {t > O1 && k < 1 && <g transform={`translate(${lerp(760, 500, k)} ${1080 - Math.sin(k * Math.PI) * 170 + k * 230}) rotate(${-k * 230})`} stroke="#1A1428" strokeWidth={7}><rect x={-80} y={-58} width={160} height={116} rx={6} fill="#FFF6E0" /><rect x={-62} y={-42} width={124} height={84} fill="#8FD0F0" /><circle cx={-18} cy={-2} r={20} fill="#F0C29C" /><circle cx={24} cy={2} r={18} fill="#B97A50" /></g>}
+      <Barrel t={t} x={480} boost={1 + 0.4 * Math.max(0, 1 - Math.abs(t - O1 - 1.1) * 2)} />
       <Over t={t} mud={1} emo={[[0, "angry"], [O1, "laugh"]]} />
+      {t > O1 + 0.45 && k < 1 && <g transform={`translate(${lerp(760, 500, k)} ${1080 - Math.sin(k * Math.PI) * 170 + k * 230}) rotate(${-k * 230})`} stroke="#1A1428" strokeWidth={7}><rect x={-80} y={-58} width={160} height={116} rx={6} fill="#FFF6E0" /><rect x={-62} y={-42} width={124} height={84} fill="#8FD0F0" /><circle cx={-18} cy={-2} r={20} fill="#F0C29C" /><circle cx={24} cy={2} r={18} fill="#B97A50" /></g>}
     </Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.3} />
@@ -49,7 +49,7 @@ const Burn: React.FC<P> = ({ t, a, b }) => { const k = clamp((t - O1 - 0.1) / 0.
 const S1 = f("secret", 0.5);
 const Secret: React.FC<P> = ({ t, a, b }) => <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(625, 1040, 1.28, -2), C(625, 1030, 1.36, 0)], [S1, C(630, 1000, 1.3, 1), C(625, 990, 1.42, 0)]]), [S1 + 0.1])}>
-    <Yard t={t}><Barrel t={t} x={480} boost={0.7} /><Over t={t} mud={1} emo="smug" price={S1 + 0.1} /></Yard>
+    <Yard t={t}><Barrel t={t} x={480} boost={0.7} /><Over t={t} mud={1} emo="smug" price={S1 + 0.1} x={960} ps={0.82} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.4} />
   <FX.Sparks x={330} y={680} t={t} at={S1 + 0.12} c="#7CFFB2" n={16} />
@@ -65,15 +65,15 @@ const Idea: React.FC<P> = ({ t, a, b }) => { const fan = Math.sin(t * 11) * 12; 
 </>; };
 const B1 = f("boots", 0.56);
 // the first picture: his boot on the painting; then the whole yard, his foot still on it
-const Boots: React.FC<P> = ({ t, b }) => { const m = clamp((t + 0.1) / (B1 - 0.2)), bx = 500 + Math.sin(t * 9 + 0.9) * 150, w = Math.sin(t * 9) * 22; return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[0, C(530, 1420, 1.42, -2), C(530, 1430, 1.6, 0)], [B1, C(520, 1010, 1.08, 1), C(530, 1000, 1.2, 0)]]), [0.35, B1])}>
-    <Yard t={t}>{t < B1 ? <><g transform="translate(520 1590) scale(1 0.72) rotate(-90)"><Cat s={1.15} mud={m} /></g>
-      <g transform={`translate(${bx} ${1560 + Math.cos((t - a) * 9) * 20}) rotate(-6)`} stroke="#1A1428" strokeWidth={9} strokeLinejoin="round"><path d="M-10 -900H140L132 -120H-4Z" fill="#2F3648" /><path d="M-16 -170H140V-10H-250Q-262 -92 -150 -104Q-40 -112 -16 -170Z" fill="#7A4A2A" /><path d="M-256 -14H150V26H-256Z" fill="#3A2418" /><path d="M-60 -120L-20 -96M-100 -106L-62 -80" stroke="#FFE2A0" /><path d="M-240 26q30 34 70 6t90 10t100 -6t110 -8Z" fill="#54321C" strokeWidth={5} /></g></>
-      : <><Gran t={t} emo="sad" tears seed={9} /><g transform="translate(560 1690) scale(1 0.5) rotate(-90)"><Cat s={0.95} mud={1} /></g>
+const Boots: React.FC<P> = ({ t, a, b }) => { const m = clamp((t - 0.2) / (B1 - 0.35)), bx = 600 + Math.cos(t * 8.5) * 230, w = Math.sin(t * 9) * 22; return <>
+  <Stage cam={FX.kick(t, cuts(t, b, [[0, C(520, 1330, 1.5, -2), C(520, 1370, 1.7, 0)], [B1, C(530, 970, 1.0, 1), C(530, 965, 1.06, 0)]]), [0.35, B1])}>
+    <Yard t={t}>{t < B1 ? <><g transform="translate(500 1530) scale(1 0.74)"><Cat s={1.45} mud={m} /></g>
+      <g transform={`translate(${bx} ${1540 + Math.cos((t - a) * 9) * 20}) rotate(-6)`} stroke="#1A1428" strokeWidth={9} strokeLinejoin="round"><path d="M-10 -900H140L132 -120H-4Z" fill="#2F3648" /><path d="M-16 -170H140V-10H-250Q-262 -92 -150 -104Q-40 -112 -16 -170Z" fill="#7A4A2A" /><path d="M-256 -14H150V26H-256Z" fill="#3A2418" /><path d="M-60 -120L-20 -96M-100 -106L-62 -80" stroke="#FFE2A0" /><path d="M-240 26q30 34 70 6t90 10t100 -6t110 -8Z" fill="#54321C" strokeWidth={5} /></g></>
+      : <><Gran t={t} emo="sad" tears seed={9} /><g transform="translate(560 1690) scale(1 0.5)"><Cat s={1.05} mud={1} /></g>
         <Actor who="COLE" t={t} x={760} seed={6} pose={{ lean: -5, hip: 8, sh: 8, head: 4, feet: [-190 + w, 90], R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 190, y: 60, h: 100, s: "point", z: 1 } }} emo="laugh" face={-0.35} turn={-0.4} {...LI} {...say(t, "COLE")} /></>}</Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
-  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="$30,000,000" l2="DOORMAT" until={b - 0.35} y={290} c="#8CFF3F" /></AbsoluteFill>
+  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="$30,000,000" l2="DOORMAT" until={b} y={290} c="#8CFF3F" /></AbsoluteFill>
 </>; };
 const Bill5: React.FC = () => <g stroke="#1A1428" strokeWidth={6}><rect x={-110} y={-56} width={220} height={112} rx={8} fill="#9BD9A4" /><rect x={-94} y={-40} width={188} height={80} rx={5} fill="none" stroke="#3E8E57" strokeWidth={5} /><text y={34} textAnchor="middle" fontFamily={FX.font} fontWeight={900} fontSize={92} fill="#1F6B3A" stroke="none">5</text></g>;
 const Five: React.FC<P> = ({ t, a, b }) => { const c = f("five", 0.42), w = ease(t, a, a + 0.55); return <>
@@ -115,37 +115,41 @@ const All: React.FC<P> = ({ t, a, b }) => { const c = f("all", 0.52); return t <
   </Stage>
   <FX.Grade mood="cold" o={0.35} />
 </>; };
-const C1 = f("copy", 0.57);
+const C1 = f("copy", 0.68);
 const Copy: React.FC<P> = ({ t, a, b }) => t < C1 ? <>
   <Stage cam={cuts(t, b, [[a, face(420, 740, 1.75, 1), face(420, 735, 2.05, 0)]], 0.7)}>
     <Yard t={t}><Gran t={t} x={420} pose="handOnChest" emo={[[0, "worried"], [s("copy"), "love"], [f("copy", 0.3), "smug"]]} face={0.25} turn={[[0, 0.3], [a + 0.08, -0.45], [a + 0.4, 0.4]]} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.45} />
-</> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - C1)})` }}><Studio t={t} at={C1} /></svg></AbsoluteFill>;
-const Which: React.FC<P> = ({ t, a, b }) => { const c = f("which", 0.45), odd = Math.floor((t - c) * 3.2) % 2 === 1; return <>
+</> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - C1)})` }}><Past t={t} at={C1} /></svg><FX.NameTag t={t} at={C1 + 0.1} until={b - 0.1} text="GRANDMA, 1974" x={700} y={330} c="#7B4FC0" /></AbsoluteFill>;
+const Which: React.FC<P> = ({ t, a, b }) => { const c = f("which", 0.42); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, face(540, 690, 1.75, -2), face(540, 685, 2.0, 0)], [c, C(605, 1010, 1.24, 1), C(600, 1000, 1.32, 0)]]), [c])}>
-    <Yard t={t}>{t < c ? <Actor who="NOAH" t={t} x={540} pose="stand" emo={[[0, "shocked"], [a + 0.7, "scared"]]} face={-0.2} turn={-0.25} {...LI} {...say(t, "YOU")} /> : <><Barrel t={t} x={480} /><Over t={t} mud={1} emo="smug" price={c - 1} text={odd ? "$0 ?" : "$30,000,000 ?"} c={odd ? "#FF5266" : "#3DDC84"} /></>}</Yard>
+    <Yard t={t}>{t < c ? <Actor who="NOAH" t={t} x={540} pose="stand" emo="shocked" face={-0.2} turn={-0.25} {...LI} {...say(t, "YOU")} /> : <><Barrel t={t} x={480} /><Over t={t} mud={1} emo="smug" price={c - 1} /></>}</Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
 </>; };
-const Forget: React.FC<P> = ({ t, a, b }) => <>
+const G1 = f("forget", 0.42), money = (k: number) => "$" + (Math.round(clamp(k) * 12) * 30 || 30) + ",000,000"; // 12 paintings x 30 million
+const Forget: React.FC<P> = ({ t, a, b }) => t < G1 ? <>
   <Stage cam={cuts(t, b, [[a, face(420, 740, 1.8, -2), face(420, 735, 2.15, 0)]], 0.7)}>
-    <Yard t={t}><Gran t={t} x={420} pose="shrug" emo={[[0, "worried"], [f("forget", 0.45), "happy"]]} face={0.2} turn={[[0, 0.3], [f("forget", 0.3), -0.1]]} /></Yard>
+    <Yard t={t}><Gran t={t} x={420} pose="shrug" emo="smug" face={0.25} turn={0.3} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.45} />
-</>;
-const HUG = { sh: 10, head: 4, R: { x: -118, y: 385, h: 70, s: "grip" as const, z: 1 as const, touch: "hand" as const }, L: { x: 128, y: 385, h: -70, s: "grip" as const, z: 1 as const, touch: "hand" as const } }; // his savings, held tight
-const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.38), r = f("vote", 0.82), odd = Math.floor(t * 2.6) % 2 === 1, hot = r + 0.25;
-  const me = { who: "NOAH" as const, t, x: 145, pose: [[0, HUG], [q, "fists"]] as React.ComponentProps<typeof Actor>["pose"], emo: [[0, "worried"], [q, "scared"], [r, "determined"], [hot + 0.1, "shocked"], [hot + 0.6, "scared"]] as React.ComponentProps<typeof Actor>["emo"], face: 0.3, turn: 0.35, ...LI };
-  return <>
+</> : <Cellar t={t} a={G1} count />;
+const Cellar: React.FC<{ t: number; a: number; count?: boolean }> = ({ t, a, count }) => <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.05 * (t - a)})` }}><g transform={count ? undefined : "translate(0 130)"}><Basement t={t} at={count ? a : -9} /></g>{!count && <rect width={1080} height={134} fill="#2A2450" />}{count && <Price t={t} at={a + 0.1} x={540} y={250} s={1.35} text={money((t - a - 0.1) / 0.85)} />}</svg><AbsoluteFill style={{ boxShadow: "inset 0 0 220px 80px #14123A" }} /></AbsoluteFill>;
+const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.2), h = f("vote", 0.42), r = f("vote", 0.84), hot = r + 0.2, up = t < q + 0.15; // A: you point at it; B: the cellar; then it catches fire and you smile
+  const me = <Actor who="NOAH" t={t} x={145} pose={[[0, { lean: 6, sh: 8, head: 4, R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 150, y: 20, h: 0, s: "grip", z: 1 } }], [q + 0.15, "stand"]]} holdL={up ? <Phone /> : undefined} emo={[[0, "determined"], [q, "smug"], [hot + 0.1, "happy"]]} face={0.3} turn={0.35} {...LI} />;
+  return t >= h && t < r ? <><Cellar t={t} a={h} />{cards(t)}</> : <>
   <Stage cam={cuts(t, b, [[a, C(540, 805, 1.04, 0), C(545, 800, 1.1, 0)], [q, C(555, 800, 1.1, -2), C(550, 795, 1.17, 0)], [r, C(540, 805, 1.04, 0), C(540, 800, 1.1, 0)]], 0.7)}>
-    <Yard t={t}><Actor {...me} />{t < q && <><g transform={`translate(150 ${1275 + Math.sin(t * 3) * 4}) rotate(-3) scale(0.76)`}><Jar /></g><TouchHand {...me} /></>}
-      <Barrel t={t} x={480} boost={t > q && t < r ? 1.3 : 1} /><Over t={t} x={930} mud={1} burn={clamp((t - hot) / 0.7)} emo={[[0, "smug"], [q, "laugh"], [r, "smug"], [hot + 0.2, "laugh"]]} ps={0.72} price={a - 1} text={odd ? "$0 ?" : "$30,000,000 ?"} c={odd ? "#FF5266" : "#3DDC84"} /></Yard>
+    <Yard t={t}>{!up && me}
+      <Barrel t={t} x={480} /><Over t={t} x={930} mud={1} burn={clamp((t - hot) / 0.7)} emo={[[0, "smug"], [q, "laugh"], [r, "smug"], [hot + 0.2, "laugh"]]} ps={0.72} price={up ? undefined : a - 1} />{up && me}</Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
-  <FX.VoteCards t={t} at={s("vote") + 0.05} a={["PAY $9,000", "every dollar you have"]} b={["LET IT BURN", "the real one may be inside"]} />
-  <FX.FollowPill t={t} at={f("vote", 0.6)} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} />
+  {cards(t)}
 </>; };
+// "Show him": the match on your phone, held up in his face
+const Phone: React.FC = () => <g transform="translate(26 -130) rotate(6) scale(1.6)" stroke="#1A1428" strokeWidth={5}><rect x={-74} y={-128} width={148} height={250} rx={20} fill="#2B2F48" /><rect x={-60} y={-112} width={120} height={218} rx={10} fill="#FFFFFF" strokeWidth={4} /><g transform="translate(0 6)"><Cat s={0.27} /></g><rect x={-54} y={-104} width={108} height={42} rx={9} fill="#10A858" strokeWidth={4} /><text y={-71} textAnchor="middle" fontFamily={FX.font} fontWeight={900} fontSize={34} fill="#FFFFFF" stroke="none">$30M</text></g>;
+const cards = (t: number) => <><FX.VoteCards t={t} at={s("vote") + 0.05} a={["SHOW HIM", "what he is burning"]} b={["SAY NOTHING", "empty his basement"]} />
+  <FX.FollowPill t={t} at={f("vote", 0.62)} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} /></>;
 const SHOTS: [string, React.FC<P>][] = [["boots", Boots], ["secret", Secret], ["idea", Idea], ["burn", Burn], ["five", Five], ["why", Why], ["nora", NoraShot], ["price", PriceShot], ["all", All], ["copy", Copy], ["which", Which], ["forget", Forget], ["vote", Vote]];
 const LIST: [number, React.FC<P>][] = SHOTS.map(([id, S]) => [pre(id), S]);
 const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter"][] = [["idea", "whip"], ["five", "whip"], ["price", "ink"], ["vote", "flash"]];

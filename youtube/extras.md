@@ -33,9 +33,12 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | mop1 (misterwhatif) | 16 s: silence after "She's my mom", his laugh dies while the whole room films HIM | goosebumps, rewatch | | | |
 | 12-31 | mop1 (misterwhatif) | 43 s: option B shows him in her uniform and yellow gloves | votes, shares | | | |
 | 12-31 | mop1 (misterwhatif) | 41.5 s: he understands what is on that phone | option A feels good too | | | |
-| 12-31 | paint1 (misterwhatif) | 22 s: the old photo of Grandpa, and the cat really looked like that | laugh and feel at once | | | |
-| 12-31 | paint1 (misterwhatif) | 27 s: the $9,000 is a jar he filled for 3 summers, and he hugs it at the vote | option A hurts | | | |
-| 12-31 | paint1 (misterwhatif) | 45 s: the painting catches fire and the painted cat notices | laugh, rewatch, comments | | | |
+| 12-31 | paint1 (misterwhatif) | 18 s: the old photo of Grandpa, and the cat really looked like that | laugh and feel at once | | | |
+| 12-31 | paint1 (misterwhatif) | 23 s: the $9,000 is a jar he filled for 3 summers | what he would give up is felt | | | |
+| 12-31 | paint1 (misterwhatif) | 42 s: the painting catches fire and the painted cat notices | laugh, rewatch, comments | | | |
+| 12-31 | paint1 (misterwhatif) | 0 s: his muddy boot on the painted cat, title "$30,000,000 DOORMAT" | skip rate under 25% | | | |
+| 12-31 | paint1 (misterwhatif) | 30 s: young Grandma paints the cat that sits for her; 36 s: 12 paintings light up, the price runs to $360,000,000 | the twist understood at once, rewatch | | | |
+| 12-31 | paint1 (misterwhatif) | 38 s: each option is seen while it is said (phone in his face / his basement) | fewer people leave in the last 6 s | | | |
 | 12-31 | blind1 (ghost) | 0.8 s: the camera jumps onto your face, his finger in it | fewer people leave in the first 3 s | | | |
 | 12-31 | blind1 (ghost) | 10.3 s: your tears after "He's poor, babe. That's what they do." | feeling after an insult | | | |
 | 12-31 | blind1 (ghost) | 13.5 s: he waves his hand in front of the blind man; Walt doesn't move | a laugh in the slowest spot, and he looks great later | | | |

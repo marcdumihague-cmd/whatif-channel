@@ -78,13 +78,13 @@ S23 | yes | 42.4 s, 14 lines, a series part.
 <!-- Never "That's real"; real facts name their study, and every fact has a source. No gag more than 2-3 times. (U) -->
 S24 | n/a | No facts claimed.
 <!-- Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. n/a only -->
-S25★ | n/a | Part 1.
+S25★ | n/a | This is Part 1, there is no earlier part to retell.
 <!-- The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. n/a only for Part 1. (U) -->
-S26★ | n/a | Part 1.
+S26★ | n/a | This is Part 1, there is no earlier vote to honour.
 <!-- Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "bo -->
 S27★ | yes | A = mom stops crying but he gets the money; B = revenge but mom keeps believing you're dead. Hugging her shows everyone you're alive, so not both; "neither" leaves him with 40 million.
 <!-- For each option: the next 2-3 parts in one line each. Neither ends the story early. (U) -->
-S28★ | yes | See I09.
+S28★ | yes | A: Mom has to act sad next to him, then he sees her smile. B: night 1 the watch and wet footprints, night 3 he puts up cameras, night 5 somebody else has a key.
 <!-- The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U) -->
 S29 | yes | The choice takes 6.7 s; it carries the cost of A in the sentence, that is why it is slightly longer. Follow for Part 2 on screen.
 <!-- The title's and hook card's promise is paid off. In which second? -->
@@ -243,4 +243,4 @@ Z05 | n/a | Nothing new that isn't in the list.
 Z04 | yes | Looked at again after working on switch1.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added unasked: your photo turns angry on "dead", the 7 moons, I'M HOME on your stolen watch, you in the mirror, you walking in from the light, your tears behind the pillar.
-VERDICT: NOT YET 2026-12-31 14:11 UTC, 5 open
+VERDICT: NOT YET 2026-12-31 14:12 UTC, 1 open

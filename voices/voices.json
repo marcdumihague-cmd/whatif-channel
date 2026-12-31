@@ -88,5 +88,13 @@
  "toby": {
   "text": "Wait, please, please don't tell anybody. I didn't mean to do it. I just forgot, and now everybody is looking for him.",
   "design": "A real nine year old American boy with a small, high, soft child's voice, unbroken, slightly breathless. He is scared and close to tears, pleading quietly. Emotion: afraid, sorry, begging."
+ },
+ "poppy": {
+  "text": "No, wait! I know him! I know his face! He's in the picture next to my bed, and I talk to him every single night.",
+  "design": "A real eight year old American girl with a soft, warm, natural child's voice in a medium-low pitch for a child, clear, not shrill and not squeaky. She is shocked and completely honest. Emotion: amazed, breathless, sincere."
+ },
+ "richard": {
+  "text": "Thank you. Thank you all for coming. You have no idea what this means to me. Now smile, and stay out of my way.",
+  "design": "A handsome, wealthy American man in his late forties with a deep, smooth, resonant low voice, polished like a politician, charming on the surface and ice cold underneath, speaking with authority. Emotion: controlled, commanding, contemptuous."
  }
 }

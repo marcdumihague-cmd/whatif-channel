@@ -78,13 +78,13 @@ S23 | yes | 39.3 s, 14 lines, a series part; nothing missing.
 <!-- Never "That's real"; real facts name their study, and every fact has a source. No gag more than 2-3 times. (U) -->
 S24 | n/a | No facts claimed.
 <!-- Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. n/a only -->
-S25★ | n/a | Part 1.
+S25★ | n/a | This is Part 1, there is no earlier part to retell.
 <!-- The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. n/a only for Part 1. (U) -->
-S26★ | n/a | Part 1.
+S26★ | n/a | This is Part 1, there is no earlier vote to honour.
 <!-- Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "bo -->
 S27★ | yes | A = riches now, mom loses her boy; B = he lives her life and you his, but he gets 30 days to make trouble. Tell tonight or not: not both; "neither" leaves mom on the street.
 <!-- For each option: the next 2-3 parts in one line each. Neither ends the story early. (U) -->
-S28★ | yes | See I09.
+S28★ | yes | A: the parents don't believe you, then the test goes missing. B: day 1 he serves tables, you live with the Sterlings, then you find who paid the nurse.
 <!-- The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U) -->
 S29 | yes | 5 s, Follow for Part 2 on screen.
 <!-- The title's and hook card's promise is paid off. In which second? -->

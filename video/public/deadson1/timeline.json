@@ -1,0 +1,159 @@
+{
+ "duration": 57.59,
+ "estimated": true,
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "s",
+   "who": "POPPY",
+   "text": "Daddy! That's my dead brother!",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.98
+  },
+  {
+   "id": "deny",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "My son is dead! Get him out!",
+   "hit": true,
+   "start": 2.14,
+   "end": 4.82
+  },
+  {
+   "id": "truth",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You're his son. And you're not dead. You're serving the drinks.",
+   "start": 4.98,
+   "end": 9.02
+  },
+  {
+   "id": "left",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "He walked out on your 8th birthday. New city. New wife. New story.",
+   "say": "He walked out on your eighth birthday. New city. New wife. New story.",
+   "start": 9.18,
+   "end": 13.91
+  },
+  {
+   "id": "speech",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "My little boy died in my arms.",
+   "start": 14.07,
+   "end": 16.75
+  },
+  {
+   "id": "money",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "So tonight, 300 strangers give him 2 million dollars. For a children's hospital in your name.",
+   "say": "So tonight, three hundred strangers give him two million dollars. For a children's hospital in your name.",
+   "start": 16.91,
+   "end": 22.67
+  },
+  {
+   "id": "nohosp",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "There is no hospital.",
+   "start": 22.83,
+   "end": 24.47
+  },
+  {
+   "id": "know",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "I know who you are.",
+   "hit": true,
+   "start": 24.63,
+   "end": 26.61
+  },
+  {
+   "id": "mom",
+   "scene": "s",
+   "who": "YOU",
+   "text": "Mom worked 3 jobs! You said you had nothing!",
+   "say": "Mom worked three jobs! You said you had nothing!",
+   "start": 26.77,
+   "end": 30.13
+  },
+  {
+   "id": "worth",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "Alive, you cost me money. Dead, you're worth 2 million.",
+   "say": "Alive, you cost me money. Dead, you're worth two million.",
+   "hit": true,
+   "start": 30.29,
+   "end": 33.99
+  },
+  {
+   "id": "tell",
+   "scene": "s",
+   "who": "YOU",
+   "text": "I'll tell everyone!",
+   "start": 34.15,
+   "end": 35.45
+  },
+  {
+   "id": "believe",
+   "scene": "s",
+   "who": "RICHARD",
+   "text": "Who will they believe? Me? Or the waiter?",
+   "start": 35.61,
+   "end": 38.63
+  },
+  {
+   "id": "rain",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "And you're out in the rain. But somebody followed you.",
+   "start": 38.79,
+   "end": 42.49
+  },
+  {
+   "id": "scar",
+   "scene": "s",
+   "who": "POPPY",
+   "text": "You have the same scar.",
+   "start": 42.65,
+   "end": 44.63
+  },
+  {
+   "id": "night",
+   "scene": "s",
+   "who": "POPPY",
+   "text": "I say good night to you every day.",
+   "start": 44.79,
+   "end": 47.81
+  },
+  {
+   "id": "liar",
+   "scene": "s",
+   "who": "YOU",
+   "text": "He lied to you too.",
+   "start": 47.97,
+   "end": 49.95
+  },
+  {
+   "id": "ghosts",
+   "scene": "s",
+   "who": "POPPY",
+   "text": "Daddy's scared of ghosts.",
+   "hit": true,
+   "start": 50.11,
+   "end": 51.76
+  },
+  {
+   "id": "vote",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Walk on stage right now? Or stay dead, and haunt him? A or B?",
+   "start": 51.92,
+   "end": 56.99
+  }
+ ]
+}
