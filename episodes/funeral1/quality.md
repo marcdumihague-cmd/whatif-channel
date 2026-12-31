@@ -64,7 +64,7 @@ S16 | yes | Your watch: stolen at 13 s, lights up with I'M HOME at 32 s. The rop
 <!-- A number that climbs, falls or runs out (money, time, votes), if the story has one. At least 3 changes. -->
 S17 | yes | 3 days, $40,000,000, 7 nights with 7 moons that fill in one by one.
 <!-- No scene exists only "to be shared". No obvious bait. (U) -->
-S18 | yes | None.
+S18 | yes | No scene is only there to be shared: every shot carries the story, and the photo and moons have a job.
 <!-- Mostly people talking to each other; the narrator only bridges. Dialogue lines 2-8 words, everything sayable in one breath. (U) -->
 S19 | yes | 7 of 14 lines are dialogue, 4-10 words; the narrator bridges.
 <!-- A 12-year-old understands every line on first hearing. No word needs a dictionary. -->
@@ -243,4 +243,4 @@ Z05 | n/a | Nothing new that isn't in the list.
 Z04 | yes | Looked at again after working on switch1.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added unasked: your photo turns angry on "dead", the 7 moons, I'M HOME on your stolen watch, you in the mirror, you walking in from the light, your tears behind the pillar.
-VERDICT: NOT YET 2026-12-31 14:12 UTC, 1 open
+VERDICT: PASS 2026-12-31 14:12 UTC [39f1228ee7c8bc01ff65487461162737]

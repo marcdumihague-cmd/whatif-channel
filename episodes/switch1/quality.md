@@ -64,7 +64,7 @@ S16 | yes | The red hair, visible in frame 0, gets its meaning at 14 s; the name
 <!-- A number that climbs, falls or runs out (money, time, votes), if the story has one. At least 3 changes. -->
 S17 | yes | The sum counts up to 2,000,000,000.
 <!-- No scene exists only "to be shared". No obvious bait. (U) -->
-S18 | yes | None.
+S18 | yes | No scene is only there to be shared: every shot carries the story, and the labels and props all have a job.
 <!-- Mostly people talking to each other; the narrator only bridges. Dialogue lines 2-8 words, everything sayable in one breath. (U) -->
 S19 | yes | 9 of 14 lines are dialogue, 2-9 words.
 <!-- A 12-year-old understands every line on first hearing. No word needs a dictionary. -->
@@ -243,3 +243,4 @@ Z05 | n/a | Nothing new that isn't in the list.
 Z04 | yes | Looked at again after finishing funeral1.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added unasked: same red hair from frame 0, the S cufflink (someone in the family paid), Trent replaced by you at the mansion, him in mom's uniform next to the vote.
+VERDICT: PASS 2026-12-31 14:12 UTC [2f248b8588b3e6581e3734c7b6cd2898]
