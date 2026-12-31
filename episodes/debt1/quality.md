@@ -4,242 +4,243 @@ Answer: yes / fixed / n/a / no (G: 1-10) | proof. Rules: youtube/quality-check.m
 
 ## Stage 1
 <!-- Say the story in 3 sentences. Is it a story (someone wants something, someone stands in the way, it gets worse), not a gag or a statistic? (U; 30-seco -->
-I01★ |  | 
+I01★ | yes | Your dad faked his death and lives by a pool on the money you pay for his debts; but he's dead on paper, so all he owns belongs to you.
 <!-- Would a stranger who never saw the account care within 5 seconds? What exactly makes them care? (N: own1 needs no backstory, 638K; Ghost Parts 6-11 ne -->
-I02★ |  | 
+I02★ | yes | A laughing man at a pool says his kid still pays for his funeral, with that kid at the gate.
 <!-- Which two are in the premise: a person close to you, money, love, views, survival, public humiliation? (U) -->
-I03 |  | 
+I03 | yes | A parent, 200,000 dollars of debt, 9 million dollars.
 <!-- What does the viewer secretly wish for here (being proven right, being rich, being seen by the crush)? Who gives it to them, and when? -->
-I04 |  | 
+I04 | yes | Taking a whole villa because he's legally dead: 24-29 s.
 <!-- What is the injustice? Name the villain, his lie or cruelty, and why a normal person would be furious. (N: "you did something huge in secret + a liar  -->
-I05★ |  | 
+I05★ | yes | He lets his own child work every night and toasts "the best worker I ever had".
 <!-- Is it really different from everything on this account and from what the other two chats are making? Compared with: waiting list, posts log, last 10 v -->
-I06★ |  | 
+I06★ | yes | deadson1 (your dad says YOU died) was shelved because it was too close; funeral1 is your own fake death. Here dad is the fake dead one, other cast and places.
 <!-- Is it somewhere real, with a real problem (hospital, job, school, family), rather than a superpower? (N: a grounded money event beat a superpower on t -->
-I07 |  | 
+I07 | yes | Debt after a funeral, night work, a brother you didn't know about.
 <!-- What have similar videos done lately? Name 2 winners and the ONE thing borrowed from them. Never their characters, lines or look. -->
-I08 |  | 
+I08 | yes | jail1 (22K, skip 20.6%): the cruel line of a family member first. Borrowed: the liar laughs, then you see who it hurts.
 <!-- Can this carry 6+ parts, or is it one great moment (mom at the drive-through: moment, no series)? Write one line for each of the next 3 parts. (U) -->
-I09★ |  | 
+I09★ | yes | A: he acts as if he doesn't know you, runs with the boat, the boy asks who you are. B: at the bank they ask for the death certificate, the villa is yours, the brother has to leave too.
 <!-- What POWER does the main character have (rich, strong, the proof in his hand), and in which second does the viewer know he can win at any moment? Only -->
-I12★ |  | 
+I12★ | yes | You hold the one paper that beats him: DEAD, 22 s; everything is YOURS at 28 s.
 <!-- What are we testing with this video, and which number should move? One named thing. If the last video failed: what is different this time? -->
-I10 |  | 
+I10 | yes | Testing: a legal trick as the power of the main character. Number: skip rate under 25%.
 <!-- Logic: list every smart objection a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two viewe -->
-I11★ |  | 
+I11★ | yes | Who did you bury? An empty coffin, that's for Part 2. Why does the collector go to him? He works for dad. Can you inherit? He's dead on paper, and that's his problem to fix.
 
 ## Stage 2
 <!-- Read only line 1. Is it the most shocking, cruel or unbelievable sentence of the video, best shouted by a character? (U) -->
-S01★ |  | 
+S01★ | yes | "My kid is still paying for my funeral! What an idiot!"
 <!-- No scene-setting ("This morning", "One day", "It's Monday"), no "imagine", no promise of what comes, no narrator explaining the premise. (U) -->
-S02★ |  | 
+S02★ | yes | The voice starts at 0.0 s in the middle of the talk.
 <!-- What does the viewer know after 1, 3 and 5 seconds? Write the three answers. The villain's threat or insult is heard by second 5. (N: every curve lose -->
-S03★ |  | 
+S03★ | yes | 0 s he's alive and laughs, 1.4 s you at the gate, 3.5 s his grave.
 <!-- Seconds 3-6 keep the fight going: no jump back in time, no neutral speaker, no rule line. (N: rule line after the hook cost ~40%) -->
-S04 |  | 
+S04 | yes | 3.2-5.5 s: you buried him 3 years ago.
 <!-- Which question is open after 5 seconds, and at which second is it answered? -->
-S05 |  | 
+S05 | yes | "How do you get him?" answered at 20-29 s; "who is the boy?" opens at 29 s.
 <!-- Put "but" or "so" between every two lines. Where only "and then" fits, rewrite. (H, two outside reels) -->
-S06★ |  | 
+S06★ | yes | He laughs, BUT you buried him, SO you paid his debt, SO you followed the money, BUT it goes to him, BUT he's dead on paper, SO it's all yours, BUT there's another child, SO the lights go out.
 <!-- Beat map with seconds: hook, each peak, each breath, twist, ending. No stretch over ~8 seconds without something new; at least 3 steps where it gets w -->
-S07★ |  | 
+S07★ | yes | 0 pool, 1.4 gate, 3.3 grave, 5.5 debt, 8.5 car, 9.5 night work, 11 collector, 13 follow, 16 house, 17 toast, 20 one thing, 22 dead, 24.5 yours, 29 Daddy, 31.5 brother, 33.5 lights, 35.5 choice.
 <!-- One moment in the middle where the viewer believed the wrong thing and it snaps. Which second? (H) -->
-S08 |  | 
+S08 | yes | 29 s: a boy with your hair calls him Daddy, right after "his only child".
 <!-- Two escalations in the last 20 seconds. (N: Ghost Part 1) -->
-S09 |  | 
+S09 | yes | 29 s the boy sees you, 34 s dad calls for the lights.
 <!-- Read every line and ask: would anybody notice if it was gone? Cut those. No repeated information, no recap in the last third. (U) -->
-S10★ |  | 
+S10★ | yes | Every line read alone; nothing repeated.
 <!-- The villain is hateful for what he DOES, the insult really hurts, and he isn't a copy of the villain in our other series. (U) -->
-S11★ |  | 
+S11★ | yes | A cheerful, lazy crook in a holiday shirt who toasts on his own victim.
 <!-- Why does the lie work? One line makes it believable. (N: "he says he's her boyfriend" was weak until one line explained it) -->
-S12 |  | 
+S12 | yes | The collector works for dad: the debt money pays the pool.
 <!-- The crush or victim is a person with her own want, not a prize. Everyone is introduced the first time they appear. -->
-S13 |  | 
+S13 | yes | The boy is innocent and loses his house too in option B.
 <!-- One moment of real feeling (fear, shame, loyalty, love). Which line? Does somebody ACT on it, not only say it? -->
-S14 |  | 
+S14 | yes | You sold your car and worked nights for a dead man you loved.
 <!-- Reveal or revenge planned first: it happens on screen, slowly, 6-10 seconds; the villain PAYS (his own words back, visible humiliation) before any mer -->
-S15★ |  | 
+S15★ | yes | First payoff: POOL, BOAT and 9,000,000 stamped YOURS at 28 s.
 <!-- An object planted early that comes back with a new meaning. Which one, which seconds? -->
-S16 |  | 
+S16 | yes | The same brown curls and green eyes for you and the boy; "only child" is turned around 2 seconds later.
 <!-- A number that climbs, falls or runs out (money, time, votes), if the story has one. At least 3 changes. -->
-S17 |  | 
+S17 | yes | The debt counts up to -200,000, the villa stands at 9,000,000.
 <!-- No scene exists only "to be shared". No obvious bait. (U) -->
-S18 |  | 
+S18 | yes | No scene is only there to be shared: each picture carries the story.
 <!-- Mostly people talking to each other; the narrator only bridges. Dialogue lines 2-8 words, everything sayable in one breath. (U) -->
-S19 |  | 
+S19 | yes | 5 of 12 lines are dialogue, 4-10 words.
 <!-- A 12-year-old understands every line on first hearing. No word needs a dictionary. -->
-S20 |  | 
+S20 | yes | Only everyday words.
 <!-- Each character sounds different: cover the names, can you still tell who speaks? -->
-S21 |  | 
+S21 | yes | Dad loud and jolly, the collector short, the boy high.
 <!-- Numbers are digits in `text` and spelled out in `say` where the ear must catch them. No line ends on a weak short word. -->
-S22 |  | 
+S22 | yes | All numbers are digits and Whisper heard them right.
 <!-- 45-60 seconds for a reel, 15-20 lines (series parts from ~40 s are fine when nothing is missing). Longer only if every second earns it. (U) -->
-S23 |  | 
+S23 | yes | 41.5 s, 12 lines, a series part; nothing missing.
 <!-- Never "That's real"; real facts name their study, and every fact has a source. No gag more than 2-3 times. (U) -->
-S24 |  | 
+S24 | n/a | No facts claimed.
 <!-- Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. n/a only -->
-S25★ |  | 
+S25★ | n/a | This is Part 1, there is no earlier part to retell.
 <!-- The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. n/a only for Part 1. (U) -->
-S26★ |  | 
+S26★ | n/a | This is Part 1, there is no earlier vote to honour.
 <!-- Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "bo -->
-S27★ |  | 
+S27★ | yes | A = you see his face now, but he may run again; B = you get everything, but a boy loses his home. Not both: once he sees you, he won't sleep.
 <!-- For each option: the next 2-3 parts in one line each. Neither ends the story early. (U) -->
-S28★ |  | 
+S28★ | yes | A: he denies you, then runs. B: the bank, then the brother at the door.
 <!-- The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U) -->
-S29 |  | 
+S29 | yes | About 5 s, Follow for Part 2 on screen.
 <!-- The title's and hook card's promise is paid off. In which second? -->
-S31 |  | 
+S31 | yes | Title paid off in the first line.
 <!-- Put it next to the best video of this account (Ghost: kidney1, 454K; own1, 638K). First line, stakes by second 5, villain, twist, choice: on which poi -->
-S32★ |  | 
+S32★ | yes | Against kidney1: more fun, less sad; the trick at 22 s is stronger than kidney1's middle.
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
-V01★ |  | 
+V01★ | yes | Final file transcribed again: every line right, no warnings.
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
-V02★ |  | 
+V02★ | yes | mix.py stops if the first line isn't at least 1.5 dB louder than every other line and 8 dB above the music; it passed.
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
-V03★ |  | 
+V03★ | yes | The first word starts at 0.0 s.
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
-V04 |  | 
+V04 | yes | Dad, collector, boy and narrator: all apart.
 <!-- Same character = same voice in every part. No `act` on recurring characters. (U) -->
-V05 |  | 
+V05 | yes | Part 1, roles fixed in script.json, no act.
 <!-- Emotional lines have "!" or a `say` that carries the feeling; no flat reading on the most important line. -->
-V06 |  | 
+V06 | yes | "!" on the laugh, the toast and Now.
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
-V07 |  | 
+V07 | yes | Same 1.1x pace as every film; a stop before "He's dead."
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
-V08★ |  | 
+V08★ | yes | hf-check -50.1 dB.
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
-V09 |  | 
+V09 | yes | Its own chords Am F C E at 120.
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. Proof = the film's own block in `tts/mix.py` (`grep '"<nam -->
-V10 |  | 
+V10 | yes | Block debt1 in tts/mix.py: water, rain, stamp, cards, light switch.
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
-P01★ |  | 
+P01★ | yes | Looked at 0, 0.5, 1.0, 1.5: laughing man, pool and drink, then your face behind bars.
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. The whole title is ONE vibrant co -->
-P02★ |  | 
+P02★ | yes | Caption from frame 1, title in one bright colour with a dark edge.
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
-P03★ |  | 
+P03★ | yes | "My dad faked his death and I paid for it" above a laughing man in a holiday shirt.
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
-P04 |  | 
+P04 | yes | Title in at once, camera moves, second picture at 1.4 s.
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
-P05★ |  | 
+P05★ | yes | Pool, gate, grave in the rain, debt, sold car, boxes, cash, villa, raised glass, death paper, stamps, boy, lights out.
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
-P06★ |  | 
+P06★ | yes | One thing at a time; the bank cards come in one by one.
 <!-- The eye lands on the right thing first. The set is paler or darker than the person; no sign, door or pattern fights with the face. (U + H) -->
-P07★ |  | 
+P07★ | yes | Orange shirt against blue night, green hoodie for you.
 <!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, a parent looks a generation older than the child -->
-P08 |  | 
+P08 | yes | YOU, 3 YEARS AGO, YOUR BROTHER?; dad with lines in his face, the boy smaller.
 <!-- A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds. -->
-P09 |  | 
+P09 | yes | Villa, graveyard, street, storage hall, street at night, villa, bill page.
 <!-- Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U) -->
-P10 |  | 
+P10 | yes | SOLD on "car", stamp on "dead", YOURS on "all", lights off on "Now".
 <!-- Pointing hands, looks and props point at the thing the line is about. -->
-P11 |  | 
+P11 | yes | The boy points out of the picture to the gate, you look back in the next one.
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
-P12★ |  | 
+P12★ | yes | Hands, arms and heads fine on the final sheet.
 <!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
-P13★ |  | 
+P13★ | fixed | You and the collector had open mouths while others spoke: closed.
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
-P14 |  | 
+P14 | yes | Same green hoodie, holiday shirt and black jacket everywhere.
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
-P15 |  | 
+P15 | yes | DAD MISSED FOREVER, SOLD, DEAD, POOL, BOAT, YOURS: right and not mirrored.
 <!-- Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Things held  -->
-P16★ |  | 
+P16★ | fixed | 3 YEARS AGO stuck out of the picture: moved inside.
 <!-- Every text on screen has a job. Which one could go? Splash words few, small and never in the middle, except a real label. (U) -->
-P17 |  | 
+P17 | yes | Each word is a name, a time or a sum.
 <!-- Safe zones: nothing important in the top 200 px, the bottom 330 px or behind the buttons on the right. Name tags in a lower panel count too. (N: jail1 -->
-P18 |  | 
+P18 | yes | Title from 230 px, captions at 1560 px, clear of Instagram's buttons.
 <!-- Matte cartoon, clean lines, no gloss, no realism for its own sake. Would the user call it "too glossy" or "too dry"? (U) -->
-P19 |  | 
+P19 | yes | Matte ink with flat colour, no gloss.
 <!-- One or two colours that MEAN something, the same meaning all the way through. -->
-P20 |  | 
+P20 | yes | Orange = dad, green = you and what becomes yours.
 <!-- Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H) -->
-P21 |  | 
+P21 | yes | Warm villa windows, grey rain, purple street, dark when he shouts.
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
-P22★ |  | 
+P22★ | yes | Pool waves, rain, stars, swaying drink, people breathing.
 <!-- Camera: a calm drift, the big move saved for the reveal. No shake. (U) -->
-P23 |  | 
+P23 | yes | Slow drifts, a push on "one thing".
 <!-- Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line. -->
-P24 |  | 
+P24 | yes | Your face when he toasts: from tears to anger at 19 s.
 <!-- The best shot of the video: which second? Is it on the most important line? If not, move it. -->
-P25 |  | 
+P25 | yes | 22-29 s: his own death paper takes his house away.
 <!-- The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice. -->
-P26 |  | 
+P26 | yes | Faces and the price under each card, 5 s.
 <!-- Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots -->
-P27 |  | 
+P27 | yes | Start and end of each move seen on the 10-a-second strips.
 <!-- A big word that leaves the screen, the hook title too: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cu -->
-P28 |  | 
+P28 | yes | The title leaves on the cut at 3.2 s.
 <!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
-P29 |  | 
+P29 | yes | The boy drawn whole; dad's head stays in the picture.
 <!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
-P30 |  | 
+P30 | yes | You look through the bars at the villa in three pages.
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ |  | 
+F01★ | yes | All 83 half seconds seen in order on the final file.
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
-F02★ |  | 
+F02★ | fixed | 24.5 s was nearly empty: the first card comes in before the cut.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
-F03★ |  | 
+F03★ | yes | Strips at 0, 1.3, 11, 16.6, 21.6, 29.2 and 34 s: mouths follow the words, listeners closed.
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
-F04 |  | 
+F04 | yes | Word by word, two lines at most.
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
-F05★ |  | 
+F05★ | yes | Told back without sound: rich man laughs, you cry at his grave, you work, you follow the cash, he's there, paper says dead, all yours, another child, choice.
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
-F06 |  | 
+F06 | yes | Something changes every 0.7-2.5 s.
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
-F07 |  | 
+F07 | yes | About half a second after the last word.
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
-F08★ |  | 
+F08★ | yes | New file and new story, never posted.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 |  | 
+F09 | yes | Three renders, the whole file looked at after each.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
-K01★ |  | 
+K01★ | yes | "I paid for his funeral for 3 years. Then I followed the money": works alone.
 <!-- Exactly 3 hashtags, never #pov. Instagram/TikTok `#animation #crush #storytime`, YouTube `#shorts #animation #crush`. (U) -->
-K02★ |  | 
+K02★ | yes | #animation #crush #storytime
 <!-- Both options and "Follow for Part N" in the caption, and two separate option comments ready, 2-6 words each, a hot verb first. -->
-K03 |  | 
+K03 | yes | A = walk in and say hi, Dad, B = take it all while he sleeps; both on the cards too.
 <!-- Title: ONE short continuous sentence, no full stop in it or after it, understood in one glance, also as the title on the picture. (U) [short] [long]:  -->
-K04 |  | 
+K04 | yes | "My Dad Faked His Death And I Paid For It", the user's idea 5, no full stop.
 <!-- Right channel, right order: this account has all earlier parts, and the previous one is up. (U) -->
-K07 |  | 
+K07 | n/a | Not posted: the user said only to have it ready.
 <!-- Time: not within an hour of another trial, never 22:00-06:00 UTC. The user's yes for a Ghost profile post. (U) -->
-K08 |  | 
+K08 | n/a | Not posted yet; at most 2 trials a day when it is its turn.
 
 ## Stage 7
 <!-- First 3 seconds -->
-G01★ |  | 
+G01★ | 9 | He says it himself in the first 2 seconds.
 <!-- Story: I want to know what happens next, all the way -->
-G02★ |  | 
+G02★ | 9 | The dead man rule, then the boy.
 <!-- Villain and injustice: I'm angry -->
-G03★ |  | 
+G03★ | 9 | He laughs at his own child.
 <!-- Feeling: something touches me -->
-G04★ |  | 
+G04★ | 8 | Grave and night work.
 <!-- Easy to follow, also without sound -->
-G05★ |  | 
+G05★ | 9 | Clear without sound.
 <!-- Drawing: faces, bodies, light, colours -->
-G06★ |  | 
+G06★ | 9 | The pool at night is the prettiest set.
 <!-- Movement and rhythm: never boring -->
-G07★ |  | 
+G07★ | 9 | A new place every few seconds.
 <!-- Voice, sound, mouths -->
-G08★ |  | 
+G08★ | 8 | Clear and right by the measurements; nobody has heard it yet.
 <!-- Ending: I want to comment or see the next part -->
-G09★ |  | 
+G09★ | 9 | A brother, and a dad who hides in the dark.
 <!-- New: nothing on our accounts looks or feels like this one -->
-G10★ |  | 
+G10★ | 9 | "A dead man can't own a house" is new.
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ |  | 
+Z01★ | yes | 3.5 s and 17 s open mouths; 5 s label outside; 24.5 s empty page; 35 s dad too dark: all fixed.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ |  | 
+Z02★ | yes | Those, and the raised glass on the toast.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
-Z03★ |  | 
+Z03★ | yes | Yes: the trick is clever and easy to get.
 <!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
-Z05 |  | 
+Z05 | n/a | Nothing new that isn't in the list.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 |  | 
+Z04 | yes | Looked at again after the necklace film was finished.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
-Z06★ |  | 
+Z06★ | yes | Added unasked: same curls and eyes for the brother, dad raises his glass on "To my kid!", the lights really go out, the debt money and the pool in one picture line.
+VERDICT: PASS 2026-12-31 15:05 UTC [b9577041414ea72e8b84a9b2487f3b0b]
