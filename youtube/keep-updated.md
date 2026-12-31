@@ -13,7 +13,7 @@ things to change, so that nothing is stuck on old information. I don't want some
 |---|---|---|
 | **The user says a rule or a wish** | `CLAUDE.md` (short, with the date), `quality-check.md` (as a question, marked U), `lessons.md` | the guide it belongs to in B; replace the old rule everywhere (C); if it's for everybody, a message to the other chats |
 | **We studied a video the user sent** | a study in `research/` + its line in `research/README.md`, `reverse-engineering.md` (better questions), `quality-check.md` (as H) | `hq-animation.md` (picture), `viral-notes.md` or `playbook.md` (script), `lessons.md`; one try-out |
-| **A video of ours has 24 h numbers** | the stats log of the channel, `quality-check.md` (H becomes N, or goes), `lessons.md` only if it's new | `playbook.md` numbers, `part1-waiting-list.md` (cross out or continue), the series file (vote) |
+| **A video of ours has 24 h numbers** | the stats log of the channel, its lines in `extras.md`, `quality-check.md` (H becomes N, or goes), `lessons.md` only if it's new | `playbook.md` numbers, `part1-waiting-list.md` (cross out or continue), the series file (vote) |
 | **A mistake got through** | `quality-check.md` (the question that would have caught it), `lessons.md` | make `scripts/quality-check.py` measure it if a machine can; "Mistakes to skip" in `hq-animation.md` |
 | **A new drawing style, set, effect or script** | `hq-animation.md` | `motion.md`, `whatif-episode` skill |
 | **Vote options worked or failed** | `quality-check.md` S26-S28, the series file | `playbook.md` B, `lessons.md` |
@@ -28,6 +28,7 @@ things to change, so that nothing is stuck on old information. I don't want some
 |---|---|---|---|
 | `youtube/quality-check.md` | the checklist every video must pass | whenever a studied video, a result or a mistake teaches something USEFUL and new; nothing useful = no change | all |
 | `youtube/reverse-engineering.md` | how to take a video apart, per kind of video | after every study | all |
+| `youtube/extras.md` | every extra we added to a video, how it did, and ideas on the shelf | every improvement round; numbers at 24 h | all |
 | `youtube/playbook.md` | what works, with the numbers behind it | a number confirms or breaks something | all |
 | `youtube/lessons.md` | diary of every do and don't | the same day | all |
 | `youtube/hq-animation.md` | how to draw and animate, mistakes to skip | every film made in these styles, every picture tip | all |
@@ -68,6 +69,7 @@ things to change, so that nothing is stuck on old information. I don't want some
 
 | Date | Old (don't use any more) | Now |
 |---|---|---|
+| 2026-12-31 | Z06: "3 ideas, at least one made" (counted for one hour) | no number at all: improve until a fresh look finds nothing better |
 | 2026-12-31 | passed the check = finished; two rounds of fixes at most | a PASS is the minimum: "Is there a way I can improve it?" after every task (videos: just do it; other tasks: ask the user first); rounds go on while they make it better |
 | 2026-12-30 | a still every 2.5-4 s, or every second, is enough | every half second of the finished file, all of it |
 | 2026-12-30 | playbook = the checklist | `quality-check.md` = the checklist, the playbook holds the reasons |

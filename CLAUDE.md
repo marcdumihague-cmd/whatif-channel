@@ -18,7 +18,8 @@ each answered with proof, in `episodes/<name>/quality.md` (`scripts/quality-chec
 Not good enough = improve it if the idea holds up, drop it if it isn't worth the tokens; the chat decides (user, 2026-12-30; how: `youtube/quality-check.md`).
 **"IS THERE A WAY I CAN IMPROVE IT?" (user rule, 2026-12-31, every chat, after EVERY task):** "I don't want you doing enough. I want you doing the best possible." Passing the rules is the minimum, never the goal; "good enough"
 is not a reason to stop. Every task ends with this question, and the answer is nearly always yes: look for the extra that nobody asked for and that makes it better and different.
-- **Videos: improve them right away, without asking.** It is question Z06 of the quality check and no video is posted without it. It may take longer; a stock of finished videos keeps the posting steady.
+- **Videos: improve them right away, without asking.** It is question Z06 of the quality check and no video is posted without it. **No minimum and no maximum (user, same day): "If you have to do 10 new ideas, then do 10. If you have 1 or 2 or 0, then 1 or 2 or 0. I want to go overboard."** Keep asking until a
+  fresh look finds nothing better. Never turn this into a number: a quota is just a new "enough". What was added and how it did: `youtube/extras.md`. It may take longer; a stock of finished videos keeps the posting steady.
 - **Every other task** (documents, scripts, tools, plans, profiles, replies, schedules): finish what was asked, then name the best improvement in one or two lines and ASK the user before doing it. Routine jobs that send no message keep
   their ideas for the next message; never write to the user only for that.
 **KEEP EVERYTHING UP TO DATE (user rule, 2026-12-30):** `youtube/keep-updated.md` lists every document that has to change when we learn something, and which one for which kind of news. Go through it after every
