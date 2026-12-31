@@ -68,7 +68,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **S08** One moment in the middle where the viewer believed the wrong thing and it snaps. Which second? (H)
 - **S09** Two escalations in the last 20 seconds. (N: Ghost Part 1)
 - **S10 ★** Read every line and ask: would anybody notice if it was gone? Cut those. No repeated information, no recap in the last third. (U)
-- **S11 ★** The villain is hateful for what he DOES, the insult really hurts, and he isn't a copy of the villain in our other series. (U)
+- **S11 ★** The villain is hateful for what he DOES, the insult really hurts, and he isn't a copy of the villain in our other series. (U) **Put his drawing next to the villains of all 3 channels: other head, body AND clothes, not the same man in other colours (user, mask1).**
 - **S12** Why does the lie work? One line makes it believable. (N: "he says he's her boyfriend" was weak until one line explained it)
 - **S13** The crush or victim is a person with her own want, not a prize. Everyone is introduced the first time they appear.
 - **S14** One moment of real feeling (fear, shame, loyalty, love). Which line? Does somebody ACT on it, not only say it?
