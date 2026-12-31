@@ -1,0 +1,112 @@
+{
+ "title": "I Walked Into My Own Funeral (Part 1)",
+ "series": "funeral",
+ "part": 1,
+ "pace": {
+  "gap": 0.2,
+  "scene_gap": 0.32,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "RYDER": "theo",
+  "MOM": "mom",
+  "LAWYER": "woman2"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "arms",
+   "scene": "church",
+   "who": "RYDER",
+   "text": "He died in my arms!",
+   "hit": true
+  },
+  {
+   "id": "yours",
+   "scene": "church",
+   "who": "NARRATOR",
+   "text": "That's your funeral. And you're standing right behind him.",
+   "hit": true
+  },
+  {
+   "id": "hand",
+   "scene": "church",
+   "who": "RYDER",
+   "text": "I held his hand until the very end!"
+  },
+  {
+   "id": "knife",
+   "scene": "mountain",
+   "who": "NARRATOR",
+   "text": "He held a knife. And he cut your rope.",
+   "hit": true
+  },
+  {
+   "id": "snow",
+   "scene": "mountain",
+   "who": "NARRATOR",
+   "text": "The snow caught you. It took you 3 days to get home.",
+   "say": "The snow caught you. It took you three days to get home."
+  },
+  {
+   "id": "watch",
+   "scene": "church",
+   "who": "NARRATOR",
+   "text": "Now he's wearing your watch, and hugging your mom."
+  },
+  {
+   "id": "son",
+   "scene": "church",
+   "who": "RYDER",
+   "text": "Don't cry. I'm your son now."
+  },
+  {
+   "id": "will",
+   "scene": "will",
+   "who": "LAWYER",
+   "text": "His company, worth 40 million dollars, goes to his best friend.",
+   "say": "His company, worth forty million dollars, goes to his best friend."
+  },
+  {
+   "id": "dead",
+   "scene": "church",
+   "who": "RYDER",
+   "text": "You were always worth more dead.",
+   "hit": true
+  },
+  {
+   "id": "cond",
+   "scene": "will",
+   "who": "LAWYER",
+   "text": "On one condition. You live in his house, alone, for 7 nights.",
+   "say": "On one condition. You live in his house, alone, for seven nights."
+  },
+  {
+   "id": "wrote",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "He doesn't know that you wrote that last night."
+  },
+  {
+   "id": "with",
+   "scene": "house",
+   "who": "NARRATOR",
+   "text": "Or that he won't be alone in there.",
+   "hit": true
+  },
+  {
+   "id": "hug",
+   "scene": "church",
+   "who": "MOM",
+   "text": "I just want to hug him one more time."
+  },
+  {
+   "id": "vote",
+   "scene": "church",
+   "who": "NARRATOR",
+   "text": "Hug her now, and lose your only chance to prove it? Or stay dead, and haunt him for 7 nights? A or B?",
+   "say": "Hug her now, and lose your only chance to prove it? Or stay dead, and haunt him for seven nights? A or B?"
+  }
+ ]
+}
