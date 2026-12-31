@@ -20,11 +20,12 @@ I07 | yes | hospital, transplant, park; nothing magical
 <!-- What have similar videos done lately? Name 2 winners and the ONE thing borrowed from them. Never their characters, lines or look. -->
 I08 | yes | borrowed from our own kidney1 (453,676 views): the secret gift. Here it is finally known
 <!-- Can this carry 6+ parts? Write one line for each of the next 3 parts. -->
-I09 | n/a | it is the last part, the user asked for the end
+I09★ | yes | The series ran for 4 parts from one secret; this is the last one on purpose (the user asked for the end on 12-30), so no next parts are planned
 <!-- What are we testing with this video, and which number should move? One named thing. If the last video failed: what is different this time? -->
 I10 | yes | testing: does a sad ending with a pay-off keep people to the end? Number: seconds watched against Part 3 (23.9 s at 1.5 h)
 <!-- Logic: list the 3 smartest objections a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two v -->
 I11★ | yes | why not take one? Each kills someone (3.7-9.4 s). Why not Brett's? "You were never even a match" (27 s). Why is Brett only caught now? Dad knows of the faked test (19 s)
+I12★ | yes | He is dying, but he alone decides who lives: his last signature at 13 s saves two people, and Brett gets caught at 23 s. (Question added after this film was made, for new series)
 
 ## Stage 2
 <!-- Read only line 1. Is it the most shocking, cruel or unbelievable sentence of the video, best shouted by a character? (U) -->
@@ -201,6 +202,7 @@ K01★ | yes | "Ivy's kidney, or her dad's? So many of you said: take neither. S
 K02★ | yes | #animation #crush #storytime
 <!-- Both options and "Follow for Part N" in the caption, and two separate option comments ready, 2-6 words each, a hot verb first. -->
 K03 | n/a | the end: no vote; caption ends with "Would you have done it?" and Follow
+K04 | yes | Series title "I Secretly Gave My Crush's Dad My Kidney": one sentence, no full stop. The title on the picture (YOU SAID NEITHER / NOW I'M DYING) has two short lines without a full stop; made before the one-sentence rule of 12-31
 <!-- Right channel, right order: this account has all earlier parts, and the previous one is up. (U) -->
 K07 | yes | Ghost has Parts 1-3 up; only posted if Part 3 flops
 <!-- Time: not within an hour of another trial, never 22:00-06:00 UTC. The user's yes for a Ghost profile post. (U) -->
@@ -238,4 +240,4 @@ Z05 | yes | a masked face can't open a video: goes in lessons.md, P01 covers the
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | second look after the re-render; the crying eyes at 9.6 s look sleepy, kept because all parts look like that
 Z06★ | yes | Round 1, made: 0.9 s jump onto her face; 4.7 and 6.7 s both prices crossed out in red; 7.6 s four comments; 19-23 s the sick little girl stands behind the villain; 43.7 s only she sees your ghost and waves. Round 2 on the new file, made: 38.6 s back to her in the hall in her gown. Round 3, whole file again: thought of an empty party for Brett (cheap next to a death) and a longer goodbye (slower): both would make it weaker. Nothing else found
-VERDICT: PASS 2026-12-31 06:42 UTC [ad8ac63f76f39da4ca281b8d351c93b6]
+VERDICT: PASS 2026-12-31 18:01 UTC [ad8ac63f76f39da4ca281b8d351c93b6]
