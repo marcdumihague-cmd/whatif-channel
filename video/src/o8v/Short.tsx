@@ -165,7 +165,7 @@ const CarShot: React.FC<ShotProps> = ({ t, t0, t1 }) => (
 const Dinner: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const w = A("Um. Your card"), b = A("The bank froze"), e = A("You own 2.4"), p = A("She pays.");
   return (
-    <Shot t={t} t1={t1} segs={[[t0, C(960, 600, 1.42), C(960, 595, 1.5)], [w, C(960, 560, 1.48), C(960, 550, 1.56)], [b, C(800, 560, 1.9), C(800, 545, 2.15)], [e, C(1125, 560, 1.9), C(1120, 545, 2.1)], [at("You own 2.4", 0.5), C(800, 555, 1.95), C(800, 540, 2.15)], [p, C(960, 600, 1.42), C(960, 590, 1.5)], [at("She pays.", 0.46), C(1078, 560, 1.8), C(1078, 545, 1.95)]]} over={<>
+    <Shot t={t} t1={t1} segs={[[t0, C(960, 600, 1.42), C(960, 595, 1.5)], [w, C(960, 560, 1.48), C(960, 550, 1.56)], [b, C(800, 560, 1.9), C(800, 545, 2.15)], [e, C(1125, 560, 1.9), C(1120, 545, 2.1)], [at("You own 2.4", 0.5), C(800, 555, 1.95), C(800, 540, 2.15)], [p, C(960, 600, 1.42), C(960, 590, 1.5)], [at("She pays.", 0.46), C(955, 570, 1.58), C(955, 555, 1.7)]]} over={<>
       <Label t={t} at={t0 + 0.2} until={w} y={330} text="FIRST REAL DATE" bg="#F7A8C8" />
       <Card t={t} at={at("Um. Your card", 0.5)} until={e} top={1200} bg="#1B1E2B" bd={RED}><div style={{ fontSize: 44, color: "#9FD3F0" }}>YOUR CARD</div><div style={{ fontSize: 124, lineHeight: 1, color: RED }}>{t > b + 0.3 ? "FROZEN" : "DECLINED"}</div></Card>
       <Card t={t} at={at("You own 2.4", 0.5)} until={p} top={1190} bg="#FBF4E2"><div style={{ fontSize: 42, color: "#8A6A4C" }}>HER DAD · DAY 1</div><div style={{ fontSize: 64, lineHeight: 1.1 }}>"Kid, you can't even afford her dinner."</div></Card>

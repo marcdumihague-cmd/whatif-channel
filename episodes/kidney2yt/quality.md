@@ -218,7 +218,7 @@ G09★ | 9 | two bad choices, each shown with its cost
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 8 | new people understand it without Part 1
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ | fixed | 1) 26-29 s three seconds of heart monitor: now the whole city is crossed out. 2) 35-41 s one still page: now each choice shows its cost. 3) 0-2 s the title stood on the hospital sign and fell over your face
+Z01★ | fixed | 1) 26-29 s three seconds of heart monitor: now the whole city is crossed out. 2) 35-41 s one still page: now each choice shows its cost. 3) 0-2 s the title stood on the hospital sign and fell over your face New round 12-31, from big pictures: the words lay over the mouths of dad and Brett at 3 s and 8 s (now a bigger lower picture with the faces above the words); a half hidden hospital sign taken out.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | seven new pictures and a title you can read
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
@@ -230,60 +230,69 @@ Z04 | yes | made 12-29, looked at with fresh eyes today
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Round 1, made: readable title without the sign; your kidney beating in her dad; the truck drives away; Ivy and her dad seen from the ground, then black; the city crossed out until one haircut is left; 500,000 dollars and the truck at "is mine". Round 2 on the new file, made: at the choice the monitor stops for A, Ivy smiles at Brett for B, the other card fades. Round 3, whole file again: more faces in the crowd would only slow it down. Nothing else found
 
-LOOKED AT [62a36557e7715aa036f3bb8218d78ad4]
+S33★ | yes | Compared on 12-31; this part was already on Instagram (98,000 views). 1) Brett is thrown out and all is well: no reason for Part 3. 2) you wake up with a new kidney: no choice. 3) chosen: the only match is the liar. Feeling at the last picture: "both choices hurt"
+S34★ | yes | Brett decides the ending and is in the film since second 3; the money and the truck come at 18 s; only the nurse is new and she only brings the news
+S35★ | yes | Part 2 of 4, not the last part. You and Ivy have your moment at 13-15 s and 20 s
+P31★ | yes | Scar on the side of the belly 9 s, bandage on the same spot 5 s, kidney on dad's belly 1 s, letter B on the chest 8 s, tears on the cheeks 40 s
+P32★ | yes | 41 s: your crying face large on the pillow, both choices above it, words under your chin. The feeling fits the choice
+F10★ | yes | Three rounds of 7 big pages; the words over the mouths at 3 s and 8 s were found that way
+G11★ | 8 | Weakest: 20-21 s, the cheer is short and stiff. The city crossed out until one haircut is left (26-29 s) is what makes you stay
+Z07★ | fixed | "The text is on his mouth": fixed. "Why would only one person match": that is the story's bad luck, said out loud. About the ending: "just lie, who cares": that is B. About a body: "kidneys sit in the back": seen from the front it lies at the side of the belly, scar and bandage are there
+
+LOOKED AT [5bb1199caafe42faa0e9069743cdec19]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
-LOOK 0.0 | You gave your |  | 
-LOOK 1.0 | your crush's dad a kidney. |  | 
-LOOK 2.0 | dad a kidney. And Brett |  | 
-LOOK 3.0 | took the credit. |  | 
-LOOK 4.0 | So you rip off Brett's |  | 
-LOOK 5.0 | off Brett's bandage. There's nothing |  | 
-LOOK 6.0 | There's nothing under it. |  | 
-LOOK 7.0 | I... I heal really fast! |  | 
-LOOK 8.0 | heal really fast! |  | 
-LOOK 9.0 | you lift your shirt. |  | 
-LOOK 10.0 | Those stitches are |  | 
-LOOK 11.0 | stitches are fresh. It was |  | 
-LOOK 12.0 | It was you? |  | 
-LOOK 13.0 | You saved my dad. |  | 
-LOOK 14.0 | saved my dad. And you |  | 
-LOOK 15.0 | let us laugh at you? |  | 
-LOOK 16.0 | Brett. The truck. |  | 
-LOOK 17.0 | Brett. The truck. The money. |  | 
-LOOK 18.0 | truck. The money. Give it |  | 
-LOOK 19.0 | back, and get out! |  | 
-LOOK 20.0 | You won. Then your |  | 
-LOOK 21.0 | You won. Then your |  | 
-LOOK 22.0 | legs give out. |  | 
-LOOK 23.0 | His last kidney is failing. |  | 
-LOOK 24.0 | kidney is failing. He needs |  | 
-LOOK 25.0 | a new one by midnight. |  | 
-LOOK 26.0 | In the whole |  | 
-LOOK 27.0 | the whole city, there's only |  | 
-LOOK 28.0 | only one match. And he |  | 
-LOOK 29.0 | only one match. And he |  | 
-LOOK 29.5 | he just walked in. |  | 
-LOOK 30.0 | just walked in. |  | 
-LOOK 30.5 | You want my |  | 
-LOOK 31.0 | my kidney, loser? Tell Ivy |  | 
-LOOK 31.5 | my kidney, loser? Tell Ivy |  | 
-LOOK 32.0 | loser? Tell Ivy you lied. |  | 
-LOOK 32.5 | Ivy you lied. And the |  | 
-LOOK 33.0 | Ivy you lied. And the |  | 
-LOOK 33.5 | And the 500,000 dollars is |  | 
-LOOK 34.0 | the 500,000 dollars is mine. |  | 
-LOOK 34.5 | dollars is mine. |  | 
-LOOK 35.0 | dollars is mine. |  | 
-LOOK 35.5 | Expose him, and |  | 
-LOOK 36.0 | Expose him, and lose |  | 
-LOOK 36.5 | him, and lose the kidney? |  | 
-LOOK 37.0 | lose the kidney? Or lie |  | 
-LOOK 37.5 | lose the kidney? Or lie |  | 
-LOOK 38.0 | kidney? Or lie to Ivy, |  | 
-LOOK 38.5 | lie to Ivy, and live? |  | 
-LOOK 39.0 | to Ivy, and live? Which |  | 
-LOOK 39.5 | Ivy, and live? Which one |  | 
-LOOK 40.0 | Ivy, and live? Which one |  | 
-LOOK 40.5 | one would you pick? |  | 
-LOOK 41.0 | would you pick? |  | 
-VERDICT: PASS 2026-12-31 09:33 UTC [62a36557e7715aa036f3bb8218d78ad4]
+LOOK 0.0 | You gave your | You before the grey building, a small red stain on your sweater, red title on top | ok
+LOOK 1.0 | your crush's dad a kidney. | Her dad laughs with a red kidney beating on his belly | ok
+LOOK 2.0 | dad a kidney. And Brett | Title letters fall for a tenth of a second, then his face is free, tag HER DAD | ok
+LOOK 3.0 | took the credit. | Top: you with the red stain; bottom: dad proud next to Brett, THE LIAR, both faces free above the words | ok
+LOOK 4.0 | So you rip off Brett's | You angry beside a smug Brett in front of the hospital | ok
+LOOK 5.0 | off Brett's bandage. There's nothing | You pull; below his belly with a loose bandage | ok
+LOOK 6.0 | There's nothing under it. | Under it only smooth skin, no scar | ok
+LOOK 7.0 | I... I heal really fast! | Brett scared, hand on his chest, sweat | ok
+LOOK 8.0 | heal really fast! | Below: dad and Ivy both glare at him, faces above the words | ok
+LOOK 9.0 | you lift your shirt. | Your shirt lifted, a red stitched scar | ok
+LOOK 10.0 | Those stitches are | Dad's mouth open in front of the hospital sign | ok
+LOOK 11.0 | stitches are fresh. It was | Closer, he looks straight at you | ok
+LOOK 12.0 | It was you? | Below: your tired face for the first time in this scene | ok
+LOOK 13.0 | You saved my dad. | Ivy with her hand on her chest, wide eyes | ok
+LOOK 14.0 | saved my dad. And you | She closer, freckles, mouth open | ok
+LOOK 15.0 | let us laugh at you? | Below: she stands next to you with a hand on your arm, both faces free | ok
+LOOK 16.0 | Brett. The truck. | Dad points away, brows down, fist at his side | ok
+LOOK 17.0 | Brett. The truck. The money. | Same, mouth shut, he waits | ok
+LOOK 18.0 | truck. The money. Give it | Below: Brett sad in front of the red truck, -$500,000 | ok
+LOOK 19.0 | back, and get out! | The truck has driven off, Brett points after it, tag stays | ok
+LOOK 20.0 | You won. Then your | You and Ivy cheer in front of the hospital | ok
+LOOK 21.0 | You won. Then your | Below: you alone hold your belly, no smile | ok
+LOOK 22.0 | legs give out. | Seen from the ground: Ivy and her dad bend over, scared | ok
+LOOK 23.0 | His last kidney is failing. | A nurse with a mask and phone in room 214 | ok
+LOOK 24.0 | kidney is failing. He needs | She closer, eyes worried | ok
+LOOK 25.0 | a new one by midnight. | Below: you in a hospital shirt / Ivy crying | ok
+LOOK 26.0 | In the whole | A wall of grey heads slides in: the whole city | ok
+LOOK 27.0 | the whole city, there's only | Red crosses fall on them one by one | ok
+LOOK 28.0 | only one match. And he | Only one head is left, white hair, tag 1 MATCH | ok
+LOOK 29.0 | only one match. And he | Closer on that hair; below Brett comes in the corridor | ok
+LOOK 29.5 | he just walked in. | The hair above and Brett below have the same shape | ok
+LOOK 30.0 | just walked in. | Brett smiles with his hands on his hips | ok
+LOOK 30.5 | You want my | He stands at your bed, arms crossed, mouth open | ok
+LOOK 31.0 | my kidney, loser? Tell Ivy | He grins, one brow up | ok
+LOOK 31.5 | my kidney, loser? Tell Ivy | He talks, a bit closer | ok
+LOOK 32.0 | loser? Tell Ivy you lied. | Same, the word loser in red on his jacket | ok
+LOOK 32.5 | Ivy you lied. And the | Below: you in bed, eyes wide | ok
+LOOK 33.0 | Ivy you lied. And the | Same, words on your shirt, chin free | ok
+LOOK 33.5 | And the 500,000 dollars is | Below: your angry face / the red truck with $500,000 | ok
+LOOK 34.0 | the 500,000 dollars is mine. | Same, both pictures readable | ok
+LOOK 34.5 | dollars is mine. | He leans to us and smiles | ok
+LOOK 35.0 | dollars is mine. | Same, the truck has a bow on it | ok
+LOOK 35.5 | Expose him, and | First card turns; below you in bed, eyes shut | ok
+LOOK 36.0 | Expose him, and lose | A EXPOSE HIM, lose the kidney; B is pale until its turn | ok
+LOOK 36.5 | him, and lose the kidney? | Below: green heartbeat 147 | ok
+LOOK 37.0 | lose the kidney? Or lie | The line goes flat, 0, broken heart: the price of A | ok
+LOOK 37.5 | lose the kidney? Or lie | Same, Brett scared in picture A | ok
+LOOK 38.0 | kidney? Or lie to Ivy, | B LIE TO IVY and live now bright; below Brett next to Ivy | ok
+LOOK 38.5 | lie to Ivy, and live? | She smiles at him, his thumb is up: the price of B | ok
+LOOK 39.0 | to Ivy, and live? Which | Pill Follow for Part 3 between the pictures | ok
+LOOK 39.5 | Ivy, and live? Which one | Same, words on his jacket | ok
+LOOK 40.0 | Ivy, and live? Which one | Below: you in bed, sad, green tick in the pill | ok
+LOOK 40.5 | one would you pick? | Both cards bright, tears on your cheeks | ok
+LOOK 41.0 | would you pick? | Last picture: you with half-shut eyes between the two choices | ok
+VERDICT: NOT YET 2026-12-31 19:59 UTC, 10 open
