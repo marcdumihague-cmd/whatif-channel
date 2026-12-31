@@ -1,5 +1,7 @@
 # deadson1: "My Dad Told Everyone I Died (Part 1)" (script + voice, nothing drawn, 2026-12-31)
 
+**SHELVED 2026-12-31:** the user picked Ghost ideas `funeral1` and `debt1`, which are too close. Script and two voices (`poppy`, `richard`) are ready if it is ever wanted. Would need more power for the hero (new series rules).
+
 Nothing voiced or drawn yet: the opening is chosen together with Ghost first (user, 2026-12-31: fewer trials, more effort per video).
 
 ## Why this one, and what is different from hear1, hotdog1, forgot1
