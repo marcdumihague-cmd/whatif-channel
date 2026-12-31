@@ -75,13 +75,13 @@ export const Yard: React.FC<{ t: number; behind?: React.ReactNode; children?: Re
   {front && <Plane d={1.2}>{front}</Plane>}
 </>;
 // your phone, 10 minutes ago: the photo search finds the lost masterpiece. k 0..1 plays it
-export const Search: React.FC<{ t: number; k: number }> = ({ t, k }) => { const hit = k > 0.42, sc = (t * 1.6) % 2, u = sc < 1 ? sc : 2 - sc; return <g><path d="M1000 1240Q1130 1330 1120 1560L1180 2000H640L700 1640Z" fill={CAST.NOAH.skin} stroke={INK} strokeWidth={9} />
+export const Search: React.FC<{ t: number; k: number }> = ({ t, k }) => { const hit = k > 0.42, sc = (t * 1.6) % 2, u = sc < 1 ? sc : 2 - sc; return <g><path d="M1000 1240Q1130 1330 1120 1560L1300 3000H760L700 1640Z" fill={CAST.NOAH.skin} stroke={INK} strokeWidth={9} />
   <g stroke={INK} strokeLinejoin="round"><rect x={120} y={210} width={840} height={1420} rx={84} fill="#2B2F48" strokeWidth={14} /><rect x={160} y={256} width={760} height={1328} rx={50} fill="#FFFFFF" strokeWidth={6} /></g>
   <text x={540} y={370} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={54} fill={INK}>{hit ? "MATCH FOUND" : "SEARCHING..."}</text>
   <g transform="translate(540 700)"><Cat s={1.32} />{!hit && <rect x={-220} y={-264 + u * 510} width={440} height={16} fill="#3DDC84" />}{hit && <path d="M-240 -200V-284H-156M156 -284H240V-200M240 200V284H156M-156 284H-240V200" fill="none" stroke="#1FB866" strokeWidth={16} />}</g>
   {hit && <><text x={540} y={1100} textAnchor="middle" fontFamily={font} fontWeight={800} fontSize={56} fill={INK}>"The Blue Cat", 1974</text><text x={540} y={1168} textAnchor="middle" fontFamily={font} fontWeight={700} fontSize={44} fill="#6A7090">painter: never found</text>
     <g transform={`translate(540 1310) scale(${spring(k, 0.5, 0.2)})`}><rect x={-330} y={-84} width={660} height={168} rx={36} fill="#10A858" stroke={INK} strokeWidth={8} /><text y={33} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={90} fill="#FFFFFF">$30,000,000</text></g></>}
-  <g fill={CAST.NOAH.skin} stroke={INK} strokeWidth={9} strokeLinejoin="round">{range(4).map((i) => <rect key={i} x={78} y={1010 + i * 122} width={104} height={112} rx={52} />)}<path d="M1040 1290L930 1160Q880 1106 846 1140Q814 1176 854 1232Q930 1340 1000 1430Z" /></g>
+  <g fill={CAST.NOAH.skin} stroke={INK} strokeWidth={9} strokeLinejoin="round">{range(4).map((i) => <rect key={i} x={78} y={1010 + i * 122} width={104} height={112} rx={52} />)}<path d="M1040 1290L930 1160Q880 1106 846 1140Q814 1176 854 1232Q930 1340 1000 1430" /></g>
 </g>; };
 // his savings: a jar with a label; k 0..1 = how full. Bottom at 0,0
 export const Jar: React.FC<{ k?: number; lid?: boolean }> = ({ k = 1, lid = true }) => <g stroke={INK} strokeWidth={8} strokeLinejoin="round"><path d="M-104 -250Q-134 -220 -134 -180V-30Q-134 0 -104 0H104Q134 0 134 -30V-180Q134 -220 104 -250Z" fill="#DDF1F6" />
