@@ -1,4 +1,7 @@
 # Quality check: kidney4
+**FAILED AFTERWARDS (user, 2026-12-31 18:30 UTC): "The ending is horrible... the girl's heart is in her stomach." This PASS was wrong; don't post this file again.** What the big pictures show, all missed before:
+heart on her belt (40-45 s; P05 below says "on her chest": false, written from the plan); "never lets go of your hand": she holds his arm, the caption hides it (32-33 s); the monitor behind the bed shows 73 while the big one shows 0;
+the hero stands behind Ivy with a tree line through his eyes (43-45 s); everybody smiles or cheers next to his ghost; the heart goes to a girl nobody knows; the goodbye with Ivy lasts 2 s, and Z06 below even names a longer goodbye and rejects it.
 KIND: reel
 Answer: yes / fixed / n/a / no (G: 1-10) | proof. Rules: youtube/quality-check.md
 
@@ -240,4 +243,4 @@ Z05 | yes | a masked face can't open a video: goes in lessons.md, P01 covers the
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | second look after the re-render; the crying eyes at 9.6 s look sleepy, kept because all parts look like that
 Z06★ | yes | Round 1, made: 0.9 s jump onto her face; 4.7 and 6.7 s both prices crossed out in red; 7.6 s four comments; 19-23 s the sick little girl stands behind the villain; 43.7 s only she sees your ghost and waves. Round 2 on the new file, made: 38.6 s back to her in the hall in her gown. Round 3, whole file again: thought of an empty party for Brett (cheap next to a death) and a longer goodbye (slower): both would make it weaker. Nothing else found
-VERDICT: PASS 2026-12-31 18:01 UTC [ad8ac63f76f39da4ca281b8d351c93b6]
+VERDICT: NOT YET 2026-12-31, withdrawn after the user saw it
