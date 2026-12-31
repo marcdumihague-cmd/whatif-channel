@@ -18,13 +18,13 @@ in the finished film costs a new render. So:
 **How it works**
 1. When you start a video: `python3 scripts/quality-check.py new <name> reel|short|long` makes `episodes/<name>/quality.md` with every question below that fits.
    reel = Instagram series part or trial; short = vertical cut for YouTube/TikTok; long = 16:9 or full-story YouTube video.
-2. Answer stage by stage, BEFORE going on: `ID | yes / fixed / n/a / no | proof`. **Stages 1-2 before a single line is voiced, stage 4 before the full render.** Fixing a script costs minutes, a film costs hours.
+2. (A scorecard made before 2026-12-31 has no Z06 row: add `Z06★ | yes | ...` above its VERDICT.) Answer stage by stage, BEFORE going on: `ID | yes / fixed / n/a / no | proof`. **Stages 1-2 before a single line is voiced, stage 4 before the full render.** Fixing a script costs minutes, a film costs hours.
 3. Check a stage: `python3 scripts/quality-check.py check <name> 2`. Check everything: `python3 scripts/quality-check.py check <name> video/out/<name>.mp4`. It measures the file, refuses missing answers
    and proof that is too short, and writes the verdict. **`scripts/ig-post.sh` refuses to post a file without a PASS, and a file that changed after its PASS.**
    **Write an answer only AFTER doing the check, never in advance, and never for something you didn't do.** (2026-12-30: ghost had written "looked at the whole new film again" before it was rendered. Looking for real then found
    2 more captions over mouths.) Couldn't check it? Write that; a PASS that isn't true is worse than no video. After a fix, stages 4 and 5 are answered again from the new file.
 4. ★ = a knock-out question. One "no" on a ★ = fix it, no exceptions, no "n/a". A "no" without ★ may stay only with a reason that names what the viewer gains.
-5. Go through it twice: first as the maker, then as **a stranger who is bored, has the sound off and a thumb on the screen**. A check that finds nothing wasn't a check: name the 3 weakest moments every time (stage 7).
+5. Go through it twice: first as the maker, then as **a stranger who is bored, has the sound off and a thumb on the screen**. Name every weak moment you find, however many there are (stage 7).
 6. Whenever we learn something USEFUL, it goes into this list (last section). Nothing useful learned = nothing added. Old question proved wrong? Take it out.
 
 (U) = the user said it, only the user can change it. (N) = our own numbers. (H) = hint from few people or outside videos: worth asking, not worth a "no".
@@ -51,7 +51,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **I08** What have similar videos done lately? Name 2 winners and the ONE thing borrowed from them. Never their characters, lines or look.
 - **I09 [reel]** Can this carry 6+ parts? Write one line for each of the next 3 parts.
 - **I10** What are we testing with this video, and which number should move? One named thing. If the last video failed: what is different this time?
-- **I11 ★** Logic: list the 3 smartest objections a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two viewers asked why Ivy didn't give her own dad a kidney) Ask it about everyday tools too: his own phone, the police, a doctor, her parents (forgot1: "show her the photos on YOUR phone")
+- **I11 ★** Logic: list every smart objection a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two viewers asked why Ivy didn't give her own dad a kidney) Ask it about everyday tools too: his own phone, the police, a doctor, her parents (forgot1: "show her the photos on YOUR phone")
 
 ## 2. The script (before voicing)
 **The first 5 seconds**
@@ -191,14 +191,16 @@ Grade 1-10 against our best video, with the second where it is weakest. **Under 
 - **G08 ★** Voice, sound, mouths
 - **G09 ★** Ending: I want to comment or see the next part
 - **G10 ★** New: nothing on our accounts looks or feels like this one
-- **Z01 ★** The 3 weakest moments with their seconds, and what was done about each one.
+- **Z01 ★** Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three.
 - **Z02 ★** What got better BECAUSE of this check? (nothing = do stage 5 again)
 - **Z03 ★** The honest question: would I send this to the user as the best we can do right now? Why?
 - **Z05** Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not, answer `n/a | nothing new this time`: that is a good answer. Never add something just to have added something. (U, 2026-12-30: "when something new is added, it has to be useful and it has to add value")
   of the video depends on it")
 - **Z04** Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one task later.
-- **Z06 ★** **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, when everything above is already good. Write 3 ideas that NO rule asks for and that make this video better or different (a detail that surprises, a picture nobody
-  expects, a better reaction, a stronger last second), as `1) ... 2) ... 3) ...`, each with its second and "made" or the reason it would make the video worse. At least one is really made and seen in the new file; "takes too long" is not a reason.
+- **Z06 ★** **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements if it needs 10, 1 if it needs 1, 0 if you looked hard and there is none. "I want to go
+  overboard." How: watch the whole finished file, ask "what could take THIS video from 300,000 views to a million?", make every idea that really makes it better, watch the new file, ask again. A round that found something is never the last round:
+  stop only when a fresh look at the newest file finds nothing that would make it better. Never stop because enough ideas were done, and never add something that doesn't help only to have added it. Write down every idea (second + what), made or
+  why not, and what the last look found. Good ideas that don't fit this video go on the shelf in `youtube/extras.md`; every extra that was made gets a line there too.
 
 ---
 ## After posting (not needed for the PASS, but the video isn't done without it)
@@ -225,5 +227,6 @@ New IDs go at the end of their stage; never reuse an old ID. Change it on `main`
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
 | 2026-12-30 | misterwhatif | mop1 and paint1, both already called finished | S25/S26 can be n/a in Part 1; "first" = hidden "both" (S27); P27 edges of a camera move; P28 falling letters |
 | 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | made WITH the list from the first idea on, `mistakes`, Z05 (user); improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |
+| 2026-12-31 | ghost | the user: "there should be no minimum or maximum... I want to go overboard" | Z06 without a number (it asked for 3 ideas for one hour: a quota becomes the new "enough"); Z01 and I11 lost their "3" too; `extras.md` |
 | 2026-12-31 | ghost | the user: "I don't want you doing enough, I want you doing the best possible" | Z06, a PASS is the minimum, no more limit of two rounds; the gate also refuses an older PASS without Z06 |
 | 2026-12-30 | lockedin | forgot1, called finished before; 11 fixes in 2 rounds | I11 everyday tools; P16 things held up; P29 small pictures; P30 the person is in the action |

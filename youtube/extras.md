@@ -1,0 +1,32 @@
+# Extras: what we added on top of the rules, and how it did
+
+User, 2026-12-31: "Is there a way I can improve it?" ... "I want extra stuff that makes it better and different" ... "I want to go overboard." He asked for this list the same day.
+An extra = something no rule asks for. All 3 chats write here, on `main`.
+
+**This list is for ideas, not a menu and not a quota.** Never paste an extra into a video because it is on this list; the best ones come out of that video's own story. A trick used in every video stops being special.
+
+## How to use it
+1. **Before an improvement round (Z06):** read the shelf and what did well.
+2. **After it:** one line per extra under "Made": what, at which second, and what we hoped for.
+3. **At 24 h (again at 72 h):** fill in the numbers. If the user sends the retention graph, compare the drop around that second with the seconds before it: that's the only number that belongs to the extra itself.
+4. **Read the comments** for people who mention it: the clearest sign that somebody noticed.
+
+**How much to believe:** a video has many parts, so its views never prove one extra. One video = "seen once". The same kind of extra in 3+ videos that do better than that account's usual, or people writing about it, = "looks good". Never "proven" from one video,
+and small tests (under ~1,000 people) count for nothing.
+
+## Made
+| Date | Video (account) | Extra, and its second | Hoped for | 24 h: views / likes per reach / seconds watched | Comments about it | So far |
+|---|---|---|---|---|---|---|
+| 12-27 | kidney1 (ghost) | black-and-white comic where red is the only colour, and only on your gift | the eye goes where the story is | 456,754 (day 3) / 4.2% / 28.4 of 46 s | not checked | looks good: see jail1, medal1; not when there are two colours (twinkd) |
+| 12-28 | medal1 (ghost) | ink drawing, fire orange the only colour | same | 21,518 / 3.1% / 24.4 s | not checked | same row as kidney1 |
+| 12-28 | clock1 (ghost) | dark night figures, glowing numbers over every head | a picture nobody has | 1,659 / 0.9% / 14.1 s | not checked | seen once, bad: faces were too dark to read |
+| 12-29 | twinkd (ghost) | two-colour print: you blue, your twin orange | tell twins apart at once | 2,568 / 1.7% / 20.9 s | not checked | seen once, weak |
+| 12-30 | jail1 (ghost) | orange only on the year you gave away: hoodie, letters, stamps | same as kidney1 | 17,762 at 15 h / 4.3% / 24.7 s | not checked | looks good |
+| 12-30 | theo1 (ghost) | stronger faces (`BigFaces`), everybody has one colour, also in the phone messages | feel it without sound | 2,008 at 9 h / 1.6% / 18.0 s | none | too early |
+| 12-31 | blind1 (ghost) | 20.7 s: we look through his dark glasses and see what he saw | the twist is SEEN, not told | | | |
+| 12-31 | blind1 (ghost) | 11 s: a newspaper sticks out of the blind man's chair | people watch again, and write about it | | | |
+| 12-31 | blind1 (ghost) | 28.2 s: he shouts "thief" while stolen bills fall out of his own jacket | anger, comments | | | |
+
+## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
+| Idea | From | Would fit |
+|---|---|---|
