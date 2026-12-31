@@ -15,3 +15,4 @@
 - Trial on ghost planned 2026-12-30 ~08:00 UTC (ghost checked the file: passes); numbers at 3 h and 24 h. Don't voice Part 2 before that.
 - For lockedin's own cut: in the first shot your arm hides part of the $80,000 box; move the box clear of it.
 - Trial on Ghost, 3.1 h (2026-12-30, numbers from session 2): 2,292 views, 1,606 reach, skip 31.4%, watch 20.8 s of 45.1 (46%), 1.9% likes, 3 saves, 12 comments; 2,024 of the views came in hour 1, then it almost stopped. Weak next to kidney3a (5,184 views at 2 h, 5.3% likes). Verdict at 24 h.
+- **24 h verdict (2026-12-31, numbers from ghost): 2,563 views, skip 31.3%. DROPPED, no Part 2** (line: about 20,000 views and 5% likes).
