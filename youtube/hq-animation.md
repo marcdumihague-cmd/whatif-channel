@@ -343,6 +343,12 @@ realistic isn't automatically better. So flat shapes and hard edges only: no shi
 See them all: in `video/`, `REMOTION_CHROME=<chrome> ENTRY=src/gk/lighttest.tsx node sheet.mjs LightTest 0.1,1.1,2.1,3.1,4.1,5 out/light` (1 = without, 2 = Air, 3 = Air + Cast, 4 = without, 5 = Beam, 6 = Wipe).
 Also: the mood of the light follows the story (pale = safe, dark = danger) and touches the people too, not only the wall; one drifting thing per scene at most, never in front of a face.
 
+## Fights, masks and match cuts (`video/src/mk/`, 2026-12-31, lockedin: `mask1`)
+- **Gloves and mask:** hand shape `"glove"` (colour from `fit.glove`), clothes `"tee"` with `stripes`/`emblem`/`belt`, and the `Boxer` context (`{lift: 0..1, c}`) for a mask that can be lifted. Keep the hair, the gold glasses and the plaster outside the mask: they are how people recognise him.
+- **A fall:** wrap the `Actor` in a `<g>` at his feet with x=0 y=0 and rotate it: slowly to 20%, then faster to 84 degrees after the hit; one small bounce, camera kick on hit and on floor. Move the feet back while he tips, or his head leaves the picture. About 1.3 s.
+- **Match cut:** the same `Actor` at the same x, y and scale in two sets, with the same camera (`C(350, 830, 4.2)`): the eyes stay exactly in place and only the world changes.
+- **Close-ups of a table** (key, slip): use a real hand shape with a sleeve and a shadow side (`Hand` in `mk/sets.tsx`), a blob looks cheap next to the people.
+
 ## What changed
 
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
@@ -371,10 +377,10 @@ Also: the mood of the light follows the story (pale = safe, dark = danger) and t
   - A caption of two lines covers a face in the lower panel: keep faces there above y 1450. Look at the page under the opening title too: it stays up into page 2, so no face, sign or word in the top third.
   - When two people must be recognised as family, give them one strong shared thing (hair colour) and nobody else in the film the same.
 - **More comic-page lessons from maid1, neck1, debt1 (ghost, 2026-12-31, own mistakes, no views yet):**
-  a listener must have a closed mouth: `happy`, `laugh`, `shocked`, `cry` and `furious` open it, so use `love`, `smug`, `sad` + `tears` or `worried` for whoever is NOT talking, also under the narrator;
+  `happy` and `shocked` open the mouth too: for somebody who listens, also under the narrator, use `love`, `smug`, `sad` + `tears` or `worried`;
   the face follows the word: mom smiled on "the night she was killed" until her `emo` became a list with times (`[[0, "love"], [c + 0.1, "scared"]]`);
   look at the first line in 10 pictures a second: long runs of `B` in `lips.json` `vis` look like clenched teeth; patch the first word by hand (E/C/D = open) in `vis` and `open`;
-  bars and gates never through the middle of a face; faces inside `<g {...K}>` get scribbled; a young woman needs LIA's face without age 1; a dark scene stays above `brightness(0.42)` or the face is gone;
+  bars and gates never through the middle of a face; a young woman needs LIA's face without age 1; a dark scene stays above `brightness(0.42)` or the face is gone;
   a prop in a hand: own `Pose` object with the wrist target, draw the prop BEFORE the person so the fingers lie over it, and check its colour against what is behind it (yellow juice vanished on a yellow window);
   list pages (bills, belongings): the first card comes in 0.2 s before the cut, otherwise the page is empty for half a second; `Fit.flowers` = holiday shirt.
   `scripts/render-hq.sh` now copies only the film's own sound folder (it copied 700 MB per render and filled the disk); stills: `PUBLIC_DIR` for `sheet.mjs`.

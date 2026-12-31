@@ -1101,6 +1101,29 @@ elif name == "hear1":  # cues mirror video/src/nk/hear1.tsx; soft and low
     place(sfx, thump(), S(I["car"]) + 0.35, 0.3)  # the empty box opens
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.25)
     quiets = [(S(I["cant"]) - 0.1, E(I["face"])), (S(I["lean"]) - 0.1, E(I["look"]))]
+elif name == "mask1":  # cues mirror video/src/mk/Film.tsx; the crowd stays far under the voice, nothing at all under the first line but the punch
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    W = lambda k, word: L[I[k]]["at"][[x.lower().strip("?!.,") for x in L[I[k]]["text"].split()].index(word)]  # when a word is said
+    beat_ = es("heart/beat")
+    place(sfx, thump(), 0.25, 0.4); place(sfx, thump(), F("hook", 0.72), 0.3)  # you get hit twice
+    place(sfx, thump(), W("fly", "hurt"), 0.3)  # he flicks your ear
+    step = (E(I["wins"]) - S(I["wins"]) + 0.08) * 0.62 / 3
+    for k in range(3): place(sfx, thump(), S(I["wins"]) - 0.08 + k * step + (0.26 if k else 0.06), 0.6)  # 3 men, 3 punches
+    place(sfx, es("crowd/cheer"), S(I["wins"]) + 3 * step - 0.1, 0.1)
+    place(sfx, swoosh(0.5), F("env", 0.12), 0.15)  # the envelope opens
+    place(sfx, knock() * 0.5, F("bills", 0.4) + 0.2, 0.4)  # the mailbox flag
+    place(sfx, whoosh(0.6), F("bank", 0.24), 0.2)  # he snatches it
+    place(sfx, thump(), W("bookie", "bookie"), 0.4); place(sfx, whoosh(0.8), W("bookie", "loses"), 0.2)
+    place(sfx, thump(), W("bookie", "key") + 0.05, 0.6); place(sfx, knock() * 0.5, W("bookie", "key") + 0.05, 0.4)  # her key on the table
+    place(sfx, thump(), W("yours", "every"), 0.5)  # the stamp
+    place(sfx, whoosh(0.6), W("nana", "hit"), 0.25)  # the bucket of water
+    place(sfx, hum(1.6), S(I["cheat"]), 0.2); place(sfx, thump(), W("cheat", "foot") + 0.85, 0.6); place(sfx, thump(), S(I["count"]) - 0.56, 0.9)  # winding up; the glove; the floor
+    for w_ in ("7", "8"): place(sfx, thump(), W("count", w_), 0.35)
+    for k in range(6): place(sfx, beat_, S(I["eyes"]) + k * 0.62, 0.4)
+    place(sfx, thump(), W("vote", "out"), 0.6)
+    for k in range(3): place(sfx, knock() * 0.5, (W("vote", "so") + 0.03, W("vote", "week"), W("vote", "bets") + 0.1)[k], 0.3)  # car, boat, ring
+    quiets = [(S(I["eyes"]) - 0.1, E(I["wait"]) + 0.1)]
 elif name in ("hotdog1", "forgot1"):  # cues mirror video/src/nk/<name>.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     W = lambda k, i: L[I[k]]["at"][i]  # when word i is said (tts/wordtimes.py)
@@ -1355,6 +1378,7 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),
         "lift": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
         "auction": (104, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
+        "mask1": (128, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0], [123.47, 155.56, 185.0]]),  # Em C D B: a fight
         "hotdog1": (124, [[146.83, 174.61, 220.0], [196.0, 233.08, 293.66], [116.54, 146.83, 174.61], [110.0, 138.59, 164.81]]),  # Dm Gm Bb A
         "forgot1": (100, [[174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [130.81, 164.81, 196.0]]),  # F Dm Bb C
         "hear1": (112, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66]]),  # Am F C G

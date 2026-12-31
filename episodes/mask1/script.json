@@ -1,0 +1,131 @@
+{
+ "title": "My Stepdad Bet Our House Against Me (Part 1)",
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.26,
+  "max_pause": 0.22,
+  "speed": 1.12
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "RICK": "rick",
+  "MOM": "mom",
+  "NANA": "nana",
+  "REF": "older"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "s",
+   "who": "RICK",
+   "text": "Break him! I bet my wife's house on this!",
+   "hit": true
+  },
+  {
+   "id": "who",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "That's your stepdad. He has no idea that's you in the mask."
+  },
+  {
+   "id": "fly",
+   "scene": "s",
+   "who": "RICK",
+   "text": "You couldn't hurt a fly, weakling!",
+   "hit": true
+  },
+  {
+   "id": "wins",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "31 fights. And nobody has ever beaten you.",
+   "say": "Thirty-one fights. And nobody has ever beaten you."
+  },
+  {
+   "id": "env",
+   "scene": "s",
+   "who": "MOM",
+   "text": "Another envelope! Who keeps helping us?"
+  },
+  {
+   "id": "bills",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You do. Every Friday. With your prize money."
+  },
+  {
+   "id": "bank",
+   "scene": "s",
+   "who": "RICK",
+   "text": "I'll take that to the bank, babe."
+  },
+  {
+   "id": "bookie",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "He takes it to the bookie. He loses it all. So he puts down her key."
+  },
+  {
+   "id": "house",
+   "scene": "s",
+   "who": "RICK",
+   "text": "The whole house! Against Midnight!",
+   "hit": true
+  },
+  {
+   "id": "yours",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "But you take every bet yourself. So if you win, that house is yours."
+  },
+  {
+   "id": "nana",
+   "scene": "s",
+   "who": "NANA",
+   "text": "Your stepdad bet the house, kid. Hit something!"
+  },
+  {
+   "id": "cheat",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "1 punch, and it's over. But Rick grabs your foot.",
+   "say": "One punch, and it's over. But Rick grabs your foot."
+  },
+  {
+   "id": "count",
+   "pause": 1.35,
+   "scene": "s",
+   "who": "REF",
+   "text": "7! 8!",
+   "say": "Seven! Eight!"
+  },
+  {
+   "id": "down",
+   "scene": "s",
+   "who": "RICK",
+   "text": "Stay down, weakling!",
+   "hit": true
+  },
+  {
+   "id": "eyes",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "You look up. And he sees your eyes."
+  },
+  {
+   "id": "wait",
+   "pause": 0.85,
+   "scene": "s",
+   "who": "RICK",
+   "text": "Wait. I know those eyes.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "s",
+   "who": "NARRATOR",
+   "text": "Knock him out, and take the house? Or lose, so next week he bets everything? A or B?"
+  }
+ ]
+}
