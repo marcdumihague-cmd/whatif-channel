@@ -344,6 +344,7 @@ See them all: in `video/`, `REMOTION_CHROME=<chrome> ENTRY=src/gk/lighttest.tsx 
 Also: the mood of the light follows the story (pale = safe, dark = danger) and touches the people too, not only the wall; one drifting thing per scene at most, never in front of a face.
 
 ## Fights, masks and match cuts (`video/src/mk/`, 2026-12-31, lockedin: `mask1`)
+- **Before the next fight read `research/fight-movement-2026-12-31.md` (user, 2026-12-31): wrist in line with the forearm, fist in a straight line, he reacts on the frame of contact. mask1's punch is NOT an example to copy.**
 - **Gloves and mask:** hand shape `"glove"` (colour from `fit.glove`), clothes `"tee"` with `stripes`/`emblem`/`belt`, and the `Boxer` context (`{lift: 0..1, c}`) for a mask that can be lifted. Keep the hair, the gold glasses and the plaster outside the mask: they are how people recognise him.
 - **A fall:** wrap the `Actor` in a `<g>` at his feet with x=0 y=0 and rotate it: slowly to 20%, then faster to 84 degrees after the hit; one small bounce, camera kick on hit and on floor. Move the feet back while he tips, or his head leaves the picture. About 1.3 s.
 - **Match cut:** the same `Actor` at the same x, y and scale in two sets, with the same camera (`C(350, 830, 4.2)`): the eyes stay exactly in place and only the world changes.
