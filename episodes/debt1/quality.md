@@ -308,4 +308,4 @@ LOOK 39.0 | while he sleeps? A or | Pill Follow for Part 2 drops on the top bar 
 LOOK 39.5 | while he sleeps? A or | Same, nothing covers the smile, cards readable | ok
 LOOK 40.0 | sleeps? A or B? | Green tick in the pill, little sparks, 'A or B?' on your chest | ok
 LOOK 40.5 | A or B? | Last picture: you smile behind the gate of a dark house, both options above | ok
-VERDICT: PASS 2026-12-31 19:49 UTC [2f578bd4425e4aee49b45b98f3b14e6d]
+VERDICT: PASS 2026-12-31 20:26 UTC [2f578bd4425e4aee49b45b98f3b14e6d]

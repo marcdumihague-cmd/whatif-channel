@@ -306,4 +306,4 @@ LOOK 36.5 | until he says sorry? A | Two lines of words between them, beside her
 LOOK 37.0 | he says sorry? A or | Pill Follow for Part 2 on the edge between the pictures, touches only his curls | ok
 LOOK 37.5 | says sorry? A or B? | Same with 'A or B?', all three pictures readable | ok
 LOOK 38.0 | A or B? | Last picture: she smirks with the phone, he looks lost, cards above, green tick in the pill | ok
-VERDICT: PASS 2026-12-31 19:36 UTC [bead8e9fd8c581ab1cf4b4025e126db9]
+VERDICT: PASS 2026-12-31 20:26 UTC [bead8e9fd8c581ab1cf4b4025e126db9]

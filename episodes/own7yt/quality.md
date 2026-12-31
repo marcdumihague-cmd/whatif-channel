@@ -304,4 +304,4 @@ LOOK 49.5 | her dad talk? Which one | Same, a bit closer, his smirk while the wo
 LOOK 50.0 | her dad talk? Which one | Same with the blue pill Follow for Part 8 next to his elbow | ok
 LOOK 50.5 | talk? Which one would you | You in the dark room, serious, looking at us, phone in hand, cards above, pill at your arm | ok
 LOOK 51.0 | would you pick? | Last picture: your determined face in the middle, A and B above, only 'pick?' under you | ok
-VERDICT: PASS 2026-12-31 19:30 UTC [ec349563c241e33c9dbc970a657e21c9]
+VERDICT: PASS 2026-12-31 20:26 UTC [ec349563c241e33c9dbc970a657e21c9]

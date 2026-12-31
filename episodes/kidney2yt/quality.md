@@ -265,7 +265,7 @@ LOOK 20.0 | You won. Then your | You and Ivy cheer in front of the hospital | ok
 LOOK 21.0 | You won. Then your | Below: you alone hold your belly, no smile | ok
 LOOK 22.0 | legs give out. | Seen from the ground: Ivy and her dad bend over, scared | ok
 LOOK 23.0 | His last kidney is failing. | A nurse with a mask and phone in room 214 | ok
-LOOK 24.0 | kidney is failing. He needs | She closer, eyes worried | ok
+LOOK 24.0 | kidney is failing. He needs | She is closer, worried eyes above the mask, phone in her hand | ok
 LOOK 25.0 | a new one by midnight. | Below: you in a hospital shirt / Ivy crying | ok
 LOOK 26.0 | In the whole | A wall of grey heads slides in: the whole city | ok
 LOOK 27.0 | the whole city, there's only | Red crosses fall on them one by one | ok
@@ -274,8 +274,8 @@ LOOK 29.0 | only one match. And he | Closer on that hair; below Brett comes in t
 LOOK 29.5 | he just walked in. | The hair above and Brett below have the same shape | ok
 LOOK 30.0 | just walked in. | Brett smiles with his hands on his hips | ok
 LOOK 30.5 | You want my | He stands at your bed, arms crossed, mouth open | ok
-LOOK 31.0 | my kidney, loser? Tell Ivy | He grins, one brow up | ok
-LOOK 31.5 | my kidney, loser? Tell Ivy | He talks, a bit closer | ok
+LOOK 31.0 | my kidney, loser? Tell Ivy | He grins at you with one brow up, arms still crossed | ok
+LOOK 31.5 | my kidney, loser? Tell Ivy | Same grin a bit closer, room 214 board at the top left | ok
 LOOK 32.0 | loser? Tell Ivy you lied. | Same, the word loser in red on his jacket | ok
 LOOK 32.5 | Ivy you lied. And the | Below: you in bed, eyes wide | ok
 LOOK 33.0 | Ivy you lied. And the | Same, words on your shirt, chin free | ok
@@ -295,4 +295,4 @@ LOOK 39.5 | Ivy, and live? Which one | Same, words on his jacket | ok
 LOOK 40.0 | Ivy, and live? Which one | Below: you in bed, sad, green tick in the pill | ok
 LOOK 40.5 | one would you pick? | Both cards bright, tears on your cheeks | ok
 LOOK 41.0 | would you pick? | Last picture: you with half-shut eyes between the two choices | ok
-VERDICT: NOT YET 2026-12-31 20:16 UTC, 1 open
+VERDICT: PASS 2026-12-31 20:26 UTC [ac7ac34ddef84bd04acfdc8063bb9afb]

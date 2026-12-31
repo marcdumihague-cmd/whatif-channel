@@ -307,4 +307,4 @@ LOOK 38.0 | out who paid him? A | Pill Follow for Part 2 on the edge between the
 LOOK 38.5 | who paid him? A or | Same, both options readable | ok
 LOOK 39.0 | him? A or B? | Green tick in the pill, 'A or B?' between you two | ok
 LOOK 39.5 | A or B? | Last picture: you glare with crossed arms, he smirks at us, options above | ok
-VERDICT: PASS 2026-12-31 19:52 UTC [0f1108b2ce815b0f3514ba138f2313ba]
+VERDICT: PASS 2026-12-31 20:26 UTC [0f1108b2ce815b0f3514ba138f2313ba]
