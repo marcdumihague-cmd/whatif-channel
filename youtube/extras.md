@@ -42,6 +42,8 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | blind1 (ghost) | 24.5 s: a sleeve takes the last money out of the safe, no face | a clue for who looks closely | | | |
 | 12-31 | blind1 (ghost) | 33.7 s: the handcuffs snap shut on the word "handcuffs" | the choice feels real | | | |
 | 12-31 | blind1 (ghost) | 36 s: Walt calmly slides his dark glasses back on | the last second isn't dead | | | |
+| 12-31 | jail2 (ghost), not posted yet | 13 s: the bars open for you and slam shut on him, and he wears your orange hoodie | the payoff is felt without words | | | |
+| 12-31 | jail2 (ghost), not posted yet | 15.5 s: her mom stands dark in the doorway, before we know what she did | people watch again, and write about it | | | |
 | (waits) | kidney4 (ghost) | 1.0 s: the camera jumps onto her shouting face | fewer people leave in the first 3 s | | | |
 | (waits) | kidney4 (ghost) | 5 and 7 s: Ivy, then her dad, crossed out in red as the prices are named | the choice is clear without sound | | | |
 | (waits) | kidney4 (ghost) | 19-23 s: a sick little girl stands behind the villain, nobody mentions her; at 38.6 s she is the one who gets your heart | tears, people watch again | | | |

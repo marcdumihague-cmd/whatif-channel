@@ -1169,7 +1169,7 @@ elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft 
         place(sfx, click(), F("date", 0.55), 0.3)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("will1", "jail1", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "theo1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
+elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "theo1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -1186,6 +1186,16 @@ elif name in ("will1", "jail1", "blind1", "kidney3", "kidney3a", "kidney3b", "ki
         place(sfx, es("door/opening"), S(I["wrote"]) - 0.1, 0.15)
         place(sfx, flyby(E(I["burn"]) - F("burn", 0.5)), F("burn", 0.5), 0.22)  # the letters burn
         place(sfx, click(), F("phone", 0.45), 0.35)  # the old phone turns on
+    elif name == "jail2":
+        at_ = lambda k, n: L[I[k]]["at"][n]  # when word n is said
+        place(sfx, thump(), S(I["seen"]) + 0.1, 0.4)  # the cell door
+        for k in range(5): place(sfx, es("step/concrete"), S(I["runs"]) + 0.1 + k * 0.28, 0.3)  # Dean runs
+        place(sfx, thump(), at_("runs", 8), 0.35)  # the car
+        place(sfx, thump(), at_("ten", 9), 0.55); place(sfx, es("metal/drop"), at_("ten", 9), 0.12)  # his cell door
+        place(sfx, click(), at_("hug", 4), 0.35)  # the video runs on
+        for k in range(3): place(sfx, beat_, S(I["money"]) - 0.9 + k * 0.5, 0.3)
+        place(sfx, es("bag/drop"), S(I["money"]) + 0.2, 0.25)  # the money
+        quiets.append((E(I["loser"]) - 0.1, S(I["money"]) + 0.1))
     elif name == "blind1":
         at_ = lambda k, n: L[I[k]]["at"][n]  # when word n is said
         place(sfx, swoosh(0.35), at_("thief", 1) - 0.2, 0.3)  # the camera jumps to your face
@@ -1265,6 +1275,7 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "kidney2yt": (126, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [146.83, 185.0, 220.0]]),  # Em C G D: each version its own bed
         "will1": (110, [[146.83, 174.61, 220.0], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [116.54, 146.83, 174.61]]),  # Dm F C Bb
         "blind1": (114, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
+        "jail2": (112, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [146.83, 185.0, 220.0]]),  # Em C Am D
         "jail1": (118, [[220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63]]),  # Am C G F
         "kidney3": (124, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
         "theo1": (108, [[174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [130.81, 164.81, 196.0]]),  # F Dm Bb C
