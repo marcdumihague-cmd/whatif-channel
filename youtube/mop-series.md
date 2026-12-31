@@ -14,7 +14,7 @@ Why she never said it: she didn't want Noah to be "the kid who owns the school";
 
 ## Part 2 (draft, about 43 s; no planted object, no recap)
 1. COLE: Press play, and your mom never works again!  *(he jumps for the phone; first picture: his hand over the lens, 300 people behind him)*
-2. NARRATOR: You all said play it. So you play it.
+2. NARRATOR: Too late. The whole school is already watching.  *(changed 12-31: line 2 must tell something new, see dog2's curve in lessons.md)*
 3. NARRATOR: On the big screen, Cole hides his own watch in your mom's cart.  *(the room turns to look at him)*
 4. NORA: Say sorry to her. On your knees.
 5. COLE: My dad owns this school.  *(the screen goes black)*

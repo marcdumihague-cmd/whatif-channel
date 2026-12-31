@@ -58,7 +58,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 **The first 5 seconds**
 - **S01 ★** Read only line 1. Is it the most shocking, cruel or unbelievable sentence of the video, best shouted by a character? (U)
 - **S02 ★** No scene-setting ("This morning", "One day", "It's Monday"), no "imagine", no promise of what comes, no narrator explaining the premise. (U)
-- **S03 ★** What does the viewer know after 1, 3 and 5 seconds? Write the three answers. The villain's threat or insult is heard by second 5. (N: every curve loses most of its people before second 5-6)
+- **S03 ★** What does the viewer know after 1, 3 and 5 seconds? Write the three answers. The villain's threat or insult is heard by second 5. (N: every curve loses most of its people before second 5-6) Does line 2 tell something NEW (a secret, a stake), or only what the picture already shows? When does the hero get his first hope: by second 10-12? (hint: dog2's curve, 2026-12-31)
 - **S04** Seconds 3-6 keep the fight going: no jump back in time, no neutral speaker, no rule line. (N: rule line after the hook cost ~40%)
 - **S05** Which question is open after 5 seconds, and at which second is it answered?
 
