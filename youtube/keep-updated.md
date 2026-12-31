@@ -68,6 +68,7 @@ things to change, so that nothing is stuck on old information. I don't want some
 
 | Date | Old (don't use any more) | Now |
 |---|---|---|
+| 2026-12-31 | passed the check = finished; two rounds of fixes at most | a PASS is the minimum: "Is there a way I can improve it?" after every task (videos: just do it; other tasks: ask the user first); rounds go on while they make it better |
 | 2026-12-30 | a still every 2.5-4 s, or every second, is enough | every half second of the finished file, all of it |
 | 2026-12-30 | playbook = the checklist | `quality-check.md` = the checklist, the playbook holds the reasons |
 | 2026-12-29 | lockedin makes standalones | all three channels make series only |

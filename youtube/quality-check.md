@@ -3,6 +3,9 @@
 **User rule (2026-12-30): no video goes anywhere (trial, profile, YouTube, TikTok, the user's hands) before it has passed this check.** It holds what we learned from every video so far.
 It isn't a list to tick off: every answer needs PROOF (a second, a line, a number). "Looks good" is not an answer. Quality beats the schedule: a video that isn't ready is posted later or never.
 
+**A PASS is the minimum, not the goal (U, 2026-12-31): "I never want the mindset of this is good enough or it passes the rules. I want extra stuff that makes it better and different. If what is always done is the minimum, then nothing
+will ever be great."** After every stage, and once more at the end (Z06), ask: **"Is there a way I can improve it?"** There nearly always is. For videos, do it straight away, without asking the user.
+
 **Make the video WITH this list, don't only test it afterwards (U, 2026-12-30: "have this checklist in mind when starting to make a video and throughout the process").** A mistake avoided costs nothing, a mistake found
 in the finished film costs a new render. So:
 - **Before the idea:** run `python3 scripts/quality-check.py mistakes`: the questions our own videos failed most often. Keep those in mind the whole way.
@@ -31,7 +34,8 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **Improve** when the idea and the story hold up (stage 1 passes, G02 and G03 could reach 7) and the problem is in how it's made: captions, faces, a weak first line, a dull stretch, sound, a few redrawn shots.
 - **Drop** when the idea itself fails: a stranger wouldn't care (I02), no real injustice (I05), a copy of what we have (I06), a hole that breaks the story (I11), or it needs a new script AND new pictures. Then a new Part 1 from the
   waiting list is the better use of the same work. Finished isn't a reason to keep it.
-- **Two rounds at most.** Still not passing after the second round = drop it, or keep only the idea and start fresh later.
+- **As many rounds as still make it clearly better (U, 2026-12-31; replaces "two rounds at most").** Stop only when the next change would no longer be seen or felt by a viewer. If two rounds went by and the IDEA is still what's
+  weak, drop it or keep only the idea and start fresh.
 - The next part of a series that works is worth more rounds than a new Part 1 nobody has seen.
 - Dropped: write `DROPPED <date>: <why>` at the top of its `quality.md`, cross it out in `part1-waiting-list.md`, and put the reason in `lessons.md` if it's new, so nobody makes it again.
 
@@ -193,6 +197,8 @@ Grade 1-10 against our best video, with the second where it is weakest. **Under 
 - **Z05** Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not, answer `n/a | nothing new this time`: that is a good answer. Never add something just to have added something. (U, 2026-12-30: "when something new is added, it has to be useful and it has to add value")
   of the video depends on it")
 - **Z04** Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one task later.
+- **Z06 ★** **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, when everything above is already good. Write 3 ideas that NO rule asks for and that make this video better or different (a detail that surprises, a picture nobody
+  expects, a better reaction, a stronger last second), as `1) ... 2) ... 3) ...`, each with its second and "made" or the reason it would make the video worse. At least one is really made and seen in the new file; "takes too long" is not a reason.
 
 ---
 ## After posting (not needed for the PASS, but the video isn't done without it)
@@ -219,4 +225,5 @@ New IDs go at the end of their stage; never reuse an old ID. Change it on `main`
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
 | 2026-12-30 | misterwhatif | mop1 and paint1, both already called finished | S25/S26 can be n/a in Part 1; "first" = hidden "both" (S27); P27 edges of a camera move; P28 falling letters |
 | 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | made WITH the list from the first idea on, `mistakes`, Z05 (user); improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |
+| 2026-12-31 | ghost | the user: "I don't want you doing enough, I want you doing the best possible" | Z06, a PASS is the minimum, no more limit of two rounds; the gate also refuses an older PASS without Z06 |
 | 2026-12-30 | lockedin | forgot1, called finished before; 11 fixes in 2 rounds | I11 everyday tools; P16 things held up; P29 small pictures; P30 the person is in the action |

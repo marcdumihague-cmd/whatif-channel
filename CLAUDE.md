@@ -16,6 +16,11 @@ a decision about the channel changes.
 **QUALITY CHECK (user rule, 2026-12-30, every chat, every video):** no video goes anywhere (trial, profile, YouTube, TikTok, the user) before it passed `youtube/quality-check.md`: 100+ questions in 7 stages,
 each answered with proof, in `episodes/<name>/quality.md` (`scripts/quality-check.py new|check`). **Use it from the first idea on (user, 2026-12-30): read a stage's questions BEFORE making that part, answer them after**, **and go through the WHOLE list again on the finished file (user, same day: "that is vital"; never skipped)**, and add to the list whenever there is something USEFUL to add, as much as possible, but never just to have added something (user, same day; it is not required after every video). `scripts/ig-post.sh` refuses a file without a PASS.
 Not good enough = improve it if the idea holds up, drop it if it isn't worth the tokens; the chat decides (user, 2026-12-30; how: `youtube/quality-check.md`).
+**"IS THERE A WAY I CAN IMPROVE IT?" (user rule, 2026-12-31, every chat, after EVERY task):** "I don't want you doing enough. I want you doing the best possible." Passing the rules is the minimum, never the goal; "good enough"
+is not a reason to stop. Every task ends with this question, and the answer is nearly always yes: look for the extra that nobody asked for and that makes it better and different.
+- **Videos: improve them right away, without asking.** It is question Z06 of the quality check and no video is posted without it. It may take longer; a stock of finished videos keeps the posting steady.
+- **Every other task** (documents, scripts, tools, plans, profiles, replies, schedules): finish what was asked, then name the best improvement in one or two lines and ASK the user before doing it. Routine jobs that send no message keep
+  their ideas for the next message; never write to the user only for that.
 **KEEP EVERYTHING UP TO DATE (user rule, 2026-12-30):** `youtube/keep-updated.md` lists every document that has to change when we learn something, and which one for which kind of news. Go through it after every
 studied video, every result and every message with a new rule. A new rule REPLACES the old one everywhere, the same hour: no old rule may stay written down as if it still counted.
 
