@@ -100,10 +100,14 @@ const Found: React.FC<P> = ({ t, a, b }) => <>
   <Stage cam={cuts(t, b, [[a, C(530, 1190, 1.3, 1), C(520, 1170, 1.5, 0)]])}><Cabin t={t} k={ease(t, a - 0.3, a + 0.15)} behind={<FX.HeartBits x={520} y={1000} t={t} at={f("found", 0.5)} n={10} />}><Actor who="NOAH" t={t} x={310} pose={KNEEL} emo={[[0, "shocked"], [f("found", 0.35), "love"]]} face={0.3} turn={0.45} {...N} {...say(t, "YOU")} /><Dog t={t} x={690} y={1270 - Math.abs(Math.sin(t * 8)) * 20} s={0.86} mood="happy" tilt={-8} look={-0.8} /></Cabin></Stage>
   <FX.Grade mood="golden" o={0.45} />
 </>;
-const Why: React.FC<P> = ({ t, a, b }) => <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 850, 1.08, -1), C(530, 830, 1.24, 0)]]), [a + 0.05])}><Cabin t={t} k={1} police><Actor who="COLE" t={t} x={850} pose="crossArms" emo="smug" face={-0.2} turn={-0.25} {...N} /><Actor who="NORA" t={t} x={360} pose={[[0, "stand"], [f("why", 0.3), "handsOnHips"]]} emo={[[0, "worried"], [s("why"), "angry"]]} face={-0.2} turn={-0.2} {...N} {...say(t, "NORA")} /></Cabin></Stage>
+const Why: React.FC<P> = ({ t, a, b }) => { const w = ease(t, a - 0.1, a + 0.45), gr = f("why", 0.42), bk = easeOut(t, gr + 0.1, gr + 0.35); return <>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 850, 1.08, -1), C(575, 880, 1.22, 0)]]), [a + 0.05, gr + 0.05])}><Cabin t={t} k={1} police>
+    <Actor who="COLE" t={t} x={850 + 40 * bk} pose={[[0, "crossArms"], [gr + 0.1, UP]]} emo={[[0, "smug"], [gr + 0.05, "scared"]]} face={-0.2} turn={-0.25} {...(t > gr && { look: { x: -0.7, y: 0.8 } })} {...N} />
+    <Actor who="NORA" t={t} x={lerp(60, 330, w)} pose={[[0, "stand"], [a + 0.45, "handsOnHips"]]} walk={w < 1 ? 1 : 0} emo={[[0, "worried"], [s("why"), "angry"]]} face={-0.2} turn={-0.2} {...N} {...say(t, "NORA")} />
+    <Dog t={t} x={620 + 30 * bk} y={1290 - Math.sin(bk * Math.PI) * 50} s={0.78} mood={t > gr ? "growl" : "alert"} look={t > gr ? 1 : -0.7} wag={t > gr ? 0 : 0.6} />
+  </Cabin></Stage>
   <FX.Grade mood="emergency" o={0.35} />
-</>;
+</>; }; // Biscuit knows who tried to drown him
 const Stole: React.FC<P> = ({ t, a, b }) => { const c = f("stole", 0.6); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(480, 850, 1.06, 2), C(480, 835, 1.14, 0)], [c, face(700, 600, 1.75, -4), face(700, 595, 2.0, -5)]], 1.4), [c])}><Cabin t={t} k={1} police><Actor who="COLE" t={t} x={700} seed={4} pose="pointAt" emo={[[0, "angry"], [s("stole") + 0.1, "furious"]]} face={-0.3} turn={-0.35} {...N} {...say(t, "COLE")} /></Cabin></Stage>
   <FX.Grade mood="emergency" o={0.4} />
@@ -139,9 +143,10 @@ const Please: React.FC<P> = ({ t, a, b }) => <>
   <FX.Grade mood="cold" o={0.5} />
 </>;
 const Cut: React.FC<P> = ({ t, a, b }) => { const c = f("cut", 0.58); return <>
-  <Stage cam={cuts(t, b, [[a, C(530, 1120, 1.2, -1), C(530, 1110, 1.32, 0)], [c, C(500, 1100, 1.36, 1), C(500, 1090, 1.45, 0)]], 0.8)}><Cabin t={t} k={1} police><Actor who="NOAH" t={t} x={330} pose={{ ...KNEEL, L: { x: 300, y: 130, h: 80, s: "open", z: 1 } }} emo={[[0, "worried"], [c, "sad"]]} face={0.35} turn={[[0, 0.45], [c, 0.1]]} {...N} {...say(t, "YOU")} /><Actor who="SAM" t={t} x={760} s={1.05} pose="handsClasped" emo="sad" tears face={-0.3} turn={-0.4} {...N} /></Cabin></Stage>
+  <Stage cam={cuts(t, b, [[a, C(530, 1120, 1.2, -1), C(530, 1110, 1.32, 0)], [c, C(550, 1100, 1.28, 1), C(555, 1090, 1.36, 0)]], 0.8)}><Cabin t={t} k={1} police><Actor who="SAM" t={t} x={860} s={1.05} pose="handsClasped" emo={[[0, "sad"], [f("cut", 0.35), "worried"]]} tears face={-0.3} turn={-0.4} {...N} />
+    <Holding thing={<Dog t={t} x={590} y={1270} s={0.8} mood="alert" look={t > c ? -0.8 : 0.6} wag={0.5} />} who="NOAH" t={t} x={270} pose={{ ...KNEEL, L: { x: 262, y: 175, h: 80, s: "open", z: 1, touch: "hand" as const } }} emo={[[0, "worried"], [c, "sad"]]} face={0.35} turn={[[0, 0.45], [c, 0.1]]} {...N} {...say(t, "YOU")} /></Cabin></Stage>
   <FX.Grade mood="cold" o={0.35} />
-</>; };
+</>; }; // his hand is on the camera, so you see WHAT gets cut
 const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.22), r = f("vote", 0.78), see = r + 0.4; return <>
   <Stage cam={cuts(t, b, [[a, C(540, 800, 1.04, 0), C(545, 790, 1.08, 0)], [q, C(560, 800, 1.06, 1), C(560, 795, 1.1, 0)], [r, C(545, 800, 1.04, 0), C(545, 795, 1.07, 0)]], 0.7)}>
     <Cabin t={t} k={1} police front={t > q && t < r && <Cuffs x={lerp(1400, 900, easeOut(t, q, q + 0.3))} y={1100} t={t} s={0.8} />}>

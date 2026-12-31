@@ -176,9 +176,9 @@ P30 | yes | Cole's boot is seen on the painting at 13.0-14.3 s while mud stripes
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | yes | 92 frames, one every half second, looked at in order. Seen: 13.0 s boot starts 0.3 s before the narrator's word (fine), 18.5 s caption over the painting's lower frame, 15.0 s wipe crosses "Wait!" for 0.2 s.
+F01★ | yes | 12-31: first new file looked at every half second (92 frames): the $9,000 only a label at 27 s, the phone on empty purple, the painted cat not noticing the fire: all fixed in the next one.
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
-F02★ | yes | Purple wipe 14.9-15.2 s, ink splash 23.4-23.7 s, star burst 39.4-39.7 s: each under 0.4 s, nothing half-drawn left after.
+F02★ | yes | Purple wipes 6.5 s and 15 s, ink 23.9 s, star burst 40.5 s: each under 0.4 s, nothing half-drawn left after.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
 F03★ | yes | Strips at 0, 18.9 and 31.8 s: closed on "b" of burn, open on "all", round on "Why", closed in the pause. Lip score 0.65.
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
@@ -188,11 +188,11 @@ F05★ | yes | Retold without sound: he burns a $30M painting without knowing, t
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
 F06 | yes | Shots 1-3 s. Longest: vote 5.6 s, with cards, price flip, his laugh and the pill inside it. Phone 2.4 s with the match at 7.3 s.
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
-F07 | yes | Last word at 45.1 s, end 45.6 s, everything moves. It can run into "Burn it all!".
+F07 | yes | Last word at about 45.5 s, end 46.0 s, everything moves. It can run into "Burn it all!".
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Never posted anywhere; the version Ghost had is replaced: new title, opening framing, faces, ten cameras.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | After the last change the whole film was rendered and all 92 frames looked at again. Only the opening title changed colour on 12-30: the new file was compared frame by frame with the one looked at before (same picture from 4 s to the end, same sound) and the first seconds were looked at again.
+F09 | yes | Newest file (06:20 UTC): whole film looked at in order, the changed parts (26.7-29.7 s and 40.4-45.8 s) at 3 a second, all lines transcribed from the mp4. Nothing left to fix.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -214,13 +214,13 @@ G02★ | 8 | Weakest at 6.8-10.4 s: the phone explains and nobody fights for 3.6
 <!-- Villain and injustice: I'm angry -->
 G03★ | 8 | Weakest at 18 s, where he laughs like any bully; the boots at 13 s are the real cruelty.
 <!-- Feeling: something touches me -->
-G04★ | 9 | "Her husband's" now shows him: the old photo at 22 s. Weakest at 27 s: the college money is only a label.
+G04★ | 9 | The old photo at 22 s, and the savings jar at 27 s. Weakest at 23 s: Grandma stays quiet while Nora fights for her.
 <!-- Easy to follow, also without sound -->
 G05★ | 9 | Weakest at 36 s: you must hold "copy" and "which one" together.
 <!-- Drawing: faces, bodies, light, colours -->
-G06★ | 8 | The photo breaks the yard at 22 s. Weakest: the same yard behind the rest.
+G06★ | 9 | Phone in your hand, old photo, jar at night and the kitchen break the yard. Weakest: 9-20 s is one place.
 <!-- Movement and rhythm: never boring -->
-G07★ | 8 | Weakest at 26.5-28.7 s: he only looks down at his phone.
+G07★ | 9 | He fills the jar at 27 s instead of looking at a phone. Weakest at 18 s: Noah only listens.
 <!-- Voice, sound, mouths -->
 G08★ | 8 | Silence before the twist. Weakest: nobody human here has heard it.
 <!-- Ending: I want to comment or see the next part -->
@@ -237,5 +237,5 @@ Z03★ | yes | Yes: the clearest choice we have, and the twist is one picture. W
 Z05★ | yes | It missed the edges of camera moves and falling letters: P27 and P28 are new, with this film as the example; S27 got the hidden "both" from mop1.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | no | Asked with the hand-over on 2026-12-30: Ghost looks at this file before it trials it on 01-01.
-Z06★ | fixed | 1) 22 s: "her husband's" shows the old photo, and the cat in it really looked like that: made. 2) last second: the corner of the painting catches fire while you still have to choose: made. 3) 31.3 s: Grandma looks left and right in silence before she tells her secret: made. All seen in the new file.
-VERDICT: PASS 2026-12-30 19:35 UTC [c651a1291b054d4fb8fd1cb5db1086b2]
+Z06★ | fixed | Looked again until nothing better came up (3 rounds). Made: 7 s your own hand holds the phone in the yard, no empty background; 22 s the old photo, and the real cat looked like that; 27 s the $9,000 is a jar you filled for 3 summers; 31.3 s Grandma looks left and right in silence; 41 s you hug the jar in option A; 45 s the corner catches fire and the painted cat notices, wide-eyed through the mud. Not made: Cole overhears Grandma (then he knows about the copy and the vote falls apart). Last look at the newest file: nothing left that makes it better.
+VERDICT: PASS 2026-12-31 06:21 UTC [9fe1db269c073ec537d44464475a8a12]

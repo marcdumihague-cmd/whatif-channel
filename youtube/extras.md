@@ -26,7 +26,18 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | blind1 (ghost) | 20.7 s: we look through his dark glasses and see what he saw | the twist is SEEN, not told | | | |
 | 12-31 | blind1 (ghost) | 11 s: a newspaper sticks out of the blind man's chair | people watch again, and write about it | | | |
 | 12-31 | blind1 (ghost) | 28.2 s: he shouts "thief" while stolen bills fall out of his own jacket | anger, comments | | | |
+| 12-31 | dog2 (misterwhatif) | 15.7 s: the dog bites the corner off the $50,000 cheque | laugh, comments | | | |
+| 12-31 | dog2 (misterwhatif) | 25.9 s and 33.5 s: the dog growls at the villain, then jumps in front of the handcuffs | love for the dog; he knows the truth | | | |
+| 12-31 | dog2 (misterwhatif) | 31.3 s: we see what she remembers (him, dripping, with hearts) | you understand why she believes him | | | |
+| 12-31 | dog2 (misterwhatif) | last second: he sees that the collar camera is filming | want Part 2 | | | |
+| 12-31 | mop1 (misterwhatif) | 16 s: silence after "She's my mom", his laugh dies while the whole room films HIM | goosebumps, rewatch | | | |
+| 12-31 | mop1 (misterwhatif) | 43 s: option B shows him in her uniform and yellow gloves | votes, shares | | | |
+| 12-31 | mop1 (misterwhatif) | 41.5 s: he understands what is on that phone | option A feels good too | | | |
+| 12-31 | paint1 (misterwhatif) | 22 s: the old photo of Grandpa, and the cat really looked like that | laugh and feel at once | | | |
+| 12-31 | paint1 (misterwhatif) | 27 s: the $9,000 is a jar he filled for 3 summers, and he hugs it at the vote | option A hurts | | | |
+| 12-31 | paint1 (misterwhatif) | 45 s: the painting catches fire and the painted cat notices | laugh, rewatch, comments | | | |
 
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |
 |---|---|---|
+| Someone who knows the truth but can't talk (pet, baby) reacts to every lie | dog2 | any story with a liar |
