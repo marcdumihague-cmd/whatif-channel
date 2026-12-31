@@ -390,3 +390,5 @@ Also: the mood of the light follows the story (pale = safe, dark = danger) and t
   a prop in a hand: own `Pose` object with the wrist target, draw the prop BEFORE the person so the fingers lie over it, and check its colour against what is behind it (yellow juice vanished on a yellow window);
   list pages (bills, belongings): the first card comes in 0.2 s before the cut, otherwise the page is empty for half a second; `Fit.flowers` = holiday shirt.
   `scripts/render-hq.sh` now copies only the film's own sound folder (it copied 700 MB per render and filled the disk); stills: `PUBLIC_DIR` for `sheet.mjs`.
+
+**A new man without a new kit (2026-12-31, mask1):** `CAST.X.bald: true` = no hair + full beard in the hair colour; `Object.assign(BUILD.X, {...})` in the film's own `cast.tsx` changes the body (belly = `ww` bigger than `cw`; muscles = `k` 1.3 + `sw` 150); `FIT.X.cut: 0.42` = muscle shirt with drawn arm muscles, `FIT.X.chain` = gold chain (both on `kind: "tee"`, `short: true`). Look again at every shot where a wider body can cover a face.

@@ -50,7 +50,7 @@ S09 | yes | you're down at 8, then he recognises your eyes, then the choice
 <!-- Read every line and ask: would anybody notice if it was gone? Cut those. No repeated information, no recap in the last third. (U) -->
 S10★ | fixed | cut from 161 to 145 words: '1 mask line', the list of car, boat and ring (now only in the picture), 'That word again' (the picture cuts back to breakfast)
 <!-- The villain is hateful for what he DOES, the insult really hurts, and he isn't a copy of the villain in our other series. (U) -->
-S11★ | yes | He insults, steals, gambles the house and cheats, all on screen. No other villain of ours is a gambling stepfather
+S11★ | fixed | He insults, steals, gambles the house and cheats, all on screen. The user saw he was the same moustache man as in the kidney and dog series: now bald, black beard, big belly, undershirt, gold chain. Nobody like him on the other channels
 <!-- Why does the lie work? One line makes it believable. (N: "he says he's her boyfriend" was weak until one line explained it) -->
 S12 | yes | why it works: you never speak in the ring and he never really looks at you at home
 <!-- The crush or victim is a person with her own want, not a prize. Everyone is introduced the first time they appear. -->
@@ -94,7 +94,7 @@ S32★ | yes | Against kidney1 (457K): shout instead of narrator, stake at 2 s (
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
-V01★ | yes | finished file transcribed: every sentence matches, no WARNING. Ears needed: RICK and NANA, both new voices
+V01★ | yes | finished file transcribed: every sentence matches, no WARNING. The user listened and approved Rick and Nana (2026-12-31)
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
 V02★ | yes | mix.py: first line -13.6 dB, others up to -17.0 dB, 16.2 dB above music and effects; only one punch thump under it
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
@@ -194,7 +194,7 @@ F07 | yes | 1.15 s after "A or B?" with both people moving; ring to ring, so the
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | never posted; no line or drawing from another episode
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | rendered 7 times and looked at again after each one; round 6 showed the sleeve over the box
+F09 | yes | rendered 8 times and looked at again after each one; round 6 showed the sleeve over the box
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -226,7 +226,7 @@ G06★ | 8 | weakest 24.2-26 s: the bet slip on the table is still simpler than 
 <!-- Movement and rhythm: never boring -->
 G07★ | 8 | weakest 28-29.5 s: Nana talks while you only listen
 <!-- Voice, sound, mouths -->
-G08★ | 7 | mouths 0.58; weakest: nobody has heard Rick's and Nana's new voices yet
+G08★ | 8 | mouths 0.58, also readable inside the beard; the user approved both new voices
 <!-- Ending: I want to comment or see the next part -->
 G09★ | 8 | both choices are wins and both cost something; weakest 45.6-47.2 s: three things on a plain background
 <!-- New: nothing on our accounts looks or feels like this one -->
@@ -236,11 +236,11 @@ Z01★ | yes | 44 s no reason to bet again (new vote), 14 s floating envelope (h
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | the whole ending: the hole in the vote and the box picture came out of S27, S33 and Z07; and every hand now really holds what it carries
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
-Z03★ | yes | yes: power, villain and twist clear in 6 s, an ending that uses what was planted; only the two new voices still need ears
+Z03★ | yes | yes: power, villain and twist clear in 6 s, an ending that uses what was planted; the user approved the voices
 <!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
 Z05 | yes | added to P12 on main: things carried are really held, at the start of a shot too; and to S27: does the option still make sense after what just happened?
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 | yes | Ghost found 5 things in version 1, all changed; this newer file goes back to Ghost before the trial
+Z04 | yes | Ghost found 5 things in version 1, all changed; the user saw version 3 and asked for a stronger you and another villain: both done
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | 4th round added: Rick finally holds the cereal box next to your face (44-45 s), key tag turns from HERS to YOURS on the word, real gloves for the others. Last look at the newest file: nothing better without a new script
 
@@ -254,13 +254,13 @@ F10★ | yes | 61 pictures looked at large. The first round found 11 things the 
 G11★ | 8 | I'd tell: 'he eats next to a box with the boxer's face and only sees it at the end'. Weakest 45.6-47.2 s: the car, boat and ring are a list, not a scene
 Z07★ | fixed | 1 'He knows it's you and bets again?' fixed: new vote. 2 'Same glasses, same plaster, is he blind?' true and now the joke: the box at 7, 13 and 44 s. 3 'His arms are a knot at the end' fixed, 48 s. 4 'The envelope floats' fixed, 14 s. 5 'He wins a car, a boat, a ring, whose?' the words above say NEXT WEEK HE BETS, 45.7 s
 
-LOOKED AT [a364f6ac12e05fa97d6a225f4aed693e]
+LOOKED AT [eb64c160c44ca131f54c8cf7238660e8]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | Break him! I | you, mask, glasses, mouth open, orange glove at your chest; Rick screams behind the rope, key with HERS beside him; title gold | ok
 LOOK 1.0 | I bet my wife's house | you bend from the hit, eyes shut, plaster on cheek; Rick shouts; orange glove goes back | ok
 LOOK 2.0 | house on this! | second hit, white ring at your ribs, eyes wide; Rick teeth and mouth open | ok
-LOOK 3.0 | That's your stepdad. He has | Rick alone, chest out, blinks, key HERS in his raised hand, label being written | ok
-LOOK 4.0 | That's your stepdad. He has | you alone in the mask, fists up, look at Rick's side, mouth shut | ok
+LOOK 3.0 | That's your stepdad. He has | Rick alone, bald, black beard, white shirt over a big belly, gold chain, blinks, key HERS in his raised hand, label being written | ok
+LOOK 4.0 | That's your stepdad. He has | you alone in the mask, bare thick arms, fists up, look at Rick's side, mouth shut | ok
 LOOK 5.0 | no idea that's you in | your glove lifts the mask onto your hair, half smile, label YOU | ok
 LOOK 6.0 | in the mask. | mask back on, one eyebrow up, smile, glove leaves the face | ok
 LOOK 7.0 | hurt a fly, weakling! | kitchen: Rick flicks your ear, laughs, fly in front of his cheek; you shocked; box with masked face and key on the table | ok
@@ -273,7 +273,7 @@ LOOK 13.0 | keeps helping us? | Mom smiles and looks up, you lean away with a sm
 LOOK 14.0 | You do. Every | night, you hold the blue envelope by its corner, worried, open mailbox beside you | ok
 LOOK 15.0 | do. Every Friday. With your | your arm reaches into the mailbox, hand on it, sad eyes free of the drips | ok
 LOOK 16.0 | With your prize money. | you in the ring, fan of money in one glove, other arm up, laugh | ok
-LOOK 17.0 | I'll take that | Rick grins behind Mom, her smile is free, envelope at her chest, his arm comes round | ok
+LOOK 17.0 | I'll take that | Rick grins in his beard next to Mom, her smile is free, envelope at her chest, his arm comes round | ok
 LOOK 18.0 | the bank, babe. | you bite your teeth, spoon in your fist, Mom's shoulder beside you | ok
 LOOK 19.0 | takes it to the bookie. | Rick holds a fan of money out to the bookie, who smiles with folded hands; board Butcher against Midnight | ok
 LOOK 20.0 | He loses it all. So | Rick grabs his head, mouth open; bookie laughs and pulls the money away; LOST IT ALL | ok
@@ -289,8 +289,8 @@ LOOK 29.0 | bet the house, kid. Hit | Nana with teeth, label whole; you listen, 
 LOOK 30.0 | kid. Hit something! | water in your face, you jump, Nana holds both fists forward | ok
 LOOK 31.0 | 1 punch, and it's | you wind up with a glowing glove; the redhead is afraid; 1 PUNCH | ok
 LOOK 32.0 | and it's over. But Rick | closer: his eyes wide, your mouth open, glove behind you glows | ok
-LOOK 33.0 | But Rick grabs your foot. | Rick's red sleeve, hand with ring round your ankle, black boot, rope above | ok
-LOOK 34.0 | (no voice) | you tip backwards, eyes wide; Rick laughs behind the rope; redhead angry with fists up | ok
+LOOK 33.0 | But Rick grabs your foot. | Rick's bare arm with a gold watch, hand with ring round your ankle, black boot, rope above | ok
+LOOK 34.0 | (no voice) | you stumble, eyes wide, your glove passes Rick for a moment, he laughs behind the rope; redhead angry with fists up | ok
 LOOK 35.0 | (no voice) | you lie on the floor, eyes open and sad; referee shouts, 7! | ok
 LOOK 36.0 | 7! 8! | referee bends and points, 8!; you lie, eyes open | ok
 LOOK 37.0 | Stay down, weakling! | Rick laughs over the rope and points down; you lie at the lower edge | ok
@@ -301,20 +301,20 @@ LOOK 39.0 | up. And he sees your | Rick leans on the rope, one eyebrow up, looks
 LOOK 39.5 | sees your eyes. | your eyes very close in the mask, glasses, plaster, mouth shut | ok
 LOOK 40.0 | sees your eyes. | Rick close, mouth falls open, in the middle of a blink | ok
 LOOK 40.5 | (no voice) | Rick frozen, eyes huge, nobody speaks | ok
-LOOK 41.0 | Wait. I know | Rick with teeth, sweat drop, fly on his cheek | ok
+LOOK 41.0 | Wait. I know | Rick with teeth in the beard, fly beside his nose | ok
 LOOK 41.5 | Wait. I know | fly now between his eyes, he does not move | ok
 LOOK 42.0 | I know those eyes. | you rise in front of him, fists up; he stares, mouth open, fly on his nose | ok
 LOOK 42.5 | know those eyes. | you stand, white burst starts between you: page change | ok
 LOOK 43.0 | Win the house, | the redhead flies off your punch, card A | ok
-LOOK 43.5 | Win the house, but he'll | house with key YOURS in front of your glove, you smile, both cards whole | ok
+LOOK 43.5 | Win the house, but he'll | house with key YOURS beside your raised fists, you smile, both cards whole | ok
 LOOK 44.0 | house, but he'll know it's | kitchen: Rick angry, holds the cereal box beside your face; your eyes are shut for a blink | ok
 LOOK 44.5 | know it's you? Or lose, | he and you with huge eyes: he sees it; box face between you | ok
 LOOK 45.0 | you? Or lose, and next | Rick cheers with both arms up, eyes shut; you on the floor, smile | ok
-LOOK 45.5 | you? Or lose, and next | Rick still cheers, head back, you smile on the floor, Follow pill between you | ok
+LOOK 45.5 | you? Or lose, and next | same, Follow pill | ok
 LOOK 46.0 | and next week he bets | red car, boat on a wave, NEXT WEEK HE BETS | ok
 LOOK 46.5 | he bets everything? A or | car, boat, ring, none touches the pill | ok
-LOOK 47.0 | he bets everything? A or | car, boat and ring all on screen, nothing touches the cards or the pill | ok
+LOOK 47.0 | he bets everything? A or | same, everything free | ok
 LOOK 47.5 | everything? A or B? | you fists up, look at us; Rick behind you, hands on his cheeks, eyes free | ok
-LOOK 48.0 | A or B? | you look at us with fists up, Rick behind you with hands on his cheeks, a bit closer | ok
+LOOK 48.0 | A or B? | same, A or B, closer | ok
 LOOK 48.5 | (no voice) | same, last picture, two clear people, nothing covered | ok
-VERDICT: PASS 2026-12-31 19:00 UTC [a364f6ac12e05fa97d6a225f4aed693e]
+VERDICT: NOT YET 2026-12-31 19:15 UTC, 1 open

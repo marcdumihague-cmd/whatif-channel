@@ -3,11 +3,12 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { DAY, Plane, Stage } from "../hq/core";
 import { BigFaces, Boxer, CAST } from "../hq/head";
-import { Actor, FIT, PROM } from "../hq/body";
+import { Actor, BUILD, FIT, PROM } from "../hq/body";
 export const BLUE = "#1FA8FF"; // belongs to Midnight only: mask, gloves, plaster, envelopes
-// Rick, the stepdad: tracksuit, gold chain, slick hair and a moustache
-Object.assign(CAST.HALE, { skin: "#EDB08C", hair: "#4A2E24", brow: "#3A231C", iris: "#6E7F3A", age: 1 });
-Object.assign(FIT.HALE, { kind: "jacket", top: "#C2322E", sleeve: "#C2322E", rib: "#96201F", under: "#F7F2E8", pants: "#96201F", shoe: "#F7F2E8", sole: "#FFFFFF", short: false });
+// Rick, the stepdad: bald, black beard, big belly in an undershirt, gold chain (user, 2026-12-31: not the moustache man of the other channels)
+Object.assign(CAST.HALE, { skin: "#EDB08C", hair: "#2C2228", brow: "#2C2228", iris: "#6E7F3A", age: 1, bald: true, bw: 17 });
+Object.assign(BUILD.HALE, { sw: 160, cw: 160, ww: 186, hw: 152, k: 1.24, nw: 50 });
+Object.assign(FIT.HALE, { kind: "tee", top: "#F6F1E6", sleeve: "#F6F1E6", rib: "#C2322E", under: "#F6F1E6", pants: "#B32A2A", belt: "#C2322E", chain: "#FFD23F", shoe: "#F7F2E8", sole: "#FFFFFF", short: true });
 // Mom: same skin and hair as you
 Object.assign(CAST.GWEN, { skin: "#BC8258", hair: "#3A2522", brow: "#2A1A19", iris: "#7A4A26", age: 0.2 });
 Object.assign(FIT.GWEN, { kind: "cardigan", top: "#F29BB2", sleeve: "#F29BB2", rib: "#D97C96", under: "#FFF6E4", pants: "#4A5C8C", shoe: "#FFFFFF", sole: "#F2E8DA" });
@@ -23,9 +24,10 @@ for (const [k, top, c] of [["COLT", "#F2F0F6", "#B23AEE"], ["DEAN", "#2E4A36", "
 // the bookie
 Object.assign(CAST.TANNER, { skin: "#C98F66", hair: "#1E1A26", brow: "#1E1A26", iris: "#4A3420", age: 0.3 });
 Object.assign(FIT.TANNER, { kind: "cardigan", top: "#1F7A4D", sleeve: "#F7F5FA", rib: "#175E3B", under: "#F7F5FA", pants: "#2A2E40", shoe: "#1C1C26", sole: "#0E0E14" });
-// you: at home the big hoodie, in the ring Midnight
+// you: at home the big hoodie, in the ring Midnight; broad shoulders and thick arms (user, 2026-12-31: a little stronger)
+Object.assign(BUILD.MILO, { sw: 152, cw: 142, ww: 108, hw: 106, k: 1.3, nw: 42 });
 Object.assign(FIT.MILO, { top: "#8C93A8", sleeve: "#8C93A8", rib: "#6F768C", under: "#8C93A8", pants: "#4A5C8C", shoe: "#FFFFFF", sole: "#FFFFFF" });
-PROM.MILO = { kind: "tee", top: "#17182E", sleeve: "#17182E", rib: BLUE, under: "#17182E", pants: BLUE, belt: "#FFFFFF", emblem: "#FFFFFF", shoe: "#17182E", sole: BLUE, short: true, glove: BLUE };
+PROM.MILO = { kind: "tee", top: "#17182E", sleeve: "#17182E", rib: BLUE, under: "#17182E", pants: BLUE, belt: "#FFFFFF", emblem: "#FFFFFF", shoe: "#17182E", sole: BLUE, short: true, cut: 0.42, glove: BLUE };
 type A = React.ComponentProps<typeof Actor>;
 const HOME = { lift: null, c: BLUE };
 export const You: React.FC<Omit<A, "who">> = (p) => <Boxer.Provider value={HOME}><Actor who="MILO" {...p} /></Boxer.Provider>;
