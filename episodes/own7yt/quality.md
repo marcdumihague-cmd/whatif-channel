@@ -218,7 +218,7 @@ G09★ | 9 | a face in the dark that people can recognise from Part 1
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 7 | a late part of a known series
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
-Z01★ | fixed | 1) 2.4-6.5 s one still picture right after the hook: live TV, then jail. 2) 7-12 s slow recap: company and payment. 3) 37-51 s you alone in your room for 14 s: jail door, dark office, both choices shown
+Z01★ | fixed | 1) 2.4-6.5 s one still picture right after the hook: live TV, then jail. 2) 7-12 s slow recap: company and payment. 3) 37-51 s you alone in your room for 14 s: jail door, dark office, both choices shown; 4) 12-31: your arm and the check went through the glass 0-28 s: arms down, check at your chest, you stand further back at 24 s
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | ten new pictures, sound effects that were missing, a two-line title in one colour
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
@@ -229,70 +229,70 @@ Z05 | yes | a card can say "sound from the mix list" while the list has nothing:
 Z04 | yes | made 12-23, checked 12-30, looked at with fresh eyes today: that found all of this
 Z06★ | yes | Round 1, made: palm banging on the glass with hand marks; your company with you in front; he pays the fake heir; Ella's face at "I'm your dad"; the check stops at the glass; his face at "far away from you"; he walks out of jail; somebody in the dark presses SEND; the ending shows both choices. Round 2 on the new file, made: "yesterday he called you a thief" as live TV. Round 3, whole file again: naming the shadow would spoil Part 8, more laughing inmates would only repeat. Round 4, made: the person in the dark is a real shadow without a face (was a dark face with bright eyes); the whole new file was looked at again. Nothing else found
 
-LOOKED AT [1aaeb6db5fa2641121772bbfcf67b023]
+LOOKED AT [ec349563c241e33c9dbc970a657e21c9]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
-LOOK 0.0 | Kid! Pay my |  | 
-LOOK 1.0 | Pay my bail! I'll give |  | 
-LOOK 2.0 | give you anything! |  | 
-LOOK 3.0 | Yesterday he called |  | 
-LOOK 4.0 | you a thief. Today he's |  | 
-LOOK 5.0 | thief. Today he's begging. Through |  | 
-LOOK 6.0 | he's begging. Through glass. |  | 
-LOOK 7.0 | You're 16. You |  | 
-LOOK 8.0 | You're 16. You secretly |  | 
-LOOK 9.0 | You're 16. You secretly |  | 
-LOOK 10.0 | own his company. He paid |  | 
-LOOK 11.0 | paid a man to steal |  | 
-LOOK 12.0 | to steal it. |  | 
-LOOK 13.0 | leave him in jail. But |  | 
-LOOK 14.0 | in jail. But Ella gets |  | 
-LOOK 15.0 | gets a say. |  | 
-LOOK 16.0 | Ella, baby. Tell |  | 
-LOOK 17.0 | baby. Tell him to pay. |  | 
-LOOK 18.0 | him to pay. I'm your |  | 
-LOOK 19.0 | (no voice) |  | 
-LOOK 20.0 | is 1 million dollars. Your |  | 
-LOOK 21.0 | dollars. Your bail. |  | 
-LOOK 22.0 | Yes! Give it |  | 
-LOOK 23.0 | it to me! Slide it |  | 
-LOOK 24.0 | Slide it under! |  | 
-LOOK 25.0 | You said I |  | 
-LOOK 26.0 | can't even afford her dinner. |  | 
-LOOK 27.0 | afford her dinner. So it's |  | 
-LOOK 28.0 | So it's hers. |  | 
-LOOK 29.0 | for my own place, Dad. |  | 
-LOOK 30.0 | own place, Dad. Far away |  | 
-LOOK 31.0 | Far away from you. |  | 
-LOOK 32.0 | The guard drags him |  | 
-LOOK 33.0 | drags him back. Past every |  | 
-LOOK 34.0 | back. Past every laughing inmate. |  | 
-LOOK 35.0 | every laughing inmate. |  | 
-LOOK 36.0 | Ella! Ella, wait! |  | 
-LOOK 37.0 | Ella! Ella, wait! |  | 
-LOOK 38.0 | That night, your phone |  | 
-LOOK 39.0 | your phone buzzes. |  | 
-LOOK 39.5 | He's out. Somebody |  | 
-LOOK 40.0 | He's out. Somebody paid |  | 
-LOOK 40.5 | He's out. Somebody paid |  | 
-LOOK 41.0 | He's out. Somebody paid |  | 
-LOOK 41.5 | paid his bail. |  | 
-LOOK 42.0 | paid his bail. |  | 
-LOOK 42.5 | Who would pay |  | 
-LOOK 43.0 | would pay a million dollars |  | 
-LOOK 43.5 | a million dollars for him? |  | 
-LOOK 44.0 | a million dollars for him? |  | 
-LOOK 44.5 | (no voice) |  | 
-LOOK 45.0 | The bank says it came |  | 
-LOOK 45.5 | it came from your company. |  | 
-LOOK 46.0 | from your company. Your own |  | 
-LOOK 46.5 | company. Your own account. |  | 
-LOOK 47.0 | Your own account. |  | 
-LOOK 47.5 | Find the traitor |  | 
-LOOK 48.0 | the traitor in your company, |  | 
-LOOK 48.5 | in your company, or make |  | 
-LOOK 49.0 | in your company, or make |  | 
-LOOK 49.5 | her dad talk? Which one |  | 
-LOOK 50.0 | her dad talk? Which one |  | 
-LOOK 50.5 | talk? Which one would you |  | 
-LOOK 51.0 | would you pick? |  | 
-VERDICT: PASS 2026-12-31 09:09 UTC [1aaeb6db5fa2641121772bbfcf67b023]
+LOOK 0.0 | Kid! Pay my | Her dad pale in orange with a sweat drop, hands coming at the glass; half of you behind it on the left, title above both | ok
+LOOK 1.0 | Pay my bail! I'll give | His palm has just hit the glass, white hand marks and impact lines, his mouth open on 'bail' | ok
+LOOK 2.0 | give you anything! | You close, smirking behind the glass with his hand marks on it, your arm hangs on your own side | ok
+LOOK 3.0 | Yesterday he called | Live TV in the office: he in the green jacket, furious, arm pointing right, red bar THIS KID IS A THIEF | ok
+LOOK 4.0 | you a thief. Today he's | Same live picture, camera closer, red bar whole, a shocked blonde colleague cut by the left edge | ok
+LOOK 5.0 | thief. Today he's begging. Through | Wide: you left in a blink, he right with his palm on the glass, sign COUNTY JAIL VISITING ROOM, an inmate on the phone behind him | ok
+LOOK 6.0 | he's begging. Through glass. | Same view, he begs with sad eyes, you look bored, sign readable over the legs | ok
+LOOK 7.0 | You're 16. You | Closer on you and him with the glass between, card PREVIOUSLY above the post | ok
+LOOK 8.0 | You're 16. You secretly | You frown at him, his palm still on the glass, eyes shut in a blink | ok
+LOOK 9.0 | You're 16. You secretly | You with hands on hips in front of VANCE MOTORS, label 16 SECRETLY OWNS HIS COMPANY across the hoodie | ok
+LOOK 10.0 | own his company. He paid | Same shot of you proud before the company, the sign above your hair, feet on the ground | ok
+LOOK 11.0 | paid a man to steal | He hands green notes to the old man in glasses and suit, label $50,000 THE FAKE HEIR under the money | ok
+LOOK 12.0 | to steal it. | Same handover, both grin, a colleague watches behind them | ok
+LOOK 13.0 | leave him in jail. But | Back in jail: you bored left, he stares with round eyes, Ella's hair just coming in at the left | ok
+LOOK 14.0 | in jail. But Ella gets | Ella walks in beside you, worried, he looks at her through the glass | ok
+LOOK 15.0 | gets a say. | Ella sad with her hands together next to you, he waits with his palm on the glass | ok
+LOOK 16.0 | Ella, baby. Tell | Close on him, sweet eyes, talking; you behind the glass at the left edge with a flat mouth | ok
+LOOK 17.0 | baby. Tell him to pay. | Same close view, his mouth open on 'him', an inmate on the phone behind his shoulder | ok
+LOOK 18.0 | him to pay. I'm your | His eyes shut and a fake sweet smile on 'I'm your dad' | ok
+LOOK 19.0 | (no voice) | Ella hurt with her hands together, you bored beside her with the check at your chest, his eye wide behind the glass | ok
+LOOK 20.0 | is 1 million dollars. Your | You hold the check in front of your own chest, Ella worried beside you, his eye wide at the right | ok
+LOOK 21.0 | dollars. Your bail. | Big card HIS BAIL $1,000,000 in green over your hands, faces of all three free above it | ok
+LOOK 22.0 | Yes! Give it | He beams with closed eyes, hands together; at the left you stay flat with the check at your chest | ok
+LOOK 23.0 | it to me! Slide it | Same, mouth closed between words, the check still on your side of the glass | ok
+LOOK 24.0 | Slide it under! | You reach the check to the glass, smirking, he opens his mouth, hands together, nothing passes through | ok
+LOOK 25.0 | You said I | Card with his old insult about her dinner; you with the check at your chest, Ella sad, he with a wavy mouth | ok
+LOOK 26.0 | can't even afford her dinner. | You speak, the check in front of you, his mouth goes wavy with fear | ok
+LOOK 27.0 | afford her dinner. So it's | The check leaves your hands; Ella still sad, you look at her, he stares | ok
+LOOK 28.0 | So it's hers. | SO IT'S HERS in green; Ella with the check in her hand and an open mouth, he shocked behind the glass | ok
+LOOK 29.0 | for my own place, Dad. | Ella angry and speaking, holding the check up in front of you, you smile | ok
+LOOK 30.0 | own place, Dad. Far away | Same two, label HER OWN PLACE above the check, no face covered | ok
+LOOK 31.0 | Far away from you. | He alone behind the glass, pale, round eyes, round mouth, arms hanging | ok
+LOOK 32.0 | The guard drags him | The officer in blue with a gold star stands at his shoulder, he has a wavy mouth, you watch with hands on hips | ok
+LOOK 33.0 | drags him back. Past every | The officer steps back with him, no fist or arm sticking out behind anybody's head | ok
+LOOK 34.0 | back. Past every laughing inmate. | HA HA HA above two laughing inmates left and right of him, he in the middle looks ashamed | ok
+LOOK 35.0 | every laughing inmate. | Same three, the inmates' eyes shut with laughter, his sweat drop, title over the hair only | ok
+LOOK 36.0 | Ella! Ella, wait! | He stretches an arm back to the glass, mouth open, the officer angry behind him | ok
+LOOK 37.0 | Ella! Ella, wait! | Same, further from the glass, his hand still out, tired eyes | ok
+LOOK 38.0 | That night, your phone | Your bedroom at night, card THAT NIGHT, you sleepy with the phone in your hand, clock 11:47 | ok
+LOOK 39.0 | your phone buzzes. | Same room, eyes half shut, phone lit in your hand beside the clock | ok
+LOOK 39.5 | He's out. Somebody | He walks out of the bright jail door in his own green jacket, smirking, news card above the COUNTY JAIL sign | ok
+LOOK 40.0 | He's out. Somebody paid | Next step of the walk, arms swinging, sign and news card whole | ok
+LOOK 40.5 | He's out. Somebody paid | Closer to us, still in the door light, smirk, words over his shoes | ok
+LOOK 41.0 | He's out. Somebody paid | Mid-step with a blink and the same small smile, whole figure in the frame | ok
+LOOK 41.5 | paid his bail. | He stops, hands on his hips, looks straight at us | ok
+LOOK 42.0 | paid his bail. | Same pose, only 'bail.' under him, shoes and shadow visible | ok
+LOOK 42.5 | Who would pay | You wide awake, eyes round, mouth open, phone in hand, news card still above you | ok
+LOOK 43.0 | would pay a million dollars | Same shot, you talk, the clock cut by the right edge behind your phone | ok
+LOOK 43.5 | a million dollars for him? | You close, mouth wide on 'dollars', card not touching your hair | ok
+LOOK 44.0 | a million dollars for him? | You between two words, eyes still round, one hand down, one with the phone | ok
+LOOK 44.5 | (no voice) | A blink on 'him?', the news card has just gone, empty dark wall above | ok
+LOOK 45.0 | The bank says it came | Red-framed bank card YOUR COMPANY MAIN ACCOUNT above you, your brows go down | ok
+LOOK 45.5 | it came from your company. | Bank card whole and readable, you angry with a closed mouth | ok
+LOOK 46.0 | from your company. Your own | Same, camera a bit closer, the card tilts, the phone stays in your hand | ok
+LOOK 46.5 | company. Your own account. | A black figure with a ponytail at a night window, a screen in front: $1,000,000 SEND? | ok
+LOOK 47.0 | Your own account. | The same figure, the screen now says SENT in white, moon to the left | ok
+LOOK 47.5 | Find the traitor | Two cards A and B appear just above the black figure, the SENT screen free, words well below it | ok
+LOOK 48.0 | the traitor in your company, | Same picture, both cards readable, the ponytail not touched by them | ok
+LOOK 48.5 | in your company, or make | Same shadow and screen, camera slowly closer, nothing overlaps | ok
+LOOK 49.0 | in your company, or make | He before the jail door, hands on hips, the sign whole under the two cards | ok
+LOOK 49.5 | her dad talk? Which one | Same, a bit closer, his smirk while the words say 'make her dad' | ok
+LOOK 50.0 | her dad talk? Which one | Same with the blue pill Follow for Part 8 next to his elbow | ok
+LOOK 50.5 | talk? Which one would you | You in the dark room, serious, looking at us, phone in hand, cards above, pill at your arm | ok
+LOOK 51.0 | would you pick? | Last picture: your determined face in the middle, A and B above, only 'pick?' under you | ok
+VERDICT: NOT YET 2026-12-31 19:29 UTC, 9 open
