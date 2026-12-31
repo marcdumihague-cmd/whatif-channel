@@ -47,6 +47,10 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | blind1 (ghost) | 36 s: Walt calmly slides his dark glasses back on | the last second isn't dead | | | |
 | 12-31 | jail2 (ghost), not posted yet | 13 s: the bars open for you and slam shut on him, and he wears your orange hoodie | the payoff is felt without words | | | |
 | 12-31 | jail2 (ghost), not posted yet | 15.5 s: her mom stands dark in the doorway, before we know what she did | people watch again, and write about it | | | |
+| 12-31 | mask1 (lockedin), not posted yet | 6-8 s: he says you couldn't hurt a fly, and you catch one without looking; at 41 s it sits on his nose while he recognises you | laugh, rewatch | | | |
+| 12-31 | mask1 (lockedin), not posted yet | 6 s: on the breakfast table stands MIDNIGHT CRUNCH with your own masked face on it, and he never notices | comments from who looks closely | | | |
+| 12-31 | mask1 (lockedin), not posted yet | 4.8 s: you lift the mask for us only, behind his back | the viewer shares the secret | | | |
+| 12-31 | mask1 (lockedin), not posted yet | 39.3 s: the same eyes twice in exactly the same place, in the mask and at breakfast, then 0.85 s of silence | goosebumps, you understand it with him | | | |
 | (waits) | kidney4 (ghost) | 1.0 s: the camera jumps onto her shouting face | fewer people leave in the first 3 s | | | |
 | (waits) | kidney4 (ghost) | 5 and 7 s: Ivy, then her dad, crossed out in red as the prices are named | the choice is clear without sound | | | |
 | (waits) | kidney4 (ghost) | 19-23 s: a sick little girl stands behind the villain, nobody mentions her; at 38.6 s she is the one who gets your heart | tears, people watch again | | | |
