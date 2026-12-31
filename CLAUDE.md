@@ -194,7 +194,7 @@ finished mp4 to the `media` branch, session 2 runs it as a trial on ghost, and t
 night videos of 2026-12-27 wait for the user's OK before any trial.
 
 **Comment replies (user rule, 2026-12-11):** every session replies to the comments on its own Instagram posts for the
-user: short, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
+user: **at most 4 words + 1 emoji, a plain "A"/"B" just an emoji or 1-2 words (user, 2026-12-31: "way too long")**, personal, emoji ok, answer questions but never promise anything, never offensive, never engage offensive
 comments. **The first hours of each new video matter most**: reply to its first comments in rounds ~30 min, 1 h, 2 h
 and 3 h after posting. Style and API: `youtube/comment-replies.md`.
 **How many to answer (user, 2026-12-29, given to sessions 2 and 3):** hours 0-2 after posting: answer ALL comments; hours 2-5: only some of them; the next day: some more.

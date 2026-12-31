@@ -1,5 +1,5 @@
 {
- "duration": 43.962,
+ "duration": 45.079,
  "lines": [
   {
    "id": "boots",
@@ -97,17 +97,17 @@
    "id": "forget",
    "scene": "gran",
    "who": "GRAN",
-   "text": "And 12 more. They're in the basement.",
+   "text": "And 12 more. His dad took them for the rent.",
    "start": 34.718,
-   "end": 37.693
+   "end": 38.802
   },
   {
    "id": "vote",
    "scene": "vote",
    "who": "NARRATOR",
    "text": "Show him? Or say nothing, and empty his basement tonight? A or B?",
-   "start": 37.953,
-   "end": 42.762
+   "start": 39.062,
+   "end": 43.879
   }
  ]
 }

@@ -1037,6 +1037,7 @@ elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1", "paint1"):  # night 
         for q in (0.05, 0.4, 0.75, 1.1): place(sfx, whoosh(0.4), S(I["boots"]) + q, 0.18)
         place(sfx, thump(), F("price", 0.32), 0.45); place(sfx, whoosh(0.7), F("copy", 0.68) - 0.1, 0.22)
         for k in range(12): place(sfx, thump(), F("forget", 0.42) + 0.1 + k * 0.06, 0.12)  # 12 paintings, one by one
+        for k in range(0, 11, 2): place(sfx, whoosh(0.35), F("vote", 0.42) + 0.3 + k * 0.12, 0.12)  # and 11 of them leave again
         place(sfx, es("splash/plunge"), S(I["boots"]) + 0.12, 0.08); place(sfx, es("paper/ball"), F("burn", 0.58) + 0.9, 0.12); place(sfx, click(), F("nora", 0.24), 0.3)  # mud; the old photo
         for q in (0.35, 0.85, 1.35, 1.85): place(sfx, es("paper/ball"), S(I["all"]) - 0.1 + q, 0.1)  # one more bill in the jar
         place(sfx, es("water/sizzle"), F("vote", 0.82) + 0.25, 0.2); place(sfx, whoosh(0.8), F("vote", 0.82) + 0.2, 0.25)  # the corner catches fire
@@ -1121,8 +1122,8 @@ elif name == "mask1":  # cues mirror video/src/mk/Film.tsx; the crowd stays far 
     place(sfx, hum(1.6), S(I["cheat"]), 0.2); place(sfx, thump(), W("cheat", "foot") + 0.85, 0.6); place(sfx, thump(), S(I["count"]) - 0.56, 0.9)  # winding up; the glove; the floor
     for w_ in ("7", "8"): place(sfx, thump(), W("count", w_), 0.35)
     for k in range(6): place(sfx, beat_, S(I["eyes"]) + k * 0.62, 0.4)
-    place(sfx, thump(), W("vote", "out"), 0.6)
-    for k in range(3): place(sfx, knock() * 0.5, (W("vote", "so") + 0.03, W("vote", "week"), W("vote", "bets") + 0.1)[k], 0.3)  # car, boat, ring
+    place(sfx, thump(), S(I["vote"]) + 0.2, 0.6)
+    for k in range(3): place(sfx, knock() * 0.5, (W("vote", "and") + 0.03, W("vote", "week"), W("vote", "bets"))[k], 0.3)  # car, boat, ring
     quiets = [(S(I["eyes"]) - 0.1, E(I["wait"]) + 0.1)]
 elif name in ("hotdog1", "forgot1"):  # cues mirror video/src/nk/<name>.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}

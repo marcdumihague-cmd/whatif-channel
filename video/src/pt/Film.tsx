@@ -130,14 +130,17 @@ const Which: React.FC<P> = ({ t, a, b }) => { const c = f("which", 0.42); return
 </>; };
 const G1 = f("forget", 0.42), money = (k: number) => "$" + (Math.round(clamp(k) * 12) * 30 || 30) + ",000,000"; // 12 paintings x 30 million
 const Forget: React.FC<P> = ({ t, a, b }) => t < G1 ? <>
-  <Stage cam={cuts(t, b, [[a, face(420, 740, 1.8, -2), face(420, 735, 2.15, 0)]], 0.7)}>
+  <Stage cam={cuts(t, b, [[a, face(420, 800, 1.35, -2), face(420, 790, 1.5, 0)]], 0.7)}>
     <Yard t={t}><Gran t={t} x={420} pose="shrug" emo="smug" face={0.25} turn={0.3} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.45} />
-</> : <Cellar t={t} a={G1} count />;
-const Cellar: React.FC<{ t: number; a: number; count?: boolean }> = ({ t, a, count }) => <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.05 * (t - a)})` }}><g transform={count ? undefined : "translate(0 130)"}><Basement t={t} at={count ? a : -9} /></g>{!count && <rect width={1080} height={134} fill="#2A2450" />}{count && <Price t={t} at={a + 0.1} x={540} y={250} s={1.35} text={money((t - a - 0.1) / 0.85)} />}</svg><AbsoluteFill style={{ boxShadow: "inset 0 0 220px 80px #14123A" }} /></AbsoluteFill>;
+</> : <><Cellar t={t} a={G1} count /><FX.NameTag t={t} at={G1 + 0.05} until={G1 + 1.2} text="HIS DAD'S BASEMENT" x={540} y={330} c="#7B4FC0" /></>;
+const Cellar: React.FC<{ t: number; a: number; count?: boolean }> = ({ t, a, count }) => <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.05 * (t - a)})` }}><g transform={count ? undefined : "translate(0 130)"}><Basement t={t} at={count ? a : -9} out={count ? undefined : a + 0.3} /></g>{!count && <rect width={1080} height={134} fill="#2A2450" />}{count && <Price t={t} at={a + 1.4} x={540} y={250} s={1.35} text={money((t - a - 1.4) / 0.45)} />}</svg><AbsoluteFill style={{ boxShadow: "inset 0 0 220px 80px #14123A" }} /></AbsoluteFill>;
 const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.2), h = f("vote", 0.42), r = f("vote", 0.84), hot = r + 0.2, up = t < q + 0.15; // A: you point at it; B: the cellar; then it catches fire and you smile
   const me = <Actor who="NOAH" t={t} x={145} pose={[[0, { lean: 6, sh: 8, head: 4, R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 150, y: 20, h: 0, s: "grip", z: 1 } }], [q + 0.15, "stand"]]} holdL={up ? <Phone /> : undefined} emo={[[0, "determined"], [q, "smug"], [hot + 0.1, "happy"]]} face={0.3} turn={0.35} {...LI} />;
+  if (up) return <><Stage cam={cuts(t, b, [[a, C(560, 830, 1.12, 0), C(560, 820, 1.2, 0)]], 0.7)}>
+    <Yard t={t}><Actor who="COLE" t={t} x={810} seed={6} pose={{ lean: 6, sh: 14, head: 0, L: { x: 110, y: 330, h: 10, s: "open", z: 1 }, R: { x: -150, y: 322, h: 38, s: "chest" } }} emo="shocked" face={-0.35} turn={-0.4} {...LI} /></Yard>
+  </Stage><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", overflow: "visible", transform: `translate(${-250 - 500 * (1 - ease(t, a, a + 0.2))}px, 130px) scale(0.6) rotate(4deg)` }}><Search t={t} k={1} /></svg><FX.Grade mood="golden" o={0.35} />{cards(t)}</>;
   return t >= h && t < r ? <><Cellar t={t} a={h} />{cards(t)}</> : <>
   <Stage cam={cuts(t, b, [[a, C(540, 805, 1.04, 0), C(545, 800, 1.1, 0)], [q, C(555, 800, 1.1, -2), C(550, 795, 1.17, 0)], [r, C(540, 805, 1.04, 0), C(540, 800, 1.1, 0)]], 0.7)}>
     <Yard t={t}>{!up && me}
