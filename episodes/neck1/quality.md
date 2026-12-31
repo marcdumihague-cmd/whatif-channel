@@ -172,7 +172,7 @@ P27 | yes | Start and end of each move seen on the 10-a-second strips.
 <!-- A big word that leaves the screen, the hook title too: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cu -->
 P28 | yes | The title leaves on the cut at 2 s.
 <!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
-P29 | yes | The covered face and the baby photo drawn whole.
+P29 | yes | The sister's covered eyes and the photo of you as a boy, drawn whole and in the same style as the rest.
 <!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
 P30 | yes | 7.5 s: the hand seen from under the bed, as the boy sees it.
 
@@ -232,7 +232,7 @@ G09★ | 9 | Who paid him stays open.
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 9 | A crime mystery is new for all three channels.
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ | yes | 2-5 s mom smiling on "killed"; 6.5 s labels on the chin; 10.5 s badge at the caption; 17-21 s open mouth: all fixed.
+Z01★ | yes | 2-5 s mom smiling on "killed"; 6.5 s labels on the chin; 10.5 s badge at the caption; 17-21 s open mouth: all fixed. New round 12-31, from big pictures: the thumb was cut off at 0 s; a doodle face as the locket photo (now you as a drawn boy, line changed to 'your photo'); tag over the necklace; your head cut and the words over your sister's face at 20 s; words over the question mark at 32 s; badge B over the first letter: all redrawn.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | Those four, and the covered eyes instead of two children just standing.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
@@ -244,59 +244,67 @@ Z04 | yes | Looked at again after finishing the debt film.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added unasked: his hands stay in his pockets in every scene, 4 fingers from frame 0, the wall full of hands, counted fingers, the boy covering his sister's eyes.
 
-LOOKED AT [aed6054a73e8192ff77f85e2617f7fd4]
+S33★ | yes | Compared on 12-31, after the script (the question is newer). 1) six policemen jump on him: strong, but no question is left. 2) the sister hears it all: that belongs to Part 2. 3) chosen: he is trapped AND has something you need. Feeling at the last picture: "I have you, but you have an answer I want"
+S34★ | yes | "Who paid me" at 32 s is new, but it is the hook for the series, not the solution. Groom, sister, necklace and you are known by second 19, the hand by second 4
+S35★ | yes | Part 1, not the last part: killer and son stand face to face in the last six seconds and nothing is settled on purpose
+P31★ | yes | Heart on the chest of mom 2 s and bride 15 s, badge on the arm 11 s, trays on the waiters' hands 28 s, hand on the sister's eyes 20 s, chain hangs from the hand at 0 s
+P32★ | yes | 39.5 s: two large faces, you angry and he smug, hall behind them; colour only in the cards and words, that is this film's style
+F10★ | yes | Three rounds of 7 big pages: old file, second file (three more faults), final file
+G11★ | 8 | Weakest: 11-14 s, the detective on a wall of drawings stands still a bit long. "I have looked for that hand for 20 years" next to a bride who loves it is what makes me stay
+Z07★ | fixed | "Why is there a cartoon baby in it": fixed. "Can't read the B card": fixed. "How does he know": he sees your photo in the locket, that is in the picture. About the ending: "just arrest him": A. About a body: "that's five fingers": counted in the picture, 1 to 4
+
+LOOKED AT [0f1108b2ce815b0f3514ba138f2313ba]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
-LOOK 0.0 | It was my |  | 
-LOOK 1.0 | It was my grandmother's! |  | 
-LOOK 2.0 | No. Your mom |  | 
-LOOK 3.0 | Your mom wore it, the |  | 
-LOOK 4.0 | the night she was killed. |  | 
-LOOK 5.0 | (no voice) |  | 
-LOOK 6.0 | You were 9. You |  | 
-LOOK 7.0 | hid under the bed, and |  | 
-LOOK 8.0 | all you saw was his |  | 
-LOOK 9.0 | his hand. With 4 fingers. |  | 
-LOOK 10.0 | With 4 fingers. |  | 
-LOOK 11.0 | you became a detective. You've |  | 
-LOOK 12.0 | a detective. You've looked for |  | 
-LOOK 13.0 | hand for 20 years. |  | 
-LOOK 14.0 | for 20 years. |  | 
-LOOK 15.0 | Isn't he perfect? We're getting |  | 
-LOOK 16.0 | We're getting married! |  | 
-LOOK 17.0 | She's your little |  | 
-LOOK 18.0 | your little sister. She was |  | 
-LOOK 19.0 | She was 4 that night. |  | 
-LOOK 20.0 | 4 that night. She doesn't |  | 
-LOOK 21.0 | any of it. |  | 
-LOOK 22.0 | You open the necklace. |  | 
-LOOK 23.0 | open the necklace. Your baby |  | 
-LOOK 24.0 | is still inside. |  | 
-LOOK 25.0 | So you're the |  | 
-LOOK 26.0 | the kid who was under |  | 
-LOOK 27.0 | under the bed. |  | 
-LOOK 28.0 | he didn't look at the |  | 
-LOOK 28.5 | at the waiters. All 6 |  | 
-LOOK 29.0 | at the waiters. All 6 |  | 
-LOOK 29.5 | All 6 of them are |  | 
-LOOK 30.0 | them are police. |  | 
-LOOK 30.5 | them are police. |  | 
-LOOK 31.0 | Arrest me, and |  | 
-LOOK 31.5 | Arrest me, and you'll never |  | 
-LOOK 32.0 | and you'll never know who |  | 
-LOOK 32.5 | know who paid me. |  | 
-LOOK 33.0 | who paid me. |  | 
-LOOK 33.5 | (no voice) |  | 
-LOOK 34.0 | Arrest him now, and |  | 
-LOOK 34.5 | Arrest him now, and break |  | 
-LOOK 35.0 | now, and break your sister's |  | 
-LOOK 35.5 | your sister's heart? Or let |  | 
-LOOK 36.0 | your sister's heart? Or let |  | 
-LOOK 36.5 | Or let the wedding go |  | 
-LOOK 37.0 | the wedding go on, and |  | 
-LOOK 37.5 | wedding go on, and find |  | 
-LOOK 38.0 | and find out who paid |  | 
-LOOK 38.5 | who paid him? A or |  | 
-LOOK 39.0 | who paid him? A or |  | 
-LOOK 39.5 | A or B? |  | 
-LOOK 40.0 | A or B? |  | 
-VERDICT: PASS 2026-12-31 15:06 UTC [aed6054a73e8192ff77f85e2617f7fd4]
+LOOK 0.0 | It was my | Old groom laughs beside a bride with a red heart on her chest; below his gloved hand holds the same heart; red title on top | ok
+LOOK 1.0 | It was my grandmother's! | Same, title underlined, the hand whole with its thumb, heart free beside the words | ok
+LOOK 2.0 | No. Your mom | YOUR MOM at a window with the moon, the red heart on her dress is the only colour | ok
+LOOK 3.0 | Your mom wore it, the | Same closer, she smiles, her hand by the heart | ok
+LOOK 4.0 | the night she was killed. | She looks scared; below a white glove with a missing finger reaches into the dark, 20 YEARS AGO | ok
+LOOK 5.0 | (no voice) | Same, the hand has come further in, an x where the finger is missing | ok
+LOOK 6.0 | You were 9. You | A boy with black curls lies under a bed, worried, label YOU | ok
+LOOK 7.0 | hid under the bed, and | Closer under the bed, 9 YEARS OLD next to YOU, fringe of the blanket above him | ok
+LOOK 8.0 | all you saw was his | Below: the glove hangs in front of the bed, the necklace lies on the floor | ok
+LOOK 9.0 | his hand. With 4 fingers. | A 1 appears next to the thumb, counting starts | ok
+LOOK 10.0 | With 4 fingers. | 1, 2, 3 and 4 stand next to four fingers, the stump has an x and no number | ok
+LOOK 11.0 | you became a detective. You've | You grown up, arms crossed, black jacket with a star badge, drawings of the hand behind you | ok
+LOOK 12.0 | a detective. You've looked for | Same; below a wall full of hand drawings, YEAR 4 counting | ok
+LOOK 13.0 | hand for 20 years. | YEAR 20 on the wall, your brows low | ok
+LOOK 14.0 | for 20 years. | Same, words over the drawings below, your face free | ok
+LOOK 15.0 | Isn't he perfect? We're getting | Groom and bride whole, he smirks, she beams in white with the red heart | ok
+LOOK 16.0 | We're getting married! | She laughs with closed eyes; below you alone, worried, label YOU | ok
+LOOK 17.0 | She's your little | She alone at the window, hands under the heart | ok
+LOOK 18.0 | your little sister. She was | YOUR SISTER over her shoulder, the heart stays free | ok
+LOOK 19.0 | She was 4 that night. | Below, night room: you as a crying boy, she small and laughing beside you, SHE WAS 4 | ok
+LOOK 20.0 | that night. She doesn't remember | You hold your hand over her eyes, both heads whole in the picture, words under her chin | ok
+LOOK 21.0 | any of it. | Same, her heart still visible on top, words over your hoodie | ok
+LOOK 22.0 | You open the necklace. | The big red heart opens like a door on its chain | ok
+LOOK 23.0 | the necklace. Your photo is | Inside a photo of a laughing boy with black curls, dark lid folded left | ok
+LOOK 24.0 | is still inside. | Label YOU under the photo: it is the boy from under the bed | ok
+LOOK 25.0 | So you're the | The groom alone, the hall behind him has gone dark, he smirks | ok
+LOOK 26.0 | the kid who was under | He speaks, one brow up, a bit closer | ok
+LOOK 27.0 | under the bed. | His face large; below you, brows down | ok
+LOOK 28.0 | look at the waiters. All | He stands in the hall, next to him a waiter with a tray of glasses looks at us | ok
+LOOK 28.5 | at the waiters. All 6 | Same, waiter's face free at the edge, words over their legs | ok
+LOOK 29.0 | the waiters. All 6 of | Below: six waiters in two rows with trays, all look normal | ok
+LOOK 29.5 | 6 of them are police. | Same six, you can count them, words between the rows | ok
+LOOK 30.0 | them are police. | The six now look angry and hold badges, sign POLICE above | ok
+LOOK 30.5 | Arrest me, and | Groom alone, arms behind his back, calm smile | ok
+LOOK 31.0 | Arrest me, and you'll | Same, one eye almost closed, he is not afraid | ok
+LOOK 31.5 | me, and you'll never know | Closer, he keeps smiling while he talks | ok
+LOOK 32.0 | you'll never know who paid | Below: a black figure with a hat, white question mark on the face, words under it | ok
+LOOK 32.5 | who paid me. | He says it with his mouth open, the figure stays dark, question mark free | ok
+LOOK 33.0 | who paid me. | His mouth shut again, same dark figure | ok
+LOOK 33.5 | Arrest him now, | Two pictures: he angry with her crying / he smirks with her smiling; below you both | ok
+LOOK 34.0 | Arrest him now, and break | Card A ARREST HIM open, card B turning edge-on | ok
+LOOK 34.5 | Arrest him now, and break | Both cards: ARREST HIM she'll hate you / LET THEM MARRY find who paid | ok
+LOOK 35.0 | and break your sister's heart? | Same, his eyes wide with fear below while the voice talks about arresting | ok
+LOOK 35.5 | your sister's heart? Or let | Same, badge B stands beside the first word and covers nothing | ok
+LOOK 36.0 | your sister's heart? Or let | Below you now cross your arms and he smirks again: option B | ok
+LOOK 36.5 | let the wedding go on, | Same, words between your two bodies | ok
+LOOK 37.0 | wedding go on, and find | Your brows low, his smirk, both faces whole | ok
+LOOK 37.5 | on, and find out who | Same, a hand's width between your heads | ok
+LOOK 38.0 | out who paid him? A | Pill Follow for Part 2 on the edge between the pictures, over his hair only | ok
+LOOK 38.5 | who paid him? A or | Same, both options readable | ok
+LOOK 39.0 | him? A or B? | Green tick in the pill, 'A or B?' between you two | ok
+LOOK 39.5 | A or B? | Last picture: you glare with crossed arms, he smirks at us, options above | ok
+VERDICT: PASS 2026-12-31 19:52 UTC [0f1108b2ce815b0f3514ba138f2313ba]

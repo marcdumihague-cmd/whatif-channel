@@ -304,6 +304,7 @@ export const Person: React.FC<{
     return { S, K, A };
   };
   const AL = arm(-1, p.aL, p.eL + gest * 0.6), AR = arm(1, p.aR, p.eR - gest);
+  const cuff = ({ K, A }: ReturnType<typeof leg>) => ({ x: K.x + (A.x - K.x) * 0.88, y: K.y + (A.y - K.y) * 0.88 }); // the round end of the trouser leg stays behind the shoe
   const LL = leg(-1, p.hL, p.kL), LR = leg(1, p.hR, p.kR);
   const Limb = ({ a, b, w, c, d }: { a: { x: number; y: number }; b: { x: number; y: number }; w: number; c: string; d: string }) => (
     <line x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke={ld * (a.x + b.x) > 60 ? d : c} strokeWidth={w} strokeLinecap="round" />
@@ -325,8 +326,8 @@ export const Person: React.FC<{
   const body = (
     <g transform={`translate(0 ${p.y})`}>
       {/* legs */}
-      <Limb a={LL.S} b={LL.K} w={44} c={look.pants} d={pantsD} /><Limb a={LL.K} b={LL.A} w={38} c={look.pants} d={pantsD} /><Shoe A={LL.A} />
-      <Limb a={LR.S} b={LR.K} w={44} c={look.pants} d={pantsD} /><Limb a={LR.K} b={LR.A} w={38} c={look.pants} d={pantsD} /><Shoe A={LR.A} />
+      <Limb a={LL.S} b={LL.K} w={44} c={look.pants} d={pantsD} /><Limb a={LL.K} b={cuff(LL)} w={38} c={look.pants} d={pantsD} /><Shoe A={LL.A} />
+      <Limb a={LR.S} b={LR.K} w={44} c={look.pants} d={pantsD} /><Limb a={LR.K} b={cuff(LR)} w={38} c={look.pants} d={pantsD} /><Shoe A={LR.A} />
       <g transform={`rotate(${p.lean} 0 -212)`}>
         <path d="M -58 -240 L 58 -240 L 54 -196 C 30 -184 -30 -184 -54 -196 Z" fill={look.pants} />
         {behind}

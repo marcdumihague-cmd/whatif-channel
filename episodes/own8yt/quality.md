@@ -229,4 +229,75 @@ Z05 | yes | a shadow figure must have no face: a dark face with bright eyes look
 Z04 | yes | made 12-29, looked at with fresh eyes today
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Round 1, made: Part 7's shadow gets light and is Vera; the doors fly open on a man against the light; her message is shown as the live TV it led to; Ella hears "I have a daughter"; your face at "can't even afford"; the cell with the photo of the two of you. Round 2 on the new file, made: the figure in the door is a real shadow without a face. Round 3, whole file again: a last look at Vera behind bars would take the feeling away from the dad. Nothing else found
+
+LOOKED AT [0912c24996795fcd1647dbcce0b1c30a]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | All in favor |  | 
+LOOK 1.0 | of removing the child? |  | 
+LOOK 2.0 | Every single hand |  | 
+LOOK 3.0 | hand goes up. |  | 
+LOOK 4.0 | You're 16. You secretly |  | 
+LOOK 5.0 | You're 16. You secretly |  | 
+LOOK 6.0 | own this company. And Vera |  | 
+LOOK 7.0 | company. And Vera wants to |  | 
+LOOK 8.0 | to steal it. |  | 
+LOOK 9.0 | She paid that |  | 
+LOOK 10.0 | that thief's bail! With my |  | 
+LOOK 11.0 | With my money! I have |  | 
+LOOK 12.0 | I have proof! |  | 
+LOOK 13.0 | Screenshots. From a |  | 
+LOOK 14.0 | 16 year old. |  | 
+LOOK 15.0 | the door opens. It's Ella's |  | 
+LOOK 16.0 | It's Ella's dad. Again. |  | 
+LOOK 17.0 | Ella's dad. Again. |  | 
+LOOK 18.0 | Security! That man |  | 
+LOOK 19.0 | is a criminal! |  | 
+LOOK 20.0 | I am. And she's |  | 
+LOOK 21.0 | And she's the one who |  | 
+LOOK 22.0 | who paid me. |  | 
+LOOK 23.0 | kid on TV. Call him |  | 
+LOOK 24.0 | him a thief. I'll pay |  | 
+LOOK 25.0 | pay for everything. |  | 
+LOOK 26.0 | You idiot! You'll |  | 
+LOOK 27.0 | You idiot! You'll go |  | 
+LOOK 28.0 | to prison too! |  | 
+LOOK 29.0 | I know. I have a |  | 
+LOOK 30.0 | One by one, |  | 
+LOOK 31.0 | One by one, the hands |  | 
+LOOK 32.0 | hands go down. |  | 
+LOOK 33.0 | Vera. I finally signed |  | 
+LOOK 34.0 | signed your list. |  | 
+LOOK 35.0 | It only has 1 |  | 
+LOOK 36.0 | name on it now. |  | 
+LOOK 37.0 | Kid. Take her |  | 
+LOOK 38.0 | to dinner. Somewhere nice. |  | 
+LOOK 39.0 | dinner. Somewhere nice. |  | 
+LOOK 40.0 | her to dinner. |  | 
+LOOK 41.0 | Um. Your card |  | 
+LOOK 42.0 | card got declined. |  | 
+LOOK 43.0 | The bank froze every account. |  | 
+LOOK 43.5 | froze every account. For the |  | 
+LOOK 44.0 | froze every account. For the |  | 
+LOOK 44.5 | For the investigation. |  | 
+LOOK 45.0 | For the investigation. |  | 
+LOOK 45.5 | You own 2.4 |  | 
+LOOK 46.0 | You own 2.4 billion |  | 
+LOOK 46.5 | You own 2.4 billion dollars. |  | 
+LOOK 47.0 | You own 2.4 billion dollars. |  | 
+LOOK 47.5 | own 2.4 billion dollars. And |  | 
+LOOK 48.0 | 2.4 billion dollars. And you |  | 
+LOOK 48.5 | dollars. And you can't even |  | 
+LOOK 49.0 | even afford my dinner. |  | 
+LOOK 49.5 | afford my dinner. |  | 
+LOOK 50.0 | She pays. 23 |  | 
+LOOK 50.5 | She pays. 23 dollars. |  | 
+LOOK 51.0 | She pays. 23 dollars. |  | 
+LOOK 51.5 | pays. 23 dollars. Best dinner |  | 
+LOOK 52.0 | pays. 23 dollars. Best dinner |  | 
+LOOK 52.5 | pays. 23 dollars. Best dinner |  | 
+LOOK 53.0 | Best dinner of your life. |  | 
+LOOK 53.5 | of your life. |  | 
+LOOK 54.0 | Would you forgive |  | 
+LOOK 54.5 | you forgive her dad? |  | 
+LOOK 55.0 | forgive her dad? |  | 
 VERDICT: PASS 2026-12-31 09:09 UTC [0912c24996795fcd1647dbcce0b1c30a]
