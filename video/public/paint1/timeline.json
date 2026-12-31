@@ -1,5 +1,5 @@
 {
- "duration": 44.478,
+ "duration": 46.331,
  "lines": [
   {
    "id": "boots",
@@ -7,7 +7,7 @@
    "who": "COLE",
    "text": "Your dead husband's painting? Nice doormat, grandma!",
    "start": 0.0,
-   "end": 2.788
+   "end": 2.795
   },
   {
    "id": "secret",
@@ -15,48 +15,48 @@
    "who": "NARRATOR",
    "text": "That painting is worth 30 million dollars.",
    "hit": true,
-   "start": 2.948,
-   "end": 5.064
+   "start": 2.955,
+   "end": 5.073
   },
   {
    "id": "idea",
    "scene": "yard",
    "who": "NARRATOR",
    "text": "You found out 10 minutes ago. He has no idea.",
-   "start": 5.224,
-   "end": 8.856
+   "start": 5.233,
+   "end": 8.865
   },
   {
    "id": "burn",
    "scene": "yard",
    "who": "COLE",
    "text": "You're 2 days late with the rent. So it all burns!",
-   "start": 9.016,
-   "end": 12.218
+   "start": 9.025,
+   "end": 12.196
   },
   {
    "id": "five",
    "scene": "deal",
    "who": "YOU",
    "text": "Wait! I'll buy it. 5 dollars.",
-   "start": 12.478,
-   "end": 14.585
+   "start": 12.456,
+   "end": 14.563
   },
   {
    "id": "why",
    "scene": "deal",
    "who": "COLE",
    "text": "For this trash? Why do you want it so bad?",
-   "start": 14.745,
-   "end": 18.069
+   "start": 14.723,
+   "end": 18.047
   },
   {
    "id": "nora",
    "scene": "deal",
    "who": "NORA",
    "text": "Because it's all she has left of him! Give it back!",
-   "start": 18.229,
-   "end": 21.286
+   "start": 18.207,
+   "end": 21.264
   },
   {
    "id": "price",
@@ -64,50 +64,50 @@
    "who": "COLE",
    "text": "Then it's 9,000 dollars. Or it burns.",
    "hit": true,
-   "start": 21.546,
-   "end": 24.242
+   "start": 21.524,
+   "end": 24.22
   },
   {
    "id": "all",
    "scene": "fire",
    "who": "NARRATOR",
    "text": "That's everything you saved for college. And your grandma pulls you close.",
-   "start": 24.402,
-   "end": 28.344
+   "start": 24.38,
+   "end": 28.322
   },
   {
    "id": "copy",
    "scene": "gran",
    "who": "GRAN",
    "pause": 0.75,
-   "text": "Let it burn, sweetheart. I painted a copy.",
+   "text": "Let it burn, sweetheart. I painted it.",
    "hit": true,
-   "start": 29.094,
-   "end": 32.865
+   "start": 29.072,
+   "end": 32.413
   },
   {
    "id": "which",
    "scene": "gran",
    "who": "YOU",
-   "text": "Grandma. Which one is he holding?",
-   "start": 33.025,
-   "end": 34.922
+   "text": "Grandma. You painted the 30 million dollar cat?",
+   "start": 32.573,
+   "end": 35.703
   },
   {
    "id": "forget",
    "scene": "gran",
    "who": "GRAN",
-   "text": "Oh dear. I don't remember.",
-   "start": 35.082,
-   "end": 37.783
+   "text": "And 12 more. They're in the basement.",
+   "start": 35.863,
+   "end": 38.831
   },
   {
    "id": "vote",
    "scene": "vote",
    "who": "NARRATOR",
-   "text": "Pay him everything? Or let it burn, and hope the real one's still inside? A or B?",
-   "start": 38.043,
-   "end": 43.278
+   "text": "Show him what he's burning? Or say nothing, and empty his basement tonight? A or B?",
+   "start": 39.091,
+   "end": 45.131
   }
  ]
 }

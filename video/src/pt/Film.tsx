@@ -115,13 +115,13 @@ const All: React.FC<P> = ({ t, a, b }) => { const c = f("all", 0.52); return t <
   </Stage>
   <FX.Grade mood="cold" o={0.35} />
 </>; };
-const C1 = f("copy", 0.57);
+const C1 = f("copy", 0.68);
 const Copy: React.FC<P> = ({ t, a, b }) => t < C1 ? <>
   <Stage cam={cuts(t, b, [[a, face(420, 740, 1.75, 1), face(420, 735, 2.05, 0)]], 0.7)}>
     <Yard t={t}><Gran t={t} x={420} pose="handOnChest" emo={[[0, "worried"], [s("copy"), "love"], [f("copy", 0.3), "smug"]]} face={0.25} turn={[[0, 0.3], [a + 0.08, -0.45], [a + 0.4, 0.4]]} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.45} />
-</> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - C1)})` }}><Past t={t} at={C1} /></svg><FX.NameTag t={t} at={C1 + 0.1} until={b - 0.1} text="GRANDMA, 1974" x={760} y={330} c="#7B4FC0" /></AbsoluteFill>;
+</> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - C1)})` }}><Past t={t} at={C1} /></svg><FX.NameTag t={t} at={C1 + 0.1} until={b - 0.1} text="GRANDMA, 1974" x={700} y={330} c="#7B4FC0" /></AbsoluteFill>;
 const Which: React.FC<P> = ({ t, a, b }) => { const c = f("which", 0.42); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, face(540, 690, 1.75, -2), face(540, 685, 2.0, 0)], [c, C(605, 1010, 1.24, 1), C(600, 1000, 1.32, 0)]]), [c])}>
     <Yard t={t}>{t < c ? <Actor who="NOAH" t={t} x={540} pose="stand" emo="shocked" face={-0.2} turn={-0.25} {...LI} {...say(t, "YOU")} /> : <><Barrel t={t} x={480} /><Over t={t} mud={1} emo="smug" price={c - 1} /></>}</Yard>
@@ -135,7 +135,7 @@ const Forget: React.FC<P> = ({ t, a, b }) => t < G1 ? <>
   </Stage>
   <FX.Grade mood="golden" o={0.45} />
 </> : <Cellar t={t} a={G1} count />;
-const Cellar: React.FC<{ t: number; a: number; count?: boolean }> = ({ t, a, count }) => <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.05 * (t - a)})` }}><Basement t={t} at={count ? a : -9} />{count && <Price t={t} at={a + 0.1} x={540} y={250} s={1.35} text={money((t - a - 0.1) / 0.85)} />}</svg><AbsoluteFill style={{ boxShadow: "inset 0 0 220px 80px #14123A" }} /></AbsoluteFill>;
+const Cellar: React.FC<{ t: number; a: number; count?: boolean }> = ({ t, a, count }) => <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.05 * (t - a)})` }}><g transform={count ? undefined : "translate(0 130)"}><Basement t={t} at={count ? a : -9} /></g>{!count && <rect width={1080} height={134} fill="#2A2450" />}{count && <Price t={t} at={a + 0.1} x={540} y={250} s={1.35} text={money((t - a - 0.1) / 0.85)} />}</svg><AbsoluteFill style={{ boxShadow: "inset 0 0 220px 80px #14123A" }} /></AbsoluteFill>;
 const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.32), h = f("vote", 0.56), r = f("vote", 0.84), hot = r + 0.2; // A: you point at it; B: the cellar; then it catches fire and you smile
   return t >= h && t < r ? <><Cellar t={t} a={h} />{cards(t)}</> : <>
   <Stage cam={cuts(t, b, [[a, C(540, 805, 1.04, 0), C(545, 800, 1.1, 0)], [q, C(555, 800, 1.1, -2), C(550, 795, 1.17, 0)], [r, C(540, 805, 1.04, 0), C(540, 800, 1.1, 0)]], 0.7)}>
