@@ -52,6 +52,8 @@ and small tests (under ~1,000 people) count for nothing.
 | (hand-over 01-01) | own7yt (TikTok, YouTube) | 2.4 s: "yesterday he called you a thief" is shown as live TV, one cut later he is behind glass | yesterday against today, no still picture after the hook | | | |
 | (hand-over 01-01) | own7yt (TikTok, YouTube) | 23.3 s: you move the check to the slot and stop | tease before the payoff | | | |
 | (hand-over 01-01) | own7yt (TikTok, YouTube) | 46.3 s: somebody in the dark presses SEND, only an outline of a person we know | people guess in the comments | | | |
+| (hand-over 01-02) | own8yt (TikTok, YouTube) | 6.7 s: the shadow from the end of Part 7, the lamp goes on and it is Vera | people go back to Part 7 | | | |
+| (hand-over 01-02) | own8yt (TikTok, YouTube) | 53.7 s: his cell that night, a photo of the two of you at dinner while we ask "would you forgive her dad?" | comments, feeling at the end | | | |
 
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |

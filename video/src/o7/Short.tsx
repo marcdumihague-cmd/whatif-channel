@@ -69,6 +69,16 @@ const Ella: React.FC<{ t: number; mood?: any; p?: ReturnType<typeof pose>; hold?
   <Person x={x} y={985} look={ELLA} mood={mood} t={t} p={p} {...say(t, "ELLA")} seed={3} hold={hold} />
 );
 
+// yesterday's live TV: he points at you
+export const LiveTV: React.FC<{ t: number; t0: number; t1: number }> = ({ t, t0, t1 }) => (
+  <AbsoluteFill>
+    <VFrame t={t} cam={cuts(t, [[t0, C(1010, 510, 1.9), C(1010, 495, 2.05)]], t1)}>
+      <Office t={t}><Person x={960} y={985} look={RICK} mood="angry" t={t} p={pose("point", { turn: 0.3 })} seed={5} /></Office>
+    </VFrame>
+    <div style={{ position: "absolute", left: 60, top: 350, padding: "8px 26px", borderRadius: 14, background: "#D9434F", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 52, color: "#FFFFFF" }}>● LIVE</div>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1300, padding: "16px 0 20px", background: "#D9434F", borderTop: "8px solid #0B0E1A", borderBottom: "8px solid #0B0E1A", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 84, color: "#FFFFFF" }}>"THIS KID IS A THIEF!"</div>
+  </AbsoluteFill>
+);
 // ---------- pictures only the TikTok/YouTube cut has ----------
 export const BANGS = [0.05, 0.5, 0.86, 1.2]; // his palm hits the glass (tts/mix.py plays a thump on each)
 const Print: React.FC<{ t: number }> = ({ t }) => <>{BANGS.map((b, i) => { const k = t - b; return k < 0 ? null : <g key={i} transform={`translate(962 ${612 + (i % 2) * 40 - i * 8})`}>
@@ -99,11 +109,12 @@ const Company: React.FC<{ t: number; children?: React.ReactNode }> = ({ t, child
   </Layer>
 </>;
 // somebody in your company, in the dark, sending the money. It's Vera (Part 8 tells); here only the outline
-const DARK: Look = { ...ASSIST, skin: "#1A2042", hair: "#0A0D20", top: "#0E1230", under: "#1A2042", pants: "#0A0D20" };
-const Traitor: React.FC<{ t: number; at: number }> = ({ t, at }) => <>
+// lit: Part 8 switches the lamp on
+export const Traitor: React.FC<{ t: number; at: number; lit?: boolean }> = ({ t, at, lit }) => <>
   <Layer d={0.4} blur={1.4}><Grad id="trW" x={-200} y={0} w={2320} h={1100} from="#1B2350" to="#2B3570" /><rect x={620} y={200} width={760} height={560} fill="#3E4C94" /><circle cx={760} cy={300} r={44} fill="#F6F0D0" opacity={0.9} />{Array.from({ length: 9 }, (_, i) => <rect key={i} x={630 + i * 84} y={520 - (i * 67) % 160} width={66} height={300} fill="#1E2758" />)}<rect x={992} y={200} width={16} height={560} fill="#161C42" /></Layer>
   <Layer>
-    <Person x={1000} y={985} look={DARK} mood="smug" t={t} p={pose("write", { turn: 0 })} seed={8} shadow={false} cut={800} />
+    {lit && <><circle cx={1000} cy={560} r={330} fill="#FFE9A8" opacity={0.28} /><circle cx={1000} cy={560} r={210} fill="#FFE9A8" opacity={0.3} /></>}
+    <g style={lit ? undefined : { filter: "brightness(0)" }}><Person x={1000} y={985} look={ASSIST} mood="smug" t={t} p={pose("write", { turn: 0 })} seed={8} shadow={false} cut={800} /></g>
     <rect x={620} y={800} width={760} height={260} fill="#0C1029" /><rect x={600} y={786} width={800} height={24} rx={6} fill="#161C42" />
     <rect x={880} y={650} width={240} height={140} rx={10} fill="#0B0E1A" stroke="#6BFFA6" strokeWidth={5} opacity={0.98} /><text x={1000} y={712} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={34} fill="#6BFFA6">$1,000,000</text><text x={1000} y={760} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={32} fill="#FFFFFF" opacity={t > at + 0.35 ? 1 : 0.25}>{t > at + 0.35 ? "SENT" : "SEND?"}</text>
   </Layer>
@@ -125,15 +136,7 @@ const Hook: React.FC<ShotProps> = ({ t, t1 }) => {
     );
   }
   const today = F(1, 0.494);
-  if (YT && t < today) return ( // yesterday: he points at you on live TV
-    <AbsoluteFill>
-      <VFrame t={t} cam={cuts(t, [[S(1) - 0.1, C(1010, 510, 1.9), C(1010, 495, 2.05)]], t1)}>
-        <Office t={t}><Person x={960} y={985} look={RICK} mood="angry" t={t} p={pose("point", { turn: 0.3 })} seed={5} /></Office>
-      </VFrame>
-      <div style={{ position: "absolute", left: 60, top: 350, padding: "8px 26px", borderRadius: 14, background: "#D9434F", border: "6px solid #0B0E1A", fontFamily: font, fontWeight: 900, fontSize: 52, color: "#FFFFFF" }}>● LIVE</div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1300, padding: "16px 0 20px", background: "#D9434F", borderTop: "8px solid #0B0E1A", borderBottom: "8px solid #0B0E1A", textAlign: "center", fontFamily: font, fontWeight: 900, fontSize: 84, color: "#FFFFFF" }}>"THIS KID IS A THIEF!"</div>
-    </AbsoluteFill>
-  );
+  if (YT && t < today) return <LiveTV t={t} t0={S(1) - 0.1} t1={t1} />;
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[S(1) - 0.1, C(970, 590, 1.45), C(970, 580, 1.55)]], t1)}>

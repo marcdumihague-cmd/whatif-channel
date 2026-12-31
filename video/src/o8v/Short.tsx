@@ -5,12 +5,13 @@ import { AbsoluteFill } from "remotion";
 import timeline from "../../public/own8yt/timeline.json";
 import lips from "../../public/own8yt/lips.json";
 import { ease, pop } from "../ll/kit";
-import { Person, pose, walk, font } from "../v2/kit";
+import { Person, pose, walk, font, Layer, Grad } from "../v2/kit";
 import { lines, cuts, C, ShotProps, Timeline } from "../v2/episode";
 import { VFrame, VShell } from "../v2/vertical";
 import { TopCounter, BigWord, Label, HookCard } from "../v2/shortkit";
 import { ME, ELLA, DAD, ASSIST as VERA } from "../ow/Short";
 import { GUARD } from "../o3/Short";
+import { Traitor, LiveTV } from "../o7/Short";
 import { WAIT, PAPER, CELL, CASH, VoteRoom, PoliceCar, Outside, DinnerSet } from "../o8/Short";
 
 const TL = timeline as Timeline;
@@ -35,7 +36,7 @@ const VoteShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const h = A("Every single");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(1090, 530, 2.0), C(1090, 515, 2.25)], [h, C(960, 540, 1.42), C(960, 540, 1.5)]]} over={
-      <HookCard t={t} l1="MY OWN COMPANY" l2="IS VOTING ME OUT" c="#FF8A8A" until={h} top={1130} />}>
+      <HookCard t={t} l1="MY OWN COMPANY" l2="IS VOTING ME OUT" c="#FF6B6B" until={h} top={1130} />}>
       <VoteRoom t={t} up={HANDS(t)} screen={YES(t)} scr={t < h ? [1090, 0.72] : undefined}>
         <Person x={800} y={985} look={ME} mood="shocked" t={t} p={pose("holdBoth", { turn: 0.4 })} seed={1} sweat />
         <Person x={1090} y={985} look={VERA} mood="smug" t={t} p={pose(t < h ? { aR: 160, eR: 8, aL: 42, eL: -83 } : "hips", { turn: -0.4 })} flip {...say(t, "VERA")} seed={8} />
@@ -43,8 +44,16 @@ const VoteShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
     </Shot>
   );
 };
+// the shadow at the end of Part 7: the lamp goes on, and it is Vera
 const Recap: React.FC<ShotProps> = ({ t, t0, t1 }) => {
-  const v = at("You're 16", 0.66);
+  const v = at("You're 16", 0.66), on = v + 0.55;
+  if (t >= v) return (
+    <Shot t={t} t1={t1} segs={[[v, C(1000, 560, 1.85), C(1000, 545, 2.0)]]} over={<>
+      {t > on && t < on + 0.12 && <AbsoluteFill style={{ background: "#FFE9A8", opacity: 0.45 }} />}
+      <Label t={t} at={on + 0.1} y={330} text="VERA · RUNS YOUR OFFICE" bg="#FF8A8A" /></>}>
+      <Traitor t={t} at={0} lit={t > on} />
+    </Shot>
+  );
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(815, 540, 1.9), C(815, 525, 2.1)], [v, C(1090, 530, 1.9), C(1090, 510, 2.2)]]} over={<>
       <Label t={t} at={t0 + 0.2} until={at("You're 16", 0.24)} y={1250} text="YOU, 16" bg={GREEN} />
@@ -70,7 +79,23 @@ const Proof: React.FC<ShotProps> = ({ t, t0, t1 }) => {
     </Shot>
   );
 };
+// the doors fly open: a man against the light
+const Doors: React.FC<{ t: number; k: number; children?: React.ReactNode }> = ({ k, children }) => <>
+  <Layer d={0.8}><Grad id="dvW" x={-200} y={0} w={2320} h={1100} from="#2A3154" to="#1B2142" /></Layer>
+  <Layer>
+    <rect x={740} y={230} width={440} height={680} fill="#FFF3C4" stroke="#0B0E1A" strokeWidth={12} />
+    <Grad id="dvF" x={-200} y={905} w={2320} h={220} from="#4A3524" to="#2C1E14" /><path d="M 740 912 L 1180 912 L 1380 1090 L 540 1090 Z" fill="#FFF3C4" opacity={0.4 * k} />
+    {k > 0.05 && children}
+    {[0, 1].map((i) => <g key={i} transform={`translate(${i ? 1180 : 740} 0) scale(${(i ? -1 : 1) * (1 - 0.82 * k)} 1)`}><rect x={0} y={236} width={220} height={672} fill="#7A5230" stroke="#0B0E1A" strokeWidth={8} /><rect x={34} y={280} width={152} height={250} fill="none" stroke="#5A3A20" strokeWidth={8} /><rect x={34} y={580} width={152} height={280} fill="none" stroke="#5A3A20" strokeWidth={8} /><circle cx={194} cy={570} r={13} fill="#E8C060" /></g>)}
+  </Layer>
+</>;
 const DoorShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
+  const o = at("Then the door", 0.12), inn = at("Then the door", 0.46);
+  if (t < inn) return (
+    <Shot t={t} t1={inn} segs={[[t0, C(960, 580, 1.35), C(960, 570, 1.6)]]}>
+      <Doors t={t} k={ease(t, o, o + 0.35)}><g style={{ filter: "brightness(0)" }}><Person x={960} y={960} s={0.95} look={DAD} mood="determined" t={t} p={pose("hips")} seed={5} /></g></Doors>
+    </Shot>
+  );
   const k = ease(t, at("Then the door", 0.1), at("Then the door", 0.7)), v = A("Security! That"), d = A("I am. And");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(965, 570, 1.45), C(975, 560, 1.55)], [v, C(820, 520, 2.0), C(820, 505, 2.2)], [d, C(1110, 520, 1.9), C(1105, 495, 2.4)]]} over={<>
@@ -84,17 +109,21 @@ const DoorShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
     </Shot>
   );
 };
-const Play: React.FC<ShotProps> = ({ t, t0, t1 }) => (
-  <Shot t={t} t1={t1} segs={[[t0, C(960, 560, 1.45), C(960, 555, 1.5)], [at("Put the kid", 0.28), C(810, 520, 2.0), C(810, 500, 2.5)]]} tint="#C8343F" over={
+const Play: React.FC<ShotProps> = ({ t, t0, t1 }) => t >= at("Put the kid", 0.36) && t < at("Put the kid", 0.66) ? <LiveTV t={t} t0={at("Put the kid", 0.36)} t1={at("Put the kid", 0.66)} /> : (
+  <Shot t={t} t1={t1} segs={[[t0, C(960, 560, 1.45), C(960, 555, 1.5)], [at("Put the kid", 0.66), C(810, 520, 2.0), C(810, 500, 2.5)]]} tint="#C8343F" over={
     <Card t={t} at={t0 + 0.05} top={1190} rot={-1} bg="#14203A" w={920}><div style={{ fontSize: 42, color: "#9FD3F0" }}>▶ HIS PHONE PLAYS A MESSAGE</div><div style={{ fontSize: 72, color: "#FFFFFF" }}>FROM: VERA</div>
       <svg width={820} height={110}>{Array.from({ length: 34 }, (_, i) => { const h = t > S(find("Put the kid")) && t < E(find("Put the kid")) ? 20 + 85 * Math.abs(Math.sin(t * 9 + i * 1.7) * Math.sin(i * 0.9 + t * 3)) : 12; return <rect key={i} x={i * 24.2} y={55 - h / 2} width={14} height={h} rx={7} fill={RED} />; })}</svg></Card>}>
-    <VoteRoom t={t} up={HANDS(t)} mood="shocked" screen={YES(t)} scr={t < at("Put the kid", 0.28) ? undefined : [810, 0.72]}>
+    <VoteRoom t={t} up={HANDS(t)} mood="shocked" screen={YES(t)} scr={t < at("Put the kid", 0.66) ? undefined : [810, 0.72]}>
       <Person x={810} y={985} look={VERA} mood="shocked" t={t} p={pose("holdBoth", { turn: 0.4 })} seed={8} sweat />
       <Person x={1110} y={985} look={DAD} mood="determined" t={t} p={pose("holdUp", { turn: -0.4 })} flip seed={5} hold={CELL(RED)} />
     </VoteRoom>
   </Shot>
 );
 const Prison: React.FC<ShotProps> = ({ t, t0, t1 }) => {
+  const g = at("I know. I have", 0.62);
+  if (t >= g) return ( // she heard it
+    <Shot t={t} t1={t1} segs={[[g, C(960, 510, 2.1), C(960, 495, 2.25)]]}><Doors t={t} k={1}><Person x={960} y={985} look={ELLA} mood="cry" t={t} p={pose("holdBoth")} seed={3} tear /></Doors></Shot>
+  );
   const d = A("I know. I have");
   return (
     <Shot t={t} t1={t1} segs={[[t0, C(820, 520, 2.0), C(820, 505, 2.25)], [d, C(1110, 510, 2.0), C(1110, 490, 2.4)]]}>
@@ -132,7 +161,7 @@ const CarShot: React.FC<ShotProps> = ({ t, t0, t1 }) => (
 const Dinner: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const w = A("Um. Your card"), b = A("The bank froze"), e = A("You own 2.4"), p = A("She pays.");
   return (
-    <Shot t={t} t1={t1} segs={[[t0, C(960, 600, 1.42), C(960, 595, 1.5)], [w, C(960, 560, 1.48), C(960, 550, 1.56)], [b, C(800, 560, 1.9), C(800, 545, 2.15)], [e, C(1125, 560, 1.9), C(1120, 545, 2.25)], [p, C(960, 600, 1.42), C(960, 590, 1.5)]]} over={<>
+    <Shot t={t} t1={t1} segs={[[t0, C(960, 600, 1.42), C(960, 595, 1.5)], [w, C(960, 560, 1.48), C(960, 550, 1.56)], [b, C(800, 560, 1.9), C(800, 545, 2.15)], [e, C(1125, 560, 1.9), C(1120, 545, 2.1)], [at("You own 2.4", 0.5), C(800, 555, 1.95), C(800, 540, 2.15)], [p, C(960, 600, 1.42), C(960, 590, 1.5)], [at("She pays.", 0.46), C(1078, 560, 1.8), C(1078, 545, 1.95)]]} over={<>
       <Label t={t} at={t0 + 0.2} until={w} y={330} text="FIRST REAL DATE" bg="#F7A8C8" />
       <Card t={t} at={at("Um. Your card", 0.5)} until={e} top={1200} bg="#1B1E2B" bd={RED}><div style={{ fontSize: 44, color: "#9FD3F0" }}>YOUR CARD</div><div style={{ fontSize: 124, lineHeight: 1, color: RED }}>{t > b + 0.3 ? "FROZEN" : "DECLINED"}</div></Card>
       <Card t={t} at={at("You own 2.4", 0.5)} until={p} top={1190} bg="#FBF4E2"><div style={{ fontSize: 42, color: "#8A6A4C" }}>HER DAD · DAY 1</div><div style={{ fontSize: 64, lineHeight: 1.1 }}>"Kid, you can't even afford her dinner."</div></Card>
@@ -143,11 +172,19 @@ const Dinner: React.FC<ShotProps> = ({ t, t0, t1 }) => {
     </Shot>
   );
 };
+// his cell that same night: a photo of the two of them at dinner
+const PHOTO = <g transform="rotate(-6) translate(0 -50)"><rect x={-62} y={-52} width={124} height={104} rx={4} fill="#FBFAF5" stroke={INK} strokeWidth={4} /><rect x={-52} y={-42} width={104} height={70} fill="#2F8F83" />{[[-22, ME.hair, ME.skin, ME.top], [22, ELLA.hair, ELLA.skin, "#F2B33D"]].map(([x, h, s, c]) => <g key={x as number} transform={`translate(${x} 0)`}><path d="M -18 28 Q -18 8 0 8 Q 18 8 18 28 Z" fill={c as string} /><circle cy={-8} r={18} fill={h as string} /><circle cy={-3} r={14} fill={s as string} /><path d="M -6 1 Q 0 7 6 1" fill="none" stroke={INK} strokeWidth={2.5} /></g>)}</g>;
+const Cell: React.FC<{ t: number; children?: React.ReactNode }> = ({ children }) => <>
+  <Layer d={0.8}><Grad id="ceW" x={-200} y={0} w={2320} h={1100} from="#5B6480" to="#3B435E" />{Array.from({ length: 12 }, (_, q) => Array.from({ length: 16 }, (_, i) => <rect key={`${q}-${i}`} x={-200 + i * 150 + (q % 2) * 75} y={q * 78} width={142} height={70} rx={4} fill="#667093" opacity={0.5} />))}
+    <rect x={1060} y={250} width={190} height={170} rx={8} fill="#141A3C" stroke="#2A2F48" strokeWidth={10} /><circle cx={1160} cy={330} r={34} fill="#F6F0D0" />{[1105, 1155, 1205].map((x) => <rect key={x} x={x} y={250} width={8} height={170} fill="#2A2F48" />)}</Layer>
+  <Layer><Grad id="ceF" x={-200} y={905} w={2320} h={220} from="#4A5270" to="#2E3452" />{children}</Layer>
+  <Layer d={1.15}>{[560, 760, 1205, 1400].map((x) => <rect key={x} x={x} y={-100} width={20} height={1300} fill="#1B2036" />)}</Layer>
+</>;
 const Ask: React.FC<ShotProps> = ({ t, t0, t1 }) => (
-  <Shot t={t} t1={t1} segs={[[t0, C(960, 590, 1.5), C(960, 580, 1.6)]]} over={<>
+  <Shot t={t} t1={t1} segs={[[t0, C(960, 545, 1.65), C(960, 530, 1.85)]]} over={<>
     <BigWord t={t} at={t0 + 0.05} text="FORGIVE" c={GOLD} top={230} size={160} /><BigWord t={t} at={t0 + 0.2} text="HER DAD?" c={GOLD} top={390} size={160} />
     <Label t={t} at={t0 + 0.6} y={1150} text="THE END" bg="#FFFFFF" /></>}>
-    <DinnerSet t={t} me="laugh" ella="laugh" talk={{}} />
+    <Cell t={t}><Person x={960} y={985} look={{ ...DAD, top: "#F07A2A", outfit: "tee", under: undefined, pants: "#F07A2A" }} mood="happy" t={t} p={pose("hold", { turn: 0.2, aR: 30, eR: 110 })} seed={5} tear hold={PHOTO} /></Cell>
   </Shot>
 );
 
