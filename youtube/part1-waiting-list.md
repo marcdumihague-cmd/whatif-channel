@@ -51,3 +51,7 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 - Works: the normal Part 4 from the A/B vote.
 - The finale is ready: `kidney4` (PASS, on `media`).
 - The new series after it is in COLOUR with stronger faces (user, 2026-12-30): theo1 first; if its trial fails, the best other Part 1 redrawn in colour. Profile post with the user's yes.
+
+## 10 ideas sent to the user (2026-12-31, he picks 2; max 3 with "crush" in the title)
+1. My Best Friend Left Me On A Mountain. I Walked Into My Own Funeral. 2. I Raised My Little Brother. He Tells Everyone I'm The Maid. 3. I Was Switched At Birth With The Richest Kid In School. 4. My Mom Vanished 10 Years Ago. She Just Pulled Up To My Drive-Through.
+5. I've Paid My Dead Dad's Debt For 3 Years. He's Alive. 6. I Found $80,000 In A Locker. My Name Was On The Bag. 7. My Sister Doesn't Know I'm Her Brother. 8. My Crush's Boyfriend Gave Her My Dead Mom's Necklace. 9. My Crush Is Adopted. Only I Know Who Her Real Mom Is. 10. My Crush Can't Walk. Everyone Thinks It Was Me.
