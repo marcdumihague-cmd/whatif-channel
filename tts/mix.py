@@ -1019,6 +1019,7 @@ elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1", "paint1"):  # night 
         for q in (0.4, 0.75, 1.1): place(sfx, whoosh(0.4), S(I["boots"]) + q, 0.22)
         place(sfx, thump(), F("price", 0.32), 0.45); place(sfx, whoosh(0.7), F("copy", 0.57) + 0.3, 0.25); place(sfx, thump(), F("copy", 0.57) + 0.65, 0.4)
         place(sfx, es("splash/plunge"), S(I["boots"]) + 0.3, 0.1); place(sfx, click(), F("nora", 0.24), 0.3)  # mud; the old photo
+        for q in (0.35, 0.85, 1.35, 1.85): place(sfx, es("paper/ball"), S(I["all"]) - 0.1 + q, 0.1)  # one more bill in the jar
         place(sfx, es("water/sizzle"), F("vote", 0.82) + 0.25, 0.2); place(sfx, whoosh(0.8), F("vote", 0.82) + 0.2, 0.25)  # the corner catches fire
         quiets += [(E(I["all"]) + 0.05, E(I["copy"])), (S(I["which"]) - 0.1, E(I["forget"]))]
     elif name == "scholar1":
@@ -1218,6 +1219,7 @@ elif name in ("dog2", "dog2yt"):  # cues mirror video/src/dg/Film.tsx; soft and 
     for k in range(6): place(sfx, scratch(), S(I["scratch"]) + 0.1 + k * 0.3, 0.2)
     place(sfx, es("door/creak"), S(I["found"]) - 0.35, 0.2); place(sfx, bark, F("found", 0.8), 0.22)
     place(sfx, es("siren/pass"), S(I["why"]) - 0.3, 0.07)
+    place(sfx, growl(0.8), F("why", 0.42), 0.24)
     place(sfx, es("metal/drop"), S(I["hands"]) + 0.1, 0.14); place(sfx, growl(), S(I["hands"]) + 0.38, 0.28); place(sfx, bark, E(I["hands"]) + 0.02, 0.24)
     place(sfx, es("water/pour"), F("filmed", 0.18), 0.16); place(sfx, es("door/creak"), F("filmed", 0.52), 0.16)
     place(sfx, growl(0.6), F("vote", 0.3), 0.14)

@@ -3,6 +3,7 @@ import React from "react";
 import { Plane, DAY, INK, Light, clamp, noise, rnd, spring } from "../hq/core";
 import { font } from "../hq/fx";
 import { Actor } from "../hq/body";
+import { CAST } from "../hq/head";
 export const FIRE_LIGHT: Light = { side: -1, key: "#FFB46A", rim: "#FFD08A", amb: "#4A2F78", dim: 0.04 };
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 export const Flame: React.FC<{ t: number; x: number; y: number; h: number; w?: number; i?: number }> = ({ t, x, y, h, w = h * 0.36, i = 0 }) => {
@@ -27,12 +28,15 @@ const Puss: React.FC = () => <g stroke={INK} strokeWidth={7} strokeLinejoin="rou
   <path d="M-8 8H12L2 20Z" fill="#F0708F" strokeWidth={4} /><path d="M2 20Q-8 40 -34 30M2 20Q16 44 44 24" fill="none" strokeWidth={5} /><path d="M8 34Q12 58 26 52Q32 42 24 32Z" fill="#F0708F" strokeWidth={4} />
   <path d="M-60 10L-112 0M-60 20L-110 30M62 8L112 -4M62 18L110 26" strokeWidth={4} />
 </g>;
+// the moment it burns, the painted cat notices: wide eyes, right through the mud, looking at the flames
+const PussSees: React.FC<{ k: number }> = ({ k }) => <g stroke={INK} strokeWidth={6}><ellipse cx={-38} cy={-28} rx={32 + 12 * k} ry={36 + 14 * k} fill="#FFFFFF" /><ellipse cx={44} cy={-32} rx={27 + 14 * k} ry={30 + 17 * k} fill="#FFFFFF" /><circle cx={-19 - 38 * k} cy={-20 + 14 * k} r={10} fill={INK} /><circle cx={24 + 4 * k} cy={-38 + 26 * k} r={10} fill={INK} />{k > 0.5 && <ellipse cx={4} cy={42} rx={17} ry={22} fill="#7A1F2C" />}</g>;
 // the $30,000,000 painting: a cross-eyed blue cat in a gold frame, centre at 0,0, about 330 x 390. mud 0..1 = boot stripes
 export const Cat: React.FC<{ s?: number; mud?: number; burn?: number; t?: number }> = ({ s = 1, mud = 0, burn = 0, t = 0 }) => <g transform={`scale(${s})`} stroke={INK} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round">
   <rect x={-168} y={-200} width={336} height={400} rx={10} fill="#E8B83A" /><rect x={-152} y={-184} width={304} height={368} rx={6} fill="none" stroke="#FFE48C" strokeWidth={7} /><rect x={-128} y={-160} width={256} height={320} fill="#F2A7A0" />
   <path d="M-124 60Q-40 20 124 70V156H-124Z" fill="#8CCB6E" strokeWidth={4} /><circle cx={82} cy={-112} r={26} fill="#FFD84A" strokeWidth={4} />
   <Puss />
   {mud > 0 && range(4).map((i) => { const k = clamp(mud * 4 - i); return k > 0 && <path key={i} d={`M${-110 + i * 14} ${-70 + i * 52}q${70 * k} ${-26 + i * 5} ${120 * k} ${8}t${96 * k} ${-6}`} fill="none" stroke={i % 2 ? "#6B4226" : "#54321C"} strokeWidth={32} opacity={0.93} />; })}
+  {burn > 0 && <PussSees k={clamp(burn * 3)} />}
   {burn > 0 && <g transform={`translate(-168 200) scale(${burn})`}><path d="M-8 8V-150Q20 -120 34 -128Q50 -84 84 -92Q92 -50 130 -46Q134 -10 170 8Z" fill="#1C1020" /><path d="M0 -146Q24 -116 38 -122Q54 -78 88 -86Q96 -44 134 -40Q138 -8 166 2" fill="none" stroke="#FF8A2A" strokeWidth={9} /></g>}
   {burn > 0 && [[-158, 40, 150], [-166, 130, 210], [-120, 210, 270], [-50, 212, 190], [10, 214, 130]].map(([x, y, h], i) => <Flame key={i} t={t} x={x} y={y} h={h * clamp(burn * 1.5 - (i === 2 ? 0 : i === 0 || i === 4 ? 0.5 : 0.2))} i={i} />)}
 </g>;
@@ -71,13 +75,23 @@ export const Yard: React.FC<{ t: number; behind?: React.ReactNode; children?: Re
   {front && <Plane d={1.2}>{front}</Plane>}
 </>;
 // your phone, 10 minutes ago: the photo search finds the lost masterpiece. k 0..1 plays it
-export const Search: React.FC<{ t: number; k: number }> = ({ t, k }) => { const hit = k > 0.42, sc = (t * 1.6) % 2, u = sc < 1 ? sc : 2 - sc; return <g><rect width={1080} height={1920} fill="#1B1440" />{range(14).map((i) => <circle key={i} cx={rnd(i) * 1080} cy={rnd(i + 20) * 1920} r={60 + rnd(i + 4) * 90} fill="#FFB46A" opacity={0.05} />)}
+export const Search: React.FC<{ t: number; k: number }> = ({ t, k }) => { const hit = k > 0.42, sc = (t * 1.6) % 2, u = sc < 1 ? sc : 2 - sc; return <g><path d="M1000 1240Q1130 1330 1120 1560L1180 2000H640L700 1640Z" fill={CAST.NOAH.skin} stroke={INK} strokeWidth={9} />
   <g stroke={INK} strokeLinejoin="round"><rect x={120} y={210} width={840} height={1420} rx={84} fill="#2B2F48" strokeWidth={14} /><rect x={160} y={256} width={760} height={1328} rx={50} fill="#FFFFFF" strokeWidth={6} /></g>
   <text x={540} y={370} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={54} fill={INK}>{hit ? "MATCH FOUND" : "SEARCHING..."}</text>
   <g transform="translate(540 700)"><Cat s={1.32} />{!hit && <rect x={-220} y={-264 + u * 510} width={440} height={16} fill="#3DDC84" />}{hit && <path d="M-240 -200V-284H-156M156 -284H240V-200M240 200V284H156M-156 284H-240V200" fill="none" stroke="#1FB866" strokeWidth={16} />}</g>
   {hit && <><text x={540} y={1100} textAnchor="middle" fontFamily={font} fontWeight={800} fontSize={56} fill={INK}>"The Blue Cat", 1931</text><text x={540} y={1168} textAnchor="middle" fontFamily={font} fontWeight={700} fontSize={44} fill="#6A7090">lost for 40 years</text>
     <g transform={`translate(540 1310) scale(${spring(k, 0.5, 0.2)})`}><rect x={-330} y={-84} width={660} height={168} rx={36} fill="#10A858" stroke={INK} strokeWidth={8} /><text y={33} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={90} fill="#FFFFFF">$30,000,000</text></g></>}
+  <g fill={CAST.NOAH.skin} stroke={INK} strokeWidth={9} strokeLinejoin="round">{range(4).map((i) => <rect key={i} x={78} y={1010 + i * 122} width={104} height={112} rx={52} />)}<path d="M1000 1180Q950 1120 896 1160Q870 1200 910 1260Q970 1360 1010 1400Z" /></g>
 </g>; };
+// his savings: a jar with a label; k 0..1 = how full. Bottom at 0,0
+export const Jar: React.FC<{ k?: number; lid?: boolean }> = ({ k = 1, lid = true }) => <g stroke={INK} strokeWidth={8} strokeLinejoin="round"><path d="M-104 -250Q-134 -220 -134 -180V-30Q-134 0 -104 0H104Q134 0 134 -30V-180Q134 -220 104 -250Z" fill="#DDF1F6" />
+  {range(12).map((i) => i < k * 12 && <g key={i} transform={`translate(${((i * 53) % 130) - 65} ${-26 - i * 16}) rotate(${((i * 47) % 50) - 25})`}><rect x={-54} y={-20} width={108} height={40} rx={5} fill={i % 2 ? "#7CC98A" : "#9BD9A4"} strokeWidth={5} /><circle r={10} fill="#3E8E57" stroke="none" /></g>)}
+  {lid ? <rect x={-112} y={-284} width={224} height={40} rx={12} fill="#FFFFFF" /> : <ellipse cy={-252} rx={106} ry={18} fill="#A9C8D6" />}<path d="M-112 -200V-60" stroke="#FFFFFF" strokeWidth={14} strokeLinecap="round" opacity={0.8} /><rect x={-122} y={-150} width={244} height={88} rx={8} fill="#FFF6E0" /><text y={-86} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={46} fill={INK} stroke="none">COLLEGE</text></g>;
+// what the $9,000 cost him: night after night, one more bill in the jar
+export const Savings: React.FC<{ t: number; k: number }> = ({ t, k }) => { const u = (k * 4) % 1; return <g><rect width={1080} height={1920} fill="#3B3F86" />{range(10).map((i) => <path key={i} d={`M${i * 120} 0V1400`} stroke="#444A96" strokeWidth={34} />)}
+  <g stroke={INK} strokeWidth={8}><rect x={660} y={330} width={300} height={360} rx={10} fill="#1C2458" /><path d="M810 330V690M660 510H960" stroke="#C9A46A" strokeWidth={14} /><circle cx={740} cy={420} r={34} fill="#FFF3C0" stroke="none" /></g>
+  <Actor who="NOAH" t={t} x={400} y={1800} s={1.12} pose={{ lean: 8, sh: 6, head: 8, L: { x: 235, y: 110 + Math.sin(u * Math.PI) * -46, h: 120, s: "grip", z: 1 } }} emo="determined" face={0.35} turn={0.4} look={{ x: 0.6, y: 0.6 }} light={{ ...FIRE_LIGHT, side: 1 }} shadow={false} holdL={u < 0.55 ? <g transform="rotate(-60) translate(20 40)" stroke={INK} strokeWidth={6}><rect x={-60} y={-26} width={120} height={52} rx={6} fill="#9BD9A4" /><circle r={13} fill="#3E8E57" stroke="none" /></g> : undefined} />
+  <rect y={1330} width={1080} height={700} fill="#8A5636" stroke={INK} strokeWidth={8} /><path d="M0 1380H1080" stroke="#A8704A" strokeWidth={14} /><g transform="translate(720 1395) scale(1.4)"><Jar k={0.12 + 0.88 * k} lid={false} /></g></g>; };
 // the reveal: grandma's kitchen easels, the same cat twice; the second cloth drops at `at` + 0.35
 export const Studio: React.FC<{ t: number; at: number }> = ({ t, at }) => { const d = clamp((t - at - 0.3) / 0.4); return <g><rect width={1080} height={1920} fill="#F3D3A0" />{range(10).map((i) => <path key={i} d={`M${i * 120} 0V1240`} stroke="#E8BF86" strokeWidth={34} />)}<rect y={1240} width={1080} height={700} fill="#A8704A" />{range(6).map((i) => <path key={i} d={`M0 ${1290 + i * 110}H1080`} stroke="#8A5636" strokeWidth={6} />)}
   <circle cx={540} cy={230} r={420} fill="#FFF2C0" opacity={0.45} /><path d="M540 0V120" stroke={INK} strokeWidth={8} /><path d="M430 210Q440 110 540 110Q640 110 650 210Z" fill="#E2574C" stroke={INK} strokeWidth={8} /><circle cx={540} cy={222} r={30} fill="#FFF6D0" stroke={INK} strokeWidth={6} />

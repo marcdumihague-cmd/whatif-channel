@@ -90,11 +90,11 @@ const Dies: React.FC<P> = ({ t, a, b }) => <>
   <FX.Grade mood="cold" o={0.4} />
 </>;
 const Kneel: React.FC<P> = ({ t, a, b }) => { const c = f("kneel", 0.55), h = f("kneel", 0.28), w = ease(t, c - 0.1, c + 0.7); return <>
-  <Stage cam={cuts(t, b, [[a, C(400, 1150, 1.15, -1), C(400, 1150, 1.25, 0)], [h, face(530, 975, 1.6, 2), face(525, 970, 1.85, 0)], [c, C(560, 1130, 1.1, 1), C(560, 1140, 1.22, 0)]])}>
+  <Stage cam={cuts(t, b, [[a, C(400, 1150, 1.15, -1), C(400, 1150, 1.25, 0)], [h, face(440, 985, 1.42, 2), face(445, 980, 1.6, 0)], [c, C(560, 1130, 1.1, 1), C(560, 1140, 1.22, 0)]])}>
     <Cafeteria t={t} behind={t > c && <FX.HeartBits x={860} y={1050} t={t} at={c + 0.9} n={12} />}>
       <Mom t={t} x={530} emo={[[0, "worried"], [h + 0.1, "love"]]} face={-0.2} turn={[[0, -0.35], [c + 0.3, 0.35]]} tears />
       <Actor who="NOAH" t={t} x={170} pose={[[0, "stand"], [a + 0.15, KNEEL]]} emo={[[0, "determined"], [h, "love"]]} face={0.3} turn={0.4} {...LI} />
-      {w > 0 && <Actor who="NORA" t={t} x={lerp(1240, 900, w)} pose={w < 1 ? "stand" : [[0, "stand"], [c + 0.7, KNEEL]]} walk={w < 1 ? 1 : 0} emo="determined" face={-0.3} turn={-0.4} {...LI} />}
+      {w > 0 && <Actor who="NORA" t={t} x={lerp(1240, 900, w)} pose={w < 1 ? "stand" : [[0, "stand"], [c + 0.7, KNEEL]]} walk={w < 1 ? 1 : 0} emo={[[0, "determined"], [c + 0.95, "love"]]} face={-0.3} turn={-0.4} {...LI} />}
       <Spill x={560} y={1720} k={1} /></Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.55} />
@@ -135,13 +135,16 @@ const FilmShot: React.FC<P> = ({ t, a, b }) => t < K1 ? <>
     <Cafeteria t={t}><Actor who="NOAH" t={t} x={860} pose="slump" emo={[[0, "sad"], [a + 0.5, "shocked"], [a + 1.0, "worried"]]} face={-0.3} turn={-0.45} {...LI} /><Actor who="NORA" t={t} x={450} pose="holdPhone" emo="determined" face={0.25} turn={0.35} {...LI} {...say(t, "NORA")} /></Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.4} />
-</> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - K1)})` }}><Clip t={t} k={clamp((t - K1) / Math.max(0.6, b - K1 - 0.15))} /></svg></AbsoluteFill>;
+</> : <AbsoluteFill>
+  <Stage cam={cuts(t, b, [[K1, C(540, 1000, 1.25, -1), C(560, 990, 1.32, 1)]])}><Cafeteria t={t} film /></Stage>
+  <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", transform: `scale(${0.98 + 0.05 * (t - K1)}) rotate(${Math.sin(t * 1.7) * 0.9 - 1}deg)` }}><Clip t={t} k={clamp((t - K1) / Math.max(0.6, b - K1 - 0.15))} /></svg>
+</AbsoluteFill>;
 const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.42), r = f("vote", 0.8); return <>
   <Stage cam={cuts(t, b, [[a, C(540, 800, 1.04, 0), C(545, 790, 1.08, 0)], [q, C(610, 800, 1.07, 1), C(610, 800, 1.11, 2)], [r, C(550, 800, 1.04, 0), C(550, 795, 1.07, 0)]], 0.7)}>
     <Cafeteria t={t} film>
       <Actor who="NORA" t={t} x={515} pose="holdPhone" emo={[[0, "determined"], [q, "angry"]]} face={0.1} turn={[[0, 0], [q, 0.4], [r, 0]]} {...LI} />
       <Actor who="NOAH" t={t} x={200} pose="fists" emo="determined" face={0.3} turn={[[0, 0.4], [r, 0.05]]} {...LI} />
-      <Actor who="COLE" t={t} x={895} pose={[[0, "crossArms"], [q, { lean: 10, hip: 10, sh: 4, head: 8, feet: [-104, 90], R: { x: 110, y: 270, h: 40, s: "grip", z: 1 }, L: { x: 160, y: 340, h: -40, s: "grip", z: 1 } }]]} emo={[[0, "smug"], [q + 0.1, "sad"]]} tears={t > q + 0.3} face={-0.3} turn={-0.35} {...LI} />
+      <Actor who="COLE" t={t} x={895} pose={[[0, "crossArms"], [q, { lean: 10, hip: 10, sh: 4, head: 8, feet: [-104, 90], R: { x: 110, y: 270, h: 40, s: "grip", z: 1 }, L: { x: 160, y: 340, h: -40, s: "grip", z: 1 } }]]} emo={[[0, "smug"], [f("vote", 0.13), "shocked"], [f("vote", 0.2), "scared"], [q + 0.1, "sad"]]} tears={t > q + 0.3} face={-0.3} turn={-0.35} {...LI} />
       {t > q + 0.15 && <g transform={`translate(${1000 + Math.sin(t * 5) * 30} 1720) rotate(-8)`}><Mop sw={Math.cos(t * 5)} len={700} /></g>}
     </Cafeteria>
   </Stage>

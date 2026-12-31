@@ -106,7 +106,7 @@ V06 | yes | "or drown!", "son!", "Arrest him!", "the lake!" carry the "!"; "Plea
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
 V07 | yes | 153 words in 50.7 s = 181 a minute. One real silence of 0.65 s after the handcuffs, before the camera (34.45-35.1 s).
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
-V08★ | yes | hf-check after the new effects: music and effects above 3 kHz at -50.7 dB, limit -40.
+V08★ | yes | hf-check with the new growl: -50.6 dB above 3 kHz, limit -40.
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
 V09 | yes | The bed is generated for this film, -14.8 LUFS in all, and the transcription of the mix still has every word right.
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
@@ -192,7 +192,7 @@ F07 | yes | Last word ends at 50.16 s, film at 50.7 s, all still moving. It can 
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Laid next to dog1-trial.mp4 every 5 s: other drawing style, opening, sets, dog, cast and end. Audio md5 differs, all 19 lines are new recordings. dog1 itself was only a trial on Ghost.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | 12-31, after the Z06 round: whole new file looked at (102 frames), then 28.5-35.5 s again at 3 a second after the last fix; all 19 lines transcribed from the finished mp4, -14.8 LUFS. Nothing left to fix.
+F09 | yes | 12-31, newest file: whole film looked at in order, the two new shots (24.4-27.4 s, 43.6-46.6 s) at 3-4 a second; all 19 lines transcribed from the finished mp4. Nothing left to fix.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -210,7 +210,7 @@ K08 | yes | Planned for 2026-12-31 between 12:00 and 14:00 UTC, after Ghost has 
 <!-- First 3 seconds -->
 G01★ | 9 | Weakest at 1.0-1.9 s: the scared boy and dog are out of the picture while he shouts; they are back at 2.9 s.
 <!-- Story: I want to know what happens next, all the way -->
-G02★ | 9 | The cheque (13-16.8 s) now has a fight in it: Biscuit bites a corner off. Weakest now at 44-46 s: two people talking quietly.
+G02★ | 9 | The cheque and the walk-in (24.8 s) now have the dog fighting in them. Weakest at 10.4-12.9 s: Cole lies, nobody answers.
 <!-- Villain and injustice: I'm angry -->
 G03★ | 9 | Weakest at 26 s, where he only smiles behind her; the bucket at 6.5 s is the real cruelty, and at 16 s and 50 s he finally gets scared.
 <!-- Feeling: something touches me -->
@@ -220,7 +220,7 @@ G05★ | 8 | Weakest at 39-41 s: the gate and what it means for the brother must
 <!-- Drawing: faces, bodies, light, colours -->
 G06★ | 8 | Weakest at 33 s: still only an arm with handcuffs, but Biscuit now jumps in front of you and it pulls back.
 <!-- Movement and rhythm: never boring -->
-G07★ | 9 | Nora no longer stands still at 31 s: we see what she remembers. Weakest at 24.8-26.8 s: hands on hips only.
+G07★ | 9 | At 24.8 s Biscuit growls and Cole backs off, at 44 s your hand is on the camera. Weakest at 28 s: only a pointing arm.
 <!-- Voice, sound, mouths -->
 G08★ | 8 | Weakest: Toby's voice is a new designed child voice; the words are right but nobody has listened to it.
 <!-- Ending: I want to comment or see the next part -->
@@ -237,5 +237,5 @@ Z03★ | yes | Yes: a real choice, a villain you want to see fall, a story that 
 Z05 | n/a | nothing new this time
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | Ghost looked at every half second and mouth strips on 2026-12-30: yes to posting after two fixes (whole head at 1.0-1.9 s, label HER DAD). Both done.
-Z06★ | fixed | 1) 15.7 s: Biscuit rips the corner off the $50,000 cheque and stands there with it in his mouth: made. 2) 33.5 s: he jumps between you and the handcuffs, growling: made. 3) last second: Cole sees the camera on the collar blinking and his smile dies: made. Also made: real sound effects, and Nora's memory at 31.3 s. All seen in the new file.
-VERDICT: PASS 2026-12-31 05:58 UTC [80541f1de24f45135a69588dbf646b50]
+Z06★ | fixed | Looked again until nothing better came up (3 rounds). Made: 15.7 s Biscuit bites the corner off the cheque; 25.9 s he growls and Cole steps back with his hands up; 31.3 s Nora's memory of dripping Cole; 33.5 s he jumps in front of the handcuffs; 44 s your hand is on the collar camera while you say "I can cut you out"; 49 s Cole sees that the camera is filming; a sound for every one of them. Not made: a dog barking over the vote (it would cover "A or B"). Last look at the newest file: nothing left that makes it better.
+VERDICT: PASS 2026-12-31 06:12 UTC [051cacd68440f5fce7115d9f561e876a]

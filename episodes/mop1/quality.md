@@ -106,7 +106,7 @@ V06 | yes | "With your hands!" has the "!"; "Yeah. She's my mom." is quiet and s
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
 V07 | fixed | 139 words in 46.6 s = 179 a minute, with a real silence of 0.7 s before "Yeah. She's my mom." and 0.95 s after it (music off).
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
-V08★ | yes | hf-check: music and effects above 3 kHz at -52.2 dB.
+V08★ | yes | hf-check of the new mix: music and effects above 3 kHz at -52.3 dB, limit -40.
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
 V09 | yes | 108 bpm, A minor (Am F G Em); paint1 is Dm C Bb A at 120.
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
@@ -128,9 +128,9 @@ P06★ | yes | Busiest: 26.9-27.7 s (FIRED, two people) and the vote. One big wo
 <!-- The eye lands on the right thing first. The set is paler or darker than the person; no sign, door or pattern fights with the face. (U + H) -->
 P07★ | yes | Cafeteria is blurred and paler than the people; the eye goes title, Cole, finger, Mom.
 <!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, a parent looks a generation older than the child -->
-P08 | fixed | YOU at 2.9 s, "NORA, YOUR CRUSH" at 18 s, "THE PRINCIPAL" at 27.4 s. Ghost saw that Mom looked as young as Noah; now greying hair in a bun, lines and bags under the eyes: a generation older at first sight.
+P08 | fixed | YOU at 3.5 s, "NORA, YOUR CRUSH" at 19.8 s, "THE PRINCIPAL" at 29.2 s. Mom has greying hair in a bun and lines under her eyes: a generation older at first sight.
 <!-- A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds. -->
-P09 | no | Cafeteria, night corridor (4.6 s), phone clip (35.8 s). From 7.6 to 35.8 s it is one room: one fight in front of everyone is the point.
+P09 | fixed | Cafeteria, night corridor (5 s), and the clip on a phone in Nora's hand (37.3 s). The rest is one room on purpose: one fight in front of everyone.
 <!-- Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U) -->
 P10 | yes | Mop on "scrubs these floors", kneeling on "get down on the floor", watch in the cart on "cleaning cart", his hand on "look who put it there", mop in his hand on "scrubs these floors all year".
 <!-- Pointing hands, looks and props point at the thing the line is about. -->
@@ -138,7 +138,7 @@ P11 | yes | Cole points at Mom, the principal points at Mom, Cole's hand in the 
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
 P12★ | fixed | The principal's pointing arm was long and is now shorter. Hands whole in every half second, no head cut off. The mop now has strings; it looked like a shovel.
 <!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
-P13★ | fixed | Noah's mouth hung open for 2 s while Nora spoke, now a 0.5 s gasp, then closed; at 18 s he now smiles at Nora. The principal's mouth is closed until his line. Mom at 0 s closed with tears.
+P13★ | fixed | 12-31: Nora looked angry between her own hearts at 20 s, now she smiles; Cole laughs and then loses it at 16 s; at 41.5 s he understands the clip instead of still smirking. Noah gasps for 0.5 s, then closes his mouth.
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
 P14 | yes | Same clothes everywhere, red cap and gloves on Mom, spaghetti stays in the wide shots, cart in the corner after it came in.
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
@@ -158,27 +158,27 @@ P21 | yes | Warm by day, cold in the night corridor and from the moment the watc
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
 P22★ | yes | The crowd at the tables moves, dust in the light, mop sweeping. Quietest: Noah 2.9-4.4 s, he breathes and the camera moves.
 <!-- Camera: a calm drift, the big move saved for the reveal. No shake. (U) -->
-P23 | yes | Slow push-ins, no shake; the big step is the jump into the phone clip at 35.8 s.
+P23 | yes | Slow push-ins, no shake; the phone clip at 37.3 s sways a little, like a hand.
 <!-- Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line. -->
-P24 | yes | Mom's look at 8 s, Noah's face at 13 s, both gasp at 24.5 s, Mom at 29.6 s, Cole's smile at 31.7 s.
+P24 | yes | Mom at 8 s, Noah at 13.5 s, Cole's dying laugh at 16 s, Mom and Noah cheek to cheek at 18.3 s, both gasp at 26 s, Mom at 31 s, Cole's smile at 34 s.
 <!-- The best shot of the video: which second? Is it on the most important line? If not, move it. -->
-P25 | yes | 13.8-15.3 s: "She's my mom", his angry face alone in the picture, on the most important line.
+P25 | yes | 14-16 s: "She's my mom", his angry face alone in the picture, on the most important line.
 <!-- The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice. -->
-P26 | yes | 39.3-45.3 s, three faces, "on the big screen" / "he scrubs all year", and Cole gets the mop when B is read.
+P26 | yes | 40.5-46.5 s, three faces; Cole is scared on option A and wears her uniform on option B.
 <!-- Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots -->
 P27 | fixed | The watch, principal, Nora and vote cameras were moved: Cole's and Nora's heads were cut at the end of the move.
 <!-- A big word that leaves the screen, the hook title too: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cu -->
 P28 | fixed | FIRED and the hook title both end on the cut, so no letters fall over a face.
 <!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
-P29 | yes | Phone clip opened at full size: face, hand and watch are complete. The children in the back have eyes and mouths.
+P29 | yes | Phone clip opened at full size: face, hand, watch, Nora's fingers and thumb are complete. The children in the back have eyes, mouths and phones.
 <!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
-P30 | yes | In the clip his hand is seen laying the watch in the cart at 37.5-38 s; Noah and Nora are seen kneeling.
+P30 | yes | In the clip his hand lays the watch in the cart at 38-39.3 s; Noah and Nora are seen kneeling.
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | yes | 90 frames, one every half second, looked at in order. Found: Noah's open mouth 34-35.7 s, principal's open mouth 26.5 s, falling title 1.8 s: all three fixed.
+F01★ | yes | 12-31: first new file looked at every half second (93 frames): Noah cut off at 18.5 s, black around the phone, Nora angry with hearts, Cole still smirking at 41 s: all four fixed in the next one.
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
-F02★ | yes | Ink drip 4.4-4.8 s, purple wipe 7.4-7.7 s, star bursts 22.5 s and 38.5 s: each under 0.5 s, nothing left behind.
+F02★ | yes | Ink 4.4-4.8 s, purple wipes 7.4 s and 35 s, star bursts 24 s and 40 s: each under 0.5 s, nothing left behind.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
 F03★ | yes | Strips at 0, 13.5, 26.5 and 29.6 s: closed on "p" of up, teeth on "Yeah", principal closed until his line, Mom open on "never", closed on the pause. Lip score 0.64.
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
@@ -186,13 +186,13 @@ F04 | yes | Word by word, two lines at most, white with dark edge.
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
 F05★ | yes | Retold without sound (see P05). Words alone: clear who, where, what he loses and the choice.
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
-F06 | yes | Shots 1-3 s; longest without a cut: the vote 6 s, with cards, Cole's change, the mop and the pill.
+F06 | yes | Shots 1-3 s; longest without a cut: the vote 6 s, with cards, Cole's fright, the uniform, the mop and the pill.
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
-F07 | yes | Last word at 44.7 s, end 45.3 s, still moving; can run into "Pick it up".
+F07 | yes | Last word at about 45.9 s, end 46.5 s, still moving; can run into "Pick it up".
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Never posted; the version Ghost had is replaced: new title, last line, option B, mop, faces, cameras.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | After the last changes (Mom, big words, faces) the whole film was rendered again and all 90 frames of the new file looked at, in order, plus strips at 0, 13.5, 26.5 and 29.6 s. Nothing left to fix. Only the opening title changed colour on 12-30: the new file was compared frame by frame with the one looked at before (same picture from 4 s to the end, same sound) and the first seconds were looked at again.
+F09 | yes | Newest file (06:15 UTC): whole film looked at in order, the changed parts (17.6-20.6 s and 37-42.8 s) at 3 a second, all lines transcribed from the mp4. Nothing left to fix.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -216,7 +216,7 @@ G03★ | 9 | Weakest at 19-21 s: "Cute" is mild after the spaghetti.
 <!-- Feeling: something touches me -->
 G04★ | 9 | Mom now has a close-up of her own when you kneel (18 s). Weakest at 31 s: her tears come fast.
 <!-- Easy to follow, also without sound -->
-G05★ | 8 | The clip got 0.4 s more. Weakest: the watch is still small in the picture.
+G05★ | 9 | The clip got 0.4 s more and plays in her hand. Weakest: the watch is small in the picture.
 <!-- Drawing: faces, bodies, light, colours -->
 G06★ | 8 | Weakest: the same windows behind most shots.
 <!-- Movement and rhythm: never boring -->
@@ -237,5 +237,5 @@ Z03★ | yes | Yes, as a trial: the injustice is clear in 1 s and the best line 
 Z05 | yes | S27 (hidden "both" through "first"), P27 and P28 came from this film; today P28 also names the hook title, which falls like any big word.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | Ghost looked at every half second on 2026-12-30 (previous version): story and option B good; Mom too young, splashes too big, open mouth at 18 s. All three changed.
-Z06★ | fixed | 1) 16 s: right after "She's my mom" the music is off, Cole's laugh dies and the whole cafeteria is filming HIM: made. 2) option B: Cole stands there in Mom's own uniform, apron and yellow gloves: made. 3) 18 s: a close-up of Mom's face when her son kneels next to her: made. All seen in the new file.
-VERDICT: PASS 2026-12-30 19:34 UTC [c4e5ce8c202c8d6f517f0351f841b41a]
+Z06★ | fixed | Looked again until nothing better came up (3 rounds). Made: 13.4 s silence before "Yeah. She's my mom."; 16 s Cole's laugh dies while the whole cafeteria films HIM; 18 s Mom's face when you kneel next to her; 20 s Nora smiles at them; 37.5 s the clip plays on a phone in Nora's hand with the cafeteria behind it, no black; 41.5 s Cole understands what is on it; 43 s option B shows him in Mom's uniform and gloves; real sounds. Not made: Mom in the last picture too (four people under two cards: nobody would be readable). Last look at the newest file: nothing left that makes it better.
+VERDICT: PASS 2026-12-31 06:16 UTC [946ac13f94f126b7451cc8d75258e591]
