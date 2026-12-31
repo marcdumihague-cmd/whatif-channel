@@ -243,3 +243,4 @@ Z05 | n/a | Nothing new that isn't in the list.
 Z04 | yes | Looked at again after working on switch1.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added unasked: your photo turns angry on "dead", the 7 moons, I'M HOME on your stolen watch, you in the mirror, you walking in from the light, your tears behind the pillar.
+VERDICT: NOT YET 2026-12-31 14:11 UTC, 5 open
