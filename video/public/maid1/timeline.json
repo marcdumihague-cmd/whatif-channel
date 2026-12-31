@@ -1,0 +1,251 @@
+{
+ "duration": 39.311,
+ "lines": [
+  {
+   "id": "maid",
+   "scene": "party",
+   "who": "TYLER",
+   "text": "Ignore her! She's just our maid!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.24,
+   "at": [
+    0.0,
+    0.28,
+    1.05,
+    1.12,
+    1.34,
+    1.54
+   ]
+  },
+  {
+   "id": "house",
+   "scene": "party",
+   "who": "NARRATOR",
+   "text": "That's your little brother. And this is your house.",
+   "hit": true,
+   "start": 2.44,
+   "end": 4.625,
+   "at": [
+    2.44,
+    2.7,
+    2.78,
+    2.92,
+    3.64,
+    3.68,
+    3.84,
+    3.94,
+    4.1
+   ]
+  },
+  {
+   "id": "floors",
+   "scene": "past",
+   "who": "NARRATOR",
+   "text": "When your parents died, you scrubbed floors to keep him in school.",
+   "start": 4.945,
+   "end": 8.076,
+   "at": [
+    4.95,
+    5.19,
+    5.31,
+    5.61,
+    6.25,
+    6.31,
+    6.67,
+    6.87,
+    7.15,
+    7.29,
+    7.41,
+    7.49
+   ]
+  },
+  {
+   "id": "own",
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "Now that cleaning company is yours. 900 people, 80 million dollars.",
+   "start": 8.396,
+   "end": 12.571,
+   "at": [
+    8.4,
+    8.7,
+    8.86,
+    9.08,
+    9.46,
+    9.66,
+    10.78,
+    10.78,
+    11.18,
+    11.7,
+    12.1
+   ]
+  },
+  {
+   "id": "dad",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "He thinks your dad left him rich. Your dad left him nothing.",
+   "start": 12.891,
+   "end": 16.355,
+   "at": [
+    12.89,
+    13.23,
+    13.39,
+    13.55,
+    13.75,
+    13.97,
+    14.21,
+    14.91,
+    15.07,
+    15.27,
+    15.55,
+    15.73
+   ]
+  },
+  {
+   "id": "clean",
+   "scene": "party",
+   "who": "TYLER",
+   "text": "Oops! Clean that up, maid!",
+   "hit": true,
+   "start": 16.675,
+   "end": 18.13,
+   "at": [
+    16.68,
+    17.2,
+    17.38,
+    17.57,
+    17.78
+   ]
+  },
+  {
+   "id": "girl",
+   "scene": "party",
+   "who": "GIRL",
+   "text": "Didn't you say you had a big sister?",
+   "start": 18.33,
+   "end": 20.365,
+   "at": [
+    18.33,
+    18.65,
+    18.75,
+    18.95,
+    19.13,
+    19.29,
+    19.37,
+    19.8
+   ]
+  },
+  {
+   "id": "died",
+   "scene": "party",
+   "who": "TYLER",
+   "text": "I did. She died.",
+   "hit": true,
+   "start": 20.565,
+   "end": 22.619,
+   "at": [
+    20.57,
+    20.95,
+    21.71,
+    21.91
+   ]
+  },
+  {
+   "id": "pay",
+   "scene": "phone",
+   "who": "NARRATOR",
+   "text": "His card, his car, this party. You pay for all of it. So you take out your phone.",
+   "start": 22.939,
+   "end": 27.67,
+   "at": [
+    22.94,
+    23.28,
+    23.72,
+    23.94,
+    24.24,
+    24.3,
+    25.19,
+    25.24,
+    25.42,
+    25.62,
+    25.86,
+    25.98,
+    26.48,
+    26.54,
+    26.64,
+    26.8,
+    26.98,
+    27.08
+   ]
+  },
+  {
+   "id": "stop",
+   "scene": "party",
+   "who": "NARRATOR",
+   "text": "The music stops. The lights go out. And a truck takes his car.",
+   "hit": true,
+   "start": 27.99,
+   "end": 31.482,
+   "at": [
+    27.99,
+    28.13,
+    28.25,
+    29.19,
+    29.27,
+    29.41,
+    29.63,
+    30.33,
+    30.39,
+    30.43,
+    30.63,
+    30.93,
+    31.09
+   ]
+  },
+  {
+   "id": "who",
+   "scene": "party",
+   "who": "TYLER",
+   "text": "Hey! Who did that?!",
+   "start": 31.682,
+   "end": 33.15,
+   "at": [
+    31.68,
+    32.36,
+    32.46,
+    32.64
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Tell everyone who you really are? Or take one thing a day, until he says sorry? A or B?",
+   "start": 33.47,
+   "end": 38.111,
+   "at": [
+    33.47,
+    33.65,
+    33.87,
+    34.09,
+    34.19,
+    34.37,
+    35.15,
+    35.19,
+    35.33,
+    35.57,
+    35.79,
+    35.89,
+    36.05,
+    36.27,
+    36.45,
+    36.63,
+    37.31,
+    37.51,
+    37.75
+   ]
+  }
+ ]
+}

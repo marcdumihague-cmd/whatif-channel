@@ -1170,7 +1170,7 @@ elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft 
         place(sfx, click(), F("date", 0.55), 0.3)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "theo1", "funeral1", "switch1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
+elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "theo1", "funeral1", "switch1", "maid1", "neck1", "debt1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -1241,6 +1241,38 @@ elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidne
         for k in range(3): place(sfx, beat_, at_("mom", 4) - 0.2 + k * 0.45, 0.32)
         place(sfx, click(), at_("band", 9), 0.4)
         quiets.append((E(I["open"]) - 0.05, S(I["band"]) + 0.1))  # his own words back, in silence
+    elif name == "maid1":
+        at_ = lambda k, n: L[I[k]]["at"][n]
+        for k in range(3): place(sfx, es("coins/floor"), at_("own", 6) + k * 0.4, 0.14)  # 808 million
+        place(sfx, thump(), at_("clean", 0) + 0.12, 0.45); place(sfx, es("splash/small"), at_("clean", 0) + 0.14, 0.2)  # the cake hits the floor
+        place(sfx, es("crowd/cheer"), S(I["house"]) - 0.1, 0.07)
+        for k in range(3): place(sfx, beat_, at_("died", 1) - 0.1 + k * 0.5, 0.36)
+        for q in (1, 3, 5): place(sfx, es("stamp/press"), at_("pay", q) - 0.05, 0.3)  # PAID BY YOU
+        place(sfx, click(), at_("pay", 17), 0.35)
+        place(sfx, es("switch/industrial"), at_("stop", 4), 0.32); place(sfx, thump(), at_("stop", 4) + 0.03, 0.4)  # lights out
+        place(sfx, es("truck/reverse"), at_("stop", 8) - 0.1, 0.1)
+        quiets += [(E(I["girl"]) - 0.05, E(I["died"]) + 0.35), (at_("stop", 1), at_("stop", 4))]  # "I did. She died." and: the music stops
+    elif name == "neck1":
+        at_ = lambda k, n: L[I[k]]["at"][n]
+        place(sfx, es("chain/rattle"), 0.1, 0.12)
+        place(sfx, es("thunder/roll"), at_("lie", 5) - 0.1, 0.22); place(sfx, es("thunder/distant"), at_("bed", 8) - 0.2, 0.2)
+        for k in range(8): place(sfx, beat_, S(I["bed"]) + k * 0.55, 0.3)
+        for k in range(4): place(sfx, click(), at_("bed", 15) - 0.08 + k * 0.17, 0.3)  # 1 2 3 4
+        place(sfx, es("tick/metal"), at_("photo", 1), 0.12); place(sfx, swoosh(0.4), at_("photo", 1), 0.25)  # the necklace opens
+        for k in range(3): place(sfx, beat_, S(I["kid"]) - 0.2 + k * 0.6, 0.38)
+        place(sfx, thump(), at_("wait", 12) - 0.05, 0.45)  # the badges
+        quiets.append((E(I["photo"]), E(I["kid"]) + 0.2))
+    elif name == "debt1":
+        at_ = lambda k, n: L[I[k]]["at"][n]
+        place(sfx, es("splash/small"), E(I["idiot"]) - 0.1, 0.12)
+        place(sfx, es("rain/umbrella"), S(I["buried"]) - 0.1, 0.12); place(sfx, es("thunder/distant"), S(I["buried"]), 0.18)
+        place(sfx, thump(), at_("debt", 3), 0.4)
+        for k in range(3): place(sfx, es("chips/stack"), at_("month", 0) + k * 0.2, 0.12)
+        place(sfx, es("night/crickets"), S(I["follow"]), 0.06)
+        place(sfx, es("stamp/press"), at_("forgot", 7) - 0.05, 0.4); place(sfx, thump(), at_("forgot", 7) - 0.03, 0.45)  # DEAD
+        for k in range(3): place(sfx, swoosh(0.2), at_("own", (9, 11, 12)[k]) - 0.1, 0.2); place(sfx, es("stamp/press"), at_("own", 15) - 0.05 + k * 0.12, 0.25)
+        place(sfx, es("switch/industrial"), E(I["lights"]) - 0.22, 0.32); place(sfx, thump(), E(I["lights"]) - 0.2, 0.4)
+        quiets.append((E(I["best"]) - 0.05, S(I["forgot"]) + 0.2))
     elif name == "kidney4":
         for q in (3, 8): place(sfx, swoosh(0.2), L[I["said"]]["at"][q] + 0.05, 0.22); place(sfx, swoosh(0.2), L[I["said"]]["at"][q] + 0.21, 0.22)  # crossed out
         for k in range(4): place(sfx, click(), L[I["said"]]["at"][11] - 0.1 + k * 0.17, 0.25)  # the comments
@@ -1304,6 +1336,9 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "theo1": (108, [[174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [130.81, 164.81, 196.0]]),  # F Dm Bb C
         "funeral1": (96, [[130.81, 155.56, 196.0], [103.83, 130.81, 155.56], [155.56, 196.0, 233.08], [116.54, 146.83, 174.61]]),  # Cm Ab Eb Bb
         "switch1": (122, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
+        "maid1": (116, [[130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63]]),  # C G Am F
+        "neck1": (100, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [123.47, 155.56, 185.0]]),  # Em C Am B
+        "debt1": (120, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [164.81, 207.65, 246.94]]),  # Am F C E
         "kidney4": (112, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "kidney3a": (128, [[164.81, 196.0, 246.94], [146.83, 185.0, 220.0], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # Em D C D
         "kidney3b": (120, [[164.81, 196.0, 246.94], [220.0, 261.63, 329.63], [130.81, 164.81, 196.0], [123.47, 155.56, 185.0]]),  # Em Am C B

@@ -62,6 +62,8 @@ and small tests (under ~1,000 people) count for nothing.
 | (hand-over 01-03) | kidney2yt (TikTok, YouTube) | 26 s: the whole city as heads, crossed out until one haircut is left; then Brett walks in with that haircut | rewatches, comments about it | | | |
 | (hand-over 01-03) | kidney2yt (TikTok, YouTube) | 36 s: each choice shows its cost while it is said (the monitor stops / Ivy smiles at Brett), the other card fades | more A/B comments, less drop in the last 6 s | | | |
 
+| 12-31 | funeral1 (ghost) | the photo on the coffin is the same face, drawn the same way, as the person in the church door; the dead man's watch shows a message only one person can have sent | nobody needs the title explained | open (01-01) | open | seen once |
+| 12-31 | switch1 (ghost) | hair colour is the proof: red-haired waitress and red-haired bully, black-haired billionaires and you, before a word is said; an envelope handed over by a hand with an "S" cufflink | people check the picture again and write about it | open (01-01) | open | seen once |
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |
 |---|---|---|
