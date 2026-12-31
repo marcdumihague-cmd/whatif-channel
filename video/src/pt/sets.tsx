@@ -21,7 +21,7 @@ export const Barrel: React.FC<{ t: number; x: number; y?: number; s?: number; bo
   {[-70, 0, 70].map((d, i) => <ellipse key={d} cx={d} cy={-90 + (i === 1 ? 12 : 0)} rx={17} ry={24} fill="#FF9B3A" strokeWidth={6} />)}
 </g>;
 // the cat itself: on the painting, and alive in the old photo
-const Puss: React.FC = () => <g stroke={INK} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round">
+export const Puss: React.FC = () => <g stroke={INK} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round">
   <path d="M-74 156Q-92 60 -50 40H52Q92 62 76 156Z" fill="#4F86D9" /><path d="M74 130Q128 110 100 50" fill="none" stroke={INK} strokeWidth={27} /><path d="M74 130Q128 110 100 50" fill="none" stroke="#4F86D9" strokeWidth={14} />
   <path d="M-88 -30L-92 -124L-40 -84Q0 -98 42 -82L96 -128L88 -26Q80 62 0 62Q-82 60 -88 -30Z" fill="#5C97EA" />
   <ellipse cx={-36} cy={-26} rx={32} ry={36} fill="#FFFFFF" strokeWidth={5} /><ellipse cx={38} cy={-32} rx={27} ry={30} fill="#FFFFFF" strokeWidth={5} /><circle cx={-19} cy={-20} r={11} fill={INK} /><circle cx={24} cy={-38} r={10} fill={INK} />
@@ -79,7 +79,7 @@ export const Search: React.FC<{ t: number; k: number }> = ({ t, k }) => { const 
   <g stroke={INK} strokeLinejoin="round"><rect x={120} y={210} width={840} height={1420} rx={84} fill="#2B2F48" strokeWidth={14} /><rect x={160} y={256} width={760} height={1328} rx={50} fill="#FFFFFF" strokeWidth={6} /></g>
   <text x={540} y={370} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={54} fill={INK}>{hit ? "MATCH FOUND" : "SEARCHING..."}</text>
   <g transform="translate(540 700)"><Cat s={1.32} />{!hit && <rect x={-220} y={-264 + u * 510} width={440} height={16} fill="#3DDC84" />}{hit && <path d="M-240 -200V-284H-156M156 -284H240V-200M240 200V284H156M-156 284H-240V200" fill="none" stroke="#1FB866" strokeWidth={16} />}</g>
-  {hit && <><text x={540} y={1100} textAnchor="middle" fontFamily={font} fontWeight={800} fontSize={56} fill={INK}>"The Blue Cat", 1931</text><text x={540} y={1168} textAnchor="middle" fontFamily={font} fontWeight={700} fontSize={44} fill="#6A7090">lost for 40 years</text>
+  {hit && <><text x={540} y={1100} textAnchor="middle" fontFamily={font} fontWeight={800} fontSize={56} fill={INK}>"The Blue Cat", 1974</text><text x={540} y={1168} textAnchor="middle" fontFamily={font} fontWeight={700} fontSize={44} fill="#6A7090">painter: never found</text>
     <g transform={`translate(540 1310) scale(${spring(k, 0.5, 0.2)})`}><rect x={-330} y={-84} width={660} height={168} rx={36} fill="#10A858" stroke={INK} strokeWidth={8} /><text y={33} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={90} fill="#FFFFFF">$30,000,000</text></g></>}
   <g fill={CAST.NOAH.skin} stroke={INK} strokeWidth={9} strokeLinejoin="round">{range(4).map((i) => <rect key={i} x={78} y={1010 + i * 122} width={104} height={112} rx={52} />)}<path d="M1000 1180Q950 1120 896 1160Q870 1200 910 1260Q970 1360 1010 1400Z" /></g>
 </g>; };
@@ -92,14 +92,19 @@ export const Savings: React.FC<{ t: number; k: number }> = ({ t, k }) => { const
   <g stroke={INK} strokeWidth={8}><rect x={660} y={330} width={300} height={360} rx={10} fill="#1C2458" /><path d="M810 330V690M660 510H960" stroke="#C9A46A" strokeWidth={14} /><circle cx={740} cy={420} r={34} fill="#FFF3C0" stroke="none" /></g>
   <Actor who="NOAH" t={t} x={400} y={1800} s={1.12} pose={{ lean: 8, sh: 6, head: 8, L: { x: 235, y: 110 + Math.sin(u * Math.PI) * -46, h: 120, s: "grip", z: 1 } }} emo="determined" face={0.35} turn={0.4} look={{ x: 0.6, y: 0.6 }} light={{ ...FIRE_LIGHT, side: 1 }} shadow={false} holdL={u < 0.55 ? <g transform="rotate(-60) translate(20 40)" stroke={INK} strokeWidth={6}><rect x={-60} y={-26} width={120} height={52} rx={6} fill="#9BD9A4" /><circle r={13} fill="#3E8E57" stroke="none" /></g> : undefined} />
   <rect y={1330} width={1080} height={700} fill="#8A5636" stroke={INK} strokeWidth={8} /><path d="M0 1380H1080" stroke="#A8704A" strokeWidth={14} /><g transform="translate(720 1395) scale(1.4)"><Jar k={0.12 + 0.88 * k} lid={false} /></g></g>; };
-// the reveal: grandma's kitchen easels, the same cat twice; the second cloth drops at `at` + 0.35
-export const Studio: React.FC<{ t: number; at: number }> = ({ t, at }) => { const d = clamp((t - at - 0.3) / 0.4); return <g><rect width={1080} height={1920} fill="#F3D3A0" />{range(10).map((i) => <path key={i} d={`M${i * 120} 0V1240`} stroke="#E8BF86" strokeWidth={34} />)}<rect y={1240} width={1080} height={700} fill="#A8704A" />{range(6).map((i) => <path key={i} d={`M0 ${1290 + i * 110}H1080`} stroke="#8A5636" strokeWidth={6} />)}
-  <circle cx={540} cy={230} r={420} fill="#FFF2C0" opacity={0.45} /><path d="M540 0V120" stroke={INK} strokeWidth={8} /><path d="M430 210Q440 110 540 110Q640 110 650 210Z" fill="#E2574C" stroke={INK} strokeWidth={8} /><circle cx={540} cy={222} r={30} fill="#FFF6D0" stroke={INK} strokeWidth={6} />
-  {[290, 790].map((x, i) => <g key={x}><g stroke={INK} strokeWidth={8} strokeLinejoin="round"><path d={`M${x - 60} 600L${x - 190} 1520M${x + 60} 600L${x + 190} 1520`} stroke="#7A4A2A" strokeWidth={26} /><rect x={x - 200} y={1046} width={400} height={36} fill="#9A6238" /></g><g transform={`translate(${x} 800)`}><Cat s={1.22} /></g>
-    {i === 1 && d < 1 && <path d={`M${x - 230} ${540 + d * 900}Q${x} ${500 + d * 900} ${x + 230} ${540 + d * 900}L${x + 240} ${1070 + d * 760}Q${x + 90} ${1110 + d * 760} ${x} ${1060 + d * 760}T${x - 240} ${1070 + d * 760}Z`} fill="#F7F1E3" stroke={INK} strokeWidth={8} />}
-    <text x={x} y={1440} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={150} fill="#FFD23F" stroke={INK} strokeWidth={22} paintOrder="stroke" opacity={d}>?</text></g>)}
-  <g stroke={INK} strokeWidth={7}>{["#5C97EA", "#F0708F", "#FFD84A"].map((c, i) => <g key={c} transform={`translate(${430 + i * 100} 1640)`}><rect x={-38} y={-80} width={76} height={90} rx={8} fill="#FFFFFF" /><ellipse cy={-80} rx={38} ry={13} fill={c} /></g>)}</g>
-</g>; };
+// the reveal, 1974: young Grandma paints the cat that sits for her; the last whisker goes on. Same wall as the photo
+export const Past: React.FC<{ t: number; at: number }> = ({ t, at }) => { const u = Math.sin((t - at) * 9); return <g><rect width={1080} height={1920} fill="#EBC48C" />{range(10).map((i) => <path key={i} d={`M${i * 120} 0V1240`} stroke="#DDAE72" strokeWidth={34} />)}<rect y={1240} width={1080} height={700} fill="#A8704A" />{range(6).map((i) => <path key={i} d={`M0 ${1290 + i * 110}H1080`} stroke="#8A5636" strokeWidth={6} />)}
+  <circle cx={540} cy={330} r={460} fill="#FFF2C0" opacity={0.45} />
+  <g stroke={INK} strokeWidth={8} strokeLinejoin="round"><path d="M250 640L130 1560M410 640L530 1560" stroke="#7A4A2A" strokeWidth={26} /><rect x={120} y={1052} width={420} height={36} fill="#9A6238" /></g><g transform="translate(330 800)"><Cat s={1.24} /></g>
+  <Actor who="LNORA" t={t} x={790} y={1700} s={1.1} pose={{ lean: -5, sh: 6, head: -4, R: { x: -285 + u * 20, y: 120 + u * 26, h: -70, s: "grip", z: 1 }, L: { x: 130, y: 330, h: -30, s: "relaxed", z: 1 } }} emo="love" face={-0.35} turn={-0.4} light={DAY} shadow={false} holdR={<g transform="rotate(-20)" stroke={INK} strokeWidth={6}><path d="M0 60V-96" stroke="#C99A3A" strokeWidth={16} /><path d="M-13 -92Q0 -160 13 -92Z" fill="#5C97EA" /></g>} />
+  <g transform={`translate(330 1500) rotate(${Math.sin(t * 2) * 2})`}><Puss /></g><path d="M200 1660h260v40h-260Z" fill="#C8586A" stroke={INK} strokeWidth={8} />
+  <rect width={1080} height={1920} fill="#C98A3A" opacity={0.14} /></g>; };
+// what is under the house: 12 more of them. A lamp swings, they light up row by row; `at` = the start
+export const Basement: React.FC<{ t: number; at: number }> = ({ t, at }) => { const sw = Math.sin(t * 2.4) * 7; return <g><rect width={1080} height={1920} fill="#2A2450" />{range(9).map((i) => range(6).map((k) => <rect key={`${i}-${k}`} x={k * 210 - (i % 2) * 100} y={i * 215} width={200} height={205} rx={8} fill={(i + k) % 3 ? "#332C5E" : "#3A3268"} />))}
+  <circle cx={540 + sw * 14} cy={760} r={760} fill="#FFD98A" opacity={0.2} />
+  {range(12).map((i) => { const k = spring(t, at + 0.1 + i * 0.06, 0.35), c = i % 3, w = Math.floor(i / 3); return t > at + 0.1 + i * 0.06 && <g key={i} transform={`translate(${210 + c * 330} ${600 + w * 290}) rotate(${((i * 37) % 7) - 3}) scale(${0.62 * k})`}><Cat /></g>; })}
+  {range(4).map((w) => <rect key={w} x={30} y={724 + w * 290} width={1020} height={26} fill="#7A4A2A" stroke={INK} strokeWidth={7} />)}
+  <g transform={`translate(540 -20) rotate(${sw})`} stroke={INK} strokeWidth={8}><path d="M0 0V300" /><path d="M-80 370Q-70 290 0 290Q70 290 80 370Z" fill="#E2574C" /><circle cy={384} r={28} fill="#FFF6D0" /></g></g>; };
 
 // the old photo: him, her, the painting, and the cat that really looked like that
 export const Photo: React.FC<{ t: number; at: number }> = ({ t, at }) => { const k = clamp((t - at) / 0.16); return <g><rect width={1080} height={1920} fill="#3B2440" /><circle cx={540} cy={900} r={900} fill="#7A4A5C" opacity={0.6} />

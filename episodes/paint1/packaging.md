@@ -1,13 +1,24 @@
-# paint1: "He's Burning My Grandma's $30,000,000 Painting" (Part 1)
+# paint1: "He Wiped His Boots On My Grandma's $30,000,000 Painting" (Part 1)
 
-Series Part 1 for a Ghost trial. Not posted. Caption: `caption.txt`. Option comments, once each:
-- A = pay him the $9,000 💸
-- B = let it burn 🔥
+Series Part 1. Not posted; on hold until Ghost gives it a slot. Caption: `caption.txt`. Option comments, once each:
+- A = show him what he's burning 🔥
+- B = say nothing, empty his basement tonight 🤫
 
-**What it tests:** the viewer knows a secret the villain doesn't, and sees it in every shot (a price tag over the painting that nobody in the story sees); a funny, lovable side character (Grandma);
-one object from the first frame to the last. Hints it is built on: `research/mafia-boss-study-2026-12-29.md` T3, T4, T6 and the "number only the viewer sees" thumbnail finding (`research/thumbnails-own-2026-12-29.md`).
-**Why both options pull:** A saves the painting but costs everything and tells Cole it matters; B gives his face when he finds out, or loses 30 million. Choosing one rules out the other.
-**Next parts:** A: he takes the money, then sees the price on the news and wants it back; which of the two did you buy? B: it burns, and the hunt for the other one starts; he finds out what he burned.
+**The story (rebuilt 2026-12-31 on the user's new series rules, CLAUDE.md "How a new series must be built"):** the landlord's son burns your grandma's things over 2 days of late rent. The ugly cat in his hand is worth
+$30,000,000 and the painter was never found. Grandma whispers: "I painted it. And 12 more. They're in the basement."
+- **Power:** from second 3 the viewer knows more than the bully; from the twist on you can win at any moment ($360,000,000 against his 2 days of rent).
+- **Clear twist:** 3 words. The old one ("I painted a copy", "I don't remember which") needed explaining and left you weak.
+- **Both options are wanted** (kidney3 taught us people make up a third answer when both hurt): A = his face when he finds out, B = the big money first. A gives the secret away, B keeps it, so you can't do both.
+
+**Next parts (written before drawing):**
+- Part 2A: he pulls the cat out of the fire with his bare hands. "It's on MY dad's land. So it's mine." To keep it, Grandma has to prove she is the painter, and nobody has seen her paint for 40 years.
+- Part 2B: midnight in his basement. 11 go out through the window. The light goes on, he is on the stairs, and he has the last one, with the price on his phone.
+- Part 3: an expert on TV says the painter is a famous man, and that man takes the credit. Cole's dad sides with him.
+- Part 4: live on stage two painters get an empty canvas. Grandma's hands shake. The real cat's great-grandchild walks in.
+- Part 5: she sells one. Now you own a house, then a street, then theirs.
+- Last part: the first of the month. Cole's family is 2 days late with the rent. To you. You hold his things over the barrel: A or B.
+
+**Known risk:** he could just grab the painting; so he always holds it over the fire himself.
 
 ## The first 3 seconds, redone (2026-12-31, after Ghost's finding: skip rate under 25% = 10,800-46,500 views, 29%+ mostly under 6,000)
 Five really different openings, compared with what our own low-skip openings share (songkd, kidney1, own1, dog1: something cruel done to a PERSON, clear in one sentence, nothing to know first):
@@ -16,5 +27,5 @@ Five really different openings, compared with what our own low-skip openings sha
 3. "That's all I have left of him!" / "Then watch it burn." (Grandma begs, the wedding photo burns.) Sad, but no secret and no joke in it; the painting comes too late.
 4. Narrator: "This ugly cat is worth 30 million dollars. He's about to burn it." Clear, but nobody is hurt yet: a fact, not a scene.
 5. Start on the end: the painting burns, Grandma smiles, "I painted a copy". Gives the best twist away.
-Also changed: the rent is explained later (line 4), the "dog's house" line is gone, Nora says what it means ("it's all she has left of him"), the choice is shorter, and B now has something to WANT ("the real one may be inside").
+Also changed: the rent is explained later (line 4), the "dog's house" line is gone, Nora says what it means ("it's all she has left of him"), and the ending is new (see above).
 Tested on viewers: not yet.

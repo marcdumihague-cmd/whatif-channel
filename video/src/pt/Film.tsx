@@ -4,9 +4,9 @@ import { AbsoluteFill, Audio, getInputProps, staticFile, useCurrentFrame } from 
 import tl from "../../public/paint1/timeline.json";
 import lips from "../../public/paint1/lips.json";
 import { Stage, Cam, camMove, clamp, ease, lerp, lipAt } from "../hq/core";
-import { Actor, TouchHand } from "../hq/body";
+import { Actor } from "../hq/body";
 import * as FX from "../hq/fx";
-import { Barrel, Cat, FIRE_LIGHT, Jar, Photo, Price, Savings, Search, Studio, Yard } from "./sets";
+import { Barrel, Basement, Cat, FIRE_LIGHT, Past, Photo, Price, Savings, Search, Yard } from "./sets";
 
 type Line = { id: string; scene: string; who: string; text: string; start: number; end: number };
 const L = tl.lines as Line[];
@@ -121,31 +121,32 @@ const Copy: React.FC<P> = ({ t, a, b }) => t < C1 ? <>
     <Yard t={t}><Gran t={t} x={420} pose="handOnChest" emo={[[0, "worried"], [s("copy"), "love"], [f("copy", 0.3), "smug"]]} face={0.25} turn={[[0, 0.3], [a + 0.08, -0.45], [a + 0.4, 0.4]]} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.45} />
-</> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - C1)})` }}><Studio t={t} at={C1} /></svg></AbsoluteFill>;
-const Which: React.FC<P> = ({ t, a, b }) => { const c = f("which", 0.45), odd = Math.floor((t - c) * 3.2) % 2 === 1; return <>
+</> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - C1)})` }}><Past t={t} at={C1} /></svg><FX.NameTag t={t} at={C1 + 0.1} until={b - 0.1} text="GRANDMA, 1974" x={760} y={330} c="#7B4FC0" /></AbsoluteFill>;
+const Which: React.FC<P> = ({ t, a, b }) => { const c = f("which", 0.42); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, face(540, 690, 1.75, -2), face(540, 685, 2.0, 0)], [c, C(605, 1010, 1.24, 1), C(600, 1000, 1.32, 0)]]), [c])}>
-    <Yard t={t}>{t < c ? <Actor who="NOAH" t={t} x={540} pose="stand" emo={[[0, "shocked"], [a + 0.7, "scared"]]} face={-0.2} turn={-0.25} {...LI} {...say(t, "YOU")} /> : <><Barrel t={t} x={480} /><Over t={t} mud={1} emo="smug" price={c - 1} text={odd ? "$0 ?" : "$30,000,000 ?"} c={odd ? "#FF5266" : "#3DDC84"} /></>}</Yard>
+    <Yard t={t}>{t < c ? <Actor who="NOAH" t={t} x={540} pose="stand" emo="shocked" face={-0.2} turn={-0.25} {...LI} {...say(t, "YOU")} /> : <><Barrel t={t} x={480} /><Over t={t} mud={1} emo="smug" price={c - 1} /></>}</Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
 </>; };
-const Forget: React.FC<P> = ({ t, a, b }) => <>
+const G1 = f("forget", 0.42), money = (k: number) => "$" + (Math.round(clamp(k) * 12) * 30 || 30) + ",000,000"; // 12 paintings x 30 million
+const Forget: React.FC<P> = ({ t, a, b }) => t < G1 ? <>
   <Stage cam={cuts(t, b, [[a, face(420, 740, 1.8, -2), face(420, 735, 2.15, 0)]], 0.7)}>
-    <Yard t={t}><Gran t={t} x={420} pose="shrug" emo={[[0, "worried"], [f("forget", 0.45), "happy"]]} face={0.2} turn={[[0, 0.3], [f("forget", 0.3), -0.1]]} /></Yard>
+    <Yard t={t}><Gran t={t} x={420} pose="shrug" emo="smug" face={0.25} turn={0.3} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.45} />
-</>;
-const HUG = { sh: 10, head: 4, R: { x: -118, y: 385, h: 70, s: "grip" as const, z: 1 as const, touch: "hand" as const }, L: { x: 128, y: 385, h: -70, s: "grip" as const, z: 1 as const, touch: "hand" as const } }; // his savings, held tight
-const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.38), r = f("vote", 0.82), odd = Math.floor(t * 2.6) % 2 === 1, hot = r + 0.25;
-  const me = { who: "NOAH" as const, t, x: 145, pose: [[0, HUG], [q, "fists"]] as React.ComponentProps<typeof Actor>["pose"], emo: [[0, "worried"], [q, "scared"], [r, "determined"], [hot + 0.1, "shocked"], [hot + 0.6, "scared"]] as React.ComponentProps<typeof Actor>["emo"], face: 0.3, turn: 0.35, ...LI };
-  return <>
+</> : <Cellar t={t} a={G1} count />;
+const Cellar: React.FC<{ t: number; a: number; count?: boolean }> = ({ t, a, count }) => <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.05 * (t - a)})` }}><Basement t={t} at={count ? a : -9} />{count && <Price t={t} at={a + 0.1} x={540} y={250} s={1.35} text={money((t - a - 0.1) / 0.85)} />}</svg><AbsoluteFill style={{ boxShadow: "inset 0 0 220px 80px #14123A" }} /></AbsoluteFill>;
+const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.32), h = f("vote", 0.56), r = f("vote", 0.84), hot = r + 0.2; // A: you point at it; B: the cellar; then it catches fire and you smile
+  return t >= h && t < r ? <><Cellar t={t} a={h} />{cards(t)}</> : <>
   <Stage cam={cuts(t, b, [[a, C(540, 805, 1.04, 0), C(545, 800, 1.1, 0)], [q, C(555, 800, 1.1, -2), C(550, 795, 1.17, 0)], [r, C(540, 805, 1.04, 0), C(540, 800, 1.1, 0)]], 0.7)}>
-    <Yard t={t}><Actor {...me} />{t < q && <><g transform={`translate(150 ${1275 + Math.sin(t * 3) * 4}) rotate(-3) scale(0.76)`}><Jar /></g><TouchHand {...me} /></>}
-      <Barrel t={t} x={480} boost={t > q && t < r ? 1.3 : 1} /><Over t={t} x={930} mud={1} burn={clamp((t - hot) / 0.7)} emo={[[0, "smug"], [q, "laugh"], [r, "smug"], [hot + 0.2, "laugh"]]} ps={0.72} price={a - 1} text={odd ? "$0 ?" : "$30,000,000 ?"} c={odd ? "#FF5266" : "#3DDC84"} /></Yard>
+    <Yard t={t}><Actor who="NOAH" t={t} x={145} pose={[[0, "pointAt"], [q, "stand"]]} emo={[[0, "determined"], [q, "smug"], [hot + 0.1, "happy"]]} face={0.3} turn={0.35} {...LI} />
+      <Barrel t={t} x={480} /><Over t={t} x={930} mud={1} burn={clamp((t - hot) / 0.7)} emo={[[0, "smug"], [q, "laugh"], [r, "smug"], [hot + 0.2, "laugh"]]} ps={0.72} price={a - 1} /></Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
-  <FX.VoteCards t={t} at={s("vote") + 0.05} a={["PAY $9,000", "every dollar you have"]} b={["LET IT BURN", "the real one may be inside"]} />
-  <FX.FollowPill t={t} at={f("vote", 0.6)} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} />
+  {cards(t)}
 </>; };
+const cards = (t: number) => <><FX.VoteCards t={t} at={s("vote") + 0.05} a={["SHOW HIM", "what he is burning"]} b={["SAY NOTHING", "empty his basement"]} />
+  <FX.FollowPill t={t} at={f("vote", 0.62)} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} /></>;
 const SHOTS: [string, React.FC<P>][] = [["boots", Boots], ["secret", Secret], ["idea", Idea], ["burn", Burn], ["five", Five], ["why", Why], ["nora", NoraShot], ["price", PriceShot], ["all", All], ["copy", Copy], ["which", Which], ["forget", Forget], ["vote", Vote]];
 const LIST: [number, React.FC<P>][] = SHOTS.map(([id, S]) => [pre(id), S]);
 const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter"][] = [["idea", "whip"], ["five", "whip"], ["price", "ink"], ["vote", "flash"]];
