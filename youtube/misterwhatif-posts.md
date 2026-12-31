@@ -98,3 +98,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2026-12-31 | dog2 | 17919449193480866 | https://www.instagram.com/reel/DhnMN7piM2P/ |
 | 2026-12-31 | dog2 stats @1 h (13:10 UTC) | 1,435 views / 550 reach / 24.3 of 50.7 s (48%) / skip 14% / likes 2.5% / comments 1.6%; votes A 5, B 1. All 6 people answered. |
 | 2026-12-31 | dog2 stats @2 h (14:07 UTC) | 2,415 views / 1,595 reach / 27.0 of 50.7 s (53%) / skip 23.7% / likes 1.9% / comments 1.1% / saves 0.2%; votes A 8, B 1. All 9 people answered. |
+| 2026-12-31 | dog2 stats @3 h (15:10 UTC) | 2,782 views / 1,739 reach / 26.8 of 50.7 s (53%) / skip 23.2% / likes 2.0% / comments 1.5% / saves 0.5% / reposts 0.1%; votes A 12, B 2, 1 own idea. fire1 at 3 h: 1,943 views, skip 32.6%, likes 3.0%. 2 more answered. |
