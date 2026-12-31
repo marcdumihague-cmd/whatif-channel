@@ -25,3 +25,4 @@ Option comments:
 - `A = tell her the truth 💔`
 - `B = steal the ticket 🎫`
 - Trial on Ghost, 4.5 h (2026-12-30 ~19:35 UTC, numbers from ghost): 2,687 views, 1,830 reached, skip 29.3%, 23.6 s watched of 49, 2.8% likes, 50 comments (2.7% of reach), nearly all A. Nearly stopped (+153 in the last hour). Verdict at 24 h (12-31 15:07 UTC); no Part 2 before that.
+- **Final verdict (2026-12-31 15:08 UTC, numbers from ghost, about a day old): 4,331 views, 2,792 reached, skip 26.4%, 26.7 s watched of 49, 3.2% likes, 123 comments (A 66, B 4, both 4). DROPPED, no Part 2** (line: about 20,000 views and 5% likes).
