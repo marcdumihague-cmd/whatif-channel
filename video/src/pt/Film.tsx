@@ -73,7 +73,7 @@ const Boots: React.FC<P> = ({ t, a, b }) => { const m = clamp((t - 0.2) / (B1 - 
         <Actor who="COLE" t={t} x={760} seed={6} pose={{ lean: -5, hip: 8, sh: 8, head: 4, feet: [-190 + w, 90], R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 190, y: 60, h: 100, s: "point", z: 1 } }} emo="laugh" face={-0.35} turn={-0.4} {...LI} {...say(t, "COLE")} /></>}</Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
-  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="$30,000,000" l2="DOORMAT" until={b - 0.35} y={290} c="#8CFF3F" /></AbsoluteFill>
+  <AbsoluteFill style={{ transform: "scale(0.72)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="$30,000,000" l2="DOORMAT" until={b} y={290} c="#8CFF3F" /></AbsoluteFill>
 </>; };
 const Bill5: React.FC = () => <g stroke="#1A1428" strokeWidth={6}><rect x={-110} y={-56} width={220} height={112} rx={8} fill="#9BD9A4" /><rect x={-94} y={-40} width={188} height={80} rx={5} fill="none" stroke="#3E8E57" strokeWidth={5} /><text y={34} textAnchor="middle" fontFamily={FX.font} fontWeight={900} fontSize={92} fill="#1F6B3A" stroke="none">5</text></g>;
 const Five: React.FC<P> = ({ t, a, b }) => { const c = f("five", 0.42), w = ease(t, a, a + 0.55); return <>

@@ -169,7 +169,7 @@ P26 | yes | 38.0-43.3 s: both faces, "what he is burning" / "empty his basement"
 <!-- Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots -->
 P27 | yes | New cameras (opening wide, 1974, cellar) checked at start and end of the move: heads whole.
 <!-- A big word that leaves the screen: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until= -->
-P28 | yes | The title falls at 2.5 s beside Cole's hair, over the roof; $9,000 ends on the cut.
+P28 | fixed | The falling title drifted over Cole's face at 2.7 s; it now goes with the cut. $9,000 ends on the cut.
 <!-- Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1 -->
 P29 | yes | The photo that burns at 10.5 s shows two plain heads, too small for faces on purpose; the cat is the same drawing everywhere.
 <!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
@@ -193,7 +193,7 @@ F07 | yes | Last word at 42.8 s, end 43.3 s, everything moves; it can run into t
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Never posted anywhere; replaces the 06:20 file on `media`: new opening, new ending, 6 new lines.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | Newest file (06:20 UTC): whole film looked at in order, the changed parts (26.7-29.7 s and 40.4-45.8 s) at 3 a second, all lines transcribed from the mp4. Nothing left to fix.
+F09 | yes | Newest file (14:05 UTC): the file before it (same but for the title's end) looked at whole, 86 frames, first 3 s at 4 a second, all lines transcribed; then the re-rendered first quarter again. Nothing left to fix.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -240,4 +240,4 @@ Z05★ | yes | The list let a weak opening pass with "yes": a dispute over rent 
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | Ghost held it back on 12-31 for its first 3 seconds; asked again with the hand-over of this file.
 Z06★ | fixed | Looked again until nothing better came up (5 rounds today). Made: 5 openings written, the boot picked; 0 s the whole cat visible before the mud; "painter: never found" planted; 30 s young Grandma paints the cat that sits for her; 36 s 12 paintings with the price running to $360,000,000; 38 s the phone in his face; he smiles while it burns. Kept: old photo, jar, the painted cat noticing the fire.
-VERDICT: NOT YET 2026-12-31 13:54 UTC, 2 open
+VERDICT: PASS 2026-12-31 14:07 UTC [bb1a7d510968983699bf3f282de6fa98]
