@@ -580,6 +580,8 @@ elif name == "own8yt":  # cues mirror video/src/o8v/Short.tsx (the vertical fina
     place(sfx, es("door/opening"), at_("Then the door"), 0.35)
     place(sfx, es("gasp/breath"), at_("I am. And", 0.5), 0.2)
     place(sfx, click(), at_("Put the kid") - 0.15, 0.3)
+    place(sfx, es("switch/lamp"), at_("You're 16", 0.66) + 0.52, 0.35); place(sfx, thump(), at_("You're 16", 0.66) + 0.55, 0.3)  # the lamp goes on: Vera
+    place(sfx, swoosh(0.35), at_("Put the kid", 0.36) - 0.1, 0.2)  # back to live TV
     for k in range(5): place(sfx, beat_, at_("You idiot!") + k * 0.75, 0.25)
     for k in range(8): place(sfx, thump(), at_("One by one") + 0.3 + k * 0.2, 0.12)  # hands down
     place(sfx, thump(), at_("Vera. I finally", 0.6), 0.35)
