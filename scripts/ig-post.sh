@@ -16,7 +16,7 @@ python3 scripts/quality-check.py gate "${name%-trial}" "$src"  # user rule 2026-
 tmp=$(mktemp -d); wt=$tmp/wt
 ffmpeg -v error -y -i "$src" -c:v libx264 -preset slow -crf 26 -pix_fmt yuv420p -r 30 -c:a aac -b:a 128k -ar 44100 -movflags +faststart "$tmp/$name.mp4"
 git fetch -q origin media
-git worktree add -q "$wt" -B media origin/media
+git worktree add -q --no-checkout "$wt" -B media origin/media && git -C "$wt" reset -q  # without the old videos: they filled the disk
 cp "$tmp/$name.mp4" "$wt/$name.mp4"
 (cd "$wt" && git add "$name.mp4" && git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -q -m "Reel copy for Instagram: $name" && git push -q origin media)
 git worktree remove --force "$wt"
