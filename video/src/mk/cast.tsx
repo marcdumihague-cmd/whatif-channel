@@ -19,6 +19,7 @@ Object.assign(CAST.NURSE, { });
 Object.assign(FIT.NURSE, { kind: "tee", top: "#F6F6FA", sleeve: "#F6F6FA", rib: "#22202E", under: "#F6F6FA", stripes: "#22202E", pants: "#22202E", shoe: "#22202E", sole: "#FFFFFF", short: true, glove: undefined });
 Object.assign(CAST.BRETT, { skin: "#E8A987", hair: "#D9482B", brow: "#A8321C", iris: "#5A7A3A" });
 Object.assign(FIT.BRETT, { kind: "tee", top: "#3A2230", sleeve: "#3A2230", rib: "#FF7A1A", under: "#3A2230", pants: "#FF7A1A", belt: "#FFFFFF", shoe: "#3A2230", sole: "#FFFFFF", short: true, glove: "#FF5A1F" });
+for (const [k, top, c] of [["COLT", "#F2F0F6", "#B23AEE"], ["DEAN", "#2E4A36", "#2FBF6B"]] as const) Object.assign(FIT[k]!, { kind: "tee", top, sleeve: top, rib: c, under: top, pants: c, belt: "#FFFFFF", shoe: "#22202E", sole: "#FFFFFF", short: true, glove: c, letter: undefined }); // the men you beat
 // the bookie
 Object.assign(CAST.TANNER, { skin: "#C98F66", hair: "#1E1A26", brow: "#1E1A26", iris: "#4A3420", age: 0.3 });
 Object.assign(FIT.TANNER, { kind: "cardigan", top: "#1F7A4D", sleeve: "#F7F5FA", rib: "#175E3B", under: "#F7F5FA", pants: "#2A2E40", shoe: "#1C1C26", sole: "#0E0E14" });

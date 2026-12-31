@@ -23,7 +23,7 @@ He doesn't know two things: that it's you under the mask, and that Midnight take
 - Cartoon boxing: gloves, sweat and stars, no blood.
 
 ## Next parts (I09, S28)
-- **A wins (knock him out, take the house):** 2: the new owner writes: rent is due Friday, and Rick has to beg a man in a mask. 3: he offers Midnight "the kid" as a servant to pay it. 4: Mom goes to thank the stranger who saved her house.
+- **A wins (win the house, but he knows it's you; changed 2026-12-31 evening):** 2: he knows, and he lives in YOUR house now: he must be nice to the "weakling" or he's out, and Mom may not find out why. 3: he tries to sell your secret to the next opponent. 4: Mom asks who the new owner is.
 - **B wins (go down, so he bets everything next week):** 2: Rick is rich for a week, throws you out, and Nana sells tickets for the rematch. 3: he bets the money he stole from Mom, all of it. 4: his bookmaker finds out who Midnight is.
 - Later for both: Rick hires a man to break Midnight's hand and picks "the weakling" to open the door; Mom sees the bruise; the unmasking is the finale, in front of everyone he ever laughed with.
 
@@ -42,7 +42,7 @@ He doesn't know two things: that it's you under the mask, and that Midnight take
 bet on you?" "Me." | 26-34 you're winning; Rick offers your opponent something, and he goes for your bad hand | 34-40 you're down; between the ropes Rick laughs: "Stay down, weakling!", the breakfast word | 40-44 you get up. Everybody
 goes quiet. He sees your eyes. | 44-50 vote.
 
-**Vote (short, 3-4 s, the cost of each shown while it is said):** A = knock him out, and take his house. B = go down, and next week he bets everything. Two kinds of revenge people WANT; you can't do both.
+**Vote (first plan; the final one: A = win the house, but he'll know it's you / B = lose, and next week he bets everything. The first A ignored that he had just recognised your eyes) (short, 3-4 s, the cost of each shown while it is said):** A = knock him out, and take his house. B = go down, and next week he bets everything. Two kinds of revenge people WANT; you can't do both.
 
 ## Objections (I11)
 | "Why didn't..." | Answer |

@@ -1122,8 +1122,8 @@ elif name == "mask1":  # cues mirror video/src/mk/Film.tsx; the crowd stays far 
     place(sfx, hum(1.6), S(I["cheat"]), 0.2); place(sfx, thump(), W("cheat", "foot") + 0.85, 0.6); place(sfx, thump(), S(I["count"]) - 0.56, 0.9)  # winding up; the glove; the floor
     for w_ in ("7", "8"): place(sfx, thump(), W("count", w_), 0.35)
     for k in range(6): place(sfx, beat_, S(I["eyes"]) + k * 0.62, 0.4)
-    place(sfx, thump(), W("vote", "out"), 0.6)
-    for k in range(3): place(sfx, knock() * 0.5, (W("vote", "so") + 0.03, W("vote", "week"), W("vote", "bets") + 0.1)[k], 0.3)  # car, boat, ring
+    place(sfx, thump(), S(I["vote"]) + 0.2, 0.6)
+    for k in range(3): place(sfx, knock() * 0.5, (W("vote", "and") + 0.03, W("vote", "week"), W("vote", "bets"))[k], 0.3)  # car, boat, ring
     quiets = [(S(I["eyes"]) - 0.1, E(I["wait"]) + 0.1)]
 elif name in ("hotdog1", "forgot1"):  # cues mirror video/src/nk/<name>.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}

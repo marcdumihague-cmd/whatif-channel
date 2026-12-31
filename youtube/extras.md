@@ -51,6 +51,7 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | mask1 (lockedin), not posted yet | 6 s: on the breakfast table stands MIDNIGHT CRUNCH with your own masked face on it, and he never notices | comments from who looks closely | | | |
 | 12-31 | mask1 (lockedin), not posted yet | 4.8 s: you lift the mask for us only, behind his back | the viewer shares the secret | | | |
 | 12-31 | mask1 (lockedin), not posted yet | 39.3 s: the same eyes twice in exactly the same place, in the mask and at breakfast, then 0.85 s of silence | goosebumps, you understand it with him | | | |
+| 12-31 | mask1 (lockedin), not posted yet | 44 s: he finally holds the cereal box next to your face and sees it, planted at 7 and 13 s | the ending pays off something everybody could have noticed, people watch again | | | |
 | (waits) | kidney4 (ghost) | 1.0 s: the camera jumps onto her shouting face | fewer people leave in the first 3 s | | | |
 | (waits) | kidney4 (ghost) | 5 and 7 s: Ivy, then her dad, crossed out in red as the prices are named | the choice is clear without sound | | | |
 | (waits) | kidney4 (ghost) | 19-23 s: a sick little girl stands behind the villain, nobody mentions her; at 38.6 s she is the one who gets your heart | tears, people watch again | | | |
