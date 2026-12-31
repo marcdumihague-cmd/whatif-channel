@@ -12,16 +12,16 @@ import { Barrel, Bars, Car, Cell, Mail, ORANGE, Porch } from "./sets";
 
 const { L, s, e, f, w, pre, say } = timing(tl, lips as never);
 export const duration = e("vote") + 0.55;
-type A = Partial<React.ComponentProps<typeof Who>> & { t: number; x: number };
-const Finn: React.FC<A> = (p) => <Who who="FINN" ink="kOrange" pose="slump" emo="sad" {...p} />, Dean: React.FC<A> = (p) => <Who who="DEAN" pose="crossArms" emo="smug" {...p} />, Lia: React.FC<A> = (p) => <Who who="LIA" pose="handsClasped" emo="worried" {...p} />, Mom: React.FC<A> = (p) => <Who who="GWEN" s={1.07} pose="pointAt" emo="furious" {...p} />;
-const Seat = 1800; // feet height of somebody sitting in the car
+export type A = Partial<React.ComponentProps<typeof Who>> & { t: number; x: number };
+export const Finn: React.FC<A> = (p) => <Who who="FINN" ink="kOrange" pose="slump" emo="sad" {...p} />, Dean: React.FC<A> = (p) => <Who who="DEAN" pose="crossArms" emo="smug" {...p} />, Lia: React.FC<A> = (p) => <Who who="LIA" pose="handsClasped" emo="worried" {...p} />, Mom: React.FC<A> = (p) => <Who who="GWEN" s={1.07} pose="pointAt" emo="furious" {...p} />;
+export const Seat = 1800; // feet height of somebody sitting in the car
 // the night of the crash: you were still in your grey clothes
-const Then: React.FC<A> = (p) => <g style={{ filter: "grayscale(1)" }}><Finn y={Seat} pose="stand" emo="scared" {...p} /></g>;
+export const Then: React.FC<A> = (p) => <g style={{ filter: "grayscale(1)" }}><Finn y={Seat} pose="stand" emo="scared" {...p} /></g>;
 // Car is made of planes, so it brings its own stage
 const FrameCam: React.FC<{ t: number; a: number; x: number; y: number; z: [number, number]; children: React.ReactNode }> = ({ t, a, x, y, z, children }) => <Stage cam={drift(t, a, C(x, y, z[0], -2), C(x, y - 10, z[1], 0))}>{children}</Stage>;
-const Ride: React.FC<{ t: number; a: number; z?: [number, number]; x?: number; y?: number; police?: boolean; crash?: boolean; children: React.ReactNode }> = ({ t, a, z = [1, 1.1], x = 540, y = 900, police, crash, children }) => <FrameCam t={t} a={a} x={x} y={y} z={z}><Car t={t} police={police} crash={crash}>{children}</Car></FrameCam>;
-const home = (t: number, banner?: string) => <Porch t={t} banner={banner} />;
-const you = (t: number, at: number, x: number, y: number) => <Tag t={t} at={at} x={x} y={y} text="YOU" bg={ORANGE} c={INK} size={46} />;
+export const Ride: React.FC<{ t: number; a: number; z?: [number, number]; x?: number; y?: number; police?: boolean; crash?: boolean; back?: boolean; children: React.ReactNode }> = ({ t, a, z = [1, 1.1], x = 540, y = 900, police, crash, back, children }) => <FrameCam t={t} a={a} x={x} y={y} z={z}><Car t={t} police={police} crash={crash} back={back}>{children}</Car></FrameCam>;
+export const home = (t: number, banner?: string) => <Porch t={t} banner={banner} />;
+export const you = (t: number, at: number, x: number, y: number) => <Tag t={t} at={at} x={x} y={y} text="YOU" bg={ORANGE} c={INK} size={46} />;
 
 const Hook: React.FC<P> = ({ t }) => { const c = w("get", 5) - 0.08; return <>
   <Panel t={t} at={0} x={34} y={330} w={1012} h={700} r={-1} full={c} color over={<S><Focus t={t} x={500} y={900} r={820} /></S>}><Shot t={t} a={-1} from={C(560, 830, 1.28, 2)} to={C(560, 790, 1.4, -1)} set={home(t)}><Finn t={t} x={300} face={0.4} emo="scared" /><Mom t={t} x={770} face={-0.45} {...say(t, "MOM")} /></Shot></Panel>
@@ -56,8 +56,8 @@ const WhoP: React.FC<P> = ({ t, a }) => { const c = w("who", 7) - 0.06; return <
   <Panel t={t} at={a} x={34} y={330} w={1012} h={700} r={1} full={c} color over={<S><Focus t={t} x={490} y={820} r={860} /></S>}><Shot t={t} a={a} from={C(560, 790, 1.45, -3)} to={C(540, 760, 1.7, 1)} set={home(t)}><Finn t={t} x={790} face={-0.3} emo="angry" pose="stand" /><Dean t={t} x={400} face={0.35} pose="armAround" emo="smug" {...say(t, "DEAN")} /></Shot></Panel>
   <Panel t={t} at={c} x={34} y={1060} w={1012} h={680} r={-1} from={[1, 0]} color><Shot t={t} a={c} from={C(540, 875, 1.35)} to={C(540, 845, 1.5)} set={home(t)}><Finn t={t} x={540} pose="fists" emo="furious" /></Shot></Panel></>; };
 // what your old phone filmed from the dashboard
-const Video: React.FC<{ t: number }> = ({ t }) => <><clipPath id="jvid"><rect x={-350} y={-660} width={700} height={1320} rx={58} /></clipPath><g clipPath="url(#jvid)"><rect x={-350} y={-660} width={700} height={1320} fill="#3E3E4A" /><path d="M-350 -360H350M-350 -330H350" stroke={INK} strokeWidth={10} /><rect x={150} y={-560} width={260} height={190} fill="#FFF" stroke={INK} strokeWidth={8} />
-  <g transform={`translate(${Math.sin(t * 31) * 7 - 540} ${Math.cos(t * 27) * 7 - 1010})`}><Dean t={t} x={540} y={2190} s={1.5} pose="stand" emo="laugh" face={-0.35} /></g>
+export const Video: React.FC<{ t: number } & Pick<Partial<A>, "pose" | "emo">> = ({ t, pose = "stand", emo = "laugh" }) => <><clipPath id="jvid"><rect x={-350} y={-660} width={700} height={1320} rx={58} /></clipPath><g clipPath="url(#jvid)"><rect x={-350} y={-660} width={700} height={1320} fill="#3E3E4A" /><path d="M-350 -360H350M-350 -330H350" stroke={INK} strokeWidth={10} /><rect x={150} y={-560} width={260} height={190} fill="#FFF" stroke={INK} strokeWidth={8} />
+  <g transform={`translate(${Math.sin(t * 31) * 7 - 540} ${Math.cos(t * 27) * 7 - 1010})`}><Dean t={t} x={540} y={2190} s={1.5} pose={pose} emo={emo} face={-0.35} /></g>
   <g transform="translate(0 420)"><circle r={220} fill="none" stroke={INK} strokeWidth={70} /><circle r={220} fill="none" stroke="#C9C9D4" strokeWidth={46} /></g></g>
   <rect x={-310} y={-600} width={210} height={92} rx={20} fill={ORANGE} /><T x={-205} y={-532} s={64}>PLAY</T><path d="M-300 590H300" stroke="#FFF" strokeWidth={16} strokeLinecap="round" /><path d={`M-300 590H${-300 + ((t * 90) % 600)}`} stroke={ORANGE} strokeWidth={16} strokeLinecap="round" /></>;
 const PhoneP: React.FC<P> = ({ t, a }) => { const c = w("phone", 6) - 0.08; return <>

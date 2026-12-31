@@ -27,13 +27,13 @@ export const Porch: React.FC<{ t: number; banner?: string; open?: boolean }> = (
     {banner && <g transform={`rotate(${noise(t * 0.8, 1) * 0.8} 540 400) translate(0 -190)`}><path d="M60 330Q540 440 1020 330V460Q540 570 60 460Z" fill="#FFF" {...K} /><T x={540} y={492} s={96}>{banner}</T></g>}</Plane>
   <Plane><g {...K}><path d="M-700 1600H1780V1660H-700Z" fill="#D8D8E0" /><path d="M-700 1660H1780V2300H-700Z" fill="#8E8E9C" />{many(14, (i) => <path key={i} d={`M${-600 + i * 180} 1662L${-900 + i * 250} 2300`} strokeWidth={4} />)}</g></Plane></>;
 // the car seen through its windshield: driver on the right of the picture (left-hand drive). behind = people in the seats
-export const Car: React.FC<{ t: number; police?: boolean; crash?: boolean; children?: React.ReactNode }> = ({ t, police, crash = true, children }) => { const f = police ? Math.floor(t * 6) % 2 : -1; return <>
+export const Car: React.FC<{ t: number; police?: boolean; crash?: boolean; back?: boolean; children?: React.ReactNode }> = ({ t, police, crash = true, back, children }) => { const f = police ? Math.floor(t * 6) % 2 : -1; return <>
   <Plane d={0.8}><rect x={-700} y={-300} width={2500} height={2700} fill="#23232D" />{police && <><circle cx={-40} cy={330} r={420} fill="#FFF" opacity={f ? 0.6 : 0.1} /><circle cx={1120} cy={330} r={420} fill="#FFF" opacity={f ? 0.1 : 0.6} /></>}
     <path d="M-120 2200L-60 -300H150L120 2200Z" fill="#4A4A56" {...K} /><path d="M-20 -200Q10 500 -30 1200M70 -200Q40 500 80 1200" stroke={INK} strokeWidth={6} fill="none" /></Plane>
   <Plane><path d="M130 540H950L1090 1230H-10Z" fill="#3C3C48" /><g {...K} fill="#6E6E7C"><path d="M170 760Q180 660 290 660T410 760V1230H150Z" /><path d="M670 760Q680 660 790 660T910 760L930 1230H650Z" /></g></Plane>
   <Plane>{children}</Plane>
   <Plane><g {...K}>
-    <path d="M620 1260a175 150 0 0 1 350 0" fill="none" stroke={INK} strokeWidth={46} /><path d="M620 1260a175 150 0 0 1 350 0" fill="none" stroke="#8A8A98" strokeWidth={28} />
+    {!back && <><path d="M620 1260a175 150 0 0 1 350 0" fill="none" stroke={INK} strokeWidth={46} /><path d="M620 1260a175 150 0 0 1 350 0" fill="none" stroke="#8A8A98" strokeWidth={28} /></>}
     <path d="M-60 1220H1140L1240 1400H-160Z" fill="#2C2C38" /><path d="M130 540H950L1090 1230H-10Z" fill="none" stroke={INK} strokeWidth={66} /><path d="M130 540H950L1090 1230H-10Z" fill="none" stroke="#D2D2DC" strokeWidth={44} />
     <path d="M470 566h140v54H470Z" fill="#17171F" />
     <path d={crash ? "M-260 2300L-170 1400Q200 1290 420 1370L540 1290L660 1370Q900 1290 1250 1400L1340 2300Z" : "M-260 2300L-170 1400H1250L1340 2300Z"} fill="#F0F0F5" />{crash && <path d="M420 1370L500 1560L560 1420L640 1600L660 1370M200 1420L340 1600M900 1420L780 1620" fill="none" strokeWidth={10} />}
