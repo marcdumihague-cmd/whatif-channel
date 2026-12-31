@@ -98,7 +98,7 @@ const BillsShot: React.FC<P> = ({ t, a, b }) => { const c = w("bills", "with") -
     <Street t={t} house={760}><Mailbox x={800} open={t < put + 0.12 ? 1 : 0} flag={ease(t, put + 0.15, put + 0.35)} /><You t={t} x={330} s={1.02} pose={[[0, { R: { x: -150, y: 438, h: -2, s: "relaxed" }, L: { x: 170, y: 330, h: 40, s: "grip", z: 1 } }], [put - 0.45, "reachOut"], [put + 0.15, { ...GUARD, crouch: 4, feet: [-66, 64], R: { x: -150, y: 438, h: -2, s: "relaxed" }, L: { x: 60, y: -150, h: 150, s: "point", z: 2 } }]] as any} emo={[[0, "worried"], [put + 0.15, "smug"]]} face={0.4} turn={[[0, -0.4], [put - 0.5, 0.5], [put + 0.2, 0.05]]} {...N} holdL={t < put + 0.05 ? <g transform="translate(20 100) rotate(-46)"><Env s={0.8} /></g> : undefined} />
     </Street>
   </Stage>
-  <FX.Grade mood="night" o={0.3} /><FX.Slam t={t} at={a + 0.1} until={c - 0.1} text="YOU DO" c="#5CC4FF" y={250} />
+  <FX.Grade mood="night" o={0.3} /><FX.Slam t={t} at={a + 0.1} until={c - 0.1} text="YOU DO" c="#5CC4FF" y={185} />
 </> : <>
   <Stage cam={FX.kick(t, cuts(t, b, [[c, C(540, 900, 1.1, -1), C(540, 890, 1.18, 0)]]), [c])}>
     <Arena t={t} hype={1}><Midnight t={t} x={500} y={1760} s={1.04} pose={{ lean: -3, sh: 8, hip: 10, head: -3, feet: [-100, 100], R: { x: -240, y: -220, h: 190, s: "glove", z: 2, hs: 1.3 }, L: { x: 140, y: 200, h: 70, s: "glove", z: 1, hs: 1.1 } }} emo="happy" face={0.15} {...R} /><g transform="translate(740 1010) rotate(12)"><Bills n={6} s={1.5} /></g></Arena>
@@ -172,7 +172,7 @@ const Cheat: React.FC<P> = ({ t, a, b }) => t < CH1 ? <>
   return <>
     <Stage cam={FX.kick(t, cuts(t, b, [[FT, C(520, 960, 1.06, -3), C(560, 1010, 1.09, 3)]], 1.2), [hit, land])}>
       <Arena t={t} hype={1} screen={false} outside={<RickRopes t={t} x={110} emo="laugh" key_={false} pose={{ crouch: 150, lean: 16, sh: 10, head: 8, R: { x: -170, y: 200, h: 30, s: "grip" }, L: { x: 150, y: 360, h: 60, s: "grip", z: 1 } }} />}>
-        <Rival t={t} x={980} y={1740} s={1.08} pose={[[0, GUARD], [hit - 0.18, PUNCH], [hit + 0.45, GUARD]] as any} emo={[[0, "angry"], [hit + 0.3, "smug"]]} face={-0.5} turn={-0.5} {...R} />
+        <Rival t={t} x={980} y={1740} s={1.08} pose={[[0, GUARD], [hit - 0.18, { ...PUNCH, L: { ...PUNCH.L, x: 235 } }], [hit + 0.3, GUARD]] as any} emo={[[0, "angry"], [hit + 0.3, "smug"]]} face={-0.5} turn={-0.5} {...R} />
         <g transform={`translate(${lerp(400, -60, u)} ${1740 - bounce * 26}) rotate(${84 * u - bounce * 3})`}><Midnight t={t} x={0} y={0} s={1.0} pose={[[0, WINDUP], [FT + 0.12, { ...REEL, lean: 0, feet: [-60, 50] }]] as any} emo={[[0, "shocked"], [land, "sad"]]} face={0.2} turn={0.2} shadow={false} {...R} /></g>
         <FX.Sparks x={660} y={860} t={t} at={hit} n={26} /><FX.Shockwave x={600} y={1720} t={t} at={land} r={420} /></Arena>
     </Stage><FX.Grade mood="emergency" o={0.18} />
@@ -229,7 +229,7 @@ const VoteShot: React.FC<P> = ({ t, a, b }) => { const hit = s("vote") + 0.14, o
   <FX.FollowPill t={t} at={V2 + 0.2} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} /></>; };
 const SHOTS: [string, React.FC<P>][] = [["hook", Hook], ["who", Who], ["fly", Fly1], ["wins", Wins], ["env", MomEnv], ["bills", BillsShot], ["bank", Bank], ["bookie", BookieShot], ["house", HouseBet], ["yours", Yours], ["nana", NanaShot], ["cheat", Cheat], ["count", Count], ["down", DownShot], ["eyes", Eyes], ["wait", Wait], ["vote", VoteShot]];
 const LIST: [number, React.FC<P>][] = SHOTS.map(([id, S]) => [pre(id), S]);
-const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter", string?][] = [["env", "whip"], ["bookie", "whip"], ["nana", "ink"], ["vote", "flash", "#BFE6FF"]];
+const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter", string?][] = [["env", "whip"], ["bookie", "whip"], ["nana", "whip"], ["vote", "flash", "#BFE6FF"]];
 const COLORS = { NARRATOR: "#FFFFFF", RICK: "#FFB3A6", MOM: "#FFC2D6", NANA: "#FFE27A", REF: "#D9DDEA" };
 export const Film: React.FC = () => {
   const t = useCurrentFrame() / 30;
@@ -237,7 +237,7 @@ export const Film: React.FC = () => {
   const Shot = LIST[k][1], b = k + 1 < LIST.length ? LIST[k + 1][0] : duration;
   return <BigFaces.Provider value={true}><AbsoluteFill style={{ background: "#0B0918" }}>
     <Shot t={t} a={LIST[k][0]} b={b} />
-    <FX.Captions t={t} lines={L} colors={COLORS} />
+    <FX.Captions t={t} lines={L.filter((l) => l.who !== "REF")} colors={COLORS} />
     {CUTS.map(([id, kind, c]) => <FX.Transition key={id} t={t} at={pre(id)} kind={kind} c={c} />)}
     <Audio src={staticFile("mask1/mix.wav")} />
   </AbsoluteFill></BigFaces.Provider>;
