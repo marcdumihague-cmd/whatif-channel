@@ -10,8 +10,8 @@ O=out/$name-hq T=${TMPDIR:-/tmp}/hq-$name
 mkdir -p "$O"
 N=$(python3 -c "import json,math,sys; print(math.ceil((json.load(open(sys.argv[1]))['lines'][-1]['end'] + 0.55 + float(sys.argv[2])) * 30))" "public/$name/timeline.json" "$hold")
 Q=$(( (N + 3) / 4 )); pids=()
-rm -rf "$T/site"; mkdir -p "$T/b"
-TMPDIR=$T/b timeout 300 npx remotion bundle "$entry" --out-dir "$T/site" > "$O/bundle.log" 2>&1 || { echo "bundling failed, see video/$O/bundle.log"; exit 1; }
+rm -rf "$T/site" "$T/pub"; mkdir -p "$T/b" "$T/pub"; cp -rL public/v2 "public/$name" "$T/pub/"  # only this film's own files: copying all of public/ cost 700 MB per render
+TMPDIR=$T/b timeout 300 npx remotion bundle "$entry" --out-dir "$T/site" --public-dir "$T/pub" > "$O/bundle.log" 2>&1 || { echo "bundling failed, see video/$O/bundle.log"; exit 1; }
 part() {  # one chunk; a part that writes nothing to its log for 60 s has hung: stop it and try again, 3 tries
   local k=$1 B=$(( ($1 + 1) * Q - 1 )) log="$O/p$1.log" try p; [ $B -ge "$N" ] && B=$((N - 1))
   mkdir -p "$T/$k"
