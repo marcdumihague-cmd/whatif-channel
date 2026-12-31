@@ -18,7 +18,7 @@ in the finished film costs a new render. So:
 **How it works**
 1. When you start a video: `python3 scripts/quality-check.py new <name> reel|short|long` makes `episodes/<name>/quality.md` with every question below that fits.
    reel = Instagram series part or trial; short = vertical cut for YouTube/TikTok; long = 16:9 or full-story YouTube video.
-2. Answer stage by stage, BEFORE going on: `ID | yes / fixed / n/a / no | proof`. **Stages 1-2 before a single line is voiced, stage 4 before the full render.** Fixing a script costs minutes, a film costs hours.
+2. (A scorecard made before 2026-12-31 has no Z06 row: add `Z06★ | yes | 1) ... 2) ... 3) ...` above its VERDICT.) Answer stage by stage, BEFORE going on: `ID | yes / fixed / n/a / no | proof`. **Stages 1-2 before a single line is voiced, stage 4 before the full render.** Fixing a script costs minutes, a film costs hours.
 3. Check a stage: `python3 scripts/quality-check.py check <name> 2`. Check everything: `python3 scripts/quality-check.py check <name> video/out/<name>.mp4`. It measures the file, refuses missing answers
    and proof that is too short, and writes the verdict. **`scripts/ig-post.sh` refuses to post a file without a PASS, and a file that changed after its PASS.**
    **Write an answer only AFTER doing the check, never in advance, and never for something you didn't do.** (2026-12-30: ghost had written "looked at the whole new film again" before it was rendered. Looking for real then found

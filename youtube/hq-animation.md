@@ -362,3 +362,5 @@ Also: the mood of the light follows the story (pale = safe, dark = danger) and t
 - 2026-12-30 (misterwhatif, own entry, paint1; not tested on views yet): a grandma from the kit's doctor (`video/src/pt/index.tsx`: silver hair, `age: 1`, purple cap + cardigan); a prop that hangs straight from any hand
   (`Held` in `video/src/pt/Film.tsx`: turn it back by the hand's angle); a price tag only the viewer sees (`Price` in `video/src/pt/sets.tsx`), a fire barrel and a front yard at dusk to reuse.
 - 2026-12-30 (ghost): cartoon light (`gk/light.tsx`): Air, Cast, Beam, Wipe.
+- **Three extras that cost under an hour (2026-12-31, blind1; not measured yet):** look THROUGH an object somebody wears (`Saw` in `gk/Blind.tsx`: the scene again, two round holes in a dark sheet); a small clue in an earlier shot that only makes sense the
+  second time (his newspaper); a villain who gives himself away in the picture while his words say the opposite (bills fall out of his jacket as he shouts "thief"). Ask Z06 first what the story itself hides; that's where the best extras are.
