@@ -7,13 +7,14 @@ export const CAF_LIGHT: Light = { ...DAY, key: "#FFE6B8", amb: "#5A5590" };
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 const KID = ["#E8743B", "#3B7DD8", "#8A5BC8", "#2FA58E", "#D94A6A", "#E0A92E"];
 // kids at the tables: simple shapes with skin, hair and a shirt; stare = everybody turned this way with an open mouth
-const Kid: React.FC<{ x: number; y: number; s: number; i: number; t: number; stare: boolean }> = ({ x, y, s, i, t, stare }) => {
+const Kid: React.FC<{ x: number; y: number; s: number; i: number; t: number; stare: boolean; film?: boolean }> = ({ x, y, s, i, t, stare, film }) => {
   const c = KID[i % 6], sk = ["#F0C29C", "#B97A50", "#8A5638", "#F5D2B4"][i % 4], h = ["#3A2620", "#1E1620", "#A8602A", "#E2B95A"][(i * 3) % 4], b = Math.sin(t * (stare ? 1.2 : 3) + i) * 3;
   return <g transform={`translate(${x} ${y + b}) scale(${s})`} stroke={INK} strokeWidth={5} strokeLinejoin="round"><path d="M-62 150Q-66 44 0 40Q66 44 62 150Z" fill={c} /><path d="M-14 20H14V52H-14Z" fill={dark(sk, 0.2)} />
     <ellipse rx={40} ry={46} cy={-10} fill={sk} /><path d={i % 2 ? "M-46 -6Q-56 -74 4 -70Q58 -66 46 0Q34 -34 0 -34Q-34 -34 -46 -6Z" : "M-48 40Q-64 -72 2 -72Q64 -70 48 40Q40 -30 6 -36Q-36 -32 -48 40Z"} fill={h} />
-    {[-15, 15].map((e) => <circle key={e} cx={e + (stare ? 0 : 6)} cy={-8} r={stare ? 6.5 : 5} fill={INK} stroke="none" />)}{stare ? <ellipse cy={18} rx={8} ry={11} fill="#7A1F2C" strokeWidth={3} /> : <path d="M-10 14Q0 22 10 14" fill="none" strokeWidth={4} />}</g>;
+    {[-15, 15].map((e) => <circle key={e} cx={e + (stare ? 0 : 6)} cy={-8} r={stare ? 6.5 : 5} fill={INK} stroke="none" />)}{stare ? <ellipse cy={18} rx={8} ry={11} fill="#7A1F2C" strokeWidth={3} /> : <path d="M-10 14Q0 22 10 14" fill="none" strokeWidth={4} />}
+    {film && i % 3 !== 1 && <g transform={`translate(${i % 2 ? 50 : -50} ${-52 + Math.sin(t * 2.2 + i) * 4})`}><path d="M-13 70L-8 20H12L13 70Z" fill={sk} /><rect x={-22} y={-34} width={44} height={66} rx={9} fill="#20233A" /><circle cx={0} cy={-8} r={7} fill="#7FC8F4" strokeWidth={3} /><circle cx={12} cy={-24} r={4} fill="#FF4A5A" stroke="none" /></g>}</g>;
 };
-export const Cafeteria: React.FC<{ t: number; stare?: boolean; behind?: React.ReactNode; children?: React.ReactNode; front?: React.ReactNode }> = ({ t, stare = true, behind, children, front }) => <>
+export const Cafeteria: React.FC<{ t: number; stare?: boolean; film?: boolean; behind?: React.ReactNode; children?: React.ReactNode; front?: React.ReactNode }> = ({ t, stare = true, film, behind, children, front }) => <>
   <Plane d={0.62} blur={4}>
     <defs><linearGradient id="cf-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#F6D9A8" /><stop offset="1" stopColor="#E8B27C" /></linearGradient><linearGradient id="cf-s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#6FC0F0" /><stop offset="1" stopColor="#E9F7E4" /></linearGradient>
       <linearGradient id="cf-f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#D8C6B4" /><stop offset="1" stopColor="#9A8490" /></linearGradient><linearGradient id="cf-r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#FFF3C0" stopOpacity="0.75" /><stop offset="1" stopColor="#FFF3C0" stopOpacity="0" /></linearGradient></defs>
@@ -23,7 +24,7 @@ export const Cafeteria: React.FC<{ t: number; stare?: boolean; behind?: React.Re
     <rect x={-700} y={1010} width={2500} height={1300} fill="url(#cf-f)" />{range(14).map((i) => <path key={i} d={`M${540 + (i - 6.5) * 130} 1010L${540 + (i - 6.5) * 420} 2300`} stroke="#B9A59C" strokeWidth={4} />)}{range(7).map((i) => <path key={i} d={`M-700 ${1010 + i * i * 26 + i * 20}H1800`} stroke="#B9A59C" strokeWidth={4} />)}
   </Plane>
   <Plane d={0.74} blur={2.5}>
-    {[-120, 470, 1060].map((x, k) => <g key={x}>{range(4).map((i) => <Kid key={i} x={x - 180 + i * 122} y={860 + (i % 2) * 8} s={0.94} i={i + k * 4} t={t} stare={stare} />)}<path d={`M${x - 280} 985H${x + 280}L${x + 300} 1030H${x - 300}Z`} fill="#F3EDE4" stroke={INK} strokeWidth={6} /><path d={`M${x - 230} 1030V1210M${x + 230} 1030V1210`} stroke="#6A7090" strokeWidth={18} />
+    {[-120, 470, 1060].map((x, k) => <g key={x}>{range(4).map((i) => <Kid key={i} x={x - 180 + i * 122} y={860 + (i % 2) * 8} s={0.94} i={i + k * 4} t={t} stare={stare} film={film} />)}<path d={`M${x - 280} 985H${x + 280}L${x + 300} 1030H${x - 300}Z`} fill="#F3EDE4" stroke={INK} strokeWidth={6} /><path d={`M${x - 230} 1030V1210M${x + 230} 1030V1210`} stroke="#6A7090" strokeWidth={18} />
       {[-150, 0, 150].map((d, i) => <g key={d} transform={`translate(${x + d} 972)`} stroke={INK} strokeWidth={4}><rect x={-46} y={-8} width={92} height={16} rx={6} fill="#FF9B4A" /><circle cx={-18} cy={-18} r={15} fill={i % 2 ? "#E2483F" : "#8CCB4E"} /><rect x={8} y={-44} width={26} height={38} fill="#FFFFFF" /></g>)}</g>)}
   </Plane>
   <Plane>{behind}{children}</Plane>

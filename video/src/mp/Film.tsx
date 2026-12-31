@@ -5,7 +5,7 @@ import { AbsoluteFill, Audio, getInputProps, staticFile, useCurrentFrame } from 
 import tl from "../../public/mop1/timeline.json";
 import lips from "../../public/mop1/lips.json";
 import { Stage, Cam, NIGHT, camMove, clamp, ease, lerp, lipAt } from "../hq/core";
-import { Actor } from "../hq/body";
+import { Actor, FIT } from "../hq/body";
 import * as FX from "../hq/fx";
 import { School } from "../tx/sets";
 import { Cafeteria, CAF_LIGHT, Spill, Tray, Cart, Clip, Mop } from "./sets";
@@ -83,11 +83,17 @@ const Yes: React.FC<P> = ({ t, a, b }) => { const c = f("yes", 0.42); return <>
   <FX.Grade mood="emergency" o={0.2} />
   <Word><FX.Slam t={t} at={c} until={b} text="MY MOM" c="#FFD23F" y={310} /></Word>
 </>; };
-const Kneel: React.FC<P> = ({ t, a, b }) => { const c = f("kneel", 0.55), w = ease(t, c - 0.1, c + 0.7); return <>
-  <Stage cam={cuts(t, b, [[a, C(400, 1150, 1.15, -1), C(400, 1150, 1.25, 0)], [c, C(560, 1130, 1.1, 1), C(560, 1140, 1.22, 0)]])}>
+const Dies: React.FC<P> = ({ t, a, b }) => <>
+  <Stage cam={cuts(t, b, [[a, face(700, 600, 1.55, -2), face(700, 595, 1.85, 0)]], 0.7)}>
+    <Cafeteria t={t} film><Actor who="COLE" t={t} x={700} seed={6} pose="crossArms" emo={[[0, "laugh"], [a + 0.22, "shocked"], [a + 0.6, "worried"]]} face={-0.2} turn={[[0, -0.25], [a + 0.55, -0.45]]} {...LI} /></Cafeteria>
+  </Stage>
+  <FX.Grade mood="cold" o={0.4} />
+</>;
+const Kneel: React.FC<P> = ({ t, a, b }) => { const c = f("kneel", 0.55), h = f("kneel", 0.28), w = ease(t, c - 0.1, c + 0.7); return <>
+  <Stage cam={cuts(t, b, [[a, C(400, 1150, 1.15, -1), C(400, 1150, 1.25, 0)], [h, face(530, 975, 1.6, 2), face(525, 970, 1.85, 0)], [c, C(560, 1130, 1.1, 1), C(560, 1140, 1.22, 0)]])}>
     <Cafeteria t={t} behind={t > c && <FX.HeartBits x={860} y={1050} t={t} at={c + 0.9} n={12} />}>
-      <Mom t={t} x={530} emo={[[0, "shocked"], [a + 0.5, "love"]]} face={-0.2} turn={[[0, -0.35], [c + 0.3, 0.35]]} tears />
-      <Actor who="NOAH" t={t} x={170} pose={[[0, "stand"], [a + 0.15, KNEEL]]} emo={[[0, "determined"], [c + 0.4, "love"]]} face={0.3} turn={0.4} {...LI} />
+      <Mom t={t} x={530} emo={[[0, "worried"], [h + 0.1, "love"]]} face={-0.2} turn={[[0, -0.35], [c + 0.3, 0.35]]} tears />
+      <Actor who="NOAH" t={t} x={170} pose={[[0, "stand"], [a + 0.15, KNEEL]]} emo={[[0, "determined"], [h, "love"]]} face={0.3} turn={0.4} {...LI} />
       {w > 0 && <Actor who="NORA" t={t} x={lerp(1240, 900, w)} pose={w < 1 ? "stand" : [[0, "stand"], [c + 0.7, KNEEL]]} walk={w < 1 ? 1 : 0} emo="determined" face={-0.3} turn={-0.4} {...LI} />}
       <Spill x={560} y={1720} k={1} /></Cafeteria>
   </Stage>
@@ -123,7 +129,7 @@ const Wink: React.FC<P> = ({ t, a, b }) => <>
   </Stage>
   <FX.Grade mood="emergency" o={0.3} />
 </>;
-const K1 = f("film", 0.5);
+const K1 = f("film", 0.42);
 const FilmShot: React.FC<P> = ({ t, a, b }) => t < K1 ? <>
   <Stage cam={cuts(t, b, [[a, C(540, 860, 1.25, 1), C(620, 830, 1.42, 0)]])}>
     <Cafeteria t={t}><Actor who="NOAH" t={t} x={860} pose="slump" emo={[[0, "sad"], [a + 0.5, "shocked"], [a + 1.0, "worried"]]} face={-0.3} turn={-0.45} {...LI} /><Actor who="NORA" t={t} x={450} pose="holdPhone" emo="determined" face={0.25} turn={0.35} {...LI} {...say(t, "NORA")} /></Cafeteria>
@@ -132,7 +138,7 @@ const FilmShot: React.FC<P> = ({ t, a, b }) => t < K1 ? <>
 </> : <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ transform: `scale(${1.02 + 0.06 * (t - K1)})` }}><Clip t={t} k={clamp((t - K1) / Math.max(0.6, b - K1 - 0.15))} /></svg></AbsoluteFill>;
 const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.42), r = f("vote", 0.8); return <>
   <Stage cam={cuts(t, b, [[a, C(540, 800, 1.04, 0), C(545, 790, 1.08, 0)], [q, C(610, 800, 1.07, 1), C(610, 800, 1.11, 2)], [r, C(550, 800, 1.04, 0), C(550, 795, 1.07, 0)]], 0.7)}>
-    <Cafeteria t={t}>
+    <Cafeteria t={t} film>
       <Actor who="NORA" t={t} x={515} pose="holdPhone" emo={[[0, "determined"], [q, "angry"]]} face={0.1} turn={[[0, 0], [q, 0.4], [r, 0]]} {...LI} />
       <Actor who="NOAH" t={t} x={200} pose="fists" emo="determined" face={0.3} turn={[[0, 0.4], [r, 0.05]]} {...LI} />
       <Actor who="COLE" t={t} x={895} pose={[[0, "crossArms"], [q, { lean: 10, hip: 10, sh: 4, head: 8, feet: [-104, 90], R: { x: 110, y: 270, h: 40, s: "grip", z: 1 }, L: { x: 160, y: 340, h: -40, s: "grip", z: 1 } }]]} emo={[[0, "smug"], [q + 0.1, "sad"]]} tears={t > q + 0.3} face={-0.3} turn={-0.35} {...LI} />
@@ -143,11 +149,13 @@ const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.42), r = f("v
   <FX.VoteCards t={t} at={s("vote") + 0.05} a={["PLAY IT", "on the big screen"]} b={["DELETE IT", "he scrubs all year"]} />
   <FX.FollowPill t={t} at={r - 0.1} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} />
 </>; };
-const LIST: [number, React.FC<P>][] = [[0, Maid], [pre("mom"), MomShot], [pre("floors"), Floors], [pre("dont"), Dont], [pre("know"), Know], [pre("yes"), Yes], [pre("kneel"), Kneel], [pre("watch"), WatchShot], [pre("cart"), CartShot], [pre("fired"), Fired], [pre("wink"), Wink], [pre("film"), FilmShot], [pre("vote"), Vote]];
+const LIST: [number, React.FC<P>][] = [[0, Maid], [pre("mom"), MomShot], [pre("floors"), Floors], [pre("dont"), Dont], [pre("know"), Know], [pre("yes"), Yes], [e("yes") + 0.1, Dies], [s("kneel") - 0.12, Kneel], [pre("watch"), WatchShot], [pre("cart"), CartShot], [pre("fired"), Fired], [pre("wink"), Wink], [pre("film"), FilmShot], [pre("vote"), Vote]];
 const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter"][] = [["floors", "ink"], ["dont", "whip"], ["cart", "flash"], ["film", "whip"], ["vote", "flash"]];
 const COLORS = { NARRATOR: "#FFFFFF", NORA: "#FFC2D6", COLE: "#A9CCFF", YOU: "#FFD9A8", MOM: "#FFE27A", REED: "#D5D9E8" };
+const VARSITY = FIT.COLE; // in option B he wears her uniform: apron, yellow gloves and all
 export const Film: React.FC = () => {
   const t = useCurrentFrame() / 30;
+  FIT.COLE = t > f("vote", 0.42) ? FIT.DOCTOR : VARSITY; // set on every frame, so any frame can be rendered on its own
   let k = 0; LIST.forEach((l, i) => { if (t >= l[0]) k = i; });
   const Shot = LIST[k][1], b = k + 1 < LIST.length ? LIST[k + 1][0] : duration;
   return (

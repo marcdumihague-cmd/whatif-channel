@@ -7,7 +7,7 @@ import lips from "../../public/dog2/lips.json";
 import { Stage, Cam, camMove, clamp, ease, easeOut, lerp, lipAt } from "../hq/core";
 import { Actor, TouchHand } from "../hq/body";
 import * as FX from "../hq/fx";
-import { Bucket, Cabin, Check, Cuffs, DECK, DUSK, Dog, Drip, Footage, Jetty, LAMP, Lake, Pour, Poster, Splash, WL } from "./sets";
+import { Bucket, Cabin, Check, Cuffs, DECK, DUSK, Dog, Drip, Footage, Jetty, LAMP, Lake, Pour, Poster, Scrap, Splash, WL } from "./sets";
 
 type Line = { id: string; scene: string; who: string; text: string; start: number; end: number };
 const L = tl.lines as Line[];
@@ -73,11 +73,12 @@ const ForYou: React.FC<P> = ({ t, a, b }) => <>
   <Stage cam={cuts(t, b, [[a, face(560, 610, 1.6, -2), face(560, 600, 1.85, 0)]])}><Lake t={t} view="bank"><WetCole t={t} x={560} dog={false} pose="handOnChest" emo={[[0, "sad"], [a + 0.35, "love"], [f("foryou", 0.75), "smug"]]} face={-0.15} turn={-0.25} /></Lake></Stage>
   <FX.Grade mood="golden" o={0.4} />
 </>;
-const M1 = f("money", 0.55);
+const M1 = f("money", 0.55), BITE = M1 + 0.62; // Biscuit bites the corner off the cheque he doesn't deserve
+const Thief: React.FC<{ t: number }> = ({ t }) => { const u = clamp((t - M1 - 0.12) / (BITE - M1 - 0.12)), v = clamp((t - BITE) / 0.28), x = v ? lerp(560, 500, v) : lerp(330, 560, u), y = v ? lerp(1172, 1310, v * v) : lerp(1330, 1172, Math.sin(u * Math.PI / 2) ** 2); return <g><Dog t={t} x={x} y={y} s={0.78} mood={t > BITE + 0.5 ? "happy" : "growl"} look={1} r={v < 1 ? lerp(-4, 8, u) * (1 - v) : 0} tilt={v === 1 ? Math.sin(t * 17) * 12 * clamp(1 - (t - BITE - 0.28) / 0.6) : 0} wag={1.2} />{t >= BITE && <g transform={`translate(${x} ${y - 50}) rotate(${v === 1 ? Math.sin(t * 17) * 12 * clamp(1 - (t - BITE - 0.28) / 0.6) : 0}) scale(0.95)`}><Scrap /></g>}</g>; };
 const Money: React.FC<P> = ({ t, a, b }) => <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(540, 900, 1.12, 1), C(540, 880, 1.22, 0)], [M1, C(540, 900, 1.02, -1), C(540, 885, 1.08, 0)]]), [a + 0.15, M1])}>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(540, 900, 1.12, 1), C(540, 880, 1.22, 0)], [M1, C(540, 900, 1.02, -1), C(540, 885, 1.08, 0)]]), [a + 0.15, M1, BITE])}>
     <Lake t={t} view="bank">{t < M1 ? <Holding thing={<g transform={`translate(540 1040) rotate(-3) scale(${lerp(0.6, 0.86, easeOut(t, a, a + 0.3))})`}><Check /></g>} who="HALE" t={t} x={540} pose={HOLD} emo="happy" face={0.1} turn={0.1} {...D} {...say(t, "DAD")} />
-      : <><Actor who="HALE" t={t} x={250} pose={[[0, "stand"], [M1 + 0.1, "cheer"]]} emo="happy" face={0.25} turn={0.3} {...D} {...say(t, "DAD")} /><Holding thing={<g transform="translate(780 1030) rotate(4) scale(0.8)"><Check /></g>} who="COLE" t={t} x={780} pose={HOLD} emo="smug" face={-0.2} turn={-0.2} {...D} /></>}</Lake>
+      : <><Actor who="HALE" t={t} x={250} pose={[[0, "stand"], [M1 + 0.1, "cheer"]]} emo="happy" face={0.25} turn={0.3} {...D} {...say(t, "DAD")} /><Holding thing={<g transform="translate(780 1030) rotate(4) scale(0.8)"><Check torn={t >= BITE} /></g>} who="COLE" t={t} x={780} pose={HOLD} emo={[[0, "smug"], [BITE, "shocked"], [BITE + 0.45, "angry"]]} face={-0.2} turn={[[0, -0.2], [BITE, -0.35]]} {...(t > BITE && { look: { x: -0.6, y: 0.7 } })} {...D} />{t > M1 + 0.12 && <Thief t={t} />}</>}</Lake>
   </Stage>
   <FX.Grade mood="golden" o={0.45} />
   <FX.NameTag t={t} at={a + 0.15} until={M1 - 0.25} text="HER DAD" x={600} y={335} c="#4E8A5A" />
@@ -108,16 +109,21 @@ const Stole: React.FC<P> = ({ t, a, b }) => { const c = f("stole", 0.6); return 
   <FX.Grade mood="emergency" o={0.4} />
 </>; };
 const Pulled: React.FC<P> = ({ t, a, b }) => <>
-  <Stage cam={cuts(t, b, [[a, C(420, 830, 1.3, 1), C(420, 800, 1.5, 0)]])}><Cabin t={t} k={1} police><Actor who="NOAH" t={t} x={400} pose={[[0, "stand"], [a + 0.1, "handOnChest"]]} emo="worried" face={0.25} turn={0.3} {...N} {...say(t, "YOU")} /><Dog t={t} x={720} y={1290} s={0.8} mood="sad" wag={0.2} look={-0.8} /></Cabin></Stage>
+  <Stage cam={cuts(t, b, [[a, C(515, 915, 1.22, 1), C(520, 905, 1.34, 0)]])}><Cabin t={t} k={1} police><Actor who="NOAH" t={t} x={400} pose={[[0, "stand"], [a + 0.1, "handOnChest"]]} emo="worried" face={0.25} turn={0.3} {...N} {...say(t, "YOU")} /><Dog t={t} x={720} y={1290} s={0.8} mood="sad" wag={0.2} look={-0.8} /></Cabin></Stage>
   <FX.Grade mood="cold" o={0.4} />
 </>;
-const Wet: React.FC<P> = ({ t, a, b }) => <>
+const W1 = f("wet", 0.12), W2 = f("wet", 0.6); // what she remembers: him, dripping, with her dog in his arms
+const Wet: React.FC<P> = ({ t, a, b }) => t >= W1 && t < W2 ? <>
+  <Stage cam={cuts(t, W2, [[W1, C(560, 760, 1.32, -2), C(560, 740, 1.5, -1)]])}><Lake t={t} view="bank" behind={<FX.HeartBits x={560} y={520} t={t} at={W1 - 0.4} n={10} />}><WetCole t={t} x={560} /></Lake></Stage>
+  <FX.Grade mood="golden" o={0.6} />
+  <AbsoluteFill style={{ boxShadow: "inset 0 0 220px 90px #FFF6E4" }} />
+</> : <>
   <Stage cam={cuts(t, b, [[a, face(500, 740, 1.6, 1), face(500, 735, 1.85, 0)]])}><Cabin t={t} k={1} police><Actor who="NORA" t={t} x={500} pose="stand" emo="sad" tears face={-0.2} turn={[[0, -0.2], [f("wet", 0.6), -0.05]]} {...N} {...say(t, "NORA")} /></Cabin></Stage>
   <FX.Grade mood="cold" o={0.5} />
 </>;
 const UP = { sh: 26, head: 2, R: { x: -210, y: -60, h: 190, s: "open" as const, z: 1 as const }, L: { x: 210, y: -60, h: -190, s: "open" as const, z: 1 as const } };
-const Hands: React.FC<P> = ({ t, a, b }) => { const sl = e("hands") + 0.1; return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 900, 1.08, -1), C(540, 880, 1.2, 0)], [sl, C(540, 1130, 1.3, 0), C(540, 1160, 1.7, 0)]]), [a + 0.1])}><Cabin t={t} k={1} police front={t < sl && <Cuffs x={lerp(1400, 800, easeOut(t, a, a + 0.3))} y={960} t={t} s={1.15} />}>{t < sl ? <Actor who="NOAH" t={t} x={360} pose={[[0, "stand"], [a + 0.1, UP]]} emo="scared" face={0.25} turn={0.3} look={{ x: 0.6, y: 0.4 }} {...N} /> : <Dog t={t} x={540} y={1240} s={1.1} mood="alert" wag={0.3} />}</Cabin></Stage>
+const Hands: React.FC<P> = ({ t, a, b }) => { const sl = e("hands") + 0.1, gd = a + 0.42, g = easeOut(t, gd, gd + 0.22); return <>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 900, 1.08, -1), C(540, 880, 1.2, 0)], [sl, C(540, 1130, 1.3, 0), C(540, 1160, 1.7, 0)]]), [a + 0.1, gd + 0.15])}><Cabin t={t} k={1} police front={t < sl && <Cuffs x={lerp(1400, 800, easeOut(t, a, a + 0.3)) + 150 * easeOut(t, gd + 0.1, gd + 0.3)} y={960 - 60 * easeOut(t, gd + 0.1, gd + 0.3)} t={t} s={1.15} />}>{t < sl ? <><Actor who="NOAH" t={t} x={360} pose={[[0, "stand"], [a + 0.1, UP]]} emo="scared" face={0.25} turn={0.3} look={{ x: 0.6, y: 0.4 }} {...N} />{t > gd && <Dog t={t} x={lerp(180, 560, g)} y={1262 - Math.sin(g * Math.PI) * 130} s={0.86} mood="growl" look={1} wag={0} />}</> : <Dog t={t} x={540} y={1240} s={1.1} mood="alert" wag={0.3} />}</Cabin></Stage>
   <FX.Grade mood={t < sl ? "emergency" : "cold"} o={0.4} />
 </>; };
 const Q1 = f("cam", 0.45);
@@ -136,15 +142,15 @@ const Cut: React.FC<P> = ({ t, a, b }) => { const c = f("cut", 0.58); return <>
   <Stage cam={cuts(t, b, [[a, C(530, 1120, 1.2, -1), C(530, 1110, 1.32, 0)], [c, C(500, 1100, 1.36, 1), C(500, 1090, 1.45, 0)]], 0.8)}><Cabin t={t} k={1} police><Actor who="NOAH" t={t} x={330} pose={{ ...KNEEL, L: { x: 300, y: 130, h: 80, s: "open", z: 1 } }} emo={[[0, "worried"], [c, "sad"]]} face={0.35} turn={[[0, 0.45], [c, 0.1]]} {...N} {...say(t, "YOU")} /><Actor who="SAM" t={t} x={760} s={1.05} pose="handsClasped" emo="sad" tears face={-0.3} turn={-0.4} {...N} /></Cabin></Stage>
   <FX.Grade mood="cold" o={0.35} />
 </>; };
-const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.22), r = f("vote", 0.78); return <>
+const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.22), r = f("vote", 0.78), see = r + 0.4; return <>
   <Stage cam={cuts(t, b, [[a, C(540, 800, 1.04, 0), C(545, 790, 1.08, 0)], [q, C(560, 800, 1.06, 1), C(560, 795, 1.1, 0)], [r, C(545, 800, 1.04, 0), C(545, 795, 1.07, 0)]], 0.7)}>
     <Cabin t={t} k={1} police front={t > q && t < r && <Cuffs x={lerp(1400, 900, easeOut(t, q, q + 0.3))} y={1100} t={t} s={0.8} />}>
-      <Actor who="COLE" t={t} x={880} seed={6} pose="crossArms" emo={[[0, "worried"], [q, "smug"]]} face={-0.25} turn={-0.3} {...N} /><Actor who="NOAH" t={t} x={510} pose={[[0, "fists"], [q, UP], [r, "stand"]]} emo={[[0, "determined"], [q, "worried"], [r, "determined"]]} face={0.1} turn={[[0, 0.2], [r, 0]]} {...N} /><Actor who="SAM" t={t} x={165} s={0.98} pose="handsClasped" emo="worried" tears={t < q} face={0.25} turn={0.35} {...N} />
+      <Actor who="COLE" t={t} x={880} seed={3} pose="crossArms" emo={[[0, "worried"], [q, "smug"], [see, "shocked"], [see + 0.5, "scared"]]} face={-0.25} turn={[[0, -0.3], [see, -0.4]]} {...(t > see && { look: { x: -0.7, y: 0.9 } })} {...N} /><Actor who="NOAH" t={t} x={510} pose={[[0, "fists"], [q, UP], [r, "stand"]]} emo={[[0, "determined"], [q, "worried"], [r, "determined"]]} face={0.1} turn={[[0, 0.2], [r, 0]]} {...N} /><Actor who="SAM" t={t} x={165} s={0.98} pose="handsClasped" emo="worried" tears={t < q} face={0.25} turn={0.35} {...N} /><Dog t={t} x={690} y={1215} s={0.68} mood={t > q && t < r ? "growl" : "alert"} look={t > q ? 1 : 0} wag={0.5} />
     </Cabin>
   </Stage>
   <FX.Grade mood="golden" o={0.3} />
   <FX.VoteCards t={t} at={a - 0.45} a={["PLAY IT NOW", "her brother is caught"]} b={["GO TO JAIL", "her brother is safe"]} />
-  <FX.FollowPill t={t} at={r - 0.1} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} />
+  <AbsoluteFill style={{ transform: "translateY(-290px)" }}><FX.FollowPill t={t} at={r - 0.1} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} /></AbsoluteFill>
 </>; };
 const LIST: [number, React.FC<P>][] = [[0, Drown], [pre("dived"), Dived], [pre("bucket"), BucketShot], [pre("cole"), ColeShot], [pre("foryou"), ForYou], [pre("money"), Money], [pre("kiss"), Kiss], [pre("scratch"), Scratch], [pre("found"), Found], [pre("why"), Why], [pre("stole"), Stole], [pre("pulled"), Pulled], [pre("wet"), Wet], [pre("hands"), Hands], [s("cam") - 0.04, CamShot], [pre("filmed"), Filmed], [pre("please"), Please], [pre("cut"), Cut], [pre("vote"), Vote]];
 const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter"][] = [["cole", "whip"], ["scratch", "ink"], ["filmed", "flash"], ["please", "whip"], ["vote", "flash"]];

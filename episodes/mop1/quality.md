@@ -104,13 +104,13 @@ V05 | yes | Noah, Nora, Cole and the narrator use the same reference files as fi
 <!-- Emotional lines have "!" or a `say` that carries the feeling; no flat reading on the most important line. -->
 V06 | yes | "With your hands!" has the "!"; "Yeah. She's my mom." is quiet and short on purpose.
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
-V07 | no | 139 words in 45.3 s = 184 a minute, inside the range, but there is no real silence before "Yeah. She's my mom." (0.16 s). Next film: 0.6 s before the biggest line.
+V07 | fixed | 139 words in 46.6 s = 179 a minute, with a real silence of 0.7 s before "Yeah. She's my mom." and 0.95 s after it (music off).
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
 V08★ | yes | hf-check: music and effects above 3 kHz at -52.2 dB.
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
 V09 | yes | 108 bpm, A minor (Am F G Em); paint1 is Dm C Bb A at 120.
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
-V10 | yes | Tray and lunch hit the floor at 0 s, a thump on MY MOM, on 5,000 (his hand goes up) and on FIRED, the cart rolls in at 23 s, the watch drops in the clip at 37.7 s.
+V10 | yes | Tray and plate at 0 s, the cafeteria laughs at 12.3 s and stops when you answer, thumps on MY MOM, 5,000 and FIRED, gasps at the cart, the watch drops in the clip.
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
@@ -214,15 +214,15 @@ G02★ | 8 | Weakest at 5-7.8 s: the night corridor steps out of the fight for 3
 <!-- Villain and injustice: I'm angry -->
 G03★ | 9 | Weakest at 19-21 s: "Cute" is mild after the spaghetti.
 <!-- Feeling: something touches me -->
-G04★ | 9 | Weakest at 15.5 s: Mom's surprise is short before Nora comes.
+G04★ | 9 | Mom now has a close-up of her own when you kneel (18 s). Weakest at 31 s: her tears come fast.
 <!-- Easy to follow, also without sound -->
-G05★ | 8 | Weakest at 38 s: the clip gives 1 s to see the watch land.
+G05★ | 8 | The clip got 0.4 s more. Weakest: the watch is still small in the picture.
 <!-- Drawing: faces, bodies, light, colours -->
 G06★ | 8 | Weakest: the same windows behind most shots.
 <!-- Movement and rhythm: never boring -->
 G07★ | 8 | Weakest at 2.9-4.4 s: he only stands and looks.
 <!-- Voice, sound, mouths -->
-G08★ | 8 | Weakest: no silence before "Yeah. She's my mom.", and nobody human here has heard it.
+G08★ | 8 | Silence before and after the best line. Weakest: nobody human here has heard it.
 <!-- Ending: I want to comment or see the next part -->
 G09★ | 8 | Weakest: A is the hero's choice; B needs a second to see why it is tempting.
 <!-- New: nothing on our accounts looks or feels like this one -->
@@ -237,4 +237,5 @@ Z03★ | yes | Yes, as a trial: the injustice is clear in 1 s and the best line 
 Z05 | yes | S27 (hidden "both" through "first"), P27 and P28 came from this film; today P28 also names the hook title, which falls like any big word.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | Ghost looked at every half second on 2026-12-30 (previous version): story and option B good; Mom too young, splashes too big, open mouth at 18 s. All three changed.
+Z06★ | fixed | 1) 16 s: right after "She's my mom" the music is off, Cole's laugh dies and the whole cafeteria is filming HIM: made. 2) option B: Cole stands there in Mom's own uniform, apron and yellow gloves: made. 3) 18 s: a close-up of Mom's face when her son kneels next to her: made. All seen in the new file.
 VERDICT: PASS 2026-12-30 19:34 UTC [c4e5ce8c202c8d6f517f0351f841b41a]
