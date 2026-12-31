@@ -22,7 +22,7 @@ in the finished film costs a new render. So:
 3. Check a stage: `python3 scripts/quality-check.py check <name> 2`. Check everything: `python3 scripts/quality-check.py check <name> video/out/<name>.mp4`. It measures the file, refuses missing answers
    and proof that is too short, and writes the verdict. **`scripts/ig-post.sh` refuses to post a file without a PASS, and a file that changed after its PASS.**
    **Write an answer only AFTER doing the check, never in advance, and never for something you didn't do.** (2026-12-30: ghost had written "looked at the whole new film again" before it was rendered. Looking for real then found
-   2 more captions over mouths.) Couldn't check it? Write that; a PASS that isn't true is worse than no video. After a fix, stages 4 and 5 are answered again from the new file.
+   2 more captions over mouths.) **Proof is what is IN THE PICTURE, never what the script or code meant to draw.** A question that was added after a PASS is answered by looking at the film again, not by reasoning. Couldn't check it? Write that; a PASS that isn't true is worse than no video. After a fix, stages 4 and 5 are answered again from the new file.
 4. ★ = a knock-out question. One "no" on a ★ = fix it, no exceptions, no "n/a". A "no" without ★ may stay only with a reason that names what the viewer gains.
 5. Go through it twice: first as the maker, then as **a stranger who is bored, has the sound off and a thumb on the screen**. Name every weak moment you find, however many there are (stage 7).
 6. Whenever we learn something USEFUL, it goes into this list (last section). Nothing useful learned = nothing added. Old question proved wrong? Take it out.
@@ -97,6 +97,11 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 **Script against our best**
 - **S32 ★** Put it next to the best video of this account (Ghost: kidney1, 454K; own1, 638K). First line, stakes by second 5, villain, twist, choice: on which point is ours weaker, and what did you change?
 
+**The ending gets its own round (U, 2026-12-31: "The ending is horrible. The checklist has to be improved because it can't have let this video through", kidney4)**
+- **S33 ★** Write THREE different endings before drawing one. What does the viewer FEEL at the very last picture (one word), and which line or picture makes them feel it? Why does the chosen one beat the other two? (U)
+- **S34 ★** The last third brings in nobody and nothing new that matters: who or what decides the ending was seen AND understood by the viewer long before. Name the second. (N: kidney4 gave the hero's heart to a girl nobody had met; she had only stood in the back of one shot)
+- **S35 ★ [reel] [short]** The LAST part of a series: the two people it was about get their own last scene together (his last words, her face, at least 5 seconds), the secret of the title is paid off between THEM, and nobody laughs or cheers in the picture that remembers a death. n/a only if this isn't the last part. (U; kidney4: Ivy holds his hand for 2 seconds, then stands smiling next to his ghost)
+
 ## 3. Voice and sound
 - **V01 ★** Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen)
 - **V02 ★** Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U)
@@ -149,6 +154,8 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 
 - **P29** Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1, Mia was bald in 1 of 9 photos)
 - **P30** When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 showed a lonely bike)
+- **P31 ★** Everything that belongs IN or ON a body sits in the right place, looked at in a full-size picture: heart = left side of the CHEST, kidney = lower back or side, wound, necklace, badge, bag. Also when the person is small, moves or lifts the arms. Give the second and where on the body it is. (U: "the girl's heart is in her stomach", kidney4, 40-45 s; a viewer asked the same within 25 minutes)
+- **P32 ★** The LAST picture opened on its own, full size: is it as good as frame 0? One clear thing to look at, nobody half hidden behind somebody else, a set that isn't an empty white field, faces that fit the feeling of S33. (U, kidney4: four people in a row in a blank park, the hero hidden behind Ivy)
 
 ## 5. The finished file (watch all of it)
 - **F01 ★** Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistakes that a still every 4 s had missed)
@@ -160,6 +167,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **F07** The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start.
 - **F08 ★** It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, music)? Lay both films side by side at the same seconds and compare the voice files with md5sum. (N: kidney3 reused 10 of 12 recordings)
 - **F09** Fixed something? Then the WHOLE file was looked at again, not only the fixed second.
+- **F10 ★** The LOOK list is filled in from BIG pictures (`python3 scripts/quality-check.py look <name> <video.mp4>`: at most 8 pictures a page, 1 a second, 2 a second in the last 12 seconds). For every second write what you SEE, as if you never read the script: who, where each hand and object is, which feeling is on each face. Then: does that fit the words beside it? Never judge a drawing from a small overview grid. (N: kidney4 had "the heart on her chest shows it" as proof; it was written from the plan, seen only 200 px wide, and false)
 
 ## 6. Packaging
 - **K01 ★** Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist.
@@ -192,6 +200,7 @@ Grade 1-10 against our best video, with the second where it is weakest. **Under 
 - **G08 ★** Voice, sound, mouths
 - **G09 ★** Ending: I want to comment or see the next part
 - **G10 ★** New: nothing on our accounts looks or feels like this one
+- **G11 ★** The last 10 seconds alone, as if you only saw those: would you tell somebody about this ending? (kidney4's ending got a 9 from us and "horrible" from the user)
 - **Z01 ★** Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three.
 - **Z02 ★** What got better BECAUSE of this check? (nothing = do stage 5 again)
 - **Z03 ★** The honest question: would I send this to the user as the best we can do right now? Why?
@@ -202,6 +211,7 @@ Grade 1-10 against our best video, with the second where it is weakest. **Under 
   overboard." How: watch the whole finished file, ask "what could take THIS video from 300,000 views to a million?", make every idea that really makes it better, watch the new file, ask again. A round that found something is never the last round:
   stop only when a fresh look at the newest file finds nothing that would make it better. Never stop because enough ideas were done, and never add something that doesn't help only to have added it. Write down every idea (second + what), made or
   why not, and what the last look found. Good ideas that don't fit this video go on the shelf in `youtube/extras.md`; every extra that was made gets a line there too.
+- **Z07 ★** **The mean comments.** Watch the finished film as somebody who wants to make fun of it and write the 5 comments he would post, at least 2 about the ending and 1 about a body or an object. Each one: fixed (what changed) or not true (which second shows it). (U; kidney4 got "Why was her heart in her stomach?" and "What a bad ending" from strangers within 30 minutes: both could be found by asking)
 
 ---
 ## After posting (not needed for the PASS, but the video isn't done without it)
@@ -225,6 +235,7 @@ New IDs go at the end of their stage; never reuse an old ID. Change it on `main`
 
 | Date | Chat | Learned from | What changed |
 |---|---|---|---|
+| 2026-12-31 | ghost | kidney4, passed with a 9 for its ending; the user: "The ending is horrible" | S33-S35 the ending, P31 things on a body, P32 the last picture, F10 + `look` (big pictures, what you SEE for every second, the tool refuses a PASS without it), G11, Z07 mean comments. Every PASS from before is open again |
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
 | 2026-12-30 | misterwhatif | mop1 and paint1, both already called finished | S25/S26 can be n/a in Part 1; "first" = hidden "both" (S27); P27 edges of a camera move; P28 falling letters |
 | 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | made WITH the list from the first idea on, `mistakes`, Z05 (user); improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |

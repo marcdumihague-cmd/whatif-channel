@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """The scorecard for youtube/quality-check.md (user rule, 2026-12-30: no video is posted without a pass).
   quality-check.py new <name> reel|short|long      make episodes/<name>/quality.md with every question that fits
+  quality-check.py look <name> <video.mp4>         big pictures of every second + empty LOOK rows to fill in (F10)
   quality-check.py check <name> <stage 1-7>        are all answers up to this stage there and good?
   quality-check.py check <name> <video.mp4>        everything + measures the file; writes the verdict
   quality-check.py gate <name> <video.mp4>         exit 1 unless exactly this file has a PASS (scripts/ig-post.sh calls it)
@@ -53,6 +54,50 @@ def run(*c):
 
 def fingerprint(f):  # the pictures and sound themselves, so a plain re-wrap (to-ghost.sh) still counts as the same file
     return run("ffmpeg", "-v", "error", "-i", str(f), "-map", "0:v", "-map", "0:a", "-c", "copy", "-f", "md5", "-").stdout.strip()[-32:]
+
+
+def words_at(name, t):
+    f = ROOT / "video/public" / name / "timeline.json"
+    for l in json.loads(f.read_text())["lines"] if f.exists() else []:
+        if l["start"] - 0.05 <= t <= l["end"] + 0.1:
+            w, at = l["text"].split(), l.get("at") or []
+            i = sum(a <= t for a in at) or 1
+            return " ".join(w[max(0, i - 3):i + 2]) if at else l["text"][:40]
+    return "(no voice)"
+
+
+def big_pictures(name, kind, card, f):
+    """8 big pictures a page (F10): 1 a second (long: 1 per 5 s), 2 a second in the last 12; rows for what is really SEEN."""
+    dur = float(run("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)).stdout)
+    end = max(0, int(dur) - 12)
+    ts = [float(t) for t in range(0, end, 5 if kind == "long" else 1)] + [end + k / 2 for k in range(int((dur - end) * 2)) if end + k / 2 < dur - 0.05]
+    out = ROOT / "video/out/look" / name
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob("*.png"): old.unlink()
+    size = "960:-2" if kind == "long" else "460:-2"
+    for i, t in enumerate(ts): run("ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(f), "-frames:v", "1", "-vf", f"scale={size}", str(out / f"f{i:03}.png"))
+    run("ffmpeg", "-v", "error", "-y", "-i", str(out / "f%03d.png"), "-vf", f"tile={'2x2' if kind == 'long' else '4x2'}:padding=8", str(out / "page%02d.png"))
+    for old in out.glob("f*.png"): old.unlink()
+    rows = [f"LOOKED AT [{fingerprint(f)}]", "<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->"]
+    rows += [f"LOOK {t:.1f} | {words_at(name, t)} |  | " for t in ts]
+    text = re.sub(r"^(LOOKED AT|LOOK |<!-- time \|).*\n?", "", card.read_text(), flags=re.M)
+    m = VERDICT.search(text); verdict = m[0] if m else ""
+    card.write_text(VERDICT.sub("", text).rstrip("\n") + "\n\n" + "\n".join(rows) + "\n" + verdict)
+    print(f"{len(ts)} rows in {card.name}; pages (left to right, top to bottom, in the order of the rows):", *sorted(out.glob("page*.png")), sep="\n")
+
+
+def looked(text, print_):
+    """F10: every row says what is seen, for exactly this file."""
+    m = re.search(r"^LOOKED AT \[(\w{32})\]", text, re.M)
+    if not m: return ["F10: no LOOK list: quality-check.py look <name> <video.mp4>"]
+    if m[1] != print_: return ["F10: the LOOK list is of another file: run look again"]
+    rows = re.findall(r"^LOOK ([\d.]+) \|[^|]*\|([^|]*)\|(.*)$", text, re.M)
+    bad = [t for t, seen, ok in rows if len(seen.strip()) < 25 or not ok.strip()]
+    seen = [r[1].strip() for r in rows]
+    out = [f"F10: nothing real written at {', '.join(bad[:8])} s ({len(bad)} rows)"] if bad else []
+    if wrong := [t for t, _, ok in rows if ok.strip().lower().startswith("wrong")]: out.append(f"F10: still wrong at {', '.join(wrong)} s")
+    if copies := {x for x in seen if x and seen.count(x) > 2}: out.append(f"F10: the same words for more than 2 pictures: {copies.pop()[:50]}")
+    return out
 
 
 def measure(name, kind, f):
@@ -119,7 +164,7 @@ def mistakes():
 def main(a):
     if a[:1] == ["selftest"]: return selftest()
     if a[:1] == ["mistakes"]: return mistakes()
-    if len(a) < 3 or a[0] not in ("new", "check", "gate"): sys.exit(__doc__)
+    if len(a) < 3 or a[0] not in ("new", "look", "check", "gate"): sys.exit(__doc__)
     cmd, name, arg = a[:3]
     card = ROOT / "episodes" / name / "quality.md"
     if cmd == "new":
@@ -133,17 +178,18 @@ def main(a):
         return print(f"{card}: {len(questions(arg))} questions")
     if not card.exists(): sys.exit(f"NO QUALITY CHECK for {name}: python3 scripts/quality-check.py new {name} reel")
     text = card.read_text(); kind = re.search(r"^KIND: (\w+)", text, re.M)[1]
+    if cmd == "look": return big_pictures(name, kind, card, Path(arg))
     if cmd == "gate":
         ok = re.search(r"^VERDICT: PASS .*\[(\w{32})\]", text, re.M)
         if not ok: sys.exit(f"{name} has no PASS in {card}")
         if ok[1] != fingerprint(arg): sys.exit(f"{name}: this file is not the one that passed; check it again")
-        if bad := judge(text, questions(kind)): sys.exit(f"{name}: questions added after its PASS are open: " + "; ".join(bad))
+        if bad := judge(text, questions(kind)) + looked(text, ok[1]): sys.exit(f"{name}: questions added after its PASS are open: " + "; ".join(bad))
         return print(f"quality check ok: {name}")
     if arg.isdigit():
         bad, look = judge(text, questions(kind), int(arg)), []
     else:
         if not Path(arg).is_file(): sys.exit(f"no such video: {arg}")
-        bad = judge(text, questions(kind)); b2, look = measure(name, kind, Path(arg)); bad += b2
+        bad = judge(text, questions(kind)); b2, look = measure(name, kind, Path(arg)); bad += b2 + looked(text, fingerprint(arg))
         day = run("date", "-u", "+%F %H:%M UTC").stdout.strip()
         v = f"VERDICT: PASS {day} [{fingerprint(arg)}]" if not bad else f"VERDICT: NOT YET {day}, {len(bad)} open"
         card.write_text(VERDICT.sub("", text).rstrip("\n") + f"\n{v}\n")
@@ -160,6 +206,9 @@ def selftest():
     assert any("knock-out" in b for b in judge(good.replace("S01★ | yes", "S01★ | n/a"), qs))
     assert any("proof" in b for b in judge(good.replace("line 1 at 0.0 s is a shout", "looks good"), qs))
     assert any("grade 6" in b for b in judge(good.replace("| 8 |", "| 6 |"), qs))
+    a, b = "LOOKED AT [" + "a" * 32 + "]\n", "LOOK 0.0 | you | Ivy, hand on the bed, her eyes wide open | ok\n"
+    assert looked(a + b, "a" * 32) == [] and looked(b, "a" * 32) and looked(a + b, "b" * 32)
+    assert looked(a + b.replace("| ok", "| WRONG heart too low"), "a" * 32) and looked(a + b.replace("Ivy, hand on the bed, her eyes wide open", "fine"), "a" * 32) and looked(a + b * 3, "a" * 32)
     all_q = questions(); ids = re.findall(r"^- \*\*([A-Z]\d\d)", (ROOT / "youtube/quality-check.md").read_text(), re.M)
     assert len(ids) == len(all_q) > 90, "a question is written in a form the script can't read, or an ID is used twice"
     assert not re.search(r"^(<{7}|>{7}) ", (ROOT / "youtube/quality-check.md").read_text(), re.M), "merge conflict left in the checklist"
