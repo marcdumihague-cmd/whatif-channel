@@ -68,7 +68,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **S08** One moment in the middle where the viewer believed the wrong thing and it snaps. Which second? (H)
 - **S09** Two escalations in the last 20 seconds. (N: Ghost Part 1)
 - **S10 ★** Read every line and ask: would anybody notice if it was gone? Cut those. No repeated information, no recap in the last third. (U)
-- **S11 ★** The villain is hateful for what he DOES, the insult really hurts, and he isn't a copy of the villain in our other series. (U)
+- **S11 ★** The villain is hateful for what he DOES, the insult really hurts, and he isn't a copy of the villain in our other series. (U) **Put his drawing next to the villains of all 3 channels: other head, body AND clothes, not the same man in other colours (user, mask1).**
 - **S12** Why does the lie work? One line makes it believable. (N: "he says he's her boyfriend" was weak until one line explained it)
 - **S13** The crush or victim is a person with her own want, not a prize. Everyone is introduced the first time they appear.
 - **S14** One moment of real feeling (fear, shame, loyalty, love). Which line? Does somebody ACT on it, not only say it?
@@ -88,7 +88,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 **Series parts and endings**
 - **S25 ★ [reel]** Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. n/a only for Part 1. (U)
 - **S26 ★ [reel]** The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. n/a only for Part 1. (U)
-- **S27 ★ [reel]** Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "both" 714 of 1,148 votes on kidney1; "take nothing" from every third viewer on kidney 3; 22-0 and 16-0 votes when B promised nothing) The word "first" in an option is a hidden "both" (mop1)
+- **S27 ★ [reel]** Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "both" 714 of 1,148 votes on kidney1; "take nothing" from every third viewer on kidney 3; 22-0 and 16-0 votes when B promised nothing) The word "first" in an option is a hidden "both" (mop1) Does each option still make sense after what JUST happened? (N: mask1, the villain had recognised you one second before "next week he bets everything")
 - **S28 ★ [reel]** For each option: the next 2-3 parts in one line each. Neither ends the story early. (U)
 - **S29 [reel]** The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U)
 - **S30 ★ [short] [long]** No word about voting, comments deciding or "you voted"; it ends on "Which one would you pick?" or "What would you do?". No reference to a part this channel doesn't have. (U)
@@ -131,7 +131,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **P11** Pointing hands, looks and props point at the thing the line is about.
 
 **Drawn well**
-- **P12 ★** Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key frame. (N: the only comment on one reel was "Why was his arm so long")
+- **P12 ★** Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key frame. (N: the only comment on one reel was "Why was his arm so long") Everything somebody carries is really IN a hand, from the first frame of the shot on (N: mask1, an envelope and a fan of money hung in the air next to him) **Fights and hands: look at every hit at 30 pictures a second: the glove touches on the SAME frame he reacts, moves in a straight line, the wrist stays in line with the forearm (user, mask1). Use `video/src/hq/fight.ts`.** (H, 1 series: big gestures SNAP into the pose in ~5 pictures and hold it through the line, only cloth, breath and face still move; `research/best-fighter-study-2026-12-31.md`)
 - **P13 ★** Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line.
 - **P14** Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fit.
 - **P15** Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos.
@@ -236,6 +236,7 @@ New IDs go at the end of their stage; never reuse an old ID. Change it on `main`
 | Date | Chat | Learned from | What changed |
 |---|---|---|---|
 | 2026-12-31 | ghost | kidney4, passed with a 9 for its ending; the user: "The ending is horrible" | S33-S35 the ending, P31 things on a body, P32 the last picture, F10 + `look` (big pictures, what you SEE for every second, the tool refuses a PASS without it), G11, Z07 mean comments. Every PASS from before is open again |
+| 2026-12-31 | lockedin | mask1 through the new questions: the big pictures showed 11 things a PASS had missed, S27 + S33 a hole in the vote | S27: does the option make sense after what just happened; P12: things carried are held |
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
 | 2026-12-30 | misterwhatif | mop1 and paint1, both already called finished | S25/S26 can be n/a in Part 1; "first" = hidden "both" (S27); P27 edges of a camera move; P28 falling letters |
 | 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | made WITH the list from the first idea on, `mistakes`, Z05 (user); improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |

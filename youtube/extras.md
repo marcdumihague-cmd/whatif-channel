@@ -47,14 +47,17 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | blind1 (ghost) | 36 s: Walt calmly slides his dark glasses back on | the last second isn't dead | | | |
 | 12-31 | jail2 (ghost), not posted yet | 13 s: the bars open for you and slam shut on him, and he wears your orange hoodie | the payoff is felt without words | | | |
 | 12-31 | jail2 (ghost), not posted yet | 15.5 s: her mom stands dark in the doorway, before we know what she did | people watch again, and write about it | | | |
-| 12-31 | mask1 (lockedin), not posted yet | 6-8 s: he says you couldn't hurt a fly, and you catch one without looking; at 41 s it sits on his nose while he recognises you | laugh, rewatch | | | |
-| 12-31 | mask1 (lockedin), not posted yet | 6 s: on the breakfast table stands MIDNIGHT CRUNCH with your own masked face on it, and he never notices | comments from who looks closely | | | |
-| 12-31 | mask1 (lockedin), not posted yet | 4.8 s: you lift the mask for us only, behind his back | the viewer shares the secret | | | |
-| 12-31 | mask1 (lockedin), not posted yet | 39.3 s: the same eyes twice in exactly the same place, in the mask and at breakfast, then 0.85 s of silence | goosebumps, you understand it with him | | | |
-| (waits) | kidney4 (ghost) | 1.0 s: the camera jumps onto her shouting face | fewer people leave in the first 3 s | | | |
-| (waits) | kidney4 (ghost) | 5 and 7 s: Ivy, then her dad, crossed out in red as the prices are named | the choice is clear without sound | | | |
-| (waits) | kidney4 (ghost) | 19-23 s: a sick little girl stands behind the villain, nobody mentions her; at 38.6 s she is the one who gets your heart | tears, people watch again | | | |
-| (waits) | kidney4 (ghost) | 43.7 s: only the little girl sees your ghost and waves at you | the last second is remembered | | | |
+| 12-31 | mask1 (lockedin), posted 12-31 19:26 UTC | 6-8 s: he says you couldn't hurt a fly, and you catch one without looking; at 41 s it sits on his nose while he recognises you | laugh, rewatch | | | |
+| 12-31 | mask1 (lockedin), posted 12-31 19:26 UTC | 6 s: on the breakfast table stands MIDNIGHT CRUNCH with your own masked face on it, and he never notices | comments from who looks closely | | | |
+| 12-31 | mask1 (lockedin), posted 12-31 19:26 UTC | 4.8 s: you lift the mask for us only, behind his back | the viewer shares the secret | | | |
+| 12-31 | mask1 (lockedin), posted 12-31 19:26 UTC | 39.3 s: the same eyes twice in exactly the same place, in the mask and at breakfast, then 0.85 s of silence | goosebumps, you understand it with him | | | |
+| 12-31 | mask1 (lockedin), posted 12-31 19:26 UTC | 44 s: he finally holds the cereal box next to your face and sees it, planted at 7 and 13 s | the ending pays off something everybody could have noticed, people watch again | | | |
+| 12-31, deleted by the user after 1 h | kidney4 (ghost) | 1.0 s: the camera jumps onto her shouting face | fewer people leave in the first 3 s | | | |
+| 12-31, deleted by the user after 1 h | kidney4 (ghost) | 5 and 7 s: Ivy, then her dad, crossed out in red as the prices are named | the choice is clear without sound | | | |
+| 12-31, deleted by the user after 1 h | kidney4 (ghost) | 19-23 s: a sick little girl stands behind the villain, nobody mentions her; at 38.6 s she is the one who gets your heart | tears, people watch again | | | |
+| 12-31, deleted by the user after 1 h | kidney4 (ghost) | 43.7 s: only the little girl sees your ghost and waves at you | the last second is remembered | | | |
+| 12-31 | kidney4b (ghost) | 17-30 s: a live video with a running counter and comments that turn from "hero!!!" to "hero? prove it" | the trap is clear without sound | | | |
+| 12-31 | kidney4b (ghost) | the only blue thing in a black and white film is her postcard of the ocean; at 44 s it comes true and the whole film turns to full colour | the last 8 s are remembered and shared | | | |
 | (hand-over 12-31) | own6yt (TikTok, YouTube) | 11.5 s: the officer swings the handcuffs in front of him before he is arrested | the slow recap gets a threat | | | |
 | (hand-over 12-31) | own6yt (TikTok, YouTube) | 6.3, 25.3, 34.9 s: cut to the daughter each time something hits her | feeling, shorter shots | | | |
 | (hand-over 01-01) | own7yt (TikTok, YouTube) | 0-1.3 s: he bangs on the glass four times and leaves hand marks | fewer people leave in the first 3 s | | | |
@@ -74,6 +77,8 @@ and small tests (under ~1,000 people) count for nothing.
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |
 |---|---|---|
+| Just before the big moment the world turns grey and only ONE thing keeps its colour; back in colour at the hit | best-fighter study | any reveal or fight |
+| Draw the invisible: every lie, dodge or lost euro leaves a mark that stays, until the picture is full of them | best-fighter study | a liar, a secret skill, money |
 | Someone who knows the truth but can't talk (pet, baby) reacts to every lie | dog2 | any story with a liar |
 | the villain's own phone, watch or mirror shows what he hides, only the viewer sees it | blind1 | any liar story |
 | the same line said twice in one video by two people, the second time it means the opposite ("the police are here, thief!") | blind1 | a payoff part, when the villain is caught |

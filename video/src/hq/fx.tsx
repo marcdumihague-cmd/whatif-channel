@@ -427,7 +427,7 @@ export const HookTitle: React.FC<{ t: number; l1: string; l2: string; until: num
   const last = rows[rows.length - 1], lw = width(last.s, last.size), s = (twos(t) >> 2) % 2, under = easeOut(t, 0.25, 0.6) * (1 - ease(t, until, until + 0.2));
   return (
     <Screen>
-      {under > 0.02 && <><path d={brush(540 - lw * 0.47, 540 + lw * 0.45, y + tot / 2 + 14, 30, 8 + s, under)} fill={INK} /><path d={brush(540 - lw * 0.45, 540 + lw * 0.43, y + tot / 2 + 12, 15, 8 + s, under)} fill={mix(c, "#FF4D78", 0.75)} /></>}
+      {under > 0.02 && <><path d={brush(540 - lw * 0.47, 540 + lw * 0.45, y + tot / 2 + 14, 30, 8 + s, under)} fill={INK} /><path d={brush(540 - lw * 0.45, 540 + lw * 0.43, y + tot / 2 + 12, 15, 8 + s, under)} fill={mix(c, "#FF4D78", c === "#38B6FF" ? 0 : 0.75)} /></>}
       {rows.map((r, ri) => {
         const g = layout(r.s, r.size, -r.size * 0.012), base = n, cy = Y + r.size * 0.53; n += g.length; Y += r.size * 1.06;
         return (
@@ -545,7 +545,7 @@ export const VoteCards: React.FC<{ t: number; at: number; a: [string, string]; b
     const st = at + n * 0.32, u = t - st; if (u < 0) return null;
     const e = 1 - Math.pow(1 - clamp(u / 0.42), 2.2), ang = Math.PI * (1 - e) * 1.5, sx = u < 0.42 ? Math.cos(ang) : 1 + 0.06 * Math.exp(-(u - 0.42) * 9) * Math.cos((u - 0.42) * 24), back = sx < 0;
     const turn = Math.pow(Math.max(0, Math.sin(t * 2.6 + n * Math.PI)), 3), y = 385 - 260 * (1 - e) * (1 - e) + noise(t * 0.9, n * 5) * 6 - turn * 9, rot = (n ? 2.2 : -2.2) + noise(t * 0.7, n * 5 + 2) * 0.9;
-    const rows = rowsOf(txt[0], 62, 400), sz = Math.min(...rows.map((r) => fit(r, 74, 385))), sub = fit(txt[1] || " ", 58, 385), top = -8 - ((rows.length - 1) * sz) / 2 + (txt[1] ? 0 : 22);
+    const rows = rowsOf(txt[0], 62, 400), sz = Math.min(...rows.map((r) => fit(r, 74, rows.length > 1 ? 340 : 385))), sub = fit(txt[1] || " ", 58, 385), top = -8 - ((rows.length - 1) * sz) / 2 + (txt[1] ? 0 : 22);
     const card: P[] = n ? [[-232, -138], [236, -144], [228, 140], [-238, 134]] : [[-236, -144], [230, -136], [238, 136], [-230, 142]], id = `vote${L}`;
     return (
       <g key={L} transform={`translate(${cx} ${n1(y)}) rotate(${n1(rot)}) skewY(${n1(u < 0.42 ? Math.sin(ang) * 9 : 0)}) scale(${n3((Math.abs(sx) < 0.03 ? 0.03 : sx) * (0.96 + turn * 0.025))} ${n3(1 + turn * 0.025)})`} strokeLinejoin="round">
@@ -561,7 +561,7 @@ export const VoteCards: React.FC<{ t: number; at: number; a: [string, string]; b
           </>}
         </g>
         {!back && <>
-          <g transform={`translate(8 ${n1(top)})`}>{rows.map((r, i) => <g key={i} transform={`translate(0 ${n1(i * sz * 1.04)})`}><Letters g={layout(r, sz)} size={sz} c="#FFFFFF" line={0.2} depth={0.07} /></g>)}</g>
+          <g transform={`translate(8 ${n1(top)})`}>{rows.map((r, i) => <g key={i} transform={`translate(${rows.length > 1 && !i ? 34 : 0} ${n1(i * sz * 1.04)})`}><Letters g={layout(r, sz)} size={sz} c="#FFFFFF" line={0.2} depth={0.07} /></g>)}</g>
           {txt[1] && <g transform="translate(8 100)"><Letters g={layout(txt[1], sub, 0.5)} size={sub} c="#FFF1B8" line={0.22} depth={0.04} /></g>}
           <g transform={`translate(-196 -118) rotate(${n1(-10 + noise(t * 1.2, n + 9) * 5)}) scale(${n3(spring(t, st + 0.36, 0.4) * (1 + turn * 0.14))})`}><circle r={65} fill={INK} /><circle cy={9} r={65} fill={INK} /><circle r={52} fill="#FFFFFF" /><path d="M-36 38A52 52 0 0 0 38 -36A62 62 0 0 1 -36 38Z" fill={lite(c, 0.6)} /><Letters g={layout(L, 84)} size={84} c={c} line={0.12} depth={0} /></g>
         </>}

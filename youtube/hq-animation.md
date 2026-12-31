@@ -316,6 +316,9 @@ Agents only when the user asks for them.
 - Speed: no feTurbulence, feMorphology or large SVG filters, and blur on at most 2 layers per set.
 
 - **Rendering while voices are being made ran out of memory** and killed both voice jobs. One at a time, or render single chunks with `--concurrency 2`.
+- **A hug, a phone at the ear and a kiss on the cheek hide a face** (2026-12-31, jail2: the hero's whole face was behind her hair in the one tender moment, and the phone lay on the mom's eye). Stand the two 300+ apart in a hug
+  so both faces show; `phoneToEar` now keeps the phone beside the head, also with `BigFaces`. In the cell use `FaceBars` (person at x 620-645).
+- **A shot on two people must keep both to its last frame.** A push-in on her cut him in half in the couple's last scene (own8yt).
 - **Bars, posts and gates cross faces.** Leave a gap wider than the face (300 between bars for a face of 250) and put the hands on the bars, on top.
 - **Someone falling: check that the face is still in the picture.** Turning a body around the feet throws the head out of the frame.
 - **A held pet or box hides the mouth** if it sits at the chest: put its neck 200 or more below the person's neck.
@@ -344,10 +347,30 @@ See them all: in `video/`, `REMOTION_CHROME=<chrome> ENTRY=src/gk/lighttest.tsx 
 Also: the mood of the light follows the story (pale = safe, dark = danger) and touches the people too, not only the wall; one drifting thing per scene at most, never in front of a face.
 
 ## Fights, masks and match cuts (`video/src/mk/`, 2026-12-31, lockedin: `mask1`)
+- **Before the next fight read `research/fight-movement-2026-12-31.md` (user, 2026-12-31): wrist in line with the forearm, fist in a straight line, he reacts on the frame of contact. mask1's punch is NOT an example to copy.**
 - **Gloves and mask:** hand shape `"glove"` (colour from `fit.glove`), clothes `"tee"` with `stripes`/`emblem`/`belt`, and the `Boxer` context (`{lift: 0..1, c}`) for a mask that can be lifted. Keep the hair, the gold glasses and the plaster outside the mask: they are how people recognise him.
 - **A fall:** wrap the `Actor` in a `<g>` at his feet with x=0 y=0 and rotate it: slowly to 20%, then faster to 84 degrees after the hit; one small bounce, camera kick on hit and on floor. Move the feet back while he tips, or his head leaves the picture. About 1.3 s.
 - **Match cut:** the same `Actor` at the same x, y and scale in two sets, with the same camera (`C(350, 830, 4.2)`): the eyes stay exactly in place and only the world changes.
 - **Close-ups of a table** (key, slip): use a real hand shape with a sleeve and a shadow side (`Hand` in `mk/sets.tsx`), a blob looks cheap next to the people.
+
+## A punch that looks real (`video/src/hq/fight.ts`, 2026-12-31, lockedin; not proven on views yet)
+From `research/best-fighter-study-2026-12-31.md`. **Every new fight uses this; old films stay as they are.**
+```tsx
+<Rival    x={760 + shove(t, hit)} pose={hurt(hit)}  face={-0.4} />
+<Midnight x={400}                 pose={punch(hit)} face={twist(t, hit)} />
+<ImpactFrame t={t} at={hit} x={..} y={..} />   // + kick(t, cam, [hit]) and the thud: all on the SAME second
+```
+- `punch(hit, [x, y])`: x, y = where the wrist lands, from the neck. A taller opponent needs a smaller y. Check one still at `hit`: the glove has to touch the jaw.
+- **`move` on any pose** says how the body gets INTO it: `"punch"` (heel, hip, chest, fist, speeding up, lands 0.2 s after the key), `"hit"` (key = contact; head, chest, arms, feet), `"snap"` (a gesture that is there in 5 pictures; then HOLD it while the line is said).
+  With `move` the wrist goes in a straight line, the elbow follows, and the hand bends at most 10 degrees from the forearm (35 in `hit` and `snap`). Without `move` nothing changes: soft, slow, good for sad or tired people and for getting up. `heel: [38, 0]` lifts the back heel.
+- Cut to the punch in the middle of the wind-up, hold the contact 3 pictures, let something else react (ropes, hats, the referee).
+- **Always look at every picture**, 0.5 s before to 1 s after: `src/hq/fighttest.tsx` shows old and new under each other.
+
+## From black and white to colour (`video/src/kd/Film4b.tsx`, 2026-12-31, ghost: `kidney4b`; not proven on views yet)
+- Keep ONE thing in colour in the black and white film: the thing the hero promises (here a blue postcard of the ocean). At the payoff the camera pushes into it and the next shot is in full colour.
+- Give a villain who demands something a second panel with the face of the person he demands it from; a still money shot became the funniest one.
+- Things that lay on top of each other in the first render: red crosses over the comments, tags over faces, comments over his chin, captions over the check. Leave the lower third of a panel empty for the caption and put crosses on chests, never on faces.
+- A character who only listens keeps the mouth shut: `emo="furious"` opens it, `emo="angry"` doesn't.
 
 ## What changed
 
@@ -384,3 +407,5 @@ Also: the mood of the light follows the story (pale = safe, dark = danger) and t
   a prop in a hand: own `Pose` object with the wrist target, draw the prop BEFORE the person so the fingers lie over it, and check its colour against what is behind it (yellow juice vanished on a yellow window);
   list pages (bills, belongings): the first card comes in 0.2 s before the cut, otherwise the page is empty for half a second; `Fit.flowers` = holiday shirt.
   `scripts/render-hq.sh` now copies only the film's own sound folder (it copied 700 MB per render and filled the disk); stills: `PUBLIC_DIR` for `sheet.mjs`.
+
+**A new man without a new kit (2026-12-31, mask1):** `CAST.X.bald: true` = no hair + full beard in the hair colour; `Object.assign(BUILD.X, {...})` in the film's own `cast.tsx` changes the body (belly = `ww` bigger than `cw`; muscles = `k` 1.3 + `sw` 150); `FIT.X.cut: 0.42` = muscle shirt with drawn arm muscles, `FIT.X.chain` = gold chain (both on `kind: "tee"`, `short: true`). Look again at every shot where a wider body can cover a face.

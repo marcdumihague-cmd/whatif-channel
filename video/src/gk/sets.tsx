@@ -45,6 +45,8 @@ export const Cell: React.FC = () => <>
     <g {...K}><rect x={690} y={330} width={280} height={220} fill="#FFF" />{[760, 830, 900].map((x) => <path key={x} d={`M${x} 330V550`} strokeWidth={18} />)}</g><path d="M690 550L200 1700H900L970 550Z" fill="#FFF" opacity={0.16} />
     <g stroke="#FFF" strokeWidth={9} strokeLinecap="round">{many(4, (r) => many(5, (g) => <g key={`${r}${g}`} transform={`translate(${70 + g * 118} ${420 + r * 104})`}><path d="M0 0V64M18 0V64M36 0V64M54 0V64M-10 56L66 8" /></g>))}</g></Plane>
   <Plane d={0.95}><g {...K}><path d="M-700 1560H1780V2300H-700Z" fill="#5A5A66" /><path d="M620 1240H1500V1330H620Z" fill="#F0F0F5" /><path d="M620 1330H1500V1390H620ZM660 1390V1580M1200 1390V1580" fill="#3A3A46" /></g></Plane></>;
+// the same bars with a head-wide gap at x 643, so no bar crosses the face
+export const FaceBars = <g {...K}>{[-265, -85, 95, 275, 453, 787, 965, 1145, 1325].map((x) => <rect key={x} x={x} y={-200} width={46} height={2500} rx={20} fill="#C9C9D4" />)}<rect x={-300} y={1230} width={1700} height={50} fill="#A9A9B6" /></g>;
 export const Bars = <g {...K}>{many(9, (i) => <rect key={i} x={-190 + i * 180} y={-200} width={46} height={2500} rx={20} fill="#C9C9D4" />)}<rect x={-300} y={1230} width={1700} height={50} fill="#A9A9B6" /></g>;
 // letters going into a burning barrel
 export const Barrel: React.FC<{ t: number; a: number }> = ({ t, a }) => svg(<g {...K}><rect x={-300} y={-300} width={1700} height={2600} fill="#1B1B24" stroke="none" /><circle cx={540} cy={860} r={520} fill="#FF7A10" opacity={0.2 + noise(t * 5, 2) * 0.03} stroke="none" />
