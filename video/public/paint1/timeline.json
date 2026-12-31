@@ -1,158 +1,62 @@
 {
- "duration": 46.691,
+ "duration": 44.478,
  "lines": [
   {
-   "id": "burn",
+   "id": "boots",
    "scene": "yard",
    "who": "COLE",
-   "text": "Burn it all! You're 2 days late, grandma!",
+   "text": "Your dead husband's painting? Nice doormat, grandma!",
    "start": 0.0,
-   "end": 2.607,
-   "at": [
-    0.0,
-    0.24,
-    0.38,
-    1.1,
-    1.32,
-    1.36,
-    1.6,
-    1.88
-   ]
+   "end": 2.788
   },
   {
    "id": "secret",
    "scene": "yard",
    "who": "NARRATOR",
-   "text": "That ugly painting in his hand? It's worth 30 million dollars.",
+   "text": "That painting is worth 30 million dollars.",
    "hit": true,
-   "start": 2.767,
-   "end": 6.618,
-   "at": [
-    2.77,
-    2.97,
-    3.21,
-    3.63,
-    3.85,
-    3.95,
-    4.95,
-    5.07,
-    5.42,
-    5.53,
-    5.83
-   ]
+   "start": 2.948,
+   "end": 5.064
   },
   {
    "id": "idea",
    "scene": "yard",
    "who": "NARRATOR",
    "text": "You found out 10 minutes ago. He has no idea.",
-   "start": 6.778,
-   "end": 10.41,
-   "at": [
-    6.78,
-    7.18,
-    7.36,
-    7.56,
-    7.9,
-    8.1,
-    9.28,
-    9.36,
-    9.48,
-    9.68
-   ]
+   "start": 5.224,
+   "end": 8.856
   },
   {
-   "id": "dog",
+   "id": "burn",
    "scene": "yard",
    "who": "COLE",
-   "text": "This is hideous. I wouldn't hang it in my dog's house.",
-   "start": 10.57,
-   "end": 13.347,
-   "at": [
-    10.57,
-    10.77,
-    11.08,
-    11.83,
-    11.87,
-    12.11,
-    12.29,
-    12.39,
-    12.49,
-    12.57,
-    12.93
-   ]
-  },
-  {
-   "id": "boots",
-   "scene": "yard",
-   "who": "NARRATOR",
-   "text": "Then he wipes his muddy boots on it.",
-   "start": 13.507,
-   "end": 15.146,
-   "at": [
-    13.51,
-    13.69,
-    13.81,
-    14.01,
-    14.19,
-    14.39,
-    14.63,
-    14.91
-   ]
+   "text": "You're 2 days late with the rent. So it all burns!",
+   "start": 9.016,
+   "end": 12.218
   },
   {
    "id": "five",
    "scene": "deal",
    "who": "YOU",
    "text": "Wait! I'll buy it. 5 dollars.",
-   "start": 15.406,
-   "end": 17.514,
-   "at": [
-    15.41,
-    16.07,
-    16.17,
-    16.33,
-    16.81,
-    16.88
-   ]
+   "start": 12.478,
+   "end": 14.585
   },
   {
    "id": "why",
    "scene": "deal",
    "who": "COLE",
    "text": "For this trash? Why do you want it so bad?",
-   "start": 17.674,
-   "end": 20.997,
-   "at": [
-    17.67,
-    18.41,
-    18.61,
-    19.55,
-    19.67,
-    19.77,
-    19.83,
-    20.01,
-    20.11,
-    20.29
-   ]
+   "start": 14.745,
+   "end": 18.069
   },
   {
    "id": "nora",
    "scene": "deal",
    "who": "NORA",
-   "text": "Because it was her husband's! Give it back!",
-   "start": 21.157,
-   "end": 23.852,
-   "at": [
-    21.16,
-    21.46,
-    21.58,
-    21.66,
-    22.18,
-    23.06,
-    23.06,
-    23.22
-   ]
+   "text": "Because it's all she has left of him! Give it back!",
+   "start": 18.229,
+   "end": 21.286
   },
   {
    "id": "price",
@@ -160,39 +64,16 @@
    "who": "COLE",
    "text": "Then it's 9,000 dollars. Or it burns.",
    "hit": true,
-   "start": 24.112,
-   "end": 26.808,
-   "at": [
-    24.11,
-    24.29,
-    24.47,
-    25.03,
-    25.92,
-    25.97,
-    26.17
-   ]
+   "start": 21.546,
+   "end": 24.242
   },
   {
    "id": "all",
    "scene": "fire",
    "who": "NARRATOR",
    "text": "That's everything you saved for college. And your grandma pulls you close.",
-   "start": 26.968,
-   "end": 30.91,
-   "at": [
-    26.97,
-    27.21,
-    27.45,
-    27.69,
-    27.87,
-    28.11,
-    29.25,
-    29.33,
-    29.43,
-    29.73,
-    30.05,
-    30.23
-   ]
+   "start": 24.402,
+   "end": 28.344
   },
   {
    "id": "copy",
@@ -201,77 +82,32 @@
    "pause": 0.75,
    "text": "Let it burn, sweetheart. I painted a copy.",
    "hit": true,
-   "start": 31.66,
-   "end": 35.431,
-   "at": [
-    31.66,
-    32.44,
-    32.54,
-    33.04,
-    34.16,
-    34.26,
-    34.5,
-    34.72
-   ]
+   "start": 29.094,
+   "end": 32.865
   },
   {
    "id": "which",
    "scene": "gran",
    "who": "YOU",
    "text": "Grandma. Which one is he holding?",
-   "start": 35.591,
-   "end": 37.488,
-   "at": [
-    35.59,
-    36.61,
-    36.67,
-    36.87,
-    36.97,
-    37.05
-   ]
+   "start": 33.025,
+   "end": 34.922
   },
   {
    "id": "forget",
    "scene": "gran",
    "who": "GRAN",
    "text": "Oh dear. I don't remember.",
-   "start": 37.648,
-   "end": 40.349,
-   "at": [
-    37.65,
-    38.49,
-    39.03,
-    39.13,
-    39.41
-   ]
+   "start": 35.082,
+   "end": 37.783
   },
   {
    "id": "vote",
    "scene": "vote",
    "who": "NARRATOR",
-   "text": "Pay him every dollar you have? Or let it burn, and pray it's the copy? A or B?",
-   "start": 40.609,
-   "end": 45.491,
-   "at": [
-    40.61,
-    40.83,
-    41.01,
-    41.23,
-    41.55,
-    41.75,
-    42.31,
-    42.49,
-    42.63,
-    42.71,
-    42.99,
-    43.29,
-    43.49,
-    43.75,
-    43.85,
-    44.59,
-    44.73,
-    44.97
-   ]
+   "text": "Pay him everything? Or let it burn, and hope the real one's still inside? A or B?",
+   "start": 38.043,
+   "end": 43.278
   }
  ]
 }

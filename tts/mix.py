@@ -1033,10 +1033,10 @@ elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1", "paint1"):  # night 
         quiets += [(S(I["dont"]) - 0.1, E(I["dont"])), (E(I["know"]) + 0.05, S(I["kneel"]) - 0.1), (S(I["never"]) - 0.1, E(I["never"]))]
     elif name == "paint1":  # low fire under the yard shots, the frame hits the barrel, boots scrape, a slam per big word, the cloth drops
         bed(0, S(I["idea"]), 0.07); bed(F("idea", 0.62), E(I["burn"]), 0.12); bed(S(I["price"]), E(I["price"]), 0.14); bed(F("which", 0.45), E(I["which"]), 0.12); bed(S(I["vote"]), E(I["vote"]), 0.07)
-        place(sfx, whoosh(0.6), F("burn", 0.58) + 0.1, 0.25); place(sfx, thump(), F("burn", 0.58) + 0.6, 0.4); place(sfx, thump(), F("boots", 0.56), 0.35); place(sfx, thump(), F("secret", 0.5) + 0.1, 0.45); place(sfx, thump(), F("idea", 0.3), 0.25)
+        place(sfx, whoosh(0.6), F("burn", 0.58) + 0.45, 0.25); place(sfx, thump(), F("burn", 0.58) + 0.95, 0.4); place(sfx, thump(), F("boots", 0.56), 0.35); place(sfx, thump(), F("secret", 0.5) + 0.1, 0.45); place(sfx, thump(), F("idea", 0.3), 0.25)
         for q in (0.05, 0.4, 0.75, 1.1): place(sfx, whoosh(0.4), S(I["boots"]) + q, 0.18)
         place(sfx, thump(), F("price", 0.32), 0.45); place(sfx, whoosh(0.7), F("copy", 0.57) + 0.3, 0.25); place(sfx, thump(), F("copy", 0.57) + 0.65, 0.4)
-        place(sfx, es("splash/plunge"), S(I["boots"]) + 0.12, 0.08); place(sfx, es("paper/ball"), F("burn", 0.58) + 0.55, 0.12); place(sfx, click(), F("nora", 0.24), 0.3)  # mud; the old photo
+        place(sfx, es("splash/plunge"), S(I["boots"]) + 0.12, 0.08); place(sfx, es("paper/ball"), F("burn", 0.58) + 0.9, 0.12); place(sfx, click(), F("nora", 0.24), 0.3)  # mud; the old photo
         for q in (0.35, 0.85, 1.35, 1.85): place(sfx, es("paper/ball"), S(I["all"]) - 0.1 + q, 0.1)  # one more bill in the jar
         place(sfx, es("water/sizzle"), F("vote", 0.82) + 0.25, 0.2); place(sfx, whoosh(0.8), F("vote", 0.82) + 0.2, 0.25)  # the corner catches fire
         quiets += [(E(I["all"]) + 0.05, E(I["copy"])), (S(I["which"]) - 0.1, E(I["forget"]))]

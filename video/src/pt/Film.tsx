@@ -34,13 +34,13 @@ const Over: React.FC<{ t: number; x?: number; emo: React.ComponentProps<typeof A
   {price !== undefined && <Price t={t} at={price} x={x - 465} y={760} s={ps} text={text} c={c} />}
 </>; };
 const O1 = f("burn", 0.58);
-const Burn: React.FC<P> = ({ t, a, b }) => { const k = clamp((t - O1 - 0.1) / 0.5); return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, face(900, 620, 1.65, 3), face(895, 615, 1.85, 4)], [O1, C(548, 955, 1.08, -1), C(548, 955, 1.15, 0)]], 1.3), [O1 + 0.5])}>
+const Burn: React.FC<P> = ({ t, a, b }) => { const k = clamp((t - O1 - 0.45) / 0.5); return <>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, face(900, 620, 1.65, 3), face(895, 615, 1.85, 4)], [O1, C(548, 955, 1.08, -1), C(548, 955, 1.15, 0)]], 1.3), [O1 + 0.9])}>
     <Yard t={t}>
       <Gran t={t} emo="worried" tears seed={9} />
-      <Barrel t={t} x={480} boost={1 + 0.4 * Math.max(0, 1 - Math.abs(t - O1 - 0.8) * 2)} />
-      {t > O1 && k < 1 && <g transform={`translate(${lerp(760, 500, k)} ${1080 - Math.sin(k * Math.PI) * 170 + k * 230}) rotate(${-k * 230})`} stroke="#1A1428" strokeWidth={7}><rect x={-80} y={-58} width={160} height={116} rx={6} fill="#FFF6E0" /><rect x={-62} y={-42} width={124} height={84} fill="#8FD0F0" /><circle cx={-18} cy={-2} r={20} fill="#F0C29C" /><circle cx={24} cy={2} r={18} fill="#B97A50" /></g>}
+      <Barrel t={t} x={480} boost={1 + 0.4 * Math.max(0, 1 - Math.abs(t - O1 - 1.1) * 2)} />
       <Over t={t} mud={1} emo={[[0, "angry"], [O1, "laugh"]]} />
+      {t > O1 + 0.45 && k < 1 && <g transform={`translate(${lerp(760, 500, k)} ${1080 - Math.sin(k * Math.PI) * 170 + k * 230}) rotate(${-k * 230})`} stroke="#1A1428" strokeWidth={7}><rect x={-80} y={-58} width={160} height={116} rx={6} fill="#FFF6E0" /><rect x={-62} y={-42} width={124} height={84} fill="#8FD0F0" /><circle cx={-18} cy={-2} r={20} fill="#F0C29C" /><circle cx={24} cy={2} r={18} fill="#B97A50" /></g>}
     </Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.3} />
@@ -65,11 +65,11 @@ const Idea: React.FC<P> = ({ t, a, b }) => { const fan = Math.sin(t * 11) * 12; 
 </>; };
 const B1 = f("boots", 0.56);
 // the first picture: his boot on the painting; then the whole yard, his foot still on it
-const Boots: React.FC<P> = ({ t, b }) => { const m = clamp((t + 0.1) / (B1 - 0.2)), bx = 500 + Math.sin(t * 9 + 0.9) * 150, w = Math.sin(t * 9) * 22; return <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[0, C(530, 1420, 1.42, -2), C(530, 1430, 1.6, 0)], [B1, C(520, 1010, 1.08, 1), C(530, 1000, 1.2, 0)]]), [0.35, B1])}>
-    <Yard t={t}>{t < B1 ? <><g transform="translate(520 1590) scale(1 0.72) rotate(-90)"><Cat s={1.15} mud={m} /></g>
-      <g transform={`translate(${bx} ${1560 + Math.cos((t - a) * 9) * 20}) rotate(-6)`} stroke="#1A1428" strokeWidth={9} strokeLinejoin="round"><path d="M-10 -900H140L132 -120H-4Z" fill="#2F3648" /><path d="M-16 -170H140V-10H-250Q-262 -92 -150 -104Q-40 -112 -16 -170Z" fill="#7A4A2A" /><path d="M-256 -14H150V26H-256Z" fill="#3A2418" /><path d="M-60 -120L-20 -96M-100 -106L-62 -80" stroke="#FFE2A0" /><path d="M-240 26q30 34 70 6t90 10t100 -6t110 -8Z" fill="#54321C" strokeWidth={5} /></g></>
-      : <><Gran t={t} emo="sad" tears seed={9} /><g transform="translate(560 1690) scale(1 0.5) rotate(-90)"><Cat s={0.95} mud={1} /></g>
+const Boots: React.FC<P> = ({ t, a, b }) => { const m = clamp((t - 0.2) / (B1 - 0.35)), bx = 600 + Math.cos(t * 8.5) * 230, w = Math.sin(t * 9) * 22; return <>
+  <Stage cam={FX.kick(t, cuts(t, b, [[0, C(520, 1330, 1.5, -2), C(520, 1370, 1.7, 0)], [B1, C(530, 970, 1.0, 1), C(530, 965, 1.06, 0)]]), [0.35, B1])}>
+    <Yard t={t}>{t < B1 ? <><g transform="translate(500 1530) scale(1 0.74)"><Cat s={1.45} mud={m} /></g>
+      <g transform={`translate(${bx} ${1540 + Math.cos((t - a) * 9) * 20}) rotate(-6)`} stroke="#1A1428" strokeWidth={9} strokeLinejoin="round"><path d="M-10 -900H140L132 -120H-4Z" fill="#2F3648" /><path d="M-16 -170H140V-10H-250Q-262 -92 -150 -104Q-40 -112 -16 -170Z" fill="#7A4A2A" /><path d="M-256 -14H150V26H-256Z" fill="#3A2418" /><path d="M-60 -120L-20 -96M-100 -106L-62 -80" stroke="#FFE2A0" /><path d="M-240 26q30 34 70 6t90 10t100 -6t110 -8Z" fill="#54321C" strokeWidth={5} /></g></>
+      : <><Gran t={t} emo="sad" tears seed={9} /><g transform="translate(560 1690) scale(1 0.5)"><Cat s={1.05} mud={1} /></g>
         <Actor who="COLE" t={t} x={760} seed={6} pose={{ lean: -5, hip: 8, sh: 8, head: 4, feet: [-190 + w, 90], R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 190, y: 60, h: 100, s: "point", z: 1 } }} emo="laugh" face={-0.35} turn={-0.4} {...LI} {...say(t, "COLE")} /></>}</Yard>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
