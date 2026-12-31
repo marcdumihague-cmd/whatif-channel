@@ -48,7 +48,8 @@ const Shot: React.FC<{ t: number; a: number; at: [number, number, number]; polic
 const Label: React.FC<{ t: number; at: number; y: number; text: string; c?: string; size?: number }> = ({ t, at, y, text, c = "#FFC23C", size = 78 }) => t < at ? null : <div style={{ position: "absolute", left: 0, right: 0, top: y, display: "flex", justifyContent: "center" }}><div style={{ background: c, color: INK, border: `7px solid ${INK}`, padding: "6px 30px", fontFamily: FX.font, fontWeight: 900, fontSize: size, letterSpacing: -1, transform: `rotate(-2deg) scale(${1 + 0.35 * (1 - easeOut(t, at, at + 0.16))})` }}>{text}</div></div>;
 
 const ACCUSE = { ...POSES.pointAt, L: { ...POSES.pointAt.L, y: 205, x: 330 } };
-const Hook: React.FC<P> = ({ t }) => { const c = w("thief", 3) - 0.08; return t < c
+const Hook: React.FC<P> = ({ t }) => { const n = w("thief", 1) - 0.12, c = w("thief", 3) + 0.1; return t >= n && t < c
+  ? <Shot t={t} a={n} at={[0, 0, 1]} cam={camMove(t, n, n + 0.22, C(330, 830, 1.7), C(300, 740, 2.25))}><You t={t} x={270} face={0.4} emo="scared" /><Pres t={t} x={800} face={-0.45} pose={ACCUSE} emo="furious" /></Shot> : t < c
   ? <Shot t={t} a={0} at={[540, 860, 1.3]}><You t={t} x={270} face={0.4} /><Pres t={t} x={800} face={-0.45} pose={ACCUSE} emo="furious" {...say(t, "PRESTON")} /></Shot>
   : <Shot t={t} a={c} at={[540, 1130, 1.45]}><Walt t={t} x={540} emo="sad" /></Shot>; };
 const PLANT = { lean: 6, hip: 10, crouch: 10, sh: 4, tilt: 2, head: -4, hx: 6, feet: [-90, 90] as [number, number], R: { x: -150, y: 438, h: -2, s: "relaxed" as const, w: 1 }, L: { x: 268, y: 262, h: 40, s: "grip" as const, z: 1 as const } };
@@ -60,12 +61,13 @@ const Read: React.FC<P> = ({ t, a }) => { const c = w("read", 7) - 0.08, d = w("
   ? <Shot t={t} a={d} at={[540, 800, 2.3]}><Nell t={t} x={540} face={-0.15} pose="handOnChest" emo="worried" tears {...say(t, "NELL")} /></Shot> : t < c
   ? <><Shot t={t} a={a} at={[540, 850, 1.75]}><Nell t={t} x={540} face={-0.25} pose="handOnChest" emo="worried" tears {...say(t, "NELL")} /></Shot><Label t={t} at={a + 0.12} y={330} text="YOUR CRUSH" /></>
   : <Shot t={t} a={c} at={[540, 860, 1.6]}><You t={t} x={540} face={0.2} pose="holdPhone" emo="shocked" look={{ x: 0, y: 0.7 }} holdR={<g transform="translate(0 -30)"><Watch t={t} s={1.1} /></g>} /></Shot>; };
-const Poor: React.FC<P> = ({ t, a }) => { const c = w("poor", 3) - 0.06; return t < c
+const Poor: React.FC<P> = ({ t, a }) => { const c = w("poor", 3) - 0.06, d = w("poor", 6) - 0.04; return t >= d
+  ? <Shot t={t} a={d} at={[590, 790, 2.2]}><You t={t} x={540} face={0.1} pose="slump" emo="sad" tears look={{ x: 0, y: 0.5 }} /></Shot> : t < c
   ? <Shot t={t} a={a} at={[540, 850, 1.4]}><Nell t={t} x={760} face={-0.2} emo="worried" tears /><Pres t={t} x={400} face={0.35} pose="armAround" emo="smug" {...say(t, "PRESTON")} /></Shot>
   : <Shot t={t} a={c} at={[470, 790, 2.1]}><Pres t={t} x={470} face={0.2} pose="crossArms" emo="smug" {...say(t, "PRESTON")} /></Shot>; };
 const One: React.FC<P> = ({ t, a }) => { const c = w("walt", 7) - 0.1, d = w("walt", 8) - 0.05; return <>{t < d
   ? <Shot t={t} a={a} at={[540, 1180, 0.98]}><Walt t={t} x={540} emo="neutral" hint /></Shot>
-  : <Shot t={t} a={d} at={[540, 1060, 2.2]}><Walt t={t} x={540} emo="sad" /></Shot>}
+  : <Shot t={t} a={d} at={[480, 1010, 1.4]}><Walt t={t} x={540} emo="neutral" hint /><Pres t={t} x={205} face={0.6} pose={{ ...POSES.stand, lean: 8, L: { x: 262 + Math.sin(t * 9) * 46, y: 130, h: 178, s: "open", z: 2 } }} emo="smug" /></Shot>}
   <Label t={t} at={c} y={1290} text="WALT" size={110} /></>; };
 const Alone: React.FC<P> = ({ t, a }) => { const c = w("alone", 3) - 0.05; return t < c
   ? <Shot t={t} a={a} at={[540, 1090, 1.7]}><Walt t={t} x={540} hint emo="determined" face={0.1} {...say(t, "WALT")} /></Shot>
@@ -90,7 +92,7 @@ const Saw: React.FC<{ t: number; a: number; end: number }> = ({ t, a, end }) => 
 const See: React.FC<P> = ({ t, a }) => { const c = w("see", 3) - 0.08; return t < c ? <Saw t={t} a={a} end={c} />
   : <><Shot t={t} a={c} at={[540, 1130, 1.45]}><Walt t={t} x={540} emo="smug" glasses={40} look={{ x: Math.sin(t * 3) * 0.6, y: 0.6 }} front={<Paper t={t} />} /></Shot><Label t={t} at={w("see", 8) - 0.05} y={120} text="1 YEAR" size={110} /></>; };
 const Safe: React.FC<{ t: number; a: number }> = ({ t, a }) => <Look t={t}><AbsoluteFill style={{ transform: `scale(${1 + (t - a) * 0.015})` }}>{svg(<g {...K}><rect x={-100} y={-100} width={1300} height={2200} fill="#8A7460" stroke="none" />{many(9, (i) => <path key={i} d={`M${-40 + i * 145} -100V2100`} stroke="#7A6450" strokeWidth={10} />)}<rect x={300} y={560} width={680} height={760} rx={26} fill="#5A4E46" /><rect x={360} y={620} width={560} height={640} fill="#1E1612" /><path d="M360 940H920" strokeWidth={16} /><path d="M360 620L430 690V1200L360 1260M920 620L850 690V1200L920 1260M430 690H850M430 1200H850" fill="none" stroke="#4A3C32" strokeWidth={6} />
-    <path d="M300 560L60 470V1410L300 1320Z" fill="#7A6C60" /><g transform="translate(176 940)"><ellipse rx={58} ry={78} fill="#C9AE86" /><path d="M0 -78V78M-58 0H58" strokeWidth={12} /></g><path d="M560 1200l70 -26 60 30ZM700 906l64 -20 40 34Z" fill="#E8DCC0" strokeWidth={5} /></g>)}</AbsoluteFill></Look>;
+    <path d="M300 560L60 470V1410L300 1320Z" fill="#7A6C60" /><g transform="translate(176 940)"><ellipse rx={58} ry={78} fill="#C9AE86" /><path d="M0 -78V78M-58 0H58" strokeWidth={12} /></g>{t < a + 0.95 && <g stroke="none"><Actor who="COLT" s={1.5} light={DAY} t={t} x={lerp(1320, 1850, ease(t, a + 0.3, a + 0.85))} y={2150} face={-0.6} pose={{ ...POSES.stand, L: { x: 420, y: 230, h: 84, s: "grip", z: 1 } }} emo="neutral" holdL={<g {...K} strokeWidth={5}><rect x={-80} y={-20} width={160} height={74} rx={6} fill="#F0E2C6" /><path d="M-20 -20V54M20 -20V54" stroke="#8A7460" /></g>} /></g>}<path d="M560 1200l70 -26 60 30ZM700 906l64 -20 40 34Z" fill="#E8DCC0" strokeWidth={5} /></g>)}</AbsoluteFill></Look>;
 const Money: React.FC<P> = ({ t, a }) => { const c = w("money", 4) - 0.08, d = w("money", 10) - 0.05; return t < c
   ? <Shot t={t} a={a} at={[540, 1070, 1.95]}><Walt t={t} x={540} emo="determined" glasses={100} face={0.1} {...say(t, "WALT")} /></Shot>
   : t < d ? <><Safe t={t} a={c} /><Label t={t} at={w("money", 5) - 0.05} y={330} text="-$3,000,000" size={110} /></>
@@ -100,10 +102,10 @@ const Cops: React.FC<P> = ({ t, a }) => { const c = w("cops", 3) - 0.05; return 
   : <Shot t={t} a={c} at={[540, 1060, 2.2]} police><Walt t={t} x={540} emo="scared" glasses={100 * (1 - easeOut(t, c + 0.1, c + 0.35))} /></Shot>; };
 const CUFFED = { ...POSES.stand, R: { x: -46, y: 300, h: 40, s: "fist" as const, u: 0.86, f: 0.9 }, L: { x: 46, y: 300, h: -40, s: "fist" as const, u: 0.86, f: 0.9 } };
 const Cuffs = <g transform="translate(540 1135)" fill="none" stroke={INK}>{[-1, 1].map((k) => <g key={k}><circle cx={k * 58} r={42} strokeWidth={26} /><circle cx={k * 58} r={42} strokeWidth={13} stroke="#F4EFE6" /></g>)}<path d="M-18 0H18" strokeWidth={14} /></g>;
-const Vote: React.FC<P> = ({ t, a }) => { const b = w("vote", 12); return <>
-  <Panel t={t} at={a} x={34} y={330} w={490} h={700} r={-1} from={[-1, 0]} color><Shot t={t} a={a} at={[540, 730, 1.4]}><Walt t={t} x={540} emo="determined" glasses={100} /></Shot></Panel>
+const Vote: React.FC<P> = ({ t, a }) => { const b = w("vote", 12), k = w("vote", 15), g = w("vote", 23) - 0.15; return <>
+  <Panel t={t} at={a} x={34} y={330} w={490} h={700} r={-1} from={[-1, 0]} color><Shot t={t} a={a} at={[540, 730, 1.4]}><Walt t={t} x={540} emo={[[0, "determined"], [g, "smug"]]} glasses={100 * (1 - ease(t, g, g + 0.5))} /></Shot></Panel>
   <Panel t={t} at={a} x={556} y={330} w={490} h={700} r={1} from={[1, 0]} color><Shot t={t} a={a} at={[540, 500, 1.4]} police><You t={t} x={540} pose="stand" emo={[[0, "worried"], [b, "determined"]]} /></Shot></Panel>
-  <Panel t={t} at={a} x={34} y={1060} w={1012} h={680} r={-0.6} from={[0, 1]} color><Shot t={t} a={a} at={[540, 868, 0.86]} police><Nell t={t} x={210} face={0.3} emo="worried" tears /><Pres t={t} x={880} face={-0.25} emo={[[0, "smug"], [b, "worried"]]} /><You t={t} x={540} pose={CUFFED} emo="scared" />{Cuffs}</Shot></Panel>
+  <Panel t={t} at={a} x={34} y={1060} w={1012} h={680} r={-0.6} from={[0, 1]} color><Shot t={t} a={a} at={[540, 868, 0.86]} police><Nell t={t} x={210} face={0.3} emo="worried" tears /><Pres t={t} x={880} face={-0.25} emo={[[0, "smug"], [b, "worried"]]} /><You t={t} x={540} pose={[[0, "slump"], [k - 0.35, CUFFED]]} emo={[[0, "worried"], [k, "scared"]]} />{t > k - 0.12 && <g transform={`translate(0 ${-260 * (1 - easeOut(t, k - 0.12, k + 0.08))})`}>{Cuffs}</g>}</Shot></Panel>
   <FX.VoteCards t={t} at={s("vote") + 0.1} a={["TELL THEM", "lose $3,000,000"]} b={["HANDCUFFS", "catch the thief"]} />
   <AbsoluteFill style={{ top: -318 }}><FX.FollowPill t={t} at={f("vote", 0.62)} text="Follow for Part 2" /></AbsoluteFill></>; };
 

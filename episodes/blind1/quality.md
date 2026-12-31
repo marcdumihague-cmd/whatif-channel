@@ -40,7 +40,7 @@ S05 | yes | will anybody find out? Answered at 19-21 s: Walt can see
 <!-- Put "but" or "so" between every two lines. Where only "and then" fits, rewrite. (H, two outside reels) -->
 S06★ | yes | thief! BUT you didn't, SO she turns on you, BUT one person was there, BUT he's blind, SO nobody can help, BUT he can see, SO he needs you, BUT the police are here
 <!-- Beat map with seconds: hook, each peak, each breath, twist, ending. No stretch over ~8 seconds without something new; at least 3 steps where it gets w -->
-S07★ | yes | hook 0, hand 2.5, Nell 4.9, insult 8.5, Walt 11, door 16.7, reveal 19.2, safe 23.5, police 28, choice 30.2. Slowest: 11-14.7 s
+S07★ | yes | hook 0, hand 2.5, Nell 4.9, insult 8.5, your tears 10.3, Walt 11, the waving hand 13.5, door 16.7, reveal 19.2, his view 20.7, safe 24.5, police and falling money 28, choice 30.2. Slowest: 11-13.4 s
 <!-- One moment in the middle where the viewer believed the wrong thing and it snaps. Which second? (H) -->
 S08 | yes | 19.2-21 s: the blind man sees the colour of your hoodie
 <!-- Two escalations in the last 20 seconds. (N: Ghost Part 1) -->
@@ -94,7 +94,7 @@ S32★ | yes | against kidney1: a better twist and the viewer knows more, but le
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
 V01★ | yes | the finished file was transcribed: every word right. Not heard by us
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
-V02★ | yes | line 1 -12.7 LUFS, the others -13.3 to -16.0
+V02★ | yes | line 1 -13.0 dB, the others up to -17.0; 16.2 dB above music and effects
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
 V03★ | yes | measured: the first word "Thief!" starts at 0.00 s
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
@@ -106,11 +106,11 @@ V06 | yes | "!" on both of Preston's shouts, "?" on Nell's question
 <!-- 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment. -->
 V07 | yes | real silence of about a second between the door and "Blue looks good on you"
 <!-- Effects soft and low, `hf-check` under -40 dB, nothing beeping, ringing or piercing. (U) -->
-V08★ | yes | hf-check -52.0 dB
+V08★ | yes | hf-check -51.9 dB on the new mix
 <!-- Music fits the mood, has its own chords (not those of the last video), and never covers a word. -->
 V09 | yes | own chords, Dm Bb F C at 114 bpm
 <!-- Every visible event has its sound (door, steps, heartbeat), and no sound without a picture. -->
-V10 | yes | watch drop, door, heartbeat, safe and knocks are in the mix list at the picture's moment
+V10 | yes | watch drop, door, heartbeat, safe, knocks, plus a swoosh at 0.7 s and 24.9 s and the click of the cuffs at 33.7 s
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
@@ -120,7 +120,7 @@ P02★ | yes | both in frame 0; the title adds "framed" and "blind man"
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
 P03★ | yes | "FRAMED" next to the one who gets pointed at; the YOU role is clear by the pointing hand
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
-P04 | yes | the title word bounces, he shouts; a cut to Walt at 1.1 s
+P04 | yes | the title word bounces, he shouts; at 0.8 s the camera jumps onto your face with his finger in it, Walt at 1.3 s
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
 P05★ | yes | pointing, hand with watch, crying girl, blind man, door, glasses off, empty safe, police light
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
@@ -156,11 +156,11 @@ P20 | yes | blue = what Walt can see, then the police
 <!-- Light follows the story (pale = safe, dark = danger). At most one special light per shot; the big shadow or beam only once or twice. (H) -->
 P21 | yes | even light; only the police blue at the end moves
 <!-- Nothing stands still: people breathe, react, do something; backgrounds have life with a reason. Nobody just blinks while the narrator talks. (U) -->
-P22★ | yes | small movements in every shot; Walt in his chair at 11-13 s moves least
+P22★ | yes | small movements in every shot; the still seconds got something to do: waving hand 13.5 s, hand in the safe 24.5 s, cuffs 33.7 s, glasses 36 s
 <!-- Camera: a calm drift, the big move saved for the reveal. No shake. (U) -->
 P23 | yes | the camera stays still on purpose and pulls back twice (4 s and 11 s)
 <!-- Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line. -->
-P24 | yes | your face after the hand, Nell and Preston when they are sent out, you after "kid"
+P24 | yes | your face after the hand, your tears after "that's what they do" (10.3 s), Nell and Preston when they are sent out, you after "kid"
 <!-- The best shot of the video: which second? Is it on the most important line? If not, move it. -->
 P25 | yes | 18-20 s, glasses off, on the twist
 <!-- The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice. -->
@@ -176,9 +176,9 @@ P30 | yes | Preston's hand drops the watch in the picture, twice; at 28.2 s stol
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | yes | all 75 frames of the 05:40 file, in order; three new pictures are right, nothing else moved
+F01★ | yes | all 75 frames of the last file (06:00 UTC); against the render before only 10.5 and 36-37 s changed, as meant
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
-F02★ | yes | 20.5-22 and 27.8-29.4 s at 10 pictures a second: view through the glasses and falling bills are clean, no empty page
+F02★ | yes | every new picture at 10 a second (0.5, 9.8, 13.2, 20.5, 24.3, 27.8, 33.2, 35.8 s): no empty page, nothing cut wrong
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
 F03★ | yes | strips at 0.1 s (Preston) and 26.5 s (Walt): open with the words, closed in between. Nell only from the half-second frames
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
@@ -192,7 +192,7 @@ F07 | yes | last word 36.8 s, end 37.4 s
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | never posted anywhere
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | the whole new file was looked at again after the last render, 2026-12-31 05:42 UTC
+F09 | yes | looked at again after each of the three renders of 2026-12-31
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -208,19 +208,19 @@ K08 | yes | 2026-12-31 08:05 UTC, the first of that day
 
 ## Stage 7
 <!-- First 3 seconds -->
-G01★ | 8 | clear shout; "Thief" is less shocking than "die, loser"
+G01★ | 9 | the finger in your face at 0.8 s; before that the two stand still for a moment
 <!-- Story: I want to know what happens next, all the way -->
 G02★ | 9 | 11-14.7 s is a bit slow before the twist
 <!-- Villain and injustice: I'm angry -->
 G03★ | 8 | Preston is in only two lines
 <!-- Feeling: something touches me -->
-G04★ | 7 | Nell at 5-8 s; you never answer her
+G04★ | 8 | your tears after the insult; still only one second long
 <!-- Easy to follow, also without sound -->
 G05★ | 9 | the empty safe needs the words
 <!-- Drawing: faces, bodies, light, colours -->
 G06★ | 8 | the same bookcase behind most shots
 <!-- Movement and rhythm: never boring -->
-G07★ | 8 | one room, but now three pictures nobody expects; weakest 11-14.7 s
+G07★ | 8 | one room, but something unexpected every few seconds; weakest 11-13.4 s
 <!-- Voice, sound, mouths -->
 G08★ | 8 | good silence before the twist; not heard by us
 <!-- Ending: I want to comment or see the next part -->
@@ -228,9 +228,9 @@ G09★ | 8 | the last line is long; the falling money gives people something to 
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 9 | the vote page is the one we always use
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
-Z01★ | fixed | 1) vote: captions over three faces, fixed. 2) Nell looked like she was speaking, fixed. 3) 11-14.7 s slow: kept, it sets up the twist
+Z01★ | fixed | 1.1 s calm second after the shout, 10.3 s no reaction to the insult, 13.5 s slow, 24.5 s dead safe, 30 s cuffs on before the choice, 36 s nothing happens at the end; earlier: captions over three faces in the vote, Nell's mouth
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ | yes | the vote page, Nell's mouth, the title letters; and the three extras in Z06
+Z02★ | yes | nine extras (Z06), the vote page, Nell's mouth and the title letters
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
 Z03★ | yes | yes for a trial: the best twist of our new Part 1s, clean pictures
 <!-- What did this list miss, or ask for nothing? Change the question now, on `main` (new example, new question, or one less), and name it here. "Nothing"  -->
@@ -238,5 +238,5 @@ Z05★ | yes | P13 (crying listener) and P28 (falling letters) found mistakes he
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | called finished this morning; the fresh look today found three mistakes in it
 <!-- "Is there a way I can improve it?" -->
-Z06★ | yes | 1) 20.7 s "He can see": we look through his dark glasses and see what he saw: made. 2) 11 s a newspaper sticks out of the blind man's chair, for who watches twice: made. 3) 28.2 s the thief shouts "thief" while stolen bills fall out of his jacket: made
-VERDICT: PASS 2026-12-31 05:41 UTC [393e0e830cf9db393c7b15051179545a]
+Z06★ | yes | Round 1: 11 s newspaper in the blind man's chair, made; 20.7 s we look through his glasses, made; 28.2 s stolen bills fall out of the thief's jacket, made. Round 2: 0.8 s jump onto your face, made; 13.5 s he waves a hand in front of blind Walt, made; 24.5 s a sleeve takes the last money, made (first with his face: gave the thief away); 33.7 s the cuffs close on the word, made. Round 3: 10.3 s your tears after "that's what they do", made; 36 s Walt slides his glasses back on, made. Round 4, whole file again: looked at a harder first word and a shorter last line; both would make it weaker (the accusation is clear at once, both prices must be heard). Nothing else found
+VERDICT: PASS 2026-12-31 06:01 UTC [0a9eaac13b2c47e17d78394db00db367]
