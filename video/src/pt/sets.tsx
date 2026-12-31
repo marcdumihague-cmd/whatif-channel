@@ -100,9 +100,9 @@ export const Past: React.FC<{ t: number; at: number }> = ({ t, at }) => { const 
   <g transform={`translate(330 1330) rotate(${Math.sin(t * 2) * 2})`}><Puss /></g><path d="M200 1486h260v40h-30V1690h-34V1526h-132V1690h-34V1526h-30Z" fill="#C8586A" stroke={INK} strokeWidth={8} />
   <rect width={1080} height={1920} fill="#C98A3A" opacity={0.14} /></g>; };
 // what is under the house: 12 more of them. A lamp swings, they light up row by row; `at` = the start
-export const Basement: React.FC<{ t: number; at: number }> = ({ t, at }) => { const sw = Math.sin(t * 2.4) * 7; return <g><rect width={1080} height={1920} fill="#2A2450" />{range(9).map((i) => range(6).map((k) => <rect key={`${i}-${k}`} x={k * 210 - (i % 2) * 100} y={i * 215} width={200} height={205} rx={8} fill={(i + k) % 3 ? "#332C5E" : "#3A3268"} />))}
+export const Basement: React.FC<{ t: number; at: number; out?: number }> = ({ t, at, out = 1e9 }) => { const sw = Math.sin(t * 2.4) * 7; return <g><rect width={1080} height={1920} fill="#2A2450" />{range(9).map((i) => range(6).map((k) => <rect key={`${i}-${k}`} x={k * 210 - (i % 2) * 100} y={i * 215} width={200} height={205} rx={8} fill={(i + k) % 3 ? "#332C5E" : "#3A3268"} />))}
   <circle cx={540 + sw * 14} cy={760} r={760} fill="#FFD98A" opacity={0.2} />
-  {range(12).map((i) => { const k = spring(t, at + 0.1 + i * 0.06, 0.35), c = i % 3, w = Math.floor(i / 3); return t > at + 0.1 + i * 0.06 && <g key={i} transform={`translate(${210 + c * 330} ${600 + w * 290}) rotate(${((i * 37) % 7) - 3}) scale(${0.62 * k})`}><Cat /></g>; })}
+  {range(12).map((i) => { const g = i < 11 ? clamp((t - out - i * 0.12) / 0.2) : 0, k = spring(t, at + 0.1 + i * 0.06, 0.35) * (1 - g), c = i % 3, w = Math.floor(i / 3); return t > at + 0.1 + i * 0.06 && g < 1 && <g key={i} transform={`translate(${210 + c * 330} ${600 + w * 290 - g * 120}) rotate(${((i * 37) % 7) - 3}) scale(${0.62 * k})`}><Cat /></g>; })}
   {range(4).map((w) => <rect key={w} x={30} y={724 + w * 290} width={1020} height={26} fill="#7A4A2A" stroke={INK} strokeWidth={7} />)}
   <g transform={`translate(540 -20) rotate(${sw})`} stroke={INK} strokeWidth={8}><path d="M0 0V300" /><path d="M-80 370Q-70 290 0 290Q70 290 80 370Z" fill="#E2574C" /><circle cy={384} r={28} fill="#FFF6D0" /></g></g>; };
 

@@ -241,7 +241,7 @@ Z05★ | yes | The list let a weak opening pass with "yes": a dispute over rent 
 Z04 | yes | Ghost held it back on 12-31 for its first 3 seconds; asked again with the hand-over of this file.
 Z06★ | fixed | Looked again until nothing better came up (5 rounds today). Made: 5 openings written, the boot picked; 0 s the whole cat visible before the mud; "painter: never found" planted; 30 s young Grandma paints the cat that sits for her; 36 s 12 paintings with the price running to $360,000,000; 38 s the phone in his face; he smiles while it burns. Kept: old photo, jar, the painted cat noticing the fire.
 
-LOOKED AT [bb1a7d510968983699bf3f282de6fa98]
+LOOKED AT [64b9c0d5a45cf6a494aeb2d1ad6736f1]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | Your dead husband's painting? Nice doorm |  | 
 LOOK 1.0 | Your dead husband's painting? Nice doorm |  | 
@@ -275,22 +275,21 @@ LOOK 28.0 | Let it burn, sweetheart. I painted it. |  |
 LOOK 29.0 | Let it burn, sweetheart. I painted it. |  | 
 LOOK 30.0 | Let it burn, sweetheart. I painted it. |  | 
 LOOK 31.0 | Let it burn, sweetheart. I painted it. |  | 
-LOOK 31.5 | Grandma. You painted the 30 million doll |  | 
 LOOK 32.0 | Grandma. You painted the 30 million doll |  | 
 LOOK 32.5 | Grandma. You painted the 30 million doll |  | 
 LOOK 33.0 | Grandma. You painted the 30 million doll |  | 
 LOOK 33.5 | Grandma. You painted the 30 million doll |  | 
 LOOK 34.0 | Grandma. You painted the 30 million doll |  | 
 LOOK 34.5 | Grandma. You painted the 30 million doll |  | 
-LOOK 35.0 | And 12 more. They're in the basement. |  | 
-LOOK 35.5 | And 12 more. They're in the basement. |  | 
-LOOK 36.0 | And 12 more. They're in the basement. |  | 
-LOOK 36.5 | And 12 more. They're in the basement. |  | 
-LOOK 37.0 | And 12 more. They're in the basement. |  | 
-LOOK 37.5 | And 12 more. They're in the basement. |  | 
-LOOK 38.0 | Show him? Or say nothing, and empty his  |  | 
-LOOK 38.5 | Show him? Or say nothing, and empty his  |  | 
-LOOK 39.0 | Show him? Or say nothing, and empty his  |  | 
+LOOK 35.0 | And 12 more. His dad took them for the r |  | 
+LOOK 35.5 | And 12 more. His dad took them for the r |  | 
+LOOK 36.0 | And 12 more. His dad took them for the r |  | 
+LOOK 36.5 | And 12 more. His dad took them for the r |  | 
+LOOK 37.0 | And 12 more. His dad took them for the r |  | 
+LOOK 37.5 | And 12 more. His dad took them for the r |  | 
+LOOK 38.0 | And 12 more. His dad took them for the r |  | 
+LOOK 38.5 | And 12 more. His dad took them for the r |  | 
+LOOK 39.0 | (no voice) |  | 
 LOOK 39.5 | Show him? Or say nothing, and empty his  |  | 
 LOOK 40.0 | Show him? Or say nothing, and empty his  |  | 
 LOOK 40.5 | Show him? Or say nothing, and empty his  |  | 
@@ -298,4 +297,6 @@ LOOK 41.0 | Show him? Or say nothing, and empty his  |  |
 LOOK 41.5 | Show him? Or say nothing, and empty his  |  | 
 LOOK 42.0 | Show him? Or say nothing, and empty his  |  | 
 LOOK 42.5 | Show him? Or say nothing, and empty his  |  | 
+LOOK 43.0 | Show him? Or say nothing, and empty his  |  | 
+LOOK 43.5 | Show him? Or say nothing, and empty his  |  | 
 VERDICT: NOT YET 2026-12-31 18:35 UTC, 10 open
