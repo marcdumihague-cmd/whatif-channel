@@ -310,11 +310,11 @@ LOOK 43.5 | Win the house, but he'll | house with key YOURS beside your raised f
 LOOK 44.0 | house, but he'll know it's | kitchen: Rick angry, holds the cereal box beside your face; your eyes are shut for a blink | ok
 LOOK 44.5 | know it's you? Or lose, | he and you with huge eyes: he sees it; box face between you | ok
 LOOK 45.0 | you? Or lose, and next | Rick cheers with both arms up, eyes shut; you on the floor, smile | ok
-LOOK 45.5 | you? Or lose, and next | same, Follow pill | ok
+LOOK 45.5 | you? Or lose, and next | Rick still cheers, belly out, you smile on the floor, Follow pill between you | ok
 LOOK 46.0 | and next week he bets | red car, boat on a wave, NEXT WEEK HE BETS | ok
 LOOK 46.5 | he bets everything? A or | car, boat, ring, none touches the pill | ok
-LOOK 47.0 | he bets everything? A or | same, everything free | ok
+LOOK 47.0 | he bets everything? A or | car, boat and ring all on screen, nothing touches the cards or the pill | ok
 LOOK 47.5 | everything? A or B? | you fists up, look at us; Rick behind you, hands on his cheeks, eyes free | ok
-LOOK 48.0 | A or B? | same, A or B, closer | ok
+LOOK 48.0 | A or B? | you look at us with fists up, thick arms, Rick behind you with hands on his cheeks, a bit closer | ok
 LOOK 48.5 | (no voice) | same, last picture, two clear people, nothing covered | ok
-VERDICT: NOT YET 2026-12-31 19:15 UTC, 1 open
+VERDICT: PASS 2026-12-31 19:15 UTC [eb64c160c44ca131f54c8cf7238660e8]
