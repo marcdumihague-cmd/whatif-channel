@@ -1,0 +1,95 @@
+{
+ "title": "My Brother Tells Everyone I'm His Maid (Part 1)",
+ "series": "maid",
+ "part": 1,
+ "pace": {
+  "gap": 0.2,
+  "scene_gap": 0.32,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "TYLER": "dean",
+  "GIRL": "lily"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "maid",
+   "scene": "party",
+   "who": "TYLER",
+   "text": "Ignore her! She's just our maid!",
+   "hit": true
+  },
+  {
+   "id": "house",
+   "scene": "party",
+   "who": "NARRATOR",
+   "text": "That's your little brother. And this is your house.",
+   "hit": true
+  },
+  {
+   "id": "floors",
+   "scene": "past",
+   "who": "NARRATOR",
+   "text": "When your parents died, you scrubbed floors to keep him in school."
+  },
+  {
+   "id": "own",
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "Now that cleaning company is yours. 900 people, 80 million dollars."
+  },
+  {
+   "id": "dad",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "He thinks your dad left him rich. Your dad left him nothing."
+  },
+  {
+   "id": "clean",
+   "scene": "party",
+   "who": "TYLER",
+   "text": "Oops! Clean that up, maid!",
+   "hit": true
+  },
+  {
+   "id": "girl",
+   "scene": "party",
+   "who": "GIRL",
+   "text": "Didn't you say you had a big sister?"
+  },
+  {
+   "id": "died",
+   "scene": "party",
+   "who": "TYLER",
+   "text": "I did. She died.",
+   "hit": true
+  },
+  {
+   "id": "pay",
+   "scene": "phone",
+   "who": "NARRATOR",
+   "text": "His card, his car, this party. You pay for all of it. So you take out your phone."
+  },
+  {
+   "id": "stop",
+   "scene": "party",
+   "who": "NARRATOR",
+   "text": "The music stops. The lights go out. And a truck takes his car.",
+   "hit": true
+  },
+  {
+   "id": "who",
+   "scene": "party",
+   "who": "TYLER",
+   "text": "Hey! Who did that?!"
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Tell everyone who you really are? Or take one thing a day, until he says sorry? A or B?"
+  }
+ ]
+}

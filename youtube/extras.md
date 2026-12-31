@@ -68,6 +68,9 @@ and small tests (under ~1,000 people) count for nothing.
 
 | 12-31 | funeral1 (ghost) | the photo on the coffin is the same face, drawn the same way, as the person in the church door; the dead man's watch shows a message only one person can have sent | nobody needs the title explained | open (01-01) | open | seen once |
 | 12-31 | switch1 (ghost) | hair colour is the proof: red-haired waitress and red-haired bully, black-haired billionaires and you, before a word is said; an envelope handed over by a hand with an "S" cufflink | people check the picture again and write about it | open (01-01) | open | seen once |
+| (ready, not posted) | maid1 (ghost) | his own birthday cake, baked by you, comes back three times (carried, thrown, on the bill PAID BY YOU); an app with one switch for every part of his life | comments "turn it all off" | | | |
+| (ready, not posted) | neck1 (ghost) | the missing finger is there from frame 0, and he keeps his hands in his pockets in every scene; the boy covers his little sister's eyes, so nobody asks why she remembers nothing | people watch again to look at his hands | | | |
+| (ready, not posted) | debt1 (ghost) | the unknown brother has your curls and eyes before anybody says it; dad raises his glass on "To my kid!"; the lights of the whole villa really go out | comments about the brother | | | |
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |
 |---|---|---|
