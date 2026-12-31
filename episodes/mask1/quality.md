@@ -254,7 +254,7 @@ F10★ | yes | 61 pictures looked at large. The first round found 11 things the 
 G11★ | 8 | I'd tell: 'he eats next to a box with the boxer's face and only sees it at the end'. Weakest 45.6-47.2 s: the car, boat and ring are a list, not a scene
 Z07★ | fixed | 1 'He knows it's you and bets again?' fixed: new vote. 2 'Same glasses, same plaster, is he blind?' true and now the joke: the box at 7, 13 and 44 s. 3 'His arms are a knot at the end' fixed, 48 s. 4 'The envelope floats' fixed, 14 s. 5 'He wins a car, a boat, a ring, whose?' the words above say NEXT WEEK HE BETS, 45.7 s
 
-LOOKED AT [eb64c160c44ca131f54c8cf7238660e8]
+LOOKED AT [db5d4be3eb37713c3723334cd9e9b754]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | Break him! I | you, mask, glasses, mouth open, orange glove at your chest; Rick screams behind the rope, key with HERS beside him; title gold | ok
 LOOK 1.0 | I bet my wife's house | you bend from the hit, eyes shut, plaster on cheek; Rick shouts; orange glove goes back | ok
@@ -270,7 +270,7 @@ LOOK 10.0 | And nobody has ever beaten | you alone in the middle, fists up, smal
 LOOK 11.0 | ever beaten you. | violet stripes, the page change | ok
 LOOK 12.0 | Another envelope! Who keeps | Mom laughs, blue envelope with money in front of her; you look at us; box between you | ok
 LOOK 13.0 | keeps helping us? | Mom smiles and looks up, you lean away with a small smile; box face free, words under it | ok
-LOOK 14.0 | You do. Every | night, you hold the blue envelope by its corner, worried, open mailbox beside you | ok
+LOOK 14.0 | You do. Every | night, you hold the blue envelope by its corner, worried, YOU DO higher, forehead free | ok
 LOOK 15.0 | do. Every Friday. With your | your arm reaches into the mailbox, hand on it, sad eyes free of the drips | ok
 LOOK 16.0 | With your prize money. | you in the ring, fan of money in one glove, other arm up, laugh | ok
 LOOK 17.0 | I'll take that | Rick grins in his beard next to Mom, her smile is free, envelope at her chest, his arm comes round | ok
@@ -283,15 +283,15 @@ LOOK 23.0 | The whole house! Against Midnight! | Rick very close, furious, teeth
 LOOK 24.0 | house! Against Midnight! | Rick points at the key, bookie smiles sideways, THE HOUSE | ok
 LOOK 25.0 | take every bet yourself. So | bet slip: 1 house, by Rick, against Midnight, blue moon stamp in the circle | ok
 LOOK 26.0 | So if you win, that | day, house, you masked with the key HERS, Rick small and crying with a suitcase | ok
-LOOK 27.0 | that house is yours. | same, sign YOURS, the tag on the key now says YOURS | ok
+LOOK 27.0 | that house is yours. | same, sign YOURS, key tag YOURS, caption whole until the end of the word | ok
 LOOK 28.0 | Your stepdad bet the | Nana on a box points at you, mouth open; you look down, worried, mouth shut | ok
 LOOK 29.0 | bet the house, kid. Hit | Nana with teeth, label whole; you listen, mouth shut | ok
 LOOK 30.0 | kid. Hit something! | water in your face, you jump, Nana holds both fists forward | ok
 LOOK 31.0 | 1 punch, and it's | you wind up with a glowing glove; the redhead is afraid; 1 PUNCH | ok
 LOOK 32.0 | and it's over. But Rick | closer: his eyes wide, your mouth open, glove behind you glows | ok
 LOOK 33.0 | But Rick grabs your foot. | Rick's bare arm with a gold watch, hand with ring round your ankle, black boot, rope above | ok
-LOOK 34.0 | (no voice) | you stumble, eyes wide, your glove passes Rick for a moment, he laughs behind the rope; redhead angry with fists up | ok
-LOOK 35.0 | (no voice) | you lie on the floor, eyes open and sad; referee shouts, 7! | ok
+LOOK 34.0 | (no voice) | you stumble, eyes wide; Rick laughs at the far left edge, your glove passes him; redhead winds up, his glove ends at your head | ok
+LOOK 35.0 | (no voice) | you lie on the floor, eyes open and sad; referee shouts, one big 7!, no small caption | ok
 LOOK 36.0 | 7! 8! | referee bends and points, 8!; you lie, eyes open | ok
 LOOK 37.0 | Stay down, weakling! | Rick laughs over the rope and points down; you lie at the lower edge | ok
 LOOK 37.5 | Stay down, weakling! | Rick smug, mouth half open, still pointing down | ok
@@ -317,4 +317,4 @@ LOOK 47.0 | he bets everything? A or | car, boat and ring all on screen, nothing
 LOOK 47.5 | everything? A or B? | you fists up, look at us; Rick behind you, hands on his cheeks, eyes free | ok
 LOOK 48.0 | A or B? | you look at us with fists up, thick arms, Rick behind you with hands on his cheeks, a bit closer | ok
 LOOK 48.5 | (no voice) | same, last picture, two clear people, nothing covered | ok
-VERDICT: PASS 2026-12-31 19:15 UTC [eb64c160c44ca131f54c8cf7238660e8]
+VERDICT: PASS 2026-12-31 19:23 UTC [db5d4be3eb37713c3723334cd9e9b754]

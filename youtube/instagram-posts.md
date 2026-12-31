@@ -27,3 +27,4 @@ Stats: `curl -s "https://graph.facebook.com/v23.0/<media id>/insights?metric=vie
 | 2026-12-19 | fake1 | 18105433445093720 | https://www.instagram.com/reel/DhJCC7sBn1C/ |
 | 2026-12-20 | dollar | 18016218005771713 | https://www.instagram.com/reel/DhLm34-B4Ee/ |
 | 2026-12-29 | auction | 18122555051599332 | https://www.instagram.com/reel/Dhi2OFlBehy/ |
+| 2026-12-31 | mask1 | 17982135012188474 | https://www.instagram.com/reel/Dhn-R_yBDeR/ |
