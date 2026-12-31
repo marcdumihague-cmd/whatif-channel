@@ -844,3 +844,6 @@ This is a diary: an older line can be out of date. The newest line wins, and wha
   - Likes stay low (2.4%, fire1 3.1%) while everything else is higher: people watch and follow, few press like.
 - 2026-12-31 (misterwhatif): don't call a reel "slowing down" from one slow hour. dog2 got +183 views in hour 5 and then +691 in the next 85 minutes.
 - 2026-12-31 (misterwhatif, user, every chat): comment replies were too long and too clever: at most 4 words + 1 emoji; a plain vote gets an emoji or 1-2 words (`youtube/comment-replies.md`).
+- 2026-12-31 (misterwhatif, paint1, first round with `quality-check.py look`): big pictures (1 a second, 460 px wide) found 5 things the small grids had hidden in a film that already had a PASS: nobody could know whose basement it was, a phone + arm + painting tangled together, a spiky thumb, hands cut off by the frame, shelves that stayed full while the voice said "empty".
+  - **A weakness we write down ourselves has to be fixed, not graded.** The list said "weakest: that the basement is HIS rests on a label", with a 9 next to it.
+  - **Show what each option DOES in the vote:** A = his face when he finds out, B = the paintings disappearing. Not only the object.

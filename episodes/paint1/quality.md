@@ -4,7 +4,7 @@ Answer: yes / fixed / n/a / no (G: 1-10) | proof. Rules: youtube/quality-check.m
 
 ## Stage 1
 <!-- Say the story in 3 sentences. Is it a story (someone wants something, someone stands in the way, it gets worse), not a gag or a statistic? (U; 30-seco -->
-I01★ | yes | The landlord's son wipes his boots on your grandma's ugly painting. Only you know it is worth $30,000,000. Then she whispers that she painted it, and 12 more are in his basement.
+I01★ | yes | The landlord's son wipes his boots on your grandma's ugly painting. Only you know it is worth $30,000,000. Then she whispers that she painted it, and that his dad took 12 more.
 <!-- Would a stranger who never saw the account care within 5 seconds? What exactly makes them care? (N: own1 needs no backstory, 638K; Ghost Parts 6-11 ne -->
 I02★ | yes | A muddy boot on a silly painted cat under "$30,000,000 DOORMAT" in frame 0; "your dead husband's painting" says why it hurts. No name needed.
 <!-- Which two are in the premise: a person close to you, money, love, views, survival, public humiliation? (U) -->
@@ -24,7 +24,7 @@ I09 | yes | Written before drawing: 6 parts in packaging.md, to the last one whe
 <!-- What are we testing with this video, and which number should move? One named thing. If the last video failed: what is different this time? -->
 I10 | yes | Tests the opening: cruelty to a person + an odd picture in frame 0, against the old rent-dispute opening. Should move the skip rate (29%+ mostly failed, under 25% all did 10,800+).
 <!-- Logic: list the 3 smartest objections a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two v -->
-I11★ | yes | "Why not tell him?" is option A. "Why not grab it?" he holds it over the fire. "Why in his basement?" the house is his dad's (THE LANDLORD'S SON, 7.9 s). Open on purpose: why she hid it for 50 years, Part 2-3.
+I11★ | yes | "Why not tell him?" is option A. "Why not grab it?" he holds it over the fire. "Why in his basement?" his dad took them for the rent, said at 36 s and labelled. Open on purpose: why she hid it for 50 years, Part 2-3.
 I12★ | yes | He holds the secret (30M, from 4.2 s) and from 30.2 s all the power: his grandma IS the painter, 12 more = $360,000,000. At 42.5 s he smiles while it burns.
 
 ## Stage 2
@@ -71,9 +71,9 @@ S20 | yes | No hard word; "doormat" is explained by the boot in the same second.
 <!-- Each character sounds different: cover the names, can you still tell who speaks? -->
 S21 | yes | Cole mocks and orders, Gran is calm and sly, Nora snaps. Recognisable without names.
 <!-- Numbers are digits in `text` and spelled out in `say` where the ear must catch them. No line ends on a weak short word. -->
-S22 | yes | 2, 5, 9,000, 12, 30 million are digits; lines end on "grandma", "dollars", "burns", "painted it", "basement".
+S22 | yes | 2, 5, 9,000, 12, 30 million are digits; lines end on "grandma", "dollars", "burns", "painted it", "rent".
 <!-- 45-60 seconds for a reel, 15-20 lines (series parts from ~40 s are fine when nothing is missing). Longer only if every second earns it. (U) -->
-S23 | yes | 43.3 s and 13 lines, 2.8 s shorter than before; nothing missing, no padding.
+S23 | yes | 44.4 s and 13 lines; one second longer than before because Gran now says why his dad has the other 12.
 <!-- Never "That's real"; real facts name their study, and every fact has a source. No gag more than 2-3 times. (U) -->
 S24 | yes | No fact is claimed; the mud and the price tag aren't repeated as jokes.
 <!-- Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. n/a only -->
@@ -85,11 +85,14 @@ S27★ | yes | A gives the secret away, B keeps it: not both. "Neither" isn't th
 <!-- For each option: the next 2-3 parts in one line each. Neither ends the story early. (U) -->
 S28★ | yes | A: he pulls it out of the fire, "it's on my dad's land, so it's mine", she has to prove she is the painter. B: midnight in his basement, 11 go out, he is on the stairs with the last one.
 <!-- The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U) -->
-S29 | yes | 38.0-42.8 s, 13 words (was 5.5 s and 18): shown while said: phone in his face for A, the 12 paintings for B.
+S29 | yes | 39.1-43.9 s, 13 words, each option shown while said: his face when he sees the phone for A, the shelves emptying for B.
 <!-- The title's and hook card's promise is paid off. In which second? -->
 S31 | yes | "$30,000,000 DOORMAT" pays off at 0.0 s (boot) and 4.2 s (price).
 <!-- Put it next to the best video of this account (Ghost: kidney1, 454K; own1, 638K). First line, stakes by second 5, villain, twist, choice: on which poi -->
 S32★ | yes | Against kidney1 (457K): a cruel man and a gift nobody knows about; ours now also hurts a person in line 1 and gives you a secret. Weaker: no life at stake.
+S33★ | yes | 1: he throws it in and laughs, end (you feel: rage, but no choice). 2: Gran just winks and says nothing more (curious, but no power). 3, chosen: her 12 others hang in HIS dad's basement (you feel: 'I've got him'), then the painting catches fire at 43.3 s while you smile. Beats the others because you want to push a button.
+S34★ | yes | Decided by Gran (0-2 s), the cat painting (0 s), his being the landlord's son (8 s) and 'painter: never found' (6 s). New is only where the other 12 are, and that is the twist itself, said and labelled at 36-38 s.
+S35★ | n/a | Part 1 of a new series.
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
@@ -131,9 +134,9 @@ P07★ | yes | Pink-yellow house is blurred and paler than the people. In the op
 <!-- People and roles are clear: "YOU" is labelled early, similar-looking people are impossible to mix up, extras don't resemble the main cast. -->
 P08 | yes | THE LANDLORD'S SON 7.9 s, YOU 11.7 s, NORA, YOUR CRUSH 17.2 s, GRANDMA, 1974 at 30.3 s. YOU comes late; before that your hand holds the phone.
 <!-- A new place opens with something that defines it. At least 3 places, a new one every 6-10 seconds. -->
-P09 | yes | Yard, phone in your hand (5.3 s), old photo (18.5 s), your room at night (23.2 s), 1974 (30.2 s), his basement (35.9 s).
+P09 | yes | Yard, phone in your hand (6 s), old photo (18 s), your room at night (24 s), 1974 (31 s), his dad's basement (36.4 s).
 <!-- Every line has its picture: what the voice says is SHOWN happening, at that word, not told over a standing person. (U) -->
-P10 | yes | Mud on "doormat", price on "30 million", photo in the flames on "burns", brush on "painted", paintings appear on "basement", phone up on "Show him".
+P10 | yes | Mud on "doormat", price on "30 million", flames on "burns", brush on "painted", paintings appear on "took them", phone up on "Show him", paintings vanish on "empty".
 <!-- Pointing hands, looks and props point at the thing the line is about. -->
 P11 | yes | His hand holds the painting, Noah's the $5 and the phone, young Grandma's the brush on the canvas, Gran's hand on Noah on "pulls you close".
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
@@ -165,7 +168,7 @@ P24 | yes | Gran's tears 1.6 s, Noah's fear 15 s, Noah's shock 31.5 s after "I p
 <!-- The best shot of the video: which second? Is it on the most important line? If not, move it. -->
 P25 | yes | 30.2-31.3 s: the same cat on her easel, and it is on "I painted it", the most important line; second one: the cellar at 36 s.
 <!-- The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice. -->
-P26 | yes | 38.0-43.3 s: both faces, "what he is burning" / "empty his basement", each option seen while it is said.
+P26 | yes | 39.1-44.4 s: each option seen while it is said, both cards readable.
 <!-- Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots -->
 P27 | yes | New cameras (opening wide, 1974, cellar) checked at start and end of the move: heads whole.
 <!-- A big word that leaves the screen: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until= -->
@@ -174,6 +177,8 @@ P28 | fixed | The falling title drifted over Cole's face at 2.7 s; it now goes w
 P29 | yes | The photo that burns at 10.5 s shows two plain heads, too small for faces on purpose; the cat is the same drawing everywhere.
 <!-- When the voice says somebody fell, ran, broke or hit something: is the PERSON in the picture doing it, not only the thing afterwards? (N: forgot1 show -->
 P30 | yes | The mud stripes appear under the boot at 0.2-1.4 s, from no mud to four stripes.
+P31★ | fixed | Hand on her chest at 28 s (middle of the chest), glasses on his nose, tears under the eyes, badge C on the left of his jacket, bill in the hand. Fixed: the thumb on the phone was a spike (6 s), Gran's hands were cut off (35 s).
+P32★ | yes | 44.4 s opened alone: the burning cat with scared eyes in the middle, price above, you smile left, Cole laughs right, nobody hidden, yard behind.
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
@@ -189,11 +194,12 @@ F05★ | yes | Retold without sound: a bully ruins and burns a grandma's paintin
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
 F06 | yes | Shots 1-2.5 s. Longest: vote 5.3 s with four pictures inside it.
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
-F07 | yes | Last word at 42.8 s, end 43.3 s, everything moves; it can run into the boot.
+F07 | yes | Last word at 43.9 s, end 44.4 s, everything moves; it can run into the boot.
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Never posted anywhere; replaces the 06:20 file on `media`: new opening, new ending, 6 new lines.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | Newest file (14:05 UTC): the file before it (same but for the title's end) looked at whole, 86 frames, first 3 s at 4 a second, all lines transcribed; then the re-rendered first quarter again. Nothing left to fix.
+F09 | yes | Newest file (18:50 UTC render): 56 large pictures; the first 36 s come from unchanged scenes and were looked at large in the render just before and again at 1 a second in this one; the last 8.5 s at 4 a second. Lines transcribed from the render before (same voices).
+F10★ | fixed | 56 pictures looked at large, written down below. It found 5 things the small grids hid: whose basement, the tangled phone at 38 s, the thumb, the cut hands, shelves that stayed full on 'empty his basement'.
 
 ## Stage 6
 <!-- Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist. -->
@@ -218,7 +224,7 @@ G03★ | 9 | Weakest at 13.6 s, where he laughs like any bully.
 <!-- Feeling: something touches me -->
 G04★ | 9 | Weakest at 19.5 s: Grandma stays quiet while Nora fights for her.
 <!-- Easy to follow, also without sound -->
-G05★ | 9 | "I painted it" is one picture. Weakest: that the basement is HIS rests on the label at 7.9 s and "his basement" in the vote.
+G05★ | 9 | "I painted it" is one picture; whose basement it is, is now said and labelled. Weakest: that she is the painter AND the other 12 come within 8 seconds.
 <!-- Drawing: faces, bodies, light, colours -->
 G06★ | 9 | Six places. Weakest: 7.9-18 s is one yard.
 <!-- Movement and rhythm: never boring -->
@@ -229,6 +235,7 @@ G08★ | 8 | Silence before the twist. Weakest: nobody human here has heard it.
 G09★ | 9 | Weakest: most will want A at once; B needs the $360,000,000 to pull.
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 9 | Weakest: Cole as bully in a college jacket is known from fire1 and mop1.
+G11★ | 9 | The last 10 seconds alone: 12 paintings worth $360,000,000 in his dad's cellar, then his face when he finds out. Weakest: 40.5-41 s is the same picture as 33 s.
 <!-- The 3 weakest moments with their seconds, and what was done about each one. -->
 Z01★ | fixed | 1) the opening was a rent dispute: now the boot. 2) the twist left you weak and needed explaining: now "I painted it". 3) the vote was 5.5 s of reading out: now 4.8 s and each option is seen.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
@@ -240,63 +247,64 @@ Z05★ | yes | The list let a weak opening pass with "yes": a dispute over rent 
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | Ghost held it back on 12-31 for its first 3 seconds; asked again with the hand-over of this file.
 Z06★ | fixed | Looked again until nothing better came up (5 rounds today). Made: 5 openings written, the boot picked; 0 s the whole cat visible before the mud; "painter: never found" planted; 30 s young Grandma paints the cat that sits for her; 36 s 12 paintings with the price running to $360,000,000; 38 s the phone in his face; he smiles while it burns. Kept: old photo, jar, the painted cat noticing the fire.
+Z07★ | fixed | 1 'Whose basement?!' fixed: 'His dad took them for the rent' + label. 2 'Bro just grab it' not true: he holds it over the fire, and grabbing it tells him (7 s, 16 s). 3 'Ending: so the grandma was rich all along and lives like this?' open on purpose: painter never found, Part 2 tells why. 4 'His thumb is a carrot' fixed at 6 s. 5 'A 5-year-old painted that' true and meant as the joke: the cat really looks like that, 31 s.
 
-LOOKED AT [64b9c0d5a45cf6a494aeb2d1ad6736f1]
+LOOKED AT [55ded2dc8a338852c7986d33c3118d79]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
-LOOK 0.0 | Your dead husband's painting? Nice doorm |  | 
-LOOK 1.0 | Your dead husband's painting? Nice doorm |  | 
-LOOK 2.0 | Your dead husband's painting? Nice doorm |  | 
-LOOK 3.0 | That painting is worth 30 million dollar |  | 
-LOOK 4.0 | That painting is worth 30 million dollar |  | 
-LOOK 5.0 | That painting is worth 30 million dollar |  | 
-LOOK 6.0 | You just found out. He has no idea. |  | 
-LOOK 7.0 | You just found out. He has no idea. |  | 
-LOOK 8.0 | You're 2 days late with the rent. So it  |  | 
-LOOK 9.0 | You're 2 days late with the rent. So it  |  | 
-LOOK 10.0 | You're 2 days late with the rent. So it  |  | 
-LOOK 11.0 | You're 2 days late with the rent. So it  |  | 
-LOOK 12.0 | Wait! I'll buy it. 5 dollars. |  | 
-LOOK 13.0 | Wait! I'll buy it. 5 dollars. |  | 
-LOOK 14.0 | For this trash? Why do you want it so ba |  | 
-LOOK 15.0 | For this trash? Why do you want it so ba |  | 
-LOOK 16.0 | For this trash? Why do you want it so ba |  | 
-LOOK 17.0 | For this trash? Why do you want it so ba |  | 
-LOOK 18.0 | Because it's all she has left of him! Gi |  | 
-LOOK 19.0 | Because it's all she has left of him! Gi |  | 
-LOOK 20.0 | Because it's all she has left of him! Gi |  | 
-LOOK 21.0 | Then it's 9,000 dollars. Or it burns. |  | 
-LOOK 22.0 | Then it's 9,000 dollars. Or it burns. |  | 
-LOOK 23.0 | Then it's 9,000 dollars. Or it burns. |  | 
-LOOK 24.0 | That's everything you saved for college. |  | 
-LOOK 25.0 | That's everything you saved for college. |  | 
-LOOK 26.0 | That's everything you saved for college. |  | 
-LOOK 27.0 | That's everything you saved for college. |  | 
-LOOK 28.0 | Let it burn, sweetheart. I painted it. |  | 
-LOOK 29.0 | Let it burn, sweetheart. I painted it. |  | 
-LOOK 30.0 | Let it burn, sweetheart. I painted it. |  | 
-LOOK 31.0 | Let it burn, sweetheart. I painted it. |  | 
-LOOK 32.0 | Grandma. You painted the 30 million doll |  | 
-LOOK 32.5 | Grandma. You painted the 30 million doll |  | 
-LOOK 33.0 | Grandma. You painted the 30 million doll |  | 
-LOOK 33.5 | Grandma. You painted the 30 million doll |  | 
-LOOK 34.0 | Grandma. You painted the 30 million doll |  | 
-LOOK 34.5 | Grandma. You painted the 30 million doll |  | 
-LOOK 35.0 | And 12 more. His dad took them for the r |  | 
-LOOK 35.5 | And 12 more. His dad took them for the r |  | 
-LOOK 36.0 | And 12 more. His dad took them for the r |  | 
-LOOK 36.5 | And 12 more. His dad took them for the r |  | 
-LOOK 37.0 | And 12 more. His dad took them for the r |  | 
-LOOK 37.5 | And 12 more. His dad took them for the r |  | 
-LOOK 38.0 | And 12 more. His dad took them for the r |  | 
-LOOK 38.5 | And 12 more. His dad took them for the r |  | 
-LOOK 39.0 | (no voice) |  | 
-LOOK 39.5 | Show him? Or say nothing, and empty his  |  | 
-LOOK 40.0 | Show him? Or say nothing, and empty his  |  | 
-LOOK 40.5 | Show him? Or say nothing, and empty his  |  | 
-LOOK 41.0 | Show him? Or say nothing, and empty his  |  | 
-LOOK 41.5 | Show him? Or say nothing, and empty his  |  | 
-LOOK 42.0 | Show him? Or say nothing, and empty his  |  | 
-LOOK 42.5 | Show him? Or say nothing, and empty his  |  | 
-LOOK 43.0 | Show him? Or say nothing, and empty his  |  | 
-LOOK 43.5 | Show him? Or say nothing, and empty his  |  | 
-VERDICT: NOT YET 2026-12-31 18:35 UTC, 10 open
+LOOK 0.0 | Your dead husband's painting? Nice doorm | A big brown boot on the right edge of the framed blue cat, no mud yet; yard, open door, boxes; title in green | ok
+LOOK 1.0 | Your dead husband's painting? Nice doorm | The boot in the middle of the painting, brown stripes behind it; the cat half covered | ok
+LOOK 2.0 | Your dead husband's painting? Nice doorm | Gran left, hands clasped, tears; Cole right, eyes shut, grinning, left hand points at her, one shoe on the painting on the ground | ok
+LOOK 3.0 | That painting is worth 30 million dollar | Cole holds the muddy painting by its top edge above a burning barrel, sly smile | ok
+LOOK 4.0 | That painting is worth 30 million dollar | Same, he looks at us, fist closed on the frame | ok
+LOOK 5.0 | That painting is worth 30 million dollar | Price tag $30,000,000 over the painting; purple cut comes in from the right | ok
+LOOK 6.0 | You just found out. He has no idea. | Your phone: MATCH FOUND, the clean cat, 1974, painter never found, $30,000,000; 4 round fingers left, a round thumb right | ok
+LOOK 7.0 | You just found out. He has no idea. | Cole fans the fire with the painting, smug, price tag above it | ok
+LOOK 8.0 | You're 2 days late with the rent. So it  | Cole close, angry, teeth; his name tag is still unrolling | ok
+LOOK 9.0 | You're 2 days late with the rent. So it  | Same, tag reads THE LANDLORD'S SON | ok
+LOOK 10.0 | You're 2 days late with the rent. So it  | Gran crying, looking at the painting over the flames; Cole grins, holds it | ok
+LOOK 11.0 | You're 2 days late with the rent. So it  | Same, Cole laughs, the painting tilts to the fire; cut comes in | ok
+LOOK 12.0 | Wait! I'll buy it. 5 dollars. | You, mouth open, hold a 5 bill out to Cole; he carries the painting low in his fist; tag YOU | ok
+LOOK 13.0 | Wait! I'll buy it. 5 dollars. | Same, big $5 above, you bite your teeth, Cole smiles | ok
+LOOK 14.0 | For this trash? Why do you want it so ba | Cole laughs with his eyes shut, you look down, arms hanging | ok
+LOOK 15.0 | For this trash? Why do you want it so ba | Cole leans in very close to you, both blink | ok
+LOOK 16.0 | For this trash? Why do you want it so ba | Cole's angry eyes on you, 2 drops of sweat on your forehead | ok
+LOOK 17.0 | For this trash? Why do you want it so ba | Nora between Gran and Cole, fists on her hips, shouting; Gran's eyes wide | ok
+LOOK 18.0 | Because it's all she has left of him! Gi | Old photo: young grandpa with the painting on his chest, young grandma beside him, the real blue cat in front; GRANDPA, 1974 | ok
+LOOK 19.0 | Because it's all she has left of him! Gi | Same photo, a little closer | ok
+LOOK 20.0 | Because it's all she has left of him! Gi | Nora, teeth showing, at Cole; Cole angry, painting in his fist | ok
+LOOK 21.0 | Then it's 9,000 dollars. Or it burns. | Cole close, one eyebrow up, laughing | ok
+LOOK 22.0 | Then it's 9,000 dollars. Or it burns. | $9,000 with a splash above his head; its drips touch his hair, not his face | ok
+LOOK 23.0 | Then it's 9,000 dollars. Or it burns. | Cole laughs, painting over higher flames | ok
+LOOK 24.0 | That's everything you saved for college. | You at night behind a table, angry look, the COLLEGE jar with a few bills, tag 3 SUMMERS OF WORK | ok
+LOOK 25.0 | That's everything you saved for college. | The jar is full, your hand above it | ok
+LOOK 26.0 | That's everything you saved for college. | Gran smiles, blushing, her arm across your chest, you look worried | ok
+LOOK 27.0 | That's everything you saved for college. | Gran's arm lies across your chest, her hand on your far shoulder, she smiles, you look worried | ok
+LOOK 28.0 | Let it burn, sweetheart. I painted it. | Gran alone, eyes shut, hand on her chest | ok
+LOOK 29.0 | Let it burn, sweetheart. I painted it. | Gran, mouth open, warm face, eyes shut | ok
+LOOK 30.0 | Let it burn, sweetheart. I painted it. | Gran's eyes open, half a smile | ok
+LOOK 31.0 | Let it burn, sweetheart. I painted it. | Young grandma with a brush at the easel, the blue cat sits on a red stool; GRANDMA, 1974 | ok
+LOOK 32.0 | Grandma. You painted the 30 million doll | You alone, mouth and eyes wide open | ok
+LOOK 32.5 | Grandma. You painted the 30 million doll | Your eyes and mouth still wide open, both arms hanging, house behind you | ok
+LOOK 33.0 | Grandma. You painted the 30 million doll | Cole smug, the painting over the fire, price tag on it | ok
+LOOK 33.5 | Grandma. You painted the 30 million doll | Cole's fist on the frame, price tag above it, painting tilts over the flames | ok
+LOOK 34.0 | Grandma. You painted the 30 million doll | Cole's eyes closed in a blink, smile stays, flames touch the frame | ok
+LOOK 34.5 | Grandma. You painted the 30 million doll | Cole's eyes open again, looking at the painting, price tag readable | ok
+LOOK 35.0 | And 12 more. His dad took them for the r | Gran shrugs, BOTH hands fully in the picture, half a smile | ok
+LOOK 35.5 | And 12 more. His dad took them for the r | Gran's mouth speaks, palms open to both sides, both hands whole | ok
+LOOK 36.0 | And 12 more. His dad took them for the r | Same, eyebrows down on 'His dad' | ok
+LOOK 36.5 | And 12 more. His dad took them for the r | Dark cellar, 4 empty shelves, red lamp, the tag starts | ok
+LOOK 37.0 | And 12 more. His dad took them for the r | 8 of the 12 paintings on the shelves, tag nearly written | ok
+LOOK 37.5 | And 12 more. His dad took them for the r | 12 paintings, tag HIS DAD'S BASEMENT | ok
+LOOK 38.0 | And 12 more. His dad took them for the r | Tag gone, price runs: $120,000,000 | ok
+LOOK 38.5 | And 12 more. His dad took them for the r | $360,000,000 above the 12 paintings | ok
+LOOK 39.0 | (no voice) | White flash of the cut, the phone slides in from the left, Cole behind it | ok
+LOOK 39.5 | Show him? Or say nothing, and empty his  | Your hand holds the phone up to Cole: match and price readable; his eyes and mouth wide open, arms down; card A | ok
+LOOK 40.0 | Show him? Or say nothing, and empty his  | Same, cards A and B both readable, his whole face free | ok
+LOOK 40.5 | Show him? Or say nothing, and empty his  | Cole laughs, painting over the fire with its price; you watch him, one eyebrow up | ok
+LOOK 41.0 | Show him? Or say nothing, and empty his  | Cole laughs with the painting over the fire, you stand still next to him and say nothing | ok
+LOOK 41.5 | Show him? Or say nothing, and empty his  | Cellar: the first painting shrinks away, 11 left | ok
+LOOK 42.0 | Show him? Or say nothing, and empty his  | 5 gone, a sixth shrinking, 6 on the shelves | ok
+LOOK 42.5 | Show him? Or say nothing, and empty his  | Three paintings left, one shrinking; follow button | ok
+LOOK 43.0 | Show him? Or say nothing, and empty his  | One painting left, bottom right; the rest of the shelves empty | ok
+LOOK 43.5 | Show him? Or say nothing, and empty his  | The corner of the painting is on fire, the painted cat looks scared, you smile with your eyes shut, Cole smug | ok
+VERDICT: PASS 2026-12-31 18:56 UTC [55ded2dc8a338852c7986d33c3118d79]

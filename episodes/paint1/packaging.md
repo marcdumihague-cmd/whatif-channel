@@ -5,7 +5,7 @@ Series Part 1. Not posted; on hold until Ghost gives it a slot. Caption: `captio
 - B = say nothing, empty his basement tonight 🤫
 
 **The story (rebuilt 2026-12-31 on the user's new series rules, CLAUDE.md "How a new series must be built"):** the landlord's son burns your grandma's things over 2 days of late rent. The ugly cat in his hand is worth
-$30,000,000 and the painter was never found. Grandma whispers: "I painted it. And 12 more. They're in the basement."
+$30,000,000 and the painter was never found. Grandma whispers: "I painted it." Then: "And 12 more. His dad took them for the rent."
 - **Power:** from second 3 the viewer knows more than the bully; from the twist on you can win at any moment ($360,000,000 against his 2 days of rent).
 - **Clear twist:** 3 words. The old one ("I painted a copy", "I don't remember which") needed explaining and left you weak.
 - **Both options are wanted** (kidney3 taught us people make up a third answer when both hurt): A = his face when he finds out, B = the big money first. A gives the secret away, B keeps it, so you can't do both.

@@ -38,7 +38,7 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | paint1 (misterwhatif) | 42 s: the painting catches fire and the painted cat notices | laugh, rewatch, comments | | | |
 | 12-31 | paint1 (misterwhatif) | 0 s: his muddy boot on the painted cat, title "$30,000,000 DOORMAT" | skip rate under 25% | | | |
 | 12-31 | paint1 (misterwhatif) | 30 s: young Grandma paints the cat that sits for her; 36 s: 12 paintings light up, the price runs to $360,000,000 | the twist understood at once, rewatch | | | |
-| 12-31 | paint1 (misterwhatif) | 38 s: each option is seen while it is said (phone in his face / his basement) | fewer people leave in the last 6 s | | | |
+| 12-31 | paint1 (misterwhatif) | 39 s: we see what each option DOES (his face when he finds out / the basement empties until 1 painting is left) | fewer people leave in the last 6 s | | | |
 | 12-31 | blind1 (ghost) | 0.8 s: the camera jumps onto your face, his finger in it | fewer people leave in the first 3 s | | | |
 | 12-31 | blind1 (ghost) | 10.3 s: your tears after "He's poor, babe. That's what they do." | feeling after an insult | | | |
 | 12-31 | blind1 (ghost) | 13.5 s: he waves his hand in front of the blind man; Walt doesn't move | a laugh in the slowest spot, and he looks great later | | | |
