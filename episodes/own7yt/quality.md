@@ -229,6 +229,15 @@ Z05 | yes | a card can say "sound from the mix list" while the list has nothing:
 Z04 | yes | made 12-23, checked 12-30, looked at with fresh eyes today: that found all of this
 Z06★ | yes | Round 1, made: palm banging on the glass with hand marks; your company with you in front; he pays the fake heir; Ella's face at "I'm your dad"; the check stops at the glass; his face at "far away from you"; he walks out of jail; somebody in the dark presses SEND; the ending shows both choices. Round 2 on the new file, made: "yesterday he called you a thief" as live TV. Round 3, whole file again: naming the shadow would spoil Part 8, more laughing inmates would only repeat. Round 4, made: the person in the dark is a real shadow without a face (was a dark face with bright eyes); the whole new file was looked at again. Nothing else found
 
+S33★ | yes | Compared on 12-31, after the film was already written (the question is newer than the script). 1) he is dragged past the laughing inmates and it ends there: satisfying, but nothing to come back for. 2) we see the traitor's face: answers the question the next part lives on. 3) chosen: the money that freed him came from your own account. Feeling at the last picture: "who?" (your angry face under A and B)
+S34★ | yes | Her dad and the 1,000,000 bail are there from 0 s and 20 s, your company from 9 s, the old insult is quoted at 25 s. The black figure at 46.5 s is new on purpose: she is the question of the next part and decides nothing here
+S35★ | yes | Not the last part: Part 8 closes the series, so this scene is due there. Here Ella and her dad do get their own moment, 28-31 s (check in her hand, "far away from you", his pale face)
+P31★ | yes | Star on the officer's chest at 32 s; check in your hands at your own chest 19-23 s and in Ella's hand 28-30 s; phone in your hand 38-45 s; no arm through the glass any more (it was, 5-28 s, until this round)
+P32★ | yes | 51 s: your face alone in the middle, brows down, dark bedroom, A and B above it, only "pick?" below. Nobody behind you, feeling fits "who?"
+F10★ | yes | All 8 big pages of the final file looked at; that is how your own arm sticking out of the far side of the glass was found, and it was redrawn and rendered again
+G11★ | 8 | Weakest: 44.5 s, a blink on an empty dark wall between the news card and the bank card. The jail door, the black figure at the window and "your own account" make you want Part 8
+Z07★ | fixed | "His arm goes through the glass lol" (5-28 s): fixed, arms and check stay on your side. "All the inmates are the same guy": fixed, three different men. "Why is the guard wearing a hoodie": fixed, blue uniform with a star. About the ending: "so he just gets out, what was the point": 28-37 s he loses Ella and the money first, and who freed him is the question. "It's obviously the woman with the ponytail": she is only a black shape, nobody in the series is named by it
+
 LOOKED AT [ec349563c241e33c9dbc970a657e21c9]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | Kid! Pay my | Her dad pale in orange with a sweat drop, hands coming at the glass; half of you behind it on the left, title above both | ok
@@ -295,4 +304,4 @@ LOOK 49.5 | her dad talk? Which one | Same, a bit closer, his smirk while the wo
 LOOK 50.0 | her dad talk? Which one | Same with the blue pill Follow for Part 8 next to his elbow | ok
 LOOK 50.5 | talk? Which one would you | You in the dark room, serious, looking at us, phone in hand, cards above, pill at your arm | ok
 LOOK 51.0 | would you pick? | Last picture: your determined face in the middle, A and B above, only 'pick?' under you | ok
-VERDICT: NOT YET 2026-12-31 19:29 UTC, 9 open
+VERDICT: PASS 2026-12-31 19:30 UTC [ec349563c241e33c9dbc970a657e21c9]
