@@ -49,7 +49,8 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **I06 ★** Is it really different from everything on this account and from what the other two chats are making? Compared with: waiting list, posts log, last 10 videos. (N: Instagram blocked heart2c as a copy, 5 views; the same template three times in 4 days fell from 27.8K to 4.1K)
 - **I07** Is it somewhere real, with a real problem (hospital, job, school, family), rather than a superpower? (N: a grounded money event beat a superpower on the same account)
 - **I08** What have similar videos done lately? Name 2 winners and the ONE thing borrowed from them. Never their characters, lines or look.
-- **I09 [reel]** Can this carry 6+ parts? Write one line for each of the next 3 parts.
+- **I09 ★ [reel]** Can this carry 6+ parts, or is it one great moment (mom at the drive-through: moment, no series)? Write one line for each of the next 3 parts. (U)
+- **I12 ★ [reel]** What POWER does the main character have (rich, strong, the proof in his hand), and in which second does the viewer know he can win at any moment? Only feeling sorry for him = rewrite. (U)
 - **I10** What are we testing with this video, and which number should move? One named thing. If the last video failed: what is different this time?
 - **I11 ★** Logic: list every smart objection a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two viewers asked why Ivy didn't give her own dad a kidney) Ask it about everyday tools too: his own phone, the police, a doctor, her parents (forgot1: "show her the photos on YOUR phone")
 
@@ -164,7 +165,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **K01 ★** Caption: the first line is a hook that works alone (~100 characters), true to the video, no spoiler of the twist.
 - **K02 ★** Exactly 3 hashtags, never #pov. Instagram/TikTok `#animation #crush #storytime`, YouTube `#shorts #animation #crush`. (U)
 - **K03 [reel]** Both options and "Follow for Part N" in the caption, and two separate option comments ready, 2-6 words each, a hot verb first.
-- **K04 [short] [long]** Title: under 60 characters, first person or the searched phrase, the stake in the first 40. Where does each choice come from (research, our own numbers)? (U)
+- **K04** Title: ONE short continuous sentence, no full stop in it or after it, understood in one glance, also as the title on the picture. (U) [short] [long]: under 60 characters, first person or the searched phrase, the stake in the first 40. Where does each choice come from (research, our own numbers)? (U)
 - **K05 ★ [long]** Thumbnail at phone size: a MOMENT, not a pose; 1-2 big faces with one clear feeling, the object with the secret, 0-4 words that aren't in the title. Compared next to 5 current winners. (U, N: a posed one got 1 click in 125)
 - **K06 [short] [long]** Description, tags and best time to post in Spain time, everything ready to copy. TikTok as one block. (U)
 - **K07** Right channel, right order: this account has all earlier parts, and the previous one is up. (U)
