@@ -32,6 +32,12 @@ He doesn't know two things: that it's you under the mask, and that Midnight take
 - A wins, a friendly villain: RICK in an apron puts pancakes in front of you, very softly: "More syrup... sir?" / NARRATOR: "Yesterday he called you a weakling."
 - B wins, a phone call you were not meant to hear: through the door, RICK counts money: "The guy in the mask? Easiest money of my life." / NARRATOR: "He has no idea that was you."
 
+**The puddle (user's yes, 2027-01-01): the next lockedin video shows its hero's secret with `Puddle` (`video/src/gk/light.tsx`), not with a narrator line.** Which video that is follows from mask1's 24 h numbers (01-01, 19:30 UTC).
+- Part 2, A wins: Mom mops the kitchen floor while Rick serves you. In the wet floor Midnight sits at the table in your chair. You see it, Rick sees it, Mom bends down with the mop... and the water breaks up before she looks.
+- Part 2, B wins: you stand outside in the rain with your bag, Rick laughs in the lit doorway. A drop falls in the puddle at your feet, and Midnight looks up at you. Rick never looks down.
+- mask1 stops: the puddle goes to the new Part 1, in its first 8 seconds, as the proof of the hero's power.
+- Check: the face is fully in the water, the secret is clear without sound, and nobody says what the puddle already shows.
+
 ## Openings: 5 really different versions (line 1 + picture at 0 s)
 1. **He screams at you across the ropes.** RICK: "Break him! I bet my wife's house on this!" He hangs over the ropes, purple with rage, waving a house key, big in front; you in the mask take a hit and look straight at him.
    NARRATOR: "That's your stepdad. And he has no idea it's you." *Known at 1 s: a man bet a house. 3 s: against you. 5 s: he doesn't know.*
