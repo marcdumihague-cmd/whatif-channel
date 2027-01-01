@@ -101,7 +101,7 @@ the audio (forced alignment) and adds `vis` (mouth shape per frame) and `amt` (h
 - **Poses:** stand, slump, handsPockets, fists, crossArms, handsOnHips, handOnChest, handsClasped, pointAt, phoneToEar, holdPhone,
   cheer, reachOut, hug, armAround, wipeTears, leanPush, typing, pressKey, shrug, thumbToSelf, holdHand, bed. A custom pose object works too.
 - **Stronger faces (user, 2026-12-30; use in every NEW film):** wrap the film in `<BigFaces.Provider value={true}>` (from `head.tsx`): twice the brow travel, squeezed eyes, bigger mouths, cartoon tears, and the feeling stays in the mouth during speech. Off by default so finished films keep their look. Sheet of all emotions, old next to new: `ENTRY=src/hq/test/faces.tsx`, comp `Faces`.
-- **Emotions:** neutral, happy, love, smug, angry, furious, sad, cry, shocked, scared, worried, determined, laugh, asleep. `shocked`, `furious` and `cry` keep the mouth OPEN in silence: on a listener 0.5 s at most, then `worried` / `sad` + `tears`; on a speaker start them when the line starts.
+- **Emotions:** neutral, happy, love, smug, angry, furious, sad, cry, shocked, scared, worried, determined, laugh, asleep. Since 2027-01-01 (user: the wide-open mouth is "very unnatural") every emotion keeps the mouth (nearly) closed in silence, with and without `BigFaces`: shock = big eyes, raised brows, small pressed mouth; fury = clenched teeth; laughing = a wide grin. Mouths only open to speak. Want more feeling? Add a pose, a step back, a hand, a closer camera; never turn `mo` up again.
 - **A parent:** `age: 0.95` (bags, crow's feet), greying hair and `bun: true` (hair tied low) on a `bare` DOCTOR; `age: 1` adds forehead lines and reads as a grandmother; 0.55 with long hair reads as a classmate (`video/src/mp/index.tsx`).
 - `face` / `turn` from -1 (left) to 1 (right). `outfit="gown"` puts anyone in a hospital gown. `run={1}` runs. Feet stand at `FLOOR` (1690);
   faces of a standing teen are near y 690-740.
@@ -250,7 +250,7 @@ lockedin's own kit and cast. Not proven on views yet.
 - One film = about 30 beats. All three were written in one sitting on an estimated timeline while the voices recorded, then checked at 12-20 stills.
 - Rendering 50 s takes about 2 minutes when nothing else runs.
 - Mistakes already made: a hand drawn without its forearm looks cut off; a paddle or sign beside a face covers it (hold it at x ±262); a
-  listener in `shock` has an open mouth and looks like the speaker (use `sad` or `worry` while somebody else talks); a car interior needs a seat and a dashboard or
+  listener in `shock` in an older film has an open mouth and looks like the speaker (use `sad` or `worry` while somebody else talks); a car interior needs a seat and a dashboard or
   it reads as a floating frame; people in a car must be clipped at the door; windows must be dark once the story says it's night.
 
 ## Commands
@@ -328,7 +328,7 @@ Agents only when the user asks for them.
 - **Lower panels of a comic page: the caption (y about 1500-1610) covered the mouth in 3 finished films** (2026-12-30). A lower panel of 520-560 high is too small for a face AND the caption: make it `y={1060} h={680}`
   (upper one `h={700}`) and raise the camera's `y` by about 100, so the chin ends above y 1440. The follow pill then sits on the seam (`top: -318`).
 
-- **`emo="cry"` on somebody who listens looks like talking with closed eyes** (open mouth, narrow eyes; found in jail1, kidney3 and blind1, 2026-12-30). Use `emo="worried" tears`: big wet eyes, closed mouth. `cry` only for sobbing.
+- **`emo="cry"` on somebody who listens looks like talking with closed eyes** (in films before 2027-01-01: open mouth, narrow eyes; found in jail1, kidney3 and blind1, 2026-12-30). Use `emo="worried" tears`: big wet eyes, closed mouth. `cry` only for sobbing.
 - `titleUntil` in `gk/page.tsx` now removes the opening title at once: set it to the exact cut, so no letters fall over a face.
 
 ## Cartoon light: one light idea per shot (`video/src/gk/light.tsx`, 2026-12-30)

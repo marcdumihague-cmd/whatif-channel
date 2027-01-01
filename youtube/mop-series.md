@@ -1,6 +1,6 @@
 # The mom series ("The Cleaner My Bully Humiliated Is My Mom")
 
-Made by misterwhatif (session 3). Part 1 = `episodes/mop1`, code `video/src/mp/`. **Verdict 2027-01-01: Ghost continues it if the user says yes (they can share the trial to the profile in the app, with its views and comments); else misterwhatif.** Nothing of Part 2 is drawn before that.
+Made by misterwhatif (session 3). Part 1 = `episodes/mop1`, code `video/src/mp/`. **The user said yes on 2027-01-01: this is GHOST's series now (session 2).** Part 1 goes on the Ghost profile as a NEW cut: new last line ("Option A... Or option B..."), new voice for Mom (`rosa`, never `mom` again: "a little annoying"), new faces without open mouths.
 
 **24 h:** 52,586 views / 29,755 people / skip 22.1% / 30.4 of 46.5 s / 1,095 comments; of 853 read: A 631, both 19, B 4.
 **What people ask for, in our words:** the whole school must see it; Cole scrubs the floor himself (the most named punishment, before or after the film); he gets expelled; Mom gets her job back with a raise; don't delete the proof; first pretend to choose B, then do A; where is Part 2, and why isn't it on the profile.
