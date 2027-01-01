@@ -85,7 +85,7 @@ S27★ | yes | A gives the secret away, B keeps it: not both. "Neither" isn't th
 <!-- For each option: the next 2-3 parts in one line each. Neither ends the story early. (U) -->
 S28★ | yes | A: he pulls it out of the fire, "it's on my dad's land, so it's mine", she has to prove she is the painter. B: midnight in his basement, 11 go out, he is on the stairs with the last one.
 <!-- The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U) -->
-S29 | yes | 39.1-43.9 s, 13 words, each option shown while said: his face when he sees the phone for A, the shelves emptying for B.
+S29 | yes | "Option A: show him. Or option B: say nothing, and empty his basement tonight?" Each letter with its option (user rule 01-01), 4.9 s, 14 words.
 <!-- The title's and hook card's promise is paid off. In which second? -->
 S31 | yes | "$30,000,000 DOORMAT" pays off at 0.0 s (price) and 2.1 s (boot).
 <!-- Put it next to the best video of this account (Ghost: kidney1, 454K; own1, 638K). First line, stakes by second 5, villain, twist, choice: on which poi -->
@@ -96,9 +96,9 @@ S35★ | n/a | Part 1 of a new series.
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
-V01★ | yes | hear.py on this mp4: all 13 lines right, the two new ones word for word ("with a rent" is its spelling). voice.py gave no WARNING. For a human ear: is "Oh, thank you, grandma" friendly enough?
+V01★ | yes | hear.py on this mp4: all 13 lines right, both letters heard ("Option A, show him. Or Option B, ..."). For a human ear: is "Oh, thank you, grandma" friendly enough?
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
-V02★ | yes | mix.py: first line -13.3 dB, the others up to -17.0 dB, 19.5 dB above music and effects; whole film -14.7 LUFS, peak -1.0 dB.
+V02★ | yes | mix.py: first line -13.3 dB, the others up to -17.0 dB, 19.9 dB above music and effects.
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
 V03★ | yes | "This" starts at 0.0 s in the timeline.
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
@@ -182,7 +182,7 @@ P32★ | yes | 44.4 s opened alone: the burning cat with scared eyes in the midd
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | yes | 01-01, this file: 57 large pictures, and 1.8-3.0 s at 10 a second.
+F01★ | yes | 01-01 13:05 UTC, this file: 57 pictures looked at; 0-39 s are the same as before, the ending is new.
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
 F02★ | yes | Purple wipes 5.4 and 11.4 s, ink 20.5 s, star burst 39 s: each under 0.4 s, nothing left after.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
@@ -194,11 +194,11 @@ F05★ | yes | Retold without sound: a bully ruins and burns a grandma's paintin
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
 F06 | yes | Shots 1-2.5 s. Longest: vote 5.3 s with four pictures inside it.
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
-F07 | yes | Last word at 44.1 s, end 44.7 s, everything moves; it can run into the phone.
+F07 | yes | Last word at 44.2 s, end 44.8 s, everything moves; it can run into the phone.
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
-F08★ | yes | Never posted anywhere; replaces the 12-31 file on `media`: new opening, 2 new lines.
+F08★ | yes | Never posted anywhere; replaces the 11:29 file: last line with the letters in front.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | This render (01-01, 11:25 UTC) looked at whole and transcribed.
+F09 | yes | This render (01-01, 13:01 UTC) looked at whole and transcribed.
 F10★ | yes | 57 pictures looked at large, written down below; nothing wrong found in this file.
 
 ## Stage 6
@@ -249,7 +249,7 @@ Z04 | yes | Ghost held it back on 12-31 for its first 3 seconds; asked again wit
 Z06★ | fixed | Seven kinds of openings tried on paper (packaging.md), 1 + 4 picked. Added: the shadow growing over the painting, the boot on the word "dollars", his open hand of thanks, your shocked face. Kept: old photo, jar, 1974, 12 paintings, the painted cat noticing the fire.
 Z07★ | fixed | 1 'Whose basement?!' fixed: 'His dad took them for the rent' + label. 2 'Bro just grab it' not true: he holds it over the fire, and grabbing it tells him (7 s, 16 s). 3 'Ending: so the grandma was rich all along and lives like this?' open on purpose: painter never found, Part 2 tells why. 4 'His thumb is a carrot' fixed at 6 s. 5 'A 5-year-old painted that' true and meant as the joke: the cat really looks like that, 31 s.
 
-LOOKED AT [100c25b4371f36ebfd333889faf3b161]
+LOOKED AT [8d1e3a4a7a9db816211deeef1545a2a6]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | This ugly cat is worth 30 million dollar | Phone in your hand: MATCH FOUND, clean cat, 1974, painter never found, $30,000,000; the same painting lies in the grass below; green title | ok
 LOOK 1.0 | This ugly cat is worth 30 million dollar | Same, a little closer, whole face of the painted cat free | ok
@@ -298,14 +298,14 @@ LOOK 37.5 | And 12 more. His dad took them for the r | 12 paintings on 4 shelves
 LOOK 38.0 | And 12 more. His dad took them for the r | Tag fades, all 12 cats readable, lamp swings | ok
 LOOK 38.5 | And 12 more. His dad took them for the r | $330,000,000 running above the shelves | ok
 LOOK 39.0 | And 12 more. His dad took them for the r | $360,000,000; the white star of the cut starts in the middle | ok
-LOOK 39.5 | Show him? Or say nothing, and empty his  | Phone held up to Cole, his eyes and mouth wide open, card A flips in | ok
-LOOK 40.0 | Show him? Or say nothing, and empty his  | Same with cards A and B, his whole face free below card B | ok
-LOOK 40.5 | Show him? Or say nothing, and empty his  | You stand with a raised eyebrow, Cole laughs, painting with price over the fire, both cards readable | ok
-LOOK 41.0 | Show him? Or say nothing, and empty his  | Same picture a little closer, you say nothing | ok
-LOOK 41.5 | Show him? Or say nothing, and empty his  | Cellar with all 12 paintings under the cards | ok
-LOOK 42.0 | Show him? Or say nothing, and empty his  | Top row gone, the last of it shrinking away, 9 left | ok
-LOOK 42.5 | Show him? Or say nothing, and empty his  | Five left, one shrinking; follow button under them | ok
-LOOK 43.0 | Show him? Or say nothing, and empty his  | One painting left, bottom right, shelves empty | ok
-LOOK 43.5 | Show him? Or say nothing, and empty his  | You smile with a sly look, Cole eyes shut and smug, follow button turns into a check | ok
-LOOK 44.0 | Show him? Or say nothing, and empty his  | The corner burns, the painted cat has huge scared eyes, you smile, Cole laughs, caption A or B? | ok
-VERDICT: PASS 2027-01-01 11:29 UTC [100c25b4371f36ebfd333889faf3b161]
+LOOK 39.5 | Option A: show him. Or option B: say not | Phone held up to Cole, mouth wide open, card A flips in, caption Option A | ok
+LOOK 40.0 | Option A: show him. Or option B: say not | Same, both cards in, caption show him | ok
+LOOK 40.5 | Option A: show him. Or option B: say not | Same, his whole face free under card B | ok
+LOOK 41.0 | Option A: show him. Or option B: say not | Same, caption Or option B | ok
+LOOK 41.5 | Option A: show him. Or option B: say not | You stand with a raised eyebrow, Cole laughs, painting with price over the fire | ok
+LOOK 42.0 | Option A: show him. Or option B: say not | Same yard picture a little closer, caption say nothing under the fire | ok
+LOOK 42.5 | Option A: show him. Or option B: say not | Cellar, 10 of 12 paintings left, first one shrinking; follow button over one of them | ok
+LOOK 43.0 | Option A: show him. Or option B: say not | 7 left, one shrinking, caption and empty his | ok
+LOOK 43.5 | Option A: show him. Or option B: say not | 3 left on the bottom shelf, button turns into a check | ok
+LOOK 44.0 | Option A: show him. Or option B: say not | The corner burns, the painted cat has huge scared eyes, you smile, Cole eyes shut and smug, whole button readable | ok
+VERDICT: PASS 2027-01-01 13:04 UTC [8d1e3a4a7a9db816211deeef1545a2a6]
