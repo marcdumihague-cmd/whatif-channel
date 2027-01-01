@@ -129,9 +129,14 @@ def measure(name, kind, f):
         if kind != "long" and gaps: look.append(f"silences over 1.2 s at {[round(g[0], 1) for g in gaps]}: on purpose?")
         info.append(f"{len(L)} lines, {words / end * 60:.0f} words a minute, first word at {first:.2f} s, last line {end - L[-1]['start']:.1f} s")
         text = " ".join(l["text"] for l in L)
+        sys.path.insert(0, str(ROOT / "tts"))
+        from letters import letters_ok
+        if not letters_ok(L[-1]["text"], ""):  # a vote: listen to the finished file
+            heard = run(str(ROOT / ".venv-qwen/bin/python"), str(ROOT / "scripts/hear.py"), str(f)).stdout.strip()
+            if not letters_ok(L[-1]["text"], heard): bad.append(f"the A or the B is not said at the end (V01): ...{heard[-90:]}")
         for b in (r"that's real", r"this morning", r"\bimagine if", r"real fact"):
             if re.search(b, text, re.I): bad.append(f"forbidden words: {b}")
-        if kind != "reel" and re.search(r"\bvot(e|ed|es)\b|comments? decide|A or B\?", text, re.I): bad.append("a YouTube cut talks about voting (S30)")
+        if kind != "reel" and re.search(r"\bvot(e|ed|es)\b|comments? decide|A or B\?|option A", text, re.I): bad.append("a YouTube cut talks about voting (S30)")
         # the same sentences in another episode? cuts of one series share some, a new story shares none
         mine = {l["text"] for l in L if len(l["text"].split()) > 4}
         for s in (ROOT / "episodes").glob("*/script.json"):

@@ -55,12 +55,13 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 - [ ] Ending: EVERY series part, Part 1 included, ends on two tempting, risky options (heart1, kidney1: 1,100+ comments; the user, 2026-12-27: "the two
       options at the end are very good, learn from them"); from Part 2 on "You voted ___" early. YouTube cuts: no vote words at all.
 - [ ] The two options rule each other out (misterwhatif 2026-12-28): if a viewer can answer "both", rewrite one (app1: "sue him and then build a better one" got 12 likes, the options 3 and 2).
+- [ ] **Each letter is said with its option (user, 2027-01-01):** "Option A: ... Or option B: ...?", never a lone "A or B?" at the end (the voice swallows the A: 4 of our 21 newest endings). Checked by `tts/letters.py`.
 - [ ] Vote options keep the series going (user 2026-12-05): neither option may end the story early; each one opens
       a new problem or raises the stakes; for each, write down the next 2-3 parts. Only the last 1-2 parts may end it.
 - [ ] The ending is SHORT (user 2026-12-05): the 2 options in a few words each, then "follow for Part N", then the video
       ends. ~5 s of voice, 20 words max. Details go on the on-screen vote boxes, not in the voice line. GHOST Part 2's
       12 s ending ("...in front of 5 million people. Mom too... Tonight.") was too long: that's where people click off.
-      Hint 2026-12-30 (kidney2 + kidney3a, 2 curves): the last 4 s lose 11-18 points, from the middle of the narrator's options line on. Options line 4 s at most, both cards on screen from its first word, stop right after "A or B?".
+      Hint 2026-12-30 (kidney2 + kidney3a, 2 curves): the last 4 s lose 11-18 points, from the middle of the narrator's options line on. Options line 4 s at most, both cards on screen from its first word, stop right after option B.
 - [ ] Series Part N stands alone: stake first, then a ~4-line catch-up over action (Part 2 v1 lost new viewers).
 - [ ] Length: Shorts 45-65 s; series parts 42-60 s (82M "Seed" parts are 42-49 s, kidney1 42.6 s; user, 2026-12-22: 45 to 60 seconds).
 - [ ] Never "That's real"; name the source. Numbers the ear must catch get a spelled-out `say`.

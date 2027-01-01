@@ -25,6 +25,8 @@ from faster_whisper import WhisperModel
 from huggingface_hub import snapshot_download
 from qwen_tts import Qwen3TTSModel
 
+from letters import letters_ok
+
 ROOT = Path(__file__).resolve().parent.parent
 SR = 24000
 GAP, SCENE_GAP, TAIL = 0.35, 0.7, 1.2  # seconds of silence: between lines, at a scene change, at the end
@@ -153,8 +155,9 @@ def voice(line: dict) -> np.ndarray:
     if "take" in line:
         audio, sr = sf.read(ROOT / line["take"], dtype="float32")
         return audio if sr == SR else librosa.resample(audio, orig_sr=sr, target_sr=SR)
-    best, best_score = None, -1.0
-    for attempt in range(3):
+    best, best_score, best_ok = None, -1.0, True
+    for attempt in range(8):  # 3 tries, up to 8 while a vote letter is missing
+        if attempt > 2 and best_ok: break
         torch.manual_seed(attempt)
         lang = line.get("lang", "English")
         wavs, sr = tts.generate_voice_clone(text=line.get("say", line["text"]), language=lang, voice_clone_prompt=prompts[voice_of(line["who"])],
@@ -164,12 +167,13 @@ def voice(line: dict) -> np.ndarray:
         if lang != "English":  # the Whisper check is English-only
             return audio
         got = heard(audio)
-        score = difflib.SequenceMatcher(None, words(line["text"]), words(got)).ratio()
-        if score > best_score:
-            best, best_score = audio, score
-        if score >= MATCH:
+        score, ok = difflib.SequenceMatcher(None, words(line["text"]), words(got)).ratio(), letters_ok(line["text"], got)
+        if best is None or (ok, score) > (best_ok, best_score):
+            best, best_score, best_ok = audio, score, ok
+        if ok and score >= MATCH:
             break
         print(f"  retry ({score:.2f}): {line['text']!r} was heard as {got.strip()!r}")
+    assert best_ok, f"the A or the B is never said in {line['text']!r}: word it differently"
     if best_score < MATCH:
         print(f"  WARNING kept best ({best_score:.2f}) for {line['text']!r}: listen to it")
     return best

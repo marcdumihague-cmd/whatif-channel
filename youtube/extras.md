@@ -72,7 +72,7 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | funeral1 (ghost) | the photo on the coffin is the same face, drawn the same way, as the person in the church door; the dead man's watch shows a message only one person can have sent | nobody needs the title explained | open (01-01) | open | seen once |
 | 12-31 | switch1 (ghost) | hair colour is the proof: red-haired waitress and red-haired bully, black-haired billionaires and you, before a word is said; an envelope handed over by a hand with an "S" cufflink | people check the picture again and write about it | open (01-01) | open | seen once |
 | (ready, not posted) | maid1 (ghost) | his own birthday cake, baked by you, comes back three times (carried, thrown, on the bill PAID BY YOU); an app with one switch for every part of his life | comments "turn it all off" | | | |
-| (ready, not posted) | neck1 (ghost) | the missing finger is there from frame 0, and he keeps his hands in his pockets in every scene; the boy covers his little sister's eyes, so nobody asks why she remembers nothing | people watch again to look at his hands | | | |
+| (ready, not posted) | neck1 (ghost), rebuilt 01-01 | the necklace is the only colour in the whole film; "count his fingers": the viewer counts 1-2-3-4 in the handshake, a second time after that night; he gives himself away with one friendly sentence ("She looks just like your mother", and every photo of her burned) | people solve it themselves and watch again | | | |
 | (ready, not posted) | debt1 (ghost) | the unknown brother has your curls and eyes before anybody says it; dad raises his glass on "To my kid!"; the lights of the whole villa really go out | comments about the brother | | | |
 ## On the shelf (good ideas that didn't fit their video; take one, then cross it out)
 | Idea | From | Would fit |
@@ -85,7 +85,7 @@ and small tests (under ~1,000 people) count for nothing.
 | the villain's insult fills the screen, then the camera pulls back without a cut: it is playing on a phone or a big screen, and people are watching | first-line study, 2027-01-01 | an opening, a public humiliation |
 | everything the villain took is grey, and each thing gets its colour back the moment you win it back | first-line study | a series about a house, a company, a family |
 | one person who doesn't know the secret sits there eating; bored face held for a second, then the eyes pop open and the food sinks | first-line study | the reveal |
-| the water, a window or a spoon mirrors who he really is (`Puddle`, built) | jeep study, 2027-01-01 | every hero with a secret |
+| the water, a window or a spoon mirrors who he really is (`Puddle`, built; reserved for the next lockedin video, user 2027-01-01) | jeep study, 2027-01-01 | every hero with a secret |
 | a character says out loud what the viewer is thinking ("Why don't you just tell her?!"), and the answer comes within 2 s | jeep study | every story with an obvious objection |
 | a bar of small pieces fills up with every step | jeep study | 7 days, 5 bids, 3 strikes |
 | the last step shows a place or a person nobody has seen yet, not just a bigger version | jeep study | the payoff |

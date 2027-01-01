@@ -1278,14 +1278,15 @@ elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidne
         quiets += [(E(I["girl"]) - 0.05, E(I["died"]) + 0.35), (at_("stop", 1), at_("stop", 4))]  # "I did. She died." and: the music stops
     elif name == "neck1":
         at_ = lambda k, n: L[I[k]]["at"][n]
-        place(sfx, es("chain/rattle"), 0.1, 0.12)
-        place(sfx, es("thunder/roll"), at_("lie", 5) - 0.1, 0.22); place(sfx, es("thunder/distant"), at_("bed", 8) - 0.2, 0.2)
-        for k in range(8): place(sfx, beat_, S(I["bed"]) + k * 0.55, 0.3)
-        for k in range(4): place(sfx, click(), at_("bed", 15) - 0.08 + k * 0.17, 0.3)  # 1 2 3 4
-        place(sfx, es("tick/metal"), at_("photo", 1), 0.12); place(sfx, swoosh(0.4), at_("photo", 1), 0.25)  # the necklace opens
-        for k in range(3): place(sfx, beat_, S(I["kid"]) - 0.2 + k * 0.6, 0.38)
-        place(sfx, thump(), at_("wait", 12) - 0.05, 0.45)  # the badges
-        quiets.append((E(I["photo"]), E(I["kid"]) + 0.2))
+        place(sfx, es("thunder/distant"), 0.9, 0.14); place(sfx, es("thunder/roll"), at_("hand", 3) - 0.1, 0.2)
+        for k in range(12): place(sfx, beat_, 0.5 + k * 0.62, 0.26)  # your heart, under the bed
+        place(sfx, es("chain/rattle"), at_("hand", 9), 0.16)
+        for k in range(4): place(sfx, click(), at_("hand", 15) + k * 0.19, 0.3)  # 1 2 3 4
+        place(sfx, es("crowd/cheer"), S(I["look"]) - 0.1, 0.05)
+        for k in range(4): place(sfx, thump(), at_("count", 1) + k * 0.19, 0.3)  # 1 2 3 4 again
+        for k in range(3): place(sfx, beat_, S(I["eyes"]) - 0.1 + k * 0.6, 0.38)
+        place(sfx, es("paper/ball"), at_("never", 2), 0.12)
+        quiets += [(at_("last", 4), S(I["hand"])), (E(I["count"]) + 0.3, S(I["never"]))]  # her eyes close; "just like your mother"
     elif name == "debt1":
         at_ = lambda k, n: L[I[k]]["at"][n]
         place(sfx, es("splash/small"), E(I["idiot"]) - 0.1, 0.12)
