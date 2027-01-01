@@ -134,8 +134,8 @@ channels get it. First read `youtube/lessons.md`, `youtube/playbook.md` and `res
 a new finding, a number that confirms or breaks an existing rule (then update that rule, don't add a duplicate).
 Nothing new? Log just the stats row.
 
-**Finished series:** GHOST ("My Crush Doesn't Know I'm Her Favorite YouTuber", 11 parts, `youtube/ghost-series.md`), the $100 series (`youtube/crush-series.md`) and the own series (8 parts). Running on Ghost: the
-kidney series ("I Secretly Gave My Crush's Dad My Kidney"). How to read votes: every A and B comment counts, one per person.
+**Finished series:** GHOST ("My Crush Doesn't Know I'm Her Favorite YouTuber", 11 parts, `youtube/ghost-series.md`), the $100 series (`youtube/crush-series.md`) the own series (8 parts) and
+the kidney series ("I Secretly Gave My Crush's Dad My Kidney", 4 parts, ended 2026-12-31). How to read votes: every A and B comment counts, one per person.
 **Vote options keep the series going (user rule, 2026-12-05):** every option at the end of a series part must lead to more parts. No option may let the story wrap up early (win the bet, expose the villain, confess and get the girl) before the planned end. Each choice opens a new problem, raises the stakes or brings in a new obstacle. Only the last 1-2 parts of a series may offer options that end it. Check both options before writing them: "if this wins, what are the next 2-3 parts?" If one has no answer, change it.
 
 Nothing is ever uploaded by Claude, with ONE exception (user OK, 2026-12-03): Claude may post Reels (Trial Reels once the account has enough followers;
@@ -314,6 +314,9 @@ instead (it is the channel's voice). It is a draft until the user approves it.
   reel does and to check our renders against it. Installed by `scripts/setup.sh` (pinned). Public repo: other creators'
   transcripts/frames stay in `~/.cache/eyes`, only our numbers go to `research/`. From moritzkremb/claude-eyes, added
   2026-12-17 at the user's request after a safety review.
+
+- `find-skills`: finds other skills ("is there a skill for...?"). From vercel-labs/skills, added 2026-12-31 at the user's request.
+  Read a found skill first and never install one without the user's yes (`third_party/README.md`).
 
 Sources, versions and licences: `third_party/README.md`.
 
