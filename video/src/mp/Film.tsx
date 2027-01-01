@@ -59,7 +59,7 @@ const Floors: React.FC<P> = ({ t, a, b }) => { const c = f("floors", 0.6), sw = 
   <Stage cam={cuts(t, b, [[a, C(540, 960, 1.05, -1), C(540, 920, 1.2, 0)], [c, C(560, 900, 1.25, 1), C(560, 880, 1.36, 0)]])}>
     <School t={t} banner={false}>{t < c ? <Actor who="DOCTOR" t={t} x={470} pose={{ lean: 10, hip: 10, sh: 4, head: 8, feet: [-110, 90], R: { x: 90 + sw * 50, y: 260, h: 40, s: "grip", z: 1 }, L: { x: 180 + sw * 50, y: 330, h: -40, s: "grip", z: 1 } }} emo="sad" face={0.3} turn={0.35} light={NIGHT} />
       : <><Actor who="NOAH" t={t} x={360} pose="holdPhone" emo="determined" face={0.2} turn={0.2} light={NIGHT} /><Actor who="DOCTOR" t={t} x={760} pose="handsClasped" emo="love" face={-0.3} turn={-0.35} light={NIGHT} /></>}
-      {t < c && <g transform={`translate(${730 + sw * 90} 1700) rotate(${-14 + sw * 5})`}><Mop sw={Math.cos((t - a) * 5)} /></g>}</School>
+      {t < c && <g transform={`translate(${732 + sw * 88} 1700) rotate(-14)`}><Mop sw={Math.cos((t - a) * 5)} len={790} /></g>}</School>
   </Stage>
   <FX.Grade mood="night" o={0.8} />
   <FX.TimeCard t={t} at={a + 0.05} until={a + 1.2} text="EVERY NIGHT" y={230} />
@@ -146,7 +146,7 @@ const Vote: React.FC<P> = ({ t, a, b }) => { const q = w("vote", 10) - 0.08, r =
       <Actor who="NORA" t={t} x={515} pose="holdPhone" emo={[[0, "determined"], [q, "angry"]]} face={0.1} turn={[[0, 0], [q, 0.4], [r, 0]]} {...LI} />
       <Actor who="NOAH" t={t} x={200} pose="fists" emo="determined" face={0.3} turn={[[0, 0.4], [r, 0.05]]} {...LI} />
       <Actor who="COLE" t={t} x={895} pose={[[0, "crossArms"], [q, { lean: 10, hip: 10, sh: 4, head: 8, feet: [-104, 90], R: { x: 110, y: 270, h: 40, s: "grip", z: 1 }, L: { x: 160, y: 340, h: -40, s: "grip", z: 1 } }]]} emo={[[0, "smug"], [w("vote", 6), "shocked"], [w("vote", 8), "scared"], [q + 0.1, "sad"]]} tears={t > q + 0.3} face={-0.3} turn={-0.35} {...LI} />
-      {t > q + 0.15 && <g transform={`translate(${1000 + Math.sin(t * 5) * 30} 1720) rotate(-8)`}><Mop sw={Math.cos(t * 5)} len={700} /></g>}
+      {t > q + 0.15 && <g transform={`translate(${690 + Math.sin(t * 5) * 30} 1720) rotate(${4 - Math.sin(t * 5) * 2.6})`}><Mop sw={Math.cos(t * 5)} len={800} /></g>}
     </Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />

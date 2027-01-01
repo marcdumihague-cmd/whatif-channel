@@ -238,4 +238,67 @@ Z05 | yes | S27 (hidden "both" through "first"), P27 and P28 came from this film
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
 Z04 | yes | Ghost looked at every half second on 2026-12-30 (previous version): story and option B good; Mom too young, splashes too big, open mouth at 18 s. All three changed.
 Z06★ | fixed | Looked again until nothing better came up (3 rounds). Made: 13.4 s silence before "Yeah. She's my mom."; 16 s Cole's laugh dies while the whole cafeteria films HIM; 18 s Mom's face when you kneel next to her; 20 s Nora smiles at them; 37.5 s the clip plays on a phone in Nora's hand with the cafeteria behind it, no black; 41.5 s Cole understands what is on it; 43 s option B shows him in Mom's uniform and gloves; real sounds. Not made: Mom in the last picture too (four people under two cards: nobody would be readable). Last look at the newest file: nothing left that makes it better.
-VERDICT: PASS 2026-12-31 06:16 UTC [946ac13f94f126b7451cc8d75258e591]
+
+LOOKED AT [90792921f4dab8382dd8e47c1bac7ef2]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | Pick it up, |  | 
+LOOK 1.0 | up, maid. With your hands! |  | 
+LOOK 2.0 | With your hands! |  | 
+LOOK 3.0 | That's your mom. And nobody |  | 
+LOOK 4.0 | at this school knows. |  | 
+LOOK 5.0 | She scrubs these |  | 
+LOOK 6.0 | scrubs these floors, so you |  | 
+LOOK 7.0 | can study here for free. |  | 
+LOOK 8.0 | She looks at |  | 
+LOOK 9.0 | at you, and shakes her |  | 
+LOOK 10.0 | shakes her head. Don't. |  | 
+LOOK 11.0 | What are you |  | 
+LOOK 12.0 | you staring at? You know |  | 
+LOOK 13.0 | You know her? |  | 
+LOOK 14.0 | (no voice) |  | 
+LOOK 15.0 | Yeah. She's my |  | 
+LOOK 16.0 | (no voice) |  | 
+LOOK 17.0 | You get down |  | 
+LOOK 18.0 | the floor next to her. |  | 
+LOOK 19.0 | her. And then your crush |  | 
+LOOK 20.0 | crush does too. |  | 
+LOOK 21.0 | Cute. Now ask |  | 
+LOOK 22.0 | Now ask your mom where |  | 
+LOOK 23.0 | my 5,000 dollar watch is. |  | 
+LOOK 24.0 | dollar watch is. |  | 
+LOOK 25.0 | It's in her cleaning cart. |  | 
+LOOK 26.0 | her cleaning cart. The whole |  | 
+LOOK 27.0 | whole cafeteria gasps. |  | 
+LOOK 28.0 | You're fired. And |  | 
+LOOK 29.0 | You're fired. And your |  | 
+LOOK 30.0 | is out of this school. |  | 
+LOOK 31.0 | I never touched |  | 
+LOOK 32.0 | I never touched it. I |  | 
+LOOK 33.0 | never touched it. I swear. |  | 
+LOOK 34.0 | Behind him, Cole |  | 
+LOOK 35.0 | Cole is smiling at you. |  | 
+LOOK 36.0 | Noah. I was |  | 
+LOOK 36.5 | Noah. I was |  | 
+LOOK 37.0 | Noah. I was |  | 
+LOOK 37.5 | Noah. I was |  | 
+LOOK 38.0 | Noah. I was filming the |  | 
+LOOK 38.5 | filming the whole time. Look |  | 
+LOOK 39.0 | the whole time. Look who |  | 
+LOOK 39.5 | the whole time. Look who |  | 
+LOOK 40.0 | time. Look who put it |  | 
+LOOK 40.5 | put it there. |  | 
+LOOK 41.0 | put it there. |  | 
+LOOK 41.5 | Option A: play |  | 
+LOOK 42.0 | Option A: play it on |  | 
+LOOK 42.5 | play it on the big |  | 
+LOOK 43.0 | big screen, right now. Or |  | 
+LOOK 43.5 | screen, right now. Or option |  | 
+LOOK 44.0 | screen, right now. Or option |  | 
+LOOK 44.5 | now. Or option B: delete |  | 
+LOOK 45.0 | option B: delete it, if |  | 
+LOOK 45.5 | B: delete it, if Cole |  | 
+LOOK 46.0 | it, if Cole scrubs these |  | 
+LOOK 46.5 | if Cole scrubs these floors |  | 
+LOOK 47.0 | these floors all year? |  | 
+LOOK 47.5 | floors all year? |  | 
+VERDICT: NOT YET 2027-01-01 23:32 UTC, 13 open
