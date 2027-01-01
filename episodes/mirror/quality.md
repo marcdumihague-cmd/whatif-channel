@@ -261,3 +261,92 @@ Z04 |  |
 Z06★ |  | 
 <!-- **The mean comments.** Watch the finished film as somebody who wants to make fun of it and write the 5 comments he would post, at least 2 about the en -->
 Z07★ |  | 
+
+LOOKED AT [8c99a41ff4f4849ca9bd90bac4327946]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | Your reflection just |  | 
+LOOK 5.0 | the door opens. |  | 
+LOOK 10.0 | You're not Tyler? |  | 
+LOOK 15.0 | (no voice) |  | 
+LOOK 20.0 | So you test it. With |  | 
+LOOK 25.0 | take 1 step to the |  | 
+LOOK 30.0 | you 10 seconds from now. |  | 
+LOOK 35.0 | A Salk Institute |  | 
+LOOK 40.0 | So everyone else lives in |  | 
+LOOK 45.0 | sister Poppy is 8. Since |  | 
+LOOK 50.0 | So he doesn't spill |  | 
+LOOK 55.0 | house is mine! |  | 
+LOOK 60.0 | his roulette table. |  | 
+LOOK 65.0 | That's my daddy's watch! |  | 
+LOOK 70.0 | dollars, by midnight. You have |  | 
+LOOK 75.0 | the seat next to him. |  | 
+LOOK 80.0 | You never understood them. |  | 
+LOOK 85.0 | Heads or tails, little man? |  | 
+LOOK 90.0 | 80 dollars. 160. 320. |  | 
+LOOK 95.0 | Oh yeah? Then I'll |  | 
+LOOK 100.0 | changed the future. Half your |  | 
+LOOK 105.0 | the future does. |  | 
+LOOK 110.0 | into Silas's casino. |  | 
+LOOK 115.0 | Only 1 of those is |  | 
+LOOK 120.0 | it pays 35 to 1. |  | 
+LOOK 125.0 | Everything on 17. |  | 
+LOOK 130.0 | 160 dollars just became 5,760. |  | 
+LOOK 135.0 | purpose. Nobody trusts a lucky |  | 
+LOOK 140.0 | 29! Are you kidding me? |  | 
+LOOK 145.0 | break just started. Buy me |  | 
+LOOK 150.0 | 10 seconds. 9. 8. |  | 
+LOOK 155.0 | you grinning like that? |  | 
+LOOK 160.0 | Lesson 1. You idiot. |  | 
+LOOK 165.0 | Your father always looked |  | 
+LOOK 170.0 | (no voice) |  | 
+LOOK 175.0 | beat the roulette at the |  | 
+LOOK 180.0 | This isn't London. |  | 
+LOOK 185.0 | You're 160,000 short. So, 1 |  | 
+LOOK 190.0 | Don't do it. Nobody ever |  | 
+LOOK 195.0 | phone. No spoon. For the |  | 
+LOOK 200.0 | (no voice) |  | 
+LOOK 205.0 | there it is. On his |  | 
+LOOK 210.0 | In the watch, the ball |  | 
+LOOK 215.0 | Into number 5. |  | 
+LOOK 220.0 | You don't smile. You don't |  | 
+LOOK 225.0 | Actually, put it |  | 
+LOOK 230.0 | And then, in front of |  | 
+LOOK 235.0 | No! That's impossible! |  | 
+LOOK 240.0 | 200 people. 200 |  | 
+LOOK 245.0 | 40,000 dollars at 35 to |  | 
+LOOK 250.0 | (no voice) |  | 
+LOOK 255.0 | Did we win? |  | 
+LOOK 260.0 | street is there. The house |  | 
+LOOK 265.0 | 9. 8. 7. |  | 
+LOOK 270.0 | police. And Poppy is in |  | 
+LOOK 275.0 | an empty mirror too. And |  | 
+LOOK 280.0 | 3. 2. 1. |  | 
+LOOK 285.0 | just weren't standing there anymore. |  | 
+LOOK 290.0 | I lost everything! |  | 
+LOOK 295.0 | table, your house, and 1 |  | 
+LOOK 300.0 | move your milk? |  | 
+LOOK 305.0 | Then she looks in |  | 
+LOOK 308.0 | Ew. Ava, don't! |  | 
+LOOK 308.5 | Ew. Ava, don't! |  | 
+LOOK 309.0 | Ew. Ava, don't! |  | 
+LOOK 309.5 | What? What do |  | 
+LOOK 310.0 | What? What do |  | 
+LOOK 310.5 | What? What do you |  | 
+LOOK 311.0 | do you see? |  | 
+LOOK 311.5 | 3. 2. 1. |  | 
+LOOK 312.0 | 3. 2. 1. |  | 
+LOOK 312.5 | 3. 2. 1. |  | 
+LOOK 313.0 | 3. 2. 1. |  | 
+LOOK 313.5 | I told you. |  | 
+LOOK 314.0 | I told you. Ew. |  | 
+LOOK 314.5 | I told you. Ew. |  | 
+LOOK 315.0 | told you. Ew. |  | 
+LOOK 315.5 | If your reflection |  | 
+LOOK 316.0 | If your reflection was |  | 
+LOOK 316.5 | your reflection was 10 seconds |  | 
+LOOK 317.0 | was 10 seconds ahead of |  | 
+LOOK 317.5 | 10 seconds ahead of you, |  | 
+LOOK 318.0 | ahead of you, what would |  | 
+LOOK 318.5 | of you, what would you |  | 
+LOOK 319.0 | you do first? |  | 
+LOOK 319.5 | you do first? |  | 
