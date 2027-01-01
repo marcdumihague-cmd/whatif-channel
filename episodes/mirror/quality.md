@@ -190,7 +190,7 @@ F07 | yes | ends 0.9 s after the last word while the glass is still falling
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | never posted anywhere: new script, new drawings, new music; only the drawing kit is shared
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | after the fixes the whole film was rendered again and looked at again from start to end
+F09 | yes | the film was rendered again and looked at from start to end; after the last change (watch at 279-285 s) the last 80 s were rendered and looked at again, the first 240 s are the same pictures as before
 <!-- The LOOK list is filled in from BIG pictures (`python3 scripts/quality-check.py look <name> <video.mp4>`: at most 8 pictures a page, 1 a second, 2 a s -->
 F10★ | yes | all rows below are filled from the big pictures of this exact file
 
@@ -248,9 +248,9 @@ G10★ | 9 | weakest: same drawing kit as own; story, places and format are new
 <!-- The last 10 seconds alone, as if you only saw those: would you tell somebody about this ending? (kidney4's ending got a 9 from us and "horrible" from  -->
 G11★ | 9 | weakest at 315 s, the question runs over the joke; the kiss and the milk still make you tell it
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ | yes | 97 s label too early, 155 s label at the edge, 170 s spoon, 220 s eyes, 149 s slurred word, 23 s soup over the eyes, 24 s sign cut: all but the 155 s one fixed
+Z01★ | yes | 280 s black countdown screen (now the cracked watch), 97 s label too early, 155 s label at the edge, 170 s spoon, 220 s eyes, 149 s slurred word, 23 s soup over the eyes, 24 s sign cut: all but the 155 s one fixed
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
-Z02★ | yes | the eyes at 220 s, the spoon at 170 s and the word at 149 s were only found with the big pictures and a second listen
+Z02★ | yes | the checker refused the black screen at 280 s, so the countdown now runs on the cracked watch; the eyes at 220 s, the spoon at 170 s and the word at 149 s were only found with the big pictures and a second listen
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
 Z03★ | yes | yes: I would watch it to the end myself; story, villain and ending are the strongest of our long films
 <!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
@@ -262,7 +262,7 @@ Z06★ | yes | asked 3 times: added the soup on the hair, the whole DINER sign, 
 <!-- **The mean comments.** Watch the finished film as somebody who wants to make fun of it and write the 5 comments he would post, at least 2 about the en -->
 Z07★ | yes | "she says don't blink and he blinks" fixed; "soup is a hat" fixed: on the hair; "why does the kid see it too?" it's the twist; "he still spilled the milk lol" that is the joke; "nobody checks the magnet?" 200 phones film him saying it
 
-LOOKED AT [e2e5e7c42fffc8abfb13039cb9d47119]
+LOOKED AT [9e787147e4ca2d7f3928ad2bbc1ad1a0]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | Your reflection just | You stand calm by the mirror; in it your scared reflection and a furious Ava at the door | ok
 LOOK 5.0 | the door opens. | Ava bursts through the EXIT door shouting, you lift your shoulders, eyes wide | ok
@@ -320,8 +320,8 @@ LOOK 260.0 | street is there. The house | your own watch: only Poppy stands on t
 LOOK 265.0 | 9. 8. 7. | empty street with clock 8 top left, purple car drives in from the right | ok
 LOOK 270.0 | police. And Poppy is in | you shocked at the kerb, Poppy cheers in the road, purple car at the right edge | ok
 LOOK 275.0 | an empty mirror too. And | car mirror at night: you smile on the right seat, the left seat is empty and named | ok
-LOOK 280.0 | 3. 2. 1. | black picture with a white 2 and a few dust specks, nothing else | ok
-LOOK 285.0 | just weren't standing there anymore. | the watch shows you and Poppy laughing next to each other, house gone out of view | ok
+LOOK 280.0 | 3. 2. 1. | Dad's watch with cracked glass shows a white 2, green sleeve, dark red behind it | ok
+LOOK 285.0 | just weren't standing there anymore. | the cracked watch shows you and Poppy laughing next to each other on the street | ok
 LOOK 290.0 | I lost everything! | Silas wipes his tears in front of the house, water drops from the hydrant behind | ok
 LOOK 295.0 | table, your house, and 1 | dinner: you, Poppy and Ava laugh around three plates, glass beside Poppy | ok
 LOOK 300.0 | move your milk? | you with wide eyes lean to Poppy, she looks up calmly, glass at the right | ok
@@ -350,4 +350,4 @@ LOOK 318.0 | ahead of you, what would | you look at Ava happily, full glass betw
 LOOK 318.5 | of you, what would you | you blink happily, Poppy squints, glass still upright in front of her | ok
 LOOK 319.0 | you do first? | last calm moment: you smile, Poppy waits with her thumb pointing at you | ok
 LOOK 319.5 | you do first? | the glass tips over, you with open mouth, Ava and Poppy laugh with closed eyes | ok
-VERDICT: NOT YET 2027-01-01 21:01 UTC, 1 open
+VERDICT: PASS 2027-01-01 21:12 UTC [9e787147e4ca2d7f3928ad2bbc1ad1a0]
