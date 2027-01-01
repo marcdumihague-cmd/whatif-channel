@@ -997,7 +997,7 @@ elif name == "texts1":  # cues mirror video/src/tx/Film.tsx; soft and low
     for k in range(6): place(sfx, beat_, S(I["last"]) + k * 0.7, 0.32)
     for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["last"]) - 0.1, E(I["last"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1", "paint1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr,qz}/Film.tsx; soft and low
+elif name in ("dog1", "scholar1", "scholar2", "scholar2yt", "fire1", "quiz1", "mop1", "paint1"):  # night work 2026-12-27; cues mirror video/src/{nd,gs,fr,qz}/Film.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -1042,6 +1042,13 @@ elif name in ("dog1", "scholar1", "fire1", "quiz1", "mop1", "paint1"):  # night 
         for q in (0.35, 0.85, 1.35, 1.85): place(sfx, es("paper/ball"), S(I["all"]) - 0.1 + q, 0.1)  # one more bill in the jar
         place(sfx, es("water/sizzle"), F("vote", 0.82) + 0.25, 0.2); place(sfx, whoosh(0.8), F("vote", 0.82) + 0.2, 0.25)  # the corner catches fire
         quiets += [(E(I["all"]) + 0.05, E(I["copy"])), (S(I["which"]) - 0.1, F("which", 0.42))]
+    elif name.startswith("scholar2"):  # the pen across your name, the letter lands, the kiss goes quiet; from the burgers on = scholar1
+        place(sfx, whoosh(0.5), 0.02, 0.3); place(sfx, thump(), F("cross", 0.62), 0.35); place(sfx, whoosh(0.6), F("joy", 0.2), 0.2)
+        place(sfx, thump(), F("kiss", 0.56), 0.35); place(sfx, whoosh(0.5), S(I["kept"]) + 0.1, 0.2)
+        for q in (0.45, 0.62, 0.8): place(sfx, thump(), F("change", 0.12) + q, 0.22)
+        for q in (0, 1.1): place(sfx, es("phone/vibrate"), S(I["calls"]) + q, 0.4)
+        place(sfx, thump(), S(I["match"]) + 0.65, 0.35); place(sfx, thump(), F("match", 0.62) + 0.35, 0.35); place(sfx, thump(), S(I["under"]) + 0.3, 0.45)
+        quiets += [(F("kiss", 0.5), E(I["kiss"]) + 0.1), (S(I["office"]) - 0.1, E(I["office"])), (S(I["under"]) - 0.1, E(I["under"]))]
     elif name == "scholar1":
         place(sfx, thump(), F("lying", 0.3), 0.4); place(sfx, whoosh(0.6), F("why", 0.6), 0.25)
         for q in (0.45, 0.62, 0.8): place(sfx, thump(), F("change", 0.12) + q, 0.22)
@@ -1401,6 +1408,8 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "texts1": (112, [[174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [220.0, 261.63, 329.63]]),  # F G Em Am; kidney1 = Em C G D: each version its own bed
         "dog1": (118, [[196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0]]),  # G Em C D
         "scholar1": (100, [[130.81, 164.81, 196.0], [110.0, 130.81, 164.81], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]]),  # C Am F G
+        "scholar2": (100, [[130.81, 164.81, 196.0], [110.0, 130.81, 164.81], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]]),  # C Am F G
+        "scholar2yt": (100, [[130.81, 164.81, 196.0], [110.0, 130.81, 164.81], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]]),  # C Am F G
         "fire1": (122, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C
         "mop1": (108, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 196.0, 246.94]]),  # Am F G Em
         "paint1": (120, [[146.83, 174.61, 220.0], [130.81, 164.81, 196.0], [116.54, 146.83, 174.61], [110.0, 138.59, 164.81]]),  # Dm C Bb A

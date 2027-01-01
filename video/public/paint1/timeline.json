@@ -7,7 +7,17 @@
    "who": "YOU",
    "text": "This ugly cat is worth 30 million dollars.",
    "start": 0.0,
-   "end": 2.24
+   "end": 2.24,
+   "at": [
+    0.0,
+    0.18,
+    0.42,
+    0.76,
+    0.92,
+    1.27,
+    1.38,
+    1.62
+   ]
   },
   {
    "id": "boots",
@@ -15,7 +25,17 @@
    "who": "COLE",
    "text": "Oh, thank you, grandma. I needed a doormat.",
    "start": 2.4,
-   "end": 5.316
+   "end": 5.316,
+   "at": [
+    2.4,
+    3.41,
+    3.48,
+    3.76,
+    4.4,
+    4.42,
+    4.58,
+    4.76
+   ]
   },
   {
    "id": "idea",
@@ -23,7 +43,17 @@
    "who": "NARRATOR",
    "text": "You just found out. He has no idea.",
    "start": 5.476,
-   "end": 7.967
+   "end": 7.967,
+   "at": [
+    5.48,
+    5.7,
+    5.86,
+    6.14,
+    6.98,
+    7.02,
+    7.16,
+    7.46
+   ]
   },
   {
    "id": "burn",
@@ -31,7 +61,20 @@
    "who": "COLE",
    "text": "You're 2 days late with the rent. So it all burns!",
    "start": 8.127,
-   "end": 11.298
+   "end": 11.298,
+   "at": [
+    8.13,
+    8.81,
+    8.93,
+    9.15,
+    9.43,
+    9.56,
+    9.67,
+    9.97,
+    10.11,
+    10.23,
+    10.55
+   ]
   },
   {
    "id": "five",
@@ -39,7 +82,15 @@
    "who": "YOU",
    "text": "Wait! I'll buy it. 5 dollars.",
    "start": 11.558,
-   "end": 13.665
+   "end": 13.665,
+   "at": [
+    11.56,
+    12.2,
+    12.32,
+    12.48,
+    12.96,
+    13.04
+   ]
   },
   {
    "id": "why",
@@ -47,7 +98,19 @@
    "who": "COLE",
    "text": "For this trash? Why do you want it so bad?",
    "start": 13.825,
-   "end": 17.149
+   "end": 17.149,
+   "at": [
+    13.82,
+    14.58,
+    14.76,
+    15.7,
+    15.82,
+    15.92,
+    15.98,
+    16.16,
+    16.27,
+    16.45
+   ]
   },
   {
    "id": "nora",
@@ -55,7 +118,20 @@
    "who": "NORA",
    "text": "Because it's all she has left of him! Give it back!",
    "start": 17.309,
-   "end": 20.366
+   "end": 20.366,
+   "at": [
+    17.31,
+    17.59,
+    17.77,
+    17.91,
+    18.11,
+    18.31,
+    18.59,
+    18.77,
+    19.56,
+    19.71,
+    19.83
+   ]
   },
   {
    "id": "price",
@@ -64,7 +140,16 @@
    "text": "Then it's 9,000 dollars. Or it burns.",
    "hit": true,
    "start": 20.626,
-   "end": 23.322
+   "end": 23.322,
+   "at": [
+    20.63,
+    20.81,
+    20.99,
+    21.54,
+    22.43,
+    22.49,
+    22.69
+   ]
   },
   {
    "id": "all",
@@ -72,7 +157,21 @@
    "who": "NARRATOR",
    "text": "That's everything you saved for college. And your grandma pulls you close.",
    "start": 23.482,
-   "end": 27.424
+   "end": 27.424,
+   "at": [
+    23.48,
+    23.72,
+    23.96,
+    24.2,
+    24.38,
+    24.62,
+    25.76,
+    25.84,
+    25.94,
+    26.24,
+    26.56,
+    26.74
+   ]
   },
   {
    "id": "copy",
@@ -82,7 +181,16 @@
    "text": "Let it burn, sweetheart. I painted it.",
    "hit": true,
    "start": 28.174,
-   "end": 31.508
+   "end": 31.508,
+   "at": [
+    28.17,
+    28.95,
+    29.05,
+    29.59,
+    30.35,
+    30.41,
+    30.69
+   ]
   },
   {
    "id": "which",
@@ -90,7 +198,17 @@
    "who": "YOU",
    "text": "Grandma. You painted the 30 million dollar cat?",
    "start": 31.668,
-   "end": 34.801
+   "end": 34.801,
+   "at": [
+    31.67,
+    32.92,
+    32.99,
+    33.25,
+    33.43,
+    33.73,
+    33.85,
+    33.95
+   ]
   },
   {
    "id": "forget",
@@ -98,7 +216,19 @@
    "who": "GRAN",
    "text": "And 12 more. His dad took them for the rent.",
    "start": 34.961,
-   "end": 39.053
+   "end": 39.053,
+   "at": [
+    34.96,
+    35.64,
+    35.86,
+    37.16,
+    37.28,
+    37.54,
+    37.8,
+    37.98,
+    38.16,
+    38.26
+   ]
   },
   {
    "id": "vote",
@@ -106,7 +236,23 @@
    "who": "NARRATOR",
    "text": "Option A: show him. Or option B: say nothing, and empty his basement tonight?",
    "start": 39.313,
-   "end": 44.196
+   "end": 44.196,
+   "at": [
+    39.31,
+    39.67,
+    40.44,
+    40.59,
+    41.45,
+    41.45,
+    41.67,
+    41.88,
+    42.19,
+    42.9,
+    42.95,
+    43.13,
+    43.35,
+    43.63
+   ]
   }
  ]
 }

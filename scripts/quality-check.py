@@ -123,6 +123,7 @@ def measure(name, kind, f):
         L = json.loads((pub / "timeline.json").read_text())["lines"]
         words = sum(len(l["text"].split()) for l in L); end = L[-1]["end"]
         if not -0.2 <= dur - end <= 6: bad.append(f"the voice ends at {end:.1f} s, the film at {dur:.1f} s: old render?")
+        if not any(l.get("at") for l in L): bad.append("captions not timed on the voice: run tts/wordtimes.py, then render again (F03)")
         first = L[0]["start"] + (L[0].get("at") or [0])[0]
         if first > 0.3: bad.append(f"first word at {first:.2f} s (V03)")
         gaps = [(a["end"], b["start"]) for a, b in zip(L, L[1:]) if b["start"] - a["end"] > 1.2]

@@ -194,7 +194,7 @@ F02★ | yes | whip at 5.1, ink at 37, shatter at 31, whip at 19.5, flash at 47.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
 F03★ | yes | visemes 0.66; strips at 0-3 s (closed at rest, open on "Delete").
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
-F04 | yes | Word by word, two lines at most, outline on light and dark.
+F04 | fixed | 34 of 137 caption words were over 0.25 s off the voice (worst 0.98 s): wordtimes.py had been skipped. Rendered again with real word times 2027-01-01; picture above the captions the same as before (SSIM 0.997 or more); all 8 pages looked at again.
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
 F05★ | yes | Without sound the story is readable (P05); only words: he bribes, she catches him, the film shows it, he lies, his own words convict him, the boy is sent away and runs, boat, offer.
 <!-- Rhythm: shots mostly 1.5-3 s, none over 5 s without a change. Compare with `eyes dna` or `scripts/study-video.sh` numbers of our best one. -->
@@ -260,70 +260,70 @@ Z06★ | yes | 7 rounds on the script and stills; extras in extras.md: his words
 <!-- **The mean comments.** Watch the finished film as somebody who wants to make fun of it and write the 5 comments he would post, at least 2 about the en -->
 Z07★ | yes | 1 "Why didn't the dog's camera die earlier?" -> battery counts down from 9. 2 "Just use another boat" -> officer: 40 minutes. 3 "Just ask Cole where it is" -> he only talks without cuffs. 4 (ending) "You can't swim to a boat you can't find" -> that is the risk, card says in the dark. 5 (ending) "Why does he smile?" -> he has power again.
 
-LOOKED AT [9994e8ca61c82d9868dcf56c775ca1fe]
+LOOKED AT [6e008f25fcf77cd4e25c0ae2838b1852]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
-LOOK 0.0 | Delete it, and the 50,000 dollars is you | Cole whispers behind his hand, cheque with a bite, you frown, dog growls with the camera | ok
-LOOK 1.0 | Delete it, and the 50,000 dollars is you | Same picture a little closer, his eyes on you, mouth on "the" | ok
-LOOK 2.0 | Delete it, and the 50,000 dollars is you | Cole alone, big, pushes the cheque at you with a crooked smile; title just above his hair | ok
-LOOK 3.0 | Say that again. Louder. | You smile calmly, Cole's shoulder at the left edge | ok
+LOOK 0.0 | Delete it, and | Cole whispers behind his hand, cheque with a bite, you frown, dog growls with the camera | ok
+LOOK 1.0 | and the 50,000 dollars is | Same picture a little closer, his eyes on you, mouth on "the" | ok
+LOOK 2.0 | 50,000 dollars is yours. | Cole alone, big, pushes the cheque at you with a crooked smile; title just above his hair | ok
+LOOK 3.0 | Say that again. | You smile calmly, Cole's shoulder at the left edge | ok
 LOOK 4.0 | Say that again. Louder. | The dog's big face, camera on the red collar with a red light | ok
 LOOK 5.0 | Say what again? | Purple speed lines of the whip cut, whole screen for an instant | ok
 LOOK 6.0 | Say what again? | Nora angry with hands on hips, Cole terrified with the cheque hanging down | ok
-LOOK 7.0 | You voted play it now. So you press play | Phone with you in the water and PLAY, YOU VOTED A above it | ok
-LOOK 8.0 | You voted play it now. So you press play | Same, the words clear, thumb coming in | ok
-LOOK 9.0 | You voted play it now. So you press play | Thumb on PLAY, button turns yellow, BISCUIT CAM readable | ok
-LOOK 10.0 | Wait. That's Noah in the water! | Nora and Cole look up at the TV: you in the water, Cole dry on the jetty | ok
-LOOK 11.0 | Wait. That's Noah in the water! | The recording full screen, tag YOU, Cole with folded arms behind, 9% | ok
-LOOK 12.0 | Wait. That's Noah in the water! | Closer, you wave for help, water line under your chest | ok
-LOOK 13.0 | Cole? You poured it on yourself? | Cole with the bucket over his head on the jetty, face visible | ok
-LOOK 14.0 | Cole? You poured it on yourself? | Water pours over his head, drops fly | ok
-LOOK 15.0 | Cole? You poured it on yourself? | Nora shouts, Cole lifts his hand, police light outside | ok
-LOOK 16.0 | That's A.I.! He made it on his phone! | Cole's furious face, A.I.?! above it, tip of his hair under the splash | ok
-LOOK 17.0 | That's A.I.! He made it on his phone! | Cole points at you, you are shocked, the word stays whole above both heads | ok
-LOOK 18.0 | Could be fake. Hands, kid. | Officer with folded arms speaks, Nora unsure next to him | ok
-LOOK 19.0 | Could be fake. Hands, kid. | Your hands up, officer's hand with cuffs from the right | ok
-LOOK 20.0 | Okay. Then play the last minute. | You with hands up, sly smile, looking at us | ok
-LOOK 21.0 | Okay. Then play the last minute. | TV rewinds with a red bar, you smile, Cole worried | ok
-LOOK 22.0 | Delete it, and the 50,000 dollars is you | The recording: Cole leans in with the cheque, you frown, 8% | ok
-LOOK 23.0 | Delete it, and the 50,000 dollars is you | Cole stares with an open mouth under his own face on the TV, no label on his hair | ok
-LOOK 24.0 | Delete it, and the 50,000 dollars is you | Closer, hands at his head, TV Cole speaks above him | ok
-LOOK 25.0 | Hands behind your back. | Cole hands up, officer angry, dog with the cheque in his mouth | ok
-LOOK 26.0 | You saved him. And I kissed Cole. | Nora in tears next to you, room now warm; first picture after the cuffs | ok
-LOOK 27.0 | You saved him. And I kissed Cole. | Same, Nora speaks, you look sad | ok
-LOOK 28.0 | You saved him. And I kissed Cole. | Nora's hand goes to her mouth, tears, you at the edge | ok
-LOOK 29.0 | You saved him. And I kissed Cole. | Hand over her mouth, big wet eyes | ok
-LOOK 30.0 | But nobody turned the TV off. | TV shows Toby at the open gate, you two smile at each other and haven't seen it | ok
-LOOK 31.0 | But nobody turned the TV off. | Blue glass of the shatter cut, whole screen for an instant | ok
-LOOK 32.0 | Toby! You let him out? Boarding school.  | Toby in tears, teeth, clasped hands | ok
-LOOK 33.0 | Toby! You let him out? Boarding school.  | Dad furious, BOARDING SCHOOL whole above his hair | ok
-LOOK 34.0 | So Toby runs. And only Biscuit goes afte | Toby runs, crying, dog looks after him, clear of each other | ok
-LOOK 35.0 | So Toby runs. And only Biscuit goes afte | Toby small at the door, dog still there | ok
-LOOK 36.0 | So Toby runs. And only Biscuit goes afte | Nora reaches out, dog at the door, her hand is free of his face | ok
-LOOK 37.0 | Cole made me open that gate, Biscuit. | Ink cut runs down, LIVE and the moon behind it | ok
-LOOK 38.0 | Cole made me open that gate, Biscuit. | 10 MINUTES LATER over the sky, Toby in the boat, sign COLE, water in the boat | ok
-LOOK 39.0 | Cole made me open that gate, Biscuit. | Toby alone in the boat, moon, 3%, water rising | ok
-LOOK 39.5 | He's on the lake. He can't swim! | TV with Toby's whole head, boat and lake to both edges; Nora points, dad shocked | ok
-LOOK 40.0 | He's on the lake. He can't swim! | Nora points up at the TV and speaks, dad next to her with an open mouth, Toby whole on the screen | ok
-LOOK 40.5 | He's on the lake. He can't swim! | TV a little bigger, Nora on the word lake, water starts to show in the boat | ok
-LOOK 41.0 | He's on the lake. He can't swim! | Nora's face, eyes wide open, tears | ok
-LOOK 41.5 | He's on the lake. He can't swim! | Same, closer, mouth on "swim" | ok
-LOOK 42.0 | He's on the lake. He can't swim! | Nora close, teeth showing on swim, eyes wide open, tears on both cheeks | ok
-LOOK 42.5 | The rescue boat is 40 minutes away. | Officer on the phone, worried | ok
-LOOK 43.0 | The rescue boat is 40 minutes away. | Officer with the phone at his right ear, elbow up, worried eyebrows, lamp behind him | ok
-LOOK 43.5 | The rescue boat is 40 minutes away. | 40 MINUTES above his cap, one drip over the badge | ok
-LOOK 44.0 | The rescue boat is 40 minutes away. | Same, he speaks, the word stays whole | ok
-LOOK 44.5 | That's my boat. Uncuff me, and I'll find | Cole smiles under the TV with Toby and the sign COLE, 2% | ok
-LOOK 45.0 | That's my boat. Uncuff me, and I'll find | Same, closer, mouth open on "boat" | ok
-LOOK 45.5 | That's my boat. Uncuff me, and I'll find | Cuffed hands behind his back, big | ok
-LOOK 46.0 | That's my boat. Uncuff me, and I'll find | Same, hands move a little | ok
-LOOK 46.5 | That's my boat. Uncuff me, and I'll find | Cole leans his head and grins with closed eyes (a blink), hands still behind him | ok
-LOOK 47.0 | That's my boat. Uncuff me, and I'll find | Cole grins with open eyes straight at us, police light turns red outside | ok
-LOOK 47.5 | Option A: uncuff Cole. Or option B: swim | Card A in, B turning in; Cole smiles, you worried, Nora in tears, Toby on TV at 1% | ok
-LOOK 48.0 | Option A: uncuff Cole. Or option B: swim | Both cards readable, Toby's whole head under them | ok
-LOOK 48.5 | Option A: uncuff Cole. Or option B: swim | Same, caption uncuff Cole | ok
-LOOK 49.0 | Option A: uncuff Cole. Or option B: swim | Same, Cole's eyes half closed | ok
-LOOK 49.5 | Option A: uncuff Cole. Or option B: swim | Your arms go out, you look determined | ok
-LOOK 50.0 | Option A: uncuff Cole. Or option B: swim | Same, caption Or option B | ok
-LOOK 50.5 | Option A: uncuff Cole. Or option B: swim | Follow button on the TV over the water, blink | ok
-LOOK 51.0 | Option A: uncuff Cole. Or option B: swim | NO SIGNAL, your mouth open, Cole still smiles, cards and button readable | ok
-VERDICT: PASS 2027-01-01 13:32 UTC [9994e8ca61c82d9868dcf56c775ca1fe]
+LOOK 7.0 | You voted play it | Phone with you in the water and PLAY, YOU VOTED A above it | ok
+LOOK 8.0 | play it now. So you | Same, the words clear, thumb coming in | ok
+LOOK 9.0 | you press play. | Thumb on PLAY, button turns yellow, BISCUIT CAM readable | ok
+LOOK 10.0 | Wait. That's Noah | Nora and Cole look up at the TV: you in the water, Cole dry on the jetty | ok
+LOOK 11.0 | Wait. That's Noah | The recording full screen, tag YOU, Cole with folded arms behind, 9% | ok
+LOOK 12.0 | Noah in the water! | Closer, you wave for help, water line under your chest | ok
+LOOK 13.0 | Cole? You poured | Cole with the bucket over his head on the jetty, face visible | ok
+LOOK 14.0 | Cole? You poured it on | Water pours over his head, drops fly | ok
+LOOK 15.0 | it on yourself? | Nora shouts, Cole lifts his hand, police light outside | ok
+LOOK 16.0 | That's A.I.! He made | Cole's furious face, A.I.?! above it, tip of his hair under the splash | ok
+LOOK 17.0 | made it on his phone! | Cole points at you, you are shocked, the word stays whole above both heads | ok
+LOOK 18.0 | Could be fake. | Officer with folded arms speaks, Nora unsure next to him | ok
+LOOK 19.0 | be fake. Hands, kid. | Your hands up, officer's hand with cuffs from the right | ok
+LOOK 20.0 | Okay. Then play | You with hands up, sly smile, looking at us | ok
+LOOK 21.0 | the last minute. | TV rewinds with a red bar, you smile, Cole worried | ok
+LOOK 22.0 | Delete it, and the | The recording: Cole leans in with the cheque, you frown, 8% | ok
+LOOK 23.0 | the 50,000 dollars is yours. | Cole stares with an open mouth under his own face on the TV, no label on his hair | ok
+LOOK 24.0 | dollars is yours. | Closer, hands at his head, TV Cole speaks above him | ok
+LOOK 25.0 | Hands behind your | Cole hands up, officer angry, dog with the cheque in his mouth | ok
+LOOK 26.0 | You saved him. | Nora in tears next to you, room now warm; first picture after the cuffs | ok
+LOOK 27.0 | You saved him. And I | Same, Nora speaks, you look sad | ok
+LOOK 28.0 | You saved him. And I | Nora's hand goes to her mouth, tears, you at the edge | ok
+LOOK 29.0 | I kissed Cole. | Hand over her mouth, big wet eyes | ok
+LOOK 30.0 | But nobody turned the TV | TV shows Toby at the open gate, you two smile at each other and haven't seen it | ok
+LOOK 31.0 | the TV off. | Blue glass of the shatter cut, whole screen for an instant | ok
+LOOK 32.0 | You let him out? Boarding | Toby in tears, teeth, clasped hands | ok
+LOOK 33.0 | out? Boarding school. Tonight! | Dad furious, BOARDING SCHOOL whole above his hair | ok
+LOOK 34.0 | So Toby runs. | Toby runs, crying, dog looks after him, clear of each other | ok
+LOOK 35.0 | So Toby runs. And only | Toby small at the door, dog still there | ok
+LOOK 36.0 | And only Biscuit goes after | Nora reaches out, dog at the door, her hand is free of his face | ok
+LOOK 37.0 | Cole made me | Ink cut runs down, LIVE and the moon behind it | ok
+LOOK 38.0 | me open that gate, Biscuit. | 10 MINUTES LATER over the sky, Toby in the boat, sign COLE, water in the boat | ok
+LOOK 39.0 | that gate, Biscuit. | Toby alone in the boat, moon, 3%, water rising | ok
+LOOK 39.5 | He's on the | TV with Toby's whole head, boat and lake to both edges; Nora points, dad shocked | ok
+LOOK 40.0 | He's on the lake. | Nora points up at the TV and speaks, dad next to her with an open mouth, Toby whole on the screen | ok
+LOOK 40.5 | on the lake. He can't | TV a little bigger, Nora on the word lake, water starts to show in the boat | ok
+LOOK 41.0 | on the lake. He can't | Nora's face, eyes wide open, tears | ok
+LOOK 41.5 | lake. He can't swim! | Same, closer, mouth on "swim" | ok
+LOOK 42.0 | He can't swim! | Nora close, teeth showing on swim, eyes wide open, tears on both cheeks | ok
+LOOK 42.5 | The rescue boat is | Officer on the phone, worried | ok
+LOOK 43.0 | rescue boat is 40 minutes | Officer with the phone at his right ear, elbow up, worried eyebrows, lamp behind him | ok
+LOOK 43.5 | is 40 minutes away. | 40 MINUTES above his cap, one drip over the badge | ok
+LOOK 44.0 | 40 minutes away. | Same, he speaks, the word stays whole | ok
+LOOK 44.5 | That's my boat. | Cole smiles under the TV with Toby and the sign COLE, 2% | ok
+LOOK 45.0 | That's my boat. Uncuff me, | Same, closer, mouth open on "boat" | ok
+LOOK 45.5 | That's my boat. Uncuff me, | Cuffed hands behind his back, big | ok
+LOOK 46.0 | boat. Uncuff me, and I'll | Same, hands move a little | ok
+LOOK 46.5 | me, and I'll find him. | Cole leans his head and grins with closed eyes (a blink), hands still behind him | ok
+LOOK 47.0 | I'll find him. | Cole grins with open eyes straight at us, police light turns red outside | ok
+LOOK 47.5 | Option A: uncuff | Card A in, B turning in; Cole smiles, you worried, Nora in tears, Toby on TV at 1% | ok
+LOOK 48.0 | Option A: uncuff Cole. | Both cards readable, Toby's whole head under them | ok
+LOOK 48.5 | Option A: uncuff Cole. Or | Same, caption uncuff Cole | ok
+LOOK 49.0 | A: uncuff Cole. Or option | Same, Cole's eyes half closed | ok
+LOOK 49.5 | Cole. Or option B: swim | Your arms go out, you look determined | ok
+LOOK 50.0 | Or option B: swim out | Same, caption Or option B | ok
+LOOK 50.5 | B: swim out alone? | Follow button on the TV over the water, blink | ok
+LOOK 51.0 | swim out alone? | NO SIGNAL, your mouth open, Cole still smiles, cards and button readable | ok
+VERDICT: PASS 2027-01-01 15:13 UTC [6e008f25fcf77cd4e25c0ae2838b1852]
