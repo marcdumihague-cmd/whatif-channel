@@ -26,10 +26,10 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | blind1 (ghost) | 20.7 s: we look through his dark glasses and see what he saw | the twist is SEEN, not told | | | |
 | 12-31 | blind1 (ghost) | 11 s: a newspaper sticks out of the blind man's chair | people watch again, and write about it | | | |
 | 12-31 | blind1 (ghost) | 28.2 s: he shouts "thief" while stolen bills fall out of his own jacket | anger, comments | | | |
-| 12-31 | dog2 (misterwhatif) | 15.7 s: the dog bites the corner off the $50,000 cheque | laugh, comments | | | |
-| 12-31 | dog2 (misterwhatif) | 25.9 s and 33.5 s: the dog growls at the villain, then jumps in front of the handcuffs | love for the dog; he knows the truth | | | |
-| 12-31 | dog2 (misterwhatif) | 31.3 s: we see what she remembers (him, dripping, with hearts) | you understand why she believes him | | | |
-| 12-31 | dog2 (misterwhatif) | last second: he sees that the collar camera is filming | want Part 2 | | | |
+| 12-31 | dog2 (misterwhatif) | 15.7 s: the dog bites the corner off the $50,000 cheque | laugh, comments | 7,051 / 2.7% / 28.6 of 51 s; flat 52-51% there | no comment about it | neutral |
+| 12-31 | dog2 (misterwhatif) | 25.9 s and 33.5 s: the dog growls at the villain, then jumps in front of the handcuffs | love for the dog; he knows the truth | 7,051 / 2.7% / 28.6 of 51 s; flat 49-50% | no comment about it | keeps people, no talk |
+| 12-31 | dog2 (misterwhatif) | 31.3 s: we see what she remembers (him, dripping, with hearts) | you understand why she believes him | 7,051 / 2.7% / 28.6 of 51 s; flat 49-50% | no comment about it | keeps people, no talk |
+| 12-31 | dog2 (misterwhatif) | last second: he sees that the collar camera is filming | want Part 2 | 7,051 / 2.7% / 28.6 of 51 s; 39-40% at the end, best of this account | 35 follows; 1 asks for Part 2 | works (hint) |
 | 12-31 | mop1 (misterwhatif) | 16 s: silence after "She's my mom", his laugh dies while the whole room films HIM | goosebumps, rewatch | | | |
 | 12-31 | mop1 (misterwhatif) | 43 s: option B shows him in her uniform and yellow gloves | votes, shares | | | |
 | 12-31 | mop1 (misterwhatif) | 41.5 s: he understands what is on that phone | option A feels good too | | | |
@@ -85,7 +85,7 @@ and small tests (under ~1,000 people) count for nothing.
 | the villain's insult fills the screen, then the camera pulls back without a cut: it is playing on a phone or a big screen, and people are watching | first-line study, 2027-01-01 | an opening, a public humiliation |
 | everything the villain took is grey, and each thing gets its colour back the moment you win it back | first-line study | a series about a house, a company, a family |
 | one person who doesn't know the secret sits there eating; bored face held for a second, then the eyes pop open and the food sinks | first-line study | the reveal |
-| the water, a window or a spoon mirrors who he really is (`Puddle`, built) | jeep study, 2027-01-01 | every hero with a secret |
+| the water, a window or a spoon mirrors who he really is (`Puddle`, built; reserved for the next lockedin video, user 2027-01-01) | jeep study, 2027-01-01 | every hero with a secret |
 | a character says out loud what the viewer is thinking ("Why don't you just tell her?!"), and the answer comes within 2 s | jeep study | every story with an obvious objection |
 | a bar of small pieces fills up with every step | jeep study | 7 days, 5 bids, 3 strikes |
 | the last step shows a place or a person nobody has seen yet, not just a bigger version | jeep study | the payoff |
