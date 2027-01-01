@@ -2,12 +2,15 @@
 // Same pattern as ../mp/Film.tsx: lines are found by "id"; a shot = [start, component of time].
 import React from "react";
 import { AbsoluteFill, Audio, getInputProps, staticFile, useCurrentFrame } from "remotion";
-import tl from "../../public/dog2/timeline.json";
-import lips from "../../public/dog2/lips.json";
+import tlIg from "../../public/dog2/timeline.json";
+import lipsIg from "../../public/dog2/lips.json";
+import tlYt from "../../public/dog2yt/timeline.json";
+import lipsYt from "../../public/dog2yt/lips.json";
 import { Stage, Cam, camMove, clamp, ease, easeOut, lerp, lipAt } from "../hq/core";
 import { Actor, TouchHand } from "../hq/body";
 import * as FX from "../hq/fx";
 import { Bucket, Cabin, Check, Cuffs, DECK, DUSK, Dog, Drip, Footage, Jetty, LAMP, Lake, Pour, Poster, Scrap, Splash, WL } from "./sets";
+const YT = !!getInputProps().yt, tl = YT ? tlYt : tlIg, lips = YT ? lipsYt : lipsIg;
 
 type Line = { id: string; scene: string; who: string; text: string; start: number; end: number };
 const L = tl.lines as Line[];
@@ -154,8 +157,8 @@ const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.22), r = f("v
     </Cabin>
   </Stage>
   <FX.Grade mood="golden" o={0.3} />
-  <FX.VoteCards t={t} at={a - 0.45} a={["PLAY IT NOW", "her brother is caught"]} b={["GO TO JAIL", "her brother is safe"]} />
-  <AbsoluteFill style={{ transform: "translateY(-290px)" }}><FX.FollowPill t={t} at={r - 0.1} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} /></AbsoluteFill>
+  {YT ? <FX.Slam t={t} at={f("vote", 0.72)} until={b + 1} text="WHAT WOULD YOU DO?" c="#FFD23F" y={350} /> : <FX.VoteCards t={t} at={a - 0.45} a={["PLAY IT NOW", "her brother is caught"]} b={["GO TO JAIL", "her brother is safe"]} />}
+  <AbsoluteFill style={{ transform: "translateY(-290px)" }}><FX.FollowPill t={t} at={r - 0.1} text={YT ? "Subscribe for Part 2" : "Follow for Part 2"} /></AbsoluteFill>
 </>; };
 const LIST: [number, React.FC<P>][] = [[0, Drown], [pre("dived"), Dived], [pre("bucket"), BucketShot], [pre("cole"), ColeShot], [pre("foryou"), ForYou], [pre("money"), Money], [pre("kiss"), Kiss], [pre("scratch"), Scratch], [pre("found"), Found], [pre("why"), Why], [pre("stole"), Stole], [pre("pulled"), Pulled], [pre("wet"), Wet], [pre("hands"), Hands], [s("cam") - 0.04, CamShot], [pre("filmed"), Filmed], [pre("please"), Please], [pre("cut"), Cut], [pre("vote"), Vote]];
 const CUTS: [string, "whip" | "ink" | "flash" | "iris" | "shatter"][] = [["cole", "whip"], ["scratch", "ink"], ["filmed", "flash"], ["please", "whip"], ["vote", "flash"]];
@@ -169,7 +172,7 @@ export const Film: React.FC = () => {
       <Shot t={t} a={LIST[k][0]} b={b} />
       <FX.Captions t={t} lines={L} colors={COLORS} />
       {CUTS.map(([id, kind]) => <FX.Transition key={id} t={t} at={pre(id)} kind={kind} c={kind === "flash" ? "#FFE7B0" : undefined} />)}
-      <Audio src={staticFile("dog2/mix.wav")} />
+      <Audio src={staticFile(YT ? "dog2yt/mix.wav" : "dog2/mix.wav")} />
     </AbsoluteFill>
   );
 };

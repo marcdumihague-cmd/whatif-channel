@@ -1,0 +1,162 @@
+{
+ "duration": 51.457,
+ "lines": [
+  {
+   "id": "drown",
+   "scene": "jetty",
+   "who": "COLE",
+   "text": "Give me the dog, or drown!",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.862
+  },
+  {
+   "id": "dived",
+   "scene": "jetty",
+   "who": "NARRATOR",
+   "text": "That's your crush's dog. You jumped in to save him.",
+   "start": 2.022,
+   "end": 4.62
+  },
+  {
+   "id": "bucket",
+   "scene": "jetty",
+   "who": "NARRATOR",
+   "text": "So Cole grabs him, and pours a bucket over his own head.",
+   "start": 4.78,
+   "end": 7.83
+  },
+  {
+   "id": "cole",
+   "scene": "bank",
+   "who": "NORA",
+   "text": "Cole! You jumped in for him?",
+   "start": 8.09,
+   "end": 10.261
+  },
+  {
+   "id": "foryou",
+   "scene": "bank",
+   "who": "COLE",
+   "text": "For you? I'd drown.",
+   "start": 10.421,
+   "end": 12.906
+  },
+  {
+   "id": "money",
+   "scene": "bank",
+   "who": "DAD",
+   "text": "50,000 dollars, son! And a party for you on Saturday!",
+   "start": 13.066,
+   "end": 16.784
+  },
+  {
+   "id": "kiss",
+   "scene": "bank",
+   "who": "NARRATOR",
+   "text": "She kisses him. And you're still in the water.",
+   "hit": true,
+   "start": 16.944,
+   "end": 19.789
+  },
+  {
+   "id": "scratch",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "But at 2 a.m., something scratches at your door.",
+   "start": 20.049,
+   "end": 22.758
+  },
+  {
+   "id": "found",
+   "scene": "home",
+   "who": "YOU",
+   "text": "Biscuit? How did you find me?",
+   "start": 22.918,
+   "end": 24.582
+  },
+  {
+   "id": "why",
+   "scene": "home",
+   "who": "NORA",
+   "text": "Why is my dog in your house?",
+   "start": 24.742,
+   "end": 26.859
+  },
+  {
+   "id": "stole",
+   "scene": "home",
+   "who": "COLE",
+   "text": "Because he stole him! Arrest him!",
+   "hit": true,
+   "start": 27.019,
+   "end": 29.18
+  },
+  {
+   "id": "pulled",
+   "scene": "home",
+   "who": "YOU",
+   "text": "I pulled him out of the lake!",
+   "start": 29.34,
+   "end": 30.847
+  },
+  {
+   "id": "wet",
+   "scene": "home",
+   "who": "NORA",
+   "text": "Cole was soaking wet, Noah.",
+   "start": 31.007,
+   "end": 32.884
+  },
+  {
+   "id": "hands",
+   "scene": "home",
+   "who": "COP",
+   "text": "Hands behind your back.",
+   "start": 33.044,
+   "end": 34.36
+  },
+  {
+   "id": "cam",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "But her little brother put a camera on that collar.",
+   "hit": true,
+   "pause": 0.65,
+   "start": 35.01,
+   "end": 37.333
+  },
+  {
+   "id": "filmed",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "It filmed Cole. And it filmed who left the gate open.",
+   "start": 37.493,
+   "end": 40.99
+  },
+  {
+   "id": "please",
+   "scene": "home",
+   "who": "TOBY",
+   "text": "Please don't. Dad will send me away.",
+   "start": 41.15,
+   "end": 43.631
+  },
+  {
+   "id": "cut",
+   "scene": "home",
+   "who": "YOU",
+   "text": "I can cut you out. But not tonight.",
+   "start": 43.791,
+   "end": 46.02
+  },
+  {
+   "id": "vote",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "Play it now? Or go to jail, and play it at his party? What would you do?",
+   "start": 46.18,
+   "end": 50.257
+  }
+ ]
+}
