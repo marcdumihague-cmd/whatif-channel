@@ -1061,6 +1061,26 @@ elif name in ("dog1", "scholar1", "scholar2", "scholar2yt", "fire1", "quiz1", "m
         place(sfx, whoosh(0.7), F("lying", 0.2), 0.3); place(sfx, thump(), F("lighter", 0.5) + 0.1, 0.4)
         for k in range(4): place(sfx, beat_, S(I["threat"]) + k * 0.7, 0.3)
         quiets += [(S(I["threat"]) - 0.1, E(I["threat"])), (S(I["hands"]) - 0.1, E(I["hands"]))]
+elif name == "coach1":  # cues mirror KEYS in video/src/co/Film.tsx; the one-hand stop: quiet, dull crack +0.03 s, deep boom +0.1 s
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat")
+    hit1, touch = E(I["secret"]) + 0.2, E(I["foot"]) + 0.64
+    push = touch + 1.27; crash = push + 0.4
+    place(sfx, whoosh(0.4), F("punch", 0.55) - 0.1, 0.2); place(sfx, whoosh(0.5), hit1 - 0.25, 0.25); place(sfx, thump(), hit1, 0.7)
+    place(sfx, es("metal/drop"), hit1 + 0.3, 0.1); place(sfx, es("splash/plunge"), hit1 + 0.3, 0.14); place(sfx, thump(), F("clean", 0.62) + 0.24, 0.22)
+    place(sfx, es("phone/vibrate"), S(I["night"]) + 0.3, 0.3); place(sfx, click(), S(I["left"]) - 0.1, 0.4)
+    place(sfx, thump(), F("half", 0.3), 0.4); place(sfx, thump(), F("pays", 0.24), 0.45); place(sfx, thump(), F("pays", 0.58), 0.45); place(sfx, thump(), F("quits", 0.42) + 0.3, 0.45)
+    place(sfx, whoosh(0.5), E(I["kid"]) + 0.3, 0.22); place(sfx, thump(), S(I["foot"]) + 0.16, 0.4)
+    for q in (0.06, 0.16): place(sfx, thump(), E(I["foot"]) + q, 0.18)  # two steps, then quiet: story time slows down
+    place(sfx, thump(), touch + 0.03, 0.5); place(sfx, impact(), touch + 0.1, 0.75)
+    for k in range(4): place(sfx, thump(), touch + 0.6 + k * 0.11, 0.12)  # his feet run on the spot
+    place(sfx, whoosh(0.4), push - 0.02, 0.35); place(sfx, thump(), push + 0.02, 0.45)
+    place(sfx, impact(), crash, 0.6); place(sfx, es("splash/plunge"), crash + 0.06, 0.2); place(sfx, es("metal/drop"), crash + 0.62, 0.14)
+    place(sfx, whoosh(0.4), F("clean2", 0.5), 0.18); place(sfx, thump(), F("clean2", 0.5) + 0.26, 0.25)
+    for q in (0, 0.45): place(sfx, es("phone/vibrate"), F("calls", 0.52) + q, 0.5)
+    for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.28)
+    quiets = [(E(I["foot"]) + 0.2, touch + 0.9), (S(I["secret"]) - 0.1, hit1 - 0.05), (crash + 0.7, E(I["clean2"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 elif name in ("lift", "auction", "party"):  # cues mirror video/src/nk/<name>.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
@@ -1417,6 +1437,7 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "letters": (112, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),
         "lift": (120, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [110.0, 138.59, 164.81]]),  # Dm Bb F A
         "auction": (104, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
+        "coach1": (126, [[110.0, 138.59, 164.81], [123.47, 155.56, 185.0], [146.83, 185.0, 220.0], [164.81, 207.65, 246.94]]),  # A B D E: proud and bouncy, mask1 is the dark one
         "mask1": (128, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [146.83, 185.0, 220.0], [123.47, 155.56, 185.0]]),  # Em C D B: a fight
         "hotdog1": (124, [[146.83, 174.61, 220.0], [196.0, 233.08, 293.66], [116.54, 146.83, 174.61], [110.0, 138.59, 164.81]]),  # Dm Gm Bb A
         "forgot1": (100, [[174.61, 220.0, 261.63], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [130.81, 164.81, 196.0]]),  # F Dm Bb C

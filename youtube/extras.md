@@ -99,3 +99,9 @@ and small tests (under ~1,000 people) count for nothing.
 | your hero stops the bully with one open hand, in slow motion, and stays in the same pose while everything flies around him | one-hand-stop study | any bully, guard or brother who attacks you |
 | go quiet half a second before the big moment; the boom comes just AFTER the picture | one-hand-stop study | every hit, slap, slammed door or reveal |
 | the hero's moves get smaller and their results bigger (a hand, a finger, a look) | one-hand-stop study | a hero with secret power |
+| a game with one rule ("take this hat off me and the house is yours"), 3-4 tries, each another way and another kind of failure | calm king study, 2027-01-01 | a hero with power, a villain who can't accept it |
+| something tiny manages what the strong one couldn't (a raindrop, a fly, a child) | calm king study | the joke after a fight |
+| a wall cracks when he lands, bursts when he pushes off, the pieces hang without a sound, then all fall (`Smash`, built) | calm king study | every fight, a bully's locker, a boss's desk |
+| one colour that exists only when the hero uses his power | calm king study | secret strength, secret money |
+| the picture goes dark just before the happy end | rally study, 2027-01-01 | every payoff |
+| one shot in real 3D (the car he stole, the villa you won) | rally study, `film-look.md` | the wow moment; try it behind our cast first |

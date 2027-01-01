@@ -1,0 +1,26 @@
+{
+ "title": "My Bully Doesn't Know I'm His Coach (Part 1)",
+ "series": "coach", "part": 1, "facts": [],
+ "pace": {"gap": 0.14, "scene_gap": 0.24},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "BROCK": "brock", "LEO": "boy", "COACH": "you"},
+ "lines": [
+  {"id": "punch", "scene": "gym", "who": "BROCK", "text": "My coach says you won't even see this punch."},
+  {"id": "secret", "scene": "gym", "who": "YOU", "text": "He doesn't know that his coach is me."},
+  {"id": "clean", "scene": "gym", "who": "BROCK", "text": "Clean that up, towel boy.", "pause": 0.75},
+  {"id": "night", "scene": "night", "who": "NARRATOR", "text": "At night, he pays for a voice on his phone."},
+  {"id": "left", "scene": "night", "who": "COACH", "text": "Left foot first, Brock. Again."},
+  {"id": "yes", "scene": "night", "who": "BROCK", "text": "Yes, coach! Thank you, coach!"},
+  {"id": "why", "scene": "room", "who": "LEO", "text": "He hits you every day! Why do you train him?"},
+  {"id": "half", "scene": "room", "who": "YOU", "text": "He signed. Half of everything he wins is mine."},
+  {"id": "pays", "scene": "room", "who": "YOU", "text": "Saturday's fight pays 200,000 dollars. My half buys back Dad's gym.", "say": "Saturday's fight pays two hundred thousand dollars. My half buys back Dad's gym."},
+  {"id": "finds", "scene": "room", "who": "LEO", "text": "And if he finds out it's you?"},
+  {"id": "quits", "scene": "room", "who": "YOU", "text": "Then he quits. And Dad's gym is gone."},
+  {"id": "kid", "scene": "gym2", "who": "BROCK", "text": "Hey, kid. Wanna see my new punch?"},
+  {"id": "foot", "scene": "gym2", "who": "YOU", "text": "Left foot first.", "pause": 0.9},
+  {"id": "clean2", "scene": "gym2", "who": "YOU", "text": "Clean that up.", "pause": 3.0},
+  {"id": "nobody", "scene": "gym2", "who": "BROCK", "text": "Nobody stops that punch. Only my coach can."},
+  {"id": "calls", "scene": "lockers", "who": "NARRATOR", "text": "So he calls his coach. And your pocket rings."},
+  {"id": "saturday", "scene": "lockers", "who": "BROCK", "text": "Coach? The towel boy stopped me! What do I do on Saturday?"},
+  {"id": "vote", "scene": "vote", "who": "NARRATOR", "text": "Option A: help him win, and take half. Or option B: whisper the wrong move, and watch him fall?"}
+ ]
+}
