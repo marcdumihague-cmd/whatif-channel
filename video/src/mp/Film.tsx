@@ -126,7 +126,7 @@ const Fired: React.FC<P> = ({ t, a, b }) => { const c = f("fired", 0.42), n = pr
 </>; };
 const Wink: React.FC<P> = ({ t, a, b }) => <>
   <Stage cam={cuts(t, b, [[a, C(600, 760, 1.3, 0), face(700, 620, 2.2, -4)]])}>
-    <Cafeteria t={t}><Actor who="COLE" t={t} x={700} pose="thumbToSelf" emo="smug" face={-0.2} turn={[[0, 0.3], [a + 0.5, -0.1]]} {...LI} /><Actor who="HALE" t={t} x={150} pose="handsOnHips" emo="angry" face={-0.4} turn={-0.6} {...LI} /></Cafeteria>
+    <Cafeteria t={t}><Actor who="COLE" t={t} x={700} pose="handsPockets" emo="smug" face={-0.2} turn={[[0, 0.3], [a + 0.5, -0.1]]} {...LI} /><Actor who="HALE" t={t} x={150} pose="handsOnHips" emo="angry" face={-0.4} turn={-0.6} {...LI} /></Cafeteria>
   </Stage>
   <FX.Grade mood="emergency" o={0.3} />
 </>;
