@@ -9,82 +9,90 @@
  },
  "cast": {
   "NARRATOR": "narrator",
-  "VICTOR": "victor",
-  "SISTER": "emma"
+  "MOM": "mom",
+  "SISTER": "emma",
+  "FIANCE": "theo",
+  "VICTOR": "richard"
  },
  "facts": [],
  "lines": [
   {
-   "id": "gran",
-   "scene": "party",
-   "who": "VICTOR",
-   "text": "It was my grandmother's!",
+   "id": "sleep",
+   "scene": "past",
+   "who": "MOM",
+   "text": "Close your eyes, baby. Don't make a sound.",
    "hit": true
   },
   {
-   "id": "lie",
-   "scene": "party",
-   "who": "NARRATOR",
-   "text": "No. Your mom wore it, the night she was killed.",
-   "hit": true
-  },
-  {
-   "id": "bed",
+   "id": "last",
    "scene": "past",
    "who": "NARRATOR",
-   "text": "You were 9. You hid under the bed, and all you saw was his hand. With 4 fingers."
+   "text": "That's the last thing your mom ever said to you."
+  },
+  {
+   "id": "hand",
+   "scene": "past",
+   "who": "NARRATOR",
+   "text": "You were 9. And the man who killed her took the necklace off her neck. With 4 fingers.",
+   "hit": true
+  },
+  {
+   "id": "look",
+   "scene": "party",
+   "who": "SISTER",
+   "text": "Look what he gave me!"
+  },
+  {
+   "id": "same",
+   "scene": "party",
+   "who": "NARRATOR",
+   "text": "That's your little sister. And that's the necklace your mom was wearing when she died.",
+   "hit": true
+  },
+  {
+   "id": "dads",
+   "scene": "party",
+   "who": "FIANCE",
+   "text": "It was my dad's. He's kept it for 20 years.",
+   "hit": true
+  },
+  {
+   "id": "welcome",
+   "scene": "shake",
+   "who": "VICTOR",
+   "text": "Welcome to the family, son."
+  },
+  {
+   "id": "count",
+   "scene": "shake",
+   "who": "NARRATOR",
+   "text": "Count his fingers.",
+   "hit": true
+  },
+  {
+   "id": "eyes",
+   "scene": "shake",
+   "who": "VICTOR",
+   "text": "She looks just like your mother.",
+   "hit": true
+  },
+  {
+   "id": "never",
+   "scene": "shake",
+   "who": "NARRATOR",
+   "text": "But there isn't one photo of your mom left. So how does he know?"
   },
   {
    "id": "cop",
    "scene": "office",
    "who": "NARRATOR",
-   "text": "So you became a detective. You've looked for that hand for 20 years."
-  },
-  {
-   "id": "perfect",
-   "scene": "party",
-   "who": "SISTER",
-   "text": "Isn't he perfect? We're getting married!",
-   "hit": true
-  },
-  {
-   "id": "sis",
-   "scene": "party",
-   "who": "NARRATOR",
-   "text": "She's your little sister. She was 4 that night. She doesn't remember any of it."
-  },
-  {
-   "id": "photo",
-   "scene": "locket",
-   "who": "NARRATOR",
-   "text": "You open the necklace. Your baby photo is still inside."
-  },
-  {
-   "id": "kid",
-   "scene": "party",
-   "who": "VICTOR",
-   "text": "So you're the kid who was under the bed.",
-   "hit": true
-  },
-  {
-   "id": "wait",
-   "scene": "party",
-   "who": "NARRATOR",
-   "text": "But he didn't look at the waiters. All 6 of them are police.",
-   "hit": true
-  },
-  {
-   "id": "paid",
-   "scene": "party",
-   "who": "VICTOR",
-   "text": "Arrest me, and you'll never know who paid me.",
-   "hit": true
+   "text": "You became a detective to find that hand, and he has no idea. But arrest him now, and he'll say he bought it. And he walks free."
   },
   {
    "id": "vote",
    "scene": "vote",
    "who": "NARRATOR",
-   "text": "Arrest him now, and break your sister's heart? Or let the wedding go on, and find out who paid him? A or B?"
+   "text": "Option A: tell your sister, and trap him together. Or option B: tell nobody, and slowly take everything he has?"
   }
  ]
 }
