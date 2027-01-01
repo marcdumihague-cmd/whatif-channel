@@ -333,4 +333,4 @@ LOOK 54.5 | the wrong move, and watch | Same, slightly nearer, caption move, and
 LOOK 55.0 | move, and watch him fall? | Arena: Brock drops onto the canvas with a wide mouth, you stand behind him with the phone, smug | ok
 LOOK 55.5 | watch him fall? | Dust beside his shoes, four stars round his head, you smirk down at him | ok
 LOOK 56.0 | watch him fall? | Last picture: he sits stunned, you on the phone above him, cards and button whole | ok
-VERDICT: PASS 2027-01-01 18:32 UTC [896110af54ec8d9af63f6e9ec4ddd16a]
+VERDICT: PASS 2027-01-01 18:33 UTC [896110af54ec8d9af63f6e9ec4ddd16a]
