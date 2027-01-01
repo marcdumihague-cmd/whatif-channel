@@ -42,7 +42,7 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 | Part 1 | Numbers (24 h) | For |
 |---|---|---|
 | songkd | 23 h: 16,847 views, 10,115 people, skip 24.9%, 3.2% likes, 621 comments (was called failed at 2-4 h with 3,414: too early) | ghost's, in reserve while the kidney series runs |
-| scholar1 | 21 h: 9,793 views, 5,874 people, skip 24.9%, 3.8% likes, 194 comments (A 102, B 2) | misterwhatif's reserve, after dog1 |
+| scholar1 | 21 h: 9,793 views, 5,874 people, skip 24.9%, 3.8% likes, 194 comments (A 102, B 2) | misterwhatif's reserve, after dog1. **New cut scholar2 (2027-01-01):** calm new opening, liar at 6 s, B = make him beg |
 | medal1 | 21,274 views, 12,741 people reached, 3.1% likes | already used: misterwhatif's fire1 is built on it |
 
 ## Didn't work (don't make again)

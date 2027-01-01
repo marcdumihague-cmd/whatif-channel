@@ -9,38 +9,38 @@
    "text": "Cross out my name. Give Zoe my 200,000 dollars."
   },
   {
-   "id": "all",
-   "scene": "office",
-   "who": "OFFICE",
-   "text": "All of it? Then you can't go to college."
-  },
-  {
-   "id": "never",
-   "scene": "office",
-   "who": "YOU",
-   "text": "She'd never take it from me. So never tell her."
-  },
-  {
    "id": "joy",
-   "scene": "s2",
+   "scene": "party",
    "who": "ZOE",
-   "text": "Somebody paid! I don't have to drop out! Who was it?"
+   "text": "Somebody paid! Who was it?"
   },
   {
    "id": "guilty",
-   "scene": "s2",
+   "scene": "party",
    "who": "GRANT",
    "text": "Guilty. I just couldn't watch you cry."
   },
   {
    "id": "kiss",
-   "scene": "s2",
+   "scene": "party",
    "who": "NARRATOR",
    "text": "So she kisses the wrong guy."
   },
   {
+   "id": "tell",
+   "scene": "office2",
+   "who": "OFFICE",
+   "text": "You can't go to college now. Just tell her!"
+  },
+  {
+   "id": "never",
+   "scene": "office2",
+   "who": "YOU",
+   "text": "She'd drop out before she takes my money."
+  },
+  {
    "id": "kept",
-   "scene": "s2",
+   "scene": "office2",
    "who": "NARRATOR",
    "text": "But you kept the letter."
   },
@@ -91,7 +91,7 @@
    "id": "vote",
    "scene": "s5",
    "who": "NARRATOR",
-   "text": "Option A: show her your name. Or option B: sign, and keep your secret?"
+   "text": "Option A: show her your name. Or option B: make him beg, then sign?"
   }
  ],
  "series": "scholar",

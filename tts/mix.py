@@ -1043,7 +1043,7 @@ elif name in ("dog1", "scholar1", "scholar2", "scholar2yt", "fire1", "quiz1", "m
         place(sfx, es("water/sizzle"), F("vote", 0.82) + 0.25, 0.2); place(sfx, whoosh(0.8), F("vote", 0.82) + 0.2, 0.25)  # the corner catches fire
         quiets += [(E(I["all"]) + 0.05, E(I["copy"])), (S(I["which"]) - 0.1, F("which", 0.42))]
     elif name.startswith("scholar2"):  # the pen across your name, the letter lands, the kiss goes quiet; from the burgers on = scholar1
-        place(sfx, whoosh(0.5), 0.02, 0.3); place(sfx, thump(), F("cross", 0.62), 0.35); place(sfx, whoosh(0.6), F("joy", 0.2), 0.2)
+        place(sfx, whoosh(0.5), 0.02, 0.3); place(sfx, thump(), F("cross", 0.62), 0.35); place(sfx, whoosh(0.5), F("joy", 0.55), 0.2)
         place(sfx, thump(), F("kiss", 0.56), 0.35); place(sfx, whoosh(0.5), S(I["kept"]) + 0.1, 0.2)
         for q in (0.45, 0.62, 0.8): place(sfx, thump(), F("change", 0.12) + q, 0.22)
         for q in (0, 1.1): place(sfx, es("phone/vibrate"), S(I["calls"]) + q, 0.4)

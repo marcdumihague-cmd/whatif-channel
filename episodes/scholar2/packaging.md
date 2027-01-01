@@ -7,11 +7,11 @@ What is tested: opening kind 3 (a secret act caught in the middle, calm) against
 ```
 I gave her my $200,000 scholarship and he took the credit 😳 Part 1
 Now it needs my signature by midnight... A or B? 👇
-A = show her my name, B = sign in secret
+A = show her my name, B = make him beg first
 Follow for Part 2 🔥
 #animation #crush #storytime
 ```
-Vote comments, once each: `A = show her my name 📄` / `B = sign it in secret 🤐`
+Vote comments, once each: `A = show her my name 📄` / `B = make him beg first 🧎`
 
 ## YouTube Shorts (the user uploads `scholar2-youtube.mp4`)
 Title: `I Gave Her $200,000 and He Took the Credit`
@@ -22,4 +22,6 @@ Where it comes from: first person + exact money is our best title shape on Insta
 
 ## The next parts
 - A (show her): she won't live on your money and wants to drop out; Grant says the letter is fake -> the school checks the signature in front of everyone -> Grant's dad is on the school board.
-- B (sign in secret): Grant owns your secret and wants a signature for himself -> he makes you do his exams -> Zoe finds the same signature on two papers.
+- B (make him beg, then sign): Grant serves burgers in your apron for a week -> he films you signing, so he owns your secret too -> Zoe sees the same hand on two papers.
+
+Vote on scholar1: A 102, B 2 ("sign in secret" tempted nobody), so B is new: you have the power over him.

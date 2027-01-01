@@ -1,0 +1,286 @@
+{
+ "duration": 46.934,
+ "lines": [
+  {
+   "id": "cross",
+   "scene": "office",
+   "who": "YOU",
+   "text": "Cross out my name. Give Zoe my 200,000 dollars.",
+   "start": 0.0,
+   "end": 3.866,
+   "at": [
+    0.0,
+    0.22,
+    0.46,
+    0.62,
+    1.42,
+    1.6,
+    1.78,
+    2.12,
+    2.93
+   ]
+  },
+  {
+   "id": "joy",
+   "scene": "party",
+   "who": "ZOE",
+   "text": "Somebody paid! Who was it?",
+   "start": 4.126,
+   "end": 6.61,
+   "at": [
+    4.13,
+    4.95,
+    5.87,
+    5.99,
+    6.21
+   ]
+  },
+  {
+   "id": "guilty",
+   "scene": "party",
+   "who": "GRANT",
+   "text": "Guilty. I just couldn't watch you cry.",
+   "start": 6.77,
+   "end": 9.398,
+   "at": [
+    6.77,
+    7.87,
+    7.91,
+    8.03,
+    8.33,
+    8.49,
+    8.67
+   ]
+  },
+  {
+   "id": "kiss",
+   "scene": "party",
+   "who": "NARRATOR",
+   "text": "So she kisses the wrong guy.",
+   "start": 9.558,
+   "end": 11.315,
+   "at": [
+    9.56,
+    9.92,
+    10.08,
+    10.3,
+    10.58,
+    10.74
+   ]
+  },
+  {
+   "id": "tell",
+   "scene": "office2",
+   "who": "OFFICE",
+   "text": "You can't go to college now. Just tell her!",
+   "start": 11.575,
+   "end": 14.043,
+   "at": [
+    11.57,
+    11.85,
+    12.13,
+    12.25,
+    12.35,
+    12.59,
+    13.43,
+    13.49,
+    13.71
+   ]
+  },
+  {
+   "id": "never",
+   "scene": "office2",
+   "who": "YOU",
+   "text": "She'd drop out before she takes my money.",
+   "start": 14.203,
+   "end": 16.315,
+   "at": [
+    14.2,
+    14.54,
+    14.76,
+    15.0,
+    15.26,
+    15.48,
+    15.68,
+    15.86
+   ]
+  },
+  {
+   "id": "kept",
+   "scene": "office2",
+   "who": "NARRATOR",
+   "text": "But you kept the letter.",
+   "start": 16.475,
+   "end": 17.571,
+   "at": [
+    16.48,
+    16.64,
+    16.74,
+    16.92,
+    17.1
+   ]
+  },
+  {
+   "id": "burger",
+   "scene": "s3",
+   "who": "NARRATOR",
+   "text": "Now she's at college with him. And you bring them their burgers.",
+   "start": 17.831,
+   "end": 21.844,
+   "at": [
+    17.83,
+    18.55,
+    18.81,
+    18.89,
+    19.09,
+    19.37,
+    20.35,
+    20.45,
+    20.55,
+    20.69,
+    20.87,
+    21.01
+   ]
+  },
+  {
+   "id": "change",
+   "scene": "s3",
+   "who": "GRANT",
+   "text": "Keep the change, burger boy. Some of us have a future.",
+   "start": 22.004,
+   "end": 25.288,
+   "at": [
+    22.0,
+    22.38,
+    22.54,
+    23.0,
+    23.16,
+    24.23,
+    24.28,
+    24.42,
+    24.54,
+    24.68,
+    24.76
+   ]
+  },
+  {
+   "id": "too",
+   "scene": "s3",
+   "who": "ZOE",
+   "text": "Didn't you want to go to college too?",
+   "start": 25.448,
+   "end": 27.255,
+   "at": [
+    25.45,
+    25.79,
+    25.89,
+    26.03,
+    26.11,
+    26.23,
+    26.31,
+    26.57
+   ]
+  },
+  {
+   "id": "calls",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Then her phone rings. It's the school.",
+   "start": 27.515,
+   "end": 29.823,
+   "at": [
+    27.52,
+    27.71,
+    27.84,
+    28.07,
+    29.04,
+    29.14,
+    29.21
+   ]
+  },
+  {
+   "id": "office",
+   "scene": "s4",
+   "who": "OFFICE",
+   "text": "Whoever gave you that money has to sign again by midnight. Or you're out.",
+   "hit": true,
+   "start": 29.983,
+   "end": 34.103,
+   "at": [
+    29.98,
+    30.18,
+    30.56,
+    30.7,
+    30.86,
+    31.1,
+    31.52,
+    31.56,
+    31.82,
+    32.06,
+    32.28,
+    33.18,
+    33.28,
+    33.52
+   ]
+  },
+  {
+   "id": "match",
+   "scene": "s4",
+   "who": "NARRATOR",
+   "text": "Grant's signature won't match. Only yours will.",
+   "start": 34.263,
+   "end": 37.169,
+   "at": [
+    34.26,
+    34.68,
+    34.94,
+    35.42,
+    36.34,
+    36.46,
+    36.7
+   ]
+  },
+  {
+   "id": "under",
+   "scene": "s4",
+   "who": "GRANT",
+   "text": "Sign it, burger boy. Or she loses everything.",
+   "start": 37.329,
+   "end": 40.469,
+   "at": [
+    37.33,
+    37.83,
+    38.19,
+    38.35,
+    38.97,
+    39.05,
+    39.29,
+    39.53
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "s5",
+   "who": "NARRATOR",
+   "text": "Option A: show her your name. Or option B: make him beg, then sign?",
+   "start": 40.729,
+   "end": 45.734,
+   "at": [
+    40.73,
+    41.13,
+    41.57,
+    41.87,
+    42.01,
+    42.15,
+    43.17,
+    43.19,
+    43.45,
+    43.99,
+    44.23,
+    44.35,
+    45.07,
+    45.15
+   ]
+  }
+ ]
+}
