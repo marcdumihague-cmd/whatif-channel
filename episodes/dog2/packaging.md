@@ -9,6 +9,6 @@ Caption: `caption.txt` (3 hashtags: `research/hashtag-count-2026-12-04.md`). Vot
 Follow-up choice of words: first person + exact money is our best title shape ("A Stranger Tipped Me $1,000,000").
 
 ## YouTube Shorts (the user uploads)
-Title: `I Saved Her Dog. He Got $50,000`. Same words as on screen.
+Title: `I Saved My Crush's Dog and Another Guy Got the $50,000` (one sentence, no full stop: user rule of 2026-12-31; replaces "I Saved Her Dog. He Got $50,000").
 Description: "I pulled my crush's dog out of the lake. He took the $50,000. But the dog was wearing a camera. Which one would you pick? 👇 #shorts #animation #crush"
 Thumbnail: the first frame.
