@@ -1067,6 +1067,7 @@ elif name == "coach1":  # cues mirror KEYS in video/src/co/Film.tsx; the one-han
     beat_ = es("heart/beat")
     hit1, touch = E(I["secret"]) + 0.2, E(I["foot"]) + 0.64
     push = touch + 1.27; crash = push + 0.4
+    place(sfx, whoosh(0.4), 0.2, 0.25); place(sfx, thump(), 0.44, 0.3)  # the jab that stops at your nose
     place(sfx, whoosh(0.4), F("punch", 0.55) - 0.1, 0.2); place(sfx, whoosh(0.5), hit1 - 0.25, 0.25); place(sfx, thump(), hit1, 0.7)
     place(sfx, es("metal/drop"), hit1 + 0.3, 0.1); place(sfx, es("splash/plunge"), hit1 + 0.3, 0.14); place(sfx, thump(), F("clean", 0.62) + 0.24, 0.22)
     place(sfx, es("phone/vibrate"), S(I["night"]) + 0.3, 0.3); place(sfx, click(), S(I["left"]) - 0.1, 0.4)

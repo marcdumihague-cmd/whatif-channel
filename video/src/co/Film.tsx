@@ -3,9 +3,9 @@ import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
 import tl from "../../public/coach1/timeline.json";
 import lips from "../../public/coach1/lips.json";
-import { Actor, FIT, Hand, Pose } from "../hq/body";
+import { Actor, FIT, Hand, PUNCH_LANDS, Pose } from "../hq/body";
 import { Cam, INK, Plane, Stage, camMove, clamp, dark, ease, easeOut, lerp, lipAt } from "../hq/core";
-import { guard, punch, shove, skid, slow, stopHand, sunk, thrown, twist, windmill } from "../hq/fight";
+import { Gust, guard, punch, shove, skid, slow, stopHand, sunk, thrown, twist, windmill } from "../hq/fight";
 import * as FX from "../hq/fx";
 import { BigFaces, SKIN } from "../hq/head";
 import { Brock, GOLD, Leo, VIOLET, You, gl } from "./cast";
@@ -34,12 +34,15 @@ export const KEYS = { HIT1, GO, CUT, TOUCH, SIDE, PUSH, CRASH, BUZZ: f("calls", 
 
 const TowelOn: React.FC<{ t: number; at: number; x: number; y: number; from: [number, number]; r?: number; s?: number }> = ({ t, at, x, y, from, r = 0, s: z = 1 }) => { const k = clamp((t - at) / 0.26); return <g transform={`translate(${lerp(from[0], x, k)} ${lerp(from[1], y, k) - Math.sin(k * Math.PI) * 130})`}><Towel s={z} r={r + (1 - k) * -200} /></g>; };
 const Title: React.FC<{ t: number }> = ({ t }) => <AbsoluteFill style={{ transform: "scale(0.8)", transformOrigin: "50% 200px" }}><FX.HookTitle t={t} l1="MY BULLY DOESN'T KNOW" l2="I'M HIS COACH" until={HIT1 - 0.1} y={250} c="#FFD21F" /></AbsoluteFill>;
-// 1. the glove is already at your nose, and you look bored
+// 1. the jab flies and stops at your nose, and you look bored
+const J = 0.42;
+const wind: Partial<Pose> = { ...guard, lean: 12, hip: 4, L: { x: 120, y: 75, h: 150, s: "glove", z: 2, hs: 1.3 } };
+const air = (t: number) => (t < J ? 0 : Math.exp(-5 * (t - J)) * Math.cos((t - J) * 16)); // its wind moves you a little
 const nose: Partial<Pose> = { ...guard, lean: 16, hip: 20, L: { x: 240, y: -130, h: 100, s: "glove", z: 2, hs: 1.28 } };
 const cocked: Partial<Pose> = { ...guard, lean: -10, hip: -34, crouch: 30, L: { x: 150, y: -60, h: 150, s: "glove", z: 2, hs: 1.45 }, move: "snap" };
-const Punch: React.FC<P> = ({ t, a, b }) => <><Stage cam={cuts(t, b, [[a, C(655, 790, 1.16, -2), C(665, 790, 1.23, -1)], [K1, face(275, 625, 1.55, 3), face(280, 620, 1.68, 1)]])}>
-  <Gym t={t} sign={false}><You t={t} x={990} face={-0.4} turn={-0.35} look={{ x: -0.7, y: 0.2 }} pose="handsPockets" emo="neutral" {...G} />
-    <Brock t={t} x={210} s={1.04} face={0.5} turn={0.45} pose={[[0, nose], [K1 - 0.05, cocked]]} emo={[[0, "smug"], [K1, "laugh"]]} {...G} {...say(t, "BROCK")} /></Gym></Stage><FX.Grade mood="golden" o={0.3} /><Title t={t} /></>;
+const Punch: React.FC<P> = ({ t, a, b }) => <><Stage cam={FX.kick(t, cuts(t, b, [[a, C(655, 790, 1.16, -2), C(665, 790, 1.23, -1)], [K1, face(275, 625, 1.55, 3), face(280, 620, 1.68, 1)]]), [J])}>
+  <Gym t={t} sign={false}><g transform={`rotate(${air(t) * 2.4} 990 1690)`}><You t={t} x={990} face={-0.4} turn={-0.35} look={{ x: -0.7, y: 0.2 }} pose="handsPockets" emo="neutral" {...G} /></g>
+    <Brock t={t} x={210} s={1.04} face={0.5} turn={0.45} pose={[[0, wind], [J - PUNCH_LANDS, { ...nose, move: "punch" }], [K1 - 0.05, cocked]]} emo={[[0, "smug"], [K1, "laugh"]]} {...G} {...say(t, "BROCK")} /><Gust t={t} at={J} x={850} y={760} s={1.1} /></Gym></Stage><FX.Grade mood="golden" o={0.3} /><Title t={t} /></>;
 // 2. story time stands still: the glove grows, you don't even blink; then it lands
 const Glove: React.FC<{ x: number; y: number; z: number; r?: number }> = ({ x, y, z, r = 0 }) => <g transform={`translate(${x} ${y}) rotate(${r}) scale(${z})`} stroke={INK} strokeWidth={9} strokeLinejoin="round" strokeLinecap="round">
   <path d="M-150 150L-420 560H-60L60 190Z" fill={"#E09B74"} /><path d="M-190 90L-70 205L-120 275L-250 160Z" fill="#FFFFFF" /><path d="M-196 96C-250 -40 -190 -190 -40 -214C90 -234 190 -150 196 -20C200 90 130 190 10 212C-80 228 -160 180 -196 96Z" fill={GOLD} />

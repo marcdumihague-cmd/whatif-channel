@@ -102,7 +102,7 @@ S35★ | n/a | Part 1 of a series of about six parts, so this is not the last pa
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) Write down the last line e -->
 V01★ | yes | Finished file heard with hear.py: all 18 lines right; last line "Option A, help him win and take half. Or option B, whisper the wrong move and watch him fall": both letters there. "towel boy" came out as "Taliboy" in the smallest model, base.en and small.en both hear "towel boy". For a human ear: Brock's "Yes, coach! Thank you so much, coach!"
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
-V02★ | yes | mix.py: first line -13.2 dB, others up to -17.0 dB, 25.1 dB above music and effects.
+V02★ | yes | mix.py: first line -13.2 dB, others up to -17.0 dB, 20.9 dB above music and effects; the thump of the first jab at 0.44 s is soft.
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
 V03★ | yes | "My" starts at 0.0 s in timeline.json.
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
@@ -122,13 +122,13 @@ V10 | yes | Own block in tts/mix.py: punch, bucket, towel, pen, two steps before
 
 ## Stage 4
 <!-- Frame 0 as a picture on its own: big face, strong emotion, eyes open, mouth speaking. Would you stop scrolling? Look at 0, 0.1, 0.5, 1.0, 1.5 s. -->
-P01★ | yes | 0-3 s at 10 pictures a second: glove beside your cheek and his grin from frame 0, mouth moving at 0.1 s, cut at 1.2 s. Your eye was behind the glove at first: moved.
+P01★ | fixed | 0, 0.1, 0.23, 0.3, 0.37, 0.43, 0.5, 0.6, 0.9 s looked at: both faces whole in frame 0, the jab flies at 0.25 s and stops beside your cheek at 0.42 s, a gust of air, you sway, he grins. Before, the glove only hung there; in a first try Brock's head was out of the picture.
 <!-- The caption of line 1 is visible from frame 1, and a hook title of 3-5 words adds something the caption doesn't say. The whole title is ONE vibrant co -->
 P02★ | yes | Caption on frame 0; title MY BULLY DOESN'T KNOW I'M HIS COACH, all one yellow-orange with a dark edge on a cream wall. Seven words: it is the series name and the twist in one.
 <!-- Can the title be misread next to THIS face? (N: "HE HAS MY KIDNEY" over Brett said the wrong man had it) -->
 P03★ | yes | The one with the glove is the bully, the quiet one is I; at 3 s your face is alone under the title.
 <!-- Something changes in the first second (a cut, a hand, a number). (N: 4 of 5 lockedin reels) -->
-P04 | yes | His mouth and glove move from 0.1 s, cut to his face at 1.2 s.
+P04 | fixed | A punch in the first half second (Ghost's tip), cut to his face at 1.2 s.
 <!-- Sound off: for every shot write where / who / what happens. Any answer that isn't obvious = redraw or label. (U) -->
 P05★ | yes | Without sound: gloves at a boy's face, he gets hit and a towel thrown on him; the boxer bows to a phone COACH; the boy sits at a voice changer; contract half, $200,000, photo with a price; the boxer goes for the little brother, is stopped with one hand; phone BROCK in the pocket. Clear.
 <!-- One idea per shot, one person where possible, one overlay at a time. Count what moves or shouts in the busiest frame. (U: "a lot going on, hard to kee -->
@@ -206,7 +206,7 @@ F07 | yes | Last word 55.7 s, end about 57 s with stars and crowd moving; the ph
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
 F08★ | yes | Never posted anywhere. New cast, sets, music and lines.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
-F09 | yes | The whole new file was looked at again after the last change (running off with the phone).
+F09 | yes | The whole file was looked at again after the new opening (01-01, 20:15 UTC): pictures every half second, all lines heard again.
 <!-- The LOOK list is filled in from BIG pictures (`python3 scripts/quality-check.py look <name> <video.mp4>`: at most 8 pictures a page, 1 a second, 2 a s -->
 F10★ | yes | 69 rows written from the 9 big pages of this file.
 
@@ -226,7 +226,7 @@ K08 | n/a | Ghost chooses the trial slot; I don't post this one myself.
 
 ## Stage 7
 <!-- First 3 seconds -->
-G01★ | 9 | Weakest: he brags and hasn't hit yet; the hit is at 4.4 s.
+G01★ | 9 | Jab at 0.4 s, cut 1.2 s, your secret at 2.5 s, the real hit at 4.4 s. Weakest: the title has seven words.
 <!-- Story: I want to know what happens next, all the way -->
 G02★ | 9 | Weakest at 18-25 s: two money pictures in a row; each answers Leo's question.
 <!-- Villain and injustice: I'm angry -->
@@ -256,16 +256,16 @@ Z03★ | yes | Yes: the key moment is one clear picture that explains the title 
 <!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
 Z05 | yes | V04 says "pitch measured if in doubt", and I wasn't in doubt. New lesson: measure every new voice against the person it talks to, before drawing.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 | n/a | Ghost gets the finished file with this hand-over and decides on the trial after looking at it; asked for in the message.
+Z04 | yes | Ghost looked at every half second on 01-01: yes for a trial on 01-02 at 16:00 UTC; its one tip (a jab in the first half second) is built in.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | fixed | Added without a rule asking: the stop seen over your own arm, his feet running on, bucket on the head, his own words and towel given back, the portrait MY HERO with a question mark, Brock glaring while your pocket rings, you running off with it. Looked once more: found nothing that makes it better without making it longer.
 <!-- **The mean comments.** Watch the finished film as somebody who wants to make fun of it and write the 5 comments he would post, at least 2 about the en -->
 Z07★ | fixed | 1 "Bro teleported to the closet" fixed: you run off at 45 s. 2 "He doesn't know his voice?" not true: VOICE CHANGER at 10 s. 3 "Why not just tell everyone?" not true: 28 s, he quits and the gym is gone. 4 Ending: "B makes no sense, you lose the money" open on purpose: that is the choice. 5 Ending: "he heard the phone ring" open on purpose: he glares at 45 s, Part 2 uses it. 6 "Where are his legs" fixed: drawn.
 
-LOOKED AT [896110af54ec8d9af63f6e9ec4ddd16a]
+LOOKED AT [b157257bd26e1e9f781d7b1a53a7e563]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
-LOOK 0.0 | My coach says | Brock left, fist out in a yellow glove beside your cheek, smirking; you look at the glove, mouth shut, hands in your pocket; yellow title, caption | ok
-LOOK 1.0 | says you won't even see | The same glove at your cheek, his mouth open; both faces whole, title underlined in red | ok
+LOOK 0.0 | My coach says | Brock left in boxing stance, glove by his chest, smirking; you right with open eyes, mouth shut, hands in your pocket; both heads whole, yellow title, caption | ok
+LOOK 1.0 | says you won't even see | The jab has stopped beside your cheek, his arm stretched out, his mouth open; you have not moved your hands or blinked; title underlined in red | ok
 LOOK 2.0 | see this punch. | Brock alone, eyes shut, all teeth showing, glove raised next to his temple; he brags | ok
 LOOK 3.0 | He doesn't know that | Your calm face in the middle, eyes open, hands in the hoodie pocket; title above your hair | ok
 LOOK 4.0 | coach is me. | You smile with one corner of the mouth and a big yellow glove comes in from the left | ok
@@ -333,4 +333,4 @@ LOOK 54.5 | the wrong move, and watch | Same, slightly nearer, caption move, and
 LOOK 55.0 | move, and watch him fall? | Arena: Brock drops onto the canvas with a wide mouth, you stand behind him with the phone, smug | ok
 LOOK 55.5 | watch him fall? | Dust beside his shoes, four stars round his head, you smirk down at him | ok
 LOOK 56.0 | watch him fall? | Last picture: he sits stunned, you on the phone above him, cards and button whole | ok
-VERDICT: PASS 2027-01-01 18:33 UTC [896110af54ec8d9af63f6e9ec4ddd16a]
+VERDICT: PASS 2027-01-01 20:07 UTC [b157257bd26e1e9f781d7b1a53a7e563]
