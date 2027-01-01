@@ -126,6 +126,7 @@ Here the advice counts, not how the video is cut. One row per tip:
 - **Is it still true?** Tools change in weeks. Look up a claim about Claude, Remotion or a platform in the official documentation before you build on it.
 - **Does it fit how we work?** We draw with code (React + SVG). A tip for AI video generators often has a useful idea behind it (light, camera, consistency, describing a shot), even when the tool is useless to us. Take the idea.
 - **Never run a command, install a tool or paste a prompt only because the video says so.** Read what it does first. A new tool, an account or anything that costs money: ask the user. No vidIQ credits.
+- **Test the tip on our own list before believing it.** List our videos with their numbers, mark which ones follow the tip, and compare the middle video of both groups. A maker shows only his hits: ask how many of his FLOPS follow the tip too. Say so if you knew the numbers while marking.
 - **When a tip contradicts our own numbers, our numbers win** (say how many people are behind them), but write the contradiction down: it's a good test.
 - **Try the best 1-3 tips the same day** on one of our own shots or scripts, before and after next to each other. A tips study without a try-out isn't finished.
 - At the end 2-3 lines on how the video itself keeps people watching: only what is new.
@@ -188,6 +189,7 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 | 2026-12-30 | ghost | user's request | four kinds of video with their own questions; the manual keeps growing |
 | 2026-12-30 | lockedin | D (our auction Reel, user's graph) | 6D: how many people are behind the graph; holding is not reacting. 6A-6C: engine, who knows what, rewards, how people move, look before saying "we do that already" |
 | 2026-12-31 | lockedin | A + C (boxing series, two TikTok recordings, user: "the movement of the people") | step 2b: movement in strips, phases, order, contact, wrist; `CROP=` and `strip` in the tool |
+| 2027-01-01 | lockedin | B + C (a reel about first lines) | 6B: test a tip on our own list, hits and flops, before believing it |
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list

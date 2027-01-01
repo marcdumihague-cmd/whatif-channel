@@ -82,3 +82,6 @@ and small tests (under ~1,000 people) count for nothing.
 | Someone who knows the truth but can't talk (pet, baby) reacts to every lie | dog2 | any story with a liar |
 | the villain's own phone, watch or mirror shows what he hides, only the viewer sees it | blind1 | any liar story |
 | the same line said twice in one video by two people, the second time it means the opposite ("the police are here, thief!") | blind1 | a payoff part, when the villain is caught |
+| the villain's insult fills the screen, then the camera pulls back without a cut: it is playing on a phone or a big screen, and people are watching | first-line study, 2027-01-01 | an opening, a public humiliation |
+| everything the villain took is grey, and each thing gets its colour back the moment you win it back | first-line study | a series about a house, a company, a family |
+| one person who doesn't know the secret sits there eating; bored face held for a second, then the eyes pop open and the food sinks | first-line study | the reveal |

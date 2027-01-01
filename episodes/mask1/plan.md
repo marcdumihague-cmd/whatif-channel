@@ -27,6 +27,10 @@ He doesn't know two things: that it's you under the mask, and that Midnight take
 - **B wins (go down, so he bets everything next week):** 2: Rick is rich for a week, throws you out, and Nana sells tickets for the rematch. 3: he bets the money he stole from Mom, all of it. 4: his bookmaker finds out who Midnight is.
 - Later for both: Rick hires a man to break Midnight's hand and picks "the weakling" to open the door; Mom sees the bruise; the unmasking is the finale, in front of everyone he ever laughed with.
 
+**First lines for Part 2, ready for both results (2027-01-01; the question stays open, the ending is not told):**
+- A wins: RICK in an apron: "Don't you dare tell your mom I have to call you sir!" / NARRATOR: "Yesterday he called you a weakling."
+- B wins: RICK throwing money: "I bet against that loser, and now I'm rich! Get out of my house!" / NARRATOR: "He has no idea who let him win."
+
 ## Openings: 5 really different versions (line 1 + picture at 0 s)
 1. **He screams at you across the ropes.** RICK: "Break him! I bet my wife's house on this!" He hangs over the ropes, purple with rage, waving a house key, big in front; you in the mask take a hit and look straight at him.
    NARRATOR: "That's your stepdad. And he has no idea it's you." *Known at 1 s: a man bet a house. 3 s: against you. 5 s: he doesn't know.*

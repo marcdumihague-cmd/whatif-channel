@@ -60,7 +60,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **S02 ★** No scene-setting ("This morning", "One day", "It's Monday"), no "imagine", no promise of what comes, no narrator explaining the premise. (U)
 - **S03 ★** What does the viewer know after 1, 3 and 5 seconds? Write the three answers. The villain's threat or insult is heard by second 5. (N: every curve loses most of its people before second 5-6) Does line 2 tell something NEW (a secret, a stake), or only what the picture already shows? When does the hero get his first hope: by second 10-12? (hint: dog2's curve, 2026-12-31)
 - **S04** Seconds 3-6 keep the fight going: no jump back in time, no neutral speaker, no rule line. (N: rule line after the hook cost ~40%)
-- **S05** Which question is open after 5 seconds, and at which second is it answered?
+- **S05** Which question is open after 5 seconds, and at which second is it answered? Write it in the viewer's own words and mark it WHY ("why does he let her?"), WHEN ("when does he find out?") or NEITHER, **before posting**. Do line 1, line 2 or the title already tell how it ENDS? Then rewrite: they may tell the secret, never the outcome. (H, outside reel 2027-01-01. A "why?" alone proves nothing: 10 of our 13 openings with one stayed under 5,000 views)
 
 **The story**
 - **S06 ★** Put "but" or "so" between every two lines. Where only "and then" fits, rewrite. (H, two outside reels)
@@ -242,4 +242,5 @@ New IDs go at the end of their stage; never reuse an old ID. Change it on `main`
 | 2026-12-30 | ghost | first use: jail1, kidney3, forgot1 (lockedin), all "finished" | made WITH the list from the first idea on, `mistakes`, Z05 (user); improve or drop (user); answers only after looking; P16 lower panels; P13 listeners' mouths and eyes |
 | 2026-12-31 | ghost | the user: "there should be no minimum or maximum... I want to go overboard" | Z06 without a number (it asked for 3 ideas for one hour: a quota becomes the new "enough"); Z01 and I11 lost their "3" too; `extras.md` |
 | 2026-12-31 | ghost | the user: "I don't want you doing enough, I want you doing the best possible" | Z06, a PASS is the minimum, no more limit of two rounds; the gate also refuses an older PASS without Z06 |
+| 2027-01-01 | lockedin | a tips reel about first lines, checked against 18 of our own trials | S05: the question in the viewer's words, WHY / WHEN / NEITHER, and no ending given away |
 | 2026-12-30 | lockedin | forgot1, called finished before; 11 fixes in 2 rounds | I11 everyday tools; P16 things held up; P29 small pictures; P30 the person is in the action |
