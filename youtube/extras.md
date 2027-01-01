@@ -93,3 +93,6 @@ and small tests (under ~1,000 people) count for nothing.
 | a character says out loud what the viewer is thinking ("Why don't you just tell her?!"), and the answer comes within 2 s | jeep study | every story with an obvious objection |
 | a bar of small pieces fills up with every step | jeep study | 7 days, 5 bids, 3 strikes |
 | the last step shows a place or a person nobody has seen yet, not just a bigger version | jeep study | the payoff |
+| the wrong hand goes up behind her at the very moment she asks "Who was it?" | scholar2 | any liar who takes the credit |
+| the object from the first second (the letter with your name crossed out) is kept, and comes back as the winning card | scholar2 | every hidden good deed |
+| each vote option plays as its own little shot: her face with the letter, him begging, your pen signing | scholar2 | every vote |

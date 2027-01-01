@@ -26,3 +26,5 @@ Why: first person + exact money is our best title shape (tip1 6,767 views and do
 Title: `He Offered Me $50,000 to Delete This Video`
 Description: "He offered me $50,000 to delete what my crush's dog filmed. So I pressed play. What would you do? 👇 #shorts #animation #crush"
 Thumbnail: the first frame. No vote words, no "you voted".
+
+Backup of the finished file: `media` branch, `dog3.mp4` (not a trial; PASS 2027-01-01).

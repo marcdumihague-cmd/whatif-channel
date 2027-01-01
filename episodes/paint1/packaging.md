@@ -38,3 +38,5 @@ kindly while he wipes his boots. 5. Overheard call: his dad asks "is the cat gon
 Nobody raises his voice before second 8, the viewer has the secret by second 2, and the cruelty is worse because he is nice about it. "Dead husband" is now told by Nora and the photo (17-20 s).
 Tested on viewers: not yet.
 - paint1-youtube was deleted 2027-01-01: its last line had option letters. Before YouTube, make a cut whose last line is "Show him? Or empty his basement tonight? What would you do?"
+
+Before any use outside the Ghost trial: render again. The trial file was made without `tts/wordtimes.py` (51 of 120 caption words over 0.25 s off the voice, worst 0.94 s; found 2027-01-01). The times are in timeline.json now.
