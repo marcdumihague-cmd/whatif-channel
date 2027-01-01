@@ -57,7 +57,7 @@ Everything here is a HINT: 1 series, 1 maker. All sheets looked at (2 pictures a
 He flew ~5 pictures before the glove, the fist drew a loop, the wrist folded ~90 degrees, hips and feet stood still, no held contact, all parts arrived almost together (0.46-0.62 s).
 
 ## Tried the same day: the punch in our own kit
-`video/src/hq/fight.ts` (`punch`, `hurt`, `twist`, `shove`) and `move: "punch" | "hit" | "snap"` on any pose in `hq/body.tsx`. Test film: `hq/fighttest.tsx` (old and new under each other). Looked at every picture:
+`video/src/hq/fight.tsx` (`punch`, `hurt`, `twist`, `shove`) and `move: "punch" | "hit" | "snap"` on any pose in `hq/body.tsx`. Test film: `hq/fighttest.tsx` (old and new under each other). Looked at every picture:
 the fist flies straight and lands on the exact frame, the wrist stays within 10 degrees, heel, hip, chest, arm go one after another, the head of the other one goes first, and there is a held contact. Old films do not change
 (6 stills of mask1 before and after: identical files). Not proven on views, and I can't watch it run: the user judges the motion.
 

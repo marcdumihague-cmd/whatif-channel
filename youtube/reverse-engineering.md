@@ -66,6 +66,7 @@ Count pictures and write for each one:
 4. **Path:** does the hand travel in a line, an arc or a loop? How far does the wrist bend from the forearm?
 5. **Weight:** which foot carries it, when do the knees bend, what slides?
 6. **The world:** what answers the movement (camera, cloth, dust, other people)?
+Then look at the 5-8 most important ones again LARGE (3 pictures a row, 640 wide): the small strip gives the count, only the large one shows which way the trunk turns, what the free arm and the head do (usually the OPPOSITE way) and who pulls whom. Write down the surroundings too: air, ground, far objects, sound, camera, and how many pictures AFTER the blow each one answers.
 Then make the same strip of OUR version of that action and put it next to it. The difference is the finding.
 
 ## 3. Get the words
@@ -193,6 +194,7 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 | 2026-12-31 | lockedin | A + C (boxing series, two TikTok recordings, user: "the movement of the people") | step 2b: movement in strips, phases, order, contact, wrist; `CROP=` and `strip` in the tool |
 | 2027-01-01 | lockedin | B + C (a reel about first lines) | 6B: test a tip on our own list, hits and flops, before believing it |
 | 2027-01-01 | lockedin | B + C (a toy jeep in 10 steps) | 6C: what can a picture trick TELL; crop for a reel inside the Instagram feed |
+| 2027-01-01 | ghost | C (a fight scene, user: "the fight mechanics... and the details of everything surrounding it") | 2b: see the same move LARGE (3 pictures a row), ask what goes the other way and what the surroundings do after it |
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list

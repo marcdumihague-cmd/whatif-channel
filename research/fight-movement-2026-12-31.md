@@ -2,7 +2,7 @@
 
 User, after mask1: "I want the wrist movement to be a bit more natural and realistic. For future fights in videos, find a way to make it more
 realistic. Study some real movement and look at competitors and the video I will send you." mask1 itself stays as it is.
-**Status: done. Real movement read (search summaries, not the full papers), our punch measured, the user's videos studied (`best-fighter-study-2026-12-31.md`, 1 competitor), and the new punch is in the kit: `video/src/hq/fight.ts`. Still open: how it does in a posted video.**
+**Status: done. Real movement read (search summaries, not the full papers), our punch measured, the user's videos studied (`best-fighter-study-2026-12-31.md`, 1 competitor), and the new punch is in the kit: `video/src/hq/fight.tsx`. Still open: how it does in a posted video.**
 
 ## What our punch did (mask1, 42.55-43.55 s, looked at all 30 frames)
 1. The opponent flies BEFORE the glove arrives: sparks and his fall start on one frame, the glove reaches his height about 5 frames later.
