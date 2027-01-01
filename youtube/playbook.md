@@ -31,8 +31,12 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
       narrator line explaining the premise: second 0 is the premise's best example happening; the text hook carries
       the rule (thoughts Short: ~40% left at 0:01 on TikTok).
 - [ ] Seconds 3-6 keep the fight going (3 curves on 3 accounts, 2026-12-28/29: kidney1, texts1, auction all lose ~40-55% by second 5-6, then stay nearly flat): no jump back in time,
-      no explaining, no neutral speaker; the villain's threat or insult is heard by second 3-5.
-- [ ] Line 1 never sets the scene ("This morning...", "One day..."): it's the most shocking line, best shouted by a character (user, 2026-12-28).
+      no explaining, no neutral speaker; what the villain does to you is clear by second 3-5 (he need not shout it).
+- [ ] Line 1 never sets the scene ("This morning...", "One day..."): it's the most shocking line (user, 2026-12-28).
+- [ ] **Not always somebody screaming at somebody (user, 2027-01-01: "try starting with something different").** Choose a kind the last two videos of ALL channels did not use, loud and clear to hear but not shouted:
+      (1) the proof in close-up (two baby bracelets, a hand with 4 fingers); (2) the impossible picture (your own photo on a coffin); (3) a secret act caught in the middle (someone swaps, hides, signs, cuts);
+      (4) a friendly villain: a kind voice, a cruel deed in the same picture; (5) a whisper or a phone call you were not meant to hear; (6) your own calm line that shows your power; (7) something starts to count down or break.
+      A shouted insult is the eighth kind, at most 1 video in 4.
 - [ ] No rule line after the hook: show a second example in action (the rule line cost ~40%, lies Short).
 - [ ] No promise line, no recap in the last third, fewest words on context.
 - [ ] Dialogue first; introduce every character the first time; dialogue lines 2-8 words.
@@ -179,7 +183,7 @@ tens of thousands of views, like own1's 386K reach). The 5% / 3.5% likes/reach l
 7. (user, 2026-12-05) After every insights check: push only what's NEW (grep lessons/playbook/research first);
    a repeat finding gets at most a one-line "confirmed again" with its numbers, never a re-written lesson.
 6. (from GHOST Part 1, 60K views + 859 follows on a new account, `research/ghost1-why-it-worked-2026-12-05.md`)
-   End on a dilemma with an obvious 3-word answer; give the viewer a secret by second 5; line 1 is an insult or threat; two escalations
+   End on a dilemma with an obvious 3-word answer; give the viewer a secret by second 5; line 1 opens on the secret or the cruelty (kinds of openings: section B); two escalations
    in the last 20 s; judge a reel at 12-24 h, not 1 h.
 8. (2026-12-17, `research/eyes-study-own1-2026-12-17.md`) **Judge a trial by likes/reach at 2-3 h, not watch %.** Every
    trial kept 55-69% watch, hit or flop; likes/reach separated them: own1 6.5%, GHOST's best parts 3.6-5.3%, stalled
