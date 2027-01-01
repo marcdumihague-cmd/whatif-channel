@@ -32,6 +32,7 @@ things to change, so that nothing is stuck on old information. I don't want some
 | `youtube/playbook.md` | what works, with the numbers behind it | a number confirms or breaks something | all |
 | `youtube/lessons.md` | diary of every do and don't | the same day | all |
 | `youtube/hq-animation.md` | how to draw and animate, mistakes to skip | every film made in these styles, every picture tip | all |
+| `youtube/film-look.md` (+ `video/film3d/`) | option: 12 rules for a realistic 3D picture, with the cartoon version of each | a study or a try-out about light, 3D or realism | all |
 | `youtube/viral-notes.md` | why such videos break out, script engine | new proof about scripts and hooks | all |
 | `youtube/voice.md` | how the narrator writes and talks | the user comments on scripts | all |
 | `youtube/motion.md` | movement, sound and clarity rules | the user comments on pictures or sound | all |

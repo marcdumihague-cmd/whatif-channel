@@ -83,6 +83,7 @@ environment, which allows the Hugging Face hosts the models download from.
    **Advanced styles (2026-12-27):** animated-film look (`video/src/hq/`) and black-and-white comic look (`video/src/kd/`) for vertical
    videos: read `youtube/hq-animation.md` first (own cast per channel; not proven on views yet). **Every session that learns something
    new about these styles improves that guide the same day and pushes it to `main`** (user rule, 2026-12-27).
+   **Option (user, 2027-01-01):** the realistic "film look" in real 3D, 12 rules: `youtube/film-look.md`, code `video/film3d/`. Only as an option; the cartoon stays our style.
    **misterwhatif videos are made in this style from now on (user, 2026-12-27):** cast NOAH, NORA, COLE, code `video/src/tx/`.
 4. Sound: `.venv-qwen/bin/python tts/mix.py <name>` mixes voice + a generated music bed + generated
    phone/knock effects into `mix.wav` (all synthesised, nothing to license; cues mirror the shots).

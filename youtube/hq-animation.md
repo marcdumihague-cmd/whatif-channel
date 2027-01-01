@@ -383,6 +383,22 @@ From `research/one-hand-stop-study-2027-01-01.md`; example to copy: `src/hq/catc
 Sound: quiet for 0.3-0.7 s, dull crack at +0.03 s, deep boom at +0.1 s. In `tts/mix.py` put the hit cue 0.1 s after the picture, and no riser into it.
 Once per video, at most. Look at every picture from 0.3 s before to 0.5 s after each hit.
 
+## Things that break, and a body that flies through them (`smash.tsx`, 2027-01-01, lockedin; not proven on views yet)
+From `research/calm-king-fight-study-2027-01-01.md`; example: `src/hq/smashtest.tsx` (7 s, `ENTRY=src/hq/smashtest.tsx`, comp `SmashTest`).
+```tsx
+<Smash t={t} x={..} y={..} w={440} h={1540} hit={[405, 680]} crack={touch} burst={push} dir={[-900, 0]} hang={1.2}>{bricks}</Smash>
+```
+- **Something lands on it: `crack` first, `burst` 0.2-0.3 s later, when he pushes OFF.** Something flies through it: only `burst`. `children` = what is painted on it (bricks, a locker door, a vending machine); change `c`, `side`, `dust` for wood, metal, glass.
+- `dir` = where the force goes; `hang` = seconds the pieces float before they all fall on the same picture. 0.3 in a fast shot, ~1 s without sound as the big moment (once per video).
+- **Flicked away:** `folded` (hips first, arms and legs left behind), then `unfold`, then `allFours`. `through(t, start, speed, [wall1, wall2])` gives the distance: a third slower after each wall. The camera flies along: he stays in the picture, the world moves.
+- **At `burst` the near side of the wall has to touch his back.** Look at the 4 pictures before it: in our first try he was already inside the wall.
+- **Jump off a wall:** turn the whole `Actor` 90 degrees in a `<g>` around his feet, `shadow: false`; constant speed until the touch, hold the crouch ~0.25 s, then `Smear` while he shoots off. Keep the whole wall in the picture.
+- A flick needs the finger at his FOREHEAD (`L: {x: 395, y: -215}` for two people of the same size).
+- **All fight tools together:** blows, kicks, dodges = "A punch that looks real"; winning without moving = "The one-hand stop"; breaking and flying = here.
+
+## The film look (an option, not our style)
+Real 3D in 12 steps, each with its cartoon version: **`youtube/film-look.md`** (code `video/film3d/`). Use its list also for cartoons: when a picture looks cheap, find the ONE row that is missing; usually it is 4 (a soft shadow where things touch).
+
 ## From black and white to colour (`video/src/kd/Film4b.tsx`, 2026-12-31, ghost: `kidney4b`; not proven on views yet)
 - Keep ONE thing in colour in the black and white film: the thing the hero promises (here a blue postcard of the ocean). At the payoff the camera pushes into it and the next shot is in full colour.
 - Give a villain who demands something a second panel with the face of the person he demands it from; a still money shot became the funniest one.
