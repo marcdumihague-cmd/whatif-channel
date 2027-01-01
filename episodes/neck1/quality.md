@@ -185,6 +185,7 @@ P30 | yes | The hand is seen taking the necklace from her neck at 7.5-8.5 s
 P31★ | yes | Heart on mom's chest and on the sister's chest, badge on your jacket, seen large
 <!-- The LAST picture opened on its own, full size: is it as good as frame 0? One clear thing to look at, nobody half hidden behind somebody else, a set th -->
 P32★ | yes | You smiling with crossed arms, Victor worried next to you, both faces free
+P33 | n/a | No blow, slap, throw or fall in it: all 86 half seconds seen again at 17:18 UTC
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
@@ -317,4 +318,4 @@ LOOK 40.5 | B: tell nobody, and slowly | Follow for Part 2 readable, his eyes be
 LOOK 41.0 | and slowly take everything he | Follow sign ticks with small sparks above his brow | ok
 LOOK 41.5 | slowly take everything he has? | Last words on two lines under both chins | ok
 LOOK 42.0 | everything he has? | You smirk, Victor shuts his worried eyes, cards readable | ok
-VERDICT: PASS 2027-01-01 12:42 UTC [d4f0d1ef1ef7afaefb842d7f160e4cd5]
+VERDICT: PASS 2027-01-01 17:17 UTC [d4f0d1ef1ef7afaefb842d7f160e4cd5]
