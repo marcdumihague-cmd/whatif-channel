@@ -1359,7 +1359,7 @@ elif name in ("dog3", "dog3yt"):  # cues mirror video/src/dg/Film2.tsx
     a_, b_ = int(S(I["replay"]) * SR), int(E(I["replay"]) * SR); seg = sosfilt(butter(2, [260, 3600], "band", fs=SR, output="sos"), voice[a_:b_]); voice[a_:b_] = (seg * np.sqrt((voice[a_:b_] ** 2).mean() / max(1e-9, (seg ** 2).mean()))).astype(voice.dtype)
     place(sfx, wet, F("water", 0.2), 0.2); place(sfx, es("water/pour"), S(I["poured"]) + 0.12, 0.28)
     place(sfx, es("metal/drop"), F("could", 0.55), 0.14)
-    place(sfx, es("metal/drop"), F("cuffs", 0.75), 0.3); place(sfx, bark, E(I["cuffs"]) + 0.02, 0.24)
+    place(sfx, es("metal/drop"), F("cuffs", 0.55), 0.3); place(sfx, bark, E(I["cuffs"]) + 0.02, 0.24)
     place(sfx, es("door/creak"), F("off", 0.5), 0.18); place(sfx, bark, F("runs", 0.55), 0.24)
     place(sfx, wet, S(I["made"]) - 0.2, 0.12); place(sfx, es("siren/pass"), S(I["far"]) - 0.2, 0.06)
     for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.28)

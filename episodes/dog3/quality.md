@@ -259,3 +259,70 @@ Z04 |  |
 Z06★ |  | 
 <!-- **The mean comments.** Watch the finished film as somebody who wants to make fun of it and write the 5 comments he would post, at least 2 about the en -->
 Z07★ |  | 
+
+LOOKED AT [70eaf4a72298dfe279e770d971ce4053]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | Delete it, and the 50,000 dollars is you |  | 
+LOOK 1.0 | Delete it, and the 50,000 dollars is you |  | 
+LOOK 2.0 | Delete it, and the 50,000 dollars is you |  | 
+LOOK 3.0 | Say that again. Louder. |  | 
+LOOK 4.0 | Say that again. Louder. |  | 
+LOOK 5.0 | Say what again? |  | 
+LOOK 6.0 | Say what again? |  | 
+LOOK 7.0 | You voted play it now. So you press play |  | 
+LOOK 8.0 | You voted play it now. So you press play |  | 
+LOOK 9.0 | You voted play it now. So you press play |  | 
+LOOK 10.0 | Wait. That's Noah in the water! |  | 
+LOOK 11.0 | Wait. That's Noah in the water! |  | 
+LOOK 12.0 | Wait. That's Noah in the water! |  | 
+LOOK 13.0 | Cole? You poured it on yourself? |  | 
+LOOK 14.0 | Cole? You poured it on yourself? |  | 
+LOOK 15.0 | Cole? You poured it on yourself? |  | 
+LOOK 16.0 | That's A.I.! He made it on his phone! |  | 
+LOOK 17.0 | That's A.I.! He made it on his phone! |  | 
+LOOK 18.0 | Could be fake. Hands, kid. |  | 
+LOOK 19.0 | Could be fake. Hands, kid. |  | 
+LOOK 20.0 | Okay. Then play the last minute. |  | 
+LOOK 21.0 | Okay. Then play the last minute. |  | 
+LOOK 22.0 | Delete it, and the 50,000 dollars is you |  | 
+LOOK 23.0 | Delete it, and the 50,000 dollars is you |  | 
+LOOK 24.0 | Delete it, and the 50,000 dollars is you |  | 
+LOOK 25.0 | Hands behind your back. |  | 
+LOOK 26.0 | You saved him. And I kissed Cole. |  | 
+LOOK 27.0 | You saved him. And I kissed Cole. |  | 
+LOOK 28.0 | You saved him. And I kissed Cole. |  | 
+LOOK 29.0 | You saved him. And I kissed Cole. |  | 
+LOOK 30.0 | But nobody turned the TV off. |  | 
+LOOK 31.0 | But nobody turned the TV off. |  | 
+LOOK 32.0 | Toby! You let him out? Boarding school.  |  | 
+LOOK 33.0 | Toby! You let him out? Boarding school.  |  | 
+LOOK 34.0 | So Toby runs. And only Biscuit goes afte |  | 
+LOOK 35.0 | So Toby runs. And only Biscuit goes afte |  | 
+LOOK 36.0 | So Toby runs. And only Biscuit goes afte |  | 
+LOOK 37.0 | Cole made me open that gate, Biscuit. |  | 
+LOOK 38.0 | Cole made me open that gate, Biscuit. |  | 
+LOOK 39.0 | Cole made me open that gate, Biscuit. |  | 
+LOOK 39.5 | He's on the lake. He can't swim! |  | 
+LOOK 40.0 | He's on the lake. He can't swim! |  | 
+LOOK 40.5 | He's on the lake. He can't swim! |  | 
+LOOK 41.0 | He's on the lake. He can't swim! |  | 
+LOOK 41.5 | He's on the lake. He can't swim! |  | 
+LOOK 42.0 | He's on the lake. He can't swim! |  | 
+LOOK 42.5 | The rescue boat is 40 minutes away. |  | 
+LOOK 43.0 | The rescue boat is 40 minutes away. |  | 
+LOOK 43.5 | The rescue boat is 40 minutes away. |  | 
+LOOK 44.0 | The rescue boat is 40 minutes away. |  | 
+LOOK 44.5 | That's my boat. Uncuff me, and I'll find |  | 
+LOOK 45.0 | That's my boat. Uncuff me, and I'll find |  | 
+LOOK 45.5 | That's my boat. Uncuff me, and I'll find |  | 
+LOOK 46.0 | That's my boat. Uncuff me, and I'll find |  | 
+LOOK 46.5 | That's my boat. Uncuff me, and I'll find |  | 
+LOOK 47.0 | That's my boat. Uncuff me, and I'll find |  | 
+LOOK 47.5 | Option A: uncuff Cole. Or option B: swim |  | 
+LOOK 48.0 | Option A: uncuff Cole. Or option B: swim |  | 
+LOOK 48.5 | Option A: uncuff Cole. Or option B: swim |  | 
+LOOK 49.0 | Option A: uncuff Cole. Or option B: swim |  | 
+LOOK 49.5 | Option A: uncuff Cole. Or option B: swim |  | 
+LOOK 50.0 | Option A: uncuff Cole. Or option B: swim |  | 
+LOOK 50.5 | Option A: uncuff Cole. Or option B: swim |  | 
+LOOK 51.0 | Option A: uncuff Cole. Or option B: swim |  | 

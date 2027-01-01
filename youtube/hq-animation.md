@@ -375,6 +375,14 @@ From `research/best-fighter-study-2026-12-31.md`. **Every new fight uses this; o
 - Things that lay on top of each other in the first render: red crosses over the comments, tags over faces, comments over his chin, captions over the check. Leave the lower third of a panel empty for the caption and put crosses on chests, never on faces.
 - A character who only listens keeps the mouth shut: `emo="furious"` opens it, `emo="angry"` doesn't.
 
+## A screen inside the room (`video/src/dg/sets2.tsx`, 2027-01-01, misterwhatif: `dog3`; not proven on views yet)
+
+- `Tv` shows any clip (`cx`, `cy`, `h` = which part of the clip), `Feed` shows the same clip as the whole picture, `TvRoom` is the room with the people in front. One drawing, three uses.
+- Draw the clip WIDER than the film: a vertical drawing (1080) on a wide TV shows dark bars at the sides. The lake needed 2,300 px.
+- On a TV frame the whole head plus the thing that matters (boat, sign, water). Our first crop cut off the boy's hair in 5 shots, the ending included, and no small grid showed it.
+- No label on a TV picture when a head can be under it; the red dot is enough.
+- Cuffs: a person standing with his hands behind his back looks like hands on hips, so cut to `BackCuffs` (hands from behind) for the click. `CopCap` in `hq/head.tsx` makes any man an officer.
+
 ## What changed
 
 - 2026-12-27: first version (hearthq, kidney1). Same day: captions vs faces in small panels, frozen render chunks, re-rendering one chunk.
