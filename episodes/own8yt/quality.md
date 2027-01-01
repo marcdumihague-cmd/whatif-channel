@@ -235,6 +235,7 @@ S34★ | yes | The dad (4 parts long), Vera (8 s) and the line "you can't even a
 S35★ | yes | You and Ella have 14 s together, 40-54 s, both in the picture for the last 4 s; the first insult of the series is paid off between you two. Nobody dies in this story
 P31★ | yes | Tags on the chests 16 s, phone in his fist 23 s, paper in your hand 33 s, money in Ella's hand 50 s, photo in his hand 55 s, tear under the eye 29 s, shoes clean over the trousers 55 s
 P32★ | yes | 55 s: dad alone in the middle, tear and smile, the photo next to his face, night window behind him. One man, one question
+P33 | n/a | no blow, throw, slap or fall in any of the 28 pictures (one every 2 s, looked at 2027-01-01)
 F10★ | yes | Three rounds of 9 big pages: old file, second file (found: you cut in half at 52 s), final file
 G11★ | 8 | Weakest: 9-14 s, you and Vera argue in the same dark room as 0-8 s. Vera in the police car and your empty card make it end better than it begins
 Z07★ | fixed | "What happened to Vera?": fixed, she sits in the police car. "His pants come out of his shoes": fixed. About the ending: "he has 2.4 billion and lets her pay": that is the joke, the bank froze it. "The dad is a thief, never forgive him": good, that is the question. About a body: "hands without fingers": this series' style since Part 1
@@ -309,4 +310,4 @@ LOOK 53.5 | of your life. | Last look at the two together, her money still held 
 LOOK 54.0 | Would you forgive | Dad in orange behind bars, big FORGIVE HER DAD?, moon free of the letters | ok
 LOOK 54.5 | you forgive her dad? | He shows a photo of you and Ella at the table, a tear and a smile | ok
 LOOK 55.0 | forgive her dad? | THE END on his chest, shoes clean, photo whole in his hand | ok
-VERDICT: PASS 2026-12-31 20:26 UTC [56605d252b1849d40f1260116036ec89]
+VERDICT: PASS 2027-01-01 18:28 UTC [56605d252b1849d40f1260116036ec89]

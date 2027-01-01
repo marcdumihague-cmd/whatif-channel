@@ -24,6 +24,7 @@ export const INK = "#1A1428";
 export type Cam = { x: number; y: number; z: number; r?: number }; // the world point in the middle of the screen, zoom, roll in degrees
 export const WIDE: Cam = { x: 540, y: 960, z: 1 };
 export const CamCtx = React.createContext<Cam>(WIDE);
+export const Screen = React.createContext({ w: W, h: H }); // the size of the picture: 1080x1920 unless a 16:9 film provides 1920x1080 (src/mr)
 export const camMove = (t: number, a: number, b: number, A: Cam, B: Cam, e = ease): Cam => { const k = e(t, a, b); return { x: lerp(A.x, B.x, k), y: lerp(A.y, B.y, k), z: lerp(A.z, B.z, k), r: lerp(A.r ?? 0, B.r ?? 0, k) }; };
 export const Stage: React.FC<{ cam: Cam; children: React.ReactNode }> = ({ cam, children }) => (
   <CamCtx.Provider value={cam}><AbsoluteFill style={{ overflow: "hidden", background: "#0B0918" }}>{children}</AbsoluteFill></CamCtx.Provider>
@@ -31,10 +32,10 @@ export const Stage: React.FC<{ cam: Cam; children: React.ReactNode }> = ({ cam, 
 // One plane of the picture. d = 1: where the actors stand; < 1 farther (moves and zooms less); > 1 foreground.
 // blur = px, use on at most 2 planes per set. Sets paint x -700..1780 and y -300..2220 so a pan never shows an edge.
 export const Plane: React.FC<{ d?: number; blur?: number; o?: number; blend?: React.CSSProperties["mixBlendMode"]; children: React.ReactNode }> = ({ d = 1, blur = 0, o = 1, blend, children }) => {
-  const c = React.useContext(CamCtx), z = 1 + (c.z - 1) * d, x = 540 + (c.x - 540) * d, y = 960 + (c.y - 960) * d;
+  const c = React.useContext(CamCtx), { w, h } = React.useContext(Screen), z = 1 + (c.z - 1) * d, x = 540 + (c.x - 540) * d, y = 960 + (c.y - 960) * d;
   return (
-    <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, overflow: "hidden", opacity: o, mixBlendMode: blend, filter: blur ? `blur(${blur}px)` : undefined, transform: blur ? "scale(1.03)" : undefined /* pushes the faded blur edge off screen */ }}>
-      <g transform={`translate(540 960) rotate(${(c.r ?? 0) * d}) scale(${z}) translate(${-x} ${-y})`}>{children}</g>
+    <svg viewBox={`0 0 ${w} ${h}`} width={w} height={h} style={{ position: "absolute", left: 0, top: 0, overflow: "hidden", opacity: o, mixBlendMode: blend, filter: blur ? `blur(${blur}px)` : undefined, transform: blur ? "scale(1.03)" : undefined /* pushes the faded blur edge off screen */ }}>
+      <g transform={`translate(${w / 2} ${h / 2}) rotate(${(c.r ?? 0) * d}) scale(${z}) translate(${-x} ${-y})`}>{children}</g>
     </svg>
   );
 };
