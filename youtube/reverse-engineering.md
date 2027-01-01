@@ -198,6 +198,7 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 | 2027-01-01 | lockedin | B + C (a toy jeep in 10 steps) | 6C: what can a picture trick TELL; crop for a reel inside the Instagram feed |
 | 2027-01-01 | misterwhatif | C + A (an AI fight, user: "the fight mechanics") | 2b: speed inside one move, how late the world answers, sound of a hit; turning a sideways recording |
 | 2027-01-01 | ghost | C (a fight scene, user: "the fight mechanics... and the details of everything surrounding it") | 2b: see the same move LARGE (3 pictures a row), ask what goes the other way and what the surroundings do after it |
+| 2027-01-01 | ghost | A (a story without words, animals) | nothing in the steps: kept short on purpose, the user wanted the knowledge stored and no credits spent |
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list
