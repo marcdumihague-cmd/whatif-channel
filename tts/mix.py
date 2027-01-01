@@ -1067,6 +1067,7 @@ elif name == "coach1":  # cues mirror KEYS in video/src/co/Film.tsx; the one-han
     beat_ = es("heart/beat")
     hit1, touch = E(I["secret"]) + 0.2, E(I["foot"]) + 0.64
     push = touch + 1.27; crash = push + 0.4
+    place(sfx, whoosh(0.4), 0.2, 0.25); place(sfx, thump(), 0.44, 0.3)  # the jab that stops at your nose
     place(sfx, whoosh(0.4), F("punch", 0.55) - 0.1, 0.2); place(sfx, whoosh(0.5), hit1 - 0.25, 0.25); place(sfx, thump(), hit1, 0.7)
     place(sfx, es("metal/drop"), hit1 + 0.3, 0.1); place(sfx, es("splash/plunge"), hit1 + 0.3, 0.14); place(sfx, thump(), F("clean", 0.62) + 0.24, 0.22)
     place(sfx, es("phone/vibrate"), S(I["night"]) + 0.3, 0.3); place(sfx, click(), S(I["left"]) - 0.1, 0.4)
@@ -1077,8 +1078,9 @@ elif name == "coach1":  # cues mirror KEYS in video/src/co/Film.tsx; the one-han
     for k in range(4): place(sfx, thump(), touch + 0.6 + k * 0.11, 0.12)  # his feet run on the spot
     place(sfx, whoosh(0.4), push - 0.02, 0.35); place(sfx, thump(), push + 0.02, 0.45)
     place(sfx, impact(), crash, 0.6); place(sfx, es("splash/plunge"), crash + 0.06, 0.2); place(sfx, es("metal/drop"), crash + 0.62, 0.14)
-    place(sfx, whoosh(0.4), F("clean2", 0.5), 0.18); place(sfx, thump(), F("clean2", 0.5) + 0.26, 0.25)
+    place(sfx, whoosh(0.4), F("clean2", 0.72) + 0.04, 0.22); place(sfx, thump(), F("clean2", 0.72) + 0.42, 0.25)
     for q in (0, 0.45): place(sfx, es("phone/vibrate"), F("calls", 0.52) + q, 0.5)
+    for q in (0.02, 0.17, 0.32): place(sfx, thump(), E(I["calls"]) - 0.2 + q, 0.2)  # you run off
     for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.28)
     quiets = [(E(I["foot"]) + 0.2, touch + 0.9), (S(I["secret"]) - 0.1, hit1 - 0.05), (crash + 0.7, E(I["clean2"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 elif name in ("lift", "auction", "party"):  # cues mirror video/src/nk/<name>.tsx; soft and low
