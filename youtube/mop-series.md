@@ -26,7 +26,7 @@ Why she never said it: she didn't want Noah to be "the kid who owns the school";
 11. DAD: You're fired, maid.
 12. MOM: Thank you.  *(silence; an old paper out of the cleaning cart)*
 13. NARRATOR: This school stands on her land. The day he fires her, it's hers again.
-14. NARRATOR: Throw them both out, right now? Or give Cole a job, starting with this floor? A or B?
+14. NARRATOR: Option A: throw them both out, right now. Or option B: give Cole a job, starting with this floor?
 
 Vote: `A = throw them both out 🚪` / `B = give Cole a job, he scrubs 🧹`. Out of the school or working in it: not both. Both are wins people want.
 

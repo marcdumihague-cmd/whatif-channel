@@ -69,7 +69,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **S09** Two escalations in the last 20 seconds. (N: Ghost Part 1)
 - **S10 ★** Read every line and ask: would anybody notice if it was gone? Cut those. No repeated information, no recap in the last third. (U) Part 2 and later: no narrator recap in seconds 2-8 either, put what a stranger must know into the villain's line or a picture (kidney3 and kidney4b both lost people there, 12-31 and 01-01).
 - **S11 ★** The villain is hateful for what he DOES, the insult really hurts, and he isn't a copy of the villain in our other series. (U) **Put his drawing next to the villains of all 3 channels: other head, body AND clothes, not the same man in other colours (user, mask1).**
-- **S12** Why does the lie work? One line makes it believable. (N: "he says he's her boyfriend" was weak until one line explained it)
+- **S12** Why does the lie work? One line makes it believable. Write every age at every date: do they add up? And which line answers "why doesn't he just tell / arrest / expose him?" (U, 2027-01-01: neck1's killer was grown up when he killed the mother, and 20 years later he married her little daughter) (N: "he says he's her boyfriend" was weak until one line explained it)
 - **S13** The crush or victim is a person with her own want, not a prize. Everyone is introduced the first time they appear.
 - **S14** One moment of real feeling (fear, shame, loyalty, love). Which line? Does somebody ACT on it, not only say it?
 - **S15 ★** Reveal or revenge planned first: it happens on screen, slowly, 6-10 seconds; the villain PAYS (his own words back, visible humiliation) before any mercy. n/a only if this part has none. (U: "completely undramatic")
@@ -90,7 +90,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **S26 ★ [reel]** The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. n/a only for Part 1. (U)
 - **S27 ★ [reel]** Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "both" 714 of 1,148 votes on kidney1; "take nothing" from every third viewer on kidney 3; 22-0 and 16-0 votes when B promised nothing) The word "first" in an option is a hidden "both" (mop1) Does each option still make sense after what JUST happened? (N: mask1, the villain had recognised you one second before "next week he bets everything")
 - **S28 ★ [reel]** For each option: the next 2-3 parts in one line each. Neither ends the story early. (U)
-- **S29 [reel]** The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U)
+- **S29 [reel]** The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. The line is "Option A: ... Or option B: ...?", each letter in front of its own option, never a lone "A or B?". Read it out loud as someone who can't see the cards. (U, 2027-01-01)
 - **S30 ★ [short] [long]** No word about voting, comments deciding or "you voted"; it ends on "Which one would you pick?" or "What would you do?". No reference to a part this channel doesn't have. (U)
 - **S31** The title's and hook card's promise is paid off. In which second?
 
@@ -103,7 +103,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **S35 ★ [reel] [short]** The LAST part of a series: the two people it was about get their own last scene together (his last words, her face, at least 5 seconds), the secret of the title is paid off between THEM, and nobody laughs or cheers in the picture that remembers a death. n/a only if this isn't the last part. (U; kidney4: Ivy holds his hand for 2 seconds, then stands smiling next to his ghost)
 
 ## 3. Voice and sound
-- **V01 ★** Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen)
+- **V01 ★** Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) Write down the last line exactly as heard in the FINISHED file: are both letters there? (N: a swallowed "A" passed in debt1, jail1, blind1, will1; `check` now refuses it)
 - **V02 ★** Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U)
 - **V03 ★** The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1)
 - **V04** The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don't sound alike. (U)
@@ -235,6 +235,7 @@ New IDs go at the end of their stage; never reuse an old ID. Change it on `main`
 
 | Date | Chat | Learned from | What changed |
 |---|---|---|---|
+| 2027-01-01 | ghost | debt1, passed; the user heard "...while he sleeps? or B?": the A was 0.09 s of silence | S29 letter in front of its option, V01 last line as heard; `voice.py` and `check` now refuse a missing letter |
 | 2026-12-31 | ghost | kidney4, passed with a 9 for its ending; the user: "The ending is horrible" | S33-S35 the ending, P31 things on a body, P32 the last picture, F10 + `look` (big pictures, what you SEE for every second, the tool refuses a PASS without it), G11, Z07 mean comments. Every PASS from before is open again |
 | 2026-12-31 | lockedin | mask1 through the new questions: the big pictures showed 11 things a PASS had missed, S27 + S33 a hole in the vote | S27: does the option make sense after what just happened; P12: things carried are held |
 | 2026-12-30 | ghost | everything so far: lessons.md, the playbook, 40 finished trials, 4 studied videos, the user's feedback | first version |
