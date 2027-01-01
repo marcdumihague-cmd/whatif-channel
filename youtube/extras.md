@@ -96,3 +96,6 @@ and small tests (under ~1,000 people) count for nothing.
 | the wrong hand goes up behind her at the very moment she asks "Who was it?" | scholar2 | any liar who takes the credit |
 | the object from the first second (the letter with your name crossed out) is kept, and comes back as the winning card | scholar2 | every hidden good deed |
 | each vote option plays as its own little shot: her face with the letter, him begging, your pen signing | scholar2 | every vote |
+| your hero stops the bully with one open hand, in slow motion, and stays in the same pose while everything flies around him | one-hand-stop study | any bully, guard or brother who attacks you |
+| go quiet half a second before the big moment; the boom comes just AFTER the picture | one-hand-stop study | every hit, slap, slammed door or reveal |
+| the hero's moves get smaller and their results bigger (a hand, a finger, a look) | one-hand-stop study | a hero with secret power |

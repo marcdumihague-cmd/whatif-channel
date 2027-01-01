@@ -185,6 +185,8 @@ P30 | yes | You cross out, he raises his hand, she kisses him, he throws coins: 
 P31★ | yes | Phone at the ear (30 to 34 s), hand on his heart (8 s).
 <!-- The LAST picture opened on its own, full size: is it as good as frame 0? One clear thing to look at, nobody half hidden behind somebody else, a set th -->
 P32★ | yes | You, calm smile, pen at the end of 'Eli', both cards and the pill readable.
+<!-- A blow, throw, slap or fall: swing, hold, late answer -->
+P33 | n/a | No blow, throw or fall in it: a letter, a hug, burgers, a phone call and a signature (script and film code checked).
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->

@@ -42,7 +42,7 @@ scripts/study-video.sh /path/video.mp4 /tmp/.../scratchpad/study1
 - **Phone recording with app buttons on it?** The buttons stand still and spoil the camera numbers. Cut them away first and run the command on the result. For an Instagram recording this fits (check one picture):
   `ffmpeg -i video.mp4 -vf "fps=30,crop=iw*0.84:ih*0.62:0:ih*0.1" -an clean.mp4`
 - **Instagram reel inside the normal feed (buttons under it)?** `CROP=in_w:in_h*0.72:0:in_h*0.13` and caption band `0.02 0.25` fitted one; check a picture first.
-- **TikTok recording with the video in a small window?** Put the crop in front, `CROP=width:height:x:y scripts/study-video.sh ...`; keep only the animation. Without it the tool said "3 shots, camera still 0%"; with it 109 shots. `ffprobe` can give width and height the wrong way round for a phone: look at one picture first.
+- **TikTok recording with the video in a small window?** Put the crop in front, `CROP=width:height:x:y scripts/study-video.sh ...`; keep only the animation. Without it the tool said "3 shots, camera still 0%"; with it 109 shots. `ffprobe` can give width and height the wrong way round for a phone: look at one picture first. **Filmed sideways?** Turn it first: `ffmpeg -i in.mp4 -vf "fps=30,crop=...,transpose=2" up.mp4` (1 for the other way), crop the app's bars off in the same go.
 - Captions somewhere else? Give the band as two extra numbers: top and height as parts of the picture, e.g. `... study1 0.70 0.12`.
 - `shots.txt` is a machine's guess. One long flight, a flash or a swap inside a picture confuse it. Trust your eyes on the sheets; use the numbers only to compare with ours (kidney1: 27 shots a minute, typical 1.8 s).
 
@@ -65,7 +65,9 @@ Count pictures and write for each one:
 3. **Contact:** does the other one react on the same picture, before or after? How long is the contact held?
 4. **Path:** does the hand travel in a line, an arc or a loop? How far does the wrist bend from the forearm?
 5. **Weight:** which foot carries it, when do the knees bend, what slides?
-6. **The world:** what answers the movement (camera, cloth, dust, other people)?
+6. **The world:** what answers the movement (camera, cloth, dust, other people)? How many pictures AFTER the contact does each thing come?
+7. **Speed inside one move:** where does it almost stop, before or after the touch? Who hardly moves at all?
+8. **Sound of a hit:** loudness per 0.1 s from 1 s before to 1 s after: how long is it quiet before, and how late is the boom?
 Then look at the 5-8 most important ones again LARGE (3 pictures a row, 640 wide): the small strip gives the count, only the large one shows which way the trunk turns, what the free arm and the head do (usually the OPPOSITE way) and who pulls whom. Write down the surroundings too: air, ground, far objects, sound, camera, and how many pictures AFTER the blow each one answers.
 Then make the same strip of OUR version of that action and put it next to it. The difference is the finding.
 
@@ -194,6 +196,7 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 | 2026-12-31 | lockedin | A + C (boxing series, two TikTok recordings, user: "the movement of the people") | step 2b: movement in strips, phases, order, contact, wrist; `CROP=` and `strip` in the tool |
 | 2027-01-01 | lockedin | B + C (a reel about first lines) | 6B: test a tip on our own list, hits and flops, before believing it |
 | 2027-01-01 | lockedin | B + C (a toy jeep in 10 steps) | 6C: what can a picture trick TELL; crop for a reel inside the Instagram feed |
+| 2027-01-01 | misterwhatif | C + A (an AI fight, user: "the fight mechanics") | 2b: speed inside one move, how late the world answers, sound of a hit; turning a sideways recording |
 | 2027-01-01 | ghost | C (a fight scene, user: "the fight mechanics... and the details of everything surrounding it") | 2b: see the same move LARGE (3 pictures a row), ask what goes the other way and what the surroundings do after it |
 
 ## Check before you say "done"

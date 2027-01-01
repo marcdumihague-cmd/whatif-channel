@@ -185,6 +185,8 @@ P30 | yes | Pouring, running, sitting in the boat: the person does it.
 P31★ | yes | Cuffs on both wrists behind his back, camera on the collar, phone at the officer's ear.
 <!-- The LAST picture opened on its own, full size: is it as good as frame 0? One clear thing to look at, nobody half hidden behind somebody else, a set th -->
 P32★ | yes | 51.9 s: NO SIGNAL, your open mouth, Cole's smile, Nora in tears, both cards readable.
+<!-- A blow, throw, slap or fall: swing, hold, late answer -->
+P33 | n/a | No blow, throw or fall in it: play button, handcuffs, a kiss, a runaway and a lake (script and film code checked).
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->

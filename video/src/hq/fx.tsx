@@ -328,6 +328,11 @@ export const CrackedHeart: React.FC<{ x: number; y: number; t: number; at: numbe
     </g>
   );
 };
+/** Pieces that come LATE: nothing at the hit itself, then they pop up `late` seconds after it, hang in the air and fall. `box` draws cardboard boxes instead of stones. */
+export const LateDebris: React.FC<{ x: number; y: number; t: number; at: number; late?: number; n?: number; w?: number; up?: number; s?: number; c?: string; box?: boolean }> = ({ x, y, t, at, late = 0.15, n = 16, w = 620, up = 620, s = 1, c = "#8C7FA8", box }) => <g strokeLinejoin="round">{Array.from({ length: n }, (_, i) => {
+  const u = t - at - late - rnd(i + 31) * 0.12, h = up * (0.35 + 0.65 * rnd(i)), T = 0.34 + 0.12 * rnd(i + 8); if (u < 0) return null;
+  const hang = 0.45 + rnd(i + 3) * 0.3, e = u < T ? 1 - (1 - u / T) ** 3 : u < T + hang ? 1 : 1 - ((u - T - hang) / 0.34) ** 2, land = e <= 0, Y = y - h * Math.max(0, e) - (u >= T && u < T + hang ? Math.sin((u - T) / hang * Math.PI) * 14 : 0), X = x + (rnd(i + 12) - 0.5) * w * (0.5 + 0.5 * clamp(u / T)), z = (box ? 46 : 20) * s * (0.6 + rnd(i + 5)), a = rnd(i + 2) * 360 + Math.min(u, T + hang + 0.34) * (rnd(i + 6) - 0.5) * 190;
+  return <g key={i} transform={`translate(${n1(X)} ${n1(land ? y - z * 0.5 : Y)}) rotate(${n1(land && box ? 0 : a)})`}>{box ? <><path d={`M${-z} ${-z * 0.8}H${z}V${z * 0.8}H${-z}Z`} fill={c} stroke={INK} strokeWidth={6 * s} /><path d={`M${-z * 0.18} ${-z * 0.8}H${z * 0.18}V${z * 0.8}H${-z * 0.18}Z`} fill={lite(c, 0.35)} /></> : <path d={poly(Array.from({ length: 6 }, (_, k): P => { const q = (k / 6) * TAU, r = z * (0.75 + rnd(i * 7 + k) * 0.5); return [Math.cos(q) * r, Math.sin(q) * r]; }))} fill={c} stroke={INK} strokeWidth={5 * s} />}</g>; })}</g>;
 export const SpeedLines: React.FC<{ t: number; c?: string; o?: number; n?: number; dir?: -1 | 1; speed?: number; x?: number; y?: number; w?: number; h?: number }> = ({ t, c = "#FFFFFF", o = 0.8, n = 46, dir = -1, speed = 5200, x = -300, y = 0, w = 1680, h = H }) => ( // dir = where the lines go: -1 left (we run right)
   <g opacity={o}>{Array.from({ length: n }, (_, i) => {
     const near = rnd(i + 3), v = speed * (0.55 + near * 0.8), L = 260 + near * 760, span = w + L * 2, run = rnd(i) * span + t * v, lap = Math.floor(run / span), px = run - lap * span - L, X = dir > 0 ? x + px : x + w - px;

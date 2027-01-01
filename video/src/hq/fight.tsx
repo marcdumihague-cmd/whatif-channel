@@ -42,10 +42,22 @@ export const trunk = (t: number, blows: Blow[]) => blows.reduce((v, [hit, k]) =>
 /** The pull through a caught arm, one or two pictures apart: the fist is taken down, that drags the shoulder and chest forward, and only then does the body leave. Move him with skid(t, at + 0.17, ...). */
 export const yanked = (at: number): Keys => [[at, { ...BLOWS.straight[1], lean: 40, head: -6, sh: 0, L: { x: 330, y: 170, h: 40, s: F0, z: 1, hs: 1.4 }, move: "snap" }], [at + 0.17, { ...braced, lean: 48, move: "hit" }]];
 /** Thrown back on his feet: fast at once, half the speed every 0.13 s, never an even slide. px = the whole distance. */
-export const skid = (t: number, at: number, px: number) => (t <= at ? 0 : px * (1 - Math.exp(-5.3 * (t - at))));
+export const skid = (t: number, at: number, px: number, k = 5.3) => (t <= at ? 0 : px * (1 - Math.exp(-k * (t - at))));
 export const braced: Partial<Pose> = { ...ready, lean: 34, hip: -40, crouch: 150, head: -24, feet: [-240, 170], R: { x: -230, y: 130, h: 250, s: "open", z: -1, hs: 1.1 }, L: { x: 190, y: 330, h: 30, s: "open", z: 1, hs: 1.15 } };
 /** Motion blur for drawings: earlier moments of the same figure, see-through, under the real one. What holds still stays sharp, only the swinging arm smears. */
 export const Smear: React.FC<{ on: boolean; draw: (back: number) => React.ReactNode }> = ({ on, draw }) => <>{on && [0.055, 0.04, 0.025].map((b, i) => <g key={b} opacity={0.16 + i * 0.1}>{draw(b)}</g>)}{draw(0)}</>;
 /** Air pushed away by a blow: stands up like a curtain at the fist on the picture of full reach and is gone 5 pictures later. Hit or miss. */
 export const Gust: React.FC<{ t: number; at: number; x: number; y: number; s?: number }> = ({ t, at, x, y, s = 1 }) => { const u = (t - at) / 0.2; if (u < 0 || u >= 1) return null;
   return <g fill="#FFFFFF">{[-2, -1, 0, 1, 2].map((i) => { const h = (150 + 60 * Math.cos(i * 2.3)) * s * (0.5 + 0.9 * u), X = x + i * 24 * s + 70 * s * u, w = 17 * s * (1 - u); return <path key={i} d={`M${X} ${y - h}Q${X + w + 26 * u} ${y} ${X} ${y + h * 0.8}Q${X - w} ${y} ${X} ${y - h}Z`} opacity={0.75 * (1 - u)} />; })}</g>; };
+
+// ---- The one-hand stop (study: research/one-hand-stop-study-2027-01-01.md; example: src/hq/catchtest.tsx) ----
+/** Slow motion inside one move: real time in, story time out. Between a and b everything runs at `rate`, then at full speed again. Feed the result to the attacker (pose, run, position), never to the captions. */
+export const slow = (t: number, a: number, b: number, rate = 0.12) => (t < a ? t : t < b ? a + (t - a) * rate : t - (b - a) * (1 - rate));
+/** The stronger one: straight, one hand in the pocket, the other flat in front of him. He holds THIS pose before, during and after the hit. */
+export const stopHand = (reach: P2 = [352, -140]): Partial<Pose> => ({ lean: 0, hip: 8, crouch: 2, sh: 2, head: 3, hx: 2, feet: [-70, 74], R: { x: -104, y: 330, h: 30, s: "pocket", u: 0.92, f: 0.92 }, L: { x: reach[0], y: reach[1], h: 146, s: "open", z: 2, hs: 1.2 } });
+/** The attacker before he goes: down and back, then HOLD this 0.3-0.4 s. */
+export const sunk: Partial<Pose> = { lean: 30, hip: -46, crouch: 70, sh: 18, head: -24, hx: 10, feet: [-190, 110], heel: [34, 0], R: { x: -210, y: 210, h: 20, s: "fist" }, L: { x: 190, y: 250, h: 40, s: "fist" } };
+/** Running against the hand: the arms go round and hit nothing. */
+export const windmill = (t: number): Partial<Pose> => { const a = (s: number) => { const q = t * 15 + s, x = 215 + 85 * Math.cos(q), y = 205 + 150 * Math.sin(q); return { x, y, h: 78 - 30 * Math.sin(q), s: "fist" as const }; }; return { lean: 27, hip: -30, crouch: 16, sh: 12, head: -32, hx: 4, feet: [-60, 60], R: { ...a(0), z: -1 }, L: { ...a(Math.PI), z: 1 } }; };
+/** In the air after the push: bent in the middle, arms and legs trail behind the hips. */
+export const thrown: Partial<Pose> = { lean: 34, hip: -40, crouch: 40, sh: 20, head: 20, hx: 10, feet: [90, 210], R: { x: 250, y: 120, h: 100, s: "open", z: -1 }, L: { x: 290, y: 30, h: 110, s: "open", z: 1 }, move: "hit" };
