@@ -249,11 +249,12 @@ const ik = (A: P, B: P, l1: number, l2: number): number => { const d = clamp(dis
 const angleTo = (A: P, B: P) => Math.atan2(B[0] - A[0], B[1] - A[1]) / rad;
 
 const thick = (B: Build) => Math.sqrt(B.k) * lerp(1, B.hw / 104, 0.5); // leg width
+const CALM = 0.4; // how much every joint drifts by itself (was 1: "every joint is going all over the place", user 2027-01-02). Breathing, blinking and acting keep him alive
 const solve = (t: number, o: Opt): Skel => {
   const B = BUILD[o.who], f = Math.abs(o.face), K = keyed<PoseName | Partial<Pose>>(t, o.pose), a = full(K.a, o.bed), b = full(K.b, o.bed), first = K.k === 1 && K.since > 1e8, at = (delay: number, dur = 0.5) => (first || K.a === K.b ? 1 : arrive(K.since, delay, dur));
   const mv = first || K.a === K.b || !b.move ? null : MOVES[b.move], by = (part: BodyPart, old: number) => (mv ? mv.ease(clamp((K.since - mv[part][0]) / mv[part][1])) : old);
   const kb = by("body", at(0, 0.46)), kh = by("head", at(0.07, 0.5)), kp = by("hip", kb), kf = by("feet", kb), q = (g: (p: Pose) => number, k = kb) => lerp(g(a), g(b), k), ph = t * (o.run ? o.run * 1.45 : o.walk * 0.95) + o.seed * 0.13, gait = o.run ? 1 : o.walk ? 0.45 : 0, G = o.run ? RUN : WALK;
-  const br = Math.sin(t * 1.9 + o.seed * 2.1) + 0.35 * Math.sin(t * 0.83 + o.seed), n = (r: number, i: number) => noise(t * r + i * 3.1, o.seed + i);
+  const br = Math.sin(t * 1.9 + o.seed * 2.1) + 0.35 * Math.sin(t * 0.83 + o.seed), n = (r: number, i: number) => CALM * noise(t * r + i * 3.1, o.seed + i);
   const bob = o.run ? 30 + 24 * Math.cos(4 * Math.PI * (ph - 0.13)) : o.walk ? 4 + 6 * Math.cos(4 * Math.PI * (ph - 0.03)) : 0, tw = gait * Math.cos(2 * Math.PI * ph); // tw = 1 when the R foot is forward
   const lean = q((p) => p.lean) + (o.run ? 10 * f + 3 : o.walk ? 2 : 0) + n(0.4, 1) * 0.7, crouch = q((p) => p.crouch, kp) + bob, legs = B.leg[0] + B.leg[1];
   const Pv: P = o.bed ? [0, 0] : [q((p) => p.hip, kp) * (gait ? 0.2 : 1) + n(0.33, 2) * 7 + (gait ? (1 - f) * 12 * Math.sin(2 * Math.PI * ph) : 0), -58 - legs + 3 + crouch];
@@ -272,8 +273,9 @@ const solve = (t: number, o: Opt): Skel => {
     const a1 = lerp(line ? line.a1 : lerp(g.a1, h.a1, k1), free.a1, Math.min(1, w * (o.run ? 1 : 2.2))) + n(0.5, 5 + s) * 1.3 + br * s * 0.5, r = lerp(line ? line.r : lerp(g.r, h.r, k2), free.r, Math.min(1, w * (o.run ? 1 : 2.2))) + n(0.62, 9 + s) * 1.8, hh = (line ? line.h : lerp(g.h, h.h, k3)) + n(0.8, 13 + s) * 2.5;
     const thru = line ? 0 : g.r * h.r < 0 && !w ? clamp((Math.abs(g.r - h.r) - 80) / 60) * Math.sin(Math.PI * clamp(k2)) : 0; // swinging from inward to outward it passes toward the camera, not down over the hips
     const now = k1 > 0.45 ? C : A, E = add(S, dir(a1), lerp(g.l1, h.l1, k1)), W = add(E, dir(a1 + r), lerp(g.l2, h.l2, k2) * (o.run && w ? 0.9 : 1) * (1 - 0.88 * thru)), shp = now.s === "relaxed" && o.run ? "fist" : now.s;
+    const glove = shp === "glove", hw = glove ? clamp(hh, -6, 6) : hh; // a laced boxing glove has no wrist: always in line with the forearm
     const press = shp === "type" || now.s === "point" && now.y > 300 ? Math.max(0, noise(t * 7 + s * 40, o.seed)) * 9 : 0;
-    return { S: c(...S), E: c(...E), W: add(c(...W), [0, press]), h: a1 + r + hh - tc, s: shp, z: now.z ?? (s > 0 && now.w ? (gait && f > 0.4 ? -1 : 1) : 1), hs: lerp(g.hs, h.hs, k2), fl: !!now.fl, touch: now.touch, bend: r, side: s };
+    return { S: c(...S), E: c(...E), W: add(c(...W), [0, press]), h: a1 + r + hw - tc, s: shp, z: now.z ?? (s > 0 && now.w ? (gait && f > 0.4 ? -1 : 1) : 1), hs: glove ? clamp(lerp(g.hs, h.hs, k2), 1, 1.12) : lerp(g.hs, h.hs, k2), fl: !!now.fl, touch: now.touch, bend: r, side: s };
   };
   const leg = (s: 1 | -1): LegJ => {
     const H = p(s * (B.hw * 0.96 - 54 * thick(B)) * (1 - 0.32 * f) - (s * tw * 12 * f), 8), pf = ph + (s < 0 ? 0 : 0.5), sn = s < 0 ? 0 : 1, depth = (s < 0 ? 6 : -10) * f, st = [q((x) => x.feet[0], kf), q((x) => x.feet[1], kf)][sn] * (B.hw / 104) * (1 - 0.12 * f);
@@ -297,11 +299,12 @@ const armGeo = (j: ArmJ, k: number, puff: number): Geo => {
   const line = open([...cap.slice(0, 2), ...outer]) + open([mid(inner[1], inner[2], 0.1), ...inner.slice(2)]) + up.end + lo.d;
   return { up, lo, line, seam: open([top_[1], j.side > 0 ? top_[2] : top_[0], inner[0], mid(inner[1], inner[2], 0.2)]), edge: open(lo.L.slice(1)) + open(lo.R.slice(1)) };
 };
+const GLOVE = 1.02; // a glove is about 2/3 of a head wide, also on a giant
 const ArmV: React.FC<{ j: ArmJ; o: Opt; fit: Fit; lit: Lit; B: Build; skin: string; mirror: number; prop?: React.ReactNode }> = ({ j, fit, lit, B, skin, mirror, prop }) => {
   const g = armGeo(j, B.k, 1), bare = fit.short ? armGeo(j, B.k, 0) : null, bn = Math.abs(j.bend), fx = clamp((bn - 15) / 90), o = Math.sign(j.bend) * -1 || 1, f = folds(), k = B.k, d = dir(angleTo(j.E, j.W)), hand = fit.glove ?? skin;
-  const H = <Hand at={j.W} h={j.h} s={j.s === "wrap" ? "none" : j.s} k={k * 0.98 * j.hs} c={hand} lit={lit} side={(j.side < 0) !== j.fl ? 1 : -1} mirror={mirror} prop={prop} />;
+  const H = <Hand at={j.W} h={j.h} s={j.s === "wrap" ? "none" : j.s} k={k * 0.98 * j.hs * (j.s === "glove" ? GLOVE / Math.max(1, k) : 1)} c={hand} lit={lit} side={(j.side < 0) !== j.fl ? 1 : -1} mirror={mirror} prop={prop} />;
   if (bare) {
-    const cut = fit.cut ?? 1, sl = seg(j.S, j.E, [[0, 43 * k, 43 * k], [0.4 * cut, 45 * k, 45 * k], [0.66 * cut, 47 * k, 47 * k], [0.72 * cut, 47 * k, 47 * k]], 38 * k, 0), out = j.side > 0 ? sl.R : sl.L, inn = j.side > 0 ? sl.L : sl.R, u = sl.at, el = bare.up.at(1, 0);
+    const cut = fit.cut ?? 1, kk = k > 1.2 ? k * 0.88 : k /* no shoulder pads on a big man */, sl = seg(j.S, j.E, [[0, 43 * kk, 43 * kk], [0.4 * cut, 45 * kk, 45 * kk], [0.66 * cut, 47 * kk, 47 * kk], [0.72 * cut, 47 * kk, 47 * kk]], 38 * kk, 0), out = j.side > 0 ? sl.R : sl.L, inn = j.side > 0 ? sl.L : sl.R, u = sl.at, el = bare.up.at(1, 0);
     crease(f, u(0.12, 0.2 * j.side), u(0.62, 0.55 * j.side), 7, 9); crease(f, u(0.3, -0.9), u(0.72, -0.35), -6, 10); crease(f, u(0.5, 0.95), u(0.76, 0.5), 4, 7);
     const m0 = mid(j.S, j.E, 0.72 * cut), ud = dir(angleTo(j.S, j.E)), rim = open([sl.L[3], add(mid(m0, sl.L[3]), ud, -3 * k), add(m0, ud, -5 * k), add(mid(m0, sl.R[3]), ud, -3 * k), sl.R[3]]), hole = shut([sl.L[3], add(mid(m0, sl.L[3], 0.8), ud, 9 * k), add(m0, ud, 15 * k), add(mid(m0, sl.R[3], 0.8), ud, 9 * k), sl.R[3]], [sl.R[3], sl.L[3]]); // hole = the inside of the sleeve seen past the arm
     return <g><path d={hole} fill={tones(fit.sleeve, lit.l).deep} stroke={INK} strokeWidth={7} strokeLinejoin="round" />{H}

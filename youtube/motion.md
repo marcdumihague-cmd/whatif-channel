@@ -6,6 +6,8 @@ one overlay at a time, matte, no title cards, page changes instead); long 16:9 v
 From reference screenshots the user picked (an established "what if" story channel). Use the
 techniques, never their character design or exact look: our cast is our own.
 
+**Above every rule here (user, 2027-01-02): movements and poses are NATURAL. "I want movements to be natural and things to look natural."** Read `youtube/body-guide.md` before posing anybody.
+
 The rule: **nothing is ever fully still.** Every shot has at least one ambient loop and one camera
 move, and every beat of narration gets a visual response.
 

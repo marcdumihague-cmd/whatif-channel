@@ -1,5 +1,7 @@
 # The advanced animation styles (2026-12-27, ghost session): how to use them
 
+**Poses come first (user, 2027-01-02): `youtube/body-guide.md` for every person, `youtube/fight-guide.md` for every fight. What holds each arm up? Nothing = it hangs.**
+
 **Living guide (user rule, 2026-12-27): "keep editing and improving that constantly every time you learn something new."** After every
 video made in these styles, and after its numbers come in, improve this file the same day and push it to `main`: fix the section the
 lesson belongs to (don't just append), delete what proved wrong, and add one line to "What changed" at the bottom.
@@ -353,8 +355,11 @@ Also: the mood of the light follows the story (pale = safe, dark = danger) and t
 - **Before the next fight read `research/fight-movement-2026-12-31.md` (user, 2026-12-31): wrist in line with the forearm, fist in a straight line, he reacts on the frame of contact. mask1's punch is NOT an example to copy.**
 - **Gloves and mask:** hand shape `"glove"` (colour from `fit.glove`), clothes `"tee"` with `stripes`/`emblem`/`belt`, and the `Boxer` context (`{lift: 0..1, c}`) for a mask that can be lifted. Keep the hair, the gold glasses and the plaster outside the mask: they are how people recognise him.
 - **A fall:** wrap the `Actor` in a `<g>` at his feet with x=0 y=0 and rotate it: slowly to 20%, then faster to 84 degrees after the hit; one small bounce, camera kick on hit and on floor. Move the feet back while he tips, or his head leaves the picture. About 1.3 s.
+- **Every cut:** the next important face stands where the last one was (left stays left); a big jump only as a shock. Free: move or mirror the shot (`research/follow-the-dot-study-2027-01-01.md`, a hint).
 - **Match cut:** the same `Actor` at the same x, y and scale in two sets, with the same camera (`C(350, 830, 4.2)`): the eyes stay exactly in place and only the world changes.
 - **Close-ups of a table** (key, slip): use a real hand shape with a sleeve and a shadow side (`Hand` in `mk/sets.tsx`), a blob looks cheap next to the people.
+
+**Every fight: start with `youtube/fight-guide.md` (user, 2027-01-02). The sections below are the tools.**
 
 ## A punch that looks real (`video/src/hq/fight.tsx`, 2026-12-31, lockedin; not proven on views yet)
 From `research/best-fighter-study-2026-12-31.md`. **Every new fight uses this; old films stay as they are.**
@@ -373,7 +378,8 @@ From `research/best-fighter-study-2026-12-31.md`. **Every new fight uses this; o
 - **Around it:** `Smear` (blur only on what moves), `Gust` at the fist on the picture of full reach, then a HOLD, then the room's answer in its own shot: one thing first, the rest from there outwards. Example: `src/hq/calmtest.tsx`.
 - **Always look at every picture**, 0.5 s before to 1 s after: `src/hq/fighttest.tsx` shows old and new under each other.
 
-## The one-hand stop: a fight your hero wins by not moving (`fight.tsx`, 2027-01-01, misterwhatif; not proven on views yet)
+## The one-hand stop (`fight.tsx`, 2027-01-01, misterwhatif)
+**The user rejected this as a whole fight (coach1, 2027-01-02: "super anticlimactic, not cool, unrealistic"). Use the catch at the end of a real exchange: `youtube/fight-guide.md` part 3. No running on the spot (`windmill`).**
 From `research/one-hand-stop-study-2027-01-01.md`; example to copy: `src/hq/catchtest.tsx` (7 s). For every story in which "you" have the power; cheaper to draw than a fight, and funnier.
 1. `sunk`: the attacker sinks and HOLDS 0.3-0.4 s, while your hero calmly lifts one hand (`stopHand`, other hand in the pocket).
 2. Cut while he is already running. Over the hero's arm: he starts tiny (`s` 0.17) and grows; keep his HEAD at one height (feet y = head height + 1090 x s).

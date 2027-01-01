@@ -12,7 +12,7 @@ things to change, so that nothing is stuck on old information. I don't want some
 | What happened | Look here first | Also |
 |---|---|---|
 | **The user says a rule or a wish** | `CLAUDE.md` (short, with the date), `quality-check.md` (as a question, marked U), `lessons.md` | the guide it belongs to in B; replace the old rule everywhere (C); if it's for everybody, a message to the other chats |
-| **We studied a video the user sent** | a study in `research/` + its line in `research/README.md`, `reverse-engineering.md` (better questions), `quality-check.md` (as H) | `hq-animation.md` (picture), `viral-notes.md` or `playbook.md` (script), `lessons.md`; one try-out |
+| **We studied a video the user sent** | a study in `research/` + its line in `research/README.md`, **the guide for that kind of scene + a line in `learned.md`**, `reverse-engineering.md` (better questions), `quality-check.md` (as H) | `hq-animation.md` (picture), `viral-notes.md` or `playbook.md` (script), `lessons.md`; one try-out |
 | **A video of ours has 24 h numbers** | the stats log of the channel, its lines in `extras.md`, `quality-check.md` (H becomes N, or goes), `lessons.md` only if it's new | `playbook.md` numbers, `part1-waiting-list.md` (cross out or continue), the series file (vote) |
 | **A mistake got through** | `quality-check.md` (the question that would have caught it), `lessons.md` | make `scripts/quality-check.py` measure it if a machine can; "Mistakes to skip" in `hq-animation.md` |
 | **A new drawing style, set, effect or script** | `hq-animation.md` | `motion.md`, `whatif-episode` skill |
@@ -27,6 +27,9 @@ things to change, so that nothing is stuck on old information. I don't want some
 | File | What it is | Changes when | Who |
 |---|---|---|---|
 | `youtube/quality-check.md` | the checklist every video must pass | whenever a studied video, a result or a mistake teaches something USEFUL and new; nothing useful = no change | all |
+| `youtube/learned.md` | which guide and example to open before each kind of scene | after every study, after every new kind of scene | all |
+| `youtube/body-guide.md` | natural poses, falling, lying, kneeling | when a pose looked wrong to the user or to us | all |
+| `youtube/fight-guide.md` | the one guide for fights, with the list of moves we can't do yet | after every fight | all |
 | `youtube/reverse-engineering.md` | how to take a video apart, per kind of video | after every study | all |
 | `youtube/extras.md` | every extra we added to a video, how it did, and ideas on the shelf | every improvement round; numbers at 24 h | all |
 | `youtube/playbook.md` | what works, with the numbers behind it | a number confirms or breaks something | all |
