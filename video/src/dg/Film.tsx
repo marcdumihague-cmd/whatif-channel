@@ -157,7 +157,7 @@ const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.22), r = f("v
     </Cabin>
   </Stage>
   <FX.Grade mood="golden" o={0.3} />
-  {YT ? <FX.Slam t={t} at={f("vote", 0.72)} until={b + 1} text="WHAT WOULD YOU DO?" c="#FFD23F" y={350} /> : <FX.VoteCards t={t} at={a - 0.45} a={["PLAY IT NOW", "her brother is caught"]} b={["GO TO JAIL", "her brother is safe"]} />}
+  {YT ? <FX.Slam t={t} at={f("vote", 0.72)} until={b + 1} text="WHAT WOULD YOU DO?" c="#FFD23F" y={235} /> : <FX.VoteCards t={t} at={a - 0.45} a={["PLAY IT NOW", "her brother is caught"]} b={["GO TO JAIL", "her brother is safe"]} />}
   <AbsoluteFill style={{ transform: "translateY(-290px)" }}><FX.FollowPill t={t} at={r - 0.1} text={YT ? "Subscribe for Part 2" : "Follow for Part 2"} /></AbsoluteFill>
 </>; };
 const LIST: [number, React.FC<P>][] = [[0, Drown], [pre("dived"), Dived], [pre("bucket"), BucketShot], [pre("cole"), ColeShot], [pre("foryou"), ForYou], [pre("money"), Money], [pre("kiss"), Kiss], [pre("scratch"), Scratch], [pre("found"), Found], [pre("why"), Why], [pre("stole"), Stole], [pre("pulled"), Pulled], [pre("wet"), Wet], [pre("hands"), Hands], [s("cam") - 0.04, CamShot], [pre("filmed"), Filmed], [pre("please"), Please], [pre("cut"), Cut], [pre("vote"), Vote]];
