@@ -361,13 +361,15 @@
    "id": "k3",
    "scene": "kiss",
    "who": "NARRATOR",
-   "text": "10 seconds. 9. 8. Don't smile. Don't smile."
+   "text": "10 seconds. 9. 8. Don't smile. Don't smile.",
+   "say": "Ten seconds! Nine. Eight. Don't smile. Don't smile."
   },
   {
    "id": "k4",
    "scene": "kiss",
    "who": "AVA",
-   "text": "Why are you grinning like that?"
+   "text": "Why are you grinning like that?",
+   "pause": 0.55
   },
   {
    "id": "k5",
