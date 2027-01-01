@@ -1,0 +1,732 @@
+{
+ "title": "The Casino Doesn't Know My Reflection Is 10 Seconds Ahead",
+ "pace": {
+  "gap": 0.24,
+  "scene_gap": 0.7,
+  "max_pause": 0.35
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "AVA": "roommate",
+  "POPPY": "poppy",
+  "SILAS": "victor",
+  "DAD": "dad",
+  "BIKER": "rick",
+  "TYLER": "theo"
+ },
+ "facts": [
+  {
+   "claim": "Perception lags at least 80 milliseconds",
+   "source": "Eagleman & Sejnowski, Salk Institute, 2000: https://www.salk.edu/news-release/we-live-in-the-past-salk-scientists-discover/"
+  },
+  {
+   "claim": "3 gamblers won about 1.3 million pounds at roulette at the Ritz Club, London, March 2004; police let them keep it. HOW they did it is disputed (laser in the press, no laser says Bloomberg 2023), so the film does not say",
+   "source": "https://londonist.com/2004/12/the_ritz_casino , https://bloomberg.com/features/2023-how-to-beat-roulette-gambler-figures-it-out"
+  },
+  {
+   "claim": "American wheel: 38 pockets, a single number pays 35 to 1; 17 and 29 are black, 5 is red and lies next to 17",
+   "source": "standard American wheel order"
+  }
+ ],
+ "lines": [
+  {
+   "id": "o1",
+   "scene": "slap",
+   "who": "NARRATOR",
+   "text": "Your reflection just got slapped.",
+   "hit": true
+  },
+  {
+   "id": "o2",
+   "scene": "slap",
+   "who": "YOU",
+   "text": "What? Nobody touched me!"
+  },
+  {
+   "id": "o3",
+   "scene": "slap",
+   "who": "NARRATOR",
+   "text": "Then the door opens."
+  },
+  {
+   "id": "o4",
+   "scene": "slap",
+   "who": "AVA",
+   "text": "That's for my sister!",
+   "hit": true
+  },
+  {
+   "id": "o5",
+   "scene": "slap",
+   "who": "YOU",
+   "text": "I don't even know your sister!"
+  },
+  {
+   "id": "o6",
+   "scene": "slap",
+   "who": "AVA",
+   "text": "Wait. You're not Tyler?"
+  },
+  {
+   "id": "o7",
+   "scene": "slap",
+   "who": "YOU",
+   "text": "Tyler's the one laughing in the kitchen."
+  },
+  {
+   "id": "o8",
+   "scene": "slap",
+   "who": "AVA",
+   "text": "I am so sorry. I'm Ava."
+  },
+  {
+   "id": "o9",
+   "scene": "slap",
+   "who": "NARRATOR",
+   "text": "The slap took 10 seconds to arrive. And your reflection already knew."
+  },
+  {
+   "id": "t1",
+   "scene": "soup",
+   "who": "NARRATOR",
+   "text": "So you test it. With a spoon."
+  },
+  {
+   "id": "t2",
+   "scene": "soup",
+   "who": "NARRATOR",
+   "text": "In the spoon, you're covered in soup."
+  },
+  {
+   "id": "t3",
+   "scene": "soup",
+   "who": "NARRATOR",
+   "text": "So you take 1 step to the left."
+  },
+  {
+   "id": "t4",
+   "scene": "soup",
+   "who": "TYLER",
+   "text": "My face! Why me?",
+   "hit": true
+  },
+  {
+   "id": "t5",
+   "scene": "soup",
+   "who": "NARRATOR",
+   "text": "Every reflection shows you 10 seconds from now. But only if you do nothing. Move, and the future changes."
+  },
+  {
+   "id": "t6",
+   "scene": "soup",
+   "who": "NARRATOR",
+   "text": "A Salk Institute study found that your brain shows you the world 80 milliseconds late."
+  },
+  {
+   "id": "t7",
+   "scene": "soup",
+   "who": "NARRATOR",
+   "text": "So everyone else lives in the past. You don't."
+  },
+  {
+   "id": "h1",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "You're 24. Your sister Poppy is 8. Since Dad died, you're all she has."
+  },
+  {
+   "id": "h2",
+   "scene": "home",
+   "who": "YOU",
+   "text": "Why did you move your milk?"
+  },
+  {
+   "id": "h3",
+   "scene": "home",
+   "who": "POPPY",
+   "text": "So he doesn't spill it."
+  },
+  {
+   "id": "h4",
+   "scene": "home",
+   "who": "YOU",
+   "text": "So who doesn't spill it?"
+  },
+  {
+   "id": "h5",
+   "scene": "home",
+   "who": "SILAS",
+   "text": "Tomorrow at midnight, this house is mine!",
+   "hit": true
+  },
+  {
+   "id": "h6",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "That's Silas. He owns the casino. Dad lost the house at his roulette table."
+  },
+  {
+   "id": "h7",
+   "scene": "home",
+   "who": "SILAS",
+   "text": "Your father cried like a baby. So I sent him a free drink."
+  },
+  {
+   "id": "h8",
+   "scene": "home",
+   "who": "POPPY",
+   "text": "That's my daddy's watch!"
+  },
+  {
+   "id": "h9",
+   "scene": "home",
+   "who": "SILAS",
+   "text": "Not anymore, sweetheart."
+  },
+  {
+   "id": "h10",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "200,000 dollars, by midnight. You have 40.",
+   "hit": true
+  },
+  {
+   "id": "h11",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "And Dad can't help. He died in a car crash, with you in the seat next to him."
+  },
+  {
+   "id": "h12",
+   "scene": "home",
+   "who": "DAD",
+   "text": "I saw it coming, kid."
+  },
+  {
+   "id": "h13",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "Those were his last words. You never understood them."
+  },
+  {
+   "id": "b1",
+   "scene": "bar",
+   "who": "NARRATOR",
+   "text": "So you take your 40 dollars and your spoon to a bar."
+  },
+  {
+   "id": "b2",
+   "scene": "bar",
+   "who": "BIKER",
+   "text": "Heads or tails, little man?"
+  },
+  {
+   "id": "b3",
+   "scene": "bar",
+   "who": "YOU",
+   "text": "Tails."
+  },
+  {
+   "id": "b4",
+   "scene": "bar",
+   "who": "NARRATOR",
+   "text": "80 dollars. 160. 320."
+  },
+  {
+   "id": "b5",
+   "scene": "bar",
+   "who": "NARRATOR",
+   "text": "Then you get cocky."
+  },
+  {
+   "id": "b6",
+   "scene": "bar",
+   "who": "YOU",
+   "text": "It's tails again! Just pay me!"
+  },
+  {
+   "id": "b7",
+   "scene": "bar",
+   "who": "BIKER",
+   "text": "Oh yeah? Then I'll use my other hand."
+  },
+  {
+   "id": "b8",
+   "scene": "bar",
+   "who": "NARRATOR",
+   "text": "Heads. He saw your smile, so he changed the future. Half your money, gone.",
+   "hit": true
+  },
+  {
+   "id": "b9",
+   "scene": "bar",
+   "who": "NARRATOR",
+   "text": "Lesson 1. Never smile before the future does."
+  },
+  {
+   "id": "c1",
+   "scene": "casino",
+   "who": "NARRATOR",
+   "text": "160 dollars left. So you walk into Silas's casino."
+  },
+  {
+   "id": "c2",
+   "scene": "casino",
+   "who": "AVA",
+   "text": "You again?"
+  },
+  {
+   "id": "c3",
+   "scene": "casino",
+   "who": "YOU",
+   "text": "You slap people, and you spin wheels?"
+  },
+  {
+   "id": "c4",
+   "scene": "casino",
+   "who": "AVA",
+   "text": "Only 1 of those is my job."
+  },
+  {
+   "id": "c5",
+   "scene": "casino",
+   "who": "NARRATOR",
+   "text": "There are 38 pockets on that wheel. Pick the right one, and it pays 35 to 1."
+  },
+  {
+   "id": "c6",
+   "scene": "casino",
+   "who": "NARRATOR",
+   "text": "The ball spins. You check your spoon."
+  },
+  {
+   "id": "c7",
+   "scene": "casino",
+   "who": "YOU",
+   "text": "Everything on 17."
+  },
+  {
+   "id": "c8",
+   "scene": "casino",
+   "who": "AVA",
+   "text": "It's 17! He actually won!",
+   "hit": true
+  },
+  {
+   "id": "c9",
+   "scene": "casino",
+   "who": "NARRATOR",
+   "text": "160 dollars just became 5,760."
+  },
+  {
+   "id": "c10",
+   "scene": "casino",
+   "who": "NARRATOR",
+   "text": "So you lose a little. On purpose. Nobody trusts a lucky kid."
+  },
+  {
+   "id": "c11",
+   "scene": "casino",
+   "who": "NARRATOR",
+   "text": "Then you put 1,000 on number 29."
+  },
+  {
+   "id": "c12",
+   "scene": "casino",
+   "who": "AVA",
+   "text": "29! Are you kidding me?",
+   "hit": true
+  },
+  {
+   "id": "c13",
+   "scene": "casino",
+   "who": "NARRATOR",
+   "text": "40,000 dollars. In 9 minutes."
+  },
+  {
+   "id": "k1",
+   "scene": "kiss",
+   "who": "AVA",
+   "text": "My break just started. Buy me a soda, lucky boy?"
+  },
+  {
+   "id": "k2",
+   "scene": "kiss",
+   "who": "NARRATOR",
+   "text": "And in the mirror behind the bar, she kisses you.",
+   "hit": true
+  },
+  {
+   "id": "k3",
+   "scene": "kiss",
+   "who": "NARRATOR",
+   "text": "10 seconds. 9. 8. Don't smile. Don't smile.",
+   "say": "Ten seconds! Nine. Eight. Don't smile. Don't smile."
+  },
+  {
+   "id": "k4",
+   "scene": "kiss",
+   "who": "AVA",
+   "text": "Why are you grinning like that?",
+   "pause": 0.55
+  },
+  {
+   "id": "k5",
+   "scene": "kiss",
+   "who": "YOU",
+   "text": "Like what?"
+  },
+  {
+   "id": "k6",
+   "scene": "kiss",
+   "who": "AVA",
+   "text": "Never mind. I should get back."
+  },
+  {
+   "id": "k7",
+   "scene": "kiss",
+   "who": "NARRATOR",
+   "text": "Lesson 1. You idiot."
+  },
+  {
+   "id": "v1",
+   "scene": "caught",
+   "who": "NARRATOR",
+   "text": "Then someone starts covering the mirrors."
+  },
+  {
+   "id": "v2",
+   "scene": "caught",
+   "who": "SILAS",
+   "text": "Your father always looked in the mirrors too.",
+   "hit": true
+  },
+  {
+   "id": "v3",
+   "scene": "caught",
+   "who": "YOU",
+   "text": "What did you just say?"
+  },
+  {
+   "id": "v4",
+   "scene": "caught",
+   "who": "SILAS",
+   "text": "Search him."
+  },
+  {
+   "id": "v5",
+   "scene": "caught",
+   "who": "SILAS",
+   "text": "A spoon? How sweet."
+  },
+  {
+   "id": "v6",
+   "scene": "caught",
+   "who": "YOU",
+   "text": "In 2004, 3 people beat the roulette at the Ritz in London. 1.3 million pounds. And the police let them keep it!"
+  },
+  {
+   "id": "v7",
+   "scene": "caught",
+   "who": "SILAS",
+   "text": "This isn't London."
+  },
+  {
+   "id": "v8",
+   "scene": "caught",
+   "who": "SILAS",
+   "text": "8 minutes to midnight. You're 160,000 short. So, 1 last spin. Everything you have, against your house."
+  },
+  {
+   "id": "v9",
+   "scene": "caught",
+   "who": "AVA",
+   "text": "Don't do it. Nobody ever wins the big one here."
+  },
+  {
+   "id": "v10",
+   "scene": "caught",
+   "who": "NARRATOR",
+   "text": "No mirrors. No phone. No spoon. For the first time today, you're blind."
+  },
+  {
+   "id": "v11",
+   "scene": "caught",
+   "who": "NARRATOR",
+   "text": "But if you say no, Poppy has no home in 8 minutes."
+  },
+  {
+   "id": "f1",
+   "scene": "spin",
+   "who": "YOU",
+   "text": "40,000. On 17."
+  },
+  {
+   "id": "f2",
+   "scene": "spin",
+   "who": "SILAS",
+   "text": "Tick tock, kid.",
+   "hit": true
+  },
+  {
+   "id": "f3",
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "And there it is. On his own arm. Dad's watch, shining like a mirror."
+  },
+  {
+   "id": "f4",
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "In the watch, the ball lands on 17."
+  },
+  {
+   "id": "f5",
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "And then it jumps. All by itself. Into number 5.",
+   "hit": true
+  },
+  {
+   "id": "f6",
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "So that's how Dad lost his house. That's how everyone did."
+  },
+  {
+   "id": "f7",
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "You don't smile. You don't even blink. You wait."
+  },
+  {
+   "id": "f8",
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "3. 2. 1."
+  },
+  {
+   "id": "f9",
+   "scene": "spin",
+   "who": "YOU",
+   "text": "Actually, put it on 5."
+  },
+  {
+   "id": "f10",
+   "scene": "spin",
+   "who": "AVA",
+   "text": "No more bets!"
+  },
+  {
+   "id": "f11",
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "The ball lands on 17. And then, in front of 200 people, it climbs out."
+  },
+  {
+   "id": "f12",
+   "scene": "spin",
+   "who": "AVA",
+   "text": "5! Red!",
+   "hit": true
+  },
+  {
+   "id": "f13",
+   "scene": "spin",
+   "who": "SILAS",
+   "text": "No! That's impossible! I set the magnet for 17!",
+   "hit": true
+  },
+  {
+   "id": "f14",
+   "scene": "spin",
+   "who": "AVA",
+   "text": "What magnet?"
+  },
+  {
+   "id": "f15",
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "200 people. 200 phones. All filming."
+  },
+  {
+   "id": "f16",
+   "scene": "spin",
+   "who": "NARRATOR",
+   "text": "And 40,000 dollars at 35 to 1 is 1.4 million."
+  },
+  {
+   "id": "f17",
+   "scene": "spin",
+   "who": "YOU",
+   "text": "I'll take my house. And my dad's watch."
+  },
+  {
+   "id": "s1",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "You walk home at sunrise. A millionaire, with Dad's watch on your arm."
+  },
+  {
+   "id": "s2",
+   "scene": "street",
+   "who": "POPPY",
+   "text": "Did we win?"
+  },
+  {
+   "id": "s3",
+   "scene": "street",
+   "who": "YOU",
+   "text": "We won!"
+  },
+  {
+   "id": "s4",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "Then you look at the watch. And you're not in it.",
+   "hit": true
+  },
+  {
+   "id": "s5",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "The street is there. The house is there. But in 10 seconds, there is no you."
+  },
+  {
+   "id": "s6",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "9. 8. 7."
+  },
+  {
+   "id": "s7",
+   "scene": "street",
+   "who": "SILAS",
+   "text": "Get out of my way!"
+  },
+  {
+   "id": "s8",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "It's Silas, running from the police. And Poppy is in the middle of the road.",
+   "hit": true
+  },
+  {
+   "id": "s9",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "And now you understand Dad's last words. He saw an empty mirror too. And he turned the wheel anyway. To save you."
+  },
+  {
+   "id": "s10",
+   "scene": "street",
+   "who": "YOU",
+   "text": "Poppy!",
+   "hit": true
+  },
+  {
+   "id": "s11",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "3. 2. 1."
+  },
+  {
+   "id": "s12",
+   "scene": "street",
+   "who": "POPPY",
+   "text": "You're squishing me."
+  },
+  {
+   "id": "s13",
+   "scene": "street",
+   "who": "NARRATOR",
+   "text": "You weren't gone. You just weren't standing there anymore."
+  },
+  {
+   "id": "s14",
+   "scene": "street",
+   "who": "SILAS",
+   "text": "My car! My casino! I lost everything!"
+  },
+  {
+   "id": "s15",
+   "scene": "street",
+   "who": "POPPY",
+   "text": "Here. It's a free drink."
+  },
+  {
+   "id": "e1",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "That night, it's your table, your house, and 1 extra guest."
+  },
+  {
+   "id": "e2",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Then Poppy moves her milk."
+  },
+  {
+   "id": "e3",
+   "scene": "end",
+   "who": "YOU",
+   "text": "Poppy. Why did you move your milk?"
+  },
+  {
+   "id": "e4",
+   "scene": "end",
+   "who": "POPPY",
+   "text": "Because you're about to spill it."
+  },
+  {
+   "id": "e5",
+   "scene": "end",
+   "who": "YOU",
+   "text": "You can see it too?",
+   "hit": true
+  },
+  {
+   "id": "e6",
+   "scene": "end",
+   "who": "POPPY",
+   "text": "Can't everybody?"
+  },
+  {
+   "id": "e7",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Then she looks in her spoon, and makes a face."
+  },
+  {
+   "id": "e8",
+   "scene": "end",
+   "who": "POPPY",
+   "text": "Ew. Ava, don't!"
+  },
+  {
+   "id": "e9",
+   "scene": "end",
+   "who": "YOU",
+   "text": "What? What do you see?"
+  },
+  {
+   "id": "e10",
+   "scene": "end",
+   "who": "POPPY",
+   "text": "3. 2. 1."
+  },
+  {
+   "id": "e11",
+   "scene": "end",
+   "who": "POPPY",
+   "text": "I told you. Ew."
+  },
+  {
+   "id": "e12",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "If your reflection was 10 seconds ahead of you, what would you do first?"
+  }
+ ]
+}

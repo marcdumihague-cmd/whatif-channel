@@ -149,7 +149,7 @@ const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.42), r = f("v
     </Cafeteria>
   </Stage>
   <FX.Grade mood="golden" o={0.35} />
-  <FX.VoteCards t={t} at={s("vote") + 0.05} a={["PLAY IT", "on the big screen"]} b={["DELETE IT", "he scrubs all year"]} />
+  <FX.VoteCards plain={!!getInputProps().yt} t={t} at={s("vote") + 0.05} a={["PLAY IT", "on the big screen"]} b={["DELETE IT", "he scrubs all year"]} />
   <FX.FollowPill t={t} at={r - 0.1} text={getInputProps().yt ? "Subscribe for Part 2" : "Follow for Part 2"} />
 </>; };
 const LIST: [number, React.FC<P>][] = [[0, Maid], [pre("mom"), MomShot], [pre("floors"), Floors], [pre("dont"), Dont], [pre("know"), Know], [pre("yes"), Yes], [e("yes") + 0.1, Dies], [s("kneel") - 0.12, Kneel], [pre("watch"), WatchShot], [pre("cart"), CartShot], [pre("fired"), Fired], [pre("wink"), Wink], [pre("film"), FilmShot], [pre("vote"), Vote]];

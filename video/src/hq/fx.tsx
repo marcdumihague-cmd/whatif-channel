@@ -545,7 +545,7 @@ export const Captions: React.FC<{ t: number; lines: Line[]; colors: Record<strin
 };
 
 // ---------- end card ----------
-export const VoteCards: React.FC<{ t: number; at: number; a: [string, string]; b: [string, string] }> = ({ t, at, a, b }) => ( // [big words, small line under them]
+export const VoteCards: React.FC<{ t: number; at: number; a: [string, string]; b: [string, string]; plain?: boolean }> = ({ t, at, a, b, plain }) => ( // [big words, small line under them]; plain = no letters A and B (YouTube has no vote)
   <Screen>{([[a, "A", "#22B573", 278], [b, "B", "#F0384F", 802]] as [[string, string], string, string, number][]).map(([txt, L, c, cx], n) => {
     const st = at + n * 0.32, u = t - st; if (u < 0) return null;
     const e = 1 - Math.pow(1 - clamp(u / 0.42), 2.2), ang = Math.PI * (1 - e) * 1.5, sx = u < 0.42 ? Math.cos(ang) : 1 + 0.06 * Math.exp(-(u - 0.42) * 9) * Math.cos((u - 0.42) * 24), back = sx < 0;
@@ -560,7 +560,7 @@ export const VoteCards: React.FC<{ t: number; at: number; a: [string, string]; b
           <path d={poly(card)} fill={back ? dark(c, 0.35) : c} />
           {back ? Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${-320 + i * 80} 160L${-240 + i * 80} -160h34L${-286 + i * 80} 160Z`} fill={dark(c, 0.5)} />) : <>
             {Array.from({ length: 14 }, (_, i) => <path key={i} d={wedge(-150, -70, (i / 14) * TAU + t * 0.22, 0, 620, 62)} fill={lite(c, 0.16)} />)}
-            <text x={150} y={150} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={420} fill={dark(c, 0.16)} transform="rotate(8)">{L}</text>
+            <text x={150} y={150} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={420} fill={dark(c, 0.16)} transform="rotate(8)">{plain ? "?" : L}</text>
             <path d="M-260 92Q-60 40 90 74T260 40V160H-260Z" fill={mix(c, "#2A0F5C", 0.38)} /><path d="M-224 -128L190 -128Q40 -112 -100 -108Q-196 -100 -204 -40L-224 -20Z" fill={lite(c, 0.5)} />
             <path d="M0 -180h54L-46 180h-54ZM78 -180h16L-6 180h-16Z" transform={`translate(${n1(lerp(-420, 460, clamp(((t + n * 1.1) % 2.6) / 0.6)))} 0)`} fill="#FFFFFF" opacity={0.38} />
           </>}
@@ -568,7 +568,7 @@ export const VoteCards: React.FC<{ t: number; at: number; a: [string, string]; b
         {!back && <>
           <g transform={`translate(8 ${n1(top)})`}>{rows.map((r, i) => <g key={i} transform={`translate(${rows.length > 1 && !i ? 34 : 0} ${n1(i * sz * 1.04)})`}><Letters g={layout(r, sz)} size={sz} c="#FFFFFF" line={0.2} depth={0.07} /></g>)}</g>
           {txt[1] && <g transform="translate(8 100)"><Letters g={layout(txt[1], sub, 0.5)} size={sub} c="#FFF1B8" line={0.22} depth={0.04} /></g>}
-          <g transform={`translate(-196 -118) rotate(${n1(-10 + noise(t * 1.2, n + 9) * 5)}) scale(${n3(spring(t, st + 0.36, 0.4) * (1 + turn * 0.14))})`}><circle r={65} fill={INK} /><circle cy={9} r={65} fill={INK} /><circle r={52} fill="#FFFFFF" /><path d="M-36 38A52 52 0 0 0 38 -36A62 62 0 0 1 -36 38Z" fill={lite(c, 0.6)} /><Letters g={layout(L, 84)} size={84} c={c} line={0.12} depth={0} /></g>
+          {!plain && <g transform={`translate(-196 -118) rotate(${n1(-10 + noise(t * 1.2, n + 9) * 5)}) scale(${n3(spring(t, st + 0.36, 0.4) * (1 + turn * 0.14))})`}><circle r={65} fill={INK} /><circle cy={9} r={65} fill={INK} /><circle r={52} fill="#FFFFFF" /><path d="M-36 38A52 52 0 0 0 38 -36A62 62 0 0 1 -36 38Z" fill={lite(c, 0.6)} /><Letters g={layout(L, 84)} size={84} c={c} line={0.12} depth={0} /></g>}
         </>}
       </g>
     );

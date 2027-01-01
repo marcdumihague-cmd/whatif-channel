@@ -218,7 +218,7 @@ G09★ | 8 | a question people disagree about; nothing after it, it is the end
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 7 | for people who know the series
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ | fixed | 1) 0-34 s one dark room: shadow and lamp, doors, live TV, Ella. 2) 45-50 s Ella laughing for 4 s: cut to your face at "can't even afford". 3) 53-55 s the question about the dad without the dad: his cell
+Z01★ | fixed | 1) 0-34 s one dark room: shadow and lamp, doors, live TV, Ella. 2) 45-50 s Ella laughing for 4 s: cut to your face at "can't even afford". 3) 53-55 s the question about the dad without the dad: his cell New round 12-31, from big pictures: Vera's punishment was never seen (now she cries in the police car); you were cut in half at 'best dinner of your life' (now both of you stay in the picture); trouser legs stuck out under the shoes in the cell; the title touched the edge: all redrawn.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | nine new pictures, captions that break well, a title in one colour
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
@@ -229,4 +229,85 @@ Z05 | yes | a shadow figure must have no face: a dark face with bright eyes look
 Z04 | yes | made 12-29, looked at with fresh eyes today
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Round 1, made: Part 7's shadow gets light and is Vera; the doors fly open on a man against the light; her message is shown as the live TV it led to; Ella hears "I have a daughter"; your face at "can't even afford"; the cell with the photo of the two of you. Round 2 on the new file, made: the figure in the door is a real shadow without a face. Round 3, whole file again: a last look at Vera behind bars would take the feeling away from the dad. Nothing else found
-VERDICT: PASS 2026-12-31 09:09 UTC [0912c24996795fcd1647dbcce0b1c30a]
+
+S33★ | yes | Compared on 12-31, after the script (the question is newer). 1) you fire Vera and it ends: payback, but no girl. 2) you pay with a new gold card: rich boy wins, no joke. 3) chosen: she pays 23 dollars, and the dad looks at your photo in his cell. Feeling at the last picture: warm, and a question you want to answer
+S34★ | yes | The dad (4 parts long), Vera (8 s) and the line "you can't even afford her dinner" from Part 1 decide the ending; only the waitress is new and she says six words
+S35★ | yes | You and Ella have 14 s together, 40-54 s, both in the picture for the last 4 s; the first insult of the series is paid off between you two. Nobody dies in this story
+P31★ | yes | Tags on the chests 16 s, phone in his fist 23 s, paper in your hand 33 s, money in Ella's hand 50 s, photo in his hand 55 s, tear under the eye 29 s, shoes clean over the trousers 55 s
+P32★ | yes | 55 s: dad alone in the middle, tear and smile, the photo next to his face, night window behind him. One man, one question
+P33 | n/a | no blow, throw, slap or fall in any of the 28 pictures (one every 2 s, looked at 2027-01-01)
+F10★ | yes | Three rounds of 9 big pages: old file, second file (found: you cut in half at 52 s), final file
+G11★ | 8 | Weakest: 9-14 s, you and Vera argue in the same dark room as 0-8 s. Vera in the police car and your empty card make it end better than it begins
+Z07★ | fixed | "What happened to Vera?": fixed, she sits in the police car. "His pants come out of his shoes": fixed. About the ending: "he has 2.4 billion and lets her pay": that is the joke, the bank froze it. "The dad is a thief, never forgive him": good, that is the question. About a body: "hands without fingers": this series' style since Part 1
+
+LOOKED AT [56605d252b1849d40f1260116036ec89]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | All in favor | Vera raises her hand with half-shut eyes and a smile, the screen says 0 OF 8 YES, red title over her chest | ok
+LOOK 1.0 | of removing the child? | She speaks, title readable, one hand in the air behind her | ok
+LOOK 2.0 | Every single hand | You and Vera side by side, your mouth open, sweat, counter at 4 OF 8 | ok
+LOOK 3.0 | hand goes up. | 8 OF 8 in red, all hands in the back are up, Vera's eyes shut and pleased | ok
+LOOK 4.0 | You're 16. You secretly | You alone, sad, tag YOU, 16 on your sweater | ok
+LOOK 5.0 | You're 16. You secretly | Card SECRET OWNER $2.4 BILLION on your chest, eyes closed | ok
+LOOK 6.0 | own this company. And Vera | Same, you look at us, raised hands behind you | ok
+LOOK 7.0 | company. And Vera wants to | A black shape with a ponytail before the night window, $1,000,000 SENT | ok
+LOOK 8.0 | to steal it. | Light falls on the shape: it is Vera, tag RUNS YOUR OFFICE | ok
+LOOK 9.0 | She paid that | You hold up your phone, brows down | ok
+LOOK 10.0 | that thief's bail! With my | Card HIS BAIL $1,000,000 APPROVED BY V. Stone, readable | ok
+LOOK 11.0 | With my money! I have | Same, you shout, Vera at the edge | ok
+LOOK 12.0 | I have proof! | Vera laughs with closed eyes, your phone hangs low | ok
+LOOK 13.0 | Screenshots. From a | NOBODY BELIEVES YOU over her jacket, not over her face | ok
+LOOK 14.0 | 16 year old. | She laughs with her mouth open, hands still up behind her | ok
+LOOK 15.0 | the door opens. It's Ella's | Two doors open, a man stands black against yellow light | ok
+LOOK 16.0 | It's Ella's dad. Again. | Ella's dad steps in next to a startled Vera, tag ELLA'S DAD | ok
+LOOK 17.0 | Ella's dad. Again. | Second tag THE THIEF, OUT ON BAIL, both look at each other | ok
+LOOK 18.0 | Security! That man | Vera points at him, brows down | ok
+LOOK 19.0 | is a criminal! | She shouts, eyes angry behind her glasses | ok
+LOOK 20.0 | I am. And she's | Dad calm, his arm points at her | ok
+LOOK 21.0 | And she's the one who | SHE PAID ME in yellow under his beard, his face free | ok
+LOOK 22.0 | who paid me. | Same, eyes shut, the people behind him look up | ok
+LOOK 23.0 | kid on TV. Call him | He holds up a red phone, card FROM: VERA with sound waves, Vera shocked | ok
+LOOK 24.0 | him a thief. I'll pay | Live TV of him pointing: THIS KID IS A THIEF, what her message led to | ok
+LOOK 25.0 | pay for everything. | Vera's eyes wide, phone next to her head, waves moving | ok
+LOOK 26.0 | You idiot! You'll | Vera sweats with her eyes shut, both men still at her sides | ok
+LOOK 27.0 | You idiot! You'll go | She turns on him, brows down, sweat | ok
+LOOK 28.0 | to prison too! | She screams, the others now look at her | ok
+LOOK 29.0 | I know. I have a | He cries one tear, his mouth soft | ok
+LOOK 30.0 | One by one, | You smile for the first time, Vera holds her hands, 8 OF 8 | ok
+LOOK 31.0 | One by one, the hands | Counter falls to 4, arms behind them come down | ok
+LOOK 32.0 | hands go down. | 0 OF 8 in green, Vera's mouth open | ok
+LOOK 33.0 | Vera. I finally signed | You hold up a paper with a smirk | ok
+LOOK 34.0 | signed your list. | Card WHO GETS FIRED, SIGNED with a tick | ok
+LOOK 35.0 | It only has 1 | Vera reads it, card turns to 1. VERA in yellow | ok
+LOOK 36.0 | name on it now. | She shuts her eyes, a guard's arm comes in from the right | ok
+LOOK 37.0 | Kid. Take her | Ella and her dad hold hands outside, both cry, HE TURNS HIMSELF IN | ok
+LOOK 38.0 | to dinner. Somewhere nice. | He closer, behind him the police car with Vera crying in the back window | ok
+LOOK 39.0 | dinner. Somewhere nice. | He smiles through his tear, Vera in the car clearly to be seen | ok
+LOOK 40.0 | her to dinner. | You and Ella at a table with burgers, FIRST REAL DATE | ok
+LOOK 41.0 | Um. Your card | A waitress between you, all three look scared | ok
+LOOK 42.0 | card got declined. | YOUR CARD DECLINED in red over the table | ok
+LOOK 43.0 | The bank froze every account. | You close, mouth open, card now FROZEN | ok
+LOOK 43.5 | froze every account. For the | Same, a counter WHAT I CAN SPEND $0 above | ok
+LOOK 44.0 | froze every account. For the | Your eyes wide, waitress unsure next to you | ok
+LOOK 44.5 | For the investigation. | You shut your eyes, burger in front of you | ok
+LOOK 45.0 | For the investigation. | Same, eyes open again, $0 stays | ok
+LOOK 45.5 | You own 2.4 | Ella laughs at you, burger on her plate | ok
+LOOK 46.0 | You own 2.4 billion | She talks and laughs, brows up | ok
+LOOK 46.5 | You own 2.4 billion dollars. | Same, words on the edge of the table | ok
+LOOK 47.0 | You own 2.4 billion dollars. | Her laugh a bit closer, nothing covers her | ok
+LOOK 47.5 | own 2.4 billion dollars. And | She still laughs, $0 above her | ok
+LOOK 48.0 | 2.4 billion dollars. And you | She says the first half of the dad's old line | ok
+LOOK 48.5 | dollars. And you can't even | Cut to you, embarrassed mouth, note HER DAD, DAY 1 with his old words | ok
+LOOK 49.0 | even afford my dinner. | Same, the old line can be read next to hers | ok
+LOOK 49.5 | afford my dinner. | Your face with round eyes, note under your chin | ok
+LOOK 50.0 | She pays. 23 | Both of you, she holds out money, hearts in your eyes | ok
+LOOK 50.5 | She pays. 23 dollars. | Same, her arm over the table, both faces whole | ok
+LOOK 51.0 | She pays. 23 dollars. | $23 in green pops up over the window | ok
+LOOK 51.5 | pays. 23 dollars. Best dinner | Both stay in the picture, slow push in, hearts in your eyes | ok
+LOOK 52.0 | pays. 23 dollars. Best dinner | Same, burgers and hands on the table | ok
+LOOK 52.5 | pays. 23 dollars. Best dinner | Both closer, she laughs, you look in love | ok
+LOOK 53.0 | Best dinner of your life. | You two fill the picture, shoulders whole | ok
+LOOK 53.5 | of your life. | Last look at the two together, her money still held out | ok
+LOOK 54.0 | Would you forgive | Dad in orange behind bars, big FORGIVE HER DAD?, moon free of the letters | ok
+LOOK 54.5 | you forgive her dad? | He shows a photo of you and Ella at the table, a tear and a smile | ok
+LOOK 55.0 | forgive her dad? | THE END on his chest, shoes clean, photo whole in his hand | ok
+VERDICT: PASS 2027-01-01 18:28 UTC [56605d252b1849d40f1260116036ec89]
