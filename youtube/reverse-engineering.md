@@ -41,6 +41,7 @@ scripts/study-video.sh /path/video.mp4 /tmp/.../scratchpad/study1
 
 - **Phone recording with app buttons on it?** The buttons stand still and spoil the camera numbers. Cut them away first and run the command on the result. For an Instagram recording this fits (check one picture):
   `ffmpeg -i video.mp4 -vf "fps=30,crop=iw*0.84:ih*0.62:0:ih*0.1" -an clean.mp4`
+- **Instagram reel inside the normal feed (buttons under it)?** `CROP=in_w:in_h*0.72:0:in_h*0.13` and caption band `0.02 0.25` fitted one; check a picture first.
 - **TikTok recording with the video in a small window?** Put the crop in front, `CROP=width:height:x:y scripts/study-video.sh ...`; keep only the animation. Without it the tool said "3 shots, camera still 0%"; with it 109 shots. `ffprobe` can give width and height the wrong way round for a phone: look at one picture first.
 - Captions somewhere else? Give the band as two extra numbers: top and height as parts of the picture, e.g. `... study1 0.70 0.12`.
 - `shots.txt` is a machine's guess. One long flight, a flash or a swap inside a picture confuse it. Trust your eyes on the sheets; use the numbers only to compare with ours (kidney1: 27 shots a minute, typical 1.8 s).
@@ -132,6 +133,7 @@ Here the advice counts, not how the video is cut. One row per tip:
 - At the end 2-3 lines on how the video itself keeps people watching: only what is new.
 
 ### 6C. Showcase (the picture is the point)
+- **What could this trick TELL?** A beautiful effect is worth little to us until it carries the story: a reflection is decoration, a reflection that shows the secret replaces a narrator line. Write for each effect: which of our secrets or lies could it show?
 - **Name every single thing that changes the picture:** light, colour, shadow, texture, depth, movement, particles, edges. What would it look like without it?
 - **Light:** where from, which colour, does it follow the mood, does it touch the people?
 - **Colour:** how many, and what does each one mean? **What is NOT drawn?**
@@ -190,6 +192,7 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 | 2026-12-30 | lockedin | D (our auction Reel, user's graph) | 6D: how many people are behind the graph; holding is not reacting. 6A-6C: engine, who knows what, rewards, how people move, look before saying "we do that already" |
 | 2026-12-31 | lockedin | A + C (boxing series, two TikTok recordings, user: "the movement of the people") | step 2b: movement in strips, phases, order, contact, wrist; `CROP=` and `strip` in the tool |
 | 2027-01-01 | lockedin | B + C (a reel about first lines) | 6B: test a tip on our own list, hits and flops, before believing it |
+| 2027-01-01 | lockedin | B + C (a toy jeep in 10 steps) | 6C: what can a picture trick TELL; crop for a reel inside the Instagram feed |
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list

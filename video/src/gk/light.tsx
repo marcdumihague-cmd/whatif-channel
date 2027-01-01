@@ -21,3 +21,17 @@ export const Wipe: React.FC<{ t: number; at: number; d?: number; w?: number; h?:
   return <>{a}<AbsoluteFill style={{ clipPath: `path("${line}L${w} ${h}L0 ${h}Z")` }}>{b}</AbsoluteFill>
     <svg width={w} height={h} style={{ position: "absolute", left: 0, top: 0 }}><path d={line} fill="none" stroke={INK} strokeWidth={34} strokeLinejoin="round" /><path d={line} fill="none" stroke={edge} strokeWidth={18} strokeLinejoin="round" /></svg></>;
 };
+// Puddle: flat cartoon water that mirrors whoever stands at x,y. `lie` = what it shows first, `truth` = what it shows after the drop at `at` (who he really is). Put it before the person. y = the feet.
+// Both are drawn upside down and squashed (`k`), cut in strips that slide: a hand-drawn ripple, no blur, no shine.
+export const Puddle: React.FC<{ t: number; x: number; y: number; at?: number; w?: number; h?: number; k?: number; c?: string; lie: React.ReactNode; truth?: React.ReactNode }> = ({ t, x, y, at = 1e9, w = 480, h = 720, k = 0.58, c = "#7C8AD6", lie, truth }) => {
+  const id = React.useId().replace(/:/g, ""), u = t - at, wave = u < -0.12 ? 0 : u < 0 ? (u + 0.12) / 0.12 : Math.exp(-u * 3.2), N = 22, H = h / N;
+  // a wobbly outline: big lobes, so it reads as spilled water and not as an egg
+  const P = [[-0.34, -0.07], [0.3, -0.05], [0.8, 0.06], [0.84, 0.26], [1, 0.46], [0.84, 0.72], [0.62, 0.94], [0.1, 0.92], [-0.42, 1], [-0.84, 0.82], [-0.86, 0.56], [-1, 0.34], [-0.8, 0.1]].map(([a, b]) => [x + a * w, y + b * h]), mid = (a: number[], b: number[]) => `${(a[0] + b[0]) / 2} ${(a[1] + b[1]) / 2}`;
+  const shape = `M${mid(P[P.length - 1], P[0])}` + P.map((p, i) => `Q${p[0]} ${p[1]} ${mid(p, P[(i + 1) % P.length])}`).join("") + "Z";
+  return <g><defs><clipPath id={`${id}c`}><path d={shape} /></clipPath><g id={`${id}r`} transform={`translate(0 ${y * (1 + k)}) scale(1 ${-k})`}>{u >= 0 && truth ? truth : lie}</g>
+    {Array.from({ length: N }, (_, i) => <clipPath key={i} id={`${id}${i}`}><rect x={x - 900} y={y - 50 + i * H} width={1800} height={H + 1} /></clipPath>)}</defs>
+    <path d={shape} fill={c} stroke={INK} strokeWidth={9} />
+    <g clipPath={`url(#${id}c)`}>{Array.from({ length: N }, (_, i) => <g key={i} transform={`translate(${(Math.sin(i * 0.9 - t * 5) * (2 + 46 * wave)).toFixed(1)} 0)`}><g clipPath={`url(#${id}${i})`}><use href={`#${id}r`} /></g></g>)}
+      <path d={shape} fill={c} opacity={0.18} />
+      {[0, 0.16, 0.32].map((d) => { const q = (u - d) / 0.9; return q > 0 && q < 1 && <ellipse key={d} cx={x} cy={y + h * 0.42} rx={w * 1.2 * q} ry={h * 0.34 * q} fill="none" stroke="#FFFFFF" strokeWidth={9 * (1 - q)} />; })}</g>
+  </g>; };
