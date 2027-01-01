@@ -341,8 +341,11 @@ realistic isn't automatically better. So flat shapes and hard edges only: no shi
 | `Air` | makes the set behind a person paler (or darker), so signs and doors stop fighting with the face | behind every speaking person; first child of the set, `k` 0.35-0.5 |
 | `Cast` | the person's own big flat shadow on the wall | the villain's threat, 1-2 shots a video (it draws the actor twice) |
 | `Beam` | one hard cone of light with slow dust, over a dark `Air` (`k={0.82} c="#15151F"`) | the loneliest moment, once |
+| `Puddle` | water at somebody's feet that mirrors them; a drop falls, it breaks up, and then it shows who they REALLY are (`lie`, `truth`, `at`) | the secret, without a narrator, once per series (2027-01-01, not proven on viewers) |
 | `Wipe` | same shot, same pose, two states; a ragged line sweeps up and leaves the truth behind it | the reveal, once |
 
+`Puddle`: put it before the person, feet at the same `y`, person about 0.86 big and high enough that the FACE fits in the water; light water colour. Example: `src/gk/mirrortest.tsx`. It draws the person twice.
+**Something looks cheap? Write down the ONE thing that is wrong ("he sits like a scarecrow"), fix only that, look again.** "Make it better" fixes nothing (jeep study, 2027-01-01).
 See them all: in `video/`, `REMOTION_CHROME=<chrome> ENTRY=src/gk/lighttest.tsx node sheet.mjs LightTest 0.1,1.1,2.1,3.1,4.1,5 out/light` (1 = without, 2 = Air, 3 = Air + Cast, 4 = without, 5 = Beam, 6 = Wipe).
 Also: the mood of the light follows the story (pale = safe, dark = danger) and touches the people too, not only the wall; one drifting thing per scene at most, never in front of a face.
 
