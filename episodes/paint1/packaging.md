@@ -29,3 +29,11 @@ Five really different openings, compared with what our own low-skip openings sha
 5. Start on the end: the painting burns, Grandma smiles, "I painted a copy". Gives the best twist away.
 Also changed: the rent is explained later (line 4), the "dog's house" line is gone, Nora says what it means ("it's all she has left of him"), and the ending is new (see above).
 Tested on viewers: not yet.
+
+## The opening, changed again (2027-01-01, the user: "try starting with something different instead of always using the method of someone screaming at someone else")
+19 of the 23 newest openings of the 3 channels shout line 1, paint1 included. Kinds from `youtube/playbook.md` B, tried on this story:
+1. Proof in close-up: your phone finds the price of the cat in the grass. 2. Impossible picture: a $30,000,000 price tag on a doormat. 3. Secret act: you swap the painting for a copy (gives a second plot). 4. Friendly villain: he thanks her
+kindly while he wipes his boots. 5. Overheard call: his dad asks "is the cat gone yet?" (gives the basement away). 6. Your own calm line: "Let him burn it." (gives the twist away). 7. Countdown: the flame reaches the frame.
+**PICKED: 1 + 4.** "This ugly cat is worth 30 million dollars." (you, over the phone with the match) while a shadow grows over the painting; on "dollars" his boot lands on it. Then he smiles at her: "Oh, thank you, grandma. I needed a doormat."
+Nobody raises his voice before second 8, the viewer has the secret by second 2, and the cruelty is worse because he is nice about it. "Dead husband" is now told by Nora and the photo (17-20 s).
+Tested on viewers: not yet.

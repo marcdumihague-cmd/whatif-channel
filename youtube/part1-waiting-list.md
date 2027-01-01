@@ -15,7 +15,7 @@ that part 1, but don't just each have your own waiting list. Use each other's pa
 because we believe in it, not because it is finished. Weak opening = back to its maker, also with a PASS.
 December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets its own slots at 200 followers.
 
-**Planned:** paint1 (rebuilt with a stronger opening) = trial 01-01, 13:05 UTC.
+**Planned:** paint1 (new opening without a shout, 2027-01-01) = ready on `media`, Ghost picks the slot.
 
 ## Ready or in the making
 | Part 1 | Story in one line | Villain | Look | Made by | Status |

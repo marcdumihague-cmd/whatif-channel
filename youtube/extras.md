@@ -36,7 +36,7 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | paint1 (misterwhatif) | 18 s: the old photo of Grandpa, and the cat really looked like that | laugh and feel at once | | | |
 | 12-31 | paint1 (misterwhatif) | 23 s: the $9,000 is a jar he filled for 3 summers | what he would give up is felt | | | |
 | 12-31 | paint1 (misterwhatif) | 42 s: the painting catches fire and the painted cat notices | laugh, rewatch, comments | | | |
-| 12-31 | paint1 (misterwhatif) | 0 s: his muddy boot on the painted cat, title "$30,000,000 DOORMAT" | skip rate under 25% | | | |
+| 01-01 | paint1 (misterwhatif) | 0 s: your phone finds the $30,000,000 match while the shadow of his boot grows over the real painting; it lands on "dollars"; then he thanks her kindly | skip rate under 25% | | | |
 | 12-31 | paint1 (misterwhatif) | 30 s: young Grandma paints the cat that sits for her; 36 s: 12 paintings light up, the price runs to $360,000,000 | the twist understood at once, rewatch | | | |
 | 12-31 | paint1 (misterwhatif) | 39 s: we see what each option DOES (his face when he finds out / the basement empties until 1 painting is left) | fewer people leave in the last 6 s | | | |
 | 12-31 | blind1 (ghost) | 0.8 s: the camera jumps onto your face, his finger in it | fewer people leave in the first 3 s | | | |
