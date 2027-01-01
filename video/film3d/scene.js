@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { Reflector } from 'three/addons/objects/Reflector.js';
 
-const LEN = 260, SPEED = 17; // metres of street, metres per second
+const LEN = 420, SPEED = 17; // metres of street, metres per second. The film drives SPEED x seconds: keep LEN at least 130 longer, or the town ends in the picture
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 

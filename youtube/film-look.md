@@ -59,5 +59,6 @@ ffmpeg -framerate 30 -i film/%04d.jpg -c:v libx264 -crf 17 -pix_fmt yuv420p film
 ```
 - Scene: our own little pizza van in a rainy town. `scene.js` has every step as `level >= n`, so any step can be switched off to compare.
 - **Time at 720 x 1280:** steps 1-10 take 1-3 s a picture, steps 11-12 take 6-10 s (six moments each), with two halves running at once. At 1080 wide about double. So: one or two shots per video, not a whole part.
+- **Also draw the LAST second before the long render.** Our first film drove out of the end of the town exactly at the best steps: `LEN` must be at least 130 m longer than speed x seconds.
 - Look at step 0, 6 and 12 in big before the long render. Ours was first too yellow with burnt-out windows: less glow, bluer shadows, shelves in the shop windows.
 - **Can't yet:** people, faces, cloth, snow with real depth. To put it in one of our films: render the shot, use it as a video behind our cartoon cast, and give the cast the same tint and shadow. Not tried.
