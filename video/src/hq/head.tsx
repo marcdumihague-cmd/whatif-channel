@@ -48,38 +48,39 @@ const table = (T: [number, number][], y: number) => { for (let i = 1; i < T.leng
 // p mouth squareness, sq head stretch, pit look down, rol tilt, te tears, nw nose wrinkle, shk tremble, sw sweat, sp sparkle
 const N = { o: 1, lo: 0.12, ang: 0, cl: 0.5, pu: 1, ir: 1, by: 0, ba: 0, bar: 1, bs: 0, asy: 0, ck: 0, bl: 0, mw: 1, mc: 4, mo: 0, th: 0, tb: 0, sk: 0, wob: 0, p: 2.2, sq: 1, pit: 0, rol: 0, te: 0, nw: 0, shk: 0, sw: 0, sp: 0 };
 type A = typeof N;
+// Mouths stay (nearly) closed in every feeling (user, 2027-01-01: the wide-open mouth is "very unnatural"): the eyes and brows act; a mouth only opens to speak.
 const EMO: Record<Emo, Partial<A>> = {
   neutral: {},
-  happy: { o: 0.98, lo: 0.5, by: 9, ba: -5, ck: 1, bl: 0.45, mw: 1.35, mc: 13, mo: 17, th: 1, p: 2.6, sq: 1.015, rol: 2 },
+  happy: { o: 0.98, lo: 0.5, by: 9, ba: -5, ck: 1, bl: 0.45, mw: 1.35, mc: 14, mo: 9, th: 1, p: 2.6, sq: 1.015, rol: 2 },
   love: { o: 0.96, lo: 0.36, pu: 1.26, ir: 1.12, by: 10, ba: -6, bl: 1, ck: 0.7, mw: 0.95, mc: 12, sp: 1, rol: 6, pit: 0.15 },
   smug: { o: 0.66, lo: 0.36, ang: 0.12, asy: 15, by: -2, ba: 4, mc: 8, sk: 1, mw: 1.2, ck: 0.5, pit: -0.5, rol: -5 },
   angry: { o: 0.82, lo: 0.38, ang: 0.6, pu: 0.8, by: -9, ba: 12, bs: 6, mc: -9, mw: 1.05, mo: 11, tb: 1, p: 3.2, nw: 0.6, pit: 0.5 },
-  furious: { o: 1.1, lo: 0.34, ang: 0.8, pu: 0.55, ir: 0.85, by: -11, ba: 18, bs: 9, mc: -10, mw: 1.4, mo: 36, th: 1, p: 3.4, nw: 1, shk: 1, pit: 0.6, sq: 1.02, bl: 0.6 },
+  furious: { o: 1.1, lo: 0.34, ang: 0.8, pu: 0.55, ir: 0.85, by: -11, ba: 18, bs: 9, mc: -10, mw: 1.35, mo: 13, tb: 1, p: 3.4, nw: 1, shk: 1, pit: 0.6, sq: 1.02, bl: 0.6 },
   sad: { o: 0.7, lo: 0.1, ang: -0.5, pu: 1.1, by: 5, ba: -14, bs: 4, mc: -10, mw: 0.8, te: 0.3, pit: 0.7, sq: 0.985, rol: 4 },
-  cry: { o: 0.7, lo: 0.36, ir: 1.05, pu: 1.15, ang: -0.6, by: 4, ba: -18, bs: 7, mc: -14, mw: 1.2, mo: 24, th: 0.7, wob: 1, te: 1, shk: 0.6, bl: 0.8, nw: 0.5, pit: 0.1, p: 2.6 },
-  shocked: { o: 1.42, lo: -0.15, pu: 0.5, ir: 0.8, by: 21, ba: -7, bar: 1.7, mw: 0.74, mc: -2, mo: 44, p: 2, sq: 1.06, pit: -0.3 },
-  scared: { o: 1.28, ang: -0.3, pu: 0.48, ir: 0.76, by: 13, ba: -16, bs: 6, mw: 1.3, mc: -8, mo: 17, tb: 1, wob: 0.9, shk: 0.8, sw: 1, p: 3.2, sq: 0.98 },
+  cry: { o: 0.7, lo: 0.36, ir: 1.05, pu: 1.15, ang: -0.6, by: 4, ba: -18, bs: 7, mc: -14, mw: 1.1, mo: 5, th: 0.7, wob: 1, te: 1, shk: 0.6, bl: 0.8, nw: 0.5, pit: 0.1, p: 2.6 },
+  shocked: { o: 1.34, lo: -0.12, pu: 0.55, ir: 0.84, by: 17, ba: -9, bar: 1.4, mw: 0.66, mc: -4, mo: 4, p: 2, sq: 1.02, pit: -0.3 },
+  scared: { o: 1.28, ang: -0.3, pu: 0.48, ir: 0.76, by: 13, ba: -16, bs: 6, mw: 1.0, mc: -9, mo: 6, tb: 1, wob: 0.9, shk: 0.8, sw: 1, p: 3.2, sq: 0.98 },
   worried: { o: 0.98, ang: -0.32, by: 6, ba: -13, bs: 4, mc: -6, mw: 0.72, wob: 0.4, sk: 0.3, sw: 0.6, rol: -3 },
   determined: { o: 0.8, lo: 0.32, ang: 0.48, by: -8, ba: 10, bs: 4, mc: -3, mw: 0.9, pit: 0.35 },
-  laugh: { o: 0, cl: -1.15, lo: 0.8, by: 13, ba: -8, ck: 1, bl: 0.6, mw: 1.5, mc: 14, mo: 42, th: 1, p: 2.8, sq: 1.02, pit: -0.7 },
+  laugh: { o: 0, cl: -1.15, lo: 0.8, by: 13, ba: -8, ck: 1, bl: 0.6, mw: 1.5, mc: 17, mo: 17, th: 1, p: 2.8, sq: 1.02, pit: -0.7 },
   asleep: { o: 0, cl: 0.8, by: -1, ba: -3, mc: 1, mw: 0.7, mo: 4, pit: 0.8, rol: 7 },
 };
 // Stronger acting (user, 2026-12-30: "work on the facial expressions"): eyes squeeze, brows travel twice as far, mouths fill the lower face, and the feeling stays in the mouth while they talk.
 // Opt in per film, so finished films don't change: <BigFaces.Provider value={true}>.
 export const BigFaces = React.createContext(false);
 const BIG: Partial<Record<Emo, Partial<A>>> = {
-  happy: { o: 0.8, lo: 0.8, by: 13, mw: 1.6, mc: 18, mo: 25 },
+  happy: { o: 0.8, lo: 0.8, by: 13, mw: 1.6, mc: 19, mo: 12 },
   love: { pu: 1.4, ir: 1.18, by: 15, ba: -11, mc: 18, mw: 1.25, lo: 0.5, rol: 9 },
   smug: { o: 0.72, lo: 0.46, ang: 0.26, asy: 24, by: -3, ba: 8, mc: 12, sk: 1.3, mw: 1.3, pit: -0.9, rol: -8 },
   angry: { o: 0.86, lo: 0.46, ang: 0.8, by: -13, ba: 21, bs: 10, mc: -14, mw: 1.35, mo: 16, nw: 0.9 },
-  furious: { o: 1.12, lo: 0.42, ang: 0.92, pu: 0.45, by: -15, ba: 27, bs: 13, mc: -15, mw: 1.7, mo: 50, sq: 1.04, bl: 0.9 },
+  furious: { o: 1.12, lo: 0.42, ang: 0.92, pu: 0.45, by: -15, ba: 27, bs: 13, mc: -15, mw: 1.6, mo: 17, sq: 1.02, bl: 0.9 },
   sad: { o: 0.8, lo: 0.12, ang: -0.7, by: 9, ba: -25, bs: 8, mc: -18, mw: 1.1, te: 0.6, pit: 1, rol: 7 },
-  cry: { o: 0.74, lo: 0.42, ang: -0.8, by: 7, ba: -29, bs: 11, mc: -21, mw: 1.55, mo: 34, nw: 0.8 },
-  shocked: { o: 1.66, pu: 0.38, ir: 0.7, by: 33, bar: 2.2, mo: 60, mw: 0.82, sq: 1.1 },
-  scared: { o: 1.46, pu: 0.34, ir: 0.66, by: 20, ba: -28, bs: 9, mw: 1.5, mc: -13, mo: 22 },
+  cry: { o: 0.74, lo: 0.42, ang: -0.8, by: 7, ba: -29, bs: 11, mc: -21, mw: 1.3, mo: 8, nw: 0.8 },
+  shocked: { o: 1.46, pu: 0.46, ir: 0.78, by: 23, ba: -13, bar: 1.8, mo: 6, mw: 0.7, mc: -6, sq: 1.03 },
+  scared: { o: 1.46, pu: 0.34, ir: 0.66, by: 20, ba: -28, bs: 9, mw: 1.15, mc: -13, mo: 8 },
   worried: { o: 1.06, ang: -0.6, by: 10, ba: -25, bs: 9, mc: -13, mw: 1 },
   determined: { o: 0.86, lo: 0.38, ang: 0.68, by: -12, ba: 18, bs: 8, mc: -8, mw: 1.1 },
-  laugh: { by: 18, mw: 1.75, mc: 19, mo: 56, sq: 1.04, pit: -1.1 },
+  laugh: { by: 18, mw: 1.7, mc: 21, mo: 22, sq: 1.02, pit: -0.9 },
 };
 // mouth shapes: w width, o opening px, p squareness, th upper teeth, tb both teeth rows, to tongue, tu tongue tip up, gv lip under teeth
 type Vis = { w: number; o: number; p: number; th: number; tb: number; to: number; tu: number; gv: number };
@@ -145,7 +146,7 @@ const pose = (q: HeadProps, big = false) => {
   // laughing shakes, crying sobs, sleeping breathes
   const lau = key.b === "laugh" ? k : 0, sob = key.b === "cry" ? k : 0, slp = key.b === "asleep" ? k : 0;
   const ha = lau * abs(sin(t * 13)) * (0.6 + 0.4 * noise(t * 1.3, seed)), sb = sob * max(0, sin(t * 7.3 + sin(t * 2.1) * 2)) ** 3;
-  e.mo += ha * 7 + sb * 7 + slp * sin(t * 1.7) * 2; e.o *= 1 - sb * 0.5; e.pit += -ha * 0.35 + slp * sin(t * 1.7) * 0.18 - sb * 0.3;
+  e.mo += ha * 4 + sb * 2 + slp * sin(t * 1.7) * 2; e.o *= 1 - sb * 0.5; e.pit += -ha * 0.35 + slp * sin(t * 1.7) * 0.18 - sb * 0.3;
   // blinks: irregular, sometimes double, one on every change of emotion
   const bl = (d: number) => (d < 0 || d > 0.24 ? 1 : d < 0.07 ? 1 - d / 0.07 : d < 0.1 ? 0 : (d - 0.1) / 0.14), SL = 2.7, i = floor(t / SL + rnd(seed)), t0 = (i - rnd(seed)) * SL + rnd(i + seed * 13) * 1.9;
   const calm = !(changed && s < 1) && e.o < 1.2; // no stray blink on top of a reaction
@@ -160,7 +161,7 @@ const pose = (q: HeadProps, big = false) => {
   let v = lip?.v ?? "X", o = lip?.o ?? 0, speaking = !!lip && v !== "X";
   if (!lip && talk) { const n = t * 6.4 + seed, j = floor(n), f = n - j; v = "BCDHECGFA"[floor(rnd(j + seed) * 9)]; o = sin(PI * clamp(f * 1.05)) * (0.45 + 0.55 * rnd(j * 5 + 1)) * (noise(t * 1.1, seed) > -0.62 ? 1 : 0); speaking = o > 0.02; }
   const m = { ...V0, w: 1, o: e.mo, p: e.p, th: e.th, tb: e.tb, to: e.mo > 20 ? 0.8 : 0.2 };
-  if (speaking) { const z = { ...V0, ...VIS[v] }, loud = 1 + clamp(e.mo / (big ? 70 : 90), 0, big ? 0.75 : 0.35); m.w = z.w; m.o = z.o * (0.3 + 0.7 * clamp(o)) * loud; m.p = z.p; m.th = z.th; m.tb = max(z.tb, z.th && e.nw > 0.5 ? 0.7 : 0); m.to = z.to; m.tu = z.tu; m.gv = z.gv; }
+  if (speaking) { const z = { ...V0, ...VIS[v] }, loud = 1 + clamp(e.mo / (big ? 70 : 90), 0, big ? 0.75 : 0.35); m.w = z.w; m.o = min(36, z.o * (0.3 + 0.7 * clamp(o)) * loud); /* never wider: user 2027-01-01 */ m.p = z.p; m.th = z.th; m.tb = max(z.tb, z.th && e.nw > 0.5 ? 0.7 : 0); m.to = z.to; m.tu = z.tu; m.gv = z.gv; }
   const pitch = e.pit + look.y * 0.25 + noise(t * 0.5, seed + 9) * 0.09, dy = pitch * 8, jaw = m.o * 0.64;
   const trem = e.shk * 1.3, rol = e.rol * (turn < 0 ? -1 : 1) + noise(t * 0.55, seed) * 1.1 - sw * 2 + noise(t * 17, seed) * trem * 0.4, ox = noise(t * 21, seed + 1) * trem, oy = noise(t * 0.7, seed + 2) * 1.5 - ha * 5 + slp * sin(t * 1.7) * 2;
   const ant = changed && s < 0.07 ? sin((PI * s) / 0.07) * 0.02 : 0, sq = e.sq - ant + noise(t * 0.8, seed + 4) * 0.003;

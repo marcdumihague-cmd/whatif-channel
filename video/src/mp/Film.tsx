@@ -14,6 +14,7 @@ type Line = { id: string; scene: string; who: string; text: string; start: numbe
 const L = tl.lines as Line[];
 const li = (id: string) => { const l = L.find((x) => x.id === id); if (!l) throw new Error(`no line "${id}"`); return l; };
 const s = (id: string) => li(id).start, e = (id: string) => li(id).end, f = (id: string, k: number) => lerp(s(id), e(id), k);
+const w = (id: string, k: number) => (li(id) as unknown as { at: number[] }).at[k]; // when word k of a line starts
 const pre = (id: string) => { const i = L.indexOf(li(id)); return i ? (L[i - 1].end + L[i].start) / 2 : 0; };
 const say = (t: number, who: string) => L.some((l) => l.who === who && t >= l.start && t <= l.end) ? { talk: true, lip: lipAt(lips, Math.round(t * 30)) } : { talk: false };
 const C = (x: number, y: number, z: number, r = 0): Cam => ({ x, y, z, r });
@@ -109,7 +110,7 @@ const WatchShot: React.FC<P> = ({ t, a, b }) => { const c = f("watch", 0.55); re
 </>; };
 const CartShot: React.FC<P> = ({ t, a, b }) => { const c = f("cart", 0.5); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(540, 1240, 1.5, -2), C(520, 1220, 2.1, 0)], [c, C(540, 900, 1.05, 2), C(540, 890, 1.16, 0)]]), [a + 0.05, c])}>
-    <Cafeteria t={t}>{t < c ? <Cart x={540} y={1700} s={1.35} t={t} watch /> : <><Cart x={150} y={1690} t={t} watch /><Actor who="DOCTOR" t={t} x={440} pose="handsClasped" emo="shocked" face={0.1} turn={-0.3} {...LI} /><Actor who="NOAH" t={t} x={800} pose="stand" emo="shocked" face={-0.3} turn={-0.4} {...LI} /></>}</Cafeteria>
+    <Cafeteria t={t} gasp={t > w("cart", 7) - 0.1}>{t < c ? <Cart x={540} y={1700} s={1.35} t={t} watch /> : <><Cart x={150} y={1690} t={t} watch /><Actor who="DOCTOR" t={t} x={440} pose="handsClasped" emo="shocked" face={0.1} turn={-0.3} {...LI} /><Actor who="NOAH" t={t} x={800} pose="stand" emo="shocked" face={-0.3} turn={-0.4} {...LI} /></>}</Cafeteria>
   </Stage>
   <FX.Grade mood={t < c ? "golden" : "cold"} o={0.5} />
 </>; };
@@ -139,12 +140,12 @@ const FilmShot: React.FC<P> = ({ t, a, b }) => t < K1 ? <>
   <Stage cam={cuts(t, b, [[K1, C(540, 1000, 1.25, -1), C(560, 990, 1.32, 1)]])}><Cafeteria t={t} film /></Stage>
   <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", transform: `scale(${0.98 + 0.05 * (t - K1)}) rotate(${Math.sin(t * 1.7) * 0.9 - 1}deg)` }}><Clip t={t} k={clamp((t - K1) / Math.max(0.6, b - K1 - 0.15))} /></svg>
 </AbsoluteFill>;
-const Vote: React.FC<P> = ({ t, a, b }) => { const q = f("vote", 0.42), r = f("vote", 0.8); return <>
+const Vote: React.FC<P> = ({ t, a, b }) => { const q = w("vote", 10) - 0.08, r = w("vote", 20); return <>
   <Stage cam={cuts(t, b, [[a, C(540, 800, 1.04, 0), C(545, 790, 1.08, 0)], [q, C(610, 800, 1.07, 1), C(610, 800, 1.11, 2)], [r, C(550, 800, 1.04, 0), C(550, 795, 1.07, 0)]], 0.7)}>
     <Cafeteria t={t} film>
       <Actor who="NORA" t={t} x={515} pose="holdPhone" emo={[[0, "determined"], [q, "angry"]]} face={0.1} turn={[[0, 0], [q, 0.4], [r, 0]]} {...LI} />
       <Actor who="NOAH" t={t} x={200} pose="fists" emo="determined" face={0.3} turn={[[0, 0.4], [r, 0.05]]} {...LI} />
-      <Actor who="COLE" t={t} x={895} pose={[[0, "crossArms"], [q, { lean: 10, hip: 10, sh: 4, head: 8, feet: [-104, 90], R: { x: 110, y: 270, h: 40, s: "grip", z: 1 }, L: { x: 160, y: 340, h: -40, s: "grip", z: 1 } }]]} emo={[[0, "smug"], [f("vote", 0.13), "shocked"], [f("vote", 0.2), "scared"], [q + 0.1, "sad"]]} tears={t > q + 0.3} face={-0.3} turn={-0.35} {...LI} />
+      <Actor who="COLE" t={t} x={895} pose={[[0, "crossArms"], [q, { lean: 10, hip: 10, sh: 4, head: 8, feet: [-104, 90], R: { x: 110, y: 270, h: 40, s: "grip", z: 1 }, L: { x: 160, y: 340, h: -40, s: "grip", z: 1 } }]]} emo={[[0, "smug"], [w("vote", 6), "shocked"], [w("vote", 8), "scared"], [q + 0.1, "sad"]]} tears={t > q + 0.3} face={-0.3} turn={-0.35} {...LI} />
       {t > q + 0.15 && <g transform={`translate(${1000 + Math.sin(t * 5) * 30} 1720) rotate(-8)`}><Mop sw={Math.cos(t * 5)} len={700} /></g>}
     </Cafeteria>
   </Stage>
@@ -158,7 +159,7 @@ const COLORS = { NARRATOR: "#FFFFFF", NORA: "#FFC2D6", COLE: "#A9CCFF", YOU: "#F
 const VARSITY = FIT.COLE; // in option B he wears her uniform: apron, yellow gloves and all
 export const Film: React.FC = () => {
   const t = useCurrentFrame() / 30;
-  FIT.COLE = t > f("vote", 0.42) ? FIT.DOCTOR : VARSITY; // set on every frame, so any frame can be rendered on its own
+  FIT.COLE = t > w("vote", 10) - 0.08 ? FIT.DOCTOR : VARSITY; // set on every frame, so any frame can be rendered on its own
   let k = 0; LIST.forEach((l, i) => { if (t >= l[0]) k = i; });
   const Shot = LIST[k][1], b = k + 1 < LIST.length ? LIST[k + 1][0] : duration;
   return (

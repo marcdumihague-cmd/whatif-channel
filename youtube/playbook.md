@@ -82,7 +82,7 @@ When a new lesson lands in `lessons.md`, add or change the matching line here th
 
 ## C. Picture
 - [ ] Frame 1 = the payoff image already happening + a 3-5 word text hook on a solid box (+ PART badge); no setup.
-      Whoever says line 1 is in the frame, big, mouth open: the villain insulting you (kidney1, 454K; own1, 638K) or the crush. Older numbers for
+      Whoever says line 1 is in the frame, big, and speaking (no gaping mouth, user 2027-01-01): the villain insulting you (kidney1, 454K; own1, 638K) or the crush. Older numbers for
       "the crush says line 1" (small samples, replaced as the default 2026-12-27): lockedin 2026-12-05/07:
       crush-first openings fake 1,553 and mall1 1,364 views; a stranger (choice 184), you on the floor (cringe 298) or
       you alone with a phone (balance ~190) all died at ~200. NOT the whole cause: `away` (crush-first, 2026-12-07 20:05
