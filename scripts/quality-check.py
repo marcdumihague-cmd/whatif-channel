@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The scorecard for youtube/quality-check.md (user rule, 2026-12-30: no video is posted without a pass).
   quality-check.py new <name> reel|short|long      make episodes/<name>/quality.md with every question that fits
-  quality-check.py look <name> <video.mp4>         big pictures of every second + empty LOOK rows to fill in (F10)
+  quality-check.py look <name> <video.mp4>         big pictures of every second + empty LOOK and BODY rows to fill in (F10, F11)
   quality-check.py check <name> <stage 1-7>        are all answers up to this stage there and good?
   quality-check.py check <name> <video.mp4>        everything + measures the file; writes the verdict
   quality-check.py gate <name> <video.mp4>         exit 1 unless exactly this file has a PASS (scripts/ig-post.sh calls it)
@@ -81,7 +81,8 @@ def big_pictures(name, kind, card, f):
     for old in out.glob("f*.png"): old.unlink()
     rows = [f"LOOKED AT [{fingerprint(f)}]", "<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->"]
     rows += [f"LOOK {t:.1f} | {words_at(name, t)} |  | " for t in ts]
-    text = re.sub(r"^(LOOKED AT|LOOK |<!-- time \|).*\n?", "", card.read_text(), flags=re.M)
+    rows += ["<!-- BODY time | head | arms and hands: where, and WHY there | back, legs, what carries the weight | ok or WRONG ...; no person in it: write that in all three -->"] + [f"BODY {t:.1f} |  |  |  | " for t in sorted({*ts[::2], ts[-1]})]
+    text = re.sub(r"^(LOOKED AT|LOOK |BODY |<!-- BODY|<!-- time \|).*\n?", "", card.read_text(), flags=re.M)
     m = VERDICT.search(text); verdict = m[0] if m else ""
     card.write_text(VERDICT.sub("", text).rstrip("\n") + "\n\n" + "\n".join(rows) + "\n" + verdict)
     print(f"{len(ts)} rows in {card.name}; pages (left to right, top to bottom, in the order of the rows):", *sorted(out.glob("page*.png")), sep="\n")
@@ -98,6 +99,10 @@ def looked(text, print_):
     out = [f"F10: nothing real written at {', '.join(bad[:8])} s ({len(bad)} rows)"] if bad else []
     if wrong := [t for t, _, ok in rows if ok.strip().lower().startswith("wrong")]: out.append(f"F10: still wrong at {', '.join(wrong)} s")
     if copies := {x for x in seen if x and seen.count(x) > 2}: out.append(f"F10: the same words for more than 2 pictures: {copies.pop()[:50]}")
+    body = [(r[0], [c.strip() for c in r[1].split("|")]) for r in re.findall(r"^BODY ([\d.]+) \|(.*)$", text, re.M)]  # F11
+    if not body: out.append("F11: no BODY list: run look again")
+    if empty := [t for t, c in body if len(c) != 4 or min(map(len, c[:3])) < 8 or not c[3]]: out.append(f"F11: BODY not written at {', '.join(empty[:8])} s ({len(empty)} rows)")
+    if wrong := [t for t, c in body if c[-1].lower().startswith("wrong")]: out.append(f"F11: a body is still wrong at {', '.join(wrong)} s")
     return out
 
 
@@ -213,8 +218,9 @@ def selftest():
     assert any("knock-out" in b for b in judge(good.replace("S01★ | yes", "S01★ | n/a"), qs))
     assert any("proof" in b for b in judge(good.replace("line 1 at 0.0 s is a shout", "looks good"), qs))
     assert any("grade 6" in b for b in judge(good.replace("| 8 |", "| 6 |"), qs))
-    a, b = "LOOKED AT [" + "a" * 32 + "]\n", "LOOK 0.0 | you | Ivy, hand on the bed, her eyes wide open | ok\n"
+    a, b = "LOOKED AT [" + "a" * 32 + "]\n", "LOOK 0.0 | you | Ivy, hand on the bed, her eyes wide open | ok\nBODY 0.0 | bent to him | left on the bed, she leans on it | sits on the chair | ok\n"
     assert looked(a + b, "a" * 32) == [] and looked(b, "a" * 32) and looked(a + b, "b" * 32)
+    assert looked(a + b.replace("chair | ok", "chair | WRONG arm in the air"), "a" * 32) and looked(a + b.replace("sits on the chair", ""), "a" * 32) and looked(a + b.split("BODY")[0], "a" * 32)
     assert looked(a + b.replace("| ok", "| WRONG heart too low"), "a" * 32) and looked(a + b.replace("Ivy, hand on the bed, her eyes wide open", "fine"), "a" * 32) and looked(a + b * 3, "a" * 32)
     all_q = questions(); ids = re.findall(r"^- \*\*([A-Z]\d\d)", (ROOT / "youtube/quality-check.md").read_text(), re.M)
     assert len(ids) == len(all_q) > 90, "a question is written in a form the script can't read, or an ID is used twice"

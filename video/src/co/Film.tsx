@@ -25,13 +25,13 @@ const cuts = (t: number, end: number, segs: [number, Cam, Cam?][], shake = 1): C
   return FX.handheld(t, camMove(t, a, k + 1 < segs.length ? segs[k + 1][0] : end, A, B, (x, p, q) => clamp((x - p) / Math.max(0.1, q - p))), shake, k);
 };
 type P = { t: number; a: number; b: number };
-export const duration = e("vote") + 0.55;
+export const duration = e("vote") + 1.2;
 const G = { light: GYM }, N = { light: LAMP };
 // ---------- key seconds ----------
 export const K1 = f("punch", 0.55), HIT1 = e("secret") + 0.2; // he shows the glove; the punch lands
 const GO = s("foot") - 0.06, CUT = e("foot") - 0.24; // your face, then the whole fight from the side
 const HA = e("foot") + 0.14, HB = e("hook") + 0.14, HC = e("over") + 0.14, HD = HC + 0.46, HE = HD + 0.46; // he lands nothing: you call each blow, then he goes wild
-const BAG = HE + 0.24, BACK = BAG + 1.0, HF = BACK + 0.55, NEAR = HF + 0.24, WIDE = NEAR + 0.85, FLICK = WIDE + 0.5, SLIDE = FLICK + 0.25, DROP = SLIDE + 0.78; // the bag pays; the new punch; caught; away; the bucket
+const BAG = HE + 0.24, BACK = BAG + 1.0, HF = BACK + 0.55, NEAR = HF + 0.24, WIDE = NEAR + 0.75, SWING = WIDE + 0.45, FLICK = SWING + 0.55, SLIDE = FLICK + 0.25, DROP = SLIDE + 0.78; // the bag pays; the new punch; caught; his other fist; away; the bucket
 export const KEYS = { HIT1, GO, HA, HB, HC, HD, HE, BAG, HF, FLICK, SLIDE, DROP, BUZZ: f("calls", 0.52) };
 
 const TowelOn: React.FC<{ t: number; at: number; x: number; y: number; from: [number, number]; r?: number; s?: number }> = ({ t, at, x, y, from, r = 0, s: z = 1 }) => { const k = clamp((t - at) / 0.26); return <g transform={`translate(${lerp(from[0], x, k)} ${lerp(from[1], y, k) - Math.sin(k * Math.PI) * 130})`}><Towel s={z} r={r + (1 - k) * -200} /></g>; };
@@ -117,21 +117,24 @@ const BagHit: React.FC<{ t: number }> = ({ t }) => { const u = Math.max(0, t - B
 </Stage>; };
 // the new punch, and one bare hand
 const palm: Partial<Pose> = { ...calm, lean: -3, L: { x: 205, y: 20, h: 172, s: "grip", z: 1, hs: 1.55 } }, down: Partial<Pose> = { ...calm, lean: 8, L: { x: 300, y: 330, h: 60, s: "open", z: 1, hs: 1.3 } };
+const LH = { x: 385, y: -235, h: 110, s: "glove" as const, z: 1 as const }; // his left stays where you hold it
+const STEP = 210, other: ReturnType<typeof flurry> = [[SWING - PUNCH_LANDS - 0.16, { ...braced, lean: 24, hip: 30, crouch: 46, head: 4, feet: [-190, 135], L: LH, R: { x: -230, y: -60, h: 200, s: "glove", z: -1 }, move: "snap" }], [SWING - PUNCH_LANDS, { ...braced, lean: 34, hip: 52, crouch: 60, head: 6, feet: [-230, 135], heel: [38, 0], L: { ...LH, x: 250, y: -235 }, R: { x: 350, y: -300, h: 95, s: "glove", z: 2 }, move: "punch" }]];
+const under: Partial<Pose> = { ...palm, lean: -12, crouch: 190, hip: 26, head: 8, feet: [-120, 120], L: { ...palm.L!, x: 225, y: -165 }, move: "snap" };
 const Catch: React.FC<{ t: number }> = ({ t }) => { const held = t > NEAR, strain = held && t < FLICK ? Math.sin(t * 46) * 4 : 0, fly = t > FLICK + 0.17 ? (t - FLICK - 0.17) * 4200 : 0;
   const cam = t > WIDE ? { x: 480, y: 930, z: 0.9 } : held ? { x: 790, y: 720, z: 2.0 + 0.22 * (t - NEAR) } : { x: 480, y: 930, z: 0.86 + 0.04 * ease(t, BACK, HF) };
   return <Stage cam={FX.kick(t, cam, [HF])}><Gym t={t} sign={false}>
     <Leo t={t} x={1085} y={1660} s={0.95} face={-0.4} turn={-0.4} pose={{ lean: -8, sh: 20, R: { x: -40, y: 200, h: 120, s: "chest" }, L: { x: 60, y: 200, h: -120, s: "chest" } }} emo={[[0, "scared"], [WIDE, "happy"]]} {...G} />
-    <Smear on={near(t, [HF]) || fly > 0} draw={(q) => <Brock t={t - q} shadow={!q} x={-60 + strain - Math.max(0, fly - q * 4200)} s={1.04} face={trunk(t - q, [[HF, "straight"]])} turn={0.6} pose={gk([...flurry([[HF, "straight"]], undefined, 70), ...yanked(FLICK)])} emo={[[0, "angry"], [NEAR + 0.3, "shocked"]]} {...G} />} />
-    <Smear on={t > FLICK && t < FLICK + 0.2} draw={(q) => <You t={t - q} shadow={!q} x={905} face={-0.55} turn={-0.45} look={{ x: -0.6, y: 0 }} pose={[[-9, calm], [HF - 0.16, { ...palm, move: "snap" }], [FLICK, { ...down, move: "snap" }]]} emo="neutral" {...G} />} />
-    <Gust t={t} at={HF} x={735} y={760} s={1.5} /><FX.Shockwave x={700} y={1700} t={t} at={HF + 0.03} r={900} flat={0.16} dur={0.5} /></Gym></Stage>; };
+    <Smear on={near(t, [HF, SWING]) || fly > 0} draw={(q) => <Brock t={t - q} shadow={!q} x={-60 + STEP * (ease(t - q, SWING - 0.16, SWING) - ease(t - q, FLICK, FLICK + 0.14)) + strain - Math.max(0, fly - q * 4200)} s={1.04} face={trunk(t - q, [[HF, "straight"]])} turn={0.6} pose={gk([...flurry([[HF, "straight"]], undefined, 70), ...other, ...yanked(FLICK)])} emo={[[0, "angry"], [NEAR + 0.3, "shocked"], [SWING - 0.3, "angry"], [SWING + 0.25, "shocked"]]} {...G} />} />
+    <Smear on={t > FLICK && t < FLICK + 0.2} draw={(q) => <You t={t - q} shadow={!q} x={905} face={-0.55} turn={-0.45} look={{ x: -0.6, y: 0 }} pose={[[-9, calm], [HF - 0.16, { ...palm, move: "snap" }], [SWING - 0.2, under], [SWING + 0.26, { ...palm, move: "snap" }], [FLICK, { ...down, move: "snap" }]]} emo="neutral" {...G} />} />
+    <Gust t={t} at={HF} x={735} y={760} s={1.5} /><Gust t={t} at={SWING} x={800} y={640} s={1.2} /><FX.Shockwave x={700} y={1700} t={t} at={HF + 0.03} r={900} flat={0.16} dur={0.5} /></Gym></Stage>; };
 // away over the floor; the tower of buckets answers last
-const low: Partial<Pose> = { ...gl(braced), lean: 24, crouch: 285, head: -14, feet: [-235, 165], R: { x: -215, y: 190, h: 0, s: "glove", z: -1 }, L: { x: 150, y: 350, h: 0, s: "glove", z: 1 } };
+const low: Partial<Pose> = { ...gl(braced), lean: 24, crouch: 285, head: -14, feet: [-235, 165], R: { x: -70, y: 430, h: 0, s: "glove", z: -1 }, L: { x: 150, y: 350, h: 0, s: "glove", z: 1 } };
 const Away: React.FC<{ t: number }> = ({ t }) => { const v = Math.exp(-5.3 * (t - SLIDE)), q = clamp((t - DROP) / 0.3), bonk = t < DROP + 0.3 ? 0 : Math.exp(-7 * (t - DROP - 0.3)) * Math.cos(22 * (t - DROP - 0.3)), wob = Math.sin(Math.max(0, t - SLIDE - 0.45) * 30) * 5 * clamp((t - SLIDE - 0.45) * 5) * (1 - q);
   return <Stage cam={FX.kick(t, { x: 520 + 50 * v, y: 1010, z: 1.02 + 0.22 * v }, [DROP + 0.3])}><Gym t={t} sign={false} dx={(skid(t, SLIDE, 1900) % 380)}>
     <g transform={`translate(${-1900 * v} 0)`}><Shelf x={205} />{q <= 0 && <g transform={`translate(205 810) rotate(${wob})`}><Bucket x={0} y={0} s={1.15} /></g>}</g>
     {Array.from({ length: 7 }, (_, i) => <FX.Dust key={i} t={t} at={SLIDE + i * 0.055} x={690 + 190 * v + i * 58} y={1700} s={0.95 - i * 0.09} dir={1} c="#F0D3AE" />)}
     <Puddle x={470} y={1735} k={easeOut(t, DROP + 0.3, DROP + 0.8)} w={420} />
-    <Brock t={t} x={470 - 45 * (1 - v)} y={1690 + 14 * bonk} s={1.04} face={0.55} turn={0.5} pose={[[-9, gl(braced)], [DROP + 0.3, { ...low, move: "hit" }]]} emo={[[0, "shocked"], [DROP + 0.3, "scared"]]} {...G} />
+    <Brock t={t} x={470 - 45 * (1 - v)} y={1690 + 14 * bonk} s={1.04} face={0.55} turn={0.5} pose={[[-9, gl(braced)], [DROP - 0.3, { ...low, move: "hit" }]]} emo={[[0, "shocked"], [DROP + 0.3, "scared"]]} {...G} />
     {q > 0 && <g transform={`translate(${lerp(205, HX - 35, q)} ${lerp(810, HY, q * q) + 14 * bonk}) rotate(${lerp(0, 184, q)})`}><g transform="translate(0 70)"><Bucket x={0} y={0} s={1.15} /></g></g>}<Splash x={HX - 20} y={HY} t={t} at={DROP + 0.28} n={26} p={1.1} />
   </Gym></Stage>; };
 const HX = 590, HY = 890; // his head when he is down
@@ -139,8 +142,13 @@ const Shelf: React.FC<{ x: number }> = ({ x }) => <g stroke={INK} strokeWidth={8
 const Fighting: React.FC<P> = (p) => p.t < BAG ? <Duel {...p} /> : p.t < BACK ? <BagHit t={p.t} /> : p.t < SLIDE ? <Catch t={p.t} /> : <Away t={p.t} />;
 // 8. his own words come back with his own towel
 const Down: React.FC<{ t: number; x?: number; y?: number; talk?: boolean; emo?: any; light?: any; face?: number }> = ({ t, x = 500, y = 1690, talk, emo = "worried", light = GYM, face: fc = 0.5 }) => <Brock t={t} x={x} y={y} s={1.04} face={fc} turn={0.45} pose={low} emo={emo} light={light} {...(talk ? say(t, "BROCK") : {})} />;
-// out cold: falls stiff like a plank, one small bounce
-const Flat: React.FC<{ t: number; at: number }> = ({ t, at }) => { const u = clamp((t - at) / 0.4), q = t - at - 0.4, a = 84 * u * u - (q > 0 ? 7 * Math.exp(-7 * q) * Math.abs(Math.sin(q * 14)) : 0); return <g transform={`translate(985 ${1690 - 40 * u}) rotate(${-a}) scale(0.74)`}><Brock t={t} x={0} y={0} s={1.04} face={0.15} turn={0.2} pose={{ lean: 0, feet: [-70, 90], R: { x: -200, y: 300, h: 0, s: "glove", z: -1 }, L: { x: 190, y: 330, h: 0, s: "glove", z: 1 } }} emo="asleep" light={DEN} shadow={false} /></g>; };
+// out cold, joint by joint (fight-guide part 5): head, knees, hips, the hand that wants to stop it, shoulder, and the head last
+export const fall = (at: number): [number, Partial<Pose>][] => [[-9, gl(guard)],
+  [at, { lean: -14, hip: 20, crouch: 24, sh: 6, head: -26, hx: -14, feet: [-130, 90], R: { x: -190, y: 130, h: 60, s: "glove" }, L: { x: 220, y: 120, h: 80, s: "glove", z: 1 }, move: "hit" }],
+  [at + 0.24, { lean: 6, hip: -6, crouch: 270, sh: -14, head: 20, hx: 10, feet: [-235, 130], R: { x: -170, y: 400, h: 0, s: "glove" }, L: { x: 175, y: 400, h: 0, s: "glove", z: 1 }, move: "snap" }],
+  [at + 0.5, { lean: 56, hip: 20, crouch: 350, sh: 4, head: 14, hx: 10, feet: [-330, -60], R: { x: 20, y: 350, h: 0, s: "glove", z: 1 }, L: { x: 250, y: 20, h: 0, s: "glove", z: -1 }, move: "snap" }],
+  [at + 0.72, { lean: 108, hip: 60, crouch: 446, sh: -6, head: 2, feet: [-430, -290], heel: [60, 40], R: { x: 120, y: 330, h: 0, s: "glove", z: 1 }, L: { x: 70, y: -360, h: 0, s: "glove", z: -1 }, move: "snap" }]];
+const Flat: React.FC<{ t: number; at: number }> = ({ t, at }) => { const q = t - at - 0.86, up = q > 0 ? 26 * Math.exp(-9 * q) * Math.abs(Math.sin(q * 15)) : 0; return <Brock t={t} x={400 - 20 * ease(t, at + 0.4, at + 0.8)} y={1690 - up} s={0.84} face={0.55} turn={0.35} pose={fall(at)} emo={[[0, "angry"], [at, "shocked"], [at + 0.2, "asleep"]]} light={DEN} />; };
 const TH = f("clean2", 0.72);
 const Clean2: React.FC<P> = ({ t, a, b }) => { const c = TH + 0.16; return t < c ? <Stage cam={cuts(t, c, [[a, C(690, 830, 1.28, 1), C(680, 820, 1.38, 0)]])}><Gym t={t} sign={false}>
   <Leo t={t} x={1010} y={1670} face={-0.35} turn={-0.35} look={{ x: -0.5, y: -0.4 }} pose="handsClasped" emo="happy" {...G} /><You t={t} x={700} face={-0.5} turn={-0.45} pose={[[0, { ...calm, L: { x: 250, y: 150, h: 150, s: "grip", z: 1 } }], [TH - 0.16, { ...calm, lean: -8, L: { x: 190, y: 20, h: 165, s: "grip", z: 1 }, move: "snap" }], [TH - 0.02, { ...calm, lean: 8, L: { x: 370, y: 40, h: 95, s: "open", z: 1 }, move: "punch" }]]} emo="smug" {...G} {...say(t, "YOU")} />
@@ -162,9 +170,9 @@ const at = (k: number) => (li("vote") as any).at?.[k] ?? f("vote", k / 18);
 const Vote: React.FC<P> = ({ t, a, b }) => { const A1 = at(2), B0 = at(8), B1 = at(15); // help · Or · watch
   return <>{t >= A1 && t < B0 ? <Stage cam={cuts(t, b, [[A1, C(540, 800, 1, 0), C(540, 790, 1.05, 0)]], 0.7)}><Fight t={t}><Brock t={t} x={310} s={1.0} face={0.15} turn={0.2} pose={{ lean: -4, sh: 22, head: -4, feet: [-104, 100], R: { x: -262, y: -96, h: 190, s: "glove", z: 2 }, L: { x: 205, y: -150, h: 176, s: "glove", z: 2 } }} emo="laugh" light={DEN} /><g transform="translate(315 1150) rotate(-2)"><Belt s={0.72} /></g><You t={t} x={860} y={1740} s={1.04} face={-0.1} turn={-0.1} pose={{ L: { x: 118, y: 215, h: 170, s: "grip", z: 1 }, R: { x: -104, y: 330, h: 30, s: "pocket", u: 0.92, f: 0.92 } }} holdL={<g transform="rotate(0) translate(0 70) rotate(180)"><Cash s={0.95} /></g>} emo="smug" light={DEN} /></Fight></Stage>
     : t >= B1 ? <Stage cam={FX.kick(t, cuts(t, b, [[B1, C(540, 1120, 1, 2), C(540, 1110, 1.02, 0)]], 0.7), [B1 + 0.5])}><Fight t={t}><You t={t} x={850} y={1640} s={0.8} face={-0.3} turn={-0.3} look={{ x: -0.7, y: 0.5 }} pose="phoneToEar" emo="smug" light={DEN} /><g><Flat t={t} at={B1 + 0.1} /></g>
-        {[0, 1, 2, 3].map((i) => { const q = t * 4 + i * 1.57; return t > B1 + 0.55 && <path key={i} transform={`translate(${270 + Math.cos(q) * 130} ${1400 + Math.sin(q) * 34})`} d="M0 -30L9 -9L30 0L9 9L0 30L-9 9L-30 0L-9 -9Z" fill={GOLD} stroke={INK} strokeWidth={6} strokeLinejoin="round" />; })}<FX.Dust x={345} y={1700} t={t} at={B1 + 0.48} s={1.1} c="#E6DEFF" /></Fight></Stage>
+        {[0, 1, 2, 3].map((i) => { const q = t * 4 + i * 1.57; return t > B1 + 0.55 && <path key={i} transform={`translate(${800 + Math.cos(q) * 110} ${1185 + Math.sin(q) * 34})`} d="M0 -30L9 -9L30 0L9 9L0 30L-9 9L-30 0L-9 -9Z" fill={GOLD} stroke={INK} strokeWidth={6} strokeLinejoin="round" />; })}<FX.Dust x={345} y={1700} t={t} at={B1 + 0.48} s={1.1} c="#E6DEFF" /></Fight></Stage>
     : <Stage cam={cuts(t, b, [[a, C(540, 850, 1, 0), C(540, 830, 1.05, 0)], [B0, C(690, 700, 1.3, 1), C(695, 690, 1.38, 0)]], 0.6)}>{both(t, "worried", [[0, "neutral"], [B0, "smug"]])}</Stage>}
-    <FX.VoteCards t={t} at={s("vote") + 0.05} a={["HELP HIM WIN", "and take $100,000"]} b={["WRONG MOVE", "and watch him fall"]} /><AbsoluteFill style={{ transform: "translate(-250px, -520px)" }}><FX.FollowPill t={t} at={f("vote", 0.66)} text="Follow for Part 2" /></AbsoluteFill></>; };
+    <FX.VoteCards t={t} at={s("vote") + 0.05} a={["HELP HIM WIN", "and take $100,000"]} b={["WRONG MOVE", "and watch him fall"]} /><AbsoluteFill style={{ transform: "translate(-250px, -520px)" }}><FX.FollowPill t={t} at={B1 + 1} text="Follow for Part 2" /></AbsoluteFill></>; };
 const SHOTS: [string, React.FC<P>][] = [["punch", Punch], ["secret", Secret], ["clean", Clean], ["night", Night], ["left", Left], ["yes", Yes], ["why", Why], ["half", Half], ["pays", Pays], ["finds", Finds], ["quits", Quits], ["kid", Kid], ["foot", Foot], ["clean2", Clean2], ["nobody", Nobody], ["calls", Calls], ["saturday", Sat], ["vote", Vote]];
 const from = (id: string) => id === "clean" ? s("clean") - 0.08 : id === "foot" ? GO : id === "clean2" ? s("clean2") - 0.3 : id === "nobody" ? s("nobody") - 0.1 : pre(id);
 const LIST: [number, React.FC<P>][] = SHOTS.map(([id, S]): [number, React.FC<P>] => [from(id), S]); LIST.splice(13, 0, [CUT, Fighting]);

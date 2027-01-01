@@ -72,6 +72,33 @@ Count pictures and write for each one:
 Then look at the 5-8 most important ones again LARGE (3 pictures a row, 640 wide): the small strip gives the count, only the large one shows which way the trunk turns, what the free arm and the head do (usually the OPPOSITE way) and who pulls whom. Write down the surroundings too: air, ground, far objects, sound, camera, and how many pictures AFTER the blow each one answers.
 Then make the same strip of OUR version of that action and put it next to it. The difference is the finding.
 
+## 2c. The movement sheet (must be filled in for every fight, fall, dance, sport or chase)
+**User, 2027-01-02: "when analyzing a video, it has to be way more detailed... much more in depth."** Words like "fast", "powerful" or "nice punch" are not findings. For each of the 5-8 most important moves make ONE table like part 2 of `youtube/fight-guide.md`, from pictures that are opened LARGE:
+
+| Picture number | Feet (which one carries him, heel up?) | Hips | Chest (turned how far, leaning how many degrees) | Right arm | Left arm | Head and eyes | The other person | Camera, air, dust |
+|---|---|---|---|---|---|---|---|---|
+
+And measure, don't guess:
+- **Angles** at the key picture: elbow, wrist, knee, lean of the back. (A straight arm is 170-180 degrees.)
+- **Sizes**, each divided by the height of a head: fist or glove, hand, distance between the two people, length of the arm.
+- **Distances:** how far is the miss from the head? How far does he slide, in body lengths?
+- **Counts:** pictures of wind-up, swing, hold, way back; seconds between two blows.
+- **The line:** draw it in your mind from the back foot to the fist. Is it one line?
+- **Story of the fight:** what does each blow change? When are we afraid, when does it turn, what is the last picture? One blow without an answer is not a fight.
+- **What is NOT moving** while the rest moves?
+- **What holds each part up?** At the end of each move: where do the hands come to rest, which part touches the floor first, second, third? (A body falls joint by joint, never as one piece.)
+- **What makes it harder than ours?** List every move we cannot draw yet and put it in `fight-guide.md` 5b (or the guide for that scene), with its table.
+An empty cell means: look again. Write the numbers so that somebody who never saw the video can draw the move from the table alone. That is the test of a good study.
+
+**Not only fights.** The same sheet, with these questions, for everything else that carries a scene:
+- **A talk:** who stands higher, distance in head widths, who moves while the other speaks, when do they look away, what do the hands hold, how long after a hard line does the face change?
+- **A reveal:** what is hidden and by what, how many seconds between hint and picture, whose face comes first, the thing or the person who sees it, how long is it quiet?
+- **An object that matters** (phone, letter, money): how large in the picture, in whose hand, from which second, how many seconds to read it, what moves on it?
+- **A place:** first picture (wide or close), three things that tell where we are, what moves in the back, where does the light come from, what is darker than the face?
+- **Water, fire, smoke, cloth, hair:** direction, speed, how late it follows, shapes per picture, when does it stop?
+- **Sound:** what is heard before it is seen, where is it silent and for how long, which sound belongs to whom?
+Each one ends with numbers, not with adjectives.
+
 ## 3. Get the words
 - Sound in the file: `eyes index <file>`, then `eyes transcript <id>` (skill `eyes`). It also gives cuts, words a minute and loudness (`eyes dna <id>`).
 - No sound, but captions: read them from `captions-*.png`.
@@ -169,6 +196,14 @@ Picture tips: build the smallest version, make stills **before and after** next 
 Script tips: rewrite one real line or scene of ours with it, and compare.
 Then plan the test: one new thing per video, and say before posting which number should move (skip rate, seconds watched, likes per person reached, shares).
 
+## 8b. From the study into the next video (the step that was missing)
+coach1 (2027-01-01): three fight studies and a good example fight were in the repo, and the video was still drawn without them. The user saw it at once: "it looks like you learned nothing." A study is only finished when:
+1. **The how-to is in ONE guide for that kind of scene** (fights: `youtube/fight-guide.md`), not only in the study: steps, numbers, code, and the mistakes with the right way next to them. Add to the guide that exists; no second one.
+2. **There is an example scene in code** that others can copy, and it was put next to the original, same moments, large.
+3. **`youtube/learned.md` has a line** for it: "you are about to make X -> read this, copy that".
+4. **`quality-check.md` has a question that fails** a scene made without it.
+5. **The next video that has such a scene uses it**, and its `quality.md` (P38, P39) says in which second. The chat that made the study checks that this happened.
+
 ## 9. Save it and share it, the same day
 1. Study: `research/<name>-study-<date>.md` with: what the user asked, what couldn't be studied, numbers, beat table, how it's built, table of tests, what we don't take. One line in `research/README.md`.
 2. Tests that are worth it: one line in `youtube/lessons.md`, marked HINT, with the size of the sample. New drawing parts: `youtube/hq-animation.md`.
@@ -201,12 +236,15 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 | 2027-01-01 | misterwhatif | C + A (an AI fight, user: "the fight mechanics") | 2b: speed inside one move, how late the world answers, sound of a hit; turning a sideways recording |
 | 2027-01-01 | ghost | C (a fight scene, user: "the fight mechanics... and the details of everything surrounding it") | 2b: see the same move LARGE (3 pictures a row), ask what goes the other way and what the surroundings do after it |
 | 2027-01-01 | ghost | A (a story without words, animals) | nothing in the steps: kept short on purpose, the user wanted the knowledge stored and no credits spent |
+| 2027-01-02 | misterwhatif | D (coach1, user: "it looks like you learned nothing", with a good fight by ghost next to it) | 2c the movement sheet with angles, sizes and counts; 8b from the study into the next video; `learned.md` and `fight-guide.md` |
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list
 - [ ] I improved this manual, or can say why nothing had to change
 - [ ] I looked at every sheet, and zoomed into at least 5 moments
 - [ ] Movement: at least 8 actions seen picture by picture (kinds A and C), next to one of ours
+- [ ] The movement sheet (2c) has no empty cell, and somebody could draw the move from it
+- [ ] Step 8b is done: guide, example in code, line in `learned.md`, question in the quality check
 - [ ] The table for this kind is complete (beats, tips or changes)
 - [ ] Guesses are marked, missing sound is mentioned
 - [ ] Each tip has a cartoon version, or is dropped with a reason

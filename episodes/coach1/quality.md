@@ -264,73 +264,73 @@ Z07★ | fixed | 1 "Bro teleported to the closet" fixed: you run off at 45 s. 2 
 
 LOOKED AT [b157257bd26e1e9f781d7b1a53a7e563]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
-LOOK 0.0 | My coach says | Brock left in boxing stance, glove by his chest, smirking; you right with open eyes, mouth shut, hands in your pocket; both heads whole, yellow title, caption | ok
-LOOK 1.0 | says you won't even see | The jab has stopped beside your cheek, his arm stretched out, his mouth open; you have not moved your hands or blinked; title underlined in red | ok
-LOOK 2.0 | see this punch. | Brock alone, eyes shut, all teeth showing, glove raised next to his temple; he brags | ok
-LOOK 3.0 | He doesn't know that | Your calm face in the middle, eyes open, hands in the hoodie pocket; title above your hair | ok
-LOOK 4.0 | coach is me. | You smile with one corner of the mouth and a big yellow glove comes in from the left | ok
-LOOK 5.0 | Clean that up, | Brock holds a white towel on his glove in front of you and smirks; you blink; the BROCK label is being written | ok
-LOOK 6.0 | up, towel boy. | The towel lands over your head and one eye, hands still in the pocket, label fading away | ok
-LOOK 7.0 | At night, he | Purple room, Brock in boxing stance facing a big green phone that says COACH; a frame MY HERO with a question mark | ok
-LOOK 8.0 | he pays for a voice | Closer: angry brows, both gloves up, phone beside him; the O of HERO touches the edge of the picture for a second | ok
-LOOK 9.0 | on his phone. | Same stance, camera further in, the phone fills the right side, its red and green buttons whole | ok
-LOOK 10.0 | Left foot first, Brock. | You behind a laptop that says VOICE CHANGER ON with moving bars, microphone on the right, slight grin | ok
-LOOK 11.0 | first, Brock. Again. | Same desk, your teeth showing as you say Again, brows down; dad photo half behind the label | ok
-LOOK 12.0 | Yes, coach! Thank | Brock with both gloves pressed together on his chest, laughing mouth, eyes up at the phone; MY HERO whole | ok
-LOOK 13.0 | coach! Thank you so much, | Brock grins with all his teeth, head tilted, like a fan meeting a star | ok
-LOOK 14.0 | so much, coach! | Brock nods, mouth a small o, gloves still on his chest, caption over the lowest edge of the phone | ok
-LOOK 15.0 | He hits you | Leo, small, with fists and bared teeth, label YOUR BROTHER over his curls; you beside him, calm | ok
-LOOK 16.0 | you every day! Why do | Leo close, eyes shut, shouting, fists down; you cut off at the right edge, half a face, on purpose behind him | ok
-LOOK 17.0 | day! Why do you train | Leo opens both hands to the sides, angry brows, mouth open; the three smiling people of the photo above him | ok
-LOOK 18.0 | you train him? | Empty room for a blink, the contract slides in from the right, caption free of it | ok
-LOOK 19.0 | He signed. Half of | Contract filling the middle: COACH ? GETS HALF of everything I win, HALF marked yellow, line still empty | ok
-LOOK 20.0 | of everything he wins is | The same paper, now signed Brock in violet pen | ok
-LOOK 21.0 | wins is mine. | You close up, smug, one corner of the mouth up, photo HAYES GYM behind your hair | ok
-LOOK 22.0 | Saturday's fight pays 200,000 | You angry, mouth open; a green number flies in so large that only zeros show | ok
-LOOK 23.0 | pays 200,000 dollars. My half | The number $200,000 whole on a black splash, your brows down, teeth together | ok
-LOOK 24.0 | dollars. My half buys back | Photo of dad between two boys under HAYES GYM, yellow price tag $100,000 lying on it | ok
-LOOK 25.0 | back Dad's gym. | The photo a little larger, tag still whole, all three faces smiling | ok
-LOOK 26.0 | And if he finds out | Leo alone, hands folded on his stomach, sweat on his forehead, sad brows | ok
-LOOK 27.0 | out it's you? | Leo closer, looking up to the side, small open mouth, scared | ok
-LOOK 28.0 | Then he quits. And Dad's | You with arms hanging, worried eyes, teeth showing, photo of dad over your shoulder | ok
-LOOK 29.0 | Dad's gym is gone. | You and Leo crying under the old sign HAYES GYM with the violet STONE BOXING hung below it | ok
-LOOK 30.0 | Hey, kid. Wanna | Brock leans over Leo with a glove beside his head, smirks at him; Leo holds his chest | ok
-LOOK 31.0 | kid. Wanna see my new | The same, Brock shows his teeth, Leo looks up at him with sad eyes | ok
-LOOK 32.0 | (no voice) | Leo backs away to the right, hands up, teeth showing, eyes wide at Brock | ok
-LOOK 33.0 | Left foot first. | Only legs: Brock pushes off his back foot with dust, glove low, head out of the picture on purpose | ok
-LOOK 34.0 | (no voice) | Over your arm: your open hand big on the left, tiny Brock running at you down the long floor | ok
-LOOK 35.0 | (no voice) | Your hand flat on his forehead, his eyes and mouth wide open, a white ring spreading | ok
-LOOK 36.0 | (no voice) | Brock flies backwards past the red bag, one leg up, shocked, speed lines; towels lie below left | ok
-LOOK 37.0 | (no voice) | Brock sits in a puddle with a blue bucket over half his face, drops falling, towel on the floor | ok
-LOOK 38.0 | Clean that up. | You have just thrown the towel, hand open, smug; Leo peeks out laughing behind you | ok
-LOOK 39.0 | Nobody stops that | Brock sits with a dropped jaw, towel sliding down over his chest | ok
-LOOK 40.0 | Nobody stops that punch. Only | Brock close, worried brows, sweat, mouth shut, towel on his knee | ok
-LOOK 41.0 | that punch. Only my coach | You start to gasp with half shut eyes, Leo beside you still laughing with folded hands | ok
-LOOK 42.0 | my coach can. | Both of you: your jaw dropped and eyes round, Leo shows clenched teeth and looks sideways at you | ok
-LOOK 43.0 | he calls his coach. And | Brock without gloves lifts a phone to his ear, sad brows; you next to him frown | ok
-LOOK 44.0 | coach. And your pocket rings. | Your jaw dropped, arms off your body, a violet phone BROCK sticks out of your hoodie pocket and rings; Brock right behind you | ok
-LOOK 44.5 | your pocket rings. | Same, and Brock now turns an angry face at you, arms down | ok
-LOOK 45.0 | your pocket rings. | You run off to the right with the ringing phone, one foot up; Brock glares after you | ok
-LOOK 45.5 | Coach? The towel | One wall cut open: Brock left at the lockers, phone up, teeth showing; you right among towels, phone at your ear, jaw dropped | ok
-LOOK 46.0 | Coach? The towel | Brock speaks with a small round mouth, eyes wide; you listen, shocked | ok
-LOOK 46.5 | Coach? The towel | Brock mid-word, tongue showing, phone beside his head; you unchanged | ok
-LOOK 47.0 | The towel boy stopped me! | Brock presses his lips for the b of boy; towels behind your hair | ok
-LOOK 47.5 | boy stopped me! What do | Brock shows his teeth, you still gape | ok
-LOOK 48.0 | boy stopped me! What do | Closer on you, eyes half shut in a blink, mouth open, phone at the ear; his shoulder behind the wall | ok
-LOOK 48.5 | do I do on Saturday? | Your mouth is closed now, calm eyes, you think | ok
-LOOK 49.0 | do on Saturday? | You smirk to the side, phone at the ear | ok
-LOOK 49.5 | (no voice) | Both sides again: Brock with a begging sad face, you calm, nothing else in the picture | ok
-LOOK 50.0 | Option A: help him | Green card HELP HIM WIN is there, the red one is still turning in; both boys on the phone | ok
-LOOK 50.5 | Option A: help him win, | Arena: Brock laughing with belt 1 and a raised glove, you wink with a fan of money in your hand | ok
-LOOK 51.0 | help him win, and take | Same, your eyes open and smug, both cards whole above your heads | ok
-LOOK 51.5 | win, and take half. Or | Same, caption and take half, money and arm both easy to see | ok
-LOOK 52.0 | and take half. Or option | Same picture, you grin, crowd of round heads behind the ropes | ok
-LOOK 52.5 | half. Or option B: whisper | Back to you with the phone, squinting and grinning, red card pulses | ok
-LOOK 53.0 | Or option B: whisper the | You smirk, phone at the ear, a strip of Brock left of the wall | ok
-LOOK 53.5 | Or option B: whisper the | You look straight at us, mouth crooked, both cards readable | ok
-LOOK 54.0 | whisper the wrong move, and | You tilt your head and whisper; pink button Follow for Part 2 on your chest | ok
-LOOK 54.5 | the wrong move, and watch | Same, slightly nearer, caption move, and watch below the button | ok
-LOOK 55.0 | move, and watch him fall? | Arena: Brock drops onto the canvas with a wide mouth, you stand behind him with the phone, smug | ok
-LOOK 55.5 | watch him fall? | Dust beside his shoes, four stars round his head, you smirk down at him | ok
-LOOK 56.0 | watch him fall? | Last picture: he sits stunned, you on the phone above him, cards and button whole | ok
+LOOK 0.0 | My coach says |  | 
+LOOK 1.0 | says you won't even see |  | 
+LOOK 2.0 | see this punch. |  | 
+LOOK 3.0 | He doesn't know that |  | 
+LOOK 4.0 | coach is me. |  | 
+LOOK 5.0 | Clean that up, |  | 
+LOOK 6.0 | up, towel boy. |  | 
+LOOK 7.0 | At night, he |  | 
+LOOK 8.0 | he pays for a voice |  | 
+LOOK 9.0 | on his phone. |  | 
+LOOK 10.0 | Left foot first, Brock. |  | 
+LOOK 11.0 | first, Brock. Again. |  | 
+LOOK 12.0 | Yes, coach! Thank |  | 
+LOOK 13.0 | coach! Thank you so much, |  | 
+LOOK 14.0 | so much, coach! |  | 
+LOOK 15.0 | He hits you |  | 
+LOOK 16.0 | you every day! Why do |  | 
+LOOK 17.0 | day! Why do you train |  | 
+LOOK 18.0 | you train him? |  | 
+LOOK 19.0 | He signed. Half of |  | 
+LOOK 20.0 | of everything he wins is |  | 
+LOOK 21.0 | wins is mine. |  | 
+LOOK 22.0 | Saturday's fight pays 200,000 |  | 
+LOOK 23.0 | pays 200,000 dollars. My half |  | 
+LOOK 24.0 | dollars. My half buys back |  | 
+LOOK 25.0 | back Dad's gym. |  | 
+LOOK 26.0 | And if he finds out |  | 
+LOOK 27.0 | out it's you? |  | 
+LOOK 28.0 | Then he quits. And Dad's |  | 
+LOOK 29.0 | Dad's gym is gone. |  | 
+LOOK 30.0 | Hey, kid. Wanna |  | 
+LOOK 31.0 | kid. Wanna see my new |  | 
+LOOK 32.0 | (no voice) |  | 
+LOOK 33.0 | Left foot first. |  | 
+LOOK 34.0 | (no voice) |  | 
+LOOK 35.0 | Now the hook. |  | 
+LOOK 36.0 | (no voice) |  | 
+LOOK 37.0 | Over the top. |  | 
+LOOK 38.0 | (no voice) |  | 
+LOOK 39.0 | (no voice) |  | 
+LOOK 40.0 | (no voice) |  | 
+LOOK 41.0 | (no voice) |  | 
+LOOK 42.0 | (no voice) |  | 
+LOOK 43.0 | (no voice) |  | 
+LOOK 44.0 | Clean that up. |  | 
+LOOK 44.5 | Clean that up. |  | 
+LOOK 45.0 | (no voice) |  | 
+LOOK 45.5 | Nobody stops that |  | 
+LOOK 46.0 | Nobody stops that punch. |  | 
+LOOK 46.5 | Nobody stops that punch. Only |  | 
+LOOK 47.0 | stops that punch. Only my |  | 
+LOOK 47.5 | that punch. Only my coach |  | 
+LOOK 48.0 | Only my coach can. |  | 
+LOOK 48.5 | my coach can. |  | 
+LOOK 49.0 | So he calls |  | 
+LOOK 49.5 | he calls his coach. And |  | 
+LOOK 50.0 | calls his coach. And your |  | 
+LOOK 50.5 | coach. And your pocket rings. |  | 
+LOOK 51.0 | your pocket rings. |  | 
+LOOK 51.5 | your pocket rings. |  | 
+LOOK 52.0 | Coach? The towel |  | 
+LOOK 52.5 | Coach? The towel |  | 
+LOOK 53.0 | Coach? The towel boy |  | 
+LOOK 53.5 | The towel boy stopped me! |  | 
+LOOK 54.0 | boy stopped me! What do |  | 
+LOOK 54.5 | boy stopped me! What do |  | 
+LOOK 55.0 | do I do on Saturday? |  | 
+LOOK 55.5 | do on Saturday? |  | 
+LOOK 56.0 | (no voice) |  | 
 VERDICT: PASS 2027-01-01 20:07 UTC [b157257bd26e1e9f781d7b1a53a7e563]

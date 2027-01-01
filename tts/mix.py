@@ -1067,7 +1067,7 @@ elif name == "coach1":  # cues mirror KEYS in video/src/co/Film.tsx; the one-han
     beat_ = es("heart/beat")
     hit1 = E(I["secret"]) + 0.2
     ha, hb, hc = (E(I[k]) + 0.14 for k in ("foot", "hook", "over")); hd = hc + 0.46; he = hd + 0.46
-    bag = he + 0.38; catch = he + 1.79; flick = catch + 1.59; slide = flick + 0.25; drop = slide + 0.78
+    bag = he + 0.38; catch = he + 1.79; swing = catch + 1.44; flick = swing + 0.55; slide = flick + 0.25; drop = slide + 0.78
     place(sfx, whoosh(0.4), 0.2, 0.25); place(sfx, thump(), 0.44, 0.3)  # the jab that stops at your nose
     place(sfx, whoosh(0.4), F("punch", 0.55) - 0.1, 0.2); place(sfx, whoosh(0.5), hit1 - 0.25, 0.25); place(sfx, thump(), hit1, 0.7)
     place(sfx, es("metal/drop"), hit1 + 0.3, 0.1); place(sfx, es("splash/plunge"), hit1 + 0.3, 0.14); place(sfx, thump(), F("clean", 0.62) + 0.24, 0.22)
@@ -1077,6 +1077,7 @@ elif name == "coach1":  # cues mirror KEYS in video/src/co/Film.tsx; the one-han
     for h in (ha, hb, hc, hd, he): place(sfx, whoosh(0.35), h - 0.12, 0.42); place(sfx, thump(), h, 0.14)  # air only: he misses
     place(sfx, thump(), bag + 0.02, 0.6); place(sfx, impact(), bag + 0.08, 0.6)
     place(sfx, whoosh(0.4), catch - 0.16, 0.3); place(sfx, thump(), catch + 0.02, 0.65); place(sfx, impact(), catch + 0.1, 0.85)  # dull crack, then the boom
+    place(sfx, whoosh(0.35), swing - 0.12, 0.45); place(sfx, thump(), swing, 0.15)
     for k in range(3): place(sfx, beat_, catch + 0.35 + k * 0.4, 0.3)
     place(sfx, whoosh(0.5), flick, 0.45); place(sfx, whoosh(0.9), slide, 0.3); place(sfx, thump(), slide + 0.45, 0.2)
     place(sfx, impact(), drop + 0.3, 0.45); place(sfx, es("splash/plunge"), drop + 0.32, 0.22); place(sfx, es("metal/drop"), drop + 0.3, 0.12)

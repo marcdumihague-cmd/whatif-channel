@@ -20,6 +20,7 @@ Reference for the animation code: `kit-reference.md` in this folder. Worked exam
 ## 0. Rules that never bend
 
 0. **Every video passes `youtube/quality-check.md`, stage by stage while making it, and the whole list once more on the finished file** (`scripts/quality-check.py new <name> long`), before anybody gets the file.
+   **Before any scene: `youtube/learned.md`** (which guide and example to start from). **Every pose: `youtube/body-guide.md`; every fight: `youtube/fight-guide.md`.** Natural movement comes first, and the finished film is watched large from start to end before anyone gets it (user, 2027-01-02).
    A pass is the minimum: after every step ask "Is there a way I can improve it?" and do it (Z06; user, 2026-12-31).
 
 1. **Never upload anything.** The user publishes. Deliver files and text only.
