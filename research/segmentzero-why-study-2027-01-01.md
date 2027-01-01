@@ -41,8 +41,10 @@ Weak: the sentence about his own product in the last 10 s is the least clear par
 mask1 Part 2, both vote results (in `episodes/mask1/plan.md`):
 | | Before (gives it away) | After | What a stranger asks |
 |---|---|---|---|
-| A wins | "You won the house. Now Rick knows it's you." | RICK, in an apron: "Don't you dare tell your mom I have to call you sir!" / "Yesterday he called you a weakling." | Why does he have to? When does Mom find out? |
-| B wins | "You lost on purpose, and now Rick is rich." | RICK, throwing money: "I bet against that loser, and now I'm rich! Get out of my house!" / "He has no idea who let him win." | Who let him win? When does he find out? |
+| A wins | "You won the house. Now Rick knows it's you." | RICK in an apron, very softly: "More syrup... sir?" / "Yesterday he called you a weakling." | Why is he so nice? When does Mom find out? |
+| B wins | "You lost on purpose, and now Rick is rich." | RICK on the phone behind a door: "The guy in the mask? Easiest money of my life." / "He has no idea that was you." | When does he find out? |
+
+(The first versions were shouted; changed the same day after the user's rule on openings.)
 
 ## To test
 1. mask1 Part 2 (if it gets one) opens like "after": skip rate under mask1's 25.3%.

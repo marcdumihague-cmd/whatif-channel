@@ -6,8 +6,8 @@
  "cast": {"NARRATOR": "narrator", "YOU": "you", "NORA": "lily", "COLE": "rich3", "GRAN": "grandma"},
  "facts": [],
  "lines": [
-  {"id": "boots", "scene": "yard", "who": "COLE", "text": "Your dead husband's painting? Nice doormat, grandma!"},
-  {"id": "secret", "scene": "yard", "who": "NARRATOR", "text": "That painting is worth 30 million dollars.", "hit": true},
+  {"id": "proof", "scene": "yard", "who": "YOU", "text": "This ugly cat is worth 30 million dollars."},
+  {"id": "boots", "scene": "yard", "who": "COLE", "text": "Oh, thank you, grandma. I needed a doormat."},
   {"id": "idea", "scene": "yard", "who": "NARRATOR", "text": "You just found out. He has no idea."},
   {"id": "burn", "scene": "yard", "who": "COLE", "text": "You're 2 days late with the rent. So it all burns!"},
   {"id": "five", "scene": "deal", "who": "YOU", "text": "Wait! I'll buy it. 5 dollars."},
