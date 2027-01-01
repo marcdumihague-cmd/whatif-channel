@@ -262,7 +262,7 @@ Z06★ | fixed | Added without a rule asking: the stop seen over your own arm, h
 <!-- **The mean comments.** Watch the finished film as somebody who wants to make fun of it and write the 5 comments he would post, at least 2 about the en -->
 Z07★ | fixed | 1 "Bro teleported to the closet" fixed: you run off at 45 s. 2 "He doesn't know his voice?" not true: VOICE CHANGER at 10 s. 3 "Why not just tell everyone?" not true: 28 s, he quits and the gym is gone. 4 Ending: "B makes no sense, you lose the money" open on purpose: that is the choice. 5 Ending: "he heard the phone ring" open on purpose: he glares at 45 s, Part 2 uses it. 6 "Where are his legs" fixed: drawn.
 
-LOOKED AT [b157257bd26e1e9f781d7b1a53a7e563]
+LOOKED AT [d5bac18f905f052d1d3228390fb9e213]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | My coach says |  | 
 LOOK 1.0 | says you won't even see |  | 
@@ -308,29 +308,76 @@ LOOK 40.0 | (no voice) |  |
 LOOK 41.0 | (no voice) |  | 
 LOOK 42.0 | (no voice) |  | 
 LOOK 43.0 | (no voice) |  | 
-LOOK 44.0 | Clean that up. |  | 
-LOOK 44.5 | Clean that up. |  | 
-LOOK 45.0 | (no voice) |  | 
-LOOK 45.5 | Nobody stops that |  | 
-LOOK 46.0 | Nobody stops that punch. |  | 
-LOOK 46.5 | Nobody stops that punch. Only |  | 
-LOOK 47.0 | stops that punch. Only my |  | 
-LOOK 47.5 | that punch. Only my coach |  | 
-LOOK 48.0 | Only my coach can. |  | 
-LOOK 48.5 | my coach can. |  | 
-LOOK 49.0 | So he calls |  | 
-LOOK 49.5 | he calls his coach. And |  | 
+LOOK 44.0 | (no voice) |  | 
+LOOK 45.0 | Clean that up. |  | 
+LOOK 46.0 | Nobody stops that |  | 
+LOOK 47.0 | Nobody stops that punch. Only |  | 
+LOOK 48.0 | punch. Only my coach can. |  | 
+LOOK 49.0 | my coach can. |  | 
 LOOK 50.0 | calls his coach. And your |  | 
-LOOK 50.5 | coach. And your pocket rings. |  | 
-LOOK 51.0 | your pocket rings. |  | 
-LOOK 51.5 | your pocket rings. |  | 
-LOOK 52.0 | Coach? The towel |  | 
+LOOK 51.0 | And your pocket rings. |  | 
+LOOK 52.0 | (no voice) |  | 
 LOOK 52.5 | Coach? The towel |  | 
-LOOK 53.0 | Coach? The towel boy |  | 
-LOOK 53.5 | The towel boy stopped me! |  | 
-LOOK 54.0 | boy stopped me! What do |  | 
+LOOK 53.0 | Coach? The towel |  | 
+LOOK 53.5 | Coach? The towel boy stopped |  | 
+LOOK 54.0 | towel boy stopped me! What |  | 
 LOOK 54.5 | boy stopped me! What do |  | 
-LOOK 55.0 | do I do on Saturday? |  | 
-LOOK 55.5 | do on Saturday? |  | 
-LOOK 56.0 | (no voice) |  | 
+LOOK 55.0 | boy stopped me! What do |  | 
+LOOK 55.5 | I do on Saturday? |  | 
+LOOK 56.0 | do on Saturday? |  | 
+LOOK 56.5 | Option A: help |  | 
+LOOK 57.0 | Option A: help him |  | 
+LOOK 57.5 | A: help him win, and |  | 
+LOOK 58.0 | help him win, and take |  | 
+LOOK 58.5 | and take half. Or option |  | 
+LOOK 59.0 | and take half. Or option |  | 
+LOOK 59.5 | half. Or option B: whisper |  | 
+LOOK 60.0 | Or option B: whisper the |  | 
+LOOK 60.5 | option B: whisper the wrong |  | 
+LOOK 61.0 | whisper the wrong move, and |  | 
+LOOK 61.5 | the wrong move, and watch |  | 
+LOOK 62.0 | and watch him fall? |  | 
+LOOK 62.5 | watch him fall? |  | 
+LOOK 63.0 | (no voice) |  | 
+LOOK 63.5 | (no voice) |  | 
+<!-- BODY time | head | arms and hands: where, and WHY there | back, legs, what carries the weight | ok or WRONG ...; no person in it: write that in all three -->
+BODY 0.0 |  |  |  | 
+BODY 2.0 |  |  |  | 
+BODY 4.0 |  |  |  | 
+BODY 6.0 |  |  |  | 
+BODY 8.0 |  |  |  | 
+BODY 10.0 |  |  |  | 
+BODY 12.0 |  |  |  | 
+BODY 14.0 |  |  |  | 
+BODY 16.0 |  |  |  | 
+BODY 18.0 |  |  |  | 
+BODY 20.0 |  |  |  | 
+BODY 22.0 |  |  |  | 
+BODY 24.0 |  |  |  | 
+BODY 26.0 |  |  |  | 
+BODY 28.0 |  |  |  | 
+BODY 30.0 |  |  |  | 
+BODY 32.0 |  |  |  | 
+BODY 34.0 |  |  |  | 
+BODY 36.0 |  |  |  | 
+BODY 38.0 |  |  |  | 
+BODY 40.0 |  |  |  | 
+BODY 42.0 |  |  |  | 
+BODY 44.0 |  |  |  | 
+BODY 46.0 |  |  |  | 
+BODY 48.0 |  |  |  | 
+BODY 50.0 |  |  |  | 
+BODY 52.0 |  |  |  | 
+BODY 53.0 |  |  |  | 
+BODY 54.0 |  |  |  | 
+BODY 55.0 |  |  |  | 
+BODY 56.0 |  |  |  | 
+BODY 57.0 |  |  |  | 
+BODY 58.0 |  |  |  | 
+BODY 59.0 |  |  |  | 
+BODY 60.0 |  |  |  | 
+BODY 61.0 |  |  |  | 
+BODY 62.0 |  |  |  | 
+BODY 63.0 |  |  |  | 
+BODY 63.5 |  |  |  | 
 VERDICT: PASS 2027-01-01 20:07 UTC [b157257bd26e1e9f781d7b1a53a7e563]

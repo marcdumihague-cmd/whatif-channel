@@ -149,7 +149,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **P24** Each cut has a reason (new speaker, new fact, reaction). The listener's REACTION is shown on every cruel or shocking line.
 - **P25** The best shot of the video: which second? Is it on the most important line? If not, move it.
 - **P26 [reel]** The vote shows faces and what each choice costs, moves, and stays on screen long enough to read twice.
-- **P27** Watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots in paint1 and mop1 had passed two earlier checks)
+- **P27** At each cut: is the next important thing where the viewer was already looking (speaker right -> next face right), unless the jump is meant as a shock? (H: `research/follow-the-dot-study-2027-01-01.md`) And watch the EDGES at the start and at the END of each camera move: does the push-in cut a face in half? Is a price tag or label still whole? (N: 6 shots in paint1 and mop1 had passed two earlier checks)
 - **P28** A big word that leaves the screen, the hook title too: do its falling letters cross a face in the next shot? Take it away exactly on the cut (`{t < cut && <FX.Slam until={cut} />}`); ending it earlier only drops the letters on the face in the same shot.
 
 - **P29** Everything small (a photo grid, a crowd, a picture on a phone or wall) opened at full size: does every face have its hair, eyes and mouth? (N: forgot1, Mia was bald in 1 of 9 photos)
