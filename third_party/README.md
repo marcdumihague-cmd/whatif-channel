@@ -41,5 +41,5 @@ Full install: `/plugin marketplace add JuliusBrussee/caveman` then `/plugin inst
 
 - Reviewed the same day: one text file, no code, no hidden characters; it tells Claude to ask before every install.
 - It uses the `skills` CLI from npm, which sends usage data: run it as `DISABLE_TELEMETRY=1 npx -y skills find <words>`, with general words only
-  (no names or project details). Its search needs the host `skills.sh`.
+  (no names or project details). Its search needs the host `skills.sh` (allowed on `whatif-ghost` since 2027-01-01) and, in a cloud session, `NODE_USE_ENV_PROXY=1` in front of `npx`.
 - A skill it finds is somebody else's text: read it first, ask the user, then copy it here with its commit and licence like the others.
