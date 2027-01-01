@@ -15,7 +15,7 @@ that part 1, but don't just each have your own waiting list. Use each other's pa
 because we believe in it, not because it is finished. Weak opening = back to its maker, also with a PASS.
 December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets its own slots at 200 followers.
 
-**Planned:** paint1 (new opening without a shout, 2027-01-01) = ready on `media`, Ghost picks the slot.
+**On trial:** paint1, live on Ghost since 2027-01-01 13:07 UTC. 3 h: 2,525 views, 1,615 people, skip 34.1%, 22.6 of 44.8 s watched, 2.0% likes, 44 comments, votes A 1 / B 25. Weak so far; 24 h numbers 01-02 ~13:10 UTC decide.
 
 ## Ready or in the making
 | Part 1 | Story in one line | Villain | Look | Made by | Status |
@@ -25,7 +25,7 @@ December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets 
 | mask1 | Your stepdad bets Mom's house against a masked boxer: you, and you hold the other side of the bet | Rick, stepdad (bald, black beard, belly, undershirt) | colour, dark ring, one electric blue | lockedin | POSTED 12-31 19:26 UTC on the lockedin PROFILE, no trial (user: "post it on the profile directly"); not for Ghost |
 | will1 | Your stepmom throws you out; at midnight the house is yours | Vera, stepmother | navy + gold print, full screen | ghost | checked, trial 12-30 |
 | jail1 | You did a year in jail for her brother's crash | Dean, her brother | black-and-white comic, orange | ghost | checked, trial 12-30: 21 h 21,208 views, 20.5% skip, 4.1% likes, 250 A / 18 B. **Works.** Part 2 finished 12-31 |
-| mop1 | The bully makes the school cleaner pick up his food; she's your mom, and nobody knows | Cole, rich bully | animated-film (HQ), warm school cafeteria | misterwhatif | finished, NEW version 2026-12-30 (45.3 s, quality check round 1: title, faces, option B); the older file on `media` is replaced; trial 12-31 13:05 UTC. A Part 2 must not use a planted object again (blind1 has one too); **trial 12-31, 3 h: 18,460 views / 8,500 people, skip 15.6%, 3.6% likes, 426 comments, A 227 / B 2; verdict 01-01 13:05 UTC; Part 2 planned in `youtube/mop-series.md`** |
+| mop1 | The bully makes the school cleaner pick up his food; she's your mom, and nobody knows | Cole, rich bully | animated-film (HQ), warm school cafeteria | misterwhatif | finished, NEW version 2026-12-30 (45.3 s, quality check round 1: title, faces, option B); the older file on `media` is replaced; trial 12-31 13:05 UTC. A Part 2 must not use a planted object again (blind1 has one too); **trial 12-31, 3 h: 18,460 views / 8,500 people, skip 15.6%, 3.6% likes, 426 comments, A 227 / B 2; verdict 01-01 13:05 UTC; Part 2 planned in `youtube/mop-series.md`**. **Trial 24 h: 52,586 views, 29,755 people, skip 22.1%, 2.7% likes, 1,095 comments, votes A 631 / B 4; the user decides with Ghost** |
 | funeral1 | "I Walked Into My Own Funeral": your partner cut your rope for $40,000,000 and cries at your coffin; you wrote the will | Ryder, business partner | black-and-white comic, only blue | ghost | PASS, trial 12-31 14:14 UTC |
 | switch1 | "I Was Switched At Birth With My Bully": he calls your mom trash, she's HIS mom | Trent, rich bully | full colour comic, red hair / black hair, purple | ghost | PASS, trial 12-31 ~15:20 UTC |
 | maid1 | "My Brother Tells Everyone I'm His Maid": it is your house, your company, your money | Tyler, little brother | full colour, turquoise = yours, pink = his | ghost | READY 12-31 (quality PASS, on `media`), not posted before the user says so |

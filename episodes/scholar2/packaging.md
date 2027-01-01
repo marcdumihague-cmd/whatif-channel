@@ -25,3 +25,5 @@ Where it comes from: first person + exact money is our best title shape on Insta
 - B (make him beg, then sign): Grant serves burgers in your apron for a week -> he films you signing, so he owns your secret too -> Zoe sees the same hand on two papers.
 
 Vote on scholar1: A 102, B 2 ("sign in secret" tempted nobody), so B is new: you have the power over him.
+
+**Before posting (01-02, after paint1's 24 h numbers):** scholar2 also opens on a thing (letter and hand; first face at 1.3 s). If paint1 stays over 30% skip, draw your face into frame 0 first.
