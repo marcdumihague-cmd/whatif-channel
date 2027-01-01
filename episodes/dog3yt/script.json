@@ -1,0 +1,148 @@
+{
+ "title": "He Offered Me $50,000 to Delete This Video (Part 2)",
+ "series": "dog",
+ "part": 2,
+ "facts": [],
+ "pace": {
+  "gap": 0.16,
+  "scene_gap": 0.24
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "NORA": "lily",
+  "COLE": "rich3",
+  "DAD": "older",
+  "COP": "man",
+  "TOBY": "toby"
+ },
+ "lines": [
+  {
+   "id": "bribe",
+   "scene": "home",
+   "who": "COLE",
+   "text": "Delete it, and the 50,000 dollars is yours.",
+   "hit": true
+  },
+  {
+   "id": "louder",
+   "scene": "home",
+   "who": "YOU",
+   "text": "Say that again. Louder."
+  },
+  {
+   "id": "what",
+   "scene": "home",
+   "who": "NORA",
+   "text": "Say what again?"
+  },
+  {
+   "id": "voted",
+   "scene": "home",
+   "who": "NARRATOR",
+   "text": "So you press play."
+  },
+  {
+   "id": "water",
+   "scene": "tv",
+   "who": "NORA",
+   "text": "Wait. That's Noah in the water!"
+  },
+  {
+   "id": "poured",
+   "scene": "tv",
+   "who": "NORA",
+   "text": "Cole? You poured it on yourself?"
+  },
+  {
+   "id": "fake",
+   "scene": "tv",
+   "who": "COLE",
+   "text": "That's A.I.! He made it on his phone!",
+   "say": "That's A I! He made it on his phone!",
+   "hit": true
+  },
+  {
+   "id": "could",
+   "scene": "tv",
+   "who": "COP",
+   "text": "Could be fake. Hands, kid."
+  },
+  {
+   "id": "rewind",
+   "scene": "tv",
+   "who": "YOU",
+   "text": "Okay. Then play the last minute."
+  },
+  {
+   "id": "replay",
+   "scene": "tv",
+   "who": "COLE",
+   "text": "Delete it, and the 50,000 dollars is yours.",
+   "hit": true,
+   "pause": 0.5
+  },
+  {
+   "id": "cuffs",
+   "scene": "tv",
+   "who": "COP",
+   "text": "Hands behind your back."
+  },
+  {
+   "id": "kissed",
+   "scene": "tv",
+   "who": "NORA",
+   "text": "You saved him. And I kissed Cole."
+  },
+  {
+   "id": "off",
+   "scene": "tv",
+   "who": "NARRATOR",
+   "text": "But nobody turned the TV off."
+  },
+  {
+   "id": "send",
+   "scene": "tv",
+   "who": "DAD",
+   "text": "Toby! You let him out? Boarding school. Tonight!",
+   "hit": true
+  },
+  {
+   "id": "runs",
+   "scene": "tv",
+   "who": "NARRATOR",
+   "text": "So Toby runs. And only Biscuit goes after him."
+  },
+  {
+   "id": "made",
+   "scene": "boat",
+   "who": "TOBY",
+   "text": "Cole made me open that gate, Biscuit."
+  },
+  {
+   "id": "swim",
+   "scene": "boat",
+   "who": "NORA",
+   "text": "He's on the lake. He can't swim!"
+  },
+  {
+   "id": "far",
+   "scene": "boat",
+   "who": "COP",
+   "text": "The rescue boat is 40 minutes away."
+  },
+  {
+   "id": "mine",
+   "scene": "boat",
+   "who": "COLE",
+   "text": "That's my boat. Uncuff me, and I'll find him.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "boat",
+   "who": "NARRATOR",
+   "text": "Uncuff Cole? Or swim out alone? What would you do?"
+  }
+ ]
+}

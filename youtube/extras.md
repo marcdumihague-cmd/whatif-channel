@@ -71,6 +71,10 @@ and small tests (under ~1,000 people) count for nothing.
 
 | 12-31 | funeral1 (ghost) | the photo on the coffin is the same face, drawn the same way, as the person in the church door; the dead man's watch shows a message only one person can have sent | nobody needs the title explained | open (01-01) | open | seen once |
 | 12-31 | switch1 (ghost) | hair colour is the proof: red-haired waitress and red-haired bully, black-haired billionaires and you, before a word is said; an envelope handed over by a hand with an "S" cufflink | people check the picture again and write about it | open (01-01) | open | seen once |
+| 01-02 | dog3 (misterwhatif) | 21.7 s: the bribe of second 0 comes back word for word out of the TV, and he stands in front of his own face | the villain caught by his own words | | | |
+| 01-02 | dog3 (misterwhatif) | 0 s the cheque still has the bite of Part 1, 25 s the dog has the rest of it in his mouth | laugh, reward for people who saw Part 1 | | | |
+| 01-02 | dog3 (misterwhatif) | 37 s: the sign COLE in the boat, 7 s before he says "That's my boat" | people who notice it write it | | | |
+| 01-02 | dog3 (misterwhatif) | the camera battery: 9, 8, 5, 3, 2, 1%, NO SIGNAL on the last words; the water in the boat keeps rising | panic at the choice | | | |
 | (ready, not posted) | maid1 (ghost) | his own birthday cake, baked by you, comes back three times (carried, thrown, on the bill PAID BY YOU); an app with one switch for every part of his life | comments "turn it all off" | | | |
 | (ready, not posted) | neck1 (ghost), rebuilt 01-01 | the necklace is the only colour in the whole film; "count his fingers": the viewer counts 1-2-3-4 in the handshake, a second time after that night; he gives himself away with one friendly sentence ("She looks just like your mother", and every photo of her burned) | people solve it themselves and watch again | | | |
 | (ready, not posted) | debt1 (ghost) | the unknown brother has your curls and eyes before anybody says it; dad raises his glass on "To my kid!"; the lights of the whole villa really go out | comments about the brother | | | |

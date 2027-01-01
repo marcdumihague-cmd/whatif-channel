@@ -37,3 +37,4 @@ kindly while he wipes his boots. 5. Overheard call: his dad asks "is the cat gon
 **PICKED: 1 + 4.** "This ugly cat is worth 30 million dollars." (you, over the phone with the match) while a shadow grows over the painting; on "dollars" his boot lands on it. Then he smiles at her: "Oh, thank you, grandma. I needed a doormat."
 Nobody raises his voice before second 8, the viewer has the secret by second 2, and the cruelty is worse because he is nice about it. "Dead husband" is now told by Nora and the photo (17-20 s).
 Tested on viewers: not yet.
+- paint1-youtube was deleted 2027-01-01: its last line had option letters. Before YouTube, make a cut whose last line is "Show him? Or empty his basement tonight? What would you do?"
