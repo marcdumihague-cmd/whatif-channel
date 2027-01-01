@@ -523,6 +523,12 @@ const Blind: React.FC<{ q: Pose; k: number }> = ({ q, k }) => { const { X, D, dy
   <path d={sp([hp(-101, -178, 0.1), hp(-108, -226, 0.1), hp(-70, -276, 0.1), hp(0, -292, 0.1), hp(74, -276, 0.1), hp(110, -226, 0.1), hp(101, -178, 0.1), hp(50, -192, 0.9), hp(0, -196, 0.9), hp(-50, -192, 0.9)], true)} fill="#8C7A66" strokeWidth={5} />
   <path d={sp([hp(-84, -196, 0.9), hp(-46, -212, 0.9), hp(0, -216, 0.9), hp(46, -212, 0.9), hp(84, -196, 0.9), hp(60, -172, 1.1), hp(0, -166, 1.2), hp(-60, -172, 1.1)], true)} fill="#6E5E4C" strokeWidth={5} /><path d={`M${pt2(hp(0, -288, 0.3))}L${pt2(hp(0, -218, 0.8))}`} strokeWidth={3} fill="none" />
   {k < 100 && <g opacity={clamp((100 - k) / 12)}><path d={`M${f1(X(-88))} ${f1(y - 8)}L${f1(X(88))} ${f1(y - 8)}`} strokeWidth={7} fill="none" />{c.map((x, i) => <g key={i}><circle cx={x} cy={y} r={33} fill="#17141C" strokeWidth={6} /><path d={`M${f1(x - 17)} ${f1(y + 4)}Q${f1(x - 15)} ${f1(y - 17)} ${f1(x + 4)} ${f1(y - 19)}`} stroke="#FFF" strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.85} /></g>)}</g>}</g>; };
+// a policeman's cap for whoever is drawn inside this context (dog3)
+export const CopCap = React.createContext(false);
+const Cop: React.FC<{ q: Pose }> = ({ q }) => { const { hp } = q; return <g stroke={INK} strokeLinejoin="round">
+  <path d={sp([hp(-96, -196, 0.1), hp(-128, -250, 0.1), hp(-84, -300, 0.1), hp(0, -322, 0.1), hp(84, -300, 0.1), hp(128, -250, 0.1), hp(96, -196, 0.1), hp(0, -214, 0.9)], true)} fill="#26356E" strokeWidth={6} />
+  <path d={sp([hp(-96, -226, 0.5), hp(0, -244, 0.9), hp(96, -226, 0.5), hp(94, -192, 0.5), hp(0, -208, 1), hp(-94, -192, 0.5)], true)} fill="#18234E" strokeWidth={5} /><path d={sp([hp(-82, -200, 0.8), hp(0, -214, 1), hp(82, -200, 0.8), hp(60, -172, 1.2), hp(0, -164, 1.35), hp(-60, -172, 1.2)], true)} fill="#10162E" strokeWidth={5} />
+  <circle cx={hp(0, -268, 0.9)[0]} cy={hp(0, -268, 0.9)[1]} r={21} fill="#FFD25A" strokeWidth={5} /></g>; };
 // a boxer's cloth mask with round eye holes + a blue plaster on the cheek, for whoever is drawn inside this context (mask1). lift: 0 = on, 1 = pushed up on the forehead, null = no mask, plaster only
 export const Boxer = React.createContext<{ lift: number | null; c?: string } | null>(null);
 const BoxerMask: React.FC<{ q: Pose; lift: number; c: string }> = ({ q, lift, c }) => { const { X, D, dy, turn, T } = q, k = T(c), up = -92 * lift, y = D.ey + dy * 0.9 + 3 + up, a = (x: number, yy: number, z = 6): P => [X(x, z), yy + dy * 0.6 + up];
@@ -532,7 +538,7 @@ const BoxerMask: React.FC<{ q: Pose; lift: number; c: string }> = ({ q, lift, c 
 const L0 = (q: Pose) => q.L.side;
 const Plaster: React.FC<{ q: Pose; c: string }> = ({ q, c }) => { const { X, dy, jaw, T } = q; return <g transform={`translate(${f1(X(-42, 6))} ${f1(-55 + dy * 0.4 + jaw * 0.4)}) rotate(24) scale(${f1(10 * (1 - 0.35 * max(0, -q.turn))) as any / 10} 1)`}><rect x={-29} y={-11} width={58} height={22} rx={11} fill={T(c).l} stroke={INK} strokeWidth={4} /><rect x={-11} y={-11} width={22} height={22} fill={T(c).h} /><path d="M-22 0h.1M-17 -4h.1M22 0h.1M17 4h.1" stroke={INK} strokeWidth={3} strokeLinecap="round" /></g>; };
 const pt2 = (p: P) => `${f1(p[0])} ${f1(p[1])}`;
-export const Head: React.FC<HeadProps> = (p) => { const blind = React.useContext(BlindMan), box = React.useContext(Boxer);
+export const Head: React.FC<HeadProps> = (p) => { const blind = React.useContext(BlindMan), box = React.useContext(Boxer), cop = React.useContext(CopCap);
   const id = React.useId().replace(/:/g, "") + "_", q = pose(p, React.useContext(BigFaces)), { D, e, L, X, sk, who, T, face, turn, dy, t } = q, fp = sp(face, true, 0.155), doc = who === "DOCTOR", sd = -L.side;
   const cheek = (S: number, dx = 0): P => [X(S * (D.ex + 9 + dx)), D.ey + dy + 34 - e.ck * 4], sweat = (t * 0.35 + 0.2) % 1, hairOf = HAIR[who] ?? who, fringe = hairOf === "ME" ? ME_FRINGE : hairOf === "IVY" ? IVY_BANGS : hairOf === "LNORA" ? LNORA_BANGS : hairOf === "NORA" ? NORA_BANGS : hairOf === "MILO" ? MILO_FRINGE : [];
   return (
@@ -588,6 +594,7 @@ export const Head: React.FC<HeadProps> = (p) => { const blind = React.useContext
       {(who === "MILO" || who === "SAM") && <RoundGlasses q={q} />}
       {box && box.lift !== null && box.lift >= 0.5 && <BoxerMask q={q} lift={box.lift} c={box.c ?? "#1FA8FF"} />}
       {blind !== null && <Blind q={q} k={blind} />}
+      {cop && <Cop q={q} />}
       {e.sw > 0.2 && [[-62, -176, 0], [70, -150, 0.45]].map(([x, y, ph], i) => { const f = (sweat + ph) % 1, r = 5 * clamp(f * 5) * clamp((1 - f) * 5) * e.sw, cx = X(x), cy = y + dy + f * f * 46; return <g key={i}><path d={`M${f1(cx)} ${f1(cy - r * 2.2)}q${f1(r * 1.7)} ${f1(r * 2.1)} 0 ${f1(r * 3.4)}q${f1(-r * 1.7)} ${f1(-r * 1.3)} 0 ${f1(-r * 3.4)}`} fill="#C9ECFF" stroke="#4E78A8" strokeWidth={1.3} /><circle cx={cx - 1} cy={cy + 1} r={r * 0.3} fill="#FFF" /></g>; })}
     </g>
   );

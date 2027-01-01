@@ -1345,6 +1345,24 @@ elif name in ("dog2", "dog2yt"):  # cues mirror video/src/dg/Film.tsx; soft and 
     place(sfx, growl(0.6), F("vote", 0.3), 0.14)
     for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.28)
     quiets = [(E(I["hands"]) + 0.2, S(I["cam"]) + 0.1), (S(I["please"]) - 0.1, E(I["please"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name in ("dog3", "dog3yt"):  # cues mirror video/src/dg/Film2.tsx
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    beat_ = es("heart/beat"); bark = es("dog/bark"); wet = es("splash/plunge")
+    def growl(d=0.7):  # a throat at 85 Hz, fluttering
+        t = sec(d); x = np.sin(2 * np.pi * 85 * t + 2.2 * np.sin(2 * np.pi * 170 * t)) + 0.5 * np.sin(2 * np.pi * 255 * t)
+        return x * (0.55 + 0.45 * np.sin(2 * np.pi * 27 * t)) * np.sin(np.pi * t / d) ** 0.6
+    place(sfx, growl(), E(I["bribe"]) - 0.25, 0.16); place(sfx, es("paper/rip"), S(I["what"]) + 0.05, 0.12)
+    place(sfx, es("switch/lamp"), F("voted", 0.78), 0.4)
+    from scipy.signal import butter, sosfilt  # his own words, out of the TV
+    a_, b_ = int(S(I["replay"]) * SR), int(E(I["replay"]) * SR); seg = sosfilt(butter(2, [260, 3600], "band", fs=SR, output="sos"), voice[a_:b_]); voice[a_:b_] = (seg * np.sqrt((voice[a_:b_] ** 2).mean() / max(1e-9, (seg ** 2).mean()))).astype(voice.dtype)
+    place(sfx, wet, F("water", 0.2), 0.2); place(sfx, es("water/pour"), S(I["poured"]) + 0.12, 0.28)
+    place(sfx, es("metal/drop"), F("could", 0.55), 0.14)
+    place(sfx, es("metal/drop"), F("cuffs", 0.75), 0.3); place(sfx, bark, E(I["cuffs"]) + 0.02, 0.24)
+    place(sfx, es("door/creak"), F("off", 0.5), 0.18); place(sfx, bark, F("runs", 0.55), 0.24)
+    place(sfx, wet, S(I["made"]) - 0.2, 0.12); place(sfx, es("siren/pass"), S(I["far"]) - 0.2, 0.06)
+    for k in range(5): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.28)
+    quiets = [(E(I["rewind"]) + 0.1, S(I["replay"]) + 0.1), (S(I["kissed"]) - 0.1, E(I["kissed"])), (S(I["made"]) - 0.1, E(I["made"])), (S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
 if any(l.get("hit") for l in L):  # episodes made from 2026-12-02 on mark their dramatic lines
     hype_kit()
 from scipy.signal import butter, sosfilt
