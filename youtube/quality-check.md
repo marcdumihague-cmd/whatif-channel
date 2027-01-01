@@ -106,7 +106,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 - **V01 ★** Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) Write down the last line exactly as heard in the FINISHED file: are both letters there? (N: a swallowed "A" passed in debt1, jail1, blind1, will1; `check` now refuses it)
 - **V02 ★** Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U)
 - **V03 ★** The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1)
-- **V04** The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don't sound alike. (U)
+- **V04** The voices fit the characters: age, authority, cruelty. Would this voice annoy you after a minute? Measure every voice with a big part (Dad ~95 Hz, not 235; a mother ~200-220 Hz with small swings, not 284 with jumps to 434: the user found that one annoying). Two people who talk to each other don't sound alike. (U)
 - **V05** Same character = same voice in every part. No `act` on recurring characters. (U)
 - **V06** Emotional lines have "!" or a `say` that carries the feeling; no flat reading on the most important line.
 - **V07** 150-190 words a minute, pauses only where they hurt. One real silence before the biggest moment.
@@ -132,7 +132,7 @@ the user. Never lower a grade's meaning or bend an answer to get a video through
 
 **Drawn well**
 - **P12 ★** Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key frame. (N: the only comment on one reel was "Why was his arm so long") Everything somebody carries is really IN a hand, from the first frame of the shot on (N: mask1, an envelope and a fan of money hung in the air next to him) **Fights and hands: look at every hit at 30 pictures a second: the glove touches on the SAME frame he reacts, moves in a straight line, the wrist stays in line with the forearm (user, mask1). Use `video/src/hq/fight.tsx`.** (H, 1 series: big gestures SNAP into the pose in ~5 pictures and hold it through the line, only cloth, breath and face still move; `research/best-fighter-study-2026-12-31.md`)
-- **P13 ★** Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line.
+- **P13 ★** Emotion: **nobody has a wide-open mouth unless he is speaking (U, 2027-01-01: "very unnatural"); count the gaping faces in the whole film: 0, at most 1 that the story needs.** Shock and laughter are in the eyes, brows and body. Whoever listens has a closed mouth and open eyes on the key moment. Cover the caption; can you name each feeling from the face? Angry brows point down inside, sad ones up. No smile on a sad line.
 - **P14** Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fit.
 - **P15** Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos.
 - **P16 ★** Nothing covers a face, eyes, mouth or the important object: captions, title, labels, vote cards, bursts. Labels don't touch captions. (U) Things held up count too (forgot1: a ticket over her eye for 2.5 s). Look at every LOWER panel first (N: 3 of 3

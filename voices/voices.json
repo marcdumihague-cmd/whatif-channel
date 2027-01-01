@@ -116,5 +116,9 @@
  "brock": {
   "text": "Yeah, man, I'm the champ. Everybody in this gym knows it. So pick up the mop, little man, and stay out of my way.",
   "design": "A huge nineteen year old American male heavyweight boxer with a very deep, low pitched, thick chest voice, a bit slow and dumb, relaxed and cocky, with a lazy grin. Low male pitch, not shouting. Not old, not gravelly."
+ },
+ "rosa": {
+  "text": "I have cleaned these floors for fifteen years, and I have never taken anything that wasn't mine. Please, just listen to me.",
+  "design": "A mother in her late forties with a calm, soft, low and slightly husky voice, tired but dignified. She speaks quietly and honestly, with a slow natural rhythm. Low female pitch, clear American English, never bright, never shrill, never whiny."
  }
 }

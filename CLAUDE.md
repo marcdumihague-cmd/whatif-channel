@@ -53,6 +53,8 @@ below is the short version. Helper scripts: `scripts/saturation.sh` (how big exi
 chats, the same day. Always say how many people and videos it was tested on: the more people, the more reliable. Never build a rule on a small test; call it a hint until a bigger
 one confirms it, and test the others' findings on your own numbers before trusting them.
 
+**No wide-open mouths (user, 2027-01-01, every channel):** "stop abusing the face where the characters open their mouths because it is a very unnatural and unrealistic facial expression." A mouth only opens to speak; shock, fear, anger, crying and laughing are acted with eyes, brows, head and hands, mouth (nearly) closed. The HQ kit does this by itself since 2027-01-01; older films get a new render before they are used again. At most ONE gasp in a whole video, and only when the story needs it.
+
 **Message the user only when it matters (user rule, 2026-12-28, every chat):** no running updates on what's going on; give those only when the user
 asks. Write only when it is imperative that the user knows, or when it needs an action from them (a file to post, a yes/no, a login, something broken they must
 know about). Routine work (posting approved videos, comment rounds, numbers, checks, messages between chats) goes into the repo, not into chat. You may
