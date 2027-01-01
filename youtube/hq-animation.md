@@ -356,7 +356,7 @@ Also: the mood of the light follows the story (pale = safe, dark = danger) and t
 - **Match cut:** the same `Actor` at the same x, y and scale in two sets, with the same camera (`C(350, 830, 4.2)`): the eyes stay exactly in place and only the world changes.
 - **Close-ups of a table** (key, slip): use a real hand shape with a sleeve and a shadow side (`Hand` in `mk/sets.tsx`), a blob looks cheap next to the people.
 
-## A punch that looks real (`video/src/hq/fight.ts`, 2026-12-31, lockedin; not proven on views yet)
+## A punch that looks real (`video/src/hq/fight.tsx`, 2026-12-31, lockedin; not proven on views yet)
 From `research/best-fighter-study-2026-12-31.md`. **Every new fight uses this; old films stay as they are.**
 ```tsx
 <Rival    x={760 + shove(t, hit)} pose={hurt(hit)}  face={-0.4} />
@@ -367,15 +367,19 @@ From `research/best-fighter-study-2026-12-31.md`. **Every new fight uses this; o
 - **`move` on any pose** says how the body gets INTO it: `"punch"` (heel, hip, chest, fist, speeding up, lands 0.2 s after the key), `"hit"` (key = contact; head, chest, arms, feet), `"snap"` (a gesture that is there in 5 pictures; then HOLD it while the line is said).
   With `move` the wrist goes in a straight line, the elbow follows, and the hand bends at most 10 degrees from the forearm (35 in `hit` and `snap`). Without `move` nothing changes: soft, slow, good for sad or tired people and for getting up. `heel: [38, 0]` lifts the back heel.
 - Cut to the punch in the middle of the wind-up, hold the contact 3 pictures, let something else react (ropes, hats, the referee).
+- **More than one blow (2027-01-01, ghost; study `research/calm-fighter-study-2027-01-01.md`; not proven on views yet):** `flurry([[hit, "hook" | "over" | "kick" | "straight"], ...])` for the attacker with `face={trunk(t, blows)}`, `sway(blows)` for the calm one. Keep 0.43 s between blows, 0.52 s before a kick.
+- **Kick:** `lift` in a pose raises a foot, `move: "kick"` sends the head away first and the foot last. Move him ~130 px in on the standing leg.
+- **Throw by a caught fist:** `yanked(at)`, and move him from `at + 0.17`; then a new shot with `skid` (fast at once, half speed every 0.13 s) and `braced`.
+- **Around it:** `Smear` (blur only on what moves), `Gust` at the fist on the picture of full reach, then a HOLD, then the room's answer in its own shot: one thing first, the rest from there outwards. Example: `src/hq/calmtest.tsx`.
 - **Always look at every picture**, 0.5 s before to 1 s after: `src/hq/fighttest.tsx` shows old and new under each other.
 
-## The one-hand stop: a fight your hero wins by not moving (`fight.ts`, 2027-01-01, misterwhatif; not proven on views yet)
+## The one-hand stop: a fight your hero wins by not moving (`fight.tsx`, 2027-01-01, misterwhatif; not proven on views yet)
 From `research/one-hand-stop-study-2027-01-01.md`; example to copy: `src/hq/catchtest.tsx` (7 s). For every story in which "you" have the power; cheaper to draw than a fight, and funnier.
-1. `ready`: the attacker sinks and HOLDS 0.3-0.4 s, while your hero calmly lifts one hand (`stopHand`, other hand in the pocket).
+1. `sunk`: the attacker sinks and HOLDS 0.3-0.4 s, while your hero calmly lifts one hand (`stopHand`, other hand in the pocket).
 2. Cut while he is already running. Over the hero's arm: he starts tiny (`s` 0.17) and grows; keep his HEAD at one height (feet y = head height + 1090 x s).
 3. `slow(t, a, b)`: story time almost stops for 0.5-0.7 s just before the touch. Give its result to the attacker only. Then 3 pictures to contact, `kick`, and the `Shockwave` BEHIND him 1 picture later. His face changes ~0.12 s after the hit.
 4. Side view: the hero in exactly the same pose, the attacker runs on the spot (`windmill`); he stops, looks up, understands (0.4 s without sound); a small push.
-5. `thrown` + `sent`, the camera goes with him; `LateDebris` ~0.2-0.5 s after the crash, never on the same picture; whip back: the hero still stands there. Put the hand down last.
+5. `thrown` + `skid`, the camera goes with him; `LateDebris` ~0.2-0.5 s after the crash, never on the same picture; whip back: the hero still stands there. Put the hand down last.
 Sound: quiet for 0.3-0.7 s, dull crack at +0.03 s, deep boom at +0.1 s. In `tts/mix.py` put the hit cue 0.1 s after the picture, and no riser into it.
 Once per video, at most. Look at every picture from 0.3 s before to 0.5 s after each hit.
 

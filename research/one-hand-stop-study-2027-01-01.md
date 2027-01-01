@@ -49,7 +49,10 @@ So: **first quiet, then the hit, and the boom 0.1-0.3 s AFTER the picture.** Our
 ## Tried the same day, in our cartoon style
 `video/src/hq/catchtest.tsx` (6.9 s, comp `CatchTest`): Cole runs at Noah, Noah holds up one hand, Cole's face slowly drifts into it, his arms go round and hit nothing, he understands it, one small push, boxes jump late and one lands on his head; Noah still stands there.
 What changed for a cartoon: the stop is a JOKE (running on the spot against one hand), boxes instead of a crater, no light or blood. Looked at every picture around the three hits and repaired: hand behind his back, flying above the boxes, a box hanging in the air, arms that jumped.
-New in the kit: `slow`, `stopHand`, `ready`, `windmill`, `thrown`, `sent` (`fight.ts`), `LateDebris` (`fx.tsx`), `back` on `Hand`. Old films don't change (only additions). Not proven on views; I can't watch it run, so the user judges the movement.
+New in the kit: `slow`, `stopHand`, `sunk`, `windmill`, `thrown` (`fight.tsx`), `LateDebris` (`fx.tsx`), `back` on `Hand`. Old films don't change (only additions). Not proven on views; I can't watch it run, so the user judges the movement.
+
+## Two studies, same answer
+The same day ghost took another fight apart (`calm-fighter-study-2027-01-01.md`, 1.1M likes). Found separately in both: the strong one makes no effort, a real hold after each fast move, silence before the biggest hit, the world answers later. Only here: the slow part BEFORE the touch. Blows, kicks and dodges: use that study.
 
 ## Tests for our next videos
 | What | Number that should move |

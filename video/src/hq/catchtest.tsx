@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, Audio, Composition, registerRoot, staticFile, useCurrentFrame } from "remotion";
 import { Actor, FIT, Hand, Pose } from "./body";
 import { Cam, DAY, INK, Plane, Stage, clamp, dark, ease, lerp, lite } from "./core";
-import { ready, sent, slow, stopHand, thrown, windmill } from "./fight";
+import { skid, slow, stopHand, sunk, thrown, windmill } from "./fight";
 import { Dust, LateDebris, Shockwave, SpeedLines, kick } from "./fx";
 import { SKIN } from "./head";
 const GO = 0.85, CUT = 1.06, SLOW: [number, number] = [1.52, 2.2], HIT = 2.3, SIDE = 2.95, PUSH = 4.15, CRASH = 4.5, BACK = 5.75, END = 6.9;
@@ -12,7 +12,7 @@ const Gym: React.FC = () => <><rect x={-3200} y={-400} width={5200} height={2000
 const Box: React.FC<{ x: number; y: number; w: number; r?: number }> = ({ x, y, w, r = 0 }) => <g transform={`translate(${x} ${y}) rotate(${r})`}><rect x={-w / 2} y={-w * 0.8} width={w} height={w * 0.8} fill="#C98B4B" stroke={INK} strokeWidth={8} /><rect x={-w * 0.08} y={-w * 0.8} width={w * 0.16} height={w * 0.8} fill={lite("#C98B4B", 0.35)} /></g>;
 const Noah: React.FC<{ t: number; x?: number }> = ({ t, x = 800 }) => <Actor who="NOAH" t={t} x={x} face={-0.62} turn={-0.55} pose={[[0, "handsPockets"], [GO - 0.3, { ...stopHand(), move: "snap" }], [PUSH - 0.34, stopHand([306, -140])], [PUSH - 0.04, { ...stopHand([364, -140]), move: "snap" }], [BACK + 0.45, "handsPockets"]]} emo={[[0, "neutral"], [BACK + 0.3, "smug"]]} light={DAY} />;
 // A: he gets ready and holds it, then he is gone
-const Charge: React.FC<{ t: number }> = ({ t }) => { const go = clamp((t - GO) / 0.24) ** 2; return <Stage cam={{ x: 530, y: 960 + 20 * ease(t, 0, 1), z: 0.86 + 0.05 * ease(t, 0, GO) }}><Plane><Gym /><Dust x={90} y={1700} t={t} at={GO + 0.03} dir={-1} c="#F0D3AE" /><Noah t={t} x={960} /><Actor who="COLE" t={t} x={120 + 250 * go} face={0.6} turn={0.55} run={t > GO + 0.06 ? 1 : 0} pose={[[0, "fists"], [0.12, { ...ready, move: "snap" }], [GO, { ...ready, crouch: 20, lean: 40, hip: 20, move: "snap" }]]} emo="furious" light={DAY} /></Plane></Stage>; };
+const Charge: React.FC<{ t: number }> = ({ t }) => { const go = clamp((t - GO) / 0.24) ** 2; return <Stage cam={{ x: 530, y: 960 + 20 * ease(t, 0, 1), z: 0.86 + 0.05 * ease(t, 0, GO) }}><Plane><Gym /><Dust x={90} y={1700} t={t} at={GO + 0.03} dir={-1} c="#F0D3AE" /><Noah t={t} x={960} /><Actor who="COLE" t={t} x={120 + 250 * go} face={0.6} turn={0.55} run={t > GO + 0.06 ? 1 : 0} pose={[[0, "fists"], [0.12, { ...sunk, move: "snap" }], [GO, { ...sunk, crouch: 20, lean: 40, hip: 20, move: "snap" }]]} emo="furious" light={DAY} /></Plane></Stage>; };
 // B: over his arm. Fast, then slow while the fingers almost touch, then three pictures
 const Over: React.FC<{ t: number }> = ({ t }) => {
   const w = slow(t, ...SLOW), h = slow(HIT, ...SLOW), k = clamp((w - CUT) / (h - CUT)), s = 0.17 + 1.3 * k ** 2.4, hit = t >= HIT, sh = hit ? 9 * Math.exp(-5 * (t - HIT)) * Math.sin(t * 95) : 0, press = ease(t, HIT - 0.1, HIT), x = lerp(800, 560, k ** 2.4), cam: Cam = { x: 540 + sh, y: 1010, z: 1 + 0.05 * ease(t, ...SLOW) + 0.1 * press };
@@ -25,7 +25,7 @@ const Over: React.FC<{ t: number }> = ({ t }) => {
 const droop: Partial<Pose> = { ...windmill(PUSH - 0.42), R: { x: -130, y: 420, h: 0, s: "relaxed" }, L: { x: 170, y: 410, h: 8, s: "relaxed" }, feet: [-150, 60], move: "snap" };
 // C + D: nothing of him moves; a small push; the camera goes along, waits for the late pieces, comes back to the same pose
 const Side: React.FC<{ t: number }> = ({ t }) => {
-  const tired = t > PUSH - 0.42, pull = 48 * (ease(t, PUSH - 0.34, PUSH - 0.06)), off = sent(t, PUSH, 2000, 2.45), air = clamp((t - PUSH) / (CRASH - PUSH)), fly = t >= PUSH, go = ease(t, PUSH - 0.04, CRASH - 0.06) - ease(t, BACK, BACK + 0.26), cx = lerp(515, -1180, go), tap = fly ? 16 * Math.exp(-9 * (t - PUSH)) : 0, x = Math.max(-1230, 262 + pull - off), gone = t > CRASH, bonk = t < CRASH + 1 ? 0 : Math.exp(-7 * (t - CRASH - 1)) * Math.cos(20 * (t - CRASH - 1));
+  const tired = t > PUSH - 0.42, pull = 48 * (ease(t, PUSH - 0.34, PUSH - 0.06)), off = skid(t, PUSH, 2000, 2.45), air = clamp((t - PUSH) / (CRASH - PUSH)), fly = t >= PUSH, go = ease(t, PUSH - 0.04, CRASH - 0.06) - ease(t, BACK, BACK + 0.26), cx = lerp(515, -1180, go), tap = fly ? 16 * Math.exp(-9 * (t - PUSH)) : 0, x = Math.max(-1230, 262 + pull - off), gone = t > CRASH, bonk = t < CRASH + 1 ? 0 : Math.exp(-7 * (t - CRASH - 1)) * Math.cos(20 * (t - CRASH - 1));
   return <Stage cam={kick(t, { x: cx, y: 930, z: lerp(1.06 + 0.05 * ease(t, SIDE, PUSH), 1, go) }, [CRASH])}><Plane><Gym />
     <Box x={-1330} y={1700} w={240} /><Box x={-1090} y={1700} w={220} />{!gone && <><Box x={-1230} y={1508} w={210} r={-2} /><Box x={-1060} y={1524} w={170} r={3} /><Box x={-1180} y={1340} w={160} r={2} /></>}
     <g transform={fly ? `translate(${x} ${1690 - 330 * Math.sin(Math.PI * air) + 130 * air ** 3}) rotate(${-52 * air})` : `translate(${x} 1690)`}>{!gone && <Actor who="COLE" t={t} x={0} y={0} face={0.6} turn={0.5} run={tired ? 0 : 1.3} pose={tired ? [[0, windmill(PUSH - 0.42)], [PUSH - 0.42, droop], [PUSH, thrown]] : windmill(t)} emo={[[0, "furious"], [PUSH - 0.4, "worried"], [PUSH, "shocked"]]} look={tired ? { x: 0.8, y: -0.7 } : undefined} light={DAY} shadow={!fly} />}</g>
