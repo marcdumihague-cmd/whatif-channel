@@ -8,3 +8,7 @@ My Dad Faked His Death And I Paid For It (Part 1) 💸 I worked every night for 
 ```
 Cover: the first picture (title readable, dad laughing at the pool).
 Why: title = the user's pick from the 10 ideas, the same words as on screen; second sentence = the injustice, third = the twist. 3 hashtags as decided (`research/hashtag-count-2026-12-04.md`). No vidIQ (user rule).
+
+## YouTube Short (same file)
+Title: `My Dad Faked His Death And I Paid For It (Part 1)`
+Description: see `episodes/debt1/packaging.md`; end "Which one would you pick? Subscribe for Part 2." `#shorts #animation #crush`
