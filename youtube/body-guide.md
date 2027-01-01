@@ -42,5 +42,14 @@ Not one turn of the whole drawing around the feet. That is the stick.
 - The floor is where the lowest part is. Look: is there air between hip, shoulder or head and the floor?
 - A big object (bucket, hat, towel) lands on the head only after the head has reached its place.
 
+- **Phone at the ear of a big man:** the kit's `phoneToEar` ends a head away from his ear, because x grows with the shoulders. Use `ear` from `co/Film.tsx` (`x: -104, u: 0.68`): hand at the ear, elbow DOWN.
+- Elbow sticks out flat to the side: the hand is right above the shoulder and both halves of the arm are equally long. Make the upper arm look shorter (`u` 0.68).
+- Money, a cup, a towel: open the still and check that the FINGERS are at the object, not the elbow or the sleeve.
+- After a punch the arm goes back (`rest` in `co/Film.tsx`, 0.3 s after the hit). An arm that stays out during the next sentence looks frozen.
+
+## 4b. Found in ONE film by looking at every second (coach1, 2027-01-02)
+Square flexing arm after a punch; a shrug with the elbows inside the shirt; arm left out after each punch; both arms thrown out when a phone rings; a phone held in the air next to the head; a winner with a square arm; money growing out of an elbow; a bucket landing before the man had sunk down.
+All of these were in a film that had "passed". **Expect 5 to 10 of them in every first render, and go and find them.** None found = not looked well enough.
+
 ## 5. Look at it, body part by body part
 Open the still LARGE. Write one line per person for the BODY list of the quality check: where is each hand and why, what carries the weight. Writing it down is the check; "looks fine" is how the arm in the air got through.
