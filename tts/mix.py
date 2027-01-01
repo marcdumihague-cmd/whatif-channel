@@ -1221,6 +1221,39 @@ elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft 
         place(sfx, click(), F("date", 0.55), 0.3)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
+elif name == "mirror":  # cues mirror video/src/mr/Film.tsx; soft and low, 16:9 long film
+    I = {l["id"]: i for i, l in enumerate(L)}
+    F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
+    at_ = lambda k, n: L[I[k]]["at"][n]  # when word n is said
+    beat_, chips, step = es("heart/beat"), es("chips/stack"), es("step/concrete")
+    slap = lambda at: (place(sfx, es("punch/body"), at, 0.4), place(sfx, thump(), at, 0.3))
+    slap(at_("o1", 4)); slap(at_("o4", 3)); place(sfx, es("door/opening"), S(I["o3"]), 0.18)
+    place(sfx, es("splash/small"), at_("t2", 3), 0.3); place(sfx, es("splash/small"), S(I["t4"]) - 0.12, 0.45); place(sfx, es("plate/ceramic"), S(I["t4"]), 0.15)
+    place(sfx, thump(), S(I["h5"]) + 0.12, 0.6); place(sfx, es("plate/ceramic"), S(I["h5"]) + 0.16, 0.2)
+    place(sfx, es("coins/floor"), E(I["h6"]) - 0.5, 0.2); place(sfx, hum(E(I["h12"]) - S(I["h11"]) + 0.3), S(I["h11"]) - 0.1, 0.14)
+    for k in range(4): place(sfx, step, S(I["b1"]) + 0.05 + k * 0.33, 0.25)
+    for k, q_ in (("b2", 0.3), ("b7", 0.9)): place(sfx, es("coins/floor"), F(k, q_), 0.14)
+    for q_ in (0, 2, 3): place(sfx, chips, at_("b4", q_), 0.25)
+    place(sfx, es("coins/floor"), S(I["b8"]), 0.25); place(sfx, es("bag/drop"), at_("b8", 11), 0.25)
+    roll = lambda a, b: place(sfx, flyby(b - a + 0.3), a, 0.16)  # the ball running round
+    roll(S(I["c5"]), E(I["c5"])); roll(S(I["c6"]), E(I["c7"])); place(sfx, es("ball/bounce"), S(I["c8"]) - 0.1, 0.3); place(sfx, es("crowd/cheer"), S(I["c8"]) + 0.5, 0.12)
+    for k, q_ in (("c7", 1), ("c9", 0), ("c9", 2), ("c11", 1), ("c11", 2), ("f1", 0), ("f1", 1), ("f9", 1), ("f16", 0), ("f16", 2), ("f16", 4)): place(sfx, chips, at_(k, q_), 0.3)
+    roll(F("c11", 0.5), E(I["c11"])); place(sfx, es("ball/bounce"), E(I["c11"]), 0.3); place(sfx, es("gasp/breath"), S(I["c12"]) + 0.5, 0.15)
+    for k in range(5): place(sfx, click(), S(I["k3"]) + 0.3 + k * 0.75, 0.3); place(sfx, beat_, S(I["k3"]) + 0.6 + k * 0.75, 0.25)
+    for k in range(4): place(sfx, es("cloth/tear"), S(I["v1"]) + 0.15 + k * 0.28, 0.12)
+    for k in range(3): place(sfx, step, S(I["v2"]) + k * 0.35, 0.3); place(sfx, thump(), at_("v10", 1 + k * 2), 0.4)
+    place(sfx, es("stamp/press"), at_("v6", 15), 0.3); place(sfx, swoosh(0.5), at_("f3", 9) - 0.2, 0.2)
+    place(sfx, es("switch/industrial"), F("f6", 0.4), 0.3)
+    for k in range(3): place(sfx, beat_, S(I["f7"]) + k * 0.9, 0.35); place(sfx, click(), at_("f8", k), 0.4)
+    roll(S(I["f8"]), F("f11", 0.33)); place(sfx, es("ball/bounce"), F("f11", 0.33), 0.35); place(sfx, es("ball/bounce"), at_("f11", 14) + 0.2, 0.4)
+    place(sfx, es("crowd/cheer"), S(I["f12"]) + 0.5, 0.2); place(sfx, es("gasp/breath"), E(I["f14"]), 0.2); place(sfx, es("crowd/cheer"), at_("f16", 8), 0.2)
+    for k in range(7): place(sfx, es("step/concrete", seed=k + 1), S(I["s1"]) + 0.1 + k * 0.55, 0.2)
+    place(sfx, hum(S(I["s11"]) - S(I["s6"]) + 0.2), S(I["s6"]), 0.2); place(sfx, es("siren/pass"), S(I["s8"]), 0.1); place(sfx, hum(E(I["s9"]) - S(I["s9"])), S(I["s9"]), 0.12)
+    for k in range(3): place(sfx, beat_, S(I["s5"]) + 0.2 + k * 0.8, 0.35)
+    place(sfx, es("metal/drop"), S(I["s11"]) + 0.15, 0.3); place(sfx, smash(), S(I["s11"]) + 0.15, 0.2); place(sfx, es("water/pour"), S(I["s14"]), 0.2)
+    for k in range(3): place(sfx, click(), at_("e10", k), 0.35)
+    place(sfx, es("plate/ceramic"), E(I["e12"]) - 0.1, 0.2); place(sfx, es("splash/small"), E(I["e12"]) + 0.05, 0.35)
+    quiets = [(S(I["h11"]) - 0.2, E(I["h13"])), (S(I["k3"]), E(I["k3"])), (S(I["f7"]) - 0.1, E(I["f7"])), (F("f11", 0.33), at_("f11", 14)), (S(I["s4"]) + 0.6, E(I["s5"])), (S(I["s11"]), S(I["s12"])), (S(I["e12"]) - 0.2, E(I["e12"]))]
 elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "kidney4b", "theo1", "funeral1", "switch1", "maid1", "neck1", "debt1", "debt1yt"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
@@ -1445,6 +1478,10 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "hear1": (112, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66]]),  # Am F C G
         "party": (116, [[130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66]])}  # C Am F G; letters = F C Dm Bb: each version its own bed
 music = beat(n, *BEDS.get(name, ()))
+if name == "mirror":  # a long film on one 4-chord loop gets tiring: each part its own tempo and chords
+    Am, F_, C_, G_, Em, Dm, E_, Bb = [220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [164.81, 196.0, 246.94], [146.83, 174.61, 220.0], [164.81, 207.65, 246.94], [116.54, 146.83, 174.61]
+    for first, bpm, prog in (("t1", 116, [C_, Am, F_, G_]), ("h1", 92, [Am, F_, Dm, E_]), ("b1", 120, [Em, G_, Am, C_]), ("c1", 126, [Dm, Bb, F_, C_]), ("k1", 96, [F_, Am, Bb, C_]), ("v1", 100, [Dm, Bb, Am, E_]), ("f1", 112, [Am, Dm, F_, E_]), ("f12", 128, [C_, G_, Am, F_]), ("s1", 104, [F_, C_, G_, Am]), ("s4", 132, [Am, F_, Dm, E_]), ("s12", 100, [F_, C_, Dm, Bb]), ("e1", 116, [C_, F_, Am, G_])):
+        a = int((S(I[first]) - 0.3) * SR); music[a:] = beat(n - a, bpm, prog)
 # duck the music under speech, and drop it out for the quiet climax moments
 speech = np.zeros(n, dtype=np.float32)
 for l in L:

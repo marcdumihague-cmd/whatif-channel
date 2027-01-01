@@ -450,3 +450,11 @@ Real 3D in 12 steps, each with its cartoon version: **`youtube/film-look.md`** (
   `scripts/render-hq.sh` now copies only the film's own sound folder (it copied 700 MB per render and filled the disk); stills: `PUBLIC_DIR` for `sheet.mjs`.
 
 **A new man without a new kit (2026-12-31, mask1):** `CAST.X.bald: true` = no hair + full beard in the hair colour; `Object.assign(BUILD.X, {...})` in the film's own `cast.tsx` changes the body (belly = `ww` bigger than `cw`; muscles = `k` 1.3 + `sw` 150); `FIT.X.cut: 0.42` = muscle shirt with drawn arm muscles, `FIT.X.chain` = gold chain (both on `kind: "tee"`, `short: true`). Look again at every shot where a wider body can cover a face.
+
+**The HQ kit in 16:9 (2027-01-01, mirror):** wrap the film in `<Screen.Provider value={{ w: 1920, h: 1080 }}>` (`hq/core`); worlds stay 1080x1920, cameras are `{x:540, y:~850, z:1-1.6}`. Lessons from the first wide film:
+- A table or counter must stand HIGH (top at y ~1050-1270) or it falls out of a wide picture; then the bet on the table is visible.
+- Head tops: adult ~510, tall adult ~430, 8-year-old ~860. Visible top = y - 540/z: check it at the START and END of each camera move.
+- Put the money counter bottom right: top right it sits on tall people's faces. Captions: `FX.Captions` inside a 1080x1920 box at left 420, top -610.
+- Props held up (`h` ~175) hang upside down: wrap them in `rotate(180)`. A person inside a `<g stroke>` gets black lines: reset `stroke="none"`.
+- Import the other cast file first inside your own `cast.tsx` (mk/sets recolours people too), or its colours win.
+- Wide sets ready to use in `video/src/mr/sets.tsx`: washroom, diner, bar, casino with crowd and phones, roulette table and wheel close-up (`Wheel n at hop`), mirror, spoon and watch close-ups, night drive, cars, hydrant.
