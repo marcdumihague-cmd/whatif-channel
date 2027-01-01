@@ -1,5 +1,5 @@
 {
- "duration": 320.698,
+ "duration": 320.697,
  "lines": [
   {
    "id": "o1",
@@ -839,7 +839,7 @@
    "who": "NARRATOR",
    "text": "So you lose a little. On purpose. Nobody trusts a lucky kid.",
    "start": 132.414,
-   "end": 136.248,
+   "end": 136.247,
    "at": [
     132.41,
     132.79,
@@ -850,7 +850,7 @@
     133.95,
     134.99,
     134.99,
-    135.25,
+    135.23,
     135.47,
     135.59
    ]
@@ -860,13 +860,13 @@
    "scene": "casino",
    "who": "NARRATOR",
    "text": "Then you put 1,000 on number 29.",
-   "start": 136.488,
+   "start": 136.487,
    "end": 138.755,
    "at": [
     136.49,
     136.67,
     136.77,
-    136.93,
+    136.91,
     137.61,
     137.77,
     137.99
@@ -899,8 +899,8 @@
     140.89,
     141.48,
     142.25,
-    142.44,
-    142.53
+    142.43,
+    142.51
    ]
   },
   {
@@ -915,7 +915,7 @@
     143.95,
     144.13,
     144.53,
-    145.13,
+    145.15,
     145.27,
     145.39,
     145.49,
@@ -937,7 +937,7 @@
     147.1,
     147.2,
     147.4,
-    147.72,
+    147.74,
     147.92,
     148.3,
     148.4,
@@ -949,17 +949,18 @@
    "scene": "kiss",
    "who": "NARRATOR",
    "text": "10 seconds. 9. 8. Don't smile. Don't smile.",
+   "say": "Ten seconds! Nine. Eight. Don't smile. Don't smile.",
    "start": 149.414,
-   "end": 153.971,
+   "end": 153.66,
    "at": [
     149.41,
-    149.63,
-    150.99,
-    151.63,
-    152.23,
-    152.47,
-    153.25,
-    153.47
+    149.67,
+    150.55,
+    151.29,
+    151.95,
+    152.11,
+    152.93,
+    153.09
    ]
   },
   {
@@ -967,8 +968,9 @@
    "scene": "kiss",
    "who": "AVA",
    "text": "Why are you grinning like that?",
-   "start": 154.211,
-   "end": 155.576,
+   "pause": 0.55,
+   "start": 154.21,
+   "end": 155.575,
    "at": [
     154.21,
     154.43,
@@ -983,10 +985,10 @@
    "scene": "kiss",
    "who": "YOU",
    "text": "Like what?",
-   "start": 155.816,
-   "end": 156.524,
+   "start": 155.815,
+   "end": 156.523,
    "at": [
-    155.82,
+    155.81,
     156.0
    ]
   },
@@ -995,11 +997,11 @@
    "scene": "kiss",
    "who": "AVA",
    "text": "Never mind. I should get back.",
-   "start": 156.764,
-   "end": 158.988,
+   "start": 156.763,
+   "end": 158.987,
    "at": [
     156.76,
-    157.3,
+    157.32,
     157.92,
     158.06,
     158.24,
@@ -1011,7 +1013,7 @@
    "scene": "kiss",
    "who": "NARRATOR",
    "text": "Lesson 1. You idiot.",
-   "start": 159.228,
+   "start": 159.227,
    "end": 161.409,
    "at": [
     159.23,
@@ -1043,14 +1045,14 @@
    "text": "Your father always looked in the mirrors too.",
    "hit": true,
    "start": 164.247,
-   "end": 167.345,
+   "end": 167.344,
    "at": [
     164.25,
     164.71,
     165.07,
     165.43,
     165.75,
-    165.93,
+    165.95,
     166.01,
     166.29
    ]
@@ -1060,14 +1062,14 @@
    "scene": "caught",
    "who": "YOU",
    "text": "What did you just say?",
-   "start": 167.585,
+   "start": 167.584,
    "end": 168.71,
    "at": [
-    167.59,
-    167.89,
-    168.03,
-    168.15,
-    168.33
+    167.58,
+    167.88,
+    168.02,
+    168.14,
+    168.32
    ]
   },
   {
@@ -1076,7 +1078,7 @@
    "who": "SILAS",
    "text": "Search him.",
    "start": 168.95,
-   "end": 169.829,
+   "end": 169.828,
    "at": [
     168.95,
     169.33
@@ -1087,12 +1089,12 @@
    "scene": "caught",
    "who": "SILAS",
    "text": "A spoon? How sweet.",
-   "start": 170.069,
-   "end": 172.155,
+   "start": 170.068,
+   "end": 172.154,
    "at": [
     170.07,
     170.33,
-    171.42,
+    171.41,
     171.47
    ]
   },
@@ -1101,31 +1103,31 @@
    "scene": "caught",
    "who": "YOU",
    "text": "In 2004, 3 people beat the roulette at the Ritz in London. 1.3 million pounds. And the police let them keep it!",
-   "start": 172.395,
-   "end": 179.514,
+   "start": 172.394,
+   "end": 179.513,
    "at": [
-    172.4,
-    172.74,
-    173.84,
-    174.06,
-    174.42,
-    174.66,
-    174.8,
-    175.06,
-    175.22,
+    172.39,
+    172.73,
+    173.83,
+    174.05,
+    174.41,
+    174.65,
+    174.79,
+    175.05,
+    175.21,
     175.31,
     175.67,
-    175.74,
-    176.52,
-    177.14,
-    177.36,
+    175.73,
+    176.51,
+    177.13,
+    177.37,
     178.21,
-    178.26,
-    178.36,
+    178.25,
+    178.35,
     178.59,
-    178.88,
-    179.02,
-    179.22
+    178.89,
+    179.01,
+    179.21
    ]
   },
   {
@@ -1133,8 +1135,8 @@
    "scene": "caught",
    "who": "SILAS",
    "text": "This isn't London.",
-   "start": 179.754,
-   "end": 180.918,
+   "start": 179.753,
+   "end": 180.917,
    "at": [
     179.75,
     179.97,
@@ -1146,11 +1148,11 @@
    "scene": "caught",
    "who": "SILAS",
    "text": "8 minutes to midnight. You're 160,000 short. So, 1 last spin. Everything you have, against your house.",
-   "start": 181.158,
-   "end": 188.972,
+   "start": 181.157,
+   "end": 188.971,
    "at": [
     181.16,
-    181.46,
+    181.44,
     181.76,
     182.02,
     183.0,
@@ -1160,7 +1162,7 @@
     185.57,
     185.68,
     185.96,
-    186.96,
+    186.94,
     187.22,
     187.54,
     187.8,
@@ -1173,8 +1175,8 @@
    "scene": "caught",
    "who": "AVA",
    "text": "Don't do it. Nobody ever wins the big one here.",
-   "start": 189.212,
-   "end": 192.013,
+   "start": 189.211,
+   "end": 192.012,
    "at": [
     189.21,
     189.49,
@@ -1193,13 +1195,13 @@
    "scene": "caught",
    "who": "NARRATOR",
    "text": "No mirrors. No phone. No spoon. For the first time today, you're blind.",
-   "start": 192.253,
-   "end": 196.817,
+   "start": 192.252,
+   "end": 196.816,
    "at": [
     192.25,
-    192.55,
-    193.31,
-    193.43,
+    192.53,
+    193.33,
+    193.41,
     194.11,
     194.25,
     195.13,
@@ -1216,20 +1218,20 @@
    "scene": "caught",
    "who": "NARRATOR",
    "text": "But if you say no, Poppy has no home in 8 minutes.",
-   "start": 197.057,
-   "end": 199.755,
+   "start": 197.056,
+   "end": 199.754,
    "at": [
     197.06,
     197.22,
     197.3,
     197.4,
     197.52,
-    198.22,
+    198.2,
     198.34,
     198.52,
     198.72,
-    198.96,
-    199.17,
+    198.98,
+    199.18,
     199.28
    ]
   },
@@ -1238,12 +1240,12 @@
    "scene": "spin",
    "who": "YOU",
    "text": "40,000. On 17.",
-   "start": 200.455,
-   "end": 202.587,
+   "start": 200.454,
+   "end": 202.586,
    "at": [
-    200.46,
+    200.45,
     201.79,
-    201.86
+    201.85
    ]
   },
   {
@@ -1252,8 +1254,8 @@
    "who": "SILAS",
    "text": "Tick tock, kid.",
    "hit": true,
-   "start": 202.827,
-   "end": 204.044,
+   "start": 202.826,
+   "end": 204.043,
    "at": [
     202.83,
     203.19,
@@ -1265,8 +1267,8 @@
    "scene": "spin",
    "who": "NARRATOR",
    "text": "And there it is. On his own arm. Dad's watch, shining like a mirror.",
-   "start": 204.284,
-   "end": 208.646,
+   "start": 204.283,
+   "end": 208.645,
    "at": [
     204.28,
     204.56,
@@ -1279,9 +1281,9 @@
     206.86,
     207.0,
     207.5,
-    207.78,
+    207.76,
     208.06,
-    208.14
+    208.16
    ]
   },
   {
@@ -1289,17 +1291,17 @@
    "scene": "spin",
    "who": "NARRATOR",
    "text": "In the watch, the ball lands on 17.",
-   "start": 208.886,
-   "end": 211.617,
+   "start": 208.885,
+   "end": 211.616,
    "at": [
-    208.89,
-    209.31,
+    208.88,
+    209.3,
     209.41,
     210.16,
-    210.23,
-    210.43,
-    210.71,
-    210.93
+    210.22,
+    210.42,
+    210.7,
+    210.92
    ]
   },
   {
@@ -1308,8 +1310,8 @@
    "who": "NARRATOR",
    "text": "And then it jumps. All by itself. Into number 5.",
    "hit": true,
-   "start": 211.857,
-   "end": 215.574,
+   "start": 211.856,
+   "end": 215.573,
    "at": [
     211.86,
     212.14,
@@ -1318,7 +1320,7 @@
     213.2,
     213.36,
     213.52,
-    214.48,
+    214.46,
     214.6,
     214.8
    ]
@@ -1328,12 +1330,12 @@
    "scene": "spin",
    "who": "NARRATOR",
    "text": "So that's how Dad lost his house. That's how everyone did.",
-   "start": 215.814,
-   "end": 218.857,
+   "start": 215.813,
+   "end": 218.856,
    "at": [
     215.81,
     216.19,
-    216.47,
+    216.45,
     216.55,
     216.77,
     216.99,
@@ -1341,7 +1343,7 @@
     217.97,
     218.07,
     218.15,
-    218.35
+    218.37
    ]
   },
   {
@@ -1349,17 +1351,17 @@
    "scene": "spin",
    "who": "NARRATOR",
    "text": "You don't smile. You don't even blink. You wait.",
-   "start": 219.097,
-   "end": 222.341,
+   "start": 219.096,
+   "end": 222.34,
    "at": [
     219.1,
     219.48,
     219.72,
     220.58,
     220.58,
-    220.78,
+    220.76,
     220.92,
-    221.84,
+    221.82,
     221.84
    ]
   },
@@ -1368,12 +1370,12 @@
    "scene": "spin",
    "who": "NARRATOR",
    "text": "3. 2. 1.",
-   "start": 222.581,
-   "end": 224.337,
+   "start": 222.58,
+   "end": 224.336,
    "at": [
     222.58,
     223.14,
-    223.74
+    223.85
    ]
   },
   {
@@ -1381,8 +1383,8 @@
    "scene": "spin",
    "who": "YOU",
    "text": "Actually, put it on 5.",
-   "start": 224.577,
-   "end": 226.091,
+   "start": 224.576,
+   "end": 226.09,
    "at": [
     224.58,
     225.1,
@@ -1396,7 +1398,7 @@
    "scene": "spin",
    "who": "AVA",
    "text": "No more bets!",
-   "start": 226.331,
+   "start": 226.33,
    "end": 227.418,
    "at": [
     226.33,
@@ -1410,7 +1412,7 @@
    "who": "NARRATOR",
    "text": "The ball lands on 17. And then, in front of 200 people, it climbs out.",
    "start": 227.658,
-   "end": 232.616,
+   "end": 232.615,
    "at": [
     227.66,
     227.82,
@@ -1424,9 +1426,9 @@
     230.46,
     230.6,
     230.82,
-    231.74,
+    231.72,
     231.82,
-    232.04
+    232.02
    ]
   },
   {
@@ -1435,11 +1437,11 @@
    "who": "AVA",
    "text": "5! Red!",
    "hit": true,
-   "start": 232.856,
-   "end": 234.314,
+   "start": 232.855,
+   "end": 234.313,
    "at": [
-    232.86,
-    233.9
+    232.85,
+    233.89
    ]
   },
   {
@@ -1448,8 +1450,8 @@
    "who": "SILAS",
    "text": "No! That's impossible! I set the magnet for 17!",
    "hit": true,
-   "start": 234.554,
-   "end": 238.444,
+   "start": 234.553,
+   "end": 238.443,
    "at": [
     234.55,
     235.25,
@@ -1458,7 +1460,7 @@
     236.65,
     236.81,
     236.97,
-    237.25,
+    237.23,
     237.55
    ]
   },
@@ -1467,8 +1469,8 @@
    "scene": "spin",
    "who": "AVA",
    "text": "What magnet?",
-   "start": 238.684,
-   "end": 239.555,
+   "start": 238.683,
+   "end": 239.554,
    "at": [
     238.68,
     238.88
@@ -1479,11 +1481,11 @@
    "scene": "spin",
    "who": "NARRATOR",
    "text": "200 people. 200 phones. All filming.",
-   "start": 239.795,
-   "end": 243.062,
+   "start": 239.794,
+   "end": 243.061,
    "at": [
     239.79,
-    240.21,
+    240.23,
     241.18,
     241.31,
     242.47,
@@ -1495,7 +1497,7 @@
    "scene": "spin",
    "who": "NARRATOR",
    "text": "And 40,000 dollars at 35 to 1 is 1.4 million.",
-   "start": 243.302,
+   "start": 243.301,
    "end": 247.148,
    "at": [
     243.3,
@@ -1516,7 +1518,7 @@
    "who": "YOU",
    "text": "I'll take my house. And my dad's watch.",
    "start": 247.388,
-   "end": 249.575,
+   "end": 249.574,
    "at": [
     247.39,
     247.73,
@@ -1525,7 +1527,7 @@
     248.61,
     248.65,
     248.75,
-    249.07
+    249.03
    ]
   },
   {
@@ -1533,22 +1535,22 @@
    "scene": "street",
    "who": "NARRATOR",
    "text": "You walk home at sunrise. A millionaire, with Dad's watch on your arm.",
-   "start": 250.275,
-   "end": 254.558,
+   "start": 250.274,
+   "end": 254.557,
    "at": [
-    250.28,
-    250.68,
-    250.88,
-    251.12,
+    250.27,
+    250.67,
+    250.87,
+    251.11,
     251.25,
     252.19,
-    252.28,
-    253.16,
+    252.27,
+    253.2,
     253.25,
-    253.66,
+    253.65,
     253.81,
     254.03,
-    254.14
+    254.13
    ]
   },
   {
@@ -1556,8 +1558,8 @@
    "scene": "street",
    "who": "POPPY",
    "text": "Did we win?",
-   "start": 254.798,
-   "end": 255.602,
+   "start": 254.797,
+   "end": 255.601,
    "at": [
     254.8,
     254.96,
@@ -1569,8 +1571,8 @@
    "scene": "street",
    "who": "YOU",
    "text": "We won!",
-   "start": 255.842,
-   "end": 256.71,
+   "start": 255.841,
+   "end": 256.709,
    "at": [
     255.84,
     256.16
@@ -1582,8 +1584,8 @@
    "who": "NARRATOR",
    "text": "Then you look at the watch. And you're not in it.",
    "hit": true,
-   "start": 256.95,
-   "end": 259.157,
+   "start": 256.949,
+   "end": 259.156,
    "at": [
     256.95,
     257.13,
@@ -1603,8 +1605,8 @@
    "scene": "street",
    "who": "NARRATOR",
    "text": "The street is there. The house is there. But in 10 seconds, there is no you.",
-   "start": 259.397,
-   "end": 263.334,
+   "start": 259.396,
+   "end": 263.333,
    "at": [
     259.4,
     259.54,
@@ -1614,7 +1616,7 @@
     260.64,
     260.84,
     261.02,
-    261.62,
+    261.6,
     261.7,
     261.8,
     262.0,
@@ -1629,8 +1631,8 @@
    "scene": "street",
    "who": "NARRATOR",
    "text": "9. 8. 7.",
-   "start": 263.574,
-   "end": 265.496,
+   "start": 263.573,
+   "end": 265.495,
    "at": [
     263.57,
     264.38,
@@ -1642,13 +1644,13 @@
    "scene": "street",
    "who": "SILAS",
    "text": "Get out of my way!",
-   "start": 265.736,
-   "end": 267.108,
+   "start": 265.735,
+   "end": 267.107,
    "at": [
     265.74,
     265.94,
     266.1,
-    266.2,
+    266.22,
     266.36
    ]
   },
@@ -1658,8 +1660,8 @@
    "who": "NARRATOR",
    "text": "It's Silas, running from the police. And Poppy is in the middle of the road.",
    "hit": true,
-   "start": 267.348,
-   "end": 271.371,
+   "start": 267.347,
+   "end": 271.37,
    "at": [
     267.35,
     267.69,
@@ -1683,8 +1685,8 @@
    "scene": "street",
    "who": "NARRATOR",
    "text": "And now you understand Dad's last words. He saw an empty mirror too. And he turned the wheel anyway. To save you.",
-   "start": 271.611,
-   "end": 277.885,
+   "start": 271.61,
+   "end": 277.884,
    "at": [
     271.61,
     271.87,
@@ -1693,16 +1695,16 @@
     272.51,
     273.03,
     273.19,
-    274.21,
+    274.19,
     274.21,
     274.43,
     274.61,
-    274.89,
-    275.19,
+    274.87,
+    275.17,
     276.09,
     276.13,
     276.21,
-    276.37,
+    276.35,
     276.51,
     276.65,
     277.31,
@@ -1716,8 +1718,8 @@
    "who": "YOU",
    "text": "Poppy!",
    "hit": true,
-   "start": 278.125,
-   "end": 278.688,
+   "start": 278.124,
+   "end": 278.687,
    "at": [
     278.12
    ]
@@ -1727,11 +1729,11 @@
    "scene": "street",
    "who": "NARRATOR",
    "text": "3. 2. 1.",
-   "start": 278.928,
-   "end": 280.684,
+   "start": 278.927,
+   "end": 280.683,
    "at": [
     278.93,
-    279.49,
+    279.47,
     280.2
    ]
   },
@@ -1740,8 +1742,8 @@
    "scene": "street",
    "who": "POPPY",
    "text": "You're squishing me.",
-   "start": 280.924,
-   "end": 282.573,
+   "start": 280.923,
+   "end": 282.572,
    "at": [
     280.92,
     281.42,
@@ -1753,16 +1755,16 @@
    "scene": "street",
    "who": "NARRATOR",
    "text": "You weren't gone. You just weren't standing there anymore.",
-   "start": 282.813,
-   "end": 285.947,
+   "start": 282.812,
+   "end": 285.946,
    "at": [
     282.81,
     283.23,
     283.51,
-    284.37,
+    284.35,
     284.39,
     284.59,
-    284.89,
+    284.87,
     285.15,
     285.41
    ]
@@ -1772,8 +1774,8 @@
    "scene": "street",
    "who": "SILAS",
    "text": "My car! My casino! I lost everything!",
-   "start": 286.187,
-   "end": 289.92,
+   "start": 286.186,
+   "end": 289.919,
    "at": [
     286.19,
     286.49,
@@ -1789,8 +1791,8 @@
    "scene": "street",
    "who": "POPPY",
    "text": "Here. It's a free drink.",
-   "start": 290.16,
-   "end": 292.296,
+   "start": 290.159,
+   "end": 292.295,
    "at": [
     290.16,
     291.25,
@@ -1804,20 +1806,20 @@
    "scene": "end",
    "who": "NARRATOR",
    "text": "That night, it's your table, your house, and 1 extra guest.",
-   "start": 292.996,
-   "end": 296.451,
+   "start": 292.995,
+   "end": 296.45,
    "at": [
     293.0,
-    293.2,
-    293.74,
+    293.19,
+    293.75,
     293.92,
     294.0,
     294.6,
     294.72,
     295.39,
     295.57,
-    295.64,
-    295.84
+    295.63,
+    295.88
    ]
   },
   {
@@ -1825,8 +1827,8 @@
    "scene": "end",
    "who": "NARRATOR",
    "text": "Then Poppy moves her milk.",
-   "start": 296.691,
-   "end": 298.063,
+   "start": 296.69,
+   "end": 298.062,
    "at": [
     296.69,
     296.91,
@@ -1840,8 +1842,8 @@
    "scene": "end",
    "who": "YOU",
    "text": "Poppy. Why did you move your milk?",
-   "start": 298.303,
-   "end": 300.301,
+   "start": 298.302,
+   "end": 300.3,
    "at": [
     298.3,
     299.16,
@@ -1857,8 +1859,8 @@
    "scene": "end",
    "who": "POPPY",
    "text": "Because you're about to spill it.",
-   "start": 300.541,
-   "end": 301.903,
+   "start": 300.54,
+   "end": 301.902,
    "at": [
     300.54,
     300.8,
@@ -1874,8 +1876,8 @@
    "who": "YOU",
    "text": "You can see it too?",
    "hit": true,
-   "start": 302.143,
-   "end": 303.16,
+   "start": 302.142,
+   "end": 303.159,
    "at": [
     302.14,
     302.42,
@@ -1889,8 +1891,8 @@
    "scene": "end",
    "who": "POPPY",
    "text": "Can't everybody?",
-   "start": 303.4,
-   "end": 304.536,
+   "start": 303.399,
+   "end": 304.535,
    "at": [
     303.4,
     303.82
@@ -1901,19 +1903,19 @@
    "scene": "end",
    "who": "NARRATOR",
    "text": "Then she looks in her spoon, and makes a face.",
-   "start": 304.776,
-   "end": 307.218,
+   "start": 304.775,
+   "end": 307.217,
    "at": [
-    304.78,
+    304.77,
     305.0,
-    305.16,
-    305.3,
-    305.46,
-    305.54,
-    306.3,
-    306.34,
+    305.15,
+    305.29,
+    305.45,
+    305.53,
+    306.31,
+    306.35,
     306.5,
-    306.68
+    306.65
    ]
   },
   {
@@ -1921,12 +1923,12 @@
    "scene": "end",
    "who": "POPPY",
    "text": "Ew. Ava, don't!",
-   "start": 307.458,
-   "end": 309.292,
+   "start": 307.457,
+   "end": 309.291,
    "at": [
     307.46,
-    308.03,
-    308.8
+    308.12,
+    308.86
    ]
   },
   {
@@ -1934,12 +1936,12 @@
    "scene": "end",
    "who": "YOU",
    "text": "What? What do you see?",
-   "start": 309.532,
-   "end": 311.223,
+   "start": 309.531,
+   "end": 311.222,
    "at": [
     309.53,
     310.5,
-    310.57,
+    310.55,
     310.69,
     310.75
    ]
@@ -1949,7 +1951,7 @@
    "scene": "end",
    "who": "POPPY",
    "text": "3. 2. 1.",
-   "start": 311.463,
+   "start": 311.462,
    "end": 313.143,
    "at": [
     311.46,
@@ -1963,12 +1965,12 @@
    "who": "POPPY",
    "text": "I told you. Ew.",
    "start": 313.383,
-   "end": 315.228,
+   "end": 315.227,
    "at": [
     313.38,
     313.76,
     313.98,
-    314.71
+    314.6
    ]
   },
   {
@@ -1976,17 +1978,17 @@
    "scene": "end",
    "who": "NARRATOR",
    "text": "If your reflection was 10 seconds ahead of you, what would you do first?",
-   "start": 315.468,
-   "end": 319.498,
+   "start": 315.467,
+   "end": 319.497,
    "at": [
     315.47,
     315.93,
     316.07,
     316.41,
-    316.71,
+    316.73,
     316.95,
-    317.27,
-    317.63,
+    317.33,
+    317.65,
     317.73,
     318.44,
     318.51,
