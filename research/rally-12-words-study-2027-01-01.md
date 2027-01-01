@@ -38,3 +38,19 @@ Two videos, different accounts and days: a hint, not proof. **Saves are 78 per 1
 
 ## Tried the same day
 Our own 16 s film in real 3D, all 12 steps, own scene (`video/film3d/`). The steps and the swipe work. Not as rich as theirs: fewer things in the street, no snow depth, no people.
+
+## A third one of this format: the rocket in 8 words (sent by the user the same day)
+33.8 s recording, the last words are cut off. **1,171 likes, 437 comments, 80 reposts, 618 shares, 1,734 saves**; views and age not visible. Loudness -14.1 LUFS, LRA 1.7. Looked at every 2 s, 16 key pictures large; no try-out (user: credits are low).
+0-1.5 finished launch | ~1.8 toy version | 2.6 "don't type make it epic" | 8 words from 6 s, ~3 s each | 19.4 "the flame is still a cone", 24 "the smoke is still cotton balls" | ~30 the toy for half a second, "same rocket" | comment for the prompts.
+| | 12 words, 12-30 | rocket | snow rally |
+|---|---|---|---|
+| likes | 3,824 | 1,171 | 420,000 |
+| doubt said out loud | no | yes, twice | yes, twice |
+| back to ugly near the end | no | yes | yes |
+| **something is being won** | no | **no: the rocket hangs in the same place for 30 s** | yes, place 4 to 1 |
+| saves per 100 likes | ? | 148 | 78 |
+| comments per 100 likes | ? | **37** (one word asked, on screen ALL the time) | 2 |
+
+- **This corrects the lesson above:** doubt and the fall back are not enough, the rocket has both. What only the big one has is the race. Still a hint: 3 reels, other accounts, age unknown.
+- A small line with what to comment that never leaves the screen goes with many comments, but they get something for it. We don't promise anything.
+- New picture ideas are in `youtube/film-look.md`, "Fire, smoke and falling things".

@@ -32,6 +32,15 @@ For each: what is wrong before, what to do, how it is made in our 3D (`video/fil
 **The order matters:** surface (1-3), contact and light (4-6), what light does to things (7-8), air (9-10), camera (11-12). A grade over a picture without shadows only makes an ugly picture yellow.
 **If a picture looks cheap, don't say "nicer". Go down this list and name the ONE row that is missing.**
 
+## Fire, smoke and falling things (rocket reel, 2027-01-01; not tried)
+| Thing | Looks cheap | Do this | Cartoon version |
+|---|---|---|---|
+| fire | one orange cone | almost white at the source, then yellow, orange, and it LIGHTS everything near it | white core, two colours round it, and a warm edge on the people who stand by it |
+| smoke | white balls in a column | rolls outwards over the ground, warm and bright near the fire, blue-grey and dark further away | big soft shapes in 3 tones, the light side towards the fire |
+| falling things | one or two blocks | many sizes, and every ~2 s one big dark piece falls past CLOSE to the camera, blurred: depth for almost nothing | one dark blurred shape across the foreground (a chair, a brick, confetti) |
+| shaking off | nothing on it moves | ice or dust comes loose from the thing itself when it starts | dust or snow falls off a door, car or statue on its first move |
+| air | far mountains as sharp as near ones | far = paler and closer to the sky colour | 2-3 layers, each paler |
+
 ## Light and dark, with numbers (average brightness 0-255)
 Plain 189 -> contact shadows 165 -> evening 114 -> light in the air 72 (darkest) -> end 131-166. **It gets dark just before the end, so the end looks bright.** Colours at the end: light parts cream `#EBDCD5`, dark parts blue `#28354C`, the thing itself orange.
 
