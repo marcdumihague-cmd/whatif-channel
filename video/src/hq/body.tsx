@@ -136,7 +136,7 @@ export const POSES = {
   leanPush: mk({ lean: 23, hip: -26, crouch: 26, sh: 8, head: -14, hx: 6, feet: [-190, 70], R: { x: 238, y: 214, h: 66, s: "grip", z: 1 }, L: { x: 292, y: 196, h: 66, s: "grip", z: -1, fl: true } }),
   typing: mk({ lean: 4, sh: 4, head: 6, hx: 8, R: { x: -66, y: 316, h: 22, s: "type", u: 0.88, f: 0.84 }, L: { x: 66, y: 316, h: -22, s: "type", u: 0.88, f: 0.84 } }),
   pressKey: mk({ lean: 7, sh: 8, head: 8, hx: 12, tilt: 4, R: { x: -8, y: 318, h: 16, s: "point", f: 0.92 }, L: { x: 104, y: 330, h: -20, s: "flat", f: 0.9 } }),
-  shrug: mk({ sh: 30, head: 9, hip: 4, R: { x: -262, y: 262, h: -70, s: "open", u: 0.9, f: 0.95 }, L: { x: 284, y: 212, h: 78, s: "open", u: 0.9, f: 0.95 } }),
+  shrug: mk({ sh: 30, head: 9, hip: 4, R: { x: -236, y: 150, h: -128, s: "open", u: 0.95, f: 0.95 }, L: { x: 252, y: 176, h: 118, s: "open", u: 0.95, f: 0.95 } }),
   thumbToSelf: mk({ lean: -4, sh: 6, hip: 16, tilt: 3, head: -5, R: { x: -84, y: 236, h: 78, s: "thumb", u: 0.95, f: 0.98 } }),
   holdHand: mk({ hip: 14, lean: 2, L: { x: 250, y: 404, h: 22, s: "grip" } }),
   bed: mk({ lean: -10, sh: -4, hip: 0, head: 8, hx: 6, R: { x: -142, y: 366, h: 34, s: "flat", u: 0.88, f: 0.84 }, L: { x: 134, y: 362, h: -40, s: "flat", u: 0.88, f: 0.84 } }),

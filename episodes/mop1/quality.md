@@ -239,7 +239,7 @@ Z05 | yes | S27 (hidden "both" through "first"), P27 and P28 came from this film
 Z04 | yes | Ghost looked at every half second on 2026-12-30 (previous version): story and option B good; Mom too young, splashes too big, open mouth at 18 s. All three changed.
 Z06★ | fixed | Looked again until nothing better came up (3 rounds). Made: 13.4 s silence before "Yeah. She's my mom."; 16 s Cole's laugh dies while the whole cafeteria films HIM; 18 s Mom's face when you kneel next to her; 20 s Nora smiles at them; 37.5 s the clip plays on a phone in Nora's hand with the cafeteria behind it, no black; 41.5 s Cole understands what is on it; 43 s option B shows him in Mom's uniform and gloves; real sounds. Not made: Mom in the last picture too (four people under two cards: nobody would be readable). Last look at the newest file: nothing left that makes it better.
 
-LOOKED AT [90792921f4dab8382dd8e47c1bac7ef2]
+LOOKED AT [0e852e80c4a2caa06119942bef67628a]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | Pick it up, |  | 
 LOOK 1.0 | up, maid. With your hands! |  | 
@@ -301,4 +301,36 @@ LOOK 46.0 | it, if Cole scrubs these |  |
 LOOK 46.5 | if Cole scrubs these floors |  | 
 LOOK 47.0 | these floors all year? |  | 
 LOOK 47.5 | floors all year? |  | 
-VERDICT: NOT YET 2027-01-01 23:32 UTC, 13 open
+<!-- BODY time | head | arms and hands: where, and WHY there | back, legs, what carries the weight | ok or WRONG ...; no person in it: write that in all three -->
+BODY 0.0 |  |  |  | 
+BODY 2.0 |  |  |  | 
+BODY 4.0 |  |  |  | 
+BODY 6.0 |  |  |  | 
+BODY 8.0 |  |  |  | 
+BODY 10.0 |  |  |  | 
+BODY 12.0 |  |  |  | 
+BODY 14.0 |  |  |  | 
+BODY 16.0 |  |  |  | 
+BODY 18.0 |  |  |  | 
+BODY 20.0 |  |  |  | 
+BODY 22.0 |  |  |  | 
+BODY 24.0 |  |  |  | 
+BODY 26.0 |  |  |  | 
+BODY 28.0 |  |  |  | 
+BODY 30.0 |  |  |  | 
+BODY 32.0 |  |  |  | 
+BODY 34.0 |  |  |  | 
+BODY 36.0 |  |  |  | 
+BODY 37.0 |  |  |  | 
+BODY 38.0 |  |  |  | 
+BODY 39.0 |  |  |  | 
+BODY 40.0 |  |  |  | 
+BODY 41.0 |  |  |  | 
+BODY 42.0 |  |  |  | 
+BODY 43.0 |  |  |  | 
+BODY 44.0 |  |  |  | 
+BODY 45.0 |  |  |  | 
+BODY 46.0 |  |  |  | 
+BODY 47.0 |  |  |  | 
+BODY 47.5 |  |  |  | 
+VERDICT: NOT YET 2027-01-01 23:57 UTC, 21 open

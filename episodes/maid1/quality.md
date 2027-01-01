@@ -253,7 +253,7 @@ F10★ | yes | All 7 big pages of the final file looked at after the re-render; 
 G11★ | 8 | Weakest: 34 s, card B is still turning while the narrator already explains A. She watches him lose his car and stays silent: I would want to see him find out
 Z07★ | fixed | "TYLER PAYS 0 what": fixed, YOU PAY FOR. "The truck isn't even attached": fixed, hook on the nose. "Lights out but the crowd glows": fixed. About the ending: "why doesn't she just say it": that is A. "Slow revenge but she already took it all": party, lights and car are day one, the card is still on in the app (26-27 s). About a body: "why does the maid have perfect hair": not a fault, honey hair shows they are family
 
-LOOKED AT [a3ddb684385efede5b9d5774050a4002]
+LOOKED AT [e215f9b283005c3fc5b06cbaa446614a]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | Ignore her! She's |  | 
 LOOK 1.0 | Ignore her! She's just |  | 
@@ -306,4 +306,31 @@ LOOK 37.0 | option B: take one thing |  |
 LOOK 37.5 | thing a day, until he |  | 
 LOOK 38.0 | day, until he says sorry? |  | 
 LOOK 38.5 | he says sorry? |  | 
-VERDICT: NOT YET 2027-01-01 23:35 UTC, 4 open
+<!-- BODY time | head | arms and hands: where, and WHY there | back, legs, what carries the weight | ok or WRONG ...; no person in it: write that in all three -->
+BODY 0.0 |  |  |  | 
+BODY 2.0 |  |  |  | 
+BODY 4.0 |  |  |  | 
+BODY 6.0 |  |  |  | 
+BODY 8.0 |  |  |  | 
+BODY 10.0 |  |  |  | 
+BODY 12.0 |  |  |  | 
+BODY 14.0 |  |  |  | 
+BODY 16.0 |  |  |  | 
+BODY 18.0 |  |  |  | 
+BODY 20.0 |  |  |  | 
+BODY 22.0 |  |  |  | 
+BODY 24.0 |  |  |  | 
+BODY 26.0 |  |  |  | 
+BODY 27.5 |  |  |  | 
+BODY 28.5 |  |  |  | 
+BODY 29.5 |  |  |  | 
+BODY 30.5 |  |  |  | 
+BODY 31.5 |  |  |  | 
+BODY 32.5 |  |  |  | 
+BODY 33.5 |  |  |  | 
+BODY 34.5 |  |  |  | 
+BODY 35.5 |  |  |  | 
+BODY 36.5 |  |  |  | 
+BODY 37.5 |  |  |  | 
+BODY 38.5 |  |  |  | 
+VERDICT: NOT YET 2027-01-01 23:57 UTC, 10 open
