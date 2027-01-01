@@ -1222,7 +1222,7 @@ elif name in ("twinkd", "songkd"):  # cues mirror video/src/gk/<film>.tsx; soft 
         place(sfx, click(), F("date", 0.55), 0.3)
     for k in range(6): place(sfx, beat_, S(I["vote"]) + k * 0.7, 0.3)
     quiets = [(S(I["vote"]) - 0.2, E(I["vote"]) + 0.3)]
-elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "kidney4b", "theo1", "funeral1", "switch1", "maid1", "neck1", "debt1"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
+elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidney3b", "kidney4", "kidney4b", "theo1", "funeral1", "switch1", "maid1", "neck1", "debt1", "debt1yt"):  # cues mirror video/src/gk/{Will,Jail,Blind}.tsx and kd/Film{3,4}.tsx; soft and low
     I = {l["id"]: i for i, l in enumerate(L)}
     F = lambda k, f: S(I[k]) + (E(I[k]) - S(I[k])) * f
     beat_ = es("heart/beat")
@@ -1315,7 +1315,7 @@ elif name in ("will1", "jail1", "jail2", "blind1", "kidney3", "kidney3a", "kidne
         for k in range(3): place(sfx, beat_, S(I["eyes"]) - 0.1 + k * 0.6, 0.38)
         place(sfx, es("paper/ball"), at_("never", 2), 0.12)
         quiets += [(at_("last", 4), S(I["hand"])), (E(I["count"]) + 0.3, S(I["never"]))]  # her eyes close; "just like your mother"
-    elif name == "debt1":
+    elif name in ("debt1", "debt1yt"):
         at_ = lambda k, n: L[I[k]]["at"][n]
         place(sfx, es("splash/small"), E(I["idiot"]) - 0.1, 0.12)
         place(sfx, es("rain/umbrella"), S(I["buried"]) - 0.1, 0.12); place(sfx, es("thunder/distant"), S(I["buried"]), 0.18)
@@ -1418,6 +1418,7 @@ BEDS = {"hearthq": (104, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [146
         "switch1": (122, [[196.0, 246.94, 293.66], [146.83, 185.0, 220.0], [164.81, 196.0, 246.94], [130.81, 164.81, 196.0]]),  # G D Em C
         "maid1": (116, [[130.81, 164.81, 196.0], [196.0, 246.94, 293.66], [220.0, 261.63, 329.63], [174.61, 220.0, 261.63]]),  # C G Am F
         "neck1": (100, [[164.81, 196.0, 246.94], [130.81, 164.81, 196.0], [220.0, 261.63, 329.63], [123.47, 155.56, 185.0]]),  # Em C Am B
+        "debt1yt": (120, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [164.81, 207.65, 246.94]]),
         "debt1": (120, [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [164.81, 207.65, 246.94]]),  # Am F C E
         "kidney4b": (116, [[174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [146.83, 174.61, 220.0], [116.54, 146.83, 174.61]]),  # F C Dm Bb: it ends well
         "kidney4": (112, [[146.83, 174.61, 220.0], [116.54, 146.83, 174.61], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0]]),  # Dm Bb F C

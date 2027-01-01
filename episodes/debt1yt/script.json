@@ -1,0 +1,97 @@
+{
+ "title": "My Dad Faked His Death And I Paid For It (Part 1)",
+ "series": "debt",
+ "part": 1,
+ "pace": {
+  "gap": 0.2,
+  "scene_gap": 0.32,
+  "max_pause": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "DAD": "older",
+  "MAN": "man",
+  "BOY": "boy"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "idiot",
+   "scene": "pool",
+   "who": "DAD",
+   "text": "My kid is still paying for my funeral! What an idiot!",
+   "hit": true
+  },
+  {
+   "id": "buried",
+   "scene": "pool",
+   "who": "NARRATOR",
+   "text": "You buried your dad 3 years ago.",
+   "hit": true
+  },
+  {
+   "id": "debt",
+   "scene": "grave",
+   "who": "NARRATOR",
+   "text": "He left you 200,000 dollars of debt. You sold your car, and worked every night."
+  },
+  {
+   "id": "month",
+   "scene": "door",
+   "who": "MAN",
+   "text": "Same time next month, kid."
+  },
+  {
+   "id": "follow",
+   "scene": "road",
+   "who": "NARRATOR",
+   "text": "But tonight, you followed the man who takes your money. To this house.",
+   "hit": true
+  },
+  {
+   "id": "best",
+   "scene": "pool",
+   "who": "DAD",
+   "text": "To my kid! The best worker I ever had!",
+   "hit": true
+  },
+  {
+   "id": "forgot",
+   "scene": "gate",
+   "who": "NARRATOR",
+   "text": "But your dad forgot one thing. He's dead.",
+   "hit": true
+  },
+  {
+   "id": "own",
+   "scene": "gate",
+   "who": "NARRATOR",
+   "text": "And a dead man can't own a house. The pool, the boat, 9 million dollars. It all goes to his only child."
+  },
+  {
+   "id": "daddy",
+   "scene": "pool",
+   "who": "BOY",
+   "text": "Daddy? There's somebody at the gate!",
+   "hit": true
+  },
+  {
+   "id": "only",
+   "scene": "gate",
+   "who": "NARRATOR",
+   "text": "So you're not his only child."
+  },
+  {
+   "id": "lights",
+   "scene": "pool",
+   "who": "DAD",
+   "text": "Turn off the lights. Now!"
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Walk in, and say, hi, Dad? Or take it all, while he sleeps? Which one would you pick?"
+  }
+ ]
+}
