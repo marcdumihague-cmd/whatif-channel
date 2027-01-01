@@ -1,0 +1,123 @@
+{
+ "duration": 53.245,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "He's a thief! That money isn't his!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.696
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Live TV. 2 million watching. And he's sitting right next to you.",
+   "start": 2.876,
+   "end": 6.737
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own his company. Yesterday you fired him.",
+   "start": 7.037,
+   "end": 11.76
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You guys voted: go on TV. So you did.",
+   "start": 11.94,
+   "end": 14.986
+  },
+  {
+   "scene": "studio",
+   "who": "HOST",
+   "text": "So. Where does a 16-year-old get 2 billion dollars?",
+   "say": "So. Where does a sixteen year old get two billion dollars?",
+   "start": 15.286,
+   "end": 18.565
+  },
+  {
+   "scene": "studio",
+   "who": "DAD",
+   "text": "Ask him. He's a broke kid in a borrowed suit.",
+   "start": 18.745,
+   "end": 21.804
+  },
+  {
+   "scene": "studio",
+   "who": "YOU",
+   "text": "Sure. Can you play my video?",
+   "start": 21.984,
+   "end": 23.803
+  },
+  {
+   "scene": "clip",
+   "who": "DAD",
+   "text": "Date him. Or we lose the house.",
+   "start": 24.103,
+   "end": 25.85
+  },
+  {
+   "scene": "clip",
+   "who": "NARRATOR",
+   "text": "His own voice. On the big screen. In front of 2 million people.",
+   "start": 26.03,
+   "end": 29.808
+  },
+  {
+   "scene": "payoff",
+   "who": "HOST",
+   "text": "You used your own daughter? For money?",
+   "hit": true,
+   "start": 30.108,
+   "end": 32.224
+  },
+  {
+   "scene": "payoff",
+   "who": "ELLA",
+   "text": "It's true, Dad. I recorded you.",
+   "hit": true,
+   "start": 32.404,
+   "end": 35.547
+  },
+  {
+   "scene": "payoff",
+   "who": "YOU",
+   "text": "You said I can't afford her. She was never for sale.",
+   "hit": true,
+   "start": 35.727,
+   "end": 38.932
+  },
+  {
+   "scene": "payoff",
+   "who": "NARRATOR",
+   "text": "The whole studio boos him off his own interview.",
+   "start": 39.112,
+   "end": 41.733
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "Backstage, a man in a suit is waiting for you.",
+   "start": 42.033,
+   "end": 44.434
+  },
+  {
+   "scene": "twist",
+   "who": "UNCLE",
+   "text": "I'm your grandpa's son. That will is fake. The company is mine.",
+   "hit": true,
+   "start": 44.614,
+   "end": 48.761
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: fight him in court. B: ask her dad for help.",
+   "start": 49.061,
+   "end": 52.045
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "title": "I Secretly Gave My Crush's Dad My Kidney (Part 3)",
+ "series": "heart",
+ "part": 3,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "IVY": "lily",
+  "DAD": "older",
+  "BRETT": "kai",
+  "DOCTOR": "woman2"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "where",
+   "scene": "hall",
+   "who": "DOCTOR",
+   "text": "His heart is stopping! Where's the donor?",
+   "hit": true
+  },
+  {
+   "id": "ran",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "The donor is Brett. He hates you. And he just ran.",
+   "hit": true
+  },
+  {
+   "id": "recap",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You gave your last good kidney to your crush's dad. In secret. And Brett took the credit."
+  },
+  {
+   "id": "deal",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You told them the truth. So he named his price. 500,000 dollars."
+  },
+  {
+   "id": "thanks",
+   "scene": "truck",
+   "who": "BRETT",
+   "text": "Thanks for the money, loser! Good luck in there!",
+   "hit": true
+  },
+  {
+   "id": "coward",
+   "scene": "hall",
+   "who": "DAD",
+   "text": "I paid you to save him! You coward!"
+  },
+  {
+   "id": "ten",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "10 minutes left. No kidney. Then Ivy rolls up her sleeve."
+  },
+  {
+   "id": "test",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "Test me. I don't care what it costs."
+  },
+  {
+   "id": "match",
+   "scene": "lab",
+   "who": "DOCTOR",
+   "text": "She's a match. But her heart is weak. She might not wake up.",
+   "hit": true
+  },
+  {
+   "id": "no",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "No. He gave me his kidney. So give it back to him.",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Take Ivy's kidney, and risk her life? Or take yours back, and lose her dad? A or B?"
+  }
+ ],
+ "version": "b"
+}

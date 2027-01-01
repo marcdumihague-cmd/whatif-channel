@@ -1,0 +1,124 @@
+{
+ "duration": 51.774,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "SALES",
+   "text": "Ma'am, the bus stop is outside.",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.973
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "He just said that to your mom. Big mistake.",
+   "start": 2.153,
+   "end": 4.85
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "You're 16. You made the most downloaded game of the year. Nobody knows it's you.",
+   "say": "You're sixteen. You made the most downloaded game of the year. Nobody knows it's you.",
+   "start": 5.15,
+   "end": 9.737
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "Your mom's car died this morning. So you brought her here.",
+   "start": 9.917,
+   "end": 13.776
+  },
+  {
+   "scene": "show",
+   "who": "MOM",
+   "text": "Honey, let's go. This place isn't for people like us.",
+   "start": 14.076,
+   "end": 17.858
+  },
+  {
+   "scene": "show",
+   "who": "NARRATOR",
+   "text": "Then Zara, from your class, walks over. She works here.",
+   "start": 18.038,
+   "end": 21.24
+  },
+  {
+   "scene": "show",
+   "who": "ZARA",
+   "text": "Hi! Can I get you guys some water?",
+   "start": 21.42,
+   "end": 23.894
+  },
+  {
+   "scene": "show",
+   "who": "SALES",
+   "text": "Don't waste water on them. They can't afford a tire.",
+   "start": 24.074,
+   "end": 26.469
+  },
+  {
+   "scene": "deal",
+   "who": "YOU",
+   "text": "The white one. How much?",
+   "start": 26.769,
+   "end": 28.376
+  },
+  {
+   "scene": "deal",
+   "who": "SALES",
+   "text": "300 thousand, kid. Paying with lunch money?",
+   "say": "Three hundred thousand, kid. Paying with lunch money?",
+   "hit": true,
+   "start": 28.556,
+   "end": 30.805
+  },
+  {
+   "scene": "deal",
+   "who": "NARRATOR",
+   "text": "The whole showroom laughs. You pull out your phone.",
+   "start": 30.985,
+   "end": 33.683
+  },
+  {
+   "scene": "deal",
+   "who": "YOU",
+   "text": "Zara, ring it up. Put the sale in your name.",
+   "hit": true,
+   "start": 33.863,
+   "end": 36.842
+  },
+  {
+   "scene": "pay",
+   "who": "NARRATOR",
+   "text": "Paid. In full. Her biggest commission ever.",
+   "start": 37.142,
+   "end": 39.769
+  },
+  {
+   "scene": "pay",
+   "who": "SALES",
+   "text": "Wait! That's MY customer!",
+   "hit": true,
+   "start": 39.949,
+   "end": 42.143
+  },
+  {
+   "scene": "pay",
+   "who": "MOM",
+   "text": "Honey... where did you get 300 thousand dollars?",
+   "say": "Honey... where did you get three hundred thousand dollars?",
+   "start": 42.323,
+   "end": 45.172
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Tell your mom the truth, or make him wash her new car first? The most liked comment decides.",
+   "start": 45.472,
+   "end": 50.574
+  }
+ ]
+}

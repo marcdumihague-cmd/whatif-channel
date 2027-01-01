@@ -1,0 +1,86 @@
+{
+ "duration": 39.797,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "MOM",
+   "text": "Busboy! Get away from my daughter. You can't even afford the bread here.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.999
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You're not the busboy. You own the restaurant.",
+   "hit": true,
+   "start": 4.179,
+   "end": 7.382
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "You're 17. You built it with your YouTube money. On Saturdays you clear tables, so nobody knows.",
+   "start": 7.682,
+   "end": 14.083
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "Tonight her mom is here to sell her cakes. If this place buys them, her family's bakery survives.",
+   "start": 14.263,
+   "end": 19.362
+  },
+  {
+   "scene": "back",
+   "who": "MIA",
+   "text": "Mom, stop. He's nice to me.",
+   "start": 19.542,
+   "end": 22.091
+  },
+  {
+   "scene": "back",
+   "who": "MOM",
+   "text": "Nice doesn't pay rent. Now where is the owner?",
+   "start": 22.271,
+   "end": 25.327
+  },
+  {
+   "scene": "boss",
+   "who": "NARRATOR",
+   "text": "The manager walks right past her. To you.",
+   "start": 25.627,
+   "end": 28.09
+  },
+  {
+   "scene": "boss",
+   "who": "BOB",
+   "text": "Boss? Your 8 o'clock is here. The cake lady.",
+   "hit": true,
+   "start": 28.27,
+   "end": 30.595
+  },
+  {
+   "scene": "boss",
+   "who": "MOM",
+   "text": "Boss?! The busboy?!",
+   "hit": true,
+   "start": 30.775,
+   "end": 32.302
+  },
+  {
+   "scene": "boss",
+   "who": "MIA",
+   "text": "Wait. You own this place?",
+   "start": 32.482,
+   "end": 34.516
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Buy her cakes, or make her clear the table first? A or B?",
+   "start": 34.816,
+   "end": 38.597
+  }
+ ]
+}

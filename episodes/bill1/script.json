@@ -1,0 +1,89 @@
+{
+ "title": "My Crush Doesn't Know I Paid Her Mom's Hospital Bill (Part 1)",
+ "series": "bill",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "AVA": "waitress",
+  "BF": "rich",
+  "NURSE": "mom"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "BF",
+   "text": "I paid your mom's hospital bill, babe. 80,000 dollars.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "He didn't. You did. And she has no idea.",
+   "hit": true
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "You're 17. Last month you sold your app for 3 million dollars. Nobody knows."
+  },
+  {
+   "scene": "back",
+   "who": "NARRATOR",
+   "text": "So when her mom got sick, you paid. No name."
+  },
+  {
+   "scene": "hug",
+   "who": "AVA",
+   "text": "You saved my mom. I love you."
+  },
+  {
+   "scene": "hug",
+   "who": "NARRATOR",
+   "text": "And he takes all the credit. Right in front of you."
+  },
+  {
+   "scene": "hug",
+   "who": "BF",
+   "text": "Look, the broke kid. Still taking the bus?",
+   "hit": true
+  },
+  {
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Then the hospital calls her."
+  },
+  {
+   "scene": "call",
+   "who": "NURSE",
+   "text": "The donor left you a note. Want me to read it?",
+   "hit": true
+  },
+  {
+   "scene": "call",
+   "who": "AVA",
+   "text": "Yes. Please."
+  },
+  {
+   "scene": "call",
+   "who": "NURSE",
+   "text": "For the girl who shared her lunch with me in 3rd grade."
+  },
+  {
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Only one kid ate her lunch that year. You.",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Tell her it was you, or let her figure it out? A or B?"
+  }
+ ]
+}

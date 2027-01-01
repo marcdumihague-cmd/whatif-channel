@@ -1,0 +1,294 @@
+{
+ "duration": 46.549,
+ "lines": [
+  {
+   "id": "hook",
+   "scene": "hall",
+   "who": "CARLA",
+   "text": "You've been texting her as her dead brother?!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.037,
+   "at": [
+    0.0,
+    0.22,
+    0.3,
+    0.6,
+    0.92,
+    1.08,
+    1.2,
+    1.4
+   ]
+  },
+  {
+   "id": "freak",
+   "scene": "hall",
+   "who": "CARLA",
+   "text": "You sick little freak!",
+   "start": 2.217,
+   "end": 3.666,
+   "at": [
+    2.22,
+    2.84,
+    2.88,
+    3.35
+   ]
+  },
+  {
+   "id": "every",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "Every night, your crush texts her dead brother's number. But that number is yours now.",
+   "start": 3.966,
+   "end": 8.553,
+   "at": [
+    3.97,
+    4.37,
+    4.63,
+    4.81,
+    5.05,
+    5.31,
+    5.65,
+    5.81,
+    6.23,
+    7.21,
+    7.25,
+    7.39,
+    7.65,
+    7.81,
+    7.95
+   ]
+  },
+  {
+   "id": "miss",
+   "scene": "night",
+   "who": "MAYA",
+   "text": "Theo? I miss you so much.",
+   "start": 8.733,
+   "end": 11.441,
+   "at": [
+    8.73,
+    9.83,
+    9.89,
+    10.05,
+    10.27,
+    10.53
+   ]
+  },
+  {
+   "id": "answer",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "And one night, you answered.",
+   "start": 11.621,
+   "end": 13.375,
+   "at": [
+    11.62,
+    11.92,
+    12.06,
+    12.66,
+    12.76
+   ]
+  },
+  {
+   "id": "alive",
+   "scene": "night",
+   "who": "MAYA",
+   "text": "I knew it! You're alive!",
+   "hit": true,
+   "start": 13.555,
+   "end": 15.743,
+   "at": [
+    13.55,
+    13.83,
+    14.04,
+    14.88,
+    15.02
+   ]
+  },
+  {
+   "id": "smile",
+   "scene": "night",
+   "who": "NARRATOR",
+   "text": "You wanted to tell her. But she smiled for the first time in a year.",
+   "start": 15.923,
+   "end": 19.635,
+   "at": [
+    15.92,
+    16.12,
+    16.32,
+    16.46,
+    16.7,
+    17.46,
+    17.5,
+    17.64,
+    17.94,
+    18.24,
+    18.32,
+    18.54,
+    18.8,
+    18.92,
+    19.0
+   ]
+  },
+  {
+   "id": "deal",
+   "scene": "hall",
+   "who": "CARLA",
+   "text": "So text her this. Sign the house over to Aunt Carla.",
+   "say": "So text her this: sign the house over to Aunt Carla!",
+   "start": 19.935,
+   "end": 23.077,
+   "at": [
+    19.93,
+    20.11,
+    20.36,
+    20.57,
+    21.34,
+    21.43,
+    21.59,
+    21.77,
+    22.11,
+    22.21,
+    22.62
+   ]
+  },
+  {
+   "id": "or",
+   "scene": "hall",
+   "who": "CARLA",
+   "text": "Or she finds out it was you. Ten seconds!",
+   "hit": true,
+   "start": 23.257,
+   "end": 25.962,
+   "at": [
+    23.26,
+    23.48,
+    23.68,
+    23.9,
+    24.18,
+    24.32,
+    24.46,
+    24.9,
+    25.24
+   ]
+  },
+  {
+   "id": "sign",
+   "scene": "kitchen",
+   "who": "MAYA",
+   "text": "If Theo says sign, I'll sign.",
+   "start": 26.262,
+   "end": 28.896,
+   "at": [
+    26.26,
+    26.76,
+    26.8,
+    27.33,
+    28.06,
+    28.16
+   ]
+  },
+  {
+   "id": "buzz",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "Your thumb is on send. Then your phone buzzes.",
+   "start": 29.196,
+   "end": 32.403,
+   "at": [
+    29.2,
+    29.58,
+    29.8,
+    30.02,
+    30.14,
+    31.22,
+    31.28,
+    31.4,
+    31.66
+   ]
+  },
+  {
+   "id": "who",
+   "scene": "phone",
+   "who": "THEO",
+   "text": "That's my old number. Who are you?",
+   "hit": true,
+   "start": 32.703,
+   "end": 34.747,
+   "at": [
+    32.7,
+    32.96,
+    33.06,
+    33.22,
+    34.12,
+    34.24,
+    34.42
+   ]
+  },
+  {
+   "id": "he",
+   "scene": "phone",
+   "who": "NARRATOR",
+   "text": "Theo is alive.",
+   "start": 34.927,
+   "end": 35.946,
+   "at": [
+    34.93,
+    35.13,
+    35.39
+   ]
+  },
+  {
+   "id": "dont",
+   "scene": "boat",
+   "who": "THEO",
+   "text": "Don't tell Maya! Aunt Carla thinks she got rid of me.",
+   "hit": true,
+   "start": 36.246,
+   "end": 39.155,
+   "at": [
+    36.25,
+    36.53,
+    36.67,
+    37.63,
+    37.69,
+    38.13,
+    38.33,
+    38.51,
+    38.63,
+    38.77,
+    38.87
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Tell Maya, and Carla goes after him? Or send the lie, and Maya loses her home? A or B?",
+   "start": 39.455,
+   "end": 45.349,
+   "at": [
+    39.45,
+    39.7,
+    40.43,
+    40.49,
+    40.81,
+    40.95,
+    41.17,
+    42.02,
+    42.03,
+    42.21,
+    42.38,
+    42.84,
+    42.98,
+    43.13,
+    43.41,
+    43.66,
+    44.45,
+    44.55,
+    44.73
+   ]
+  }
+ ]
+}

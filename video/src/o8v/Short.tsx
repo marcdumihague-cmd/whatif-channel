@@ -150,10 +150,14 @@ const ListShot: React.FC<ShotProps> = ({ t, t0, t1 }) => {
     </Shot>
   );
 };
+// Vera in the back of the police car: the drawn window lies over her, so she sits inside it
+const VeraInCar: React.FC<{ t: number }> = ({ t }) => <g transform="translate(1420 975)"><clipPath id="vWin"><path d="M -130 -146 L -100 -226 L -12 -226 L -12 -146 Z" /></clipPath>
+  <g clipPath="url(#vWin)"><g transform="translate(-64 -146) scale(0.42)"><Person x={0} y={385} look={VERA} mood="cry" t={t} p={pose("stand", { turn: -0.3 })} flip seed={8} tear /></g></g>
+  <path d="M -130 -146 L -100 -226 L -12 -226 L -12 -146 Z" fill="#8FB4D8" opacity={0.25} stroke={INK} strokeWidth={5} /></g>;
 const CarShot: React.FC<ShotProps> = ({ t, t0, t1 }) => (
-  <Shot t={t} t1={t1} segs={[[t0, C(1090, 590, 1.45), C(1090, 580, 1.6)], [at("Kid. Take her", 0.45), C(1130, 530, 1.95), C(1130, 510, 2.2)]]} over={
-    <Label t={t} at={t0 + 0.15} y={1250} text="HE TURNS HIMSELF IN" bg="#9FD3F0" />}>
-    <Outside t={t}><PoliceCar x={1430} t={t} />
+  <Shot t={t} t1={t1} segs={[[t0, C(1090, 590, 1.45), C(1090, 580, 1.6)], [at("Kid. Take her", 0.45), C(1220, 600, 1.75), C(1235, 610, 1.95)]]} over={
+    <Label t={t} at={t0 + 0.15} y={1190} text="HE TURNS HIMSELF IN" bg="#9FD3F0" />}>
+    <Outside t={t}><PoliceCar x={1420} t={t} /><VeraInCar t={t} />
       <Person x={890} y={985} look={ELLA} mood="cry" t={t} p={pose("holdBoth", { turn: 0.4 })} seed={3} tear />
       <Person x={1130} y={985} look={DAD} mood="happy" t={t} p={pose("hold", { turn: -0.4 })} flip {...say(t, "DAD")} seed={5} tear /></Outside>
   </Shot>
@@ -161,7 +165,7 @@ const CarShot: React.FC<ShotProps> = ({ t, t0, t1 }) => (
 const Dinner: React.FC<ShotProps> = ({ t, t0, t1 }) => {
   const w = A("Um. Your card"), b = A("The bank froze"), e = A("You own 2.4"), p = A("She pays.");
   return (
-    <Shot t={t} t1={t1} segs={[[t0, C(960, 600, 1.42), C(960, 595, 1.5)], [w, C(960, 560, 1.48), C(960, 550, 1.56)], [b, C(800, 560, 1.9), C(800, 545, 2.15)], [e, C(1125, 560, 1.9), C(1120, 545, 2.1)], [at("You own 2.4", 0.5), C(800, 555, 1.95), C(800, 540, 2.15)], [p, C(960, 600, 1.42), C(960, 590, 1.5)], [at("She pays.", 0.46), C(1078, 560, 1.8), C(1078, 545, 1.95)]]} over={<>
+    <Shot t={t} t1={t1} segs={[[t0, C(960, 600, 1.42), C(960, 595, 1.5)], [w, C(960, 560, 1.48), C(960, 550, 1.56)], [b, C(800, 560, 1.9), C(800, 545, 2.15)], [e, C(1125, 560, 1.9), C(1120, 545, 2.1)], [at("You own 2.4", 0.5), C(800, 555, 1.95), C(800, 540, 2.15)], [p, C(960, 600, 1.42), C(960, 590, 1.5)], [at("She pays.", 0.46), C(955, 570, 1.58), C(955, 555, 1.7)]]} over={<>
       <Label t={t} at={t0 + 0.2} until={w} y={330} text="FIRST REAL DATE" bg="#F7A8C8" />
       <Card t={t} at={at("Um. Your card", 0.5)} until={e} top={1200} bg="#1B1E2B" bd={RED}><div style={{ fontSize: 44, color: "#9FD3F0" }}>YOUR CARD</div><div style={{ fontSize: 124, lineHeight: 1, color: RED }}>{t > b + 0.3 ? "FROZEN" : "DECLINED"}</div></Card>
       <Card t={t} at={at("You own 2.4", 0.5)} until={p} top={1190} bg="#FBF4E2"><div style={{ fontSize: 42, color: "#8A6A4C" }}>HER DAD · DAY 1</div><div style={{ fontSize: 64, lineHeight: 1.1 }}>"Kid, you can't even afford her dinner."</div></Card>
@@ -182,7 +186,7 @@ const Cell: React.FC<{ t: number; children?: React.ReactNode }> = ({ children })
 </>;
 const Ask: React.FC<ShotProps> = ({ t, t0, t1 }) => (
   <Shot t={t} t1={t1} segs={[[t0, C(960, 545, 1.65), C(960, 530, 1.85)]]} over={<>
-    <BigWord t={t} at={t0 + 0.05} text="FORGIVE" c={GOLD} top={230} size={160} /><BigWord t={t} at={t0 + 0.2} text="HER DAD?" c={GOLD} top={390} size={160} />
+    <BigWord t={t} at={t0 + 0.05} text="FORGIVE" c={GOLD} top={230} size={160} /><BigWord t={t} at={t0 + 0.2} text="HER DAD?" c={GOLD} top={385} size={140} />
     <Label t={t} at={t0 + 0.6} y={1150} text="THE END" bg="#FFFFFF" /></>}>
     <Cell t={t}><Person x={960} y={985} look={{ ...DAD, top: "#F07A2A", outfit: "tee", under: undefined, pants: "#F07A2A" }} mood="happy" t={t} p={pose("hold", { turn: 0.2, aR: 30, eR: 110 })} seed={5} tear hold={PHOTO} /></Cell>
   </Shot>

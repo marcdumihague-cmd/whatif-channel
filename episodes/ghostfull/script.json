@@ -1,0 +1,1841 @@
+{
+ "title": "My Crush Doesn't Know I'm Her Favorite YouTuber (The Full Story)",
+ "series": "ghost",
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "roommate",
+  "JACE": "rich",
+  "DEV": "theo",
+  "MOM": "mom",
+  "KID": "max",
+  "DAD": "dad",
+  "JUDGE": "older",
+  "IRS": "man",
+  "OWNER": "older",
+  "WAITRESS": "waitress"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "p12:unmask",
+   "who": "DAD",
+   "text": "Take off the mask, son. Right now.",
+   "take": "episodes/ghostfull/takes/p12_0.wav",
+   "speed": 1,
+   "src": [
+    12,
+    0,
+    0.0
+   ]
+  },
+  {
+   "scene": "p12:unmask",
+   "who": "NARRATOR",
+   "text": "If he sees your face, the deal is off. And you owe Jace 300,000 dollars again.",
+   "take": "episodes/ghostfull/takes/p12_1.wav",
+   "speed": 1,
+   "src": [
+    12,
+    1,
+    2.208
+   ]
+  },
+  {
+   "scene": "p1:new2",
+   "who": "NARRATOR",
+   "text": "How does a 16 year old end up here? 3 months ago, you were holding a lunch tray.",
+   "vis": [
+    1,
+    0.0
+   ]
+  },
+  {
+   "scene": "p1:hook",
+   "who": "ZOE",
+   "text": "Ew. Don't sit there. That seat's for people who matter.",
+   "take": "episodes/ghostfull/takes/p1_0.wav",
+   "speed": 1,
+   "src": [
+    1,
+    0,
+    0.0
+   ],
+   "chapter": "PART 1 · THE SECRET"
+  },
+  {
+   "scene": "p1:hook",
+   "who": "ZOE",
+   "text": "Shh! GHOST just posted!",
+   "take": "episodes/ghostfull/takes/p1_1.wav",
+   "speed": 1,
+   "src": [
+    1,
+    1,
+    3.313
+   ]
+  },
+  {
+   "scene": "p1:hook",
+   "who": "NARRATOR",
+   "text": "GHOST. 4 million subscribers. Her favorite YouTuber.",
+   "take": "episodes/ghostfull/takes/p1_2.wav",
+   "speed": 1,
+   "src": [
+    1,
+    2,
+    5.683
+   ]
+  },
+  {
+   "scene": "p1:hook",
+   "who": "NARRATOR",
+   "text": "And he's standing right next to her. Holding a tray.",
+   "take": "episodes/ghostfull/takes/p1_3.wav",
+   "speed": 1,
+   "src": [
+    1,
+    3,
+    9.49
+   ]
+  },
+  {
+   "scene": "p1:night",
+   "who": "YOU",
+   "text": "What's up, ghosts! Today I'm spending 10,000 dollars in 10 minutes!",
+   "take": "episodes/ghostfull/takes/p1_4.wav",
+   "speed": 1,
+   "src": [
+    1,
+    4,
+    12.418
+   ]
+  },
+  {
+   "scene": "p1:night",
+   "who": "MOM",
+   "text": "Lights off, baby. School tomorrow.",
+   "take": "episodes/ghostfull/takes/p1_5.wav",
+   "speed": 1,
+   "src": [
+    1,
+    5,
+    16.09
+   ]
+  },
+  {
+   "scene": "p1:night",
+   "who": "NARRATOR",
+   "text": "Mom thinks you fix laptops. She has no idea who paid her rent this month.",
+   "take": "episodes/ghostfull/takes/p1_6.wav",
+   "speed": 1,
+   "src": [
+    1,
+    6,
+    18.286
+   ]
+  },
+  {
+   "scene": "p1:school",
+   "who": "DEV",
+   "text": "Bro. YouTube just paid you 38,000 dollars.",
+   "take": "episodes/ghostfull/takes/p1_7.wav",
+   "speed": 1,
+   "src": [
+    1,
+    7,
+    22.307
+   ]
+  },
+  {
+   "scene": "p1:school",
+   "who": "ZOE",
+   "text": "If I ever meet GHOST, I'm marrying him. Literally.",
+   "take": "episodes/ghostfull/takes/p1_8.wav",
+   "speed": 1,
+   "src": [
+    1,
+    8,
+    25.182
+   ]
+  },
+  {
+   "scene": "p1:school",
+   "who": "YOU",
+   "text": "Bold plan, Zoe.",
+   "take": "episodes/ghostfull/takes/p1_9.wav",
+   "speed": 1,
+   "src": [
+    1,
+    9,
+    28.598
+   ]
+  },
+  {
+   "scene": "p1:jace",
+   "who": "NARRATOR",
+   "text": "Then Jace walks in. Wearing your mask.",
+   "take": "episodes/ghostfull/takes/p1_10.wav",
+   "speed": 1,
+   "src": [
+    1,
+    10,
+    30.188
+   ]
+  },
+  {
+   "scene": "p1:jace",
+   "who": "JACE",
+   "text": "Yeah. It's true. I'm GHOST.",
+   "take": "episodes/ghostfull/takes/p1_11.wav",
+   "speed": 1,
+   "src": [
+    1,
+    11,
+    32.927
+   ]
+  },
+  {
+   "scene": "p1:jace",
+   "who": "ZOE",
+   "text": "Oh my gosh! I knew it!",
+   "take": "episodes/ghostfull/takes/p1_12.wav",
+   "speed": 1,
+   "src": [
+    1,
+    12,
+    36.605
+   ]
+  },
+  {
+   "scene": "p1:twist",
+   "who": "NARRATOR",
+   "text": "Then your phone buzzes. A text from Jace.",
+   "take": "episodes/ghostfull/takes/p1_13.wav",
+   "speed": 1,
+   "src": [
+    1,
+    13,
+    38.587
+   ]
+  },
+  {
+   "scene": "p1:twist",
+   "who": "JACE",
+   "text": "I know it's you. Play along, or everyone sees your face.",
+   "take": "episodes/ghostfull/takes/p1_14.wav",
+   "speed": 1,
+   "src": [
+    1,
+    14,
+    41.034
+   ]
+  },
+  {
+   "scene": "p1:new18",
+   "who": "NARRATOR",
+   "text": "So you have 2 choices. Play along with Jace. Or show your face.",
+   "vis": [
+    1,
+    41.034
+   ]
+  },
+  {
+   "scene": "p2:hook",
+   "who": "ZOE",
+   "text": "Everyone shut up! GHOST is taking off his mask!",
+   "take": "episodes/ghostfull/takes/p2_0.wav",
+   "speed": 1,
+   "src": [
+    2,
+    0,
+    0.0
+   ],
+   "chapter": "PART 2 · THE FACE"
+  },
+  {
+   "scene": "p2:hook",
+   "who": "NARRATOR",
+   "text": "That's Jace. He's not GHOST. You are.",
+   "take": "episodes/ghostfull/takes/p2_1.wav",
+   "speed": 1,
+   "src": [
+    2,
+    1,
+    3.31
+   ]
+  },
+  {
+   "scene": "p2:recap",
+   "who": "NARRATOR",
+   "text": "So you make a choice. Show your face.",
+   "take": "episodes/ghostfull/takes/p2_5.wav",
+   "speed": 1,
+   "src": [
+    2,
+    5,
+    15.654
+   ]
+  },
+  {
+   "scene": "p2:reveal",
+   "who": "YOU",
+   "text": "Hey, Jace. Do the voice.",
+   "take": "episodes/ghostfull/takes/p2_6.wav",
+   "speed": 1,
+   "src": [
+    2,
+    6,
+    18.148
+   ]
+  },
+  {
+   "scene": "p2:reveal",
+   "who": "JACE",
+   "text": "The... the what?",
+   "take": "episodes/ghostfull/takes/p2_7.wav",
+   "speed": 1,
+   "src": [
+    2,
+    7,
+    20.153
+   ]
+  },
+  {
+   "scene": "p2:reveal",
+   "who": "YOU",
+   "text": "What's up, ghosts!",
+   "take": "episodes/ghostfull/takes/p2_8.wav",
+   "speed": 1,
+   "src": [
+    2,
+    8,
+    21.634
+   ]
+  },
+  {
+   "scene": "p2:reveal",
+   "who": "NARRATOR",
+   "text": "Every kid in this room knows that voice. Then you take the mask off.",
+   "take": "episodes/ghostfull/takes/p2_9.wav",
+   "speed": 1,
+   "src": [
+    2,
+    9,
+    22.899
+   ]
+  },
+  {
+   "scene": "p2:reveal",
+   "who": "ZOE",
+   "text": "Wait... YOU'RE GHOST?!",
+   "take": "episodes/ghostfull/takes/p2_10.wav",
+   "speed": 1,
+   "src": [
+    2,
+    10,
+    26.647
+   ]
+  },
+  {
+   "scene": "p2:viral",
+   "who": "NARRATOR",
+   "text": "Phones out. By sixth period, the clip has 9 million views.",
+   "take": "episodes/ghostfull/takes/p2_11.wav",
+   "speed": 1,
+   "src": [
+    2,
+    11,
+    28.711
+   ]
+  },
+  {
+   "scene": "p2:viral",
+   "who": "DEV",
+   "text": "Bro. You just gained a million subscribers. In one day.",
+   "take": "episodes/ghostfull/takes/p2_12.wav",
+   "speed": 1,
+   "src": [
+    2,
+    12,
+    33.041
+   ]
+  },
+  {
+   "scene": "p2:viral",
+   "who": "ZOE",
+   "text": "So... about that marrying thing.",
+   "take": "episodes/ghostfull/takes/p2_13.wav",
+   "speed": 1,
+   "src": [
+    2,
+    13,
+    35.849
+   ]
+  },
+  {
+   "scene": "p2:home",
+   "who": "NARRATOR",
+   "text": "Then you get home. 200 fans. On your lawn. Screaming your name.",
+   "take": "episodes/ghostfull/takes/p2_14.wav",
+   "speed": 1,
+   "src": [
+    2,
+    14,
+    38.266
+   ]
+  },
+  {
+   "scene": "p2:home",
+   "who": "NARRATOR",
+   "text": "Jace posted your address.",
+   "take": "episodes/ghostfull/takes/p2_15.wav",
+   "speed": 1,
+   "src": [
+    2,
+    15,
+    42.897
+   ]
+  },
+  {
+   "scene": "p2:home",
+   "who": "MOM",
+   "text": "Why are 200 kids screaming GHOST at my door?",
+   "take": "episodes/ghostfull/takes/p2_16.wav",
+   "speed": 1,
+   "src": [
+    2,
+    16,
+    44.477
+   ]
+  },
+  {
+   "scene": "p3:recap",
+   "who": "NARRATOR",
+   "text": "So you make a choice: buy Mom a new house. Somewhere else.",
+   "take": "episodes/ghostfull/takes/p3_3.wav",
+   "speed": 1,
+   "src": [
+    3,
+    3,
+    11.06
+   ],
+   "chapter": "PART 3 · THE HOUSE"
+  },
+  {
+   "scene": "p3:hook",
+   "who": "MOM",
+   "text": "Where does a 16-year-old get 250,000 dollars?!",
+   "take": "episodes/ghostfull/takes/p3_0.wav",
+   "speed": 1,
+   "src": [
+    3,
+    0,
+    0.0
+   ]
+  },
+  {
+   "scene": "p3:money",
+   "who": "YOU",
+   "text": "Mom. Look. This month alone.",
+   "take": "episodes/ghostfull/takes/p3_4.wav",
+   "speed": 1,
+   "src": [
+    3,
+    4,
+    15.228
+   ]
+  },
+  {
+   "scene": "p3:money",
+   "who": "MOM",
+   "text": "41,000 dollars?! I work two jobs for 3,000!",
+   "take": "episodes/ghostfull/takes/p3_5.wav",
+   "speed": 1,
+   "src": [
+    3,
+    5,
+    17.88
+   ]
+  },
+  {
+   "scene": "p3:money",
+   "who": "NARRATOR",
+   "text": "So that night, she quits both.",
+   "take": "episodes/ghostfull/takes/p3_6.wav",
+   "speed": 1,
+   "src": [
+    3,
+    6,
+    22.212
+   ]
+  },
+  {
+   "scene": "p3:move",
+   "who": "NARRATOR",
+   "text": "3 AM. A moving truck. No fans. No Jace. 300 miles away.",
+   "take": "episodes/ghostfull/takes/p3_7.wav",
+   "speed": 1,
+   "src": [
+    3,
+    7,
+    24.544
+   ]
+  },
+  {
+   "scene": "p3:move",
+   "who": "NARRATOR",
+   "text": "A house with a pool. Paid in cash.",
+   "take": "episodes/ghostfull/takes/p3_8.wav",
+   "speed": 1,
+   "src": [
+    3,
+    8,
+    31.131
+   ]
+  },
+  {
+   "scene": "p3:move",
+   "who": "MOM",
+   "text": "Baby... this is ours?",
+   "take": "episodes/ghostfull/takes/p3_9.wav",
+   "speed": 1,
+   "src": [
+    3,
+    9,
+    33.619
+   ]
+  },
+  {
+   "scene": "p3:school",
+   "who": "NARRATOR",
+   "text": "Monday. A new school. Nobody knows your face.",
+   "take": "episodes/ghostfull/takes/p3_10.wav",
+   "speed": 1,
+   "src": [
+    3,
+    10,
+    35.525
+   ]
+  },
+  {
+   "scene": "p3:school",
+   "who": "KID",
+   "text": "GHOST's face reveal is fake. Real GHOST is way better looking.",
+   "take": "episodes/ghostfull/takes/p3_11.wav",
+   "speed": 1,
+   "src": [
+    3,
+    11,
+    38.828
+   ]
+  },
+  {
+   "scene": "p3:school",
+   "who": "YOU",
+   "text": "Yeah. Way better looking.",
+   "take": "episodes/ghostfull/takes/p3_12.wav",
+   "speed": 1,
+   "src": [
+    3,
+    12,
+    43.085
+   ]
+  },
+  {
+   "scene": "p3:twist",
+   "who": "NARRATOR",
+   "text": "Then, at lunch, someone sits next to you.",
+   "take": "episodes/ghostfull/takes/p3_13.wav",
+   "speed": 1,
+   "src": [
+    3,
+    13,
+    45.354
+   ]
+  },
+  {
+   "scene": "p3:twist",
+   "who": "ZOE",
+   "text": "You moved without saying bye? So I transferred.",
+   "take": "episodes/ghostfull/takes/p3_14.wav",
+   "speed": 1,
+   "src": [
+    3,
+    14,
+    47.611
+   ]
+  },
+  {
+   "scene": "p3:twist",
+   "who": "NARRATOR",
+   "text": "That evening, a second moving truck. Right next door.",
+   "take": "episodes/ghostfull/takes/p3_15.wav",
+   "speed": 1,
+   "src": [
+    3,
+    15,
+    51.189
+   ]
+  },
+  {
+   "scene": "p3:twist",
+   "who": "JACE",
+   "text": "Hey, neighbor.",
+   "take": "episodes/ghostfull/takes/p3_16.wav",
+   "speed": 1,
+   "src": [
+    3,
+    16,
+    54.223
+   ]
+  },
+  {
+   "scene": "p3:twist",
+   "who": "NARRATOR",
+   "text": "Jace's dad bought the house next to yours.",
+   "take": "episodes/ghostfull/takes/p3_17.wav",
+   "speed": 1,
+   "src": [
+    3,
+    17,
+    55.555
+   ]
+  },
+  {
+   "scene": "p4:recap",
+   "who": "NARRATOR",
+   "text": "So Zoe stays over. With Jace watching.",
+   "take": "episodes/ghostfull/takes/p4_2.wav",
+   "speed": 1,
+   "src": [
+    4,
+    2,
+    3.808
+   ],
+   "chapter": "PART 4 · THE SLEEPOVER"
+  },
+  {
+   "scene": "p4:hook",
+   "who": "ZOE",
+   "text": "So this is where GHOST films?",
+   "take": "episodes/ghostfull/takes/p4_0.wav",
+   "speed": 1,
+   "src": [
+    4,
+    0,
+    0.0
+   ]
+  },
+  {
+   "scene": "p4:hook",
+   "who": "YOU",
+   "text": "Don't touch the mask!",
+   "take": "episodes/ghostfull/takes/p4_1.wav",
+   "speed": 1,
+   "src": [
+    4,
+    1,
+    2.207
+   ]
+  },
+  {
+   "scene": "p4:movie",
+   "who": "NARRATOR",
+   "text": "Midnight. A horror movie. She grabs your arm.",
+   "take": "episodes/ghostfull/takes/p4_3.wav",
+   "speed": 1,
+   "src": [
+    4,
+    3,
+    7.174
+   ]
+  },
+  {
+   "scene": "p4:movie",
+   "who": "ZOE",
+   "text": "Don't laugh. I'm scared.",
+   "take": "episodes/ghostfull/takes/p4_4.wav",
+   "speed": 1,
+   "src": [
+    4,
+    4,
+    11.103
+   ]
+  },
+  {
+   "scene": "p4:movie",
+   "who": "NARRATOR",
+   "text": "Next door, a phone. Recording.",
+   "take": "episodes/ghostfull/takes/p4_5.wav",
+   "speed": 1,
+   "src": [
+    4,
+    5,
+    13.104
+   ]
+  },
+  {
+   "scene": "p4:post",
+   "who": "NARRATOR",
+   "text": "2 AM. Jace posts it.",
+   "take": "episodes/ghostfull/takes/p4_6.wav",
+   "speed": 1,
+   "src": [
+    4,
+    6,
+    15.496
+   ]
+  },
+  {
+   "scene": "p4:post",
+   "who": "NARRATOR",
+   "text": "GHOST's secret girlfriend. 9 million views by breakfast.",
+   "take": "episodes/ghostfull/takes/p4_7.wav",
+   "speed": 1,
+   "src": [
+    4,
+    7,
+    17.573
+   ]
+  },
+  {
+   "scene": "p4:morning",
+   "who": "MOM",
+   "text": "Why is a girl on the news... and in my kitchen?",
+   "take": "episodes/ghostfull/takes/p4_8.wav",
+   "speed": 1,
+   "src": [
+    4,
+    8,
+    21.368
+   ]
+  },
+  {
+   "scene": "p4:morning",
+   "who": "NARRATOR",
+   "text": "Then your phone buzzes. A brand.",
+   "take": "episodes/ghostfull/takes/p4_9.wav",
+   "speed": 1,
+   "src": [
+    4,
+    9,
+    24.237
+   ]
+  },
+  {
+   "scene": "p4:morning",
+   "who": "NARRATOR",
+   "text": "500,000 dollars. For one video. You and Zoe.",
+   "take": "episodes/ghostfull/takes/p4_10.wav",
+   "speed": 1,
+   "src": [
+    4,
+    10,
+    26.313
+   ]
+  },
+  {
+   "scene": "p4:morning",
+   "who": "ZOE",
+   "text": "Half a million? I'm in.",
+   "take": "episodes/ghostfull/takes/p4_11.wav",
+   "speed": 1,
+   "src": [
+    4,
+    11,
+    30.945
+   ]
+  },
+  {
+   "scene": "p4:twist",
+   "who": "NARRATOR",
+   "text": "Then a black car stops outside.",
+   "take": "episodes/ghostfull/takes/p4_12.wav",
+   "speed": 1,
+   "src": [
+    4,
+    12,
+    32.897
+   ]
+  },
+  {
+   "scene": "p4:twist",
+   "who": "NARRATOR",
+   "text": "Zoe's dad. A lawyer.",
+   "take": "episodes/ghostfull/takes/p4_13.wav",
+   "speed": 1,
+   "src": [
+    4,
+    13,
+    34.957
+   ]
+  },
+  {
+   "scene": "p4:twist",
+   "who": "DAD",
+   "text": "Post my daughter, and I take everything.",
+   "take": "episodes/ghostfull/takes/p4_14.wav",
+   "speed": 1,
+   "src": [
+    4,
+    14,
+    37.255
+   ]
+  },
+  {
+   "scene": "p4:twist",
+   "who": "NARRATOR",
+   "text": "Next door, Jace is laughing.",
+   "take": "episodes/ghostfull/takes/p4_15.wav",
+   "speed": 1,
+   "src": [
+    4,
+    15,
+    39.451
+   ]
+  },
+  {
+   "scene": "p4:new65",
+   "who": "NARRATOR",
+   "text": "Keep that lawyer in mind. He's going to cost you a lot more than money.",
+   "vis": [
+    4,
+    37.255
+   ]
+  },
+  {
+   "scene": "p5:recap",
+   "who": "NARRATOR",
+   "text": "So you sue Jace. 1 million dollars. For posting Zoe.",
+   "take": "episodes/ghostfull/takes/p5_2.wav",
+   "speed": 1,
+   "src": [
+    5,
+    2,
+    7.408
+   ],
+   "chapter": "PART 5 · THE LAWSUIT"
+  },
+  {
+   "scene": "p5:hook",
+   "who": "JACE",
+   "text": "Sue me? You can't even afford a lawyer.",
+   "take": "episodes/ghostfull/takes/p5_0.wav",
+   "speed": 1,
+   "src": [
+    5,
+    0,
+    0.0
+   ]
+  },
+  {
+   "scene": "p5:lawyer",
+   "who": "DAD",
+   "text": "My daughter, on 9 million phones? I'll take the case. Free.",
+   "take": "episodes/ghostfull/takes/p5_3.wav",
+   "speed": 1,
+   "src": [
+    5,
+    3,
+    11.264
+   ]
+  },
+  {
+   "scene": "p5:court",
+   "who": "NARRATOR",
+   "text": "Monday. The whole school came to watch.",
+   "take": "episodes/ghostfull/takes/p5_4.wav",
+   "speed": 1,
+   "src": [
+    5,
+    4,
+    15.39
+   ]
+  },
+  {
+   "scene": "p5:court",
+   "who": "KID",
+   "text": "He's suing as GHOST? GHOST's face reveal was fake!",
+   "take": "episodes/ghostfull/takes/p5_5.wav",
+   "speed": 1,
+   "src": [
+    5,
+    5,
+    18.487
+   ]
+  },
+  {
+   "scene": "p5:court",
+   "who": "JUDGE",
+   "text": "Only GHOST can sue for GHOST's video. Prove it.",
+   "take": "episodes/ghostfull/takes/p5_6.wav",
+   "speed": 1,
+   "src": [
+    5,
+    6,
+    22.888
+   ]
+  },
+  {
+   "scene": "p5:proof",
+   "who": "NARRATOR",
+   "text": "So you log into GHOST's channel. On the big screen.",
+   "take": "episodes/ghostfull/takes/p5_7.wav",
+   "speed": 1,
+   "src": [
+    5,
+    7,
+    26.288
+   ]
+  },
+  {
+   "scene": "p5:proof",
+   "who": "NARRATOR",
+   "text": "5 million subscribers. 2 million dollars made. Your face.",
+   "take": "episodes/ghostfull/takes/p5_8.wav",
+   "speed": 1,
+   "src": [
+    5,
+    8,
+    29.292
+   ]
+  },
+  {
+   "scene": "p5:proof",
+   "who": "ZOE",
+   "text": "Told you. He's the real one.",
+   "take": "episodes/ghostfull/takes/p5_9.wav",
+   "speed": 1,
+   "src": [
+    5,
+    9,
+    33.754
+   ]
+  },
+  {
+   "scene": "p5:twist",
+   "who": "NARRATOR",
+   "text": "Then Jace's lawyer stands up. Smiling.",
+   "take": "episodes/ghostfull/takes/p5_10.wav",
+   "speed": 1,
+   "src": [
+    5,
+    10,
+    35.651
+   ]
+  },
+  {
+   "scene": "p5:twist",
+   "who": "JACE",
+   "text": "2 million dollars. Did GHOST ever pay taxes on it?",
+   "take": "episodes/ghostfull/takes/p5_11.wav",
+   "speed": 1,
+   "src": [
+    5,
+    11,
+    38.233
+   ]
+  },
+  {
+   "scene": "p5:twist",
+   "who": "NARRATOR",
+   "text": "You didn't. And the man in the back row? IRS.",
+   "take": "episodes/ghostfull/takes/p5_12.wav",
+   "speed": 1,
+   "src": [
+    5,
+    12,
+    41.801
+   ]
+  },
+  {
+   "scene": "p5:twist",
+   "who": "MOM",
+   "text": "Baby... tell me you paid taxes.",
+   "take": "episodes/ghostfull/takes/p5_13.wav",
+   "speed": 1,
+   "src": [
+    5,
+    13,
+    45.846
+   ]
+  },
+  {
+   "scene": "p6:hook",
+   "who": "NARRATOR",
+   "text": "You just paid 2 million dollars in taxes. You have 0.",
+   "take": "episodes/ghostfull/takes/p6_0.wav",
+   "speed": 1,
+   "src": [
+    6,
+    0,
+    0.0
+   ],
+   "chapter": "PART 6 · BROKE"
+  },
+  {
+   "scene": "p6:hook",
+   "who": "IRS",
+   "text": "Kids pay taxes too. Next time, file.",
+   "take": "episodes/ghostfull/takes/p6_1.wav",
+   "speed": 1,
+   "src": [
+    6,
+    1,
+    4.044
+   ]
+  },
+  {
+   "scene": "p6:secret",
+   "who": "NARRATOR",
+   "text": "And nobody knows. Not even Zoe.",
+   "take": "episodes/ghostfull/takes/p6_3.wav",
+   "speed": 1,
+   "src": [
+    6,
+    3,
+    11.274
+   ]
+  },
+  {
+   "scene": "p6:secret",
+   "who": "ZOE",
+   "text": "Friday's my birthday. You're taking me somewhere fancy, right?",
+   "take": "episodes/ghostfull/takes/p6_4.wav",
+   "speed": 1,
+   "src": [
+    6,
+    4,
+    13.851
+   ]
+  },
+  {
+   "scene": "p6:secret",
+   "who": "YOU",
+   "text": "Obviously.",
+   "take": "episodes/ghostfull/takes/p6_5.wav",
+   "speed": 1,
+   "src": [
+    6,
+    5,
+    17.314
+   ]
+  },
+  {
+   "scene": "p6:secret",
+   "who": "NARRATOR",
+   "text": "You have 12 dollars. And every brand just cancelled you.",
+   "take": "episodes/ghostfull/takes/p6_6.wav",
+   "speed": 1,
+   "src": [
+    6,
+    6,
+    18.385
+   ]
+  },
+  {
+   "scene": "p6:jace",
+   "who": "NARRATOR",
+   "text": "But Jace still lives next door. And he went through your trash.",
+   "take": "episodes/ghostfull/takes/p6_7.wav",
+   "speed": 1,
+   "src": [
+    6,
+    7,
+    22.183
+   ]
+  },
+  {
+   "scene": "p6:jace",
+   "who": "JACE",
+   "text": "An IRS letter? Broke GHOST. 1 million dollars for your channel.",
+   "take": "episodes/ghostfull/takes/p6_8.wav",
+   "speed": 1,
+   "src": [
+    6,
+    8,
+    25.645
+   ]
+  },
+  {
+   "scene": "p6:jace",
+   "who": "NARRATOR",
+   "text": "Say no, and Zoe finds out you're broke. Before her birthday.",
+   "take": "episodes/ghostfull/takes/p6_9.wav",
+   "speed": 1,
+   "src": [
+    6,
+    9,
+    30.633
+   ]
+  },
+  {
+   "scene": "p6:twist",
+   "who": "ZOE",
+   "text": "I booked us a table! 800 dollars!",
+   "take": "episodes/ghostfull/takes/p6_10.wav",
+   "speed": 1,
+   "src": [
+    6,
+    10,
+    34.217
+   ]
+  },
+  {
+   "scene": "p7:recap",
+   "who": "NARRATOR",
+   "text": "So you told the truth. On camera. Tonight.",
+   "take": "episodes/ghostfull/takes/p7_2.wav",
+   "speed": 1,
+   "src": [
+    7,
+    2,
+    6.696
+   ],
+   "chapter": "PART 7 · THE LIVE"
+  },
+  {
+   "scene": "p7:hook",
+   "who": "YOU",
+   "text": "I paid 2 million in taxes. I have 12 dollars.",
+   "take": "episodes/ghostfull/takes/p7_1.wav",
+   "speed": 1,
+   "src": [
+    7,
+    1,
+    3.544
+   ]
+  },
+  {
+   "scene": "p7:money",
+   "who": "NARRATOR",
+   "text": "Then the Super Chats started.",
+   "take": "episodes/ghostfull/takes/p7_3.wav",
+   "speed": 1,
+   "src": [
+    7,
+    3,
+    9.616
+   ]
+  },
+  {
+   "scene": "p7:money",
+   "who": "NARRATOR",
+   "text": "5 dollars. 50. 1,000. In 1 hour, fans sent 90,000 dollars.",
+   "take": "episodes/ghostfull/takes/p7_4.wav",
+   "speed": 1,
+   "src": [
+    7,
+    4,
+    11.328
+   ]
+  },
+  {
+   "scene": "p7:money",
+   "who": "YOU",
+   "text": "Guys... thank you.",
+   "take": "episodes/ghostfull/takes/p7_5.wav",
+   "speed": 1,
+   "src": [
+    7,
+    5,
+    17.328
+   ]
+  },
+  {
+   "scene": "p7:zoe",
+   "who": "NARRATOR",
+   "text": "But you forgot one thing. It's 8 PM. Friday.",
+   "take": "episodes/ghostfull/takes/p7_6.wav",
+   "speed": 1,
+   "src": [
+    7,
+    6,
+    18.721
+   ]
+  },
+  {
+   "scene": "p7:zoe",
+   "who": "ZOE",
+   "text": "Table for 2. He said he'd be here.",
+   "take": "episodes/ghostfull/takes/p7_7.wav",
+   "speed": 1,
+   "src": [
+    7,
+    7,
+    21.853
+   ]
+  },
+  {
+   "scene": "p7:zoe",
+   "who": "NARRATOR",
+   "text": "She's watching your live. Alone. On her birthday.",
+   "take": "episodes/ghostfull/takes/p7_8.wav",
+   "speed": 1,
+   "src": [
+    7,
+    8,
+    24.417
+   ]
+  },
+  {
+   "scene": "p7:jace",
+   "who": "JACE",
+   "text": "He's not coming, Zoe. Happy birthday.",
+   "take": "episodes/ghostfull/takes/p7_9.wav",
+   "speed": 1,
+   "src": [
+    7,
+    9,
+    28.225
+   ]
+  },
+  {
+   "scene": "p7:jace",
+   "who": "NARRATOR",
+   "text": "And Jace just paid the 800 dollars.",
+   "take": "episodes/ghostfull/takes/p7_10.wav",
+   "speed": 1,
+   "src": [
+    7,
+    10,
+    31.014
+   ]
+  },
+  {
+   "scene": "p8:new99",
+   "who": "NARRATOR",
+   "text": "This is the night that puts you 300,000 dollars in debt.",
+   "vis": [
+    8,
+    7.768
+   ]
+  },
+  {
+   "scene": "p8:recap",
+   "who": "NARRATOR",
+   "text": "So you bought the whole restaurant.",
+   "take": "episodes/ghostfull/takes/p8_2.wav",
+   "speed": 1,
+   "src": [
+    8,
+    2,
+    7.768
+   ],
+   "chapter": "PART 8 · THE RESTAURANT"
+  },
+  {
+   "scene": "p8:hook",
+   "who": "OWNER",
+   "text": "90,000, cash, tonight? Deal, kid.",
+   "take": "episodes/ghostfull/takes/p8_1.wav",
+   "speed": 1,
+   "src": [
+    8,
+    1,
+    4.115
+   ]
+  },
+  {
+   "scene": "p8:kick",
+   "who": "NARRATOR",
+   "text": "So the new owner made one rule.",
+   "take": "episodes/ghostfull/takes/p8_3.wav",
+   "speed": 1,
+   "src": [
+    8,
+    3,
+    9.523
+   ]
+  },
+  {
+   "scene": "p8:kick",
+   "who": "WAITRESS",
+   "text": "The new owner says: Jace, you're out.",
+   "take": "episodes/ghostfull/takes/p8_4.wav",
+   "speed": 1,
+   "src": [
+    8,
+    4,
+    11.659
+   ]
+  },
+  {
+   "scene": "p8:kick",
+   "who": "JACE",
+   "text": "Who's the new owner?",
+   "take": "episodes/ghostfull/takes/p8_5.wav",
+   "speed": 1,
+   "src": [
+    8,
+    5,
+    14.604
+   ]
+  },
+  {
+   "scene": "p8:kick",
+   "who": "NARRATOR",
+   "text": "He was on every TV in the room.",
+   "take": "episodes/ghostfull/takes/p8_6.wav",
+   "speed": 1,
+   "src": [
+    8,
+    6,
+    15.98
+   ]
+  },
+  {
+   "scene": "p8:kick",
+   "who": "ZOE",
+   "text": "He bought the whole restaurant... for me?",
+   "take": "episodes/ghostfull/takes/p8_7.wav",
+   "speed": 1,
+   "src": [
+    8,
+    7,
+    17.812
+   ]
+  },
+  {
+   "scene": "p8:debt",
+   "who": "NARRATOR",
+   "text": "5 million people watched Jace get kicked out. But you didn't read page 2.",
+   "take": "episodes/ghostfull/takes/p8_8.wav",
+   "speed": 1,
+   "src": [
+    8,
+    8,
+    19.718
+   ]
+  },
+  {
+   "scene": "p8:debt",
+   "who": "OWNER",
+   "text": "Good luck with the 300,000 dollars of debt.",
+   "take": "episodes/ghostfull/takes/p8_9.wav",
+   "speed": 1,
+   "src": [
+    8,
+    9,
+    24.09
+   ]
+  },
+  {
+   "scene": "p9:recap",
+   "who": "NARRATOR",
+   "text": "So you opened GHOST's restaurant. Live, every night.",
+   "take": "episodes/ghostfull/takes/p9_2.wav",
+   "speed": 1,
+   "src": [
+    9,
+    2,
+    7.394
+   ],
+   "chapter": "PART 9 · THE DEBT"
+  },
+  {
+   "scene": "p9:hook",
+   "who": "YOU",
+   "text": "Welcome to GHOST's! We're live!",
+   "take": "episodes/ghostfull/takes/p9_1.wav",
+   "speed": 1,
+   "src": [
+    9,
+    1,
+    4.982
+   ]
+  },
+  {
+   "scene": "p9:rush",
+   "who": "NARRATOR",
+   "text": "Night 1. 2,000 fans in the line. 5 million watching.",
+   "take": "episodes/ghostfull/takes/p9_3.wav",
+   "speed": 1,
+   "src": [
+    9,
+    3,
+    11.19
+   ]
+  },
+  {
+   "scene": "p9:rush",
+   "who": "NARRATOR",
+   "text": "40,000 dollars. In 1 night.",
+   "take": "episodes/ghostfull/takes/p9_4.wav",
+   "speed": 1,
+   "src": [
+    9,
+    4,
+    15.082
+   ]
+  },
+  {
+   "scene": "p9:zoe",
+   "who": "ZOE",
+   "text": "My boyfriend owns this place! Dinner's on him, everyone!",
+   "take": "episodes/ghostfull/takes/p9_5.wav",
+   "speed": 1,
+   "src": [
+    9,
+    5,
+    17.412
+   ]
+  },
+  {
+   "scene": "p9:zoe",
+   "who": "NARRATOR",
+   "text": "Zoe doesn't know about the debt. She brought her whole family. All 30 of them.",
+   "take": "episodes/ghostfull/takes/p9_6.wav",
+   "speed": 1,
+   "src": [
+    9,
+    6,
+    20.918
+   ]
+  },
+  {
+   "scene": "p9:zoe",
+   "who": "NARRATOR",
+   "text": "Restaurants keep about 5 cents a dollar. You made 2,000. Her family ate 2,100.",
+   "take": "episodes/ghostfull/takes/p9_7.wav",
+   "speed": 1,
+   "src": [
+    9,
+    7,
+    25.543
+   ]
+  },
+  {
+   "scene": "p9:jace",
+   "who": "NARRATOR",
+   "text": "Then Jace walked in. With a lawyer.",
+   "take": "episodes/ghostfull/takes/p9_8.wav",
+   "speed": 1,
+   "src": [
+    9,
+    8,
+    31.512
+   ]
+  },
+  {
+   "scene": "p9:jace",
+   "who": "JACE",
+   "text": "I bought your debt from the bank. You owe me now.",
+   "take": "episodes/ghostfull/takes/p9_9.wav",
+   "speed": 1,
+   "src": [
+    9,
+    9,
+    33.932
+   ]
+  },
+  {
+   "scene": "p9:jace",
+   "who": "JACE",
+   "text": "30 days. Or GHOST's is mine.",
+   "take": "episodes/ghostfull/takes/p9_10.wav",
+   "speed": 1,
+   "src": [
+    9,
+    10,
+    37.034
+   ]
+  },
+  {
+   "scene": "p10:new119",
+   "who": "NARRATOR",
+   "text": "Remember the prom from the start? This is how you get there.",
+   "vis": [
+    10,
+    4.886
+   ]
+  },
+  {
+   "scene": "p10:recap",
+   "who": "NARRATOR",
+   "text": "So you called Zoe's dad. The lawyer.",
+   "take": "episodes/ghostfull/takes/p10_1.wav",
+   "speed": 1,
+   "src": [
+    10,
+    1,
+    4.886
+   ],
+   "chapter": "PART 10 · THE DEAL"
+  },
+  {
+   "scene": "p10:office",
+   "who": "DAD",
+   "text": "You're 16. A loan signed by a minor? In court, it's gone.",
+   "take": "episodes/ghostfull/takes/p10_2.wav",
+   "speed": 1,
+   "src": [
+    10,
+    2,
+    7.746
+   ]
+  },
+  {
+   "scene": "p10:office",
+   "who": "NARRATOR",
+   "text": "In most US states, a minor can cancel almost any contract.",
+   "take": "episodes/ghostfull/takes/p10_3.wav",
+   "speed": 1,
+   "src": [
+    10,
+    3,
+    12.954
+   ]
+  },
+  {
+   "scene": "p10:office",
+   "who": "YOU",
+   "text": "So I owe Jace nothing?!",
+   "take": "episodes/ghostfull/takes/p10_4.wav",
+   "speed": 1,
+   "src": [
+    10,
+    4,
+    16.342
+   ]
+  },
+  {
+   "scene": "p10:office",
+   "who": "DAD",
+   "text": "Nothing. My price? Break up with Zoe. Tonight.",
+   "take": "episodes/ghostfull/takes/p10_5.wav",
+   "speed": 1,
+   "src": [
+    10,
+    5,
+    18.274
+   ]
+  },
+  {
+   "scene": "p10:hall",
+   "who": "NARRATOR",
+   "text": "Zoe doesn't know about the debt. Or the deal. She's right outside the door.",
+   "take": "episodes/ghostfull/takes/p10_6.wav",
+   "speed": 1,
+   "src": [
+    10,
+    6,
+    22.413
+   ]
+  },
+  {
+   "scene": "p10:burst",
+   "who": "ZOE",
+   "text": "Dad! GHOST is taking me to prom!",
+   "take": "episodes/ghostfull/takes/p10_7.wav",
+   "speed": 1,
+   "src": [
+    10,
+    7,
+    27.922
+   ]
+  },
+  {
+   "scene": "p11:recap",
+   "who": "NARRATOR",
+   "text": "So you took the deal. And kept her in secret.",
+   "take": "episodes/ghostfull/takes/p11_1.wav",
+   "speed": 1,
+   "src": [
+    11,
+    1,
+    5.982
+   ],
+   "chapter": "PART 11 · THE PROM"
+  },
+  {
+   "scene": "p11:floor",
+   "who": "NARRATOR",
+   "text": "It's a masquerade prom. 400 masks. Nobody can tell who's who.",
+   "take": "episodes/ghostfull/takes/p11_2.wav",
+   "speed": 1,
+   "src": [
+    11,
+    2,
+    8.981
+   ]
+  },
+  {
+   "scene": "p11:floor",
+   "who": "ZOE",
+   "text": "My dad thinks I came with Dev.",
+   "take": "episodes/ghostfull/takes/p11_3.wav",
+   "speed": 1,
+   "src": [
+    11,
+    3,
+    14.239
+   ]
+  },
+  {
+   "scene": "p11:floor",
+   "who": "NARRATOR",
+   "text": "She has no idea her dad wiped your debt to make you dump her.",
+   "take": "episodes/ghostfull/takes/p11_4.wav",
+   "speed": 1,
+   "src": [
+    11,
+    4,
+    16.24
+   ]
+  },
+  {
+   "scene": "p11:door",
+   "who": "NARRATOR",
+   "text": "Then the chaperone walks in. It's her dad.",
+   "take": "episodes/ghostfull/takes/p11_5.wav",
+   "speed": 1,
+   "src": [
+    11,
+    5,
+    19.447
+   ]
+  },
+  {
+   "scene": "p11:door",
+   "who": "DAD",
+   "text": "Zoe. Who's behind that mask?",
+   "take": "episodes/ghostfull/takes/p11_6.wav",
+   "speed": 1,
+   "src": [
+    11,
+    6,
+    22.034
+   ]
+  },
+  {
+   "scene": "p11:jace",
+   "who": "JACE",
+   "text": "Mr. Hale! I know who it is.",
+   "take": "episodes/ghostfull/takes/p11_7.wav",
+   "speed": 1,
+   "src": [
+    11,
+    7,
+    25.034
+   ]
+  },
+  {
+   "scene": "p12:new134",
+   "who": "NARRATOR",
+   "text": "Which brings us back to right now.",
+   "vis": [
+    12,
+    0.0
+   ]
+  },
+  {
+   "scene": "p12:unmask",
+   "who": "DAD",
+   "text": "Take off the mask, son. Right now.",
+   "take": "episodes/ghostfull/takes/p12_0.wav",
+   "speed": 1,
+   "src": [
+    12,
+    0,
+    0.0
+   ],
+   "chapter": "PART 12 · THE MASK"
+  },
+  {
+   "scene": "p12:unmask",
+   "who": "JACE",
+   "text": "Go on, GHOST. Show him.",
+   "take": "episodes/ghostfull/takes/p12_2.wav",
+   "speed": 1,
+   "src": [
+    12,
+    2,
+    6.684
+   ]
+  },
+  {
+   "scene": "p12:unmask",
+   "who": "NARRATOR",
+   "text": "So you don't let Jace do it. You do it yourself.",
+   "take": "episodes/ghostfull/takes/p12_3.wav",
+   "speed": 1,
+   "src": [
+    12,
+    3,
+    9.049
+   ]
+  },
+  {
+   "scene": "p12:unmask",
+   "who": "YOU",
+   "text": "It's me, sir. And I'm not leaving her.",
+   "take": "episodes/ghostfull/takes/p12_4.wav",
+   "speed": 1,
+   "src": [
+    12,
+    4,
+    11.634
+   ]
+  },
+  {
+   "scene": "p12:fallout",
+   "who": "DAD",
+   "text": "Then the deal is off. Jace, he's all yours.",
+   "take": "episodes/ghostfull/takes/p12_5.wav",
+   "speed": 1,
+   "src": [
+    12,
+    5,
+    14.116
+   ]
+  },
+  {
+   "scene": "p12:fallout",
+   "who": "ZOE",
+   "text": "What deal? Dad... you paid him to dump me?!",
+   "take": "episodes/ghostfull/takes/p12_6.wav",
+   "speed": 1,
+   "src": [
+    12,
+    6,
+    16.767
+   ]
+  },
+  {
+   "scene": "p12:fallout",
+   "who": "NARRATOR",
+   "text": "400 masks turn around. And every phone is filming.",
+   "take": "episodes/ghostfull/takes/p12_7.wav",
+   "speed": 1,
+   "src": [
+    12,
+    7,
+    20.294
+   ]
+  },
+  {
+   "scene": "p12:viral",
+   "who": "NARRATOR",
+   "text": "By morning, the clip has 30 million views. GHOST picked her over 300,000 dollars.",
+   "take": "episodes/ghostfull/takes/p12_8.wav",
+   "speed": 1,
+   "src": [
+    12,
+    8,
+    24.889
+   ]
+  },
+  {
+   "scene": "p12:viral",
+   "who": "DEV",
+   "text": "Bro. 3 brands. 1 million dollars. For one video.",
+   "take": "episodes/ghostfull/takes/p12_9.wav",
+   "speed": 1,
+   "src": [
+    12,
+    9,
+    30.527
+   ]
+  },
+  {
+   "scene": "p12:pay",
+   "who": "NARRATOR",
+   "text": "Monday. You knock on Jace's door. And pay him. All 300,000.",
+   "take": "episodes/ghostfull/takes/p12_10.wav",
+   "speed": 1,
+   "src": [
+    12,
+    10,
+    35.346
+   ]
+  },
+  {
+   "scene": "p12:pay",
+   "who": "JACE",
+   "text": "Wait. You actually had it?",
+   "take": "episodes/ghostfull/takes/p12_11.wav",
+   "speed": 1,
+   "src": [
+    12,
+    11,
+    40.409
+   ]
+  },
+  {
+   "scene": "p12:pay",
+   "who": "NARRATOR",
+   "text": "Then a black car stops outside. Zoe's dad. With a folder.",
+   "take": "episodes/ghostfull/takes/p12_12.wav",
+   "speed": 1,
+   "src": [
+    12,
+    12,
+    42.843
+   ]
+  },
+  {
+   "scene": "p12:pay",
+   "who": "DAD",
+   "text": "Those brand deals need a lawyer. 10 percent. And dinner on Sundays.",
+   "take": "episodes/ghostfull/takes/p12_13.wav",
+   "speed": 1,
+   "src": [
+    12,
+    13,
+    46.882
+   ]
+  },
+  {
+   "scene": "p12:end",
+   "who": "ZOE",
+   "text": "Told you, Dad. I'm marrying GHOST.",
+   "take": "episodes/ghostfull/takes/p12_14.wav",
+   "speed": 1,
+   "src": [
+    12,
+    14,
+    50.907
+   ]
+  },
+  {
+   "scene": "p12:end",
+   "who": "NARRATOR",
+   "text": "GHOST. 16. 8 million subscribers. And the girl. Would you have taken the 300,000 instead?",
+   "take": "episodes/ghostfull/takes/p12_15.wav",
+   "speed": 1,
+   "src": [
+    12,
+    15,
+    53.634
+   ]
+  },
+  {
+   "scene": "p12:new150",
+   "who": "NARRATOR",
+   "text": "Want another story like this? It's right here.",
+   "vis": [
+    12,
+    53.634
+   ],
+   "endcard": true
+  },
+  {
+   "scene": "p12:new150",
+   "who": "NARRATOR",
+   "text": "",
+   "vis": [
+    12,
+    56.634
+   ],
+   "endcard": true,
+   "take": "episodes/ghostfull/takes/hold.wav",
+   "speed": 1
+  }
+ ]
+}

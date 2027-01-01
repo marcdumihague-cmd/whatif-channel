@@ -228,7 +228,7 @@ G09★ | 9 | Revenge against $300,000 with a visible price.
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 8 | Same look as Part 1 on purpose; new: colour that changes owner, a mother as the calm villain.
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ | yes | 2-4 s the same cell for 2.5 s (crash added); 6.8 s a long run (dark driver added); 17.6 s a frozen video (Dean now lifts the phone); 26 s a frozen offer (money grows); 28 s Lia seemed to talk (closed smile); 13 s bar over the eye (moved).
+Z01★ | yes | 2-4 s the same cell for 2.5 s (crash added); 6.8 s a long run (dark driver added); 17.6 s a frozen video (Dean now lifts the phone); 26 s a frozen offer (money grows); 28 s Lia seemed to talk (closed smile); 13 s bar over the eye (moved). New round 12-31, from big pictures: in the hug your face was hidden behind her hair (now both faces next to each other), bars ran over 5 faces (now a gap as wide as a head), the phone lay on the eyes of the mom and Lia (pose moved in the kit).
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | Those six, the mom listening in the doorway at 15 s, the empty panel at 4.15 s and the lamps that shone over the faces.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
@@ -239,4 +239,67 @@ Z05 | yes | In lessons.md: bars of a cell sit at fixed places, so put a face bet
 Z04 | yes | Second look on the final sheet as a stranger: story clear without Part 1.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added without being asked: the bars open for you and close on him, the dark driver, the mom in the doorway at 15 s (seen again on a second watch), the video that turns into the call, the growing money, the cost of each choice under the cards.
-VERDICT: PASS 2026-12-31 12:48 UTC [ab9f88d1a786218d3289d91865205c86]
+
+S33★ | yes | Compared again on 12-31. 1) Dean goes to prison and she hugs you: happy, but over. 2) the mom begs: no choice. 3) chosen: the mom pays you to lie to the girl you did it for. Feeling at the last picture: "she trusts me and I have the money in my hand"
+S34★ | yes | The mom stands in the doorway at 16 s before she decides the ending at 23 s; the video on the phone has been there since Part 1; $300,000 answers what a year of your life is worth
+S35★ | yes | Not the last part; you and Lia have your own moment at 15-18 s, and both faces can be seen in it now
+P31★ | yes | Phone at the ear and not on the eye 6, 22, 23 s; money in the hand 27 s; her arms round your chest 17 s; tears under the eyes 14 s; letter D on the chest 10 s
+P32★ | yes | 35.5 s: she smiles at you, you look at the money, both faces whole, the two choices above. One clear thought
+F10★ | yes | Two rounds of 6 big pages: old file (hidden face, bars, phone on eyes), new file
+G11★ | 8 | Weakest: Dean's plea at 10 s is short. The last third is stronger than the start: the mom turns the win into a choice
+Z07★ | fixed | "Why can't I see his face in the hug": fixed. "The phone is on her eye": fixed. About the ending: "take the money, she'll never know": that is B. About a body: "long necks": this comic style, same as in the kidney series
+
+I12★ | yes | You hold the proof: the video on the phone. Known since the first line (she has seen it), visible at 5 s, and at 9 s you sit smirking in his getaway car. From 23 s the same video can lock her mom up too
+K04★ | yes | "I Went To Jail For My Crush's Brother (Part 2)": one sentence, no full stop, the title of Part 1 (22,636 views as a trial). On screen MY CRUSH KNOWS THE TRUTH reads as one sentence over two lines
+
+LOOKED AT [ec1f66db29504353569e6f80a8074ed0]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | You let him | Lia cries and screams at her brother in front of the house, orange title over them | ok
+LOOK 1.0 | to jail for you?! | Above: she shouts at him, tags YOUR CRUSH and HER BROTHER; below: you in the orange hoodie | ok
+LOOK 2.0 | You did a | You in the cell, face between two bars, tag 1 YEAR | ok
+LOOK 3.0 | year in jail for his | Above the cell, below the crashed car slides in | ok
+LOOK 4.0 | for his crash. Now she's | Dean at the wheel with his mouth open, spider web crack in the glass | ok
+LOOK 5.0 | seen the video. | Phone plays Dean laughing, Lia next to it cries, card YOU VOTED: SHOW HER | ok
+LOOK 6.0 | He runs for | Dean runs off, Lia has the phone at her ear, angry, both eyes free | ok
+LOOK 7.0 | for his car. But this | Same, one leg in the air, PART 2 at the top | ok
+LOOK 8.0 | But this time, you're in | Below: a dark shape behind the wheel of his car | ok
+LOOK 9.0 | the driver's seat. | Light on: it's you with a smirk, tag YOU; above Dean's mouth falls open | ok
+LOOK 10.0 | Please, man! I | Dean begs with folded hands and tears, you beside him, angry | ok
+LOOK 11.0 | can't go to prison! | Same, closer, white police lights take turns behind them | ok
+LOOK 12.0 | You did 1 year | You in the cell again, 1 YEAR, whole face to be seen | ok
+LOOK 13.0 | year for him. Now he | The bars slide away, you stand free in the cell | ok
+LOOK 14.0 | he gets 10. | Dean in the orange hoodie behind the bars, crying, 10 YEARS | ok
+LOOK 15.0 | You lost a whole | Lia in the doorway, hand on her chest, tears | ok
+LOOK 16.0 | whole year... for me? | Below: you look at her, her mom stands dark in the doorway behind you | ok
+LOOK 17.0 | She finally hugs | She hugs you, your face now next to hers, first shocked | ok
+LOOK 18.0 | finally hugs you. But the | Both of you smile, her arms round your chest | ok
+LOOK 19.0 | is still playing. | The phone still plays: Dean lifts a phone to his ear | ok
+LOOK 20.0 | The night they | You crying in the back of a police car behind the cage, THAT NIGHT | ok
+LOOK 21.0 | locked you up, Dean called | Same, closer, your eyes free between the wires | ok
+LOOK 22.0 | called his mom. | Below: Dean in the crashed car with a phone at his ear, eyes free | ok
+LOOK 23.0 | Good. Let that | Her mom on the phone in the dark doorway, tag HER MOM | ok
+LOOK 24.0 | that loser rot in there. | She talks with a smile, phone at the side of her head | ok
+LOOK 24.5 | loser rot in there. Nobody | She keeps smiling, a bit closer, both eyes to be seen | ok
+LOOK 25.0 | rot in there. Nobody will | Her mouth shut, very pleased with herself | ok
+LOOK 25.5 | there. Nobody will miss him. | Below: you in the cell, small and crying: the loser she means | ok
+LOOK 26.0 | Nobody will miss him. | Same two pictures, her grin above your tears | ok
+LOOK 26.5 | will miss him. | Same, the words on your hoodie and not on your face | ok
+LOOK 27.0 | $300,000. And Lia | The mom holds out one bundle of money, you are shocked | ok
+LOOK 27.5 | $300,000. And Lia | Three bundles in her hand now, she smiles | ok
+LOOK 28.0 | $300,000. And Lia | Five bundles, the pile goes on growing | ok
+LOOK 28.5 | $300,000. And Lia | Six bundles, your mouth still open, her brows down | ok
+LOOK 29.0 | $300,000. And Lia never hears | Below: Lia smiles, knows nothing; tag $300,000 above | ok
+LOOK 29.5 | Lia never hears that. | You turn angry, the mom talks on | ok
+LOOK 30.0 | never hears that. | Lia with folded hands, happy, mouth shut | ok
+LOOK 30.5 | never hears that. | Same, your look at her mom stays hard | ok
+LOOK 31.0 | Send her mom | Card A turns in over the mom behind bars | ok
+LOOK 31.5 | Send her mom to prison | LOCK MOM UP, Lia loses everyone; below Lia cries: the price of A | ok
+LOOK 32.0 | to prison too? Or take | Both cards readable, the mom scared in A | ok
+LOOK 32.5 | to prison too? Or take | Same, the mom smug in B, Lia's tears below | ok
+LOOK 33.0 | too? Or take the money, | Below: Lia smiles beside you, you hold the money and look away | ok
+LOOK 33.5 | the money, and lie to | Same, worried eyes: the price of B | ok
+LOOK 34.0 | and lie to Lia? A | Pill Follow for Part 3 over your hair, not on your face | ok
+LOOK 34.5 | lie to Lia? A or | Same, you look at the money, the cards shine | ok
+LOOK 35.0 | Lia? A or B? | The pill gets its tick, words A or B? on the hands | ok
+LOOK 35.5 | A or B? | Last picture: she trusts you, you have the money, both faces free | ok
+VERDICT: PASS 2026-12-31 20:26 UTC [ec1f66db29504353569e6f80a8074ed0]

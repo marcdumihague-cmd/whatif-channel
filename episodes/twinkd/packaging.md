@@ -1,5 +1,5 @@
 # Packaging: twinkd (Instagram trial, Ghost account; redraw of twin1)
-**Status: finished files wait for the user's OK. Not posted.**
+**Status: posted as a Ghost trial 2026-12-29 (user OK).**
 Title: My Twin Stole My Crush With My Own Face (Part 1)
 Hook on screen: SAME FACE / HE STOLE MY CRUSH
 Look: black-and-white comic page like kidney1, but only 2 colours: BLUE = you, RED = your twin

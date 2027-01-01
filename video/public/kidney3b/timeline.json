@@ -1,0 +1,246 @@
+{
+ "duration": 42.663,
+ "lines": [
+  {
+   "id": "where",
+   "scene": "hall",
+   "who": "DOCTOR",
+   "text": "His heart is stopping! Where's the donor?",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.13,
+   "at": [
+    0.0,
+    0.16,
+    0.38,
+    0.69,
+    1.32,
+    1.56,
+    1.64
+   ]
+  },
+  {
+   "id": "ran",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "The donor is Brett. He hates you. And he just ran.",
+   "hit": true,
+   "start": 2.31,
+   "end": 5.662,
+   "at": [
+    2.31,
+    2.45,
+    2.63,
+    2.89,
+    3.45,
+    3.55,
+    3.79,
+    4.63,
+    4.69,
+    4.79,
+    5.01
+   ]
+  },
+  {
+   "id": "recap",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You gave your last good kidney to your crush's dad. In secret. And Brett took the credit.",
+   "start": 5.962,
+   "end": 11.195,
+   "at": [
+    5.96,
+    6.18,
+    6.34,
+    6.5,
+    6.7,
+    6.98,
+    7.2,
+    7.5,
+    7.6,
+    7.96,
+    8.98,
+    9.02,
+    10.1,
+    10.16,
+    10.34,
+    10.62,
+    10.74
+   ]
+  },
+  {
+   "id": "deal",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You told them the truth. So he named his price. 500,000 dollars.",
+   "start": 11.375,
+   "end": 15.818,
+   "at": [
+    11.38,
+    11.6,
+    11.79,
+    11.96,
+    12.05,
+    12.98,
+    13.07,
+    13.21,
+    13.38,
+    13.55,
+    14.49,
+    15.11
+   ]
+  },
+  {
+   "id": "thanks",
+   "scene": "truck",
+   "who": "BRETT",
+   "text": "Thanks for the money, loser! Good luck in there!",
+   "hit": true,
+   "start": 16.118,
+   "end": 18.373,
+   "at": [
+    16.12,
+    16.36,
+    16.56,
+    16.64,
+    16.78,
+    17.42,
+    17.5,
+    17.72,
+    17.9
+   ]
+  },
+  {
+   "id": "coward",
+   "scene": "hall",
+   "who": "DAD",
+   "text": "I paid you to save him! You coward!",
+   "start": 18.673,
+   "end": 20.934,
+   "at": [
+    18.67,
+    19.05,
+    19.25,
+    19.51,
+    19.61,
+    19.89,
+    20.21,
+    20.53
+   ]
+  },
+  {
+   "id": "ten",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "10 minutes left. No kidney. Then Ivy rolls up her sleeve.",
+   "start": 21.234,
+   "end": 26.254,
+   "at": [
+    21.23,
+    22.31,
+    22.59,
+    23.53,
+    23.53,
+    24.55,
+    24.55,
+    24.91,
+    25.27,
+    25.51,
+    25.63
+   ]
+  },
+  {
+   "id": "test",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "Test me. I don't care what it costs.",
+   "start": 26.434,
+   "end": 28.766,
+   "at": [
+    26.43,
+    26.82,
+    27.45,
+    27.57,
+    27.73,
+    27.89,
+    28.09,
+    28.19
+   ]
+  },
+  {
+   "id": "match",
+   "scene": "lab",
+   "who": "DOCTOR",
+   "text": "She's a match. But her heart is weak. She might not wake up.",
+   "hit": true,
+   "start": 29.066,
+   "end": 32.48,
+   "at": [
+    29.07,
+    29.65,
+    29.71,
+    30.33,
+    30.47,
+    30.55,
+    30.75,
+    30.87,
+    31.49,
+    31.63,
+    31.77,
+    31.95,
+    32.13
+   ]
+  },
+  {
+   "id": "no",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "No. He gave me his kidney. So give it back to him.",
+   "hit": true,
+   "start": 32.78,
+   "end": 36.14,
+   "at": [
+    32.78,
+    33.7,
+    33.78,
+    33.96,
+    34.12,
+    34.24,
+    34.94,
+    35.06,
+    35.26,
+    35.38,
+    35.58,
+    35.78
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Take Ivy's kidney, and risk her life? Or take yours back, and lose her dad? A or B?",
+   "start": 36.32,
+   "end": 41.463,
+   "at": [
+    36.32,
+    36.58,
+    36.92,
+    37.48,
+    37.52,
+    37.68,
+    37.86,
+    38.69,
+    38.74,
+    38.9,
+    39.06,
+    39.58,
+    39.62,
+    39.76,
+    39.94,
+    40.73,
+    40.84,
+    41.08
+   ]
+  }
+ ]
+}

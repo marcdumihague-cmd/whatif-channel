@@ -1,0 +1,22 @@
+{
+ "title": "My Crush's Dad Doesn't Know I Own His School (Part 1)",
+ "series": "school",
+ "part": 1,
+ "pace": {"gap": 0.18, "scene_gap": 0.3},
+ "cast": {"NARRATOR": "narrator", "YOU": "you", "ZARA": "lily", "DAD": "dad"},
+ "facts": [],
+ "lines": [
+  {"scene": "class", "who": "DAD", "text": "Broke kids sit in the back. And stay away from my daughter.", "hit": true},
+  {"scene": "class", "who": "NARRATOR", "text": "He's the principal. He has no idea you just bought his school.", "hit": true},
+  {"scene": "will", "who": "NARRATOR", "text": "Last month, your grandpa left you 2 billion dollars. Last week, you bought this school."},
+  {"scene": "will", "who": "NARRATOR", "text": "You're 16. So nobody knows. Not even her."},
+  {"scene": "class2", "who": "ZARA", "text": "Dad! Stop. He's my best friend."},
+  {"scene": "class2", "who": "DAD", "text": "Friend. Keep it that way."},
+  {"scene": "list", "who": "NARRATOR", "text": "Friday. The new owner gets the staff list. 30 jobs to cut."},
+  {"scene": "list", "who": "NARRATOR", "text": "Name number 1.", "hit": true},
+  {"scene": "hall", "who": "ZARA", "text": "If my dad loses this job, we lose the house."},
+  {"scene": "door", "who": "NARRATOR", "text": "Then the door opens. It's her dad. Here to beg the new owner."},
+  {"scene": "door", "who": "DAD", "text": "Please. Whoever you are. I have a daughter.", "hit": true},
+  {"scene": "end", "who": "NARRATOR", "text": "Fire him, or save his job? A or B?"}
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "duration": 52.399,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "Kid! Pay my bail! I'll give you anything!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.321,
+   "at": [
+    0.0,
+    0.52,
+    0.64,
+    0.84,
+    1.44,
+    1.52,
+    1.64,
+    1.8
+   ]
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Yesterday he called you a thief. Today he's begging. Through glass.",
+   "hit": true,
+   "start": 2.501,
+   "end": 6.69,
+   "at": [
+    2.5,
+    3.02,
+    3.36,
+    3.52,
+    3.7,
+    3.93,
+    4.62,
+    4.76,
+    5.04,
+    5.92,
+    6.06
+   ]
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You're 16. You secretly own his company. He paid a man to steal it.",
+   "start": 6.99,
+   "end": 11.95,
+   "at": [
+    6.99,
+    7.41,
+    9.01,
+    9.01,
+    9.01,
+    9.23,
+    9.39,
+    10.67,
+    10.69,
+    10.85,
+    10.95,
+    11.15,
+    11.29,
+    11.47
+   ]
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "You could leave him in jail. But Ella gets a say.",
+   "start": 12.13,
+   "end": 15.117,
+   "at": [
+    12.13,
+    12.53,
+    12.65,
+    12.81,
+    12.99,
+    13.05,
+    13.91,
+    14.05,
+    14.33,
+    14.47,
+    14.63
+   ]
+  },
+  {
+   "scene": "visit",
+   "who": "DAD",
+   "text": "Ella, baby. Tell him to pay. I'm your dad.",
+   "start": 15.417,
+   "end": 18.894,
+   "at": [
+    15.42,
+    16.12,
+    16.8,
+    16.96,
+    17.12,
+    17.22,
+    18.09,
+    18.24,
+    18.32
+   ]
+  },
+  {
+   "scene": "visit",
+   "who": "YOU",
+   "text": "This is 1 million dollars. Your bail.",
+   "start": 19.074,
+   "end": 21.402,
+   "at": [
+    19.07,
+    19.25,
+    19.37,
+    19.57,
+    20.08,
+    20.66,
+    20.79
+   ]
+  },
+  {
+   "scene": "visit",
+   "who": "DAD",
+   "text": "Yes! Give it to me! Slide it under!",
+   "start": 21.582,
+   "end": 24.289,
+   "at": [
+    21.58,
+    22.56,
+    22.68,
+    22.84,
+    23.0,
+    23.38,
+    23.54,
+    23.76
+   ]
+  },
+  {
+   "scene": "payoff",
+   "who": "YOU",
+   "text": "You said I can't even afford her dinner. So it's hers.",
+   "hit": true,
+   "start": 24.589,
+   "end": 28.092,
+   "at": [
+    24.59,
+    25.15,
+    25.31,
+    25.49,
+    25.81,
+    25.91,
+    26.07,
+    26.29,
+    27.07,
+    27.11,
+    27.37
+   ]
+  },
+  {
+   "scene": "payoff",
+   "who": "ELLA",
+   "text": "It's for my own place, Dad. Far away from you.",
+   "hit": true,
+   "start": 28.272,
+   "end": 31.598,
+   "at": [
+    28.27,
+    28.55,
+    28.67,
+    28.83,
+    29.31,
+    29.62,
+    30.47,
+    30.51,
+    30.77,
+    31.07
+   ]
+  },
+  {
+   "scene": "payoff",
+   "who": "NARRATOR",
+   "text": "The guard drags him back. Past every laughing inmate.",
+   "start": 31.778,
+   "end": 35.105,
+   "at": [
+    31.78,
+    31.92,
+    32.16,
+    32.62,
+    32.78,
+    33.79,
+    33.88,
+    34.22,
+    34.56
+   ]
+  },
+  {
+   "scene": "payoff",
+   "who": "DAD",
+   "text": "Ella! Ella, wait!",
+   "start": 35.285,
+   "end": 37.045,
+   "at": [
+    35.28,
+    36.36,
+    36.68
+   ]
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "That night, your phone buzzes.",
+   "start": 37.345,
+   "end": 39.166,
+   "at": [
+    37.34,
+    37.56,
+    38.19,
+    38.37,
+    38.6
+   ]
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "He's out. Somebody paid his bail.",
+   "hit": true,
+   "start": 39.346,
+   "end": 41.981,
+   "at": [
+    39.35,
+    39.75,
+    41.05,
+    41.05,
+    41.21,
+    41.41
+   ]
+  },
+  {
+   "scene": "twist",
+   "who": "YOU",
+   "text": "Who would pay a million dollars for him?",
+   "start": 42.161,
+   "end": 44.38,
+   "at": [
+    42.16,
+    42.54,
+    42.7,
+    42.86,
+    43.06,
+    43.36,
+    44.04,
+    44.08
+   ]
+  },
+  {
+   "scene": "twist",
+   "who": "NARRATOR",
+   "text": "The bank says it came from your company. Your own account.",
+   "hit": true,
+   "start": 44.56,
+   "end": 47.116,
+   "at": [
+    44.56,
+    44.7,
+    44.88,
+    45.14,
+    45.26,
+    45.46,
+    45.64,
+    45.76,
+    46.38,
+    46.48,
+    46.64
+   ]
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Find the traitor in your company, or make her dad talk? Which one would you pick?",
+   "start": 47.416,
+   "end": 51.199,
+   "at": [
+    47.42,
+    47.68,
+    47.77,
+    47.98,
+    48.22,
+    48.28,
+    49.01,
+    49.06,
+    49.18,
+    49.3,
+    49.44,
+    50.3,
+    50.36,
+    50.54,
+    50.68,
+    50.78
+   ]
+  }
+ ]
+}

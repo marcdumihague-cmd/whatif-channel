@@ -86,7 +86,7 @@ S27★ | yes | A = you see his face now, but he may run again; B = you get every
 <!-- For each option: the next 2-3 parts in one line each. Neither ends the story early. (U) -->
 S28★ | yes | A: he denies you, then runs. B: the bank, then the brother at the door.
 <!-- The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U) -->
-S29 | yes | About 5 s, Follow for Part 2 on screen.
+S29 | fixed | 'Option A: walk in, and say, hi, Dad. Or option B: take it all, while he sleeps?' 17 words, 5.5 s, each letter in front of its option, Follow for Part 2 on screen.
 <!-- The title's and hook card's promise is paid off. In which second? -->
 S31 | yes | Title paid off in the first line.
 <!-- Put it next to the best video of this account (Ghost: kidney1, 454K; own1, 638K). First line, stakes by second 5, villain, twist, choice: on which poi -->
@@ -94,7 +94,7 @@ S32★ | yes | Against kidney1: more fun, less sad; the trick at 22 s is stronge
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
-V01★ | yes | Final file transcribed again: every line right, no warnings.
+V01★ | fixed | 2027-01-01: the user heard '...or B?' without the A. New ending, finished file transcribed again, last line exactly: "Option A, walk in and say hi dad. Or option B. Take it all while he sleeps." All other lines right too.
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
 V02★ | yes | mix.py stops if the first line isn't at least 1.5 dB louder than every other line and 8 dB above the music; it passed.
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
@@ -232,15 +232,80 @@ G09★ | 9 | A brother, and a dad who hides in the dark.
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 9 | "A dead man can't own a house" is new.
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ | yes | 3.5 s and 17 s open mouths; 5 s label outside; 24.5 s empty page; 35 s dad too dark: all fixed.
+Z01★ | yes | 3.5 s and 17 s open mouths; 5 s label outside; 24.5 s empty page; 35 s dad too dark: all fixed. New round 12-31, from big pictures: gate bars ran through the eyes in 9 shots incl. the last one (gap widened); the money hung under the lender's hands; the boat stuck out of its card; nobody walked while the voice said 'you followed'; the lights were on again after 'Turn off the lights': all redrawn.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | Those, and the raised glass on the toast.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
 Z03★ | yes | Yes: the trick is clever and easy to get.
 <!-- Did this video teach us something that makes the NEXT videos better, and that isn't in this list yet? Then add it on `main` and name it here. If not,  -->
-Z05 | n/a | Nothing new that isn't in the list.
+Z05 | yes | S29 and V01 got the letter rule, and the tool now listens to the ending itself.
 <!-- Made by lockedin or misterwhatif: Ghost looked at the finished file too, before the trial. Made by Ghost: a second look with fresh eyes, at least one  -->
-Z04 | yes | Looked at again after the necklace film was finished.
+Z04 | yes | The whole list again on the new file (01-01): 53 big pictures looked at, sound read back word for word.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added unasked: same curls and eyes for the brother, dad raises his glass on "To my kid!", the lights really go out, the debt money and the pool in one picture line.
-VERDICT: PASS 2026-12-31 15:05 UTC [b9577041414ea72e8b84a9b2487f3b0b]
+
+S33★ | yes | Compared on 12-31, after the script (the question is newer). 1) you storm in and shout: good, but the plan against him is gone. 2) police take him: over at once. 3) chosen: you smile at the gate of the dark house, he thinks he is safe. Feeling at the last picture: "he has no idea what is coming"
+S34★ | yes | Second 29 brings in the brother: he is new, but he IS the twist and the price of option B. Dad, lender, debt and house are all known by second 17
+S35★ | yes | Part 1, not the last part: you and dad stand face to face at 35-37 s and nothing is settled on purpose
+P31★ | yes | Money lies in the lender's hands 11 s, box in both your arms 10 s, glass in dad's fist 17 s, -$200,000 on the chest 9 s, tears start at the eyes 4 s
+P32★ | yes | 40.5 s: your smiling face large and free between two bars, dark blue night around it, both cards above; simple, but one clear thing to look at
+F10★ | yes | 7 big pages of the old file gave five faults, fixed, then all 7 pages of the new file looked at again
+G11★ | 8 | Weakest: 24-28 s, three cards on a plain turquoise field, no person in it for 5 s. What pulls on: a dead man's house is legally his child's, and then there are two children
+Z07★ | fixed | "Bars on his eye the whole video": fixed. "Who is he following, they both just stand there": fixed. "He turned the lights off and they're on again": fixed. About the ending: "just call the police": he may run again (A), and in B the brother loses his home. About a body: "why does the kid have the same hair": good, that is how you see he is your brother
+
+LOOKED AT [e028cd7c80f19ce911d487affe045536]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | My kid is | Dad in an orange flower shirt by his pool, laughing with his mouth wide open, green title above his hair, a drink on the table | ok
+LOOK 1.0 | is still paying for my | Same with a closed smile, whole title readable against the night sky | ok
+LOOK 2.0 | for my funeral! What an | Top: dad laughs; bottom: you between two gate bars, eyes wide, label YOU | ok
+LOOK 3.0 | What an idiot! | Same pair, dad grins with teeth, both your eyes free between the bars | ok
+LOOK 4.0 | You buried your dad 3 | Rain, you with tears and folded hands next to a grave DAD, MISSED FOREVER | ok
+LOOK 5.0 | 3 years ago. | Same closer, 3 YEARS AGO in the grey sky, flowers on fresh earth | ok
+LOOK 6.0 | He left you 200,000 | You alone before purple flats at night, eyes shut | ok
+LOOK 7.0 | you 200,000 dollars of debt. | A red -$200,000 lands above your hair, your teeth clenched | ok
+LOOK 8.0 | dollars of debt. You sold | The debt still hangs over your hair, teeth clenched, both hands hang whole at your sides | ok
+LOOK 9.0 | sold your car, and worked | Top: you crying with -$200,000 on your chest; bottom: blue car leaves, SOLD, money in the air | ok
+LOOK 10.0 | and worked every night. | Bottom: you carry a big box between full shelves, sad | ok
+LOOK 11.0 | Same time next | Lender with black hair and leather jacket smirks, a stack of money in his clasped hands | ok
+LOOK 12.0 | time next month, kid. | He closer on top, below you look down, words on your hood | ok
+LOOK 13.0 | (no voice) | The next picture slides in: you both walk to the right, he in front, you glaring behind him | ok
+LOOK 14.0 | tonight, you followed the man | Both walk with swinging arms, he looks ahead, you glare at his back | ok
+LOOK 15.0 | who takes your money. To | Same, he does not notice you, words over the pavement | ok
+LOOK 16.0 | money. To this house. | Bottom: the white villa with lit windows and the pool, words on the wall | ok
+LOOK 17.0 | To my kid! | Dad laughs and lifts his glass, the lender next to him smirks: they know each other | ok
+LOOK 18.0 | To my kid! The best | Dad and the lender laugh on top, your picture slides in below: tears between the bars | ok
+LOOK 19.0 | worker I ever had! | Your tears still run but your brows go down: sad turns into angry, face between the bars | ok
+LOOK 20.0 | But your dad | You at the tall gate with golden points, brows down, nothing over your eyes | ok
+LOOK 21.0 | dad forgot one thing. He's | One corner of your mouth goes up: you have an idea | ok
+LOOK 22.0 | thing. He's dead. | Smile on top, below a paper YOUR DAD with a red DEAD stamp, words under it | ok
+LOOK 23.0 | a dead man can't own | Dad small before his villa with both arms up in joy | ok
+LOOK 24.0 | own a house. The pool, | A big red cross falls on the house behind him, his face stays free | ok
+LOOK 25.0 | house. The pool, the boat, | First card POOL, drawing whole inside its card | ok
+LOOK 26.0 | the boat, 9 million dollars. | POOL, BOAT and $9,000,000, the boat no longer sticks out of its card | ok
+LOOK 27.0 | 9 million dollars. It all | Same three cards, all words readable, money whole | ok
+LOOK 28.0 | goes to his only child. | Green YOURS under each of the three, one after another | ok
+LOOK 29.0 | his only child. | Same three with YOURS, the words 'his only child' below them | ok
+LOOK 29.5 | Daddy? There's somebody | A small boy with your curls and your green eyes in a light blue hoodie calls out by the pool | ok
+LOOK 30.0 | Daddy? There's somebody at | He points to the gate; below dad appears with wide eyes and clenched teeth | ok
+LOOK 30.5 | There's somebody at the gate! | Dad's shock below, words on his shirt and not on his face | ok
+LOOK 31.0 | at the gate! | Boy on top with an open mouth, dad's sweat below | ok
+LOOK 31.5 | (no voice) | Your picture at the gate slides in, eyes wide, sweat on your forehead, bars beside your face | ok
+LOOK 32.0 | So you're not his | The little brother's picture is still sliding in, for a moment the words pass over his hair | ok
+LOOK 32.5 | not his only child. | You closer; below the boy cries, label YOUR BROTHER? | ok
+LOOK 33.0 | his only child. | Same, his face free between label and words | ok
+LOOK 33.5 | (no voice) | Dad slides in, furious, mouth open, a V of brows | ok
+LOOK 34.0 | Turn off the lights. Now! | Dad before the lit villa, fists at his sides | ok
+LOOK 34.5 | the lights. Now! | Mouth shut, teeth showing, red anger lines at the edge | ok
+LOOK 35.0 | (no voice) | The lights are off: house and dad dark, windows black, his mouth open in a shout | ok
+LOOK 35.5 | Option A: walk | Option A: first card turns, you angry and dad scared below before the dark house | ok
+LOOK 36.0 | Option A: walk in, | Both cards show, big letters A and B on them, words 'Option A:' between your chests | ok
+LOOK 36.5 | A: walk in, and say, | Your eyes shut in anger, he sweats, 'walk in' under your faces | ok
+LOOK 37.0 | in, and say, hi, Dad. | You stare at us, he behind you with wide eyes, 'and say,' on your hoodie | ok
+LOOK 37.5 | say, hi, Dad. Or option | 'hi, Dad.' between you two, both faces free, he is shaken | ok
+LOOK 38.0 | say, hi, Dad. Or option | Bottom changes to you at the gate, arms crossed, eyes closed, smiling | ok
+LOOK 38.5 | Or option B: take it | 'Or option B:' below your smile, dad asleep in picture B above it | ok
+LOOK 39.0 | Or option B: take it | Follow for Part 2 drops on the top bar, your eyes look at the house | ok
+LOOK 39.5 | take it all, while he | 'take it all,' on your chest, one eyebrow up, both cards readable | ok
+LOOK 40.0 | all, while he sleeps? | Green tick in the pill with small sparks, 'while he sleeps?' under your chin | ok
+LOOK 40.5 | while he sleeps? | Last picture: you smile with closed eyes behind the gate, both options above, the sentence is finished | ok
+VERDICT: PASS 2027-01-01 12:28 UTC [e028cd7c80f19ce911d487affe045536]

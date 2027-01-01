@@ -1,0 +1,92 @@
+{
+ "duration": 47.99,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You opened a restaurant at 16. With 300,000 dollars of debt.",
+   "hit": true,
+   "start": 0.0,
+   "end": 4.802
+  },
+  {
+   "scene": "hook",
+   "who": "YOU",
+   "text": "Welcome to GHOST's! We're live!",
+   "start": 4.982,
+   "end": 7.094
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you opened GHOST's restaurant. Live, every night.",
+   "start": 7.394,
+   "end": 10.889
+  },
+  {
+   "scene": "rush",
+   "who": "NARRATOR",
+   "text": "Night 1. 2,000 fans in the line. 5 million watching.",
+   "start": 11.19,
+   "end": 14.902
+  },
+  {
+   "scene": "rush",
+   "who": "NARRATOR",
+   "text": "40,000 dollars. In 1 night.",
+   "hit": true,
+   "start": 15.082,
+   "end": 17.112
+  },
+  {
+   "scene": "zoe",
+   "who": "ZOE",
+   "text": "My boyfriend owns this place! Dinner's on him, everyone!",
+   "start": 17.412,
+   "end": 20.738
+  },
+  {
+   "scene": "zoe",
+   "who": "NARRATOR",
+   "text": "Zoe doesn't know about the debt. She brought her whole family. All 30 of them.",
+   "start": 20.918,
+   "end": 25.363
+  },
+  {
+   "scene": "zoe",
+   "who": "NARRATOR",
+   "text": "Restaurants keep about 5 cents a dollar. You made 2,000. Her family ate 2,100.",
+   "start": 25.543,
+   "end": 31.212
+  },
+  {
+   "scene": "jace",
+   "who": "NARRATOR",
+   "text": "Then Jace walked in. With a lawyer.",
+   "start": 31.512,
+   "end": 33.752
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "I bought your debt from the bank. You owe me now.",
+   "hit": true,
+   "start": 33.932,
+   "end": 36.854
+  },
+  {
+   "scene": "jace",
+   "who": "JACE",
+   "text": "30 days. Or GHOST's is mine.",
+   "start": 37.034,
+   "end": 40.099
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: cook-off with Jace, winner takes all. B: call Zoe's lawyer dad. Which one? Subscribe for Part 10.",
+   "start": 40.399,
+   "end": 46.79
+  }
+ ]
+}

@@ -32,8 +32,17 @@ export const DURATION = TL.duration, DURATION_YT = TLY.duration;
 
 const ORANGE = "#F07A2A";
 const INMATE = (k: number): Look => ({ ...pale(k), top: ORANGE, outfit: "tee", pants: ORANGE, under: undefined });
+// the other inmates are nobody we know: never his hair, beard or eyes (they were copies of him until 2026-12-31)
+const CON: Look[] = [
+  { ...INMATE(0), skin: "#7A4E37", hair: "#17131A", hairStyle: "curly", beard: undefined, iris: "#4A3020" },
+  { ...INMATE(0), skin: "#F3C6A6", hair: "#C2572B", hairStyle: "messy", beard: undefined, iris: "#4E7A4A" },
+  { ...INMATE(0), skin: "#C98B62", hair: "#2A1D17", hairStyle: "bald", beard: "#2A1D17", iris: "#4A3020" },
+];
+const JAILER: Look = { ...GUARD, glasses: false, top: "#4E6FA8", outfit: "tee", under: undefined, pants: "#1F2740" };
+const Jailer: React.FC<{ x: number; t: number; p: ReturnType<typeof pose> }> = ({ x, t, p }) => <><Person x={x} y={985} look={JAILER} mood="angry" t={t} p={p} seed={31} /><path transform={`translate(${x + 34} 660) scale(1.5)`} d="M0 -14L4 -4L14 -4L6 3L9 13L0 7L-9 13L-6 3L-14 -4L-4 -4Z" fill="#FFD45A" stroke="#0B0E1A" strokeWidth={2} /></>;
 const PHONE = <g transform="rotate(-10)"><rect x={-12} y={-40} width={24} height={80} rx={10} fill="#1B1E2B" /></g>;
 const CHECK = <g transform="rotate(-6)"><rect x={-62} y={-30} width={124} height={60} rx={5} fill="#E3F2E6" stroke="#0B0E1A" strokeWidth={4} /><text x={0} y={4} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={17} fill="#0B0E1A">$1,000,000</text><line x1={-44} y1={16} x2={36} y2={16} stroke="#0B0E1A" strokeWidth={2} /></g>;
+const NEAR = pose("holdBoth", { turn: 0.4 }); // the check in front of his own chest: held out, his arm went through the glass
 const CELL = <g transform="rotate(-8)"><rect x={-24} y={-46} width={48} height={86} rx={8} fill="#1B1E2B" /><rect x={-19} y={-40} width={38} height={70} rx={4} fill="#9FD3F0" /></g>;
 
 // the visiting room: cinderblock wall, the glass down the middle (x 960), the counter across the front;
@@ -44,7 +53,7 @@ const Visit: React.FC<{ t: number; children?: React.ReactNode; back?: React.Reac
       <Grad id="visW" x={-200} y={0} w={2320} h={900} from="#9AA1AC" to="#767D8A" />
       {Array.from({ length: 14 }, (_, r) => Array.from({ length: 16 }, (_, i) => <rect key={`${r}-${i}`} x={-200 + i * 150 + (r % 2) * 75} y={r * 64} width={142} height={56} rx={4} fill="#8B929E" opacity={0.7} />))}
       <rect x={-200} y={430} width={2320} height={22} fill="#E9C46A" />
-      {[1120, 1300, 1480].map((x, i) => <g key={x}><rect x={x - 70} y={470} width={140} height={330} fill="#5E6672" />{!alone && <Person x={x} y={800} s={0.75} look={INMATE(0.1 * i)} mood={laugh ? "laugh" : "neutral"} t={t + i * 0.3} p={pose(laugh ? "point" : "phone", { turn: -0.4 })} flip seed={70 + i} hold={laugh ? undefined : PHONE} />}</g>)}
+      {[1120, 1300, 1480].map((x, i) => <g key={x}><rect x={x - 70} y={470} width={140} height={330} fill="#5E6672" />{!alone && <Person x={x} y={800} s={0.75} look={CON[i]} mood={laugh ? "laugh" : "neutral"} t={t + i * 0.3} p={pose(laugh ? "holdBoth" : "phone", { turn: -0.4 })} flip seed={70 + i} hold={laugh ? undefined : PHONE} />}</g>)}
       {[440, 620].map((x) => <rect key={x} x={x - 70} y={470} width={140} height={330} fill="#5E6672" />)}
     </Layer>
     <Layer>
@@ -62,7 +71,7 @@ const Visit: React.FC<{ t: number; children?: React.ReactNode; back?: React.Reac
 const Dad: React.FC<{ t: number; mood?: any; p?: ReturnType<typeof pose>; x?: number; hold?: React.ReactNode; k?: number }> = ({ t, mood = "nervous", p = pose("phone", { turn: -0.4 }), x = 1080, hold = PHONE, k = 0.35 }) => (
   <Person x={x} y={985} look={INMATE(k)} mood={mood} t={t} p={p} flip {...say(t, "DAD")} seed={5} sweat hold={hold} />
 );
-const Me: React.FC<{ t: number; mood?: any; p?: ReturnType<typeof pose>; hold?: React.ReactNode; x?: number }> = ({ t, mood = "deadpan", p = pose("phone", { turn: 0.4 }), hold = PHONE, x = 870 }) => (
+const Me: React.FC<{ t: number; mood?: any; p?: ReturnType<typeof pose>; hold?: React.ReactNode; x?: number }> = ({ t, mood = "deadpan", p = pose(YT ? "stand" : "phone", { turn: 0.4 }), hold = YT ? null : PHONE, x = 870 }) => (
   <Person x={x} y={985} look={ME} mood={mood} t={t} p={p} {...say(t, "YOU")} seed={1} hold={hold} />
 );
 const Ella: React.FC<{ t: number; mood?: any; p?: ReturnType<typeof pose>; hold?: React.ReactNode; x?: number }> = ({ t, mood = "sad", p = pose("holdBoth", { turn: 0.4 }), hold, x = 780 }) => (
@@ -206,7 +215,7 @@ const VisitShot: React.FC<ShotProps> = ({ t, t1 }) => {
     const k = ease(t, F(6, 0.64), F(6, 0.64) + 0.5);
     return (
       <VFrame t={t} cam={cuts(t, [[F(6, 0.64), C(922, 520, 1.72), C(922, 505, 1.84)]], t1)}>
-        <Visit t={t} alone><Me t={t} x={742} mood="smug" p={mixPose(pose("holdUp", { turn: 0.4 }), pose("hold", { turn: 0.4 }), k)} hold={CHECK} /><Dad t={t} x={1105} mood="happy" p={pose("holdBoth", { turn: -0.4 })} hold={null} /></Visit>
+        <Visit t={t} alone><Me t={t} x={714} mood="smug" p={mixPose(pose("holdUp", { turn: 0.4 }), pose("hold", { turn: 0.4 }), k)} hold={CHECK} /><Dad t={t} x={1105} mood="happy" p={pose("holdBoth", { turn: -0.4 })} hold={null} /></Visit>
       </VFrame>
     );
   }
@@ -219,11 +228,10 @@ const VisitShot: React.FC<ShotProps> = ({ t, t1 }) => {
     </AbsoluteFill>
   );
   if (t < S(6) - 0.1) {
-    const up = ease(t, S(5), S(5) + 0.5);
     return (
       <AbsoluteFill>
         <VFrame t={t} cam={cuts(t, [[S(5) - 0.1, C(842, 520, 1.7), C(842, 510, 1.82)]], t1)}>
-          <Visit t={t}><Ella t={t} x={735} mood="worried" /><Me t={t} mood="deadpan" p={pose(up < 1 ? "hold" : "holdUp", { turn: 0.4 })} hold={CHECK} /><Dad t={t} mood="shocked" /></Visit>
+          <Visit t={t}><Ella t={t} x={735} mood="worried" /><Me t={t} mood="deadpan" p={NEAR} hold={CHECK} /><Dad t={t} mood="shocked" /></Visit>
         </VFrame>
         {t >= F(5, 0.35) && (
           <div style={{ position: "absolute", left: 120, right: 120, top: 1270, padding: "18px 20px 24px", borderRadius: 30, background: "#E8F6EA", border: "10px solid #0B0E1A", textAlign: "center", fontFamily: font, fontWeight: 900, transform: `scale(${Math.min(1, ease(t, F(5, 0.35), F(5, 0.35) + 0.25) * 1.15)}) rotate(-2deg)` }}>
@@ -237,7 +245,7 @@ const VisitShot: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[S(6) - 0.1, C(1050, 520, 2.15), C(1040, 505, 2.35)]], t1)}>
-        <Visit t={t}><Me t={t} mood="deadpan" p={pose("holdUp", { turn: 0.4 })} hold={CHECK} /><Dad t={t} x={1070} mood="laugh" p={pose("holdBoth", { turn: -0.4 })} hold={null} /></Visit>
+        <Visit t={t}><Me t={t} mood="deadpan" p={NEAR} hold={CHECK} /><Dad t={t} x={1070} mood="laugh" p={pose("holdBoth", { turn: -0.4 })} hold={null} /></Visit>
       </VFrame>
       {!YT && <BigWord t={t} at={F(6, 0.4)} text="GIVE IT!" c="#FF6B6B" top={420} size={170} />}
     </AbsoluteFill>
@@ -253,8 +261,8 @@ const Payoff: React.FC<ShotProps> = ({ t, t1 }) => {
       <AbsoluteFill>
         <VFrame t={t} cam={cuts(t, [[S(7) - 0.1, C(862, 540, 1.6), C(862, 530, 1.7)]], t1)}>
           <Visit t={t}>
-            <Me t={t} mood="smug" p={pose(give > 0.5 ? "stand" : give > 0 ? "reach" : "holdUp", { turn: give > 0 ? -0.4 : 0.4 })} hold={give > 0.5 ? null : CHECK} />
-            <Ella t={t} x={730} mood={give > 0.5 ? "shocked" : "sad"} p={pose(give > 0.5 ? "hold" : "holdBoth", { turn: 0.4 })} hold={give > 0.5 ? CHECK : undefined} />
+            <Me t={t} mood="smug" p={give > 0.5 ? pose("stand", { turn: -0.4 }) : give > 0 ? pose("reach", { turn: -0.4 }) : NEAR} hold={give > 0.5 ? null : CHECK} />
+            <Ella t={t} x={690} mood={give > 0.5 ? "shocked" : "sad"} p={pose(give > 0.5 ? "hold" : "holdBoth", { turn: 0.4 })} hold={give > 0.5 ? CHECK : undefined} />
             <Dad t={t} mood={give > 0.5 ? "shocked" : "nervous"} hold={null} p={pose("stand", { turn: -0.4 })} />
           </Visit>
         </VFrame>
@@ -264,7 +272,7 @@ const Payoff: React.FC<ShotProps> = ({ t, t1 }) => {
             <div style={{ fontSize: 60, color: "#0B0E1A", lineHeight: 1.15 }}>"Kid, you can't even afford her dinner."</div>
           </div>
         )}
-        {t >= F(7, 0.6) && <BigWord t={t} at={F(7, 0.62)} text="SO IT'S HERS" c="#6BFFA6" top={420} size={150} />}
+        {t >= F(7, 0.69) && <BigWord t={t} at={F(7, 0.7)} text="SO IT'S HERS" c="#6BFFA6" top={420} size={150} />}
       </AbsoluteFill>
     );
   }
@@ -276,17 +284,27 @@ const Payoff: React.FC<ShotProps> = ({ t, t1 }) => {
   if (t < S(9) - 0.1) return (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[S(8) - 0.1, C(800, 520, 2.15), C(800, 505, 2.35)]], t1)}>
-        <Visit t={t}><Me t={t} mood="happy" hold={null} p={pose("stand", { turn: -0.2 })} /><Ella t={t} x={740} mood="determined" p={pose("hold", { turn: 0.4 })} hold={CHECK} /></Visit>
+        <Visit t={t}><Me t={t} mood="happy" hold={null} p={pose("stand", { turn: -0.2 })} /><Ella t={t} x={672} mood="determined" p={pose("hold", { turn: 0.4 })} hold={CHECK} /></Visit>
       </VFrame>
       <Label t={t} at={F(8, 0.3)} y={1250} text="HER OWN PLACE" bg="#FFE14A" />
     </AbsoluteFill>
   );
   if (t < S(10) - 0.1) {
-    const d = ease(t, S(9) + 0.2, t1 > S(10) ? S(10) : t1);
+    const d = ease(t, S(9) + 0.2, t1 > S(10) ? S(10) : t1), past = F(9, 0.5);
+    if (YT && t >= past) return ( // "Past every laughing inmate": their faces, him between them
+      <AbsoluteFill>
+        <VFrame t={t} cam={cuts(t, [[past, C(1310, 540, 2.0), C(1310, 530, 2.1)]], t1)}>
+          <Visit t={t} alone back={<><Person x={1185} y={985} look={CON[0]} mood="laugh" t={t} p={pose("holdBoth", { turn: 0.4, lean: 5 })} seed={70} /><Person x={1445} y={985} look={CON[1]} mood="laugh" t={t + 0.4} p={pose("holdBoth", { turn: -0.4, lean: 5 })} flip seed={71} /></>}>
+            <Dad t={t} x={1315} mood="cry" hold={null} p={pose("holdBoth", { turn: 0, head: -10 })} />
+          </Visit>
+        </VFrame>
+        <BigWord t={t} at={past + 0.1} text="HA HA HA" c="#FFE14A" top={420} size={160} />
+      </AbsoluteFill>
+    );
     return (
       <AbsoluteFill>
         <VFrame t={t} cam={cuts(t, [[S(9) - 0.1, C(1130, 590, 1.5), C(1150, 580, 1.6)]], t1)}>
-          <Visit t={t} laugh back={<Person x={1220 + 120 * d} y={985} look={GUARD} mood="deadpan" t={t} p={pose(d > 0 ? walk(t, 0.7) : "stand", { turn: 0.4 })} seed={31} />}>
+          <Visit t={t} laugh back={<Jailer x={1220 + 120 * d} t={t} p={pose(d > 0 ? walk(t, 0.7) : "stand", { turn: 0.4 })} />}>
             <Me t={t} mood="smug" hold={null} p={pose("hips", { turn: 0.4 })} />
             <Dad t={t} x={1080 + 140 * d} mood="cry" hold={null} p={pose("holdBoth", { turn: -0.4 })} />
           </Visit>
@@ -298,7 +316,7 @@ const Payoff: React.FC<ShotProps> = ({ t, t1 }) => {
   return (
     <AbsoluteFill>
       <VFrame t={t} cam={cuts(t, [[S(10) - 0.1, C(1170, 530, 2.0), C(1180, 515, 2.15)]], t1)}>
-        <Visit t={t} laugh back={<Person x={1340} y={985} look={GUARD} mood="deadpan" t={t} p={pose("stand", { turn: 0.4 })} seed={31} />}>
+        <Visit t={t} laugh back={<Jailer x={1340} t={t} p={pose("stand", { turn: 0.4 })} />}>
           <Dad t={t} x={1220} mood="cry" hold={null} p={pose("reach", { turn: -0.4 })} />
         </Visit>
       </VFrame>
@@ -313,9 +331,9 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
   const out = YT && phone && t < S(13) - 0.1, w = ease(t, S(12) - 0.1, S(12) + 1.9);
   return (
     <AbsoluteFill>
-      <VFrame t={t} cam={t < S(13) - 0.1 ? cuts(t, [[S(11) - 0.1, C(1060, 640, 1.5), C(1060, 630, 1.6)]], t1) : cuts(t, [[S(13) - 0.1, C(1000, 560, 2.2), C(1000, 545, 2.4)]], t1)}>
+      <VFrame t={t} cam={t < S(13) - 0.1 ? cuts(t, [[S(11) - 0.1, C(1060, 640, 1.5), C(1060, 630, 1.6)]], t1) : cuts(t, [[S(13) - 0.1, C(1010, 480, 2.0), C(1010, 470, 2.12)]], t1)}>
         {out ? <JailOut t={t}><Person x={1080 - 40 * w} y={930 + 60 * w} s={0.72 + 0.12 * w} look={RICK} mood="smug" t={t} p={w < 1 ? pose(walk(t, 0.8), { turn: -0.1 }) : pose("hips", { turn: -0.1 })} seed={5} /></JailOut> : <Bedroom t={t} clock="11:47" day="WED" night>
-          <Person x={1000} y={985} look={ME} mood={t < S(12) ? "sleepy" : t < S(14) ? "shocked" : "angry"} t={t} p={pose("phone", { turn: 0.2, head: 6 })} {...say(t, "YOU")} seed={1} hold={CELL} />
+          <Person x={1000} y={985} look={ME} mood={t < S(12) ? "sleepy" : t < S(14) ? "shocked" : "angry"} t={t} p={pose("hold", { turn: 0.2, head: -4, aR: 14, eR: 118 })} {...say(t, "YOU")} seed={1} hold={CELL} />
         </Bedroom>}
       </VFrame>
       {phone && t < S(14) - 0.1 && (
@@ -338,11 +356,11 @@ const Twist: React.FC<ShotProps> = ({ t, t1 }) => {
 // 15: the vote rides the last story shot: you, phone in hand, at night
 const End: React.FC<ShotProps> = ({ t, t1 }) => (
   <AbsoluteFill>
-    {YT && t < F(15, 0.41) ? <VFrame t={t} cam={cuts(t, [[0, C(1000, 550, 1.85), C(1000, 540, 1.97)]], t1)}><Traitor t={t} at={0} /></VFrame>
-    : YT && t < F(15, 0.75) ? <VFrame t={t} cam={cuts(t, [[F(15, 0.41), C(1050, 520, 1.75), C(1050, 510, 1.85)]], t1)}><JailOut t={t}><Person x={1050} y={990} s={0.84} look={RICK} mood="smug" t={t} p={pose("hips", { turn: -0.1 })} seed={5} /></JailOut></VFrame>
-    : <VFrame t={t} cam={YT ? cuts(t, [[F(15, 0.75), C(1000, 540, 2.1), C(1000, 530, 2.2)]], t1) : cuts(t, [[0, C(1040, 600, 1.7), C(1040, 590, 1.8)]], t1)}>
+    {YT && t < F(15, 0.41) ? <VFrame t={t} cam={cuts(t, [[0, C(1000, 565, 1.6), C(1000, 560, 1.68)]], t1)}><Traitor t={t} at={0} /></VFrame>
+    : YT && t < F(15, 0.75) ? <VFrame t={t} cam={cuts(t, [[F(15, 0.41), C(1072, 520, 1.7), C(1072, 510, 1.78)]], t1)}><JailOut t={t}><Person x={1050} y={990} s={0.84} look={RICK} mood="smug" t={t} p={pose("hips", { turn: -0.1 })} seed={5} /></JailOut></VFrame>
+    : <VFrame t={t} cam={YT ? cuts(t, [[F(15, 0.75), C(1010, 470, 2.0), C(1010, 462, 2.08)]], t1) : cuts(t, [[0, C(1040, 600, 1.7), C(1040, 590, 1.8)]], t1)}>
       <Bedroom t={t} clock="11:48" day="WED" night>
-        <Person x={1000} y={985} look={ME} mood="determined" t={t} p={pose("phone", { turn: 0.2 })} seed={1} hold={CELL} />
+        <Person x={1000} y={985} look={ME} mood="determined" t={t} p={pose("hold", { turn: 0.2, aR: 14, eR: 118 })} seed={1} hold={CELL} />
       </Bedroom>
     </VFrame>}
     <Vote t={t} at={S(15) - 0.1} a={["FIND THE TRAITOR", "in your company"]} b={["MAKE HER DAD TALK", "who paid him?"]} top={330} />

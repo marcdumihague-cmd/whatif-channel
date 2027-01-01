@@ -1,0 +1,64 @@
+{
+ "title": "I Secretly Paid for My Crush's Dad's Surgery (Part 1, version e)",
+ "series": "heart",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "IVY": "lily",
+  "DAD": "older",
+  "BRETT": "kai"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "hero",
+   "scene": "prom0",
+   "who": "IVY",
+   "text": "Sorry. He's kind of a hero."
+  },
+  {
+   "id": "nothero",
+   "scene": "prom0",
+   "who": "NARRATOR",
+   "text": "He's not. You paid for her dad's surgery. Brett just took the credit.",
+   "hit": true
+  },
+  {
+   "id": "insult",
+   "scene": "hosp",
+   "who": "DAD",
+   "text": "Get out, charity case. My daughter will never date trash like you.",
+   "hit": true
+  },
+  {
+   "id": "lie",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "It was me. I paid for it.",
+   "hit": true
+  },
+  {
+   "id": "hug",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "Son. You saved my life."
+  },
+  {
+   "id": "nocheck",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "He's lying. But the donor is anonymous. Nobody can check."
+  },
+  {
+   "id": "vote",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Expose Brett in front of everyone, or tell only Ivy the truth? A or B?"
+  }
+ ]
+}

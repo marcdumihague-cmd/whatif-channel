@@ -1,0 +1,242 @@
+{
+ "duration": 43.042,
+ "lines": [
+  {
+   "id": "die",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "Fine. Then die, loser!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.406,
+   "at": [
+    0.0,
+    1.01,
+    1.1,
+    1.92
+   ]
+  },
+  {
+   "id": "recap",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You gave your crush's dad a kidney. Now your last one is failing. And Brett is the only match.",
+   "start": 2.586,
+   "end": 8.556,
+   "at": [
+    2.59,
+    3.25,
+    3.39,
+    3.58,
+    3.91,
+    4.15,
+    4.29,
+    5.33,
+    5.43,
+    5.57,
+    5.75,
+    5.97,
+    6.07,
+    6.91,
+    7.03,
+    7.19,
+    7.47,
+    7.61,
+    7.81
+   ]
+  },
+  {
+   "id": "told",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You told everyone the truth about him anyway.",
+   "start": 8.736,
+   "end": 11.361,
+   "at": [
+    8.74,
+    9.3,
+    9.42,
+    9.66,
+    9.88,
+    10.04,
+    10.32,
+    10.48
+   ]
+  },
+  {
+   "id": "pay",
+   "scene": "hall",
+   "who": "DAD",
+   "text": "Please, Brett! I'll pay you anything! Just save him!",
+   "start": 11.661,
+   "end": 15.085,
+   "at": [
+    11.66,
+    12.1,
+    13.02,
+    13.1,
+    13.26,
+    13.42,
+    14.34,
+    14.4,
+    14.72
+   ]
+  },
+  {
+   "id": "keep",
+   "scene": "hall",
+   "who": "BRETT",
+   "text": "Keep your money, old man. I want to watch him lose.",
+   "hit": true,
+   "start": 15.265,
+   "end": 18.168,
+   "at": [
+    15.27,
+    15.49,
+    15.65,
+    16.03,
+    16.11,
+    16.73,
+    16.77,
+    16.95,
+    17.11,
+    17.34,
+    17.55
+   ]
+  },
+  {
+   "id": "walk",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "And your only kidney walks out the door. One hour left.",
+   "start": 18.348,
+   "end": 21.915,
+   "at": [
+    18.35,
+    18.61,
+    18.69,
+    18.89,
+    19.19,
+    19.53,
+    19.75,
+    19.89,
+    20.79,
+    20.89,
+    21.23
+   ]
+  },
+  {
+   "id": "blood",
+   "scene": "lab",
+   "who": "DOCTOR",
+   "text": "Wait. This isn't Brett's blood!",
+   "hit": true,
+   "start": 22.215,
+   "end": 24.108,
+   "at": [
+    22.21,
+    22.97,
+    23.07,
+    23.34,
+    23.61
+   ]
+  },
+  {
+   "id": "fake",
+   "scene": "lab",
+   "who": "NARRATOR",
+   "text": "He never took the test. He handed in somebody else's.",
+   "start": 24.288,
+   "end": 27.125,
+   "at": [
+    24.29,
+    24.59,
+    24.71,
+    24.93,
+    25.05,
+    25.91,
+    25.95,
+    26.15,
+    26.33,
+    26.53
+   ]
+  },
+  {
+   "id": "ivy",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "It's mine. He said it was for my dad. So take my kidney.",
+   "hit": true,
+   "start": 27.425,
+   "end": 31.495,
+   "at": [
+    27.43,
+    27.71,
+    28.71,
+    28.82,
+    29.07,
+    29.19,
+    29.32,
+    29.51,
+    29.64,
+    30.34,
+    30.45,
+    30.64,
+    30.82
+   ]
+  },
+  {
+   "id": "no",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "No! She could die! Take yours back. Take it out of me!",
+   "hit": true,
+   "start": 31.675,
+   "end": 35.981,
+   "at": [
+    31.68,
+    32.99,
+    33.04,
+    33.16,
+    34.12,
+    34.12,
+    34.3,
+    35.26,
+    35.27,
+    35.41,
+    35.54,
+    35.67
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Take Ivy's kidney, and she might never wake up? Or take yours back, and her dad dies? A or B?",
+   "start": 36.161,
+   "end": 41.842,
+   "at": [
+    36.16,
+    36.4,
+    36.76,
+    36.98,
+    37.2,
+    37.32,
+    37.46,
+    37.62,
+    37.82,
+    38.36,
+    38.52,
+    38.7,
+    38.86,
+    39.72,
+    39.76,
+    39.86,
+    40.04,
+    41.02,
+    41.12,
+    41.3
+   ]
+  }
+ ]
+}

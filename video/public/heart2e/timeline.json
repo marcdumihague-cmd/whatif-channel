@@ -1,0 +1,64 @@
+{
+ "duration": 26.581,
+ "lines": [
+  {
+   "id": "hero",
+   "scene": "prom0",
+   "who": "IVY",
+   "text": "Sorry. He's kind of a hero.",
+   "start": 0.0,
+   "end": 2.889
+  },
+  {
+   "id": "nothero",
+   "scene": "prom0",
+   "who": "NARRATOR",
+   "text": "He's not. You paid for her dad's surgery. Brett just took the credit.",
+   "hit": true,
+   "start": 3.069,
+   "end": 7.514
+  },
+  {
+   "id": "insult",
+   "scene": "hosp",
+   "who": "DAD",
+   "text": "Get out, charity case. My daughter will never date trash like you.",
+   "hit": true,
+   "start": 7.814,
+   "end": 11.951
+  },
+  {
+   "id": "lie",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "It was me. I paid for it.",
+   "hit": true,
+   "start": 12.251,
+   "end": 13.976
+  },
+  {
+   "id": "hug",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "Son. You saved my life.",
+   "start": 14.156,
+   "end": 16.712
+  },
+  {
+   "id": "nocheck",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "He's lying. But the donor is anonymous. Nobody can check.",
+   "start": 16.892,
+   "end": 20.434
+  },
+  {
+   "id": "vote",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Expose Brett in front of everyone, or tell only Ivy the truth? A or B?",
+   "start": 20.734,
+   "end": 25.381
+  }
+ ]
+}

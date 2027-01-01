@@ -1,0 +1,272 @@
+{
+ "duration": 43.585,
+ "lines": [
+  {
+   "id": "sleep",
+   "scene": "past",
+   "who": "MOM",
+   "text": "Close your eyes, baby. Don't make a sound.",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.581,
+   "at": [
+    0.0,
+    0.22,
+    0.46,
+    0.74,
+    1.52,
+    1.68,
+    1.8,
+    1.92
+   ]
+  },
+  {
+   "id": "last",
+   "scene": "past",
+   "who": "NARRATOR",
+   "text": "That's the last thing your mom ever said to you.",
+   "start": 2.781,
+   "end": 4.963,
+   "at": [
+    2.78,
+    3.04,
+    3.14,
+    3.3,
+    3.54,
+    3.64,
+    3.82,
+    4.02,
+    4.26,
+    4.44
+   ]
+  },
+  {
+   "id": "hand",
+   "scene": "past",
+   "who": "NARRATOR",
+   "text": "You were 9. And the man who killed her took the necklace off her neck. With 4 fingers.",
+   "hit": true,
+   "start": 5.163,
+   "end": 9.887,
+   "at": [
+    5.16,
+    5.58,
+    6.19,
+    6.5,
+    6.54,
+    6.62,
+    6.82,
+    6.98,
+    7.24,
+    7.34,
+    7.52,
+    7.62,
+    7.84,
+    8.1,
+    8.22,
+    8.8,
+    9.03,
+    9.08
+   ]
+  },
+  {
+   "id": "look",
+   "scene": "party",
+   "who": "SISTER",
+   "text": "Look what he gave me!",
+   "start": 10.207,
+   "end": 11.741,
+   "at": [
+    10.21,
+    10.61,
+    10.75,
+    10.87,
+    11.05
+   ]
+  },
+  {
+   "id": "same",
+   "scene": "party",
+   "who": "NARRATOR",
+   "text": "That's your little sister. And that's the necklace your mom was wearing when she died.",
+   "hit": true,
+   "start": 11.941,
+   "end": 15.749,
+   "at": [
+    11.94,
+    12.2,
+    12.28,
+    12.44,
+    13.2,
+    13.34,
+    13.6,
+    13.7,
+    13.92,
+    14.18,
+    14.38,
+    14.58,
+    14.8,
+    15.02,
+    15.16
+   ]
+  },
+  {
+   "id": "dads",
+   "scene": "party",
+   "who": "FIANCE",
+   "text": "It was my dad's. He's kept it for 20 years.",
+   "hit": true,
+   "start": 15.949,
+   "end": 18.91,
+   "at": [
+    15.95,
+    16.17,
+    16.27,
+    16.41,
+    17.31,
+    17.39,
+    17.55,
+    17.73,
+    17.89,
+    18.15
+   ]
+  },
+  {
+   "id": "welcome",
+   "scene": "shake",
+   "who": "VICTOR",
+   "text": "Welcome to the family, son.",
+   "start": 19.23,
+   "end": 21.009,
+   "at": [
+    19.23,
+    19.79,
+    19.99,
+    20.18,
+    20.61
+   ]
+  },
+  {
+   "id": "count",
+   "scene": "shake",
+   "who": "NARRATOR",
+   "text": "Count his fingers.",
+   "hit": true,
+   "start": 21.209,
+   "end": 22.244,
+   "at": [
+    21.21,
+    21.45,
+    21.61
+   ]
+  },
+  {
+   "id": "eyes",
+   "scene": "shake",
+   "who": "VICTOR",
+   "text": "She looks just like your mother.",
+   "hit": true,
+   "start": 22.444,
+   "end": 24.252,
+   "at": [
+    22.44,
+    22.84,
+    23.0,
+    23.3,
+    23.54,
+    23.7
+   ]
+  },
+  {
+   "id": "never",
+   "scene": "shake",
+   "who": "NARRATOR",
+   "text": "But there isn't one photo of your mom left. So how does he know?",
+   "start": 24.452,
+   "end": 27.938,
+   "at": [
+    24.45,
+    24.61,
+    24.73,
+    24.99,
+    25.17,
+    25.57,
+    25.83,
+    25.93,
+    26.11,
+    26.92,
+    27.03,
+    27.23,
+    27.37,
+    27.49
+   ]
+  },
+  {
+   "id": "cop",
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "You became a detective to find that hand, and he has no idea. But arrest him now, and he'll say he bought it. And he walks free.",
+   "start": 28.258,
+   "end": 34.975,
+   "at": [
+    28.26,
+    28.76,
+    28.92,
+    29.1,
+    29.3,
+    29.62,
+    29.82,
+    30.0,
+    30.62,
+    30.66,
+    30.8,
+    30.94,
+    31.16,
+    31.98,
+    32.04,
+    32.22,
+    32.46,
+    32.64,
+    32.78,
+    32.92,
+    33.1,
+    33.24,
+    33.42,
+    33.98,
+    34.02,
+    34.14,
+    34.34
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Option A: tell your sister, and trap him together. Or option B: tell nobody, and slowly take everything he has?",
+   "start": 35.295,
+   "end": 42.385,
+   "at": [
+    35.3,
+    35.66,
+    36.46,
+    36.54,
+    36.68,
+    37.38,
+    37.5,
+    37.7,
+    37.9,
+    38.64,
+    38.72,
+    38.98,
+    39.75,
+    39.86,
+    40.66,
+    40.72,
+    41.0,
+    41.31,
+    41.58,
+    41.84
+   ]
+  }
+ ]
+}

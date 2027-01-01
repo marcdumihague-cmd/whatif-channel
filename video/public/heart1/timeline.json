@@ -1,0 +1,100 @@
+{
+ "duration": 46.532,
+ "lines": [
+  {
+   "scene": "porch",
+   "who": "DAD",
+   "text": "You? You're nobody. Stay away from my daughter.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.041
+  },
+  {
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "Last week, you paid for his 200,000-dollar heart surgery. In secret.",
+   "hit": true,
+   "start": 3.221,
+   "end": 7.235
+  },
+  {
+   "scene": "app",
+   "who": "NARRATOR",
+   "text": "At 15, you sold an app for 3 million dollars. Nobody at school knows. Not even her.",
+   "start": 7.535,
+   "end": 13.344
+  },
+  {
+   "scene": "ward",
+   "who": "IVY",
+   "text": "A stranger saved my dad. I'd marry whoever that is.",
+   "start": 13.644,
+   "end": 16.773
+  },
+  {
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Then Brett walks in.",
+   "start": 16.953,
+   "end": 18.114
+  },
+  {
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "It was me. I paid for it.",
+   "hit": true,
+   "start": 18.294,
+   "end": 20.048
+  },
+  {
+   "scene": "ward",
+   "who": "DAD",
+   "text": "Son. You saved my life.",
+   "start": 20.228,
+   "end": 22.49
+  },
+  {
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "He's lying. But the donor is anonymous. Nobody can check.",
+   "start": 22.67,
+   "end": 26.235
+  },
+  {
+   "scene": "hall",
+   "who": "DAD",
+   "text": "Brett's taking you to prom. He earned it.",
+   "start": 26.535,
+   "end": 28.87
+  },
+  {
+   "scene": "hall",
+   "who": "IVY",
+   "text": "Sorry. He's kind of a hero.",
+   "start": 29.05,
+   "end": 31.957
+  },
+  {
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Then the hospital calls you. The second payment is due Friday. 100,000 dollars.",
+   "start": 32.257,
+   "end": 37.488
+  },
+  {
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Pay it, and Brett gets the credit again. Don't, and her dad's treatment stops.",
+   "hit": true,
+   "start": 37.668,
+   "end": 41.893
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Expose Brett, or pay in secret again? A or B?",
+   "start": 42.193,
+   "end": 45.332
+  }
+ ]
+}

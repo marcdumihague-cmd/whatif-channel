@@ -1,0 +1,122 @@
+{
+ "duration": 54.223,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "CHAD",
+   "text": "Waiter! My dad could buy this whole place!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.915
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "He has no idea. You already did.",
+   "start": 3.095,
+   "end": 5.566
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "You're 17. Last year you sold an app for 80 million dollars. Nobody at school knows.",
+   "say": "You're seventeen. Last year you sold an app for eighty million dollars. Nobody at school knows.",
+   "start": 5.866,
+   "end": 11.904
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "Last month, you bought this hotel. Tonight, you're working undercover.",
+   "start": 12.084,
+   "end": 15.578
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "Then your school walks in. It's prom night.",
+   "start": 15.878,
+   "end": 17.988
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "And Mia, the girl you like, is with Chad.",
+   "start": 18.168,
+   "end": 20.862
+  },
+  {
+   "scene": "prom",
+   "who": "CHAD",
+   "text": "Mia, look. Your little friend serves drinks now.",
+   "start": 21.042,
+   "end": 24.903
+  },
+  {
+   "scene": "prom",
+   "who": "MIA",
+   "text": "Chad, stop. He's nice.",
+   "start": 25.083,
+   "end": 28.004
+  },
+  {
+   "scene": "spill",
+   "who": "CHAD",
+   "text": "Oops. Clean it up, broke boy.",
+   "hit": true,
+   "start": 28.304,
+   "end": 30.928
+  },
+  {
+   "scene": "spill",
+   "who": "NARRATOR",
+   "text": "The whole room laughs. Mia doesn't.",
+   "start": 31.108,
+   "end": 33.299
+  },
+  {
+   "scene": "manager",
+   "who": "CHAD",
+   "text": "Manager! Fire him. My dad's a VIP here.",
+   "start": 33.599,
+   "end": 37.023
+  },
+  {
+   "scene": "manager",
+   "who": "NARRATOR",
+   "text": "The manager walks over. Sees your face. And freezes.",
+   "start": 37.203,
+   "end": 40.839
+  },
+  {
+   "scene": "manager",
+   "who": "MANAGER",
+   "text": "Sir... do you want me to throw him out?",
+   "hit": true,
+   "start": 41.019,
+   "end": 43.056
+  },
+  {
+   "scene": "manager",
+   "who": "CHAD",
+   "text": "Why are you calling HIM sir?",
+   "start": 43.236,
+   "end": 45.433
+  },
+  {
+   "scene": "stake",
+   "who": "NARRATOR",
+   "text": "Chad's dad just booked your hotel for 2 million dollars.",
+   "say": "Chad's dad just booked your hotel for two million dollars.",
+   "start": 45.733,
+   "end": 48.503
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Throw him out, or make him serve YOU? The most liked comment decides.",
+   "start": 48.803,
+   "end": 53.023
+  }
+ ]
+}

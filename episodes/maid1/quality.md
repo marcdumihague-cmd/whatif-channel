@@ -232,7 +232,7 @@ G09★ | 9 | He asks "who did that?" and you smile.
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 8 | The switch app is new for us.
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ | yes | 0-1 s stiff mouth; 5 s mom missing; 17.5 s cake behind the caption; 23 s empty page: all fixed.
+Z01★ | yes | 0-1 s stiff mouth; 5 s mom missing; 17.5 s cake behind the caption; 23 s empty page: all fixed. New round 12-31, from big pictures: the $0 stamp and the party card were under the words; app said 'TYLER PAYS 0'; the towing hook hung loose and TOWING was cut; guests stayed bright in the dark; nobody danced before the music stopped; card B said something else than the narrator: all redrawn.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | The mouth, the photo of mom, the cake and the empty page.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
@@ -243,4 +243,67 @@ Z05 | n/a | Nothing new that isn't in the list.
 Z04 | yes | Looked at again after finishing the other two films.
 <!-- **"Is there a way I can improve it?"** (U, 2026-12-31) Asked last, and then again, and again. **No number, no minimum, no maximum:** 10 improvements i -->
 Z06★ | yes | Added unasked: his cake baked by you comes back three times, everything yours is turquoise, the app with a switch for each part of his life, the girl who asks about the sister.
-VERDICT: PASS 2026-12-31 15:05 UTC [0b3a516cbb962ab1cb1a6d9d6089841d]
+
+S33★ | yes | Compared on 12-31, after the script was written (the question is newer). 1) she tells them who she is on the spot: strong, but the series would be over. 2) she only cries: pity without power. 3) chosen: she switches his life off while he shouts who did it, and nobody suspects her. Feeling at the last picture: "I hold the switch"
+S34★ | yes | The phone and everything she pays for come at 23-26 s, her company at 9 s, the girl who asks about the sister at 19 s. Nobody new after that
+S35★ | yes | Part 1, not the last part: brother and sister stand together in the last picture and the secret stays open on purpose
+P31★ | yes | Apron and labels on the waist 3 s, phone in her hand 26-27 s and 33-38 s, ribbon on the photo frame 5 s, hook on the car's nose 31 s, tears run from the eyes 22 s
+P32★ | yes | 38 s: two faces large and free, she smirks with the phone, he looks lost; cards readable above; coloured party room behind them, no empty field
+F10★ | yes | All 7 big pages of the final file looked at after the re-render; the first look at the old file gave six faults that the small sheets had hidden
+G11★ | 8 | Weakest: 34 s, card B is still turning while the narrator already explains A. She watches him lose his car and stays silent: I would want to see him find out
+Z07★ | fixed | "TYLER PAYS 0 what": fixed, YOU PAY FOR. "The truck isn't even attached": fixed, hook on the nose. "Lights out but the crowd glows": fixed. About the ending: "why doesn't she just say it": that is A. "Slow revenge but she already took it all": party, lights and car are day one, the card is still on in the app (26-27 s). About a body: "why does the maid have perfect hair": not a fault, honey hair shows they are family
+
+LOOKED AT [bead8e9fd8c581ab1cf4b4025e126db9]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | Ignore her! She's | Brother in pink points across his sister, teeth clenched, her eyes shut, tears; his cake TYLER in her hands; title above both heads in turquoise | ok
+LOOK 1.0 | Ignore her! She's just | Same, his eyes open and mouth on 'her', she looks at him with tears, whole title readable | ok
+LOOK 2.0 | just our maid! | Top: he points at her and the cake; bottom: two guests laugh, caption between their faces | ok
+LOOK 3.0 | your little brother. And this | The two side by side, he smirks with crossed arms, she cries; labels YOUR BROTHER and YOU on their waists | ok
+LOOK 4.0 | this is your house. | Top the same pair, bottom the house with guests' shadows in the windows, label YOUR HOUSE | ok
+LOOK 5.0 | When your parents | Gold frame with an older man and a woman smiling, a black mourning ribbon over the corner | ok
+LOOK 6.0 | your parents died, you scrubbed | Same photo closer, words under the frame, nothing covers a face | ok
+LOOK 7.0 | scrubbed floors to keep him | 8 YEARS AGO: she mops at night, crying; below him as a boy cheering at the school door | ok
+LOOK 8.0 | him in school. | Same two pictures, the words lie on his jumper and not on his face | ok
+LOOK 9.0 | Now that cleaning company is | She in a white jacket, arms crossed, laughing before SHINE CLEANING and two turquoise vans | ok
+LOOK 10.0 | company is yours. 900 people, | Same shot closer, sign whole, her necklace and shirt in the company's colour | ok
+LOOK 11.0 | yours. 900 people, 80 million | Her at the top, below a crowd in turquoise with caps and a sign 900 PEOPLE | ok
+LOOK 12.0 | people, 80 million dollars. | Same crowd, sign now green $80,000,000, her laughing face above | ok
+LOOK 13.0 | He thinks your | He cheers with a fist in front of dad's portrait, label YOUR DAD under the frame | ok
+LOOK 14.0 | dad left him rich. Your | Same, a bit closer, dad's face free next to the raised fist | ok
+LOOK 15.0 | him rich. Your dad left | Above the portrait and him, below a letter DAD'S BANK on a wooden table | ok
+LOOK 16.0 | left him nothing. | The letter gets a red stamp $0, whole, the words sit clear below it | ok
+LOOK 17.0 | Oops! Clean that | He has knocked the cake out of her hands, it is upside down in the air between them, she looks shocked | ok
+LOOK 18.0 | that up, maid! | He laughs and shrugs, she cries; below, the cake is a splat on the floor between their white shoes | ok
+LOOK 19.0 | you say you had a | A girl in purple with black hair, hand on her chest, mouth open, asks him | ok
+LOOK 20.0 | a big sister? | She with clenched teeth above, he below with wide eyes and sweat: caught | ok
+LOOK 21.0 | I did. She died. | He alone, shrugging, one brow up, lying with a small smile | ok
+LOOK 22.0 | did. She died. | He closer with a mean grin, below his sister with two streams of tears and her hands folded | ok
+LOOK 23.0 | His card, his | First card slides in: black bank card TYLER, HIS CARD, PAID BY YOU | ok
+LOOK 24.0 | card, his car, this party. | Second card under it: his pink car, PAID BY YOU, first one still there | ok
+LOOK 25.0 | car, this party. You pay | Third card with the cake: THE PARTY, PAID BY YOU, all three free of the words | ok
+LOOK 26.0 | all of it. So you | All three cards again, words 'of it.' in the empty space below | ok
+LOOK 26.5 | of it. So you take | She angry with a phone in her hand; below her screen YOU PAY FOR with green switches | ok
+LOOK 27.0 | take out your phone. | Same, her brows down, words in the gap between LIGHTS and CAR | ok
+LOOK 27.5 | out your phone. | The PARTY switch has just gone grey, the others are still green | ok
+LOOK 28.0 | The music stops. | Three friends jump and cheer, fists up, coloured lamps, he laughs in the middle | ok
+LOOK 28.5 | The music stops. The lights | All three stand still with drooping mouths, arms down: the music is gone | ok
+LOOK 29.0 | The music stops. The lights | Same three, still lit in colour, staring at us | ok
+LOOK 29.5 | The lights go out. And | Dark room: lamps grey, guests nearly black, white frightened eyes, only the moon is bright | ok
+LOOK 30.0 | lights go out. And a | Same dark room, he grits his teeth between the two others | ok
+LOOK 30.5 | And a truck takes his | Below: yellow truck TOWING drives left, the nose of his pink car hangs on the hook | ok
+LOOK 31.0 | truck takes his car. | Truck and car further left, the hook sits on the car's nose, front wheels off the ground | ok
+LOOK 31.5 | takes his car. | The whole pink car is seen, rear wheels on the road, the truck leaves the picture | ok
+LOOK 32.0 | Hey! Who did | He alone in the dark, fists down, brows pressed together, teeth showing | ok
+LOOK 32.5 | Hey! Who did that?! | He shouts with a round mouth; below she stands behind with the phone and a small smile | ok
+LOOK 33.0 | Who did that?! | Same, his mouth closed in rage, her smile still there, words on her collar | ok
+LOOK 33.5 | Tell everyone who | Two small pictures: he cries next to the girl / he is scared next to the sister; below both face us | ok
+LOOK 34.0 | Tell everyone who you really | Card A TELL THEM turns up, B is still flipping, words between the two faces | ok
+LOOK 34.5 | you really are? Or take | Both cards readable: TELL THEM / SLOW REVENGE, badge B next to the words and not on them | ok
+LOOK 35.0 | you really are? Or take | Same cards; she angry with hands on hips, he scared with wide eyes | ok
+LOOK 35.5 | Or take one thing a | She now smirks with the phone, he sad with hands in his pockets | ok
+LOOK 36.0 | thing a day, until he | Same, words 'a day,' between their bodies, both faces free | ok
+LOOK 36.5 | until he says sorry? A | Two lines of words between them, beside her chin and not on her mouth | ok
+LOOK 37.0 | he says sorry? A or | Pill Follow for Part 2 on the edge between the pictures, touches only his curls | ok
+LOOK 37.5 | says sorry? A or B? | Same with 'A or B?', all three pictures readable | ok
+LOOK 38.0 | A or B? | Last picture: she smirks with the phone, he looks lost, cards above, green tick in the pill | ok
+VERDICT: PASS 2026-12-31 20:26 UTC [bead8e9fd8c581ab1cf4b4025e126db9]

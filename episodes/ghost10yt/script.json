@@ -1,0 +1,75 @@
+{
+ "title": "My Crush Doesn't Know I'm Her Favorite YouTuber (Part 10)",
+ "series": "ghost",
+ "part": 10,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZOE": "roommate",
+  "DAD": "dad"
+ },
+ "vote": {
+  "winner": "B: call Zoe's lawyer dad",
+  "by": "all comments, one vote per person, 35 to 1"
+ },
+ "facts": [
+  {
+   "text": "In most US states a minor can disaffirm (cancel) most contracts they signed; lawyers call it the infancy doctrine (exceptions such as necessaries apply).",
+   "source": "Cornell Law School, Legal Information Institute (Wex), 'infancy doctrine' / 'capacity'"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Zoe's dad can make your 300,000 dollar debt disappear. In 1 day.",
+   "hit": true
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you called Zoe's dad. The lawyer."
+  },
+  {
+   "scene": "office",
+   "who": "DAD",
+   "text": "You're 16. A loan signed by a minor? In court, it's gone."
+  },
+  {
+   "scene": "office",
+   "who": "NARRATOR",
+   "text": "In most US states, a minor can cancel almost any contract."
+  },
+  {
+   "scene": "office",
+   "who": "YOU",
+   "text": "So I owe Jace nothing?!"
+  },
+  {
+   "scene": "office",
+   "who": "DAD",
+   "text": "Nothing. My price? Break up with Zoe. Tonight.",
+   "hit": true
+  },
+  {
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "Zoe doesn't know about the debt. Or the deal. She's right outside the door."
+  },
+  {
+   "scene": "burst",
+   "who": "ZOE",
+   "text": "Dad! GHOST is taking me to prom!",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: take the deal, date Zoe in secret. B: say no, and owe Jace 300,000. Which one? Subscribe for Part 11."
+  }
+ ]
+}

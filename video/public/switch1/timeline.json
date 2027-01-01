@@ -1,0 +1,266 @@
+{
+ "duration": 39.955,
+ "lines": [
+  {
+   "id": "spot",
+   "scene": "lot",
+   "who": "TRENT",
+   "text": "Get your trash mom off my parking spot!",
+   "hit": true,
+   "start": 0.0,
+   "end": 2.016,
+   "at": [
+    0.0,
+    0.16,
+    0.3,
+    0.54,
+    0.8,
+    1.06,
+    1.22,
+    1.46
+   ]
+  },
+  {
+   "id": "his",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "She isn't your mom. She's his.",
+   "hit": true,
+   "start": 2.216,
+   "end": 4.62,
+   "at": [
+    2.22,
+    2.66,
+    2.92,
+    3.02,
+    3.82,
+    4.1
+   ]
+  },
+  {
+   "id": "punch",
+   "scene": "lot",
+   "who": "NARRATOR",
+   "text": "But nobody knows that yet. So you stand up for her, and he knocks you out.",
+   "start": 4.82,
+   "end": 8.314,
+   "at": [
+    4.82,
+    4.98,
+    5.14,
+    5.42,
+    5.68,
+    6.3,
+    6.44,
+    6.56,
+    6.78,
+    7.0,
+    7.18,
+    7.32,
+    7.48,
+    7.52,
+    7.7,
+    7.94
+   ]
+  },
+  {
+   "id": "know",
+   "scene": "ward",
+   "who": "NURSE",
+   "text": "Oh no. I know you.",
+   "start": 8.634,
+   "end": 10.778,
+   "at": [
+    8.63,
+    9.09,
+    9.9,
+    9.99,
+    10.15
+   ]
+  },
+  {
+   "id": "paid",
+   "scene": "ward",
+   "who": "NURSE",
+   "text": "2 boys, born the same night. I was paid to switch you.",
+   "say": "Two boys, born the same night. I was paid to switch you.",
+   "start": 10.978,
+   "end": 14.108,
+   "at": [
+    10.98,
+    11.18,
+    11.46,
+    11.74,
+    11.94,
+    12.12,
+    12.4,
+    12.66,
+    12.78,
+    12.96,
+    13.18,
+    13.38
+   ]
+  },
+  {
+   "id": "hair",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Look at his hair. Now look at hers.",
+   "hit": true,
+   "start": 14.308,
+   "end": 16.596,
+   "at": [
+    14.31,
+    14.49,
+    14.61,
+    14.71,
+    15.47,
+    15.53,
+    15.73,
+    15.85
+   ]
+  },
+  {
+   "id": "yours",
+   "scene": "house",
+   "who": "NARRATOR",
+   "text": "So the cars, the mansion, 2 billion dollars? That's all yours.",
+   "say": "So the cars, the mansion, two billion dollars? That's all yours.",
+   "start": 16.916,
+   "end": 21.031,
+   "at": [
+    16.92,
+    17.3,
+    17.42,
+    18.16,
+    18.28,
+    19.07,
+    19.18,
+    19.68,
+    20.25,
+    20.42,
+    20.54
+   ]
+  },
+  {
+   "id": "year",
+   "scene": "ward",
+   "who": "TRENT",
+   "text": "So she told you. I've known for a year.",
+   "hit": true,
+   "start": 21.351,
+   "end": 23.738,
+   "at": [
+    21.35,
+    21.77,
+    21.91,
+    22.15,
+    22.67,
+    22.79,
+    22.91,
+    23.11,
+    23.21
+   ]
+  },
+  {
+   "id": "open",
+   "scene": "ward",
+   "who": "TRENT",
+   "text": "Open your mouth, and that waitress sleeps on the street!",
+   "start": 23.938,
+   "end": 27.171,
+   "at": [
+    23.94,
+    24.44,
+    24.62,
+    25.14,
+    25.3,
+    25.46,
+    25.72,
+    26.2,
+    26.52,
+    26.62
+   ]
+  },
+  {
+   "id": "mom",
+   "scene": "ward",
+   "who": "YOU",
+   "text": "That waitress is your mom.",
+   "start": 27.371,
+   "end": 28.897,
+   "at": [
+    27.37,
+    27.57,
+    27.91,
+    28.27,
+    28.43
+   ]
+  },
+  {
+   "id": "band",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "And the nurse kept your baby bracelet. With his last name on it.",
+   "start": 29.097,
+   "end": 32.071,
+   "at": [
+    29.1,
+    29.36,
+    29.44,
+    29.58,
+    29.82,
+    30.0,
+    30.2,
+    31.1,
+    31.14,
+    31.26,
+    31.4,
+    31.64,
+    31.82
+   ]
+  },
+  {
+   "id": "want",
+   "scene": "ward",
+   "who": "TRENT",
+   "text": "Wait! What do you want?!",
+   "hit": true,
+   "start": 32.271,
+   "end": 34.05,
+   "at": [
+    32.27,
+    33.17,
+    33.23,
+    33.31,
+    33.37
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Tell his parents tonight? Or switch lives with him for 30 days? A or B?",
+   "say": "Tell his parents tonight? Or switch lives with him for thirty days? A or B?",
+   "start": 34.25,
+   "end": 38.755,
+   "at": [
+    34.25,
+    34.43,
+    34.59,
+    34.87,
+    35.65,
+    35.81,
+    36.03,
+    36.33,
+    36.61,
+    36.73,
+    36.87,
+    37.09,
+    37.98,
+    38.09,
+    38.31
+   ]
+  }
+ ]
+}

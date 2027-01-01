@@ -1,0 +1,85 @@
+{
+ "duration": 37.128,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "You just spent 90,000 dollars on a restaurant. On live.",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.935
+  },
+  {
+   "scene": "hook",
+   "who": "OWNER",
+   "text": "90,000, cash, tonight? Deal, kid.",
+   "start": 4.115,
+   "end": 7.468
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you bought the whole restaurant.",
+   "start": 7.768,
+   "end": 9.223
+  },
+  {
+   "scene": "kick",
+   "who": "NARRATOR",
+   "text": "So the new owner made one rule.",
+   "start": 9.523,
+   "end": 11.479
+  },
+  {
+   "scene": "kick",
+   "who": "WAITRESS",
+   "text": "The new owner says: Jace, you're out.",
+   "start": 11.659,
+   "end": 14.424
+  },
+  {
+   "scene": "kick",
+   "who": "JACE",
+   "text": "Who's the new owner?",
+   "start": 14.604,
+   "end": 15.8
+  },
+  {
+   "scene": "kick",
+   "who": "NARRATOR",
+   "text": "He was on every TV in the room.",
+   "hit": true,
+   "start": 15.98,
+   "end": 17.632
+  },
+  {
+   "scene": "kick",
+   "who": "ZOE",
+   "text": "He bought the whole restaurant... for me?",
+   "start": 17.812,
+   "end": 19.418
+  },
+  {
+   "scene": "debt",
+   "who": "NARRATOR",
+   "text": "5 million people watched Jace get kicked out. But you didn't read page 2.",
+   "start": 19.718,
+   "end": 23.91
+  },
+  {
+   "scene": "debt",
+   "who": "OWNER",
+   "text": "Good luck with the 300,000 dollars of debt.",
+   "hit": true,
+   "start": 24.09,
+   "end": 26.681
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "A: open GHOST's restaurant, live every night. B: sell Jace half, debt included. Which one? Subscribe for Part 9.",
+   "start": 26.982,
+   "end": 35.928
+  }
+ ]
+}

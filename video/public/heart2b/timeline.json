@@ -1,0 +1,89 @@
+{
+ "duration": 39.188,
+ "lines": [
+  {
+   "id": "lie",
+   "scene": "lie",
+   "who": "BRETT",
+   "text": "I paid for your surgery, sir.",
+   "hit": true,
+   "start": 0.0,
+   "end": 1.457
+  },
+  {
+   "id": "hug",
+   "scene": "lie",
+   "who": "DAD",
+   "text": "Son. You saved my life.",
+   "start": 1.637,
+   "end": 4.193
+  },
+  {
+   "id": "lying2",
+   "scene": "lie",
+   "who": "NARRATOR",
+   "text": "He's lying. You paid for that surgery. And this man still calls you trash.",
+   "hit": true,
+   "start": 4.373,
+   "end": 8.731
+  },
+  {
+   "id": "insult",
+   "scene": "hosp",
+   "who": "DAD",
+   "text": "Get out, charity case. My daughter will never date trash like you.",
+   "hit": true,
+   "start": 9.031,
+   "end": 13.169
+  },
+  {
+   "id": "app",
+   "scene": "app",
+   "who": "NARRATOR",
+   "text": "At 15, you sold an app for 3 million dollars. Nobody at school knows. Not even her.",
+   "start": 13.469,
+   "end": 19.254
+  },
+  {
+   "id": "prom",
+   "scene": "prom",
+   "who": "DAD",
+   "text": "Brett's taking you to prom. He earned it.",
+   "start": 19.554,
+   "end": 21.788
+  },
+  {
+   "id": "hero",
+   "scene": "prom",
+   "who": "IVY",
+   "text": "Sorry. He's kind of a hero.",
+   "start": 21.968,
+   "end": 24.857
+  },
+  {
+   "id": "call",
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Then the hospital calls. The second payment is due Friday. 100,000 dollars.",
+   "start": 25.157,
+   "end": 29.597
+  },
+  {
+   "id": "pay",
+   "scene": "call",
+   "who": "NARRATOR",
+   "text": "Pay it, and Brett gets the credit again. And he gets Ivy.",
+   "hit": true,
+   "start": 29.777,
+   "end": 33.041
+  },
+  {
+   "id": "vote",
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Expose Brett in front of everyone, or tell only Ivy the truth? A or B?",
+   "start": 33.341,
+   "end": 37.988
+  }
+ ]
+}

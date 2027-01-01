@@ -1,0 +1,91 @@
+{
+ "title": "I Secretly Gave My Crush's Dad My Kidney (Part 3)",
+ "series": "heart",
+ "part": 3,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "IVY": "lily",
+  "DAD": "older",
+  "BRETT": "kai",
+  "DOCTOR": "woman2"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "id": "die",
+   "scene": "ward",
+   "who": "BRETT",
+   "text": "Fine. Then die, loser!",
+   "hit": true
+  },
+  {
+   "id": "recap",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You gave your crush's dad a kidney. Now your last one is failing. And Brett is the only match."
+  },
+  {
+   "id": "told",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "You told everyone the truth about him anyway."
+  },
+  {
+   "id": "pay",
+   "scene": "hall",
+   "who": "DAD",
+   "text": "Please, Brett! I'll pay you anything! Just save him!"
+  },
+  {
+   "id": "keep",
+   "scene": "hall",
+   "who": "BRETT",
+   "text": "Keep your money, old man. I want to watch him lose.",
+   "hit": true
+  },
+  {
+   "id": "walk",
+   "scene": "hall",
+   "who": "NARRATOR",
+   "text": "And your only kidney walks out the door. One hour left."
+  },
+  {
+   "id": "blood",
+   "scene": "lab",
+   "who": "DOCTOR",
+   "text": "Wait. This isn't Brett's blood!",
+   "hit": true
+  },
+  {
+   "id": "fake",
+   "scene": "lab",
+   "who": "NARRATOR",
+   "text": "He never took the test. He handed in somebody else's."
+  },
+  {
+   "id": "ivy",
+   "scene": "ward",
+   "who": "IVY",
+   "text": "It's mine. He said it was for my dad. So take my kidney.",
+   "hit": true
+  },
+  {
+   "id": "no",
+   "scene": "ward",
+   "who": "DAD",
+   "text": "No! She could die! Take yours back. Take it out of me!",
+   "hit": true
+  },
+  {
+   "id": "vote",
+   "scene": "ward",
+   "who": "NARRATOR",
+   "text": "Take Ivy's kidney, and she might never wake up? Or take yours back, and her dad dies? A or B?"
+  }
+ ],
+ "version": "a"
+}

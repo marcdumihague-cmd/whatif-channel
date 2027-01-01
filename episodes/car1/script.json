@@ -1,0 +1,106 @@
+{
+ "title": "The Salesman Laughed At My Mom (Part 1)",
+ "series": "car",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ZARA": "waitress",
+  "SALES": "man",
+  "MOM": "mom"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "SALES",
+   "text": "Ma'am, the bus stop is outside.",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "He just said that to your mom. Big mistake."
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "You're 16. You made the most downloaded game of the year. Nobody knows it's you.",
+   "say": "You're sixteen. You made the most downloaded game of the year. Nobody knows it's you."
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "Your mom's car died this morning. So you brought her here."
+  },
+  {
+   "scene": "show",
+   "who": "MOM",
+   "text": "Honey, let's go. This place isn't for people like us."
+  },
+  {
+   "scene": "show",
+   "who": "NARRATOR",
+   "text": "Then Zara, from your class, walks over. She works here."
+  },
+  {
+   "scene": "show",
+   "who": "ZARA",
+   "text": "Hi! Can I get you guys some water?"
+  },
+  {
+   "scene": "show",
+   "who": "SALES",
+   "text": "Don't waste water on them. They can't afford a tire."
+  },
+  {
+   "scene": "deal",
+   "who": "YOU",
+   "text": "The white one. How much?"
+  },
+  {
+   "scene": "deal",
+   "who": "SALES",
+   "text": "300 thousand, kid. Paying with lunch money?",
+   "say": "Three hundred thousand, kid. Paying with lunch money?",
+   "hit": true
+  },
+  {
+   "scene": "deal",
+   "who": "NARRATOR",
+   "text": "The whole showroom laughs. You pull out your phone."
+  },
+  {
+   "scene": "deal",
+   "who": "YOU",
+   "text": "Zara, ring it up. Put the sale in your name.",
+   "hit": true
+  },
+  {
+   "scene": "pay",
+   "who": "NARRATOR",
+   "text": "Paid. In full. Her biggest commission ever."
+  },
+  {
+   "scene": "pay",
+   "who": "SALES",
+   "text": "Wait! That's MY customer!",
+   "hit": true
+  },
+  {
+   "scene": "pay",
+   "who": "MOM",
+   "text": "Honey... where did you get 300 thousand dollars?",
+   "say": "Honey... where did you get three hundred thousand dollars?"
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Tell your mom the truth, or make him wash her new car first? The most liked comment decides."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "title": "The Rich Kid Doesn't Know I Own This Hotel (Part 1)",
+ "series": "hotel",
+ "part": 1,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "MIA": "lily",
+  "CHAD": "rich3",
+  "MANAGER": "man"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "CHAD",
+   "text": "Waiter! My dad could buy this whole place!",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "He has no idea. You already did."
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "You're 17. Last year you sold an app for 80 million dollars. Nobody at school knows.",
+   "say": "You're seventeen. Last year you sold an app for eighty million dollars. Nobody at school knows."
+  },
+  {
+   "scene": "secret",
+   "who": "NARRATOR",
+   "text": "Last month, you bought this hotel. Tonight, you're working undercover."
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "Then your school walks in. It's prom night."
+  },
+  {
+   "scene": "prom",
+   "who": "NARRATOR",
+   "text": "And Mia, the girl you like, is with Chad."
+  },
+  {
+   "scene": "prom",
+   "who": "CHAD",
+   "text": "Mia, look. Your little friend serves drinks now."
+  },
+  {
+   "scene": "prom",
+   "who": "MIA",
+   "text": "Chad, stop. He's nice."
+  },
+  {
+   "scene": "spill",
+   "who": "CHAD",
+   "text": "Oops. Clean it up, broke boy.",
+   "hit": true
+  },
+  {
+   "scene": "spill",
+   "who": "NARRATOR",
+   "text": "The whole room laughs. Mia doesn't."
+  },
+  {
+   "scene": "manager",
+   "who": "CHAD",
+   "text": "Manager! Fire him. My dad's a VIP here."
+  },
+  {
+   "scene": "manager",
+   "who": "NARRATOR",
+   "text": "The manager walks over. Sees your face. And freezes."
+  },
+  {
+   "scene": "manager",
+   "who": "MANAGER",
+   "text": "Sir... do you want me to throw him out?",
+   "hit": true
+  },
+  {
+   "scene": "manager",
+   "who": "CHAD",
+   "text": "Why are you calling HIM sir?"
+  },
+  {
+   "scene": "stake",
+   "who": "NARRATOR",
+   "text": "Chad's dad just booked your hotel for 2 million dollars.",
+   "say": "Chad's dad just booked your hotel for two million dollars."
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Throw him out, or make him serve YOU? The most liked comment decides."
+  }
+ ]
+}

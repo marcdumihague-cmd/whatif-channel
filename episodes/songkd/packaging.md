@@ -1,5 +1,5 @@
 # Packaging: songkd (Instagram trial, Ghost account; redraw of song1)
-**Status: finished files wait for the user's OK. Not posted.**
+**Status: posted as a Ghost trial 2026-12-29 (user OK).**
 Title: My Best Friend Stole the Song I Wrote for My Crush (Part 1)
 Hook on screen: MY BEST FRIEND / STOLE MY SONG
 Look: comic page at night: black paper, white frames, GOLD = the song (guitar, notes, money, play button)

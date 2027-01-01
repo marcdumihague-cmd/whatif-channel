@@ -1,0 +1,88 @@
+{
+ "title": "My Crush's Dad Doesn't Know I Own His Company (Part 2) (YouTube/TikTok cut)",
+ "series": "own",
+ "part": 2,
+ "pace": {
+  "gap": 0.18,
+  "scene_gap": 0.3
+ },
+ "cast": {
+  "NARRATOR": "narrator",
+  "YOU": "you",
+  "ELLA": "lily",
+  "DAD": "older",
+  "ASSIST": "woman2"
+ },
+ "facts": [],
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "DAD",
+   "text": "You?! The kid from my porch?!",
+   "hit": true
+  },
+  {
+   "scene": "hook",
+   "who": "NARRATOR",
+   "text": "Yep. The broke kid owns his company."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Grandpa left you 2.4 billion dollars. Nobody knows. Not even Ella."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "Her dad was name number 1 on your layoff list."
+  },
+  {
+   "scene": "recap",
+   "who": "NARRATOR",
+   "text": "So you save him. But first, you show him who you are."
+  },
+  {
+   "scene": "reveal",
+   "who": "YOU",
+   "text": "Sit down, sir. You're not fired."
+  },
+  {
+   "scene": "reveal",
+   "who": "NARRATOR",
+   "text": "His face goes white. Then he smiles. Way too wide."
+  },
+  {
+   "scene": "reveal",
+   "who": "DAD",
+   "text": "Anything you need. Son."
+  },
+  {
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "Next morning, Ella's at your door. Crying.",
+   "say": "Next morning, Ella is at your door. Crying."
+  },
+  {
+   "scene": "porch",
+   "who": "ELLA",
+   "text": "My dad says you're a billionaire. And I have to date you, or he loses his job."
+  },
+  {
+   "scene": "porch",
+   "who": "NARRATOR",
+   "text": "He used your secret. On her.",
+   "hit": true
+  },
+  {
+   "scene": "porch",
+   "who": "ELLA",
+   "text": "Is it true? Did you buy my dad?",
+   "hit": true
+  },
+  {
+   "scene": "end",
+   "who": "NARRATOR",
+   "text": "Tell her everything right now, or fire her dad for real, in front of her? Which one would you pick?"
+  }
+ ]
+}
