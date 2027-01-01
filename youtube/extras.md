@@ -26,10 +26,10 @@ and small tests (under ~1,000 people) count for nothing.
 | 12-31 | blind1 (ghost) | 20.7 s: we look through his dark glasses and see what he saw | the twist is SEEN, not told | | | |
 | 12-31 | blind1 (ghost) | 11 s: a newspaper sticks out of the blind man's chair | people watch again, and write about it | | | |
 | 12-31 | blind1 (ghost) | 28.2 s: he shouts "thief" while stolen bills fall out of his own jacket | anger, comments | | | |
-| 12-31 | dog2 (misterwhatif) | 15.7 s: the dog bites the corner off the $50,000 cheque | laugh, comments | | | |
-| 12-31 | dog2 (misterwhatif) | 25.9 s and 33.5 s: the dog growls at the villain, then jumps in front of the handcuffs | love for the dog; he knows the truth | | | |
-| 12-31 | dog2 (misterwhatif) | 31.3 s: we see what she remembers (him, dripping, with hearts) | you understand why she believes him | | | |
-| 12-31 | dog2 (misterwhatif) | last second: he sees that the collar camera is filming | want Part 2 | | | |
+| 12-31 | dog2 (misterwhatif) | 15.7 s: the dog bites the corner off the $50,000 cheque | laugh, comments | flat 52-51% there | no comment about it | neutral |
+| 12-31 | dog2 (misterwhatif) | 25.9 s and 33.5 s: the dog growls at the villain, then jumps in front of the handcuffs | love for the dog; he knows the truth | flat 49-50% | no comment about it | keeps people, no talk |
+| 12-31 | dog2 (misterwhatif) | 31.3 s: we see what she remembers (him, dripping, with hearts) | you understand why she believes him | flat 49-50% | no comment about it | keeps people, no talk |
+| 12-31 | dog2 (misterwhatif) | last second: he sees that the collar camera is filming | want Part 2 | 39-40% at the end, best of this account | 35 follows; 1 asks for Part 2 | works (hint) |
 | 12-31 | mop1 (misterwhatif) | 16 s: silence after "She's my mom", his laugh dies while the whole room films HIM | goosebumps, rewatch | | | |
 | 12-31 | mop1 (misterwhatif) | 43 s: option B shows him in her uniform and yellow gloves | votes, shares | | | |
 | 12-31 | mop1 (misterwhatif) | 41.5 s: he understands what is on that phone | option A feels good too | | | |
