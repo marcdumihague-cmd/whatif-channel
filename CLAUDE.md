@@ -137,6 +137,8 @@ Nothing new? Log just the stats row.
 
 **Finished series:** GHOST ("My Crush Doesn't Know I'm Her Favorite YouTuber", 11 parts, `youtube/ghost-series.md`), the $100 series (`youtube/crush-series.md`) the own series (8 parts) and
 the kidney series ("I Secretly Gave My Crush's Dad My Kidney", 4 parts, ended 2026-12-31). How to read votes: every A and B comment counts, one per person.
+**The last line says each letter WITH its option (user, 2027-01-01, every channel: "the words are all messed up, please make sure it doesn't happen again"):** "Option A: walk in, and say, hi, Dad. Or option B: take it all, while he sleeps?" Never
+"...? Or ...? A or B?" again: the voice swallowed the lone "A" in debt1, jail1, blind1 and will1, so viewers heard "...while he sleeps, or B?". `tts/voice.py` now records again until both letters are heard, and `quality-check.py check` listens to the finished file and refuses it otherwise.
 **Vote options keep the series going (user rule, 2026-12-05):** every option at the end of a series part must lead to more parts. No option may let the story wrap up early (win the bet, expose the villain, confess and get the girl) before the planned end. Each choice opens a new problem, raises the stakes or brings in a new obstacle. Only the last 1-2 parts of a series may offer options that end it. Check both options before writing them: "if this wins, what are the next 2-3 parts?" If one has no answer, change it.
 
 Nothing is ever uploaded by Claude, with ONE exception (user OK, 2026-12-03): Claude may post Reels (Trial Reels once the account has enough followers;

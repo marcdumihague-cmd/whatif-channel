@@ -91,7 +91,7 @@
    "id": "vote",
    "scene": "vote",
    "who": "NARRATOR",
-   "text": "Walk in, and say, hi, Dad? Or take it all from him while he sleeps? A or B?"
+   "text": "Option A: walk in, and say, hi, Dad. Or option B: take it all, while he sleeps?"
   }
  ]
 }
