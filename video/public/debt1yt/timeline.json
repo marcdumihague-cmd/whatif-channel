@@ -1,0 +1,256 @@
+{
+ "duration": 41.259,
+ "lines": [
+  {
+   "id": "idiot",
+   "scene": "pool",
+   "who": "DAD",
+   "text": "My kid is still paying for my funeral! What an idiot!",
+   "hit": true,
+   "start": 0.0,
+   "end": 3.085,
+   "at": [
+    0.0,
+    0.35,
+    0.42,
+    0.58,
+    0.78,
+    1.1,
+    1.32,
+    1.46,
+    2.32,
+    2.4,
+    2.5
+   ]
+  },
+  {
+   "id": "buried",
+   "scene": "pool",
+   "who": "NARRATOR",
+   "text": "You buried your dad 3 years ago.",
+   "hit": true,
+   "start": 3.285,
+   "end": 5.277,
+   "at": [
+    3.29,
+    3.85,
+    3.99,
+    4.22,
+    4.55,
+    4.67,
+    4.87
+   ]
+  },
+  {
+   "id": "debt",
+   "scene": "grave",
+   "who": "NARRATOR",
+   "text": "He left you 200,000 dollars of debt. You sold your car, and worked every night.",
+   "start": 5.597,
+   "end": 10.682,
+   "at": [
+    5.6,
+    5.9,
+    6.06,
+    6.24,
+    6.72,
+    7.2,
+    7.66,
+    8.48,
+    8.5,
+    8.72,
+    8.88,
+    9.5,
+    9.54,
+    9.78,
+    10.02
+   ]
+  },
+  {
+   "id": "month",
+   "scene": "door",
+   "who": "MAN",
+   "text": "Same time next month, kid.",
+   "start": 11.002,
+   "end": 12.742,
+   "at": [
+    11.0,
+    11.44,
+    11.68,
+    11.94,
+    12.49
+   ]
+  },
+  {
+   "id": "follow",
+   "scene": "road",
+   "who": "NARRATOR",
+   "text": "But tonight, you followed the man who takes your money. To this house.",
+   "hit": true,
+   "start": 13.062,
+   "end": 16.635,
+   "at": [
+    13.06,
+    13.24,
+    13.76,
+    13.92,
+    14.2,
+    14.4,
+    14.6,
+    14.76,
+    14.96,
+    15.16,
+    15.86,
+    15.9,
+    16.02
+   ]
+  },
+  {
+   "id": "best",
+   "scene": "pool",
+   "who": "DAD",
+   "text": "To my kid! The best worker I ever had!",
+   "hit": true,
+   "start": 16.955,
+   "end": 19.659,
+   "at": [
+    16.95,
+    17.11,
+    17.48,
+    18.03,
+    18.13,
+    18.39,
+    18.69,
+    18.99,
+    19.17
+   ]
+  },
+  {
+   "id": "forgot",
+   "scene": "gate",
+   "who": "NARRATOR",
+   "text": "But your dad forgot one thing. He's dead.",
+   "hit": true,
+   "start": 19.979,
+   "end": 22.248,
+   "at": [
+    19.98,
+    20.14,
+    20.24,
+    20.44,
+    20.7,
+    21.02,
+    21.6,
+    21.82
+   ]
+  },
+  {
+   "id": "own",
+   "scene": "gate",
+   "who": "NARRATOR",
+   "text": "And a dead man can't own a house. The pool, the boat, 9 million dollars. It all goes to his only child.",
+   "start": 22.448,
+   "end": 28.914,
+   "at": [
+    22.45,
+    22.73,
+    22.79,
+    22.91,
+    23.21,
+    23.55,
+    23.67,
+    23.75,
+    24.53,
+    24.53,
+    25.07,
+    25.17,
+    25.87,
+    26.09,
+    26.64,
+    27.27,
+    27.39,
+    27.53,
+    27.71,
+    27.91,
+    28.05,
+    28.21
+   ]
+  },
+  {
+   "id": "daddy",
+   "scene": "pool",
+   "who": "BOY",
+   "text": "Daddy? There's somebody at the gate!",
+   "hit": true,
+   "start": 29.234,
+   "end": 31.25,
+   "at": [
+    29.23,
+    29.95,
+    30.19,
+    30.43,
+    30.63,
+    30.73
+   ]
+  },
+  {
+   "id": "only",
+   "scene": "gate",
+   "who": "NARRATOR",
+   "text": "So you're not his only child.",
+   "start": 31.57,
+   "end": 33.233,
+   "at": [
+    31.57,
+    31.93,
+    32.05,
+    32.17,
+    32.31,
+    32.55
+   ]
+  },
+  {
+   "id": "lights",
+   "scene": "pool",
+   "who": "DAD",
+   "text": "Turn off the lights. Now!",
+   "start": 33.553,
+   "end": 34.864,
+   "at": [
+    33.55,
+    33.79,
+    33.95,
+    34.13,
+    34.33
+   ]
+  },
+  {
+   "id": "vote",
+   "scene": "vote",
+   "who": "NARRATOR",
+   "text": "Walk in, and say, hi, Dad? Or take it all, while he sleeps? Which one would you pick?",
+   "start": 35.184,
+   "end": 40.059,
+   "at": [
+    35.18,
+    35.52,
+    35.78,
+    35.96,
+    36.18,
+    36.58,
+    37.24,
+    37.28,
+    37.44,
+    37.54,
+    38.14,
+    38.2,
+    38.32,
+    39.1,
+    39.16,
+    39.36,
+    39.5,
+    39.58
+   ]
+  }
+ ]
+}

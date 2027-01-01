@@ -1,8 +1,10 @@
 // "My Dad Faked His Death And I Paid For It", Part 1. Full colour, night. TURQUOISE = the pool light, his rich life; it falls on nobody but him until the end. You are in dark green, behind the gate.
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import tl from "../../public/debt1/timeline.json";
-import lips from "../../public/debt1/lips.json";
+import tlIG from "../../public/debt1/timeline.json";
+import lipsIG from "../../public/debt1/lips.json";
+import tlYT from "../../public/debt1yt/timeline.json";
+import lipsYT from "../../public/debt1yt/lips.json";
 import { DAY, INK, Plane, Stage, ease, easeOut, lerp, noise, rnd } from "../hq/core";
 import { Actor, FIT, type Pose } from "../hq/body";
 import { BigFaces, CAST } from "../hq/head";
@@ -11,6 +13,7 @@ import { C, Focus, P, S, drift } from "../kd/Film";
 import { Panel, T, Tag, film, svg, timing } from "./page";
 import { Sport } from "./Switch";
 
+const YT = (globalThis as { YT?: boolean }).YT, tl = YT ? tlYT : tlIG, lips = YT ? lipsYT : lipsIG; // set by debt1yt.ts: the TikTok/YouTube cut, only the last line differs
 const TUR = "#25D3D0", ORA = "#FF7A3C", GRN = "#2F9E5B", LIME = "#C6F53A", BRN = "#6E4326";
 Object.assign(CAST.FINN, { skin: "#EDC09C", hair: BRN, brow: "#4A2B16", iris: "#4E8A5A" }); Object.assign(FIT.FINN, { kind: "hoodie", top: GRN, sleeve: GRN, rib: "#237846", under: GRN, pants: "#39465E", shoe: "#E8E4DA", sole: "#FFFFFF" }); // you
 Object.assign(CAST.TANNER, { skin: "#EDC09C", hair: "#8A6A52", brow: "#5E412C", iris: "#4E8A5A", age: 1 }); Object.assign(FIT.TANNER, { kind: "scrubs", top: ORA, sleeve: ORA, rib: "#D95F28", under: "#FFFFFF", pants: "#F4EFE6", shoe: "#FFFFFF", sole: "#FFFFFF", short: true, apron: undefined, flowers: "#FFFFFF" }); // Dad, in a holiday shirt
@@ -94,13 +97,13 @@ const Only: React.FC<P> = ({ t, a }) => { const c = w("only", 2) - 0.08; return 
   <Panel t={t} at={a} x={34} y={330} w={1012} h={690} r={-1} full={c} color tone={0} over={<Lines t={t} />}><Shot t={t} a={a} in={Gate} at={[540, 800, 1.5]} to={[540, 760, 1.75]}><You t={t} x={540} emo="scared" /></Shot></Panel>
   <Panel t={t} at={c} x={34} y={1050} w={1012} h={690} r={1} from={[0, 1]} color tone={0}><Shot t={t} a={c} in={Villa} at={[540, 1200, 1.4]} to={[540, 1195, 1.5]}><Boy t={t} x={540} y={1790} emo="sad" /></Shot></Panel><Tag t={t} at={c + 0.12} x={90} y={1085} text="YOUR BROTHER?" bg="#FFF" c={INK} size={68} /></>; };
 const Lights: React.FC<P> = ({ t, a }) => <Panel t={t} at={a} x={34} y={330} w={1012} h={1410} r={0.8} color tone={0} over={t < off ? <Lines t={t} c="#E0263C" /> : undefined}><Shot t={t} a={a} in={Villa} at={[540, 780, 1.45]} to={[540, 750, 1.75]} r={-2}><g style={{ filter: t > off ? "brightness(0.42) saturate(0.7)" : undefined }}><Dad t={t} x={540} emo="furious" pose="fists" {...say(t, "DAD")} /></g></Shot></Panel>;
-const Vote: React.FC<P> = ({ t, a }) => { const b = w("vote", 8) - 0.08; return <>
+const Vote: React.FC<P> = ({ t, a }) => { const b = w("vote", YT ? 7 : 8) - 0.08; return <>
   <Panel t={t} at={a - 0.2} x={34} y={330} w={490} h={700} r={-1} from={[-1, 0]} color tone={0}><Shot t={t} a={a} in={Villa} at={[540, 460, 1.05]}><You t={t} x={425} face={0.2} emo="determined" /><Dad t={t} x={665} face={-0.2} emo="scared" pose="stand" /></Shot></Panel>
   <Panel t={t} at={a - 0.08} x={556} y={330} w={490} h={700} r={1} from={[1, 0]} color tone={0}><Shot t={t} a={a} in={Villa} at={[540, 460, 1.05]}><Dad t={t} x={425} face={0.2} emo="asleep" pose="stand" /><You t={t} x={665} face={-0.2} emo="smug" /></Shot></Panel>
   <Panel t={t} at={a - 0.35} x={34} y={1060} w={1012} h={680} r={-0.6} color tone={0}><Shot t={t} a={a} in={t < b ? Villa : Gate} at={[540, 800, 1.1]} to={[540, 795, 1.16]}>{t < b ? <><You t={t} x={310} face={0.3} emo="determined" pose="fists" /><Dad t={t} x={780} face={-0.3} emo="scared" pose="stand" /></> : <><You t={t} x={540} emo="smug" pose="crossArms" /></>}</Shot></Panel>
   <FX.VoteCards t={t} at={s("vote") + 0.1} a={["HI, DAD", "he may run again"]} b={["TAKE IT ALL", "brother loses too"]} />
   <AbsoluteFill style={{ top: -318 }}><FX.FollowPill t={t} at={f("vote", 0.66)} text="Follow for Part 2" /></AbsoluteFill></>; };
 
-const Page = film({ ep: "debt1", L, duration, accent: LIME, titleC: LIME, title: ["MY DAD FAKED HIS DEATH", "AND I PAID FOR IT"], titleUntil: pre("buried"), hit: [w("forgot", 7), w("own", 4), w("lights", 4)], part: [pre("buried"), pre("month")],
+const Page = film({ ep: YT ? "debt1yt" : "debt1", L, duration, accent: LIME, titleC: LIME, title: ["MY DAD FAKED HIS DEATH", "AND I PAID FOR IT"], titleUntil: pre("buried"), hit: [w("forgot", 7), w("own", 4), w("lights", 4)], part: [pre("buried"), pre("month")],
   pages: [[0, Hook], [pre("buried"), Buried], [pre("debt"), DebtP], [pre("month"), Month], [pre("follow"), Follow], [pre("best"), Best], [pre("forgot"), Forgot], [pre("own"), Own], [pre("daddy"), DaddyP], [pre("only"), Only], [pre("lights"), Lights], [pre("vote"), Vote]] });
 export const Film: React.FC = () => <BigFaces.Provider value={true}><Page /></BigFaces.Provider>;
