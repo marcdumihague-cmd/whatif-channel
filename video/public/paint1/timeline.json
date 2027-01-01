@@ -1,5 +1,5 @@
 {
- "duration": 45.331,
+ "duration": 45.396,
  "lines": [
   {
    "id": "proof",
@@ -7,55 +7,55 @@
    "who": "YOU",
    "text": "This ugly cat is worth 30 million dollars.",
    "start": 0.0,
-   "end": 2.241
+   "end": 2.24
   },
   {
    "id": "boots",
    "scene": "yard",
    "who": "COLE",
    "text": "Oh, thank you, grandma. I needed a doormat.",
-   "start": 2.401,
-   "end": 5.318
+   "start": 2.4,
+   "end": 5.316
   },
   {
    "id": "idea",
    "scene": "yard",
    "who": "NARRATOR",
    "text": "You just found out. He has no idea.",
-   "start": 5.478,
-   "end": 7.968
+   "start": 5.476,
+   "end": 7.967
   },
   {
    "id": "burn",
    "scene": "yard",
    "who": "COLE",
    "text": "You're 2 days late with the rent. So it all burns!",
-   "start": 8.128,
-   "end": 11.299
+   "start": 8.127,
+   "end": 11.298
   },
   {
    "id": "five",
    "scene": "deal",
    "who": "YOU",
    "text": "Wait! I'll buy it. 5 dollars.",
-   "start": 11.559,
-   "end": 13.667
+   "start": 11.558,
+   "end": 13.665
   },
   {
    "id": "why",
    "scene": "deal",
    "who": "COLE",
    "text": "For this trash? Why do you want it so bad?",
-   "start": 13.827,
-   "end": 17.15
+   "start": 13.825,
+   "end": 17.149
   },
   {
    "id": "nora",
    "scene": "deal",
    "who": "NORA",
    "text": "Because it's all she has left of him! Give it back!",
-   "start": 17.31,
-   "end": 20.367
+   "start": 17.309,
+   "end": 20.366
   },
   {
    "id": "price",
@@ -63,16 +63,16 @@
    "who": "COLE",
    "text": "Then it's 9,000 dollars. Or it burns.",
    "hit": true,
-   "start": 20.627,
-   "end": 23.324
+   "start": 20.626,
+   "end": 23.322
   },
   {
    "id": "all",
    "scene": "fire",
    "who": "NARRATOR",
    "text": "That's everything you saved for college. And your grandma pulls you close.",
-   "start": 23.484,
-   "end": 27.426
+   "start": 23.482,
+   "end": 27.424
   },
   {
    "id": "copy",
@@ -81,32 +81,32 @@
    "pause": 0.75,
    "text": "Let it burn, sweetheart. I painted it.",
    "hit": true,
-   "start": 28.176,
-   "end": 31.509
+   "start": 28.174,
+   "end": 31.508
   },
   {
    "id": "which",
    "scene": "gran",
    "who": "YOU",
    "text": "Grandma. You painted the 30 million dollar cat?",
-   "start": 31.669,
-   "end": 34.802
+   "start": 31.668,
+   "end": 34.801
   },
   {
    "id": "forget",
    "scene": "gran",
    "who": "GRAN",
    "text": "And 12 more. His dad took them for the rent.",
-   "start": 34.962,
-   "end": 39.054
+   "start": 34.961,
+   "end": 39.053
   },
   {
    "id": "vote",
    "scene": "vote",
    "who": "NARRATOR",
-   "text": "Show him? Or say nothing, and empty his basement tonight? A or B?",
-   "start": 39.314,
-   "end": 44.131
+   "text": "Option A: show him. Or option B: say nothing, and empty his basement tonight?",
+   "start": 39.313,
+   "end": 44.196
   }
  ]
 }

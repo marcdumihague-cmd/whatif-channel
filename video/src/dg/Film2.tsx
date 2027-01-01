@@ -153,7 +153,7 @@ const Mine: React.FC<P> = ({ t, a, b }) => <>
     : t < M3 ? <Cabin t={t} k={1} police><BackCuffs t={t} shut={1} /></Cabin> : <Cabin t={t} k={1} police><Actor who="COLE" t={t} x={540} pose={{ ...BACK, lean: 5 }} emo="smug" face={-0.1} turn={-0.15} {...N} {...say(t, "COLE")} /></Cabin>}</Stage>
   <FX.Grade mood="emergency" o={0.3} />
 </>;
-const V1 = f("vote", 0.3), V2 = f("vote", 0.74);
+const V1 = f("vote", YT ? 0.3 : 0.5), V2 = f("vote", YT ? 0.6 : 0.78);
 const Vote: React.FC<P> = ({ t, a, b }) => { const dead = t > V2 + 0.35; return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(540, 960, 1.0, 0), C(540, 965, 1.04, 0)]], 0.6), [V1, V2 + 0.35])}><TvRoom t={t} glow={dead ? "#4A3A6A" : undefined} tv={<Tv t={t} y={860} s={0.84} clip={4} k={fill(t)} cy={1170} h={900} pct={1} live emo="scared" dead={dead} />}>
     <Actor who="COLE" t={t} x={195} y={2260} pose={BACK} emo="smug" face={0.3} turn={[[0, 0.35], [V1, 0.1]]} {...B} /><Actor who="NOAH" t={t} x={560} y={2270} pose={[[0, "stand"], [V1, { ...({ lean: 6, sh: 10, feet: [-96, 92], R: { x: -192, y: 300, h: 4, s: "fist" }, L: { x: 192, y: 300, h: -4, s: "fist" } } as const), move: "snap" }]]} emo={[[0, "worried"], [V1, "determined"], [V2 + 0.35, "shocked"]]} face={0.05} turn={[[0, -0.45], [V1, 0.45], [V2, 0]]} {...B} /><Actor who="NORA" t={t} x={905} y={2260} pose="handsClasped" emo="scared" tears face={-0.3} turn={-0.4} {...B} /></TvRoom></Stage>

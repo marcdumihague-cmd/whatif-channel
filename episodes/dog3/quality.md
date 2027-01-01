@@ -4,99 +4,99 @@ Answer: yes / fixed / n/a / no (G: 1-10) | proof. Rules: youtube/quality-check.m
 
 ## Stage 1
 <!-- Say the story in 3 sentences. Is it a story (someone wants something, someone stands in the way, it gets worse), not a gag or a statistic? (U; 30-seco -->
-I01★ |  | 
+I01★ | yes | Cole offers you $50,000 to delete what the dog filmed. You play it, he says it is A.I., and his own bribe convicts him. But the TV stays on, her little brother is found out, runs, and sits in a leaking boat only Cole can find.
 <!-- Would a stranger who never saw the account care within 5 seconds? What exactly makes them care? (N: own1 needs no backstory, 638K; Ghost Parts 6-11 ne -->
-I02★ |  | 
+I02★ | yes | $50,000 to delete "this video": what is on it? No earlier part needed for that question.
 <!-- Which two are in the premise: a person close to you, money, love, views, survival, public humiliation? (U) -->
-I03 |  | 
+I03 | yes | Money (bribe), a person close to you (crush, little brother), survival (the boat), public humiliation (Cole on the TV).
 <!-- What does the viewer secretly wish for here (being proven right, being rich, being seen by the crush)? Who gives it to them, and when? -->
-I04 |  | 
+I04 | yes | Being proven right: you get it at 24.6-29.4 s, Cole in cuffs and Nora: "You saved him. And I kissed Cole."
 <!-- What is the injustice? Name the villain, his lie or cruelty, and why a normal person would be furious. (N: "you did something huge in secret + a liar  -->
-I05★ |  | 
+I05★ | yes | Cole took your reward and the girl, tries to buy the proof, calls it A.I. and made a boy open the gate (37 s).
 <!-- Is it really different from everything on this account and from what the other two chats are making? Compared with: waiting list, posts log, last 10 v -->
-I06★ |  | 
+I06★ | yes | No other video of ours has a bribe filmed by a dog, a TV as the witness or a live boat. Part 2 of our own series, so the same people on purpose.
 <!-- Is it somewhere real, with a real problem (hospital, job, school, family), rather than a superpower? (N: a grounded money event beat a superpower on t -->
-I07 |  | 
+I07 | yes | A cabin, the police, a family, a lake.
 <!-- What have similar videos done lately? Name 2 winners and the ONE thing borrowed from them. Never their characters, lines or look. -->
-I08 |  | 
+I08 | yes | kidney4b (27,052 views): the villain is caught by his own words, taken over as an idea only. dog2 (7,051 at 24 h): first hope early.
 <!-- Can this carry 6+ parts, or is it one great moment (mom at the drive-through: moment, no series)? Write one line for each of the next 3 parts. (U) -->
-I09★ |  | 
+I09★ | yes | A: 3 Cole finds the boat and plays the hero again; 4 Toby tells, Cole is gone with the camera; 5 the party. B: 3 the boat half under water, one last clip; 4 Cole's dad gets him out and blames you; 5 the party.
 <!-- What POWER does the main character have (rich, strong, the proof in his hand), and in which second does the viewer know he can win at any moment? Only -->
-I12★ |  | 
+I12★ | yes | The proof in his hand, seen in second 0 (Cole begs him to delete it) and said at 2.9 s: "Say that again. Louder."
 <!-- What are we testing with this video, and which number should move? One named thing. If the last video failed: what is different this time? -->
-I10 |  | 
+I10 | yes | Tests a Part 2 without any recap by the narrator and an opening that is a whisper. Should move: skip rate under 25% and the fall in seconds 2-8 (dog2: 87 to 60%).
 <!-- Logic: list every smart objection a viewer could make ("why didn't she just...?"). Where does the script answer each one? (N: kidney Part 3, two viewe -->
-I11★ |  | 
+I11★ | yes | "It could be A.I.": said by Cole and the officer, answered with his own bribe. "Why not send the police?": 40 minutes away. "Just make Cole tell": he only talks without cuffs. "Why did Toby open the gate?": Cole made him, 37 s.
 
 ## Stage 2
 <!-- Read only line 1. Is it the most shocking, cruel or unbelievable sentence of the video? Which of the 8 kinds of opening is it (`playbook.md` B), and w -->
-S01★ |  | 
+S01★ | yes | "Delete it, and the 50,000 dollars is yours." Kind 5, a whisper behind his hand. The last two: paint1 = 1 + 4, switch1 / mop1 = a shout.
 <!-- No scene-setting ("This morning", "One day", "It's Monday"), no "imagine", no promise of what comes, no narrator explaining the premise. (U) -->
-S02★ |  | 
+S02★ | yes | The bribe itself; no time, no place, no narrator before 6.3 s.
 <!-- What does the viewer know after 1, 3 and 5 seconds? Write the three answers. What the villain does to you is clear by second 5 (he need not shout). (N -->
-S03★ |  | 
+S03★ | yes | 1 s: he wants something deleted. 3 s: for $50,000. 5 s: you make him repeat it while the dog's camera runs. Line 2 is new (you have a plan), hope from 2.9 s.
 <!-- Seconds 3-6 keep the fight going: no jump back in time, no neutral speaker, no rule line. (N: rule line after the hook cost ~40%) -->
-S04 |  | 
+S04 | yes | 2.9 your calm answer, 4 the camera, 5 Nora catches him. No jump back, no rule.
 <!-- Which question is open after 5 seconds, and at which second is it answered? Write it in the viewer's own words and mark it WHY ("why does he let her?" -->
-S05 |  | 
+S05 | yes | WHEN: "when does she find out what is on it?" open at 1 s, answered at 9.5 s; the second one, "what does the camera do with his bribe?", at 21.7 s. The title doesn't tell either.
 <!-- Put "but" or "so" between every two lines. Where only "and then" fits, rewrite. (H, two outside reels) -->
-S06★ |  | 
+S06★ | yes | Bribe BUT say it louder SO Nora asks SO play BUT "A.I." SO hands BUT the last minute SO cuffs BUT the TV is still on SO boarding school SO Toby runs BUT Cole made him SO the lake BUT 40 minutes SO Cole's offer.
 <!-- Beat map with seconds: hook, each peak, each breath, twist, ending. No stretch over ~8 seconds without something new; at least 3 steps where it gets w -->
-S07★ |  | 
+S07★ | yes | 0 bribe; 9.5 you in the water; 15.3 "A.I.!"; 18.8 cuffs for you; 21.7 his own bribe; 25.6 click; breath 26-29.4; 30 Toby on TV; 32.6 boarding school; 37 Cole made me; 39 the lake; 42 40 minutes; 44 Cole's offer. Longest stretch without news: 3.3 s.
 <!-- One moment in the middle where the viewer believed the wrong thing and it snaps. Which second? (H) -->
-S08 |  | 
+S08 | yes | 17.9 s: the officer half believes Cole and reaches for YOU, 4 s before Cole's own words come out of the TV.
 <!-- Two escalations in the last 20 seconds. (N: Ghost Part 1) -->
-S09 |  | 
+S09 | yes | 39 s he can't swim, 42 s 40 minutes, 44 s only Cole can find him.
 <!-- Read every line and ask: would anybody notice if it was gone? Cut those. No repeated information, no recap in the last third. (U) Part 2 and later: no -->
-S10★ |  | 
+S10★ | yes | The narrator has 5 short lines and no recap; a stranger learns who did what from the film on the TV and Nora's "You poured it on yourself?". Tried without "Say what again?": then nobody knows Nora is in the room.
 <!-- The villain is hateful for what he DOES, the insult really hurts, and he isn't a copy of the villain in our other series. (U) **Put his drawing next t -->
-S11★ |  | 
+S11★ | yes | Bribe, lie, a boy forced and then sold for his own freedom. Same Cole as in Part 1 (on purpose), next to the other channels' villains he is the thin redhead in a blue varsity jacket.
 <!-- Why does the lie work? One line makes it believable. (N: "he says he's her boyfriend" was weak until one line explained it) -->
-S12 |  | 
+S12 | yes | "A.I." is what everybody would say today, and the officer: "Could be fake."
 <!-- The crush or victim is a person with her own want, not a prize. Everyone is introduced the first time they appear. -->
-S13 |  | 
+S13 | yes | Nora asks, accuses Cole and sees her own mistake. Toby and dad labelled at 30.3 and 31.2 s.
 <!-- One moment of real feeling (fear, shame, loyalty, love). Which line? Does somebody ACT on it, not only say it? -->
-S14 |  | 
+S14 | yes | "You saved him. And I kissed Cole." (26 s, hand over her mouth) and Toby's whisper to the dog (37 s).
 <!-- Reveal or revenge planned first: it happens on screen, slowly, 6-10 seconds; the villain PAYS (his own words back, visible humiliation) before any mer -->
-S15★ |  | 
+S15★ | yes | 21.7-29.4 s: his own sentence, his face in front of his face, cuffs, and the same "Hands behind your back" that you heard in Part 1. 7.7 s.
 <!-- An object planted early that comes back with a new meaning. Which one, which seconds? -->
-S16 |  | 
+S16 | yes | The camera (4 s) hears his bribe (22 s), gives Toby away (30 s) and dies (50 s). The cheque with the bite: 0 s, then in Biscuit's mouth at 25 s. The sign COLE in the boat at 37 s, before he says "my boat".
 <!-- A number that climbs, falls or runs out (money, time, votes), if the story has one. At least 3 changes. -->
-S17 |  | 
+S17 | yes | The battery: 9, 8, 5, 3, 2, 1%, NO SIGNAL. The water in the boat rises from 37 s to the end.
 <!-- No scene exists only "to be shared". No obvious bait. (U) -->
-S18 |  | 
+S18 | yes | No bait; every scene moves the story.
 <!-- Mostly people talking to each other; the narrator only bridges. Dialogue lines 2-8 words, everything sayable in one breath. (U) -->
-S19 |  | 
+S19 | yes | 15 of 20 lines are spoken by people, 2-11 words.
 <!-- A 12-year-old understands every line on first hearing. No word needs a dictionary. -->
-S20 |  | 
+S20 | yes | Hardest words: "boarding school" and "uncuff"; both are also shown.
 <!-- Each character sounds different: cover the names, can you still tell who speaks? -->
-S21 |  | 
+S21 | yes | Cole bargains and orders, Nora asks, the officer is dry, dad barks, Toby whispers.
 <!-- Numbers are digits in `text` and spelled out in `say` where the ear must catch them. No line ends on a weak short word. -->
-S22 |  | 
+S22 | yes | 50,000 and 40 as digits. Ends of lines: "yours", "phone", "back", "swim", "alone".
 <!-- 45-60 seconds for a reel, 15-20 lines (series parts from ~40 s are fine when nothing is missing). Longer only if every second earns it. (U) -->
-S23 |  | 
+S23 | yes | About 52 s, 20 lines.
 <!-- Never "That's real"; real facts name their study, and every fact has a source. No gag more than 2-3 times. (U) -->
-S24 |  | 
+S24 | yes | No facts claimed.
 <!-- Part 2+: a new viewer gets the story in at most ~4 short lines, over action, after the stake. Read it as someone who missed every other part. n/a only -->
-S25★ |  | 
+S25★ | yes | Nobody explains Part 1: the clip shows you in the water and Cole with the bucket (9.9-14.1 s), Nora says what it means. Readable without Part 1.
 <!-- The part honours the last vote, shows it, and says so. Count: one vote per person. Real usernames only, no invented likes. n/a only for Part 1. (U) -->
-S26★ |  | 
+S26★ | yes | "You voted play it now" at 6.3 s + YOU VOTED A. A 55, B 9, one per person, counted 2027-01-01 12:10 UTC.
 <!-- Two options: both tempting, both cost something, they rule each other out. Try to answer "both", "neither" and "C". What do people win with B? (N: "bo -->
-S27★ |  | 
+S27★ | yes | A: Toby is found fast, but the liar is free. B: Cole stays locked up, but Toby may drown. Both at once is impossible (he only talks without cuffs), "wait for the boat" = 40 minutes.
 <!-- For each option: the next 2-3 parts in one line each. Neither ends the story early. (U) -->
-S28★ |  | 
+S28★ | yes | See I09; neither ends the story.
 <!-- The ending is short: options in a few words, "Follow for Part N", over at most ~6 seconds and 20 words. (U) -->
-S29 |  | 
+S29 | yes | "Option A: uncuff Cole. Or option B: swim out alone?" 9 words, each letter with its option (user rule 01-01), then the follow pill.
 <!-- The title's and hook card's promise is paid off. In which second? -->
-S31 |  | 
+S31 | yes | "$50,000 to delete this video": paid off at 9.5 s (what is on it) and 21.7 s (why the offer ruins him).
 <!-- Put it next to the best video of this account (Ghost: kidney1, 454K; own1, 638K). First line, stakes by second 5, villain, twist, choice: on which poi -->
-S32★ |  | 
+S32★ | yes | Against dog2 and kidney1: stakes and villain as strong, twist stronger (his own bribe). Weaker than kidney1: nobody gives up something huge.
 <!-- Write THREE different endings before drawing one. What does the viewer FEEL at the very last picture (one word), and which line or picture makes them  -->
-S33★ |  | 
+S33★ | yes | Three endings in packaging.md. Last feeling: panic. The live picture of Toby goes black while you have to choose.
 <!-- The last third brings in nobody and nothing new that matters: who or what decides the ending was seen AND understood by the viewer long before. Name t -->
-S34★ |  | 
+S34★ | yes | Cole (0 s), Toby (30 s, and his fear from Part 1), the lake (10 s) and the camera (4 s) decide it. Only the boat is new, and it has Cole's name on it.
 <!-- The LAST part of a series: the two people it was about get their own last scene together (his last words, her face, at least 5 seconds), the secret of -->
-S35★ |  | 
+S35★ | n/a | Not the last part.
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->

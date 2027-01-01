@@ -18,6 +18,6 @@
   {"id": "copy", "scene": "gran", "who": "GRAN", "pause": 0.75, "text": "Let it burn, sweetheart. I painted it.", "hit": true},
   {"id": "which", "scene": "gran", "who": "YOU", "text": "Grandma. You painted the 30 million dollar cat?"},
   {"id": "forget", "scene": "gran", "who": "GRAN", "text": "And 12 more. His dad took them for the rent."},
-  {"id": "vote", "scene": "vote", "who": "NARRATOR", "text": "Show him? Or say nothing, and empty his basement tonight? A or B?"}
+  {"id": "vote", "scene": "vote", "who": "NARRATOR", "text": "Option A: show him. Or option B: say nothing, and empty his basement tonight?"}
  ]
 }
