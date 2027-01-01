@@ -369,6 +369,16 @@ From `research/best-fighter-study-2026-12-31.md`. **Every new fight uses this; o
 - Cut to the punch in the middle of the wind-up, hold the contact 3 pictures, let something else react (ropes, hats, the referee).
 - **Always look at every picture**, 0.5 s before to 1 s after: `src/hq/fighttest.tsx` shows old and new under each other.
 
+## The one-hand stop: a fight your hero wins by not moving (`fight.ts`, 2027-01-01, misterwhatif; not proven on views yet)
+From `research/one-hand-stop-study-2027-01-01.md`; example to copy: `src/hq/catchtest.tsx` (7 s). For every story in which "you" have the power; cheaper to draw than a fight, and funnier.
+1. `ready`: the attacker sinks and HOLDS 0.3-0.4 s, while your hero calmly lifts one hand (`stopHand`, other hand in the pocket).
+2. Cut while he is already running. Over the hero's arm: he starts tiny (`s` 0.17) and grows; keep his HEAD at one height (feet y = head height + 1090 x s).
+3. `slow(t, a, b)`: story time almost stops for 0.5-0.7 s just before the touch. Give its result to the attacker only. Then 3 pictures to contact, `kick`, and the `Shockwave` BEHIND him 1 picture later. His face changes ~0.12 s after the hit.
+4. Side view: the hero in exactly the same pose, the attacker runs on the spot (`windmill`); he stops, looks up, understands (0.4 s without sound); a small push.
+5. `thrown` + `sent`, the camera goes with him; `LateDebris` ~0.2-0.5 s after the crash, never on the same picture; whip back: the hero still stands there. Put the hand down last.
+Sound: quiet for 0.3-0.7 s, dull crack at +0.03 s, deep boom at +0.1 s. In `tts/mix.py` put the hit cue 0.1 s after the picture, and no riser into it.
+Once per video, at most. Look at every picture from 0.3 s before to 0.5 s after each hit.
+
 ## From black and white to colour (`video/src/kd/Film4b.tsx`, 2026-12-31, ghost: `kidney4b`; not proven on views yet)
 - Keep ONE thing in colour in the black and white film: the thing the hero promises (here a blue postcard of the ocean). At the payoff the camera pushes into it and the next shot is in full colour.
 - Give a villain who demands something a second panel with the face of the person he demands it from; a still money shot became the funniest one.

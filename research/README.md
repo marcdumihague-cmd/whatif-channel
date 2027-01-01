@@ -77,3 +77,4 @@ transcripts with vidIQ (5 credits each) and keep them out of git.
 - `best-fighter-study-2026-12-31.md`: a boxing series the user sent for its MOVEMENT (4 parts, 18 movements picture by picture): snap and hold, who arrives first, held contact, grey world, story engine; 7 tests, and our new punch
 - `segmentzero-why-study-2027-01-01.md`: a tips reel, "does your first line get a 'cool' or a 'why?'", tested on 18 of our own trials (not a yes/no test for us); picture ideas: the picture turns into a screen, colour as proof
 - `feedforce-jeep-study-2027-01-01.md`: a toy car becomes a film in 10 steps: which of the 10 picture tips suit a cartoon, why people watch it, and our puddle that shows the truth
+- `one-hand-stop-study-2027-01-01.md`: a 109K-likes AI fight the user sent for its fight mechanics: the winner hardly moves, slow just before the touch, quiet before and boom after the hit, the world answers late; tried in our style (`video/src/hq/catchtest.tsx`)

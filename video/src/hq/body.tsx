@@ -92,7 +92,7 @@ const HANDS: Record<Exclude<HandShape, "pocket" | "none">, { parts: Part[]; ink?
   clasp: { parts: [{ blob: [[-15, 110], [-20, 92], [-29, 74], [-27, 52], [0, 46], [27, 52], [28, 74], [18, 92], [15, 110]], bare: true }, { blob: [[-15, -10], [-20, 8], [-29, 24], [-28, 46], [0, 54], [27, 48], [28, 26], [18, 8], [15, -10]], bare: true },
     ...[20, 7, -7, -20].flatMap((x, i): Part[] => [{ p: [[x - 6, 60], [x - 6, 42], [x - 5, 27 + i * 2]], w: [7, 7.6, 6.4] }, { p: [[x, 42], [x + 1, 62], [x + 1, 77 - i * 2]], w: [7, 7.6, 6.4] }]), { p: [[24, 74], [34, 58], [32, 40]], w: [8.5, 9, 7] }, { p: [[25, 24], [38, 38], [39, 56]], w: [8.5, 9, 7] }] },
 };
-export const Hand: React.FC<{ at: P; h: number; s: HandShape; k: number; c: string; lit: Lit; side: 1 | -1; prop?: React.ReactNode; mirror: number; glove?: boolean }> = ({ at, h, s, k, c, lit, side, prop, mirror }) => {
+export const Hand: React.FC<{ at: P; h: number; s: HandShape; k: number; c: string; lit: Lit; side: 1 | -1; prop?: React.ReactNode; mirror: number; glove?: boolean; back?: boolean }> = ({ at, h, s, k, c, lit, side, prop, mirror, back }) => { // back = seen from behind: no lines in the palm
   if (s === "none" || s === "pocket") return null;
   const H = HANDS[s], T = tones(c, lit.l), L = rot([lit.dx * side, lit.dy], h * side), all = H.parts.map((q) => (q.p ? tube(q.p, q.w!) : shut(q.blob!))), line = mix(T.deep, INK, 0.55);
   const inner = H.parts.map((q) => q.p ? tube(q.p.map((x) => add(x, L, 1.9)), q.w!.map((w) => w * 0.7)) : (() => { const b = q.blob!, m = b.reduce((a, x) => add(a, x, 1 / b.length), [0, 0] as P); return shut(b.map((x) => add(add(m, [x[0] - m[0], x[1] - m[1]], 0.84), L, 3.4))); })());
@@ -103,7 +103,7 @@ export const Hand: React.FC<{ at: P; h: number; s: HandShape; k: number; c: stri
       {prop && <g transform={`translate(0 46) scale(${side * mirror} 1)`}>{prop}</g>}
       <path d={all.join("")} fill={INK} stroke={INK} strokeWidth={6.5 / k} strokeLinejoin="round" />
       {all.map((d, i) => <g key={i}>{!H.parts[i].bare && <path d={d} fill="none" stroke={line} strokeWidth={3.4} />}<path d={d} fill={T.fold} /><path d={inner[i]} fill={T.hi} /></g>)}
-      {H.ink && <path d={H.ink} fill={line} />}
+      {H.ink && !back && <path d={H.ink} fill={line} />}
     </g>
   );
 };
