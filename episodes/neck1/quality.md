@@ -259,3 +259,61 @@ Z04 |  |
 Z06★ |  | 
 <!-- **The mean comments.** Watch the finished film as somebody who wants to make fun of it and write the 5 comments he would post, at least 2 about the en -->
 Z07★ |  | 
+
+LOOKED AT [3f9ccb555d1cf6cf083f8697fb3322cd]
+<!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
+LOOK 0.0 | Close your eyes, |  | 
+LOOK 1.0 | your eyes, baby. Don't make |  | 
+LOOK 2.0 | make a sound. |  | 
+LOOK 3.0 | That's the last |  | 
+LOOK 4.0 | your mom ever said to |  | 
+LOOK 5.0 | said to you. |  | 
+LOOK 6.0 | You were 9. And |  | 
+LOOK 7.0 | man who killed her took |  | 
+LOOK 8.0 | the necklace off her neck. |  | 
+LOOK 9.0 | her neck. With 4 fingers. |  | 
+LOOK 10.0 | (no voice) |  | 
+LOOK 11.0 | what he gave me! |  | 
+LOOK 12.0 | That's your little |  | 
+LOOK 13.0 | your little sister. And that's |  | 
+LOOK 14.0 | the necklace your mom was |  | 
+LOOK 15.0 | wearing when she died. |  | 
+LOOK 16.0 | It was my |  | 
+LOOK 17.0 | was my dad's. He's kept |  | 
+LOOK 18.0 | it for 20 years. |  | 
+LOOK 19.0 | for 20 years. |  | 
+LOOK 20.0 | Welcome to the family, |  | 
+LOOK 21.0 | the family, son. |  | 
+LOOK 22.0 | Count his fingers. |  | 
+LOOK 23.0 | She looks just like |  | 
+LOOK 24.0 | like your mother. |  | 
+LOOK 25.0 | But there isn't one photo |  | 
+LOOK 26.0 | of your mom left. So |  | 
+LOOK 27.0 | mom left. So how does |  | 
+LOOK 28.0 | does he know? |  | 
+LOOK 29.0 | You became a detective to |  | 
+LOOK 30.0 | to find that hand, and |  | 
+LOOK 30.5 | find that hand, and he |  | 
+LOOK 31.0 | he has no idea. But |  | 
+LOOK 31.5 | has no idea. But arrest |  | 
+LOOK 32.0 | has no idea. But arrest |  | 
+LOOK 32.5 | But arrest him now, and |  | 
+LOOK 33.0 | and he'll say he bought |  | 
+LOOK 33.5 | he bought it. And he |  | 
+LOOK 34.0 | bought it. And he walks |  | 
+LOOK 34.5 | he walks free. |  | 
+LOOK 35.0 | he walks free. |  | 
+LOOK 35.5 | Option A: tell |  | 
+LOOK 36.0 | Option A: tell your |  | 
+LOOK 36.5 | Option A: tell your sister, |  | 
+LOOK 37.0 | tell your sister, and trap |  | 
+LOOK 37.5 | sister, and trap him together. |  | 
+LOOK 38.0 | trap him together. Or option |  | 
+LOOK 38.5 | trap him together. Or option |  | 
+LOOK 39.0 | Or option B: tell nobody, |  | 
+LOOK 39.5 | option B: tell nobody, and |  | 
+LOOK 40.0 | B: tell nobody, and take |  | 
+LOOK 40.5 | nobody, and take everything he |  | 
+LOOK 41.0 | take everything he has, slowly? |  | 
+LOOK 41.5 | everything he has, slowly? |  | 
+LOOK 42.0 | he has, slowly? |  | 
