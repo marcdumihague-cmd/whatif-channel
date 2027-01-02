@@ -119,12 +119,12 @@ const mk = (p: Partial<Pose>): Pose => ({ ...B0, ...p });
 export const POSES = {
   stand: B0,
   slump: mk({ lean: 5, hip: -10, crouch: 14, sh: -20, head: 9, hx: 12, tilt: 3, R: { ...HANG, x: -132, y: 442 }, L: { ...m(HANG), x: 142, y: 440 } }),
-  handsPockets: mk({ hip: 14, tilt: -3, sh: 4, feet: [-84, 70], R: { x: -104, y: 330, h: 30, s: "pocket", u: 0.92, f: 0.92 }, L: { x: 104, y: 330, h: -30, s: "pocket", u: 0.92, f: 0.92 } }),
-  fists: mk({ lean: 4, sh: 12, head: 3, hip: 0, feet: [-96, 92], R: { x: -192, y: 378, h: 4, s: "fist" }, L: { x: 192, y: 378, h: -4, s: "fist" } }),
+  handsPockets: mk({ hip: 14, tilt: -3, sh: 4, feet: [-84, 70], R: { x: -110, y: 344, h: 24, s: "pocket", u: 0.96, f: 0.96 }, L: { ...m(HANG), x: 146 } }), // one hand in the pocket, the other hangs: two bent arms look like a puppet
+  fists: mk({ lean: 4, sh: 12, head: 3, hip: 0, feet: [-96, 92], R: { x: -160, y: 424, h: 4, s: "fist" }, L: { x: 176, y: 408, h: -4, s: "fist" } }), // arms down along the body, never square, left and right different (body-guide.md)
   crossArms: mk({ lean: -3, sh: 6, hip: 14, tilt: -2, head: -3, R: { x: 52, y: 226, h: 90, s: "none", u: 0.95, f: 1.08 }, L: { x: -48, y: 214, h: -112, s: "chest", z: 2, u: 0.95, f: 1.08 } }),
   handsOnHips: mk({ lean: -2, sh: 6, feet: [-98, 96], head: -2, R: { x: -150, y: 322, h: 38, s: "chest" }, L: { x: 150, y: 322, h: -38, s: "chest" } }),
   handOnChest: mk({ lean: -2, head: 5, tilt: 3, sh: 5, R: { x: -34, y: 224, h: 122, s: "chest", u: 0.9 } }),
-  handsClasped: mk({ lean: 3, sh: 9, head: 6, feet: [-58, 54], R: { x: -47, y: 226, h: 96, s: "clasp", u: 0.8, f: 0.88 }, L: { x: 50, y: 236, h: -96, s: "none", u: 0.8, f: 0.88 } }),
+  handsClasped: mk({ lean: 3, sh: 9, head: 6, feet: [-58, 54], R: { x: -34, y: 318, h: 62, s: "clasp", u: 0.92, f: 0.92 }, L: { x: 34, y: 322, h: -62, s: "none", u: 0.92, f: 0.92 } }), // the hands hang in front of the belly, the elbows at the ribs
   pointAt: mk({ lean: 8, hip: 16, sh: 8, tilt: -4, head: 3, hx: 14, feet: [-104, 100], R: { x: -168, y: 384, h: 4, s: "fist" }, L: { x: 354, y: 66, h: 93, s: "point", z: 1, u: 0.74, f: 0.8, hs: 1.72, fl: true } }),
   phoneToEar: mk({ lean: -1, hip: 12, tilt: 4, sh: 4, head: -5, R: { x: -172, y: -6, h: 171, s: "phone", z: 2, u: 0.84, f: 1.16 } }),
   holdPhone: mk({ lean: 2, sh: 2, head: 6, hx: 6, R: { x: -52, y: 226, h: 166, s: "phone", u: 0.92, f: 0.95 }, hip: 12 }),
@@ -136,7 +136,7 @@ export const POSES = {
   leanPush: mk({ lean: 23, hip: -26, crouch: 26, sh: 8, head: -14, hx: 6, feet: [-190, 70], R: { x: 238, y: 214, h: 66, s: "grip", z: 1 }, L: { x: 292, y: 196, h: 66, s: "grip", z: -1, fl: true } }),
   typing: mk({ lean: 4, sh: 4, head: 6, hx: 8, R: { x: -66, y: 316, h: 22, s: "type", u: 0.88, f: 0.84 }, L: { x: 66, y: 316, h: -22, s: "type", u: 0.88, f: 0.84 } }),
   pressKey: mk({ lean: 7, sh: 8, head: 8, hx: 12, tilt: 4, R: { x: -8, y: 318, h: 16, s: "point", f: 0.92 }, L: { x: 104, y: 330, h: -20, s: "flat", f: 0.9 } }),
-  shrug: mk({ sh: 34, head: 9, hip: 4, R: { x: -286, y: 226, h: -112, s: "open", u: 0.86, f: 0.95 }, L: { x: 286, y: 226, h: 112, s: "open", u: 0.86, f: 0.95 } }),
+  shrug: mk({ sh: 30, head: 9, hip: 4, R: { x: -236, y: 150, h: -128, s: "open", u: 0.95, f: 0.95 }, L: { x: 252, y: 176, h: 118, s: "open", u: 0.95, f: 0.95 } }),
   thumbToSelf: mk({ lean: -4, sh: 6, hip: 16, tilt: 3, head: -5, R: { x: -84, y: 236, h: 78, s: "thumb", u: 0.95, f: 0.98 } }),
   holdHand: mk({ hip: 14, lean: 2, L: { x: 250, y: 404, h: 22, s: "grip" } }),
   bed: mk({ lean: -10, sh: -4, hip: 0, head: 8, hx: 6, R: { x: -142, y: 366, h: 34, s: "flat", u: 0.88, f: 0.84 }, L: { x: 134, y: 362, h: -40, s: "flat", u: 0.88, f: 0.84 } }),

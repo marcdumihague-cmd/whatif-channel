@@ -55,6 +55,8 @@ Not one turn of the whole drawing around the feet. That is the stick.
   - Fists of a determined person standing between others: `{x: ∓152, y: 412}`; wider pushes into the neighbours.
 - After a punch the arm goes back (`rest` in `co/Film.tsx`, 0.3 s after the hit). An arm that stays out during the next sentence looks frozen.
 
+- Ready-made poses (2027-01-02): `stand`, `slump`, `fists`, `handsClasped`, `handsPockets`, `crossArms`, `holdPhone` hang naturally. Avoid `handsOnHips` and `thumbToSelf` (flat forearm, mirrored elbows); `cheer` at most 0.9 s.
+
 ## 4b. Found in ONE film by looking at every second (coach1, 2027-01-02)
 Square flexing arm after a punch; a shrug with the elbows inside the shirt; arm left out after each punch; both arms thrown out when a phone rings; a phone held in the air next to the head; a winner with a square arm; money growing out of an elbow; a bucket landing before the man had sunk down.
 All of these were in a film that had "passed". **Expect 5 to 10 of them in every first render, and go and find them.** None found = not looked well enough.
