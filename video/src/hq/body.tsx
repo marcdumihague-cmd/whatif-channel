@@ -471,10 +471,10 @@ const Pelvis: React.FC<{ S: Skel; fit: Fit; lit: Lit }> = ({ S, fit, lit }) => {
   return <Cel d={shut([p(-w * (0.86 - 0.12 * f), -24), p(-w * (0.95 - 0.16 * f), 20), p(-w * (0.8 - 0.1 * f), 56), p(cx - 4, 92), p(w * 0.72, 56), p(w * (0.92 - 0.14 * f), 20), p(w * (0.86 - 0.12 * f), -24)])} c={fit.pants} lit={lit} f={g} li={70} rim={0} line={open([p(-w * (0.88 - 0.12 * f), -20), p(-w * (0.95 - 0.16 * f), 24)]) + open([p(w * (0.86 - 0.12 * f), -20), p(w * (0.92 - 0.14 * f), 24)])}>{(t) => <path d={open([p(cx, -20), p(cx + 9, 40), p(cx + 1, 82)])} fill="none" stroke={t.deep} strokeWidth={3} />}</Cel>; };
 
 // ---------- the actor ----------
-export type ActorProps = { who: Who; t: number; x: number; y?: number; s?: number; face?: number; pose: Keyed<PoseName | Partial<Pose>>; emo: Keyed<Emo>; turn?: Keyed<number>; look?: { x: number; y: number }; lip?: Lip; talk?: boolean; light?: Light; tears?: boolean; seed?: number; outfit?: "home" | "gown" | "prom" | "default"; walk?: number; run?: number; inBed?: boolean; holdR?: React.ReactNode; holdL?: React.ReactNode; shadow?: boolean; part?: "touch" };
+export type ActorProps = { who: Who; t: number; x: number; y?: number; s?: number; face?: number; pose: Keyed<PoseName | Partial<Pose>>; emo: Keyed<Emo>; turn?: Keyed<number>; look?: { x: number; y: number }; lip?: Lip; talk?: boolean; light?: Light; tears?: boolean; seed?: number; outfit?: "home" | "gown" | "prom" | "default"; walk?: number; run?: number; inBed?: boolean; holdR?: React.ReactNode; holdL?: React.ReactNode; shadow?: boolean; part?: "touch"; back?: boolean }; // back = his back is to us: shoulder blades and spine instead of the chest (fights, drawn.tsx)
 // The touching hand (armAround) or arm (hug) alone: same props as the Actor, drawn after the person being touched.
 export const TouchHand: React.FC<ActorProps> = (p) => <Actor {...p} part="touch" />;
-export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face = 0, pose, emo, turn = face, look, lip, talk, light = DAY, tears, seed = who.length * 3 + who.charCodeAt(0), outfit = "default", walk = 0, run = 0, inBed = false, holdR, holdL, shadow = true, part }) => {
+export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face = 0, pose, emo, turn = face, look, lip, talk, light = DAY, tears, seed = who.length * 3 + who.charCodeAt(0), outfit = "default", walk = 0, run = 0, inBed = false, holdR, holdL, shadow = true, part, back }) => {
   const id = "s" + React.useId().replace(/:/g, "") + "_", mirror = face < 0 ? -1 : 1, fit = who === "HALE" && outfit === "home" ? CARDI : outfit === "gown" ? FIT.HALE : (outfit === "prom" && PROM[who]) || FIT[who], o: Opt = { who, pose, face, walk, run, seed, bed: inBed, hood: fit.kind === "hoodie" };
   const S = solve(t, o), S1 = solve(t - 0.07, o), S2 = solve(t - 0.15, o), v = (a: Skel, b: Skel): P => [b.N[0] - a.N[0], b.N[1] - a.N[1]], v1 = v(S, S1), v2 = v(S1, S2), nz = noise(t * 0.7, seed) * 3; // loose cloth trails where the chest was
   const lag: P = [clamp(v1[0] * 0.55 + v2[0] * 0.45 + nz - S.tc * 0.5, -46, 46), clamp(v1[1] * 0.6 + v2[1] * 0.4, -40, 40)], lit: Lit = { dx: light.side * mirror * 0.86, dy: -0.52, l: light }, skin = "@" + who;
@@ -496,6 +496,7 @@ export const Actor: React.FC<ActorProps> = ({ who, t, x, y = FLOOR, s = 1, face 
       {!inBed && <g>{fit.kind !== "gown" && fit.kind !== "dress" && <Pelvis S={S} fit={fit} lit={lit} />}<LegV l={S.ll} s={1} fit={fit} lit={lit} S={S} skin={skin} /><LegV l={S.lr} s={-1} fit={fit} lit={lit} S={S} skin={skin} /></g>}
       {tor("back")}
       {tor("body")}
+      {back && <g fill="none" stroke={dark(fit.top, 0.45)} strokeLinecap="round"><path d={open([S.c(8, 70), S.c(20, 200), S.p(8, -60)])} strokeWidth={7} /><path d={open([S.c(-84, 76), S.c(-34, 128), S.c(-52, 196)]) + open([S.c(92, 76), S.c(56, 128), S.c(72, 196)])} strokeWidth={9} /></g>}
       {at(1)}{tor("neck")}
       {!hoodie && pocketed.map((a) => <PocketOver key={a.side} a={a} S={S} fit={fit} lit={lit} />)}
       {H(Head)}

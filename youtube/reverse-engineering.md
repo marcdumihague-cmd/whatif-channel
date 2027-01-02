@@ -237,6 +237,8 @@ Pull `main` first, change it directly there, push, and add one line to the log b
 | 2027-01-01 | ghost | C (a fight scene, user: "the fight mechanics... and the details of everything surrounding it") | 2b: see the same move LARGE (3 pictures a row), ask what goes the other way and what the surroundings do after it |
 | 2027-01-01 | ghost | A (a story without words, animals) | nothing in the steps: kept short on purpose, the user wanted the knowledge stored and no credits spent |
 | 2027-01-02 | misterwhatif | D (coach1, user: "it looks like you learned nothing", with a good fight by ghost next to it) | 2c the movement sheet with angles, sizes and counts; 8b from the study into the next video; `learned.md` and `fight-guide.md` |
+- 2027-01-02 (ghost, ring fight): **"so that I can make it again in a week" = three things, or it isn't finished:** (1) find out how many pictures a second the DRAWINGS change (look for doubled pictures), then write every drawing as one row of numbers our kit understands;
+  (2) rebuild it from the written page only; (3) write down every mistake of that rebuild as a check. A page that was never used to build something always misses the things that matter.
 
 ## Check before you say "done"
 - [ ] I decided which kind it is and used that list

@@ -75,6 +75,14 @@ Every blow needs a reason in the STORY (coach1: you trained him, so you name eac
 **Shape of a long fight (12-20 s):** he is better, he is stopped, he changes his plan, the hero is in danger, the hero finds the answer (shown earlier in the story), one clear end. Each part has its own pace: fast 2 s, still 0.5 s, fast 2 s.
 **Plan it before you draw:** write per beat: who attacks, with what, which foot and hand, how the other answers, distance, angle, what is heard, what is different afterwards. First as 8 grey stills, then as a film.
 
+## 5c. Draw it in single drawings (2027-01-02, newest and best; from one video, so a hint until our own numbers confirm it)
+Full tables: `research/ring-fight-study-2027-01-02.md`. Code to copy: `video/src/hq/ringtest.tsx`. Use this for every NEW fight; gliding from pose to pose (the older `punch()` helpers) is for a single shove or slap inside a talking scene.
+- 12 drawings a second, each stands still for 1/12 s (`Drawn`, a list of `Cel`). The blow is ONE drawing, contact is held 2-3, everything else 1.
+- The drawing before the blow has the arm far BEHIND the body. The one who is hit changes ON the contact drawing, never before.
+- `Streak` (the way of the fist, gone after 4 drawings) + `Burst` (star, on the exact spot).
+- Every 2-3 seconds another distance and a move no other shot has. Slow down before every important moment. One flash per film. Silence after the last blow.
+- Story: he hits and the big one is not impressed -> one blow back floors him -> he stops hitting and only dodges -> one blow.
+
 ## 6. Before you call it done: look, large
 Make one still of each of these and open it at 3 in a row: wind-up, full reach, dodge, catch, close-up, slide, end.
 - [ ] Shoulder, elbow, fist on one line at full reach?
