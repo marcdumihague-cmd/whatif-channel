@@ -107,3 +107,4 @@ scripts/ig-post.sh <video> <name> "<caption>"` (user OK 2026-12-04; frequency ru
 | 2027-01-01 | dog2 stats @24 h | 7,051 views / 4,564 reach / 28.6 of 50.7 s (56%) / skip 25.0% / likes 2.7% / comments 2.8% / shares 0.6% / saves 0.7% / reposts 0.3%; followers 89. Under the 20,000 + 5% line, but the account's best 24 h Part 1 and most follows. Verdict: open, the user was asked about Part 2. 2 more comments answered. |
 | 2027-01-01 | fire1 stats @72 h (18:36 UTC) | 2,350 views / 1,599 reach / 22.1 of 44.6 s (50%) / skip 33.8% / likes 3.0% / comments 6.1% / shares 0.2% / saves 1.0% / reposts 0.3%. +199 views since 24 h: the 24 h verdict (DROPPED) stands. |
 | 2027-01-02 | dog3 | 18654473137063251 | https://www.instagram.com/reel/DhsVvhfOSgX/ |
+| 2027-01-02 | dog3 stats @1 h (13:12 UTC) | 1,641 views / 1,122 reach / 27.1 of 51.7 s (52%) / skip 22.4% / likes 1.4%; votes A 0, B 2. 3 comments, all answered. |
