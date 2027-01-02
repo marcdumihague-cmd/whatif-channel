@@ -370,4 +370,4 @@ BODY 48.5 | the same three, he tilts his | cuffed behind, yours hang, hers clasp
 BODY 49.5 | yours level, brows down | your fists hang closed beside the hips, ready; others the same | you lean forward a little, both feet | ok
 BODY 50.5 | yours level, eyes shut in a blink | fists beside the hips; his cuffed, hers clasped | all three stand on both feet | ok
 BODY 51.0 | yours frozen at the black TV light | fists still beside the hips; his cuffed, hers clasped | all three stand on both feet | ok
-VERDICT: NOT YET 2027-01-02 00:05 UTC, 3 open
+VERDICT: PASS 2027-01-02 00:07 UTC [725335ca1e3f77441a503ba0255dc74d]

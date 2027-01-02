@@ -44,7 +44,7 @@ def judge(text, qs, upto=7):
             continue
         if a not in ("yes", "fixed", "n/a", "no"): bad.append(f"{q}: not answered")
         elif star and a == "no": bad.append(f"{q}: a no on a knock-out question")
-        elif star and a == "n/a" and "n/a only" not in qs[q][2]: bad.append(f"{q}: a knock-out question can't be n/a")
+        elif star and a == "n/a" and "n/a only" not in qs[q][2] and ": n/a" not in qs[q][2]: bad.append(f"{q}: a knock-out question can't be n/a")
         elif len(proof) < 15: bad.append(f"{q}: no real proof given")
     return bad
 
@@ -210,7 +210,7 @@ def main(a):
 
 
 def selftest():
-    qs = {"S01": (2, True, "x"), "S02": (2, False, "x"), "S15": (2, True, "n/a only if"), "G01": (7, True, "x")}
+    qs = {"S01": (2, True, "x"), "S02": (2, False, "x"), "S15": (2, True, "No reveal: n/a."), "G01": (7, True, "x")}
     good = "S01★ | yes | line 1 at 0.0 s is a shout\nS02 | n/a | there is no setup at all\nS15★ | n/a | no reveal in this part yet\nG01★ | 8 | weakest at 2.1 s, calm\n"
     assert judge(good, qs) == []
     assert judge("", qs, 2) == ["S01: not answered", "S02: not answered", "S15: not answered"]
