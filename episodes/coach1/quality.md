@@ -146,7 +146,7 @@ P11 | yes | Brock looks at the phone when he thanks it, Leo at you, you at the g
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
 P12★ | fixed | All pages large: two arms each, wrists straight, gloves about 2/3 of a head. Changed: money was behind an elbow, phone was a head away from his ear.
 <!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
-P13★ | yes | Nobody gapes without speaking; the champion laughs at 57-59 s. Fear and shock are in eyes and brows.
+P13★ | yes | Nobody gapes without speaking, 0 faces: the champion had an open laugh at 57-59 s, now a proud closed smile. Fear and shock are in eyes and brows.
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
 P14 | yes | Brock wears gloves in the gym fight and none when he phones; clothes are the same all the way; night only at home.
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
@@ -270,7 +270,7 @@ P37★ | fixed | First fall was a stick. Now head back, knees 62.3 s, hips and h
 P35★ | yes | Straight, hook, over the top, two quick ones, the bag, the big one caught, the other fist, then thrown: 33.9-42.4 s.
 F11★ | yes | BODY rows below, each from the big picture: hands, reason, weight.
 
-LOOKED AT [4bcbf81429e6a903722c7801bfcccc7f]
+LOOKED AT [098d915909547123346a08bd1ce174a2]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
 LOOK 0.0 | My coach says | Brock left in his boxing guard, smug; you right, hands in the hoodie pocket; title in yellow, caption at their knees | ok
 LOOK 1.0 | says you won't even see | His arm straight, glove stops beside your cheek, smaller than his head; his mouth open because he speaks | ok
@@ -335,9 +335,9 @@ LOOK 55.5 | I do on Saturday? | You blink with a little smile, free arm hanging 
 LOOK 56.0 | do on Saturday? | You grin at him through the wall with one brow up | ok
 LOOK 56.5 | Option A: help | Both in the picture again, he looks sad, you blink | ok
 LOOK 57.0 | Option A: help him | Card A, HELP HIM WIN, is there; card B is turning round over the towels | ok
-LOOK 57.5 | A: help him win, and | The arena: Brock laughs, one glove up, one on his golden belt; you hold a fan of money in your hand | ok
+LOOK 57.5 | A: help him win, and | The arena: Brock with a proud closed smile, one glove up, one on his golden belt; you hold a fan of money in your hand | ok
 LOOK 58.0 | help him win, and take | The same, both cards whole, his glove under the gap between the cards | ok
-LOOK 58.5 | and take half. Or option | You look at us with the money, he laughs with closed eyes | ok
+LOOK 58.5 | and take half. Or option | You look at us with the money, he grins with his mouth shut | ok
 LOOK 59.0 | and take half. Or option | Same shot a little nearer, nothing is covered | ok
 LOOK 59.5 | half. Or option B: whisper | Back at the wall on "Or", he looks over from the left edge, you have the phone at your ear | ok
 LOOK 60.0 | Or option B: whisper the | You narrow your eyes, the cards stand above your hair | ok
@@ -381,11 +381,11 @@ BODY 54.0 | his pushed forward as he shouts | phone at the ear, free arm hangs l
 BODY 55.0 | yours tilted to the phone | phone at the ear, free arm hangs | straight on both legs | ok
 BODY 56.0 | yours lowered, looking sideways | phone at the ear, free arm hangs | weight on one leg, hip out | ok
 BODY 57.0 | his hangs, yours level | phones at the ears, free arms hang | both straight on both feet | ok
-BODY 58.0 | his back, laughing | one arm up because he won, one on the belt; you hold the money, other hand in the pocket | he stands wide, you straight | ok
-BODY 59.0 | same laughing, yours to us | winner's arm still up, the belt hand rests; the money is in your fingers | wide stance, both feet flat | ok
+BODY 58.0 | his back, proud | one arm up because he won, one on the belt; you hold the money, other hand in the pocket | he stands wide, you straight | ok
+BODY 59.0 | his still proud, yours to us | winner's arm still up, the belt hand rests; the money is in your fingers | wide stance, both feet flat | ok
 BODY 60.0 | yours lowered to the phone | phone at the ear, free arm hangs | straight on both legs | ok
 BODY 61.0 | yours tilted, sly | phone at the ear, free arm hangs; his hangs too | straight, both feet | ok
 BODY 62.0 | his knocked back to the side | both gloves drop, nothing holds them any more | leans back, knees start to give way | ok
 BODY 63.0 | lies on his shoulder, eyes shut | one arm stretched on the floor, the other lies over his belly and touches the floor | hip and legs lie on the floor; you stand straight | ok
 BODY 63.5 | the same, heavy on the shoulder | both arms still lie on the floor; you hold the phone | floor carries him from foot to shoulder | ok
-VERDICT: PASS 2027-01-01 23:51 UTC [4bcbf81429e6a903722c7801bfcccc7f]
+VERDICT: PASS 2027-01-02 00:12 UTC [098d915909547123346a08bd1ce174a2]
