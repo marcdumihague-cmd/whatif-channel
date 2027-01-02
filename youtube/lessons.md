@@ -926,3 +926,5 @@ This is a diary: an older line can be out of date. The newest line wins, and wha
 - 2027-01-02 (ghost): what the story switched OFF stays off. In maid1 the lights go out at 29 s, but at the vote (33.5 s) the party was bright again; nobody had noticed in six looks. While looking at the large pages ask: "is everything that changed earlier (light, clothes, broken or spilled things, who left) still changed here?"
 - 2027-01-02 (ghost): mouths: a strip of 10 pictures a second can miss the open ones and make a good mouth look shut. For the first line use every picture (30 a second).
 - 2027-01-02 (ghost): cloud disk full: put throw-away files and the checkout for `media`/`main` in `/dev/shm` (16 GB of memory) instead of deleting things.
+- 2027-01-02 (misterwhatif): a name tag that fades out after the cut names the WRONG person for a moment (dog3: DAD over the little brother). End every tag 0.2 s before the cut.
+- 2027-01-02 (misterwhatif): dog3 had a PASS and still had 7 unnatural poses. Every finished film that is waiting gets the body check before it is posted; ready numbers in `body-guide.md` part 4.

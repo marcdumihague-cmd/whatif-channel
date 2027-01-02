@@ -75,11 +75,12 @@ and small tests (under ~1,000 people) count for nothing.
 | 01-02 | dog3 (misterwhatif) | 0 s the cheque still has the bite of Part 1, 25 s the dog has the rest of it in his mouth | laugh, reward for people who saw Part 1 | | | |
 | 01-02 | dog3 (misterwhatif) | 37 s: the sign COLE in the boat, 7 s before he says "That's my boat" | people who notice it write it | | | |
 | 01-02 | dog3 (misterwhatif) | the camera battery: 9, 8, 5, 3, 2, 1%, NO SIGNAL on the last words; the water in the boat keeps rising | panic at the choice | | | |
-| (with Ghost, not posted) | coach1 (misterwhatif) | 34 s: you stop him with one open hand, first seen over your own arm, then from the side while his feet run on and his arms hit air | rewatch, the moment people send on | | | |
-| (with Ghost, not posted) | coach1 (misterwhatif) | 5 s his "Clean that up" and his towel, 38 s you give both back | laugh, he had it coming | | | |
+| (with Ghost, not posted) | coach1 (misterwhatif) | 33-42 s: you call every blow before he throws it, lean away, duck (he hits the bag), hold his glove with one hand, his second fist misses too | rewatch, the moment people send on | | | |
+| (with Ghost, not posted) | coach1 (misterwhatif) | 5 s his "Clean that up" and his towel, 45 s you give both back | laugh, he had it coming | | | |
 | (with Ghost, not posted) | coach1 (misterwhatif) | 7 and 12 s: the frame MY HERO with a question mark on Brock's wall | people who notice it write it | | | |
-| (with Ghost, not posted) | coach1 (misterwhatif) | 37 s: the bucket lands on his head | laugh | | | |
-| (with Ghost, not posted) | coach1 (misterwhatif) | 44 s: Brock glares while HIS name rings in your pocket, and you run off with it | panic, "he heard it!" in the comments | | | |
+| (with Ghost, not posted) | coach1 (misterwhatif) | 43 s: the bucket tips off the shelf and lands over his head | laugh | | | |
+| (with Ghost, not posted) | coach1 (misterwhatif) | 51 s: HIS name rings in your pocket while Brock glares behind you | panic, "he heard it!" in the comments | | | |
+| (with Ghost, not posted) | coach1 (misterwhatif) | 62 s: knocked out joint by joint: head, arms drop, knees, lower arm, then flat on his side | looks real, not like a stick (user's remark) | | | |
 | (ready, not posted) | maid1 (ghost) | his own birthday cake, baked by you, comes back three times (carried, thrown, on the bill PAID BY YOU); an app with one switch for every part of his life | comments "turn it all off" | | | |
 | (ready, not posted) | neck1 (ghost), rebuilt 01-01 | the necklace is the only colour in the whole film; "count his fingers": the viewer counts 1-2-3-4 in the handshake, a second time after that night; he gives himself away with one friendly sentence ("She looks just like your mother", and every photo of her burned) | people solve it themselves and watch again | | | |
 | (ready, not posted) | debt1 (ghost) | the unknown brother has your curls and eyes before anybody says it; dad raises his glass on "To my kid!"; the lights of the whole villa really go out | comments about the brother | | | |
