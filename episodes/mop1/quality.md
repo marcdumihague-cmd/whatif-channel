@@ -92,13 +92,13 @@ S32★ | yes | Against kidney1: same kind of injustice (a liar is believed). Our
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
-V01★ | yes | hear.py on the voice track: all 14 lines match the script, "$5,000 watch" too. It hears "A or B" as "or be"; voice.py had it right per line. For the user's ear: the last three words.
+V01★ | yes | Final file transcribed again on 01-02: every line right, and the end is heard as "Option A ... Or option B ...", both letters.
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
 V02★ | yes | mix.py: first line -13.0 dB, the others up to -17.0 dB, 19.2 dB above music and effects.
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
 V03★ | yes | "Pick" starts at 0.0 s in the timeline.
 <!-- The voices fit the characters: age, authority, cruelty. Men's pitch measured if in doubt (Dad ~95 Hz, not 235). Two people who talk to each other don' -->
-V04 | yes | Cole, Noah, Nora, Mom, the principal and the narrator have six different reference voices. I cannot listen: a human ear has to confirm it.
+V04 | yes | Six reference voices; Mom now has a new, lower one (rosa, 194 Hz in the film, was 284 Hz with jumps to 434). I cannot listen: the user's ear decides whether she is still annoying.
 <!-- Same character = same voice in every part. No `act` on recurring characters. (U) -->
 V05 | yes | Noah, Nora, Cole and the narrator use the same reference files as fire1 and paint1; no act lines.
 <!-- Emotional lines have "!" or a `say` that carries the feeling; no flat reading on the most important line. -->
@@ -138,7 +138,7 @@ P11 | yes | Cole points at Mom, the principal points at Mom, Cole's hand in the 
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
 P12★ | fixed | The principal's pointing arm was long and is now shorter. Hands whole in every half second, no head cut off. The mop now has strings; it looked like a shovel.
 <!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
-P13★ | fixed | 12-31: Nora looked angry between her own hearts at 20 s, now she smiles; Cole laughs and then loses it at 16 s; at 41.5 s he understands the clip instead of still smirking. Noah gasps for 0.5 s, then closes his mouth.
+P13★ | fixed | 01-02: open mouths gone in the kit, so fear, crying and laughing are in eyes and brows. Cole loses his smirk at 43 s, Mom smiles through tears at 19 s, Nora angry from 36.5 s.
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
 P14 | yes | Same clothes everywhere, red cap and gloves on Mom, spaghetti stays in the wide shots, cart in the corner after it came in.
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
@@ -176,11 +176,11 @@ P30 | yes | In the clip his hand lays the watch in the cart at 38-39.3 s; Noah a
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | yes | 12-31: first new file looked at every half second (93 frames): Noah cut off at 18.5 s, black around the phone, Nora angry with hearts, Cole still smirking at 41 s: all four fixed in the next one.
+F01★ | yes | 01-02: this exact file seen large every second (8 pages) and small every half second (97 pictures). Nothing wrong found.
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
 F02★ | yes | Ink 4.4-4.8 s, purple wipes 7.4 s and 35 s, star bursts 24 s and 40 s: each under 0.5 s, nothing left behind.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
-F03★ | yes | Strips at 0, 13.5, 26.5 and 29.6 s: closed on "p" of up, teeth on "Yeah", principal closed until his line, Mom open on "never", closed on the pause. Lip score 0.64.
+F03★ | yes | Strips of 8 pictures on this file at 0, 12.9, 15.3, 28.1, 31.3 and 37 s: mouths open on the words and close between them, listeners stay closed.
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
 F04 | yes | Word by word, two lines at most, white with dark edge.
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
@@ -190,7 +190,7 @@ F06 | yes | Shots 1-3 s; longest without a cut: the vote 6 s, with cards, Cole's
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
 F07 | yes | Last word at about 45.9 s, end 46.5 s, still moving; can run into "Pick it up".
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
-F08★ | yes | Never posted; the version Ghost had is replaced: new title, last line, option B, mop, faces, cameras.
+F08★ | yes | New cut of the trial: other last line, new voice for Mom, new faces and poses. Not the same file as the trial or the YouTube cut mop1yt.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
 F09 | yes | Newest file (06:15 UTC): whole film looked at in order, the changed parts (17.6-20.6 s and 37-42.8 s) at 3 a second, all lines transcribed from the mp4. Nothing left to fix.
 
@@ -239,98 +239,116 @@ Z05 | yes | S27 (hidden "both" through "first"), P27 and P28 came from this film
 Z04 | yes | Ghost looked at every half second on 2026-12-30 (previous version): story and option B good; Mom too young, splashes too big, open mouth at 18 s. All three changed.
 Z06★ | fixed | Looked again until nothing better came up (3 rounds). Made: 13.4 s silence before "Yeah. She's my mom."; 16 s Cole's laugh dies while the whole cafeteria films HIM; 18 s Mom's face when you kneel next to her; 20 s Nora smiles at them; 37.5 s the clip plays on a phone in Nora's hand with the cafeteria behind it, no black; 41.5 s Cole understands what is on it; 43 s option B shows him in Mom's uniform and gloves; real sounds. Not made: Mom in the last picture too (four people under two cards: nobody would be readable). Last look at the newest file: nothing left that makes it better.
 
-LOOKED AT [0e852e80c4a2caa06119942bef67628a]
+I12★ | yes | The proof: Nora filmed it (38 s), so from then on he can win at any moment. It comes late for a Part 1: the weak side of this film.
+S33★ | yes | Written down on 01-02, after the script (question is newer): 1) the clip plays at once and Cole is thrown out: strong, but nothing is left to choose; 2) Mom leaves crying: only pity; 3) chosen: the proof is in Nora's hand, Cole's smile dies and he stands there in Mom's uniform. Feeling: revenge within reach, at 45-48 s.
+S34★ | yes | Nothing new decides the end: the watch and cart 25 s, kids filming 16 s, Nora 20 s, Cole's smirk 34 s. Her clip itself is the turn, at 38 s.
+S35★ | n/a | Part 1, not the last part.
+P31★ | yes | Gloves on the hands 3 s, hair cover on the head 3 s, letter on the left chest of the jacket 11 s, tears from the eyes 9 s, mop between both gloves 45 s.
+P32★ | yes | 47.5 s: three free faces in a full cafeteria, Cole in Mom's uniform is the clear point; the Follow button covers part of the mop handle, not a face.
+P33 | n/a | No blow, throw, slap or fall in it; the tray is already on the floor at 0 s.
+P34★ | yes | Looked at every second large: each hand has a reason (BODY rows). Shrug 13 s, folded hands 27-33 s and pocket 34 s were square or stiff before and were redrawn.
+P35★ | n/a | No fight in it.
+P36★ | yes | Asked per person in the BODY rows: arms hang, lie on the knees, are folded or hold something. Square arms of the older render (shrug 13 s, folded hands 27 s) redrawn. At 14 s both fists hang low and nearly alike: natural for standing tense.
+P37★ | n/a | Nobody falls: Noah (17 s) and Nora (19.5 s) go down into a squat on purpose, knees first.
+P38★ | yes | body-guide.md, "what is holding this up?": hanging arms 4 s, hands between the knees in a squat 3 s, folded hands 27 s, one hand in a pocket 34 s. No fight or animal scene, so no other guide.
+P39★ | n/a | No scene in it with an example film to lay next to it.
+F10★ | yes | 60 rows written from the 8 large pages of this exact file on 01-02, plus the half-second sheet.
+F11★ | yes | 31 rows written from the large pictures; one remark: at 44.5 s Cole's arms are for one moment between crossed and holding the mop, right in the next picture.
+K04 | yes | "The Cleaner My Bully Humiliated Is My Mom": one sentence, no full stop; the trial of this story reached 52,586 views (our own numbers).
+G11★ | 8 | Weakest: 36-38 s, one word and a pause before the clip. The smile that dies at 43 s and the uniform at 45 s make me want Part 2.
+Z07★ | fixed | 1) "Did he say uh or B?": new last line, both letters heard in the final file. 2) "Why does everybody scream with open mouths": closed unless they speak. 3) "Her arms are square": redrawn. 4) "He changes clothes by magic" (ending, 44.5 s): true, it is the picture of option B and the card says it. 5) "Just show the video to the principal" (ending): that is option A.
+LOOKED AT [812ae111b269f4ec10c3b6714e1ec73d]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
-LOOK 0.0 | Pick it up, |  | 
-LOOK 1.0 | up, maid. With your hands! |  | 
-LOOK 2.0 | With your hands! |  | 
-LOOK 3.0 | That's your mom. And nobody |  | 
-LOOK 4.0 | at this school knows. |  | 
-LOOK 5.0 | She scrubs these |  | 
-LOOK 6.0 | scrubs these floors, so you |  | 
-LOOK 7.0 | can study here for free. |  | 
-LOOK 8.0 | She looks at |  | 
-LOOK 9.0 | at you, and shakes her |  | 
-LOOK 10.0 | shakes her head. Don't. |  | 
-LOOK 11.0 | What are you |  | 
-LOOK 12.0 | you staring at? You know |  | 
-LOOK 13.0 | You know her? |  | 
-LOOK 14.0 | (no voice) |  | 
-LOOK 15.0 | Yeah. She's my |  | 
-LOOK 16.0 | (no voice) |  | 
-LOOK 17.0 | You get down |  | 
-LOOK 18.0 | the floor next to her. |  | 
-LOOK 19.0 | her. And then your crush |  | 
-LOOK 20.0 | crush does too. |  | 
-LOOK 21.0 | Cute. Now ask |  | 
-LOOK 22.0 | Now ask your mom where |  | 
-LOOK 23.0 | my 5,000 dollar watch is. |  | 
-LOOK 24.0 | dollar watch is. |  | 
-LOOK 25.0 | It's in her cleaning cart. |  | 
-LOOK 26.0 | her cleaning cart. The whole |  | 
-LOOK 27.0 | whole cafeteria gasps. |  | 
-LOOK 28.0 | You're fired. And |  | 
-LOOK 29.0 | You're fired. And your |  | 
-LOOK 30.0 | is out of this school. |  | 
-LOOK 31.0 | I never touched |  | 
-LOOK 32.0 | I never touched it. I |  | 
-LOOK 33.0 | never touched it. I swear. |  | 
-LOOK 34.0 | Behind him, Cole |  | 
-LOOK 35.0 | Cole is smiling at you. |  | 
-LOOK 36.0 | Noah. I was |  | 
-LOOK 36.5 | Noah. I was |  | 
-LOOK 37.0 | Noah. I was |  | 
-LOOK 37.5 | Noah. I was |  | 
-LOOK 38.0 | Noah. I was filming the |  | 
-LOOK 38.5 | filming the whole time. Look |  | 
-LOOK 39.0 | the whole time. Look who |  | 
-LOOK 39.5 | the whole time. Look who |  | 
-LOOK 40.0 | time. Look who put it |  | 
-LOOK 40.5 | put it there. |  | 
-LOOK 41.0 | put it there. |  | 
-LOOK 41.5 | Option A: play |  | 
-LOOK 42.0 | Option A: play it on |  | 
-LOOK 42.5 | play it on the big |  | 
-LOOK 43.0 | big screen, right now. Or |  | 
-LOOK 43.5 | screen, right now. Or option |  | 
-LOOK 44.0 | screen, right now. Or option |  | 
-LOOK 44.5 | now. Or option B: delete |  | 
-LOOK 45.0 | option B: delete it, if |  | 
-LOOK 45.5 | B: delete it, if Cole |  | 
-LOOK 46.0 | it, if Cole scrubs these |  | 
-LOOK 46.5 | if Cole scrubs these floors |  | 
-LOOK 47.0 | these floors all year? |  | 
-LOOK 47.5 | floors all year? |  | 
+LOOK 0.0 | Pick it up, | Cole stands on the right, teeth clenched, and points down at Mom, who squats in front of spilled spaghetti; title in pink; kids behind look sad | ok
+LOOK 1.0 | up, maid. With your hands! | Close on Cole: eyes shut, smiling with a small open mouth while he speaks, an orange tray under his left hand, title still up | ok
+LOOK 2.0 | With your hands! | Cole still laughing, same pose a bit closer, tray edge bottom right, worried kids behind his elbows | ok
+LOOK 3.0 | That's your mom. And nobody | Mom close, squatting, red hair cover, tears on both cheeks, mouth closed and turned down, yellow gloves hang between her knees | ok
+LOOK 4.0 | at this school knows. | Noah in the orange hoodie, arms hanging, tears in his eyes, tag YOU above his hair, kids blurred behind him | ok
+LOOK 5.0 | She scrubs these | Purple drips cover the lower half for the scene change; above them Mom's sad face in the hallway and the banner sliding in | ok
+LOOK 6.0 | scrubs these floors, so you | Dark hallway with lockers, clock and EVERY NIGHT banner, Mom holds the mop with both gloves, the mop head is on the floor | ok
+LOOK 7.0 | can study here for free. | Noah left with his phone against his chest, Mom right with a small smile and hands folded low, both full length | ok
+LOOK 8.0 | She looks at | Purple brush strokes wipe from the left, half of Mom's crying face is visible on the right | ok
+LOOK 9.0 | at you, and shakes her | Mom looks up to the right with big wet eyes, tears running, gloves between her knees, head turned in the shake | ok
+LOOK 10.0 | shakes her head. Don't. | Same shot nearer, her head turned the other way, lips just apart because she speaks the word | ok
+LOOK 11.0 | What are you | Noah left, scared and sweating with arms down; Cole right with crossed arms, eyes shut for a blink, smirking | ok
+LOOK 12.0 | you staring at? You know | Cole grins with teeth while he asks, arms still crossed; Noah beside him looks at him, worried | ok
+LOOK 13.0 | You know her? | Cole alone, mouth open on the word "her", shrugging with both forearms up and out of the picture | ok
+LOOK 14.0 | (no voice) | Noah alone, calm and serious, mouth closed, both fists low next to his hips, silence before his answer | ok
+LOOK 15.0 | Yeah. She's my | Noah nearer, brows down, MY MOM splash above his hair with sparks, fists under the picture edge | ok
+LOOK 16.0 | (no voice) | Cole still laughing with crossed arms, behind him two kids hold up black phones and film | ok
+LOOK 17.0 | You get down | Noah is bending his knees next to Mom, who squats and looks up with tears; the spaghetti lies in front of them | ok
+LOOK 18.0 | the floor next to her. | Both squat side by side, Noah smiles softly at the viewer side, Mom has her eyes closed and still cries | ok
+LOOK 19.0 | her. And then your crush | Wider: Noah and Mom squat, Mom now smiles through her tears; food in front; the edge of Nora's hair enters on the right | ok
+LOOK 20.0 | crush does too. | Three squat in a row, Nora on the right smiling with hearts at her hair, her name tag is still being written | ok
+LOOK 21.0 | Cute. Now ask | Noah squats low left with clenched teeth, Cole stands over him with crossed arms and a grin | ok
+LOOK 22.0 | Now ask your mom where | Cole speaks with half shut eyes and a small open mouth, Noah still angry below him | ok
+LOOK 23.0 | my 5,000 dollar watch is. | Cole close and angry, mouth open on "dollar", right hand raised with the palm open, other arm hanging | ok
+LOOK 24.0 | dollar watch is. | Cole's lips rounded on the last word, one brow up, the open hand still raised beside his shoulder | ok
+LOOK 25.0 | It's in her cleaning cart. | Blue cart full width with the gold watch on top between the green bottle and the yellow bucket, sad kids behind | ok
+LOOK 26.0 | her cleaning cart. The whole | The cart nearer, the watch is the brightest thing, the mop handle has left the picture on the right | ok
+LOOK 27.0 | whole cafeteria gasps. | Mom wide eyed with folded hands, Noah next to her, cart with the watch at her side, small o mouths on the kids | ok
+LOOK 28.0 | You're fired. And | The principal, grey hair and moustache, points at Mom; he blinks; her hands are folded and her face is frightened | ok
+LOOK 29.0 | You're fired. And your | Same two, FIRED splash above, his teeth show under the moustache while he speaks, Mom does not move away | ok
+LOOK 30.0 | is out of this school. | The principal close, angry eyes, THE PRINCIPAL tag over his head, one arm pointing out of the picture | ok
+LOOK 31.0 | I never touched | Mom alone, eyes shut, tears, folded gloves low on her apron, caption starts at "I" | ok
+LOOK 32.0 | I never touched it. I | Mom speaks with teeth visible, wet half shut eyes, hands still folded over the apron | ok
+LOOK 33.0 | never touched it. I swear. | Mom a little nearer at the end of the sentence, teeth visible, a tear at each cheekbone | ok
+LOOK 34.0 | Behind him, Cole | Cole behind the principal's dark shoulder, sly smile, one arm hanging, other hand in the jacket pocket | ok
+LOOK 35.0 | Cole is smiling at you. | Cole nearer with the same closed smirk and one raised brow, the principal's elbow at the left edge | ok
+LOOK 36.0 | Noah. I was | Purple brush strokes wipe over Nora, Noah on the right looks down with a sad mouth | ok
+LOOK 36.5 | Noah. I was | Nora holds her phone against her chest and looks angry, Noah beside her with a drooping head | ok
+LOOK 37.0 | Noah. I was | Nora's mouth is open on "Noah", phone still at her chest, Noah blinks with half closed eyes | ok
+LOOK 37.5 | Noah. I was | Nora has closed her mouth again and looks straight out, Noah now looks at her | ok
+LOOK 38.0 | Noah. I was filming the | Nora talks with a few teeth showing, phone in her right hand, Noah listens with a worried brow | ok
+LOOK 38.5 | filming the whole time. Look | A big phone held by a hand: the film shows Cole lowering the watch towards the cart, REC 12:04 | ok
+LOOK 39.0 | the whole time. Look who | The same film, the red dot is on, the watch hangs from his fingers just above the cart | ok
+LOOK 39.5 | the whole time. Look who | The watch a few centimetres lower, its strap already touches the cart top, Cole smirks | ok
+LOOK 40.0 | time. Look who put it | Film nearer, the watch stands on the cart and his fingers are still on it | ok
+LOOK 40.5 | put it there. | The watch lies on the cart between bottle and bucket, his arm is back behind the bucket | ok
+LOOK 41.0 | put it there. | Same end position, red dot on, Cole looks pleased, the hand holding the phone is steady | ok
+LOOK 41.5 | Option A: play | Noah, Nora and Cole stand in a row, a green card turns in above Noah, text not yet visible | ok
+LOOK 42.0 | Option A: play it on | Green card A readable, red card B still turning, Cole blinks and smirks, Nora holds the phone | ok
+LOOK 42.5 | play it on the big | Both cards readable, Noah and Nora look angry, Cole smug with crossed arms | ok
+LOOK 43.0 | big screen, right now. Or | Cole has understood: eyes wide, mouth small, arms still crossed; the other two unchanged | ok
+LOOK 43.5 | screen, right now. Or option | Cole looks at the other side with a worried brow, lips apart a little, kids film behind them | ok
+LOOK 44.0 | screen, right now. Or option | Cole still scared, a drop of sweat on his forehead, cards steady above the heads | ok
+LOOK 44.5 | now. Or option B: delete | Cole suddenly wears Mom's blue uniform and gloves, eyes shut, arms still coming out of the crossed pose around the mop | ok
+LOOK 45.0 | option B: delete it, if | Cole holds the mop with both gloves and has tears, Nora talks with clenched looking teeth, Noah stern | ok
+LOOK 45.5 | B: delete it, if Cole | Cole looks down sideways with tears, mop head on the floor in front of his feet | ok
+LOOK 46.0 | it, if Cole scrubs these | The camera is nearer, Cole in the uniform on the right, mop between him and Nora, caption on two lines | ok
+LOOK 46.5 | if Cole scrubs these floors | All three blink at the same moment, mop and hands unchanged, cards readable | ok
+LOOK 47.0 | these floors all year? | Wide again, pink Follow for Part 2 button across the mop handle, Cole sad with the mop | ok
+LOOK 47.5 | floors all year? | Last picture: three faces free, Cole in the uniform is the clearest, button and cards readable | ok
 <!-- BODY time | head | arms and hands: where, and WHY there | back, legs, what carries the weight | ok or WRONG ...; no person in it: write that in all three -->
-BODY 0.0 |  |  |  | 
-BODY 2.0 |  |  |  | 
-BODY 4.0 |  |  |  | 
-BODY 6.0 |  |  |  | 
-BODY 8.0 |  |  |  | 
-BODY 10.0 |  |  |  | 
-BODY 12.0 |  |  |  | 
-BODY 14.0 |  |  |  | 
-BODY 16.0 |  |  |  | 
-BODY 18.0 |  |  |  | 
-BODY 20.0 |  |  |  | 
-BODY 22.0 |  |  |  | 
-BODY 24.0 |  |  |  | 
-BODY 26.0 |  |  |  | 
-BODY 28.0 |  |  |  | 
-BODY 30.0 |  |  |  | 
-BODY 32.0 |  |  |  | 
-BODY 34.0 |  |  |  | 
-BODY 36.0 |  |  |  | 
-BODY 37.0 |  |  |  | 
-BODY 38.0 |  |  |  | 
-BODY 39.0 |  |  |  | 
-BODY 40.0 |  |  |  | 
-BODY 41.0 |  |  |  | 
-BODY 42.0 |  |  |  | 
-BODY 43.0 |  |  |  | 
-BODY 44.0 |  |  |  | 
-BODY 45.0 |  |  |  | 
-BODY 46.0 |  |  |  | 
-BODY 47.0 |  |  |  | 
-BODY 47.5 |  |  |  | 
-VERDICT: NOT YET 2027-01-01 23:57 UTC, 21 open
+BODY 0.0 | Cole looks down at her, hers is tilted up at us | his right arm points down because he orders her, left holds the tray; her gloves hang between her knees over the food | he leans over on two straight legs; she squats on both feet | ok
+BODY 2.0 | tipped back a little, laughing | right arm still out from the pointing, left hand low on the tray | upright, weight on both legs under the picture | ok
+BODY 4.0 | straight, chin slightly down | both arms hang, hands open at his thighs, he does nothing because he may not | stands on both legs | ok
+BODY 6.0 | bent towards the floor she mops | both gloves one above the other on the mop handle because she pushes it | light lean, both feet flat, the mop takes some weight | ok
+BODY 8.0 | hers turned up to her son, half covered by the wipe | gloves rest between her knees | deep squat, weight on both feet | ok
+BODY 10.0 | turned to the side in the middle of the head shake | gloves hang between her knees, nothing to hold | same squat, back a little round | ok
+BODY 12.0 | Noah looks at Cole, Cole looks down his nose at Noah | Noah's arms hang; Cole's are crossed because he feels like the boss | both on two flat feet | ok
+BODY 14.0 | straight at Cole, chin level | two fists low beside the hips because he holds his anger in | stands on both legs, shoulders a little forward | ok
+BODY 16.0 | tipped slightly, laughing with closed eyes | arms crossed, one hand on the other sleeve | upright on both legs | ok
+BODY 18.0 | the two heads lean to each other | his hands hang between his knees, her gloves do the same | both squat on both feet, knees wide | ok
+BODY 20.0 | Nora's leans to Mom, all three look out | all hands rest low between or on the knees, nobody carries anything | three squats, weight on both feet | ok
+BODY 22.0 | Cole's tipped back, Noah's looks up from below | Cole crossed arms, Noah's hands between his knees | Cole on two straight legs, Noah squats | ok
+BODY 24.0 | level, one brow up | right elbow bent with an open palm: "so where is it?", left arm hangs | upright on both legs | ok
+BODY 26.0 | no person in front, only the cart and the kids at the table | no arms in it: the watch lies on the cart top | cart stands on its two wheels | ok
+BODY 28.0 | his pushed forward at her, hers pulled back | his right arm points at her chest because he fires her, left a fist; her hands folded in front of the apron | he stands wide, she stands close on both feet | ok
+BODY 30.0 | forward, brows down | right arm points out of the picture to the door, left fist hangs low | leans in from the hips, legs out of picture | ok
+BODY 32.0 | tilted, looking down past us | both gloves folded low on the apron because she is begging and has nothing else to hold | stands on both legs, shoulders low | ok
+BODY 34.0 | slightly tilted, eyes to Noah | one hand in the jacket pocket, the other arm hangs: he is relaxed while she is fired | weight on both legs, relaxed | ok
+BODY 36.0 | Noah's hangs forward, Nora's is behind the wipe | his arms hang, her phone hand is at her chest | both stand on two legs | ok
+BODY 37.0 | Nora's turned to Noah, his sinks | her right hand holds the phone at her chest to show it in a second, left hangs; his arms hang | both upright, he slumps a little | ok
+BODY 38.0 | hers level, his bent towards her | phone still in her right hand, other hands hang | both on two feet | ok
+BODY 39.0 | Cole's in the film looks sideways for witnesses | right arm reaches over the cart with the watch hanging from the fingers, left arm hangs | he stands beside the cart on both legs | ok
+BODY 40.0 | same sideways look in the film | right hand sets the watch down on the cart, left hangs | small lean towards the cart, feet flat | ok
+BODY 41.0 | looks out of the film, pleased | right arm is back down behind the bucket after letting go, left hangs | upright on both legs | ok
+BODY 42.0 | Noah and Nora level, Cole's tipped with a smirk | Noah low fists, Nora phone at her chest, Cole crossed arms | all three on two flat feet | ok
+BODY 43.0 | Cole's turns to the two in shock | same hands as before, his crossed arms now hold on to himself | all three stand on both feet | ok
+BODY 44.0 | Cole's leans away from the phone | Noah fists down, Nora phone in hand, Cole arms crossed tight | weight on both feet for all | ok
+BODY 45.0 | Cole's hangs to the side, crying | both his gloves are on the mop handle because he has to scrub, Nora's phone at her chest | Cole leans a little to the mop, feet apart | ok
+BODY 46.0 | Cole's tilted to the mop, others level | gloves one above the other on the handle, Noah's fists low | all stand, the mop head rests on the floor | ok
+BODY 47.0 | three heads free, Cole's the lowest in mood | gloves on the handle half behind the button, phone in Nora's hand, Noah's fists low | all on both feet, mop on the floor | ok
+BODY 47.5 | same as just before, Cole looks away | both gloves still on the mop, Nora still has the proof in her hand | all three on both feet | ok
+VERDICT: PASS 2027-01-02 00:12 UTC [812ae111b269f4ec10c3b6714e1ec73d]

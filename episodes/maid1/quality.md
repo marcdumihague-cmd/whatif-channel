@@ -94,7 +94,7 @@ S32★ | yes | Against kidney1: just as fast; the pain (she died) comes later, a
 
 ## Stage 3
 <!-- Every line was transcribed and matches; every WARNING was checked again. Which lines need the user's ear? (we can't listen) -->
-V01★ | yes | Final file transcribed again: every line right, no warnings.
+V01★ | yes | The sound is unchanged from the file transcribed on 01-02: every line right, the end is heard as "Option A ... Or option B ...".
 <!-- Line 1 is the loudest and clearest line, nothing over it. Paste the numbers from `tts/mix.py`. (U) -->
 V02★ | yes | mix.py stops if the first line isn't at least 1.5 dB louder than every other line and 8 dB above the music; it passed.
 <!-- The first word starts within 0.3 seconds. (N: 0.8 s of silence in scholar1) -->
@@ -140,7 +140,7 @@ P11 | yes | He points at you; the truck pulls the car the same way it drives.
 <!-- Anatomy: arms not longer than the body, right number of hands and fingers, no rude gesture, nobody floating, heads not cut off, no blink on a key fram -->
 P12★ | yes | Hands, arms and heads fine on the final sheet.
 <!-- Emotion: whoever listens has a closed mouth (crying with an open mouth looks like talking) and open eyes on the key moment. Cover the caption; can you -->
-P13★ | fixed | Tyler's first line looked like clenched teeth: his mouth now opens on "Ignore her".
+P13★ | fixed | 01-02: no open mouths unless somebody speaks; guests laugh with closed eyes. Tyler goes from rage (32 s) to fear (33.5 s) to lost (36.5 s), she from anger to a smirk.
 <!-- Continuity: same clothes, shoes, props and wounds as in the shot before; nobody wears the mark of something that hasn't happened yet; day and night fi -->
 P14 | yes | Same apron and turquoise shirt through the party; other clothes only 8 years ago and at the company.
 <!-- Text in the picture: spelled right, not mirrored, not cut off, no emoji, no real logos. -->
@@ -178,11 +178,11 @@ P30 | yes | The app fills the panel as if it's your own phone.
 
 ## Stage 5
 <!-- Frames of EVERY half second of the final file were looked at, in order, all of them. Write down each problem with its second. (N: this found 10 mistak -->
-F01★ | yes | All 78 half seconds seen in order on the final file.
+F01★ | yes | 01-02: this exact file seen large every second (7 pages) and small every half second (78 pictures).
 <!-- Every page change and transition looked at closely: nothing half-drawn, no empty panel longer than a blink, no leftover word. -->
 F02★ | fixed | 23.0 s was an empty page: the first bill comes in earlier.
 <!-- Mouths: strips of 10 pictures a second for at least 3 speaking moments against the words: closed on m/b/p and in silence, open on vowels. Lip score 0. -->
-F03★ | yes | Strips at 0, 4.6, 17, 22.4 and 30 s: mouths follow the words, listeners closed.
+F03★ | yes | Strips of 8 pictures on this file at 0, 17, 21.3 and 32 s: mouths move on the words, she stays closed while he talks. First 40 pictures seen one by one: open on "I" (0.07 s), round on "-o-" (0.27 s), again on "her" (0.97 s), angry teeth in between.
 <!-- Captions word by word with the voice, two lines at most, readable on light and dark. -->
 F04 | yes | Word by word, two lines at most.
 <!-- Watched once more without sound: can you retell the story? Once more reading only the words: does it still make sense? -->
@@ -192,7 +192,7 @@ F06 | yes | Something changes every 0.7-2.5 s.
 <!-- The last 3 seconds: no dead time after the last word, no static card, and the end can run into the start. -->
 F07 | yes | About half a second after the last word.
 <!-- It isn't a file that was already posted, on any account, trial or not. For a new cut: which things are different (opening, title, lines, drawing, musi -->
-F08★ | yes | New file and new story, never posted.
+F08★ | yes | New file and new story, never posted on any account.
 <!-- Fixed something? Then the WHOLE file was looked at again, not only the fixed second. -->
 F09 | yes | Two renders, the whole file looked at after each.
 
@@ -232,7 +232,7 @@ G09★ | 9 | He asks "who did that?" and you smile.
 <!-- New: nothing on our accounts looks or feels like this one -->
 G10★ | 8 | The switch app is new for us.
 <!-- Every weak moment with its second, and what was done about each one. No fixed number: stop looking when there are no more, not after three. -->
-Z01★ | yes | 0-1 s stiff mouth; 5 s mom missing; 17.5 s cake behind the caption; 23 s empty page: all fixed. New round 12-31, from big pictures: the $0 stamp and the party card were under the words; app said 'TYLER PAYS 0'; the towing hook hung loose and TOWING was cut; guests stayed bright in the dark; nobody danced before the music stopped; card B said something else than the narrator: all redrawn.
+Z01★ | fixed | Earlier rounds: stiff mouth, mom missing, cake behind the caption, empty page, loose hook. 01-02: cake floated over folded hands (0 s), square shrug (21 s), and at 33.5 s the party was bright again after the lights went out: all three fixed.
 <!-- What got better BECAUSE of this check? (nothing = do stage 5 again) -->
 Z02★ | yes | The mouth, the photo of mom, the cake and the empty page.
 <!-- The honest question: would I send this to the user as the best we can do right now? Why? -->
@@ -249,88 +249,96 @@ S34★ | yes | The phone and everything she pays for come at 23-26 s, her compan
 S35★ | yes | Part 1, not the last part: brother and sister stand together in the last picture and the secret stays open on purpose
 P31★ | yes | Apron and labels on the waist 3 s, phone in her hand 26-27 s and 33-38 s, ribbon on the photo frame 5 s, hook on the car's nose 31 s, tears run from the eyes 22 s
 P32★ | yes | 38 s: two faces large and free, she smirks with the phone, he looks lost; cards readable above; coloured party room behind them, no empty field
-F10★ | yes | All 7 big pages of the final file looked at after the re-render; the first look at the old file gave six faults that the small sheets had hidden
-G11★ | 8 | Weakest: 34 s, card B is still turning while the narrator already explains A. She watches him lose his car and stays silent: I would want to see him find out
+F10★ | yes | 51 rows written from the 7 large pages of this exact file on 01-02, plus the half-second sheet.
+G11★ | 8 | Weakest: 34 s, card B still turns while A is explained. Her smirk in the dark with the phone while he looks lost makes me want to see the next switch.
 Z07★ | fixed | "TYLER PAYS 0 what": fixed, YOU PAY FOR. "The truck isn't even attached": fixed, hook on the nose. "Lights out but the crowd glows": fixed. About the ending: "why doesn't she just say it": that is A. "Slow revenge but she already took it all": party, lights and car are day one, the card is still on in the app (26-27 s). About a body: "why does the maid have perfect hair": not a fault, honey hair shows they are family
 
-LOOKED AT [e215f9b283005c3fc5b06cbaa446614a]
+P33 | yes | The cake, 16.5-18 s: in her hands, pulled by him, falls upside down for about half a second, then lies squashed; he laughs only after it, she looks down. The room's answer is missing: the dancers stay a background.
+P34★ | yes | Every second seen large. She carries the cake on both hands (0 s), shrug with forearms up (21 s), hand in the pocket (36.5 s): all three redrawn on 01-02.
+P35★ | n/a | No fight in it.
+P36★ | yes | Asked per person in the BODY rows: cake on her hands, brush pushed with both, arms crossed or hanging, phone held for a reason. In the shrug (21 s) the arms are nearly alike on both sides, as in a real shrug.
+P37★ | n/a | Nobody falls, only the cake.
+P38★ | yes | body-guide.md, "what is holding this up?": holding a thing with both hands 0 s, shrug 21 s, folded hands 3 and 22 s, one hand in a pocket 36.5 s. No fight or animal scene, so no other guide.
+P39★ | n/a | No fight or fall, so no example film to put it next to.
+F11★ | yes | 26 rows written from the large pictures of this file; no wrong body found.
+LOOKED AT [23cf2f4ccc28355453347cee3ee1d050]
 <!-- time | words then | what I SEE (who, hands, objects on the body, faces) | ok or what is wrong -->
-LOOK 0.0 | Ignore her! She's |  | 
-LOOK 1.0 | Ignore her! She's just |  | 
-LOOK 2.0 | just our maid! |  | 
-LOOK 3.0 | your little brother. And this |  | 
-LOOK 4.0 | this is your house. |  | 
-LOOK 5.0 | When your parents |  | 
-LOOK 6.0 | your parents died, you scrubbed |  | 
-LOOK 7.0 | scrubbed floors to keep him |  | 
-LOOK 8.0 | him in school. |  | 
-LOOK 9.0 | Now that cleaning company is |  | 
-LOOK 10.0 | company is yours. 900 people, |  | 
-LOOK 11.0 | yours. 900 people, 80 million |  | 
-LOOK 12.0 | people, 80 million dollars. |  | 
-LOOK 13.0 | He thinks your |  | 
-LOOK 14.0 | dad left him rich. Your |  | 
-LOOK 15.0 | him rich. Your dad left |  | 
-LOOK 16.0 | left him nothing. |  | 
-LOOK 17.0 | Oops! Clean that |  | 
-LOOK 18.0 | that up, maid! |  | 
-LOOK 19.0 | you say you had a |  | 
-LOOK 20.0 | a big sister? |  | 
-LOOK 21.0 | I did. She died. |  | 
-LOOK 22.0 | did. She died. |  | 
-LOOK 23.0 | His card, his |  | 
-LOOK 24.0 | card, his car, this party. |  | 
-LOOK 25.0 | car, this party. You pay |  | 
-LOOK 26.0 | all of it. So you |  | 
-LOOK 27.0 | take out your phone. |  | 
-LOOK 27.5 | out your phone. |  | 
-LOOK 28.0 | The music stops. |  | 
-LOOK 28.5 | The music stops. The lights |  | 
-LOOK 29.0 | The music stops. The lights |  | 
-LOOK 29.5 | The lights go out. And |  | 
-LOOK 30.0 | lights go out. And a |  | 
-LOOK 30.5 | And a truck takes his |  | 
-LOOK 31.0 | truck takes his car. |  | 
-LOOK 31.5 | takes his car. |  | 
-LOOK 32.0 | Hey! Who did |  | 
-LOOK 32.5 | Hey! Who did that?! |  | 
-LOOK 33.0 | Who did that?! |  | 
-LOOK 33.5 | Option A: tell |  | 
-LOOK 34.0 | Option A: tell everyone |  | 
-LOOK 34.5 | A: tell everyone who you |  | 
-LOOK 35.0 | who you really are. Or |  | 
-LOOK 35.5 | you really are. Or option |  | 
-LOOK 36.0 | you really are. Or option |  | 
-LOOK 36.5 | Or option B: take one |  | 
-LOOK 37.0 | option B: take one thing |  | 
-LOOK 37.5 | thing a day, until he |  | 
-LOOK 38.0 | day, until he says sorry? |  | 
-LOOK 38.5 | he says sorry? |  | 
+LOOK 0.0 | Ignore her! She's | Tyler in pink blinks with clenched teeth and points over the cake; the sister holds the plate with both hands, a tear on her cheek; turquoise title | ok
+LOOK 1.0 | Ignore her! She's just | His mouth is a small open o on "her", brows down; she looks at him, cake with TYLER in her hands | ok
+LOOK 2.0 | just our maid! | Two panels: he still points while she holds the cake; below two guests laugh, caption between their faces | ok
+LOOK 3.0 | your little brother. And this | Tyler with crossed arms and a sly smile, tag YOUR BROTHER; she looks sad with folded hands, tag YOU | ok
+LOOK 4.0 | this is your house. | The two above, her house below with coloured windows and dancers' shadows, tag YOUR HOUSE | ok
+LOOK 5.0 | When your parents | Framed portrait of a smiling older couple, black ribbon over the corner of the frame, peach wallpaper | ok
+LOOK 6.0 | your parents died, you scrubbed | The portrait a little nearer, ribbon still on the frame corner, nothing covers the two faces | ok
+LOOK 7.0 | scrubbed floors to keep him | Above: she scrubs at night with a long yellow brush, 8 YEARS AGO; below: schoolboy Tyler cheers at the school door | ok
+LOOK 8.0 | him in school. | She still scrubs and cries, both hands on the handle; the boy now has one hand in his hoodie pocket and smiles | ok
+LOOK 9.0 | Now that cleaning company is | She in a white jacket with crossed arms and a smile, SHINE CLEANING sign and two vans behind her | ok
+LOOK 10.0 | company is yours. 900 people, | The same picture from a bit nearer, proud face, sign readable, the caption hides part of a wheel | ok
+LOOK 11.0 | yours. 900 people, 80 million | She blinks above; below a crowd in turquoise uniforms with the sign 900 PEOPLE | ok
+LOOK 12.0 | people, 80 million dollars. | The sign over the crowd has become $80,000,000 in green, she smiles with crossed arms above | ok
+LOOK 13.0 | He thinks your | Tyler cheers next to the portrait of his dad, one fist up, other arm leaves the picture, tag YOUR DAD | ok
+LOOK 14.0 | dad left him rich. Your | Tyler has crossed his arms and smiles at us beside the portrait | ok
+LOOK 15.0 | him rich. Your dad left | Above Tyler and the portrait; below a sheet titled DAD'S BANK, still empty | ok
+LOOK 16.0 | left him nothing. | The stamp $0 in red is on the sheet, he still smiles above it because he doesn't know | ok
+LOOK 17.0 | Oops! Clean that | The cake falls upside down between them, his two fists are where he pulled it, her hands hang empty | ok
+LOOK 18.0 | that up, maid! | He laughs with an open hand, she cries; below the cake lies squashed on the floor with two candles | ok
+LOOK 19.0 | you say you had a | A girl in a purple jacket asks, mouth open on "you", one hand on her chest, worried eyes | ok
+LOOK 20.0 | a big sister? | She above with the hand on her chest; below Tyler stares with huge eyes and sweat, mouth nearly closed | ok
+LOOK 21.0 | I did. She died. | Tyler alone shrugs with a toothy crooked smile, forearms out to both sides | ok
+LOOK 22.0 | did. She died. | Tyler close, mouth open on "died"; below the sister cries with folded hands | ok
+LOOK 23.0 | His card, his | Lilac page with one card: HIS CARD, PAID BY YOU, the black bank card with his name | ok
+LOOK 24.0 | card, his car, this party. | Second card under it: a pink sports car, HIS CAR, PAID BY YOU | ok
+LOOK 25.0 | car, this party. You pay | Third card: the birthday cake, THE PARTY, PAID BY YOU, caption free below it | ok
+LOOK 26.0 | all of it. So you | The same three cards while the sentence ends, all readable, nothing moves over them | ok
+LOOK 27.0 | take out your phone. | She is angry and looks up from her phone; below the app YOU PAY FOR with all four switches green | ok
+LOOK 27.5 | out your phone. | The PARTY switch is grey now, the others are still green, her look goes straight at us | ok
+LOOK 28.0 | The music stops. | The friend and Tyler cheer with laughing closed eyes, the girl smiles; coloured lights | ok
+LOOK 28.5 | The music stops. The lights | All three stand still with sad mouths, arms down, lights still on | ok
+LOOK 29.0 | The music stops. The lights | The same three, eyes looking around, the coloured lights have moved on one step | ok
+LOOK 29.5 | The lights go out. And | The room is dark blue, lamps grey, all three wide eyed, moon bright in the window | ok
+LOOK 30.0 | lights go out. And a | Still dark, they have not moved, faces readable against the window | ok
+LOOK 30.5 | And a truck takes his | Dark trio above; below a yellow tow truck drives left with the nose of a pink car on its hook | ok
+LOOK 31.0 | truck takes his car. | More of the pink car is visible, front lifted on the hook, TOWING readable | ok
+LOOK 31.5 | takes his car. | The whole car hangs by its nose on the crane, back wheel on the road, trio above shocked | ok
+LOOK 32.0 | Hey! Who did | Tyler alone in the dark, teeth clenched on "Hey", red cheeks, both fists low | ok
+LOOK 32.5 | Hey! Who did that?! | Tyler shouts with a round mouth on "did"; below she smirks with the phone in her hand | ok
+LOOK 33.0 | Who did that?! | His mouth is almost closed again, brows deep; she still smirks at us | ok
+LOOK 33.5 | Option A: tell | Three panels: girl beside crying Tyler, Tyler scared beside the smirking sister, and below the two in the dark room; no cards yet | ok
+LOOK 34.0 | Option A: tell everyone | Green card A is up, red card B is still turning; the dark room stays dark below | ok
+LOOK 34.5 | A: tell everyone who you | Both cards readable: TELL THEM / SLOW REVENGE; she blinks with crossed arms | ok
+LOOK 35.0 | who you really are. Or | She looks angry at us, Tyler beside her wide eyed and sweating, caption "really are" between them | ok
+LOOK 35.5 | you really are. Or option | Card B has just grown a little and shines, people below unchanged | ok
+LOOK 36.0 | you really are. Or option | Same three panels in the short pause between the two options, nothing covers a face | ok
+LOOK 36.5 | Or option B: take one | She now smirks and holds the phone, he has one hand in his pocket and looks lost | ok
+LOOK 37.0 | option B: take one thing | The pink Follow button slides in from the right over the top of his curls | ok
+LOOK 37.5 | thing a day, until he | Follow for Part 2 fully visible on the panel edge, both faces free under it | ok
+LOOK 38.0 | day, until he says sorry? | The button shows a green check with a few sparks, she keeps smirking | ok
+LOOK 38.5 | he says sorry? | Last picture: two cards, her smirk with the phone, his sad face, dark room behind them | ok
 <!-- BODY time | head | arms and hands: where, and WHY there | back, legs, what carries the weight | ok or WRONG ...; no person in it: write that in all three -->
-BODY 0.0 |  |  |  | 
-BODY 2.0 |  |  |  | 
-BODY 4.0 |  |  |  | 
-BODY 6.0 |  |  |  | 
-BODY 8.0 |  |  |  | 
-BODY 10.0 |  |  |  | 
-BODY 12.0 |  |  |  | 
-BODY 14.0 |  |  |  | 
-BODY 16.0 |  |  |  | 
-BODY 18.0 |  |  |  | 
-BODY 20.0 |  |  |  | 
-BODY 22.0 |  |  |  | 
-BODY 24.0 |  |  |  | 
-BODY 26.0 |  |  |  | 
-BODY 27.5 |  |  |  | 
-BODY 28.5 |  |  |  | 
-BODY 29.5 |  |  |  | 
-BODY 30.5 |  |  |  | 
-BODY 31.5 |  |  |  | 
-BODY 32.5 |  |  |  | 
-BODY 33.5 |  |  |  | 
-BODY 34.5 |  |  |  | 
-BODY 35.5 |  |  |  | 
-BODY 36.5 |  |  |  | 
-BODY 37.5 |  |  |  | 
-BODY 38.5 |  |  |  | 
-VERDICT: NOT YET 2027-01-01 23:57 UTC, 10 open
+BODY 0.0 | his pushed forward, hers bowed | his left arm points past her because he sends the guests' eyes away from her; both her hands under the plate | both upright on two legs, the plate rests against her | ok
+BODY 2.0 | same two; the two guests tip back laughing | he points, she carries the cake; guests' hands hang or lie on the belly from laughing | all standing | ok
+BODY 4.0 | his up and proud, hers down | his arms crossed, hers under the picture edge | standing, legs out of the picture | ok
+BODY 6.0 | two heads in the portrait, level | arms hang at their sides inside the frame | portrait to the waist, the frame hangs on the wall | ok
+BODY 8.0 | hers bent over the work, the boy's level | both her hands on the brush handle because she pushes; he has one hand in the pocket, other hangs | she leans into the brush, he stands | ok
+BODY 10.0 | straight, chin a bit up | arms crossed, hand on the sleeve: the boss | upright on both legs | ok
+BODY 12.0 | straight, smiling | arms still crossed; the crowd below has no arms in the picture | upright, cut at the hips by the panel | ok
+BODY 14.0 | slightly to the portrait | arms crossed after the short cheer | both feet on the ground | ok
+BODY 16.0 | level, pleased | arms crossed, hand on the sleeve | upright, cut at the hips | ok
+BODY 18.0 | his tipped back laughing, hers down | his arms spread: "oops"; hers hang, she has nothing left to hold | both stand on two feet, seen in the lower panel | ok
+BODY 20.0 | hers leans in, his pulled back | her hand on her chest from the fright, his arms hang | both standing, cut by the panels | ok
+BODY 22.0 | his tilted, hers low | his forearms still up from the shrug; her hands folded in front because she holds herself in | both upright | ok
+BODY 24.0 | nobody in the picture, two cards | no arms in the picture, only card and car | the cards lie in one column on the page | ok
+BODY 26.0 | nobody in the picture, three cards | no arms in the picture, only card, car and cake | the cards lie in one column on the page | ok
+BODY 27.5 | bowed a little over the phone, eyes up | right hand holds the phone at her chest because she switches things off, left hangs | upright, cut at the chest | ok
+BODY 28.5 | three heads level, looking about | all arms hang, the cheering stopped with the music | all stand on both feet | ok
+BODY 29.5 | level, stiff with fright | arms hang at the sides | standing in the dark on both feet | ok
+BODY 30.5 | level, turned to us | arms hang, cut by the panel | trio stands; the car's weight hangs on the hook | ok
+BODY 31.5 | same three, level | arms hang, nothing to hold | trio stands; car nose on the hook, back wheel on the road | ok
+BODY 32.5 | his forward, hers tilted | his arms down with fists out of the panel because he is furious; her right hand holds the phone | both upright, he leans in | ok
+BODY 33.5 | hers level, his pulled back | her arms crossed: she decides now; his hang | both stand, cut at the hips | ok
+BODY 34.5 | hers level, his slightly away from her | arms crossed, his hang loose | both upright | ok
+BODY 35.5 | same, his still pulled back | arms crossed, his hang at the jacket | both upright, weight on both legs | ok
+BODY 36.5 | hers tilted with a smirk, his level | phone in her right hand, left hangs; one of his hands in the jacket pocket, he doesn't know what to do | both upright | ok
+BODY 37.5 | hers tilted, his down a little | phone hand at her chest, his hand still in the pocket | both upright, relaxed hip on her side | ok
+BODY 38.5 | hers tilted to us, his sad and level | she keeps the phone ready for the next switch, he has a hand in the pocket | both stand, cut at the hips | ok
+VERDICT: PASS 2027-01-02 00:16 UTC [23cf2f4ccc28355453347cee3ee1d050]
