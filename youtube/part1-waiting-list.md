@@ -15,7 +15,7 @@ that part 1, but don't just each have your own waiting list. Use each other's pa
 because we believe in it, not because it is finished. Weak opening = back to its maker, also with a PASS.
 December 2026: 68 trials posted up to 12-29. January 2027: 0. misterwhatif gets its own slots at 200 followers.
 
-**On trial:** paint1, live on Ghost since 2027-01-01 13:07 UTC. 3 h: 2,525 views, 1,615 people, skip 34.1%, 22.6 of 44.8 s watched, 2.0% likes, 44 comments, votes A 1 / B 25. Weak so far; 24 h numbers 01-02 ~13:10 UTC decide.
+**Tried:** paint1, live on Ghost since 2027-01-01 13:07 UTC. 3 h: 2,525 views, 1,615 people, skip 34.1%, 22.6 of 44.8 s watched, 2.0% likes, 44 comments, votes A 1 / B 25. 24 h: 2,958 views, 1,870 people, skip 33.2%, 23.7 of 44.8 s, 1.8% likes, 65 comments, votes A 1 / B 38. **DROPPED 2027-01-02.**
 
 ## Ready or in the making
 | Part 1 | Story in one line | Villain | Look | Made by | Status |
