@@ -29,14 +29,14 @@ const cuts = (t: number, end: number, segs: [number, Cam, Cam?][], shake = 1): C
 };
 type P = { t: number; a: number; b: number };
 const N = { light: LAMP }, B = { light: { ...LAMP, key: "#CFE0FF", dim: 0 } }; // B = lit by the TV
-const UP = { sh: 26, head: 2, R: { x: -210, y: -60, h: 190, s: "open" as const, z: 1 as const }, L: { x: 210, y: -60, h: -190, s: "open" as const, z: 1 as const } };
+const UP = { sh: 10, head: 2, R: { x: -196, y: -14, h: 186, s: "open" as const, z: 1 as const, u: 0.74 }, L: { x: 196, y: -14, h: -186, s: "open" as const, z: 1 as const, u: 0.74 } }; // elbows hang beside the ribs
 const BACK = { lean: -3, sh: 4, head: -4, R: { x: -58, y: 428, h: -30, s: "none" as const, z: -1 as const }, L: { x: 58, y: 428, h: 30, s: "none" as const, z: -1 as const } }; // cuffed behind his back
 const OFFER = { lean: 14, sh: 14, head: 7, hx: 14, R: { x: 84, y: 6, h: 160, s: "open" as const, z: 2 as const, u: 0.8, f: 1 }, L: { x: 214, y: 330, h: 70, s: "grip" as const, z: 1 as const, touch: "hand" as const } };
 const Cop: React.FC<React.ComponentProps<typeof Actor>> = (p) => <CopCap.Provider value={true}><Actor {...p} /></CopCap.Provider>;
 const Holding: React.FC<{ thing: React.ReactNode } & React.ComponentProps<typeof Actor>> = ({ thing, ...p }) => <g><Actor {...p} />{thing}<TouchHand {...p} /></g>;
 
 const G1 = f("bribe", 0.5);
-const PUSH = { lean: 0, sh: 20, head: 6, R: { x: -225, y: 300, h: 20, s: "grip", z: 2 }, L: { x: 225, y: 300, h: -20, s: "grip", z: 2 } } as const;
+const PUSH = { lean: 0, sh: 6, head: 6, R: { x: -205, y: 330, h: 14, s: "grip", z: 2, u: 0.8, f: 0.86 }, L: { x: 205, y: 330, h: -14, s: "grip", z: 2, u: 0.8, f: 0.86 } } as const;
 const Bribe: React.FC<P> = ({ t, b }) => <>
   <Stage cam={FX.kick(t, cuts(t, b, [[0, C(545, 840, 1.26, -1), C(545, 830, 1.34, 0)], [G1, C(540, 815, 1.56, 2), C(540, 815, 1.66, 0)]], 0.9), [G1])}><Cabin t={t} k={1} police>{t < G1 ? <>
     <Actor who="NOAH" t={t} x={755} pose="stand" emo={[[0, "worried"], [G1, "neutral"]]} face={-0.1} turn={-0.15} look={{ x: -0.7, y: 0.2 }} {...N} />
@@ -90,12 +90,12 @@ const Could: React.FC<P> = ({ t, a, b }) => { const c = f("could", 0.5); return 
 const RW = f("rewind", 0.34);
 const Rewind: React.FC<P> = ({ t, a, b }) => { const u = clamp((t - RW) / (b - RW)); return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, face(540, 720, 1.7, 0), face(540, 715, 1.8, 0)], [RW, C(540, 900, 1.0, 0), C(540, 880, 1.08, 0)]], 0.7), [RW])}>{t < RW ? <Cabin t={t} k={1} police><Actor who="NOAH" t={t} x={540} pose={UP} emo="smug" face={0.1} turn={0.1} {...N} {...say(t, "YOU")} /></Cabin>
-    : <TvRoom t={t} tv={<Tv t={t} clip={Math.floor(t * 12) % 2 ? 0 : 2} k={(t * 3) % 1} cy={Math.floor(t * 12) % 2 ? 660 : 850} h={Math.floor(t * 12) % 2 ? 690 : 760} bar={lerp(0.25, 0.97, ease(u, 0, 1))} pct={8} />}><Actor who="NOAH" t={t} x={320} y={2140} pose={{ R: { x: -60, y: 180, h: 160, s: "phone", z: 1 } }} emo="smug" face={0.2} turn={0.2} {...B} {...say(t, "YOU")} /><Actor who="COLE" t={t} x={800} y={2140} pose="stand" emo={[[0, "smug"], [RW + 0.5, "worried"]]} face={-0.2} turn={-0.3} {...B} /></TvRoom>}</Stage>
+    : <TvRoom t={t} tv={<Tv t={t} clip={Math.floor(t * 12) % 2 ? 0 : 2} k={(t * 3) % 1} cy={Math.floor(t * 12) % 2 ? 660 : 850} h={Math.floor(t * 12) % 2 ? 690 : 760} bar={lerp(0.25, 0.97, ease(u, 0, 1))} pct={8} />}><Actor who="NOAH" t={t} x={320} y={2140} pose={{ R: { x: -62, y: 214, h: 164, s: "phone", z: 1, u: 0.84, f: 0.9 } }} emo="smug" face={0.2} turn={0.2} {...B} {...say(t, "YOU")} /><Actor who="COLE" t={t} x={800} y={2140} pose="stand" emo={[[0, "smug"], [RW + 0.5, "worried"]]} face={-0.2} turn={-0.3} {...B} /></TvRoom>}</Stage>
   <FX.Grade mood="cold" o={0.25} />
 </>; };
 const RP = f("replay", 0.42);
 const Replay: React.FC<P> = ({ t, a, b }) => t < RP ? <Feed t={t} clip={3} k={1} pct={8} z={[540, 900, lerp(1, 1.1, clamp((t - a) / (RP - a)))]} lip={say(t, "COLE")} /> : <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[RP, C(540, 890, 1.0, 0), C(560, 930, 1.22, 2)]]), [RP])}><TvRoom t={t} tv={<Tv t={t} clip={3} cy={880} h={640} cx={470} pct={8} lip={say(t, "COLE")} />}><Actor who="COLE" t={t} x={560} y={2160} s={1.05} pose={[[0, "stand"], [RP + 0.1, { sh: 30, lean: -4, head: -4, R: { x: -150, y: -130, h: 150, s: "open", z: 2 }, L: { x: 150, y: -130, h: -150, s: "open", z: 2 }, move: "snap" }]]} emo="shocked" face={0} turn={0.05} look={{ x: 0, y: -0.3 }} {...B} /></TvRoom></Stage>
+  <Stage cam={FX.kick(t, cuts(t, b, [[RP, C(540, 890, 1.0, 0), C(560, 930, 1.22, 2)]]), [RP])}><TvRoom t={t} tv={<Tv t={t} clip={3} cy={880} h={640} cx={470} pct={8} lip={say(t, "COLE")} />}><Actor who="COLE" t={t} x={560} y={2160} s={1.05} pose={[[0, "stand"], [RP + 0.1, { sh: 30, lean: -4, head: -4, R: { x: -116, y: -156, h: 152, s: "flat", z: 2, u: 0.9 }, L: { x: 116, y: -156, h: -152, s: "flat", z: 2, u: 0.9 }, move: "snap" }]]} emo="shocked" face={0} turn={0.05} look={{ x: 0, y: -0.3 }} {...B} /></TvRoom></Stage>
   <FX.Grade mood="cold" o={0.3} />
 </>;
 const CL = f("cuffs", 0.55);
@@ -125,7 +125,7 @@ const Send: React.FC<P> = ({ t, a, b }) => <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(580, 860, 1.12, 0), C(580, 850, 1.24, 0)], [S1 + 0.1, face(540, 1010, 1.7, 1), face(540, 1000, 1.9, 0)], [S2, face(640, 590, 1.4, -3), face(640, 580, 1.55, -4)]], 1.2), [a + 0.1, S2])}><Cabin t={t} k={1} police>
     {t >= S1 + 0.1 && t < S2 ? <Actor who="SAM" t={t} x={540} s={1.05} pose="handsClasped" emo={[[0, "scared"], [S1 + 0.5, "sad"]]} tears face={0.2} turn={0.2} look={{ x: 0.4, y: -0.7 }} {...N} /> : <Actor who="HALE" t={t} x={640} pose={[[0, "stand"], [a + 0.1, { ...({ lean: 8, hip: 16, sh: 12, head: 3, L: { x: 330, y: 150, h: 96, s: "point", z: 1, hs: 1.5, fl: true }, R: { x: -168, y: 384, h: 4, s: "fist" } } as const), move: "snap" }]]} emo={[[0, "angry"], [s("send"), "furious"]]} face={-0.3} turn={-0.35} {...N} {...say(t, "DAD")} />}</Cabin></Stage>
   <FX.Grade mood="emergency" o={0.35} />
-  <FX.NameTag t={t} at={a + 0.05} until={S1 + 0.05} text="DAD" x={770} y={330} c="#4E8A5A" />
+  <FX.NameTag t={t} at={a + 0.05} until={S1 - 0.22} text="DAD" x={770} y={330} c="#4E8A5A" />
   <FX.Slam t={t} at={S2 + 0.05} until={b + 1} text="BOARDING SCHOOL" c="#FF4A5A" y={260} />
 </>;
 const R1 = f("runs", 0.5);
@@ -140,12 +140,12 @@ const fill = (t: number) => clamp((t - s("made")) / (e("vote") - s("made"))); //
 const Made: React.FC<P> = ({ t, a, b }) => <><Feed t={t} clip={4} k={fill(t)} pct={3} live lip={say(t, "TOBY")} z={[540, 1030, lerp(1.04, 1.16, clamp((t - a) / (b - a)))]} /><FX.TimeCard t={t} at={a + 0.1} until={a + 1.1} text="10 MINUTES LATER" y={360} /></>;
 const SW = f("swim", 0.5);
 const Swim: React.FC<P> = ({ t, a, b }) => <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 880, 1.02, 0), C(550, 860, 1.1, 0)], [SW, face(440, 745, 1.65, 2), face(440, 740, 1.9, 3)]], 1.3), [a + 0.05, SW])}>{t < SW ? <TvRoom t={t} tv={<Tv t={t} clip={4} k={fill(t)} cy={1070} h={1180} pct={3} live emo="scared" />}><Actor who="NORA" t={t} x={310} y={2150} pose={{ lean: 6, L: { x: 200, y: -210, h: 150, s: "open", z: 1 } }} emo="scared" face={0.3} turn={0.45} {...B} {...say(t, "NORA")} /><Actor who="HALE" t={t} x={800} y={2150} pose="stand" emo="shocked" face={-0.3} turn={-0.3} {...B} /></TvRoom>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 880, 1.02, 0), C(550, 860, 1.1, 0)], [SW, face(440, 745, 1.65, 2), face(440, 740, 1.9, 3)]], 1.3), [a + 0.05, SW])}>{t < SW ? <TvRoom t={t} tv={<Tv t={t} clip={4} k={fill(t)} cy={1070} h={1180} pct={3} live emo="scared" />}><Actor who="NORA" t={t} x={310} y={2150} pose={{ lean: 6, L: { x: 205, y: -60, h: 172, s: "point", z: 1, u: 0.8 } }} emo="scared" face={0.3} turn={0.45} {...B} {...say(t, "NORA")} /><Actor who="HALE" t={t} x={800} y={2150} pose="stand" emo="shocked" face={-0.3} turn={-0.3} {...B} /></TvRoom>
     : <Cabin t={t} k={1} police><Actor who="NORA" t={t} x={440} pose="stand" emo={[[0, "scared"], [SW, "scared"]]} tears face={0.25} turn={0.3} {...B} {...say(t, "NORA")} /></Cabin>}</Stage>
   <FX.Grade mood="cold" o={0.35} />
 </>;
 const Far: React.FC<P> = ({ t, a, b }) => <>
-  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 740, 1.2, -1), C(560, 740, 1.3, 0)]]), [f("far", 0.5)])}><Cabin t={t} k={1} police><Cop who="DEAN" t={t} x={560} pose={{ sh: 8, head: 4, R: { x: -96, y: 30, h: 168, s: "phone", z: 2 } }} emo="worried" face={0.15} turn={0.2} {...N} {...say(t, "COP")} /></Cabin></Stage>
+  <Stage cam={FX.kick(t, cuts(t, b, [[a, C(560, 740, 1.2, -1), C(560, 740, 1.3, 0)]]), [f("far", 0.5)])}><Cabin t={t} k={1} police><Cop who="DEAN" t={t} x={560} pose={{ sh: 6, head: -6, R: { x: -124, y: 34, h: 172, s: "phone", z: 2, u: 0.66, f: 1 } }} emo="worried" face={0.15} turn={0.2} {...N} {...say(t, "COP")} /></Cabin></Stage>
   <FX.Grade mood="emergency" o={0.35} />
   <FX.Slam t={t} at={f("far", 0.5)} until={b + 1} text="40 MINUTES" c="#FF4A5A" y={260} />
 </>;
@@ -158,7 +158,7 @@ const Mine: React.FC<P> = ({ t, a, b }) => <>
 const V1 = f("vote", YT ? 0.3 : 0.5), V2 = f("vote", YT ? 0.6 : 0.78);
 const Vote: React.FC<P> = ({ t, a, b }) => { const dead = t > V2 + 0.35; return <>
   <Stage cam={FX.kick(t, cuts(t, b, [[a, C(540, 960, 1.0, 0), C(540, 965, 1.04, 0)]], 0.6), [V1, V2 + 0.35])}><TvRoom t={t} glow={dead ? "#4A3A6A" : undefined} tv={<Tv t={t} y={860} s={0.84} clip={4} k={fill(t)} cy={1070} h={1180} pct={1} live emo="scared" dead={dead} />}>
-    <Actor who="COLE" t={t} x={195} y={2260} pose={BACK} emo="smug" face={0.3} turn={[[0, 0.35], [V1, 0.1]]} {...B} /><Actor who="NOAH" t={t} x={560} y={2270} pose={[[0, "stand"], [V1, { ...({ lean: 6, sh: 10, feet: [-96, 92], R: { x: -192, y: 300, h: 4, s: "fist" }, L: { x: 192, y: 300, h: -4, s: "fist" } } as const), move: "snap" }]]} emo={[[0, "worried"], [V1, "determined"], [V2 + 0.35, "shocked"]]} face={0.05} turn={[[0, -0.45], [V1, 0.45], [V2, 0]]} {...B} /><Actor who="NORA" t={t} x={905} y={2260} pose="handsClasped" emo="scared" tears face={-0.3} turn={-0.4} {...B} /></TvRoom></Stage>
+    <Actor who="COLE" t={t} x={195} y={2260} pose={BACK} emo="smug" face={0.3} turn={[[0, 0.35], [V1, 0.1]]} {...B} /><Actor who="NOAH" t={t} x={560} y={2270} pose={[[0, "stand"], [V1, { ...({ lean: 6, sh: 10, feet: [-96, 92], R: { x: -152, y: 412, h: 2, s: "fist" }, L: { x: 152, y: 412, h: -2, s: "fist" } } as const), move: "snap" }]]} emo={[[0, "worried"], [V1, "determined"], [V2 + 0.35, "shocked"]]} face={0.05} turn={[[0, -0.45], [V1, 0.45], [V2, 0]]} {...B} /><Actor who="NORA" t={t} x={905} y={2260} pose="handsClasped" emo="scared" tears face={-0.3} turn={-0.4} {...B} /></TvRoom></Stage>
   <FX.Grade mood="cold" o={0.3} />
   {YT ? <FX.Slam t={t} at={V2} until={b + 1} text="WHAT WOULD YOU DO?" c="#FFD23F" y={350} /> : <FX.VoteCards t={t} at={a - 0.3} a={["UNCUFF COLE", "he can find him"]} b={["SWIM ALONE", "in the dark"]} />}
   <AbsoluteFill style={{ transform: "translateY(-320px)" }}><FX.FollowPill t={t} at={V2 - 0.15} text={YT ? "Subscribe for Part 3" : "Follow for Part 3"} /></AbsoluteFill>
