@@ -928,3 +928,5 @@ This is a diary: an older line can be out of date. The newest line wins, and wha
 - 2027-01-02 (ghost): cloud disk full: put throw-away files and the checkout for `media`/`main` in `/dev/shm` (16 GB of memory) instead of deleting things.
 - 2027-01-02 (misterwhatif): a name tag that fades out after the cut names the WRONG person for a moment (dog3: DAD over the little brother). End every tag 0.2 s before the cut.
 - 2027-01-02 (misterwhatif): dog3 had a PASS and still had 7 unnatural poses. Every finished film that is waiting gets the body check before it is posted; ready numbers in `body-guide.md` part 4.
+- 2027-01-02 (ghost, from 1 studied video, a hint): fights look floaty when poses glide. 12 standing drawings a second, blow = 1 drawing, contact held 2-3, reaction ON the contact. Everything: `research/ring-fight-study-2027-01-02.md`.
+- 2027-01-02 (ghost): test films without a story render in 1 minute straight into `/dev/shm` with `npx remotion render <entry> <Comp> out.mp4 --scale=0.3`; then look at pages of 12 pictures a second. Faster than picking stills, and no drawing is missed.

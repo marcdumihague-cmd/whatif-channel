@@ -464,3 +464,6 @@ Real 3D in 12 steps, each with its cartoon version: **`youtube/film-look.md`** (
 - Props held up (`h` ~175) hang upside down: wrap them in `rotate(180)`. A person inside a `<g stroke>` gets black lines: reset `stroke="none"`.
 - Import the other cast file first inside your own `cast.tsx` (mk/sets recolours people too), or its colours win.
 - Wide sets ready to use in `video/src/mr/sets.tsx`: washroom, diner, bar, casino with crowd and phones, roulette table and wheel close-up (`Wheel n at hop`), mirror, spoon and watch close-ups, night drive, cars, hydrant.
+
+## Single drawings instead of gliding (2027-01-02)
+`video/src/hq/drawn.tsx`: `Drawn` plays a list of finished poses, 12 a second, nothing in between; `Streak` and `Burst` belong to it; `back: true` on `Actor` draws shoulder blades and spine instead of the chest. For fights and other very fast action. Talking, walking and feelings keep gliding.

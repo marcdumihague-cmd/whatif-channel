@@ -10,6 +10,7 @@ What went wrong (coach1): three fight studies and a finished example fight were 
 
 | You are about to make | Read | Copy from (code) |
 |---|---|---|
+| **a fight of more than 2 blows, a ring, a dojo, a street fight** | `research/ring-fight-study-2027-01-02.md` (every movement drawing by drawing, 13 shots, 10 steps) | `video/src/hq/ringtest.tsx`, `hq/drawn.tsx`, `scripts/fight-sound.py` |
 | a punch, kick, dodge, block, shove, throw | `youtube/fight-guide.md` | `video/src/hq/calmtest.tsx`, `video/src/co/Film.tsx` (`Duel` to `Away`) |
 | somebody falls, is knocked out, lies, kneels, slides | `youtube/body-guide.md` parts 2-4, `fight-guide.md` part 5 | `co/Film.tsx` (`fall`, `low`, `Away`) |
 | something breaks, somebody flies through it | `research/calm-king-fight-study-2027-01-01.md`, `hq-animation.md` "Things that break" | `hq/smashtest.tsx` |

@@ -38,6 +38,7 @@ Everything gathered for the channel. Conclusions live in `youtube/viral-notes.md
 - `packaging-2026-12-04-shorts-batch.md`: title scores for those three Shorts.
 - `hashtag-count-2026-12-04.md`: how many hashtags (183-video sample + studies): Instagram 5, TikTok 5 (no #fyp), YouTube Shorts 3-4; count matters less than relevance.
 | `voice-takes-dreams.md` | Acted-take results: speaker similarity and word match for every take, which were kept |
+| `ring-fight-study-2027-01-02.md` | A 27 s ring fight, every movement drawing by drawing with numbers, 13 shots, sound, why it works, 10 steps to make one; proof film `video/src/hq/ringtest.tsx` |
 
 
 ## Public repo: what is not stored here
